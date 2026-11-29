@@ -39,7 +39,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Arte en fábricas": "Arte em fábricas",
 "El distrito de arte 798 y el 751, en viejas fábricas, y las torres curvas de Wangjing SOHO.": "Os distritos de arte 798 e 751, em fábricas antigas, e as torres curvas de Wangjing SOHO.",
 "Para visitar; queda lejos del centro.": "Para visitar; fica longe do centro.",
-"Parque Olímpico": "Parque Olímpico",
 "Los Juegos de 2008": "Os Jogos de 2008",
 "El Nido de Pájaro, el Cubo de Agua, la Torre Olímpica, el Museo de Ciencia y el gran Parque del Bosque Olímpico.": "O Ninho de Pássaro, o Cubo d'Água, a Torre Olímpica, o Museu de Ciência e o grande Parque da Floresta Olímpica.",
 "Para visitar, sobre todo de noche con las luces.": "Para visitar, sobretudo à noite com as luzes.",

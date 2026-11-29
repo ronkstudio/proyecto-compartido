@@ -129,7 +129,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Con GO o Uber pedís taxis desde el celular, con el destino escrito: así no hace falta explicarlo.": "用GO或Uber在手机上叫车并输入目的地，就不用口头解释了。",
 "Después del último tren los taxis son la única opción y tienen recargo nocturno.": "末班车之后只能打车，而且有深夜加价。",
 "Tokio es enorme pero muy caminable dentro de cada barrio. Llevá calzado cómodo: se camina mucho dentro de las estaciones.": "东京很大，但每个街区都适合步行。穿双舒适的鞋，车站里也要走很多路。",
-"Escaleras mecánicas": "自动扶梯",
 "En Tokio la gente se para a la izquierda y deja libre la derecha.": "在东京，人们站在左侧，右侧留空。",
 "Hay bicis de alquiler por app en toda la ciudad. Se maneja por la izquierda, como los autos.": "全城都有用应用租借的自行车。和汽车一样靠左行驶。",
 "Ambulancia y bomberos": "救护车和消防",

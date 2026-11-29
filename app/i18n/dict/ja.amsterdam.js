@@ -90,7 +90,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "En tranvías, colectivos, metro y trenes de todo el país podés pasar tu tarjeta de débito o crédito sin contacto, o el celular, por el lector al subir y otra vez al bajar. No hace falta registrarse ni bajar ninguna app.": "全国のトラム、バス、地下鉄、電車で、乗るときと降りるときにタッチ決済のデビットカード、クレジットカード、またはスマホを読み取り機にかざすだけ。登録もアプリも不要。",
 "Siempre marcá la salida": "必ず降車時にタッチ",
 "Hay que apoyar la misma tarjeta al subir y al bajar. Si te olvidás de marcar la salida, te cobran una tarifa alta.": "乗るときと降りるときは同じカードで。降車時のタッチを忘れると高い運賃が請求される。",
-"Una tarjeta por persona": "1人1枚",
 "Cada persona necesita su propia tarjeta o celular: con una misma tarjeta no pueden viajar dos.": "1人ずつ自分のカードかスマホが必要。同じカードで2人は乗れない。",
 "Billetes de GVB por días": "GVBの1日券・数日券",
 "Si vas a viajar mucho, hay billetes de 1 a 7 días para viajar sin límite en tranvía, metro y colectivos de GVB. Se compran en la app de GVB, en las máquinas y en las oficinas de GVB. No sirven en los trenes.": "たくさん乗るなら、GVBのトラム、地下鉄、バスが乗り放題の1〜7日券がある。GVBアプリ、券売機、GVBの窓口で買える。電車では使えない。",

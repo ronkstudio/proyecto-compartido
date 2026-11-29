@@ -39,7 +39,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Arte en fábricas": "工厂里的艺术",
 "El distrito de arte 798 y el 751, en viejas fábricas, y las torres curvas de Wangjing SOHO.": "老厂房里的798艺术区和751园区，以及望京SOHO的曲线大楼。",
 "Para visitar; queda lejos del centro.": "适合游览，离市中心较远。",
-"Parque Olímpico": "奥林匹克公园",
 "Los Juegos de 2008": "2008年奥运会",
 "El Nido de Pájaro, el Cubo de Agua, la Torre Olímpica, el Museo de Ciencia y el gran Parque del Bosque Olímpico.": "鸟巢、水立方、奥林匹克塔、科技馆和大大的奥林匹克森林公园。",
 "Para visitar, sobre todo de noche con las luces.": "适合游览，尤其是晚上亮灯的时候。",

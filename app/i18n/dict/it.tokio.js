@@ -129,7 +129,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Con GO o Uber pedís taxis desde el celular, con el destino escrito: así no hace falta explicarlo.": "Con GO o Uber chiami il taxi dal telefono con la destinazione scritta: così non serve spiegarla.",
 "Después del último tren los taxis son la única opción y tienen recargo nocturno.": "Dopo l'ultimo treno i taxi sono l'unica opzione e hanno un supplemento notturno.",
 "Tokio es enorme pero muy caminable dentro de cada barrio. Llevá calzado cómodo: se camina mucho dentro de las estaciones.": "Tokyo è enorme ma molto percorribile a piedi dentro ogni quartiere. Porta scarpe comode: si cammina molto dentro le stazioni.",
-"Escaleras mecánicas": "Scale mobili",
 "En Tokio la gente se para a la izquierda y deja libre la derecha.": "A Tokyo ci si ferma a sinistra e si lascia libera la destra.",
 "Hay bicis de alquiler por app en toda la ciudad. Se maneja por la izquierda, como los autos.": "Ci sono bici a noleggio tramite app in tutta la città. Si va a sinistra, come le auto.",
 "Ambulancia y bomberos": "Ambulanza e vigili del fuoco",

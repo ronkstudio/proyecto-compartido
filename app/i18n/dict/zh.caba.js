@@ -639,7 +639,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "No toma reservas: andá temprano o armate de paciencia.": "不接受预订：早点去或耐心等待。",
 "Almuerzo rápido y rico en Palermo Soho.": "在巴勒莫苏荷区快速又美味的午餐。",
 "Elegí el que tenga más gente.": "选人最多的那家。",
-"Reservá o llegá temprano.": "预订或早点到。",
 "Se llena: mejor entre semana.": "人会很多：工作日去更好。",
 "También se come muy bien.": "食物也很好吃。",
 "Vestimenta un poco más arreglada.": "穿得稍微正式一点。",
