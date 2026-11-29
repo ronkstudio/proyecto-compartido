@@ -439,6 +439,45 @@
   }
 }
 
+/* Londres: Niebla del Támesis, ladrillo victoriano y el rojo de los colectivos de dos pisos, sobre piedra de Portland; relojes del Big Ben y lluvia en la portada. Letra Libre Caslon, la de los impresores ingleses. */
+:root[data-ciudad="londres"] {
+  --accent: #c8102e;
+  --accent-ink: #ffffff;
+  --bg: #f4f1ea;
+  --brand: #1a2029;
+  --hero-bg: linear-gradient(165deg, #1a2029 0%, #2d3542 48%, #5a2732 82%, #8a2b2b 100%);
+  --hero-glow: radial-gradient(circle, rgba(200, 16, 46, .42), rgba(200, 16, 46, 0) 68%);
+  --hero-motif: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56' fill='none' stroke='%23fff' stroke-width='1.3' stroke-linecap='round'%3E%3Ccircle cx='28' cy='28' r='11'/%3E%3Cpath d='M28 19v3M28 34v3M19 28h3M34 28h3M28 28v-6M28 28l4 3'/%3E%3Cpath d='M7 3l-2 6M50 40l-2 6M10 44l-2 6M48 5l-2 6'/%3E%3C/svg%3E");
+  --hero-motif-op: .15;
+  --hero-motif-size: 56px 56px;
+  --hero-shadow: rgba(26, 32, 41, .26);
+  --ink: #1b1d22;
+  --ink-2: #44474f;
+  --ink-3: #61646c;
+  --line: #ddd6c8;
+  --radius: 18px;
+  --serif: "Libre Caslon Text", "Baskerville", Georgia, serif;
+  --shadow: 0 1px 0 rgba(26, 32, 41, .08), 0 4px 14px rgba(26, 32, 41, .1);
+  --sun: #7fd1e8;
+  --sun-ink: #062430;
+  --surface: #ffffff;
+  --surface-2: #e9e4d8;
+}
+@media (prefers-color-scheme: dark) {
+  :root[data-ciudad="londres"] {
+    --accent: #ff7a85;
+    --accent-ink: #2b0006;
+    --bg: #111318;
+    --brand: #0c0e12;
+    --ink: #f1efe9;
+    --ink-2: #c8c5bd;
+    --ink-3: #918e86;
+    --line: #2b2e36;
+    --surface: #181b21;
+    --surface-2: #22252d;
+  }
+}
+
 /* Detalles propios de algunas ciudades */
 /* Buenos Aires: la letra fileteada viene en un solo grosor; no se inventa negrita. */
 :root[data-ciudad="caba"] { font-synthesis: none; }

@@ -91,7 +91,22 @@
         '<line x1="0" y1="276" x2="400" y2="276" stroke="rgba(255,255,255,.35)" stroke-width="2"/>' +
         '<g class="a-tren" style="' + D(.3) + '"><path d="M10 274C18 258 52 252 96 251H392V274Z" fill="#f4f6fb"/><rect x="70" y="266" width="322" height="4" fill="#1f4fbf"/>' +
         '<g fill="#1b1530"><path d="M44 262C54 256 70 255 86 255V261H44Z"/><rect x="104" y="256" width="12" height="6" rx="2"/><rect x="124" y="256" width="12" height="6" rx="2"/><rect x="144" y="256" width="12" height="6" rx="2"/>' +
-        '<rect x="164" y="256" width="12" height="6" rx="2"/><rect x="184" y="256" width="12" height="6" rx="2"/><rect x="204" y="256" width="12" height="6" rx="2"/><rect x="224" y="256" width="12" height="6" rx="2"/><rect x="244" y="256" width="12" height="6" rx="2"/></g></g>'; }
+        '<rect x="164" y="256" width="12" height="6" rx="2"/><rect x="184" y="256" width="12" height="6" rx="2"/><rect x="204" y="256" width="12" height="6" rx="2"/><rect x="224" y="256" width="12" height="6" rx="2"/><rect x="244" y="256" width="12" height="6" rx="2"/></g></g>'; },
+    /* Londres (tarjeta #246): la London Eye que gira, el Big Ben que sube y marca la hora, el Támesis, un colectivo rojo de dos pisos y lluvia. */
+    londres: () => { let s = '<g class="a-spin" style="' + D(0) + '"><g fill="none" stroke="#dfe6ee"><circle cx="86" cy="150" r="62" stroke-width="3"/>';
+      for (let i = 0; i < 12; i++) { const a = i * Math.PI / 6, x = (86 + 62 * Math.cos(a)).toFixed(1), y = (150 + 62 * Math.sin(a)).toFixed(1);
+        s += '<line x1="86" y1="150" x2="' + x + '" y2="' + y + '" stroke-width="1.2"/><circle cx="' + x + '" cy="' + y + '" r="5" fill="#dfe6ee" stroke="none"/>'; }
+      s += '</g></g><path class="a-sube" style="' + D(.1) + '" d="M86 150L62 256M86 150L110 256" stroke="#dfe6ee" stroke-width="4" stroke-linecap="round"/>' +
+        '<g class="a-sube" style="' + D(.15) + '"><rect x="296" y="80" width="40" height="176" fill="#c9a66b"/><path d="M292 80H340L316 22Z" fill="#8a6d3f"/>' +
+        '<circle cx="316" cy="106" r="14" fill="#fff8e6" stroke="#5b4422" stroke-width="2"/><g fill="#5b4422" opacity=".45"><rect x="303" y="140" width="8" height="26"/><rect x="321" y="140" width="8" height="26"/><rect x="303" y="182" width="8" height="26"/><rect x="321" y="182" width="8" height="26"/></g></g>' +
+        '<path class="a-draw" style="' + D(.7) + '" pathLength="1" d="M316 96V106L323 110" fill="none" stroke="#1a2029" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>' +
+        '<g class="a-agua" style="' + D(.4) + '" fill="none" stroke="#8fb1c9" stroke-width="4" stroke-linecap="round"><path d="M-40 276q20-10 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0"/><path d="M-20 290q20-10 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0" opacity=".6"/></g>' +
+        '<g class="a-tren" style="' + D(.3) + '"><rect x="132" y="180" width="144" height="76" rx="10" fill="#c8102e"/><rect x="132" y="216" width="144" height="5" fill="#f2efe6"/>' +
+        '<g fill="#1a2029" opacity=".85"><rect x="142" y="188" width="22" height="20" rx="3"/><rect x="170" y="188" width="22" height="20" rx="3"/><rect x="198" y="188" width="22" height="20" rx="3"/><rect x="226" y="188" width="22" height="20" rx="3"/><rect x="254" y="188" width="14" height="20" rx="3"/>' +
+        '<rect x="142" y="228" width="22" height="18" rx="3"/><rect x="170" y="228" width="22" height="18" rx="3"/><rect x="198" y="228" width="22" height="18" rx="3"/><rect x="236" y="226" width="20" height="30" rx="2"/></g>' +
+        '<circle cx="160" cy="258" r="9" fill="#1a2029"/><circle cx="252" cy="258" r="9" fill="#1a2029"/></g><g class="a-lluvia" style="' + D(.2) + '" stroke="#bcd3e6" stroke-width="2" stroke-linecap="round">';
+      for (let i = 0; i < 26; i++) { const x = (i * 67) % 400 + 6, y = (i * 41) % 170 + 4; s += '<line x1="' + x + '" y1="' + y + '" x2="' + (x - 4) + '" y2="' + (y + 12) + '"/>'; }
+      return s + "</g>"; }
   };
 
   /* Figuras que salen al tocar la portada. */
@@ -108,10 +123,12 @@
     /* Lisboa: sardinas, por las Fiestas de Lisboa */
     lisboa: '<path d="M1 10Q8 3 15 9L19 5V15L15 11Q8 17 1 10Z" fill="#c9d6e8" stroke="#3b5c8f" stroke-width="1.2"/><circle cx="5" cy="9.3" r="1.1" fill="#0f2a5c"/>',
     /* Tokio: pétalos de cerezo */
-    tokio: '<path d="M10 19C4 15 2 9 5 4.5 7 2 9 3 10 5.5 11 3 13 2 15 4.5 18 9 16 15 10 19Z" fill="#ffc6d9" stroke="#ff7fa8" stroke-width="1"/>'
+    tokio: '<path d="M10 19C4 15 2 9 5 4.5 7 2 9 3 10 5.5 11 3 13 2 15 4.5 18 9 16 15 10 19Z" fill="#ffc6d9" stroke="#ff7fa8" stroke-width="1"/>',
+    /* Londres: paraguas rojos que se van volando, como el de Mary Poppins */
+    londres: '<path d="M1 10A9 9 0 0 1 19 10Q16.8 8.4 14.5 10 12.2 8.4 10 10 7.8 8.4 5.5 10 3.2 8.4 1 10Z" fill="#c8102e" stroke="#fff" stroke-width=".8"/><path d="M10 10V17Q10 19.2 7.8 19.2" fill="none" stroke="#f2efe6" stroke-width="1.6" stroke-linecap="round"/>'
   };
   /* Cómo se mueven: "cae" (con gravedad, como monedas tiradas), "sube" (como burbujas) o "explota" (para todos lados). */
-  const MOV = { roma: "cae", rio: "sube", amsterdam: "cae", paris: "explota", madrid: "explota", berlin: "explota", caba: "explota", barcelona: "explota", bogota: "explota", lisboa: "cae", tokio: "cae" };
+  const MOV = { roma: "cae", rio: "sube", amsterdam: "cae", paris: "explota", madrid: "explota", berlin: "explota", caba: "explota", barcelona: "explota", bogota: "explota", lisboa: "cae", tokio: "cae", londres: "sube" };
 
   const nombreCiudad = id => {
     const c = (window.GUIA_CIUDADES || []).find(x => x.id === id);

@@ -28,5 +28,7 @@ window.GUIA_CIUDADES = [
   { id: "lisboa", name: "Lisboa", country: "Portugal", flag: "🇵🇹", letra: "Young+Serif",
     files: ["lisboa", "lisboa-coords", "lisboa-extra", "lisboa-zones", "lisboa-lugares", "lisboa-hoy", "lisboa-local"] },
   { id: "tokio", name: "Tokio", country: "Japón", flag: "🇯🇵", letra: "Shippori+Mincho+B1:wght@700;800",
-    files: ["tokio", "tokio-coords", "tokio-extra", "tokio-zones", "tokio-lugares", "tokio-hoy", "tokio-local"] }
+    files: ["tokio", "tokio-coords", "tokio-extra", "tokio-zones", "tokio-lugares", "tokio-hoy", "tokio-local"] },
+  { id: "londres", name: "Londres", country: "Reino Unido", flag: "🇬🇧", letra: "Libre+Caslon+Text:wght@700",
+    files: ["londres", "londres-coords", "londres-extra", "londres-zones", "londres-lugares", "londres-hoy", "londres-local"] }
 ];
