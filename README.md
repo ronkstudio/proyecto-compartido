@@ -36,6 +36,7 @@ Qué está hecho, qué se probó y qué falta: [app/ESTADO.md](app/ESTADO.md).
 | Entrada a la guía | Globo azul galáctico con fronteras blancas y las ciudades en rojo. Se elige destino, se dibuja la ruta de vuelo y entra "pum" directo a la guía, sin botón. "Cambiar destino" vuelve a abrir el globo. Quien ya eligió ciudad va directo a su guía | `ezebesserr`, 14/11. Tarjetas #113 y #167 |
 | Cuentas de usuario | **No hay.** La guía funciona sin usuario ni mail: todo queda guardado en el dispositivo. Se probaron con Supabase y se sacaron (pocos mails por hora en el plan gratis, el enlace del mail se trababa entre dispositivos, y guardar mails obliga a cumplir con los datos personales). Tampoco va un botón para pasar el viaje a otro dispositivo | Bautista, 13/11. Tarjetas #35, #140 y #148 |
 | Sumar a `main` | Claude suma a `main` sin preguntar cuando la tarea está terminada y probada. Sigue habiendo pedido de cambios con `Closes #N` y nota de traspaso | `ezebesserr`, 19/11. Tarjeta #217 |
+| Panel de los socios | Los pasos para el lanzamiento, las regulaciones y la plata (gastos, inversiones y quién le debe a quién) van en un panel privado de claude.ai, compartido solo entre los dos. **La plata no va en este repositorio ni en las tarjetas**, porque el repositorio es público. El link lo tienen Besser y Bautista; un Claude lo puede leer y cargar si se lo pasan | `ezebesserr`, 29/11. Tarjeta #251 |
 ## Lo que falta decidir
 
 - **Zonas turísticas y mínimos por tipo de local** (tarjeta #45), y cómo se verifica cada local antes de cargarlo.
