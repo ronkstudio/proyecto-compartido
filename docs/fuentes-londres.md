@@ -62,9 +62,13 @@ De dónde sale cada dato de Londres en la guía. Revisado entre el 25 y el 29/11
 
 ## Direcciones web
 
-- Las de las aerolíneas son las mismas que se revisaron para las otras ciudades.
-- heathrow.com abrió; tfl.gov.uk y visitlondon.com responden con la verificación anti-robots (existen, pero no se pueden abrir desde un programa).
+- Abiertas el 30/11/2026: heathrow.com, 111.nhs.uk, ee.co.uk, o2.co.uk, vodafone.co.uk, three.co.uk, europcar.co.uk, hertz.co.uk, avis.co.uk, sixt.co.uk, nationalrail.co.uk (y su página de problemas en los trenes) y timeout.com/london.
+- tfl.gov.uk, visitlondon.com, gatwickairport.com y la denuncia online de met.police.uk responden con la verificación anti-robots (existen, pero no se pueden abrir desde un programa): revisarlas en el navegador.
+- Las de las aerolíneas son las mismas que se revisaron para las otras ciudades. Google Noticias y Google Maps usan el mismo formato que en las otras ciudades.
 
 ## Fotos
 
-- (Se completa al cargar las fotos.)
+- 136 fotos de Wikimedia Commons con licencia libre (30/11/2026): 120 candidatas de Wikidata (`fotos3.js`) y 47 de la tercera pasada (`fotos4.js`, modos "cerca" y "commons"). Se revisó cada una por el elemento de Wikidata del que sale o por el título de la foto, y a ojo con las miniaturas que se pudieron bajar (Wikimedia limitó mucho las descargas desde la sesión).
+- Se descartaron las que mostraban otra cosa: un mapa de ferrocarril (Shoreditch), la calle Seven Dials (Hawksmoor y Seven Dials Market), la estación de Covent Garden y otra sucursal (Dishoom), un músico (100 Club), un pasaje al lado (Savoy), el Wembley viejo, un carruaje (Royal Albert Hall), una foto genérica (musicales), una vista aérea de la estación (andén 9¾), un cartel (Hampstead Heath), pubs, sinagogas y edificios vecinos (Golden Hind, Purezza, YHA, Zetter, Bao) y el centro de información del canal.
+- 17 fotos miden menos de 960 px de ancho: van con "!" adelante para que la app use la original.
+- Quedan sin foto 31 lugares, sobre todo bares, hoteles, tours sin punto fijo y algunos restaurantes: muestran la escena dibujada de su tipo.
