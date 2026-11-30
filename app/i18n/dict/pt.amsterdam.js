@@ -90,7 +90,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "En tranvías, colectivos, metro y trenes de todo el país podés pasar tu tarjeta de débito o crédito sin contacto, o el celular, por el lector al subir y otra vez al bajar. No hace falta registrarse ni bajar ninguna app.": "Nos bondes, ônibus, metrô e trens de todo o país, você pode aproximar seu cartão de débito ou crédito por aproximação, ou o celular, no leitor ao subir e de novo ao descer. Não é preciso se cadastrar nem baixar nenhum app.",
 "Siempre marcá la salida": "Sempre registre a saída",
 "Hay que apoyar la misma tarjeta al subir y al bajar. Si te olvidás de marcar la salida, te cobran una tarifa alta.": "É preciso aproximar o mesmo cartão ao subir e ao descer. Se esquecer de registrar a saída, cobram uma tarifa alta.",
-"Una tarjeta por persona": "Um cartão por pessoa",
 "Cada persona necesita su propia tarjeta o celular: con una misma tarjeta no pueden viajar dos.": "Cada pessoa precisa do próprio cartão ou celular: duas pessoas não podem viajar com o mesmo cartão.",
 "Billetes de GVB por días": "Bilhetes de dias da GVB",
 "Si vas a viajar mucho, hay billetes de 1 a 7 días para viajar sin límite en tranvía, metro y colectivos de GVB. Se compran en la app de GVB, en las máquinas y en las oficinas de GVB. No sirven en los trenes.": "Se for viajar muito, há bilhetes de 1 a 7 dias para viajar sem limite nos bondes, metrô e ônibus da GVB. São vendidos no app da GVB, nas máquinas e nos escritórios da GVB. Não valem nos trens.",

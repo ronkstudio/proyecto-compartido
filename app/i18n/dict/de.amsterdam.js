@@ -90,7 +90,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "En tranvías, colectivos, metro y trenes de todo el país podés pasar tu tarjeta de débito o crédito sin contacto, o el celular, por el lector al subir y otra vez al bajar. No hace falta registrarse ni bajar ninguna app.": "In Straßenbahnen, Bussen, Metro und Zügen im ganzen Land können Sie Ihre kontaktlose Debit- oder Kreditkarte oder Ihr Handy beim Ein- und Aussteigen an das Lesegerät halten. Keine Registrierung, keine App nötig.",
 "Siempre marcá la salida": "Immer auschecken",
 "Hay que apoyar la misma tarjeta al subir y al bajar. Si te olvidás de marcar la salida, te cobran una tarifa alta.": "Sie müssen beim Ein- und Aussteigen dieselbe Karte verwenden. Wer das Auschecken vergisst, zahlt einen hohen Tarif.",
-"Una tarjeta por persona": "Eine Karte pro Person",
 "Cada persona necesita su propia tarjeta o celular: con una misma tarjeta no pueden viajar dos.": "Jede Person braucht ihre eigene Karte oder ihr Handy: Zwei können nicht mit derselben Karte fahren.",
 "Billetes de GVB por días": "GVB-Tageskarten",
 "Si vas a viajar mucho, hay billetes de 1 a 7 días para viajar sin límite en tranvía, metro y colectivos de GVB. Se compran en la app de GVB, en las máquinas y en las oficinas de GVB. No sirven en los trenes.": "Wer viel fährt, kann Tickets für 1 bis 7 Tage mit unbegrenzten Fahrten in GVB-Straßenbahnen, Metro und Bussen kaufen. Erhältlich in der GVB-App, an Automaten und in GVB-Büros. Nicht gültig in Zügen.",

@@ -1,0 +1,822 @@
+1|Palazzi, musei gratuiti, parchi e belvedere
+2|Fish and chips, tè del pomeriggio, curry e mercati
+3|Pub, cocktail, jazz e discoteche
+4|A piedi, in barca e sull'autobus a due piani
+5|Oxford, castelli, Stonehenge e la costa
+6|Mercati, grandi magazzini e librerie
+7|Calcio, tennis, cricket e rugby
+8|Musical, concerti e cose da fare con i bambini
+9|Westminster
+10|La Londra delle cartoline
+11|Il Parlamento e il Big Ben, l'Abbazia di Westminster, Buckingham Palace, St James's Park e Whitehall, con Downing Street.
+12|Bello da girare; pochi hotel e poca vita notturna.
+13|Soho e Covent Garden
+14|Il cuore del West End
+15|Teatri e musical, Trafalgar Square, Piccadilly Circus, Leicester Square, Chinatown e le stradine di Soho, piene di bar e ristoranti.
+16|Il più centrale; caro e rumoroso fino a tardi.
+17|Mayfair e Marylebone
+18|Eleganza e shopping
+19|Oxford Street, Regent Street e Bond Street, gli hotel di lusso di Mayfair e la via principale di Marylebone, con un'aria da paese.
+20|Posizione ottima e tranquillo di notte; tra i più cari.
+21|Bloomsbury e King's Cross
+22|Musei, libri e treni
+23|Il British Museum, piazze alberate, università, le stazioni di King's Cross e St Pancras e Coal Drops Yard sul canale.
+24|Buon rapporto tra prezzo e posizione; ideale se arrivi con l'Eurostar.
+25|La City e la Torre
+26|Grattacieli e duemila anni di storia
+27|Il centro finanziario, sopra la città romana: la Cattedrale di St Paul, la Torre di Londra, il Tower Bridge e belvedere gratuiti nei grattacieli.
+28|Pieno di gente in settimana e vuoto nel fine settimana.
+29|South Bank e Southwark
+30|La riva della cultura
+31|Il lungofiume dal London Eye al Tower Bridge, con la Tate Modern, il Globe di Shakespeare, il Borough Market e lo Shard.
+32|Centrale e ben collegato, con vista sul fiume.
+33|Shoreditch e l'East End
+34|Street art e mercati
+35|Il vecchio quartiere operaio e di immigrati: Brick Lane e i suoi curry, murales, mercati della domenica, bar alla moda e, più a est, il Parco Olimpico.
+36|Per uscire la sera; più economico del centro.
+37|Kensington e Chelsea
+38|Musei e palazzi
+39|I tre grandi musei gratuiti di South Kensington, la Royal Albert Hall, Kensington Palace, Harrods, Hyde Park e l'elegante King's Road.
+40|Elegante, sicuro e ben servito dalla metro; caro.
+41|Camden e Regent's Park
+42|Rock e parchi
+43|Il mercato di Camden, locali di musica dal vivo, il Regent's Canal, Primrose Hill e Regent's Park con lo zoo. Abbey Road è vicina.
+44|Atmosfera alternativa e tanta vita notturna a Camden.
+45|Case colorate
+46|Strade con case color pastello, il mercato di Portobello Road, pub fioriti e alcuni dei migliori ristoranti di Londra.
+47|Residenziale e carino; un po' lontano dal centro.
+48|Greenwich
+49|Il meridiano e il fiume
+50|Il Royal Observatory, il Cutty Sark, un parco con vista sulla città e, sulla penisola, The O2 e la funivia sul fiume.
+51|Tranquillo; a mezz'ora dal centro in treno o in barca.
+52|Richmond e Wimbledon
+53|Giardini e palazzi del sud-ovest
+54|Kew Gardens, Hampton Court Palace, Richmond Park con i suoi cervi, lo stadio di Twickenham e il club di tennis di Wimbledon.
+55|Da visitare in giornata; lontano dal centro.
+56|Nord di Londra
+57|Colline, cimiteri e stadi
+58|Hampstead Heath e il suo panorama, il Cimitero di Highgate, vecchi pub e gli stadi dell'Arsenal, del Tottenham e di Wembley.
+59|Residenziale; meglio per passeggiare che per dormire.
+60|Londra in 1 giorno
+61|Controlla se quel giorno c'è il cambio della guardia.
+62|Un'occhiata alla National Gallery, che è gratuita.
+63|Attraversa il fiume e cammina lungo il fiume fino alla Tate Modern.
+64|Arriva all'apertura e vai dritto ai Gioielli della Corona.
+65|Attraversa il Millennium Bridge.
+66|Dai un'occhiata alle Food Halls.
+67|Un tè del pomeriggio per asciugarsi.
+68|Londra gratis
+69|Il cambio della guardia è gratuito.
+70|Prenota in anticipo la fascia oraria gratuita.
+71|Nei Kensington Gardens c'è un parco giochi con una nave pirata.
+72|Harrow & Wealdstone – Elephant & Castle
+73|Baker Street, Oxford Circus, Piccadilly Circus, Charing Cross (Trafalgar Square), Embankment e Waterloo
+74|West Ruislip e Ealing Broadway – Epping
+75|Notting Hill Gate, Marble Arch, Oxford Circus, Holborn (British Museum), St Paul's, Bank, Liverpool Street e Stratford (Parco Olimpico)
+76|Hammersmith – Edgware Road, facendo il giro del centro
+77|Paddington, Baker Street, King's Cross, Liverpool Street, Tower Hill, Westminster e South Kensington (musei)
+78|Richmond, Ealing e Wimbledon – Upminster
+79|Kew Gardens, Richmond, Wimbledon, Fulham Broadway (Chelsea), South Kensington, Westminster, Embankment e Tower Hill
+80|Hammersmith – Barking
+81|Paddington, Baker Street, King's Cross, Liverpool Street e Whitechapel
+82|Stanmore – Stratford
+83|Baker Street, Bond Street, Westminster, Waterloo, London Bridge, Canary Wharf, North Greenwich (The O2) e Wembley Park
+84|Aldgate – Amersham, Chesham, Watford e Uxbridge
+85|Liverpool Street, King's Cross, Baker Street e Wembley Park, con poche fermate
+86|Edgware e High Barnet – Morden e Battersea
+87|Camden Town, Hampstead, King's Cross, Euston, Leicester Square, Charing Cross, Bank, London Bridge e Waterloo
+88|Heathrow e Uxbridge – Cockfosters
+89|L'aeroporto di Heathrow, South Kensington, Knightsbridge (Harrods), Piccadilly Circus, Leicester Square, Covent Garden, Holborn e King's Cross
+90|Brixton – Walthamstow Central
+91|Victoria, Green Park (Buckingham), Oxford Circus, Euston e King's Cross: la più veloce per attraversare il centro
+92|Waterloo – Bank
+93|Solo due stazioni: collega Waterloo con la City
+94|Reading e Heathrow – Shenfield e Abbey Wood
+95|Heathrow, Paddington, Bond Street, Tottenham Court Road, Farringdon, Liverpool Street e Canary Wharf: moderna e veloce
+96|Bank e Tower Gateway – Lewisham, Beckton e Stratford
+97|Canary Wharf, Cutty Sark (Greenwich) e l'aeroporto London City. Treni senza conducente: siediti davanti
+98|Con la carta di pagamento o il telefono
+99|In metro, autobus, Elizabeth line, DLR, treni urbani e battelli di linea si paga appoggiando la carta contactless, o il telefono, sul lettore giallo. Costa come con la Oyster.
+100|All'entrata e all'uscita
+101|In metro e in treno, appoggia la carta all'entrata e di nuovo all'uscita: altrimenti ti addebitano la tariffa massima. In autobus, solo quando sali.
+102|Tetto giornaliero e settimanale
+103|Quello che paghi in un giorno ha un tetto: superata una certa spesa, gli altri viaggi del giorno sono gratis. Con la carta di pagamento c'è anche un tetto settimanale, dal lunedì alla domenica.
+104|Ognuno paga con la propria carta o il proprio telefono. E usa sempre lo stesso: se alterni telefono e carta, i viaggi non si sommano per il tetto.
+105|Attenzione allo scontro di carte
+106|Togli dal portafoglio la carta che vuoi usare prima di appoggiarla: se il lettore ne rileva due, può addebitare quella sbagliata.
+107|Oyster
+108|La carta ricaricabile di Londra, per chi non ha una carta contactless. Si compra alle macchinette delle stazioni e si ricarica.
+109|Bambini
+110|I bambini sotto gli 11 anni viaggiano gratis in metro e in autobus se accompagnati da un adulto pagante.
+111|25 novembre 2026. Se qualcosa non coincide, valgono i cartelli dei trasporti e il sito ufficiale, tfl.gov.uk.
+112|Metropolitana di Londra
+113|La Tube
+114|La metropolitana più antica del mondo, con 11 linee colorate, più l'Elizabeth line, il DLR e l'Overground, che si usano allo stesso modo.
+115|La città è divisa in zone, dalla 1 (il centro) verso l'esterno. Quasi tutto ciò che è turistico è nelle zone 1 e 2; il prezzo dipende dalle zone che attraversi.
+116|Night Tube
+117|Il venerdì e il sabato alcune linee funzionano tutta la notte: Central, Jubilee, Northern, Piccadilly e Victoria.
+118|Stai a destra e lascia libera la sinistra per chi cammina.
+119|Mind the gap
+120|Attenzione allo spazio tra il treno e la banchina: in alcune stazioni è ampio.
+121|Rossi e a due piani
+122|Coprono tutta la città, e molte linee anche di notte (quelle con una N davanti).
+123|Niente contanti
+124|Non si paga in contanti: solo con carta contactless, telefono o Oyster. Si appoggia quando sali.
+125|Tariffa Hopper
+126|Con la stessa carta, per un'ora dopo il primo autobus puoi prenderne altri senza pagare di nuovo.
+127|Fermata e campanello
+128|Alla fermata, fai cenno con la mano perché si fermi; per scendere, premi il campanello.
+129|Stazioni a lunga percorrenza
+130|King's Cross e St Pancras (verso nord e l'Eurostar), Paddington (verso ovest: Oxford, Bath, Windsor), Waterloo (verso sud-ovest), Victoria e London Bridge (verso sud, a Brighton) ed Euston (per Liverpool e Manchester).
+131|Compra prima
+132|I biglietti del treno comprati in anticipo costano molto meno che il giorno stesso.
+133|Eurostar
+134|Il treno sotto la Manica parte da St Pancras, per Parigi e Bruxelles. Arriva con anticipo: c'è il controllo passaporti.
+135|Battelli sul Tamigi
+136|I battelli di linea (Uber Boat by Thames Clippers) vanno da Westminster a Greenwich, tra gli altri moli, e si pagano come la metro.
+137|Heathrow (LHR)
+138|Il principale, a ovest. Per il centro: la Elizabeth line (veloce e diretta a Paddington, Bond Street e la City), la linea Piccadilly della metro (la più economica, ma lenta) o l'Heathrow Express (senza fermate fino a Paddington, il più caro).
+139|Gatwick (LGW)
+140|A sud. Il Gatwick Express va a Victoria; i treni Thameslink e Southern sono più economici.
+141|Stansted (STN)
+142|A nord-est, per molte compagnie low cost. Lo Stansted Express va a Liverpool Street.
+143|Luton (LTN)
+144|A nord. Un trenino porta alla stazione di Luton Airport Parkway, e da lì ci sono treni per St Pancras.
+145|London City (LCY)
+146|Il più vicino al centro, accanto a Canary Wharf, con stazione del DLR.
+147|Taxi neri
+148|I classici black cab: si fermano con la mano in strada e hanno il tassametro. Gli autisti conoscono ogni via (superano un famoso esame, The Knowledge). Sono cari.
+149|Uber, Bolt e FREENOW funzionano bene.
+150|Minicabs
+151|Le auto con conducente che non sono taxi neri non possono caricarti per strada: si prenotano solo tramite app o telefono. Non salire su un'auto che ti offre un passaggio sul marciapiede.
+152|Il centro si gira benissimo a piedi: molte stazioni sono più vicine tra loro di quanto sembri sulla mappa della metro.
+153|Guarda a destra
+154|Le auto vanno a sinistra: prima di attraversare, guarda prima a destra. A terra, in molti incroci, c'è scritto LOOK RIGHT.
+155|Le bici a noleggio di TfL si sbloccano con il telefono in centinaia di stazioni del centro.
+156|Emergenze: polizia, ambulanza e vigili del fuoco (funziona anche il 112)
+157|NHS 111: ti dicono dove andare se hai bisogno di un medico e non è un'emergenza
+158|Polizia, per denunce non urgenti
+159|Samaritans: supporto emotivo, gratuito, giorno e notte
+160|La cosa più comune: borseggiatori e furto di cellulari
+161|Londra è una città sicura da visitare, ma ci sono borseggiatori dove si raduna la folla: Oxford Street, Leicester Square, Covent Garden, Camden e la metro affollata.
+162|Ci sono furti di cellulari da bici e motorini: non usare il telefono sul bordo del marciapiede e mettilo via quando non lo usi.
+163|Nei pub e nei bar, non appendere lo zaino allo schienale della sedia e non lasciare il telefono sul tavolo.
+164|Leicester Square, Piccadilly Circus e Soho a notte fonda, quando c'è molta gente che beve.
+165|Camden e Shoreditch, a tarda notte.
+166|Strade vuote e stazioni con poca gente, molto tardi.
+167|Sul ponte di Westminster ci sono giochi del tipo "indovina dov'è la pallina": è una truffa, con complici che fingono di vincere.
+168|Persone con cartelline che ti chiedono di firmare per una causa e poi soldi: tira dritto.
+169|Auto che ti offrono un passaggio per strada senza essere taxi neri: sono illegali e senza assicurazione.
+170|Circolazione a sinistra
+171|Prima di attraversare, guarda a destra: le auto arrivano dal lato opposto a quello a cui sei abituato.
+172|Attraversa agli incroci con semaforo e attenzione alle bici, che vanno veloci.
+173|Se ti derubano, chiama il 999 se è un'emergenza; altrimenti fai denuncia al 101 o sul sito della Polizia Metropolitana.
+174|Fai un'assicurazione di viaggio: le cure mediche per i turisti si pagano.
+175|Sterlina britannica (GBP).
+176|Si paga con carta contactless quasi ovunque, anche nelle bancarelle dei mercati. Alcuni posti non accettano contanti.
+177|Usa i bancomat delle banche, che di solito sono gratuiti. Se lo sportello o il POS ti propone di addebitare nella tua valuta, scegli sterline.
+178|Nei ristoranti con servizio al tavolo il conto spesso include già una quota di servizio (service charge): controlla prima di lasciare altro. Nei pub non si lascia la mancia.
+179|Orari di Londra
+180|Si pranza e si cena presto, molto prima che in Argentina o in Spagna. Molte cucine chiudono presto.
+181|Pubs
+182|Molti pub chiudono prima di quanto sei abituato. Prima di chiudere suonano una campana: è l'ultimo giro ("last orders").
+183|La domenica i grandi negozi aprono meno ore.
+184|La maggior parte dei musei nazionali è gratuita e aperta tutti i giorni; alcuni chiedono di prenotare.
+185|Mite, con i parchi in fiore.
+186|Giornate lunghe e miti, con qualche ondata di caldo. Molte case e la metro non hanno l'aria condizionata.
+187|Fresco, con foglie colorate nei parchi e più pioggia.
+188|Freddo e umido, ma nevica di rado. Fa buio molto presto.
+189|Piove spesso ma poco: porta sempre un ombrello piccolo o una giacca impermeabile.
+190|230 V. Prese di tipo G, con tre spinotti rettangolari: quasi sicuramente ti serve un adattatore.
+191|Il Regno Unito non è nell'Unione Europea: anche se hai una SIM europea, controlla se il tuo operatore fa pagare il roaming. In quel caso, una eSIM o una SIM locale.
+192|Inglese.
+193|Ci sono farmacie in tutti i quartieri (Boots è la catena più grande). Se ti serve un medico e non è un'emergenza, chiama il 111.
+194|Per entrare nel Paese
+195|ETA
+196|La maggior parte dei visitatori che non hanno bisogno del visto (dall'Europa, dagli Stati Uniti e da altri Paesi) deve ottenere prima di partire un'autorizzazione elettronica (ETA). Serve a ogni persona, compresi bambini e neonati.
+197|Dove si ottiene
+198|Su gov.uk o nell'app ufficiale del governo britannico. Diffida di altri siti che fanno pagare di più.
+199|Visto
+200|Alcune nazionalità hanno bisogno del visto invece dell'ETA: controlla su gov.uk ("Check if you need a UK visa") prima di comprare il biglietto.
+201|Si fa la fila per tutto, e passare davanti è molto mal visto.
+202|Al pub
+203|Si ordina e si paga al bancone: non c'è servizio al tavolo. Una "pint" è una pinta, poco più di mezzo litro.
+204|Si dice molto "sorry", "please" e "thank you": usali senza timore.
+205|Fish and chips, il Sunday roast, la colazione inglese completa, pie and mash, scones con panna e marmellata, un curry e una pinta di ale.
+206|Fuori Londra
+207|Passaporto di Londra
+208|Segna i posti che conosci e guadagna timbri: musei gratuiti, pub, tè del pomeriggio, musical, esploratore di quartieri…
+209|A notte fonda a Londra
+210|🍺 Pub e musical
+211|Nessuna stazione della metro vicina: meglio autobus, treno o app
+212|Cosa cerchi? Musei gratuiti, fish and chips, pub, musical…
+213|Es.: Torre di Londra, British Museum, London Eye…
+214|Es.: Westminster, Soho, Camden…
+215|Es.: British Airways, Iberia, LATAM…
+216|Musei gratuiti
+217|Sterlina britannica
+218|Importo in sterline
+219|Fino al centro (Trafalgar Square)
+220|Dall'aeroporto di Heathrow
+221|Dall'aeroporto di Gatwick
+222|Dall'aeroporto di Stansted
+223|Dall'aeroporto di Luton
+224|Dall'aeroporto London City
+225|Aeroporto di Heathrow
+226|Aeroporto di Gatwick
+227|Transport for London (TfL)
+228|Metro, autobus e treni della città
+229|National Rail
+230|Treni in tutto il Paese
+231|Da Heathrow, la Elizabeth line è veloce e diretta in centro; la linea Piccadilly della metro è più economica ma ci mette di più.
+232|L'Heathrow Express va senza fermate fino a Paddington ed è il più caro: compra il biglietto prima, costa meno.
+233|Da Gatwick, Stansted e Luton ci sono treni veloci per il centro; i pullman costano meno ma ci mettono di più.
+234|Su tutti i treni della città si può pagare con la carta contactless, come in metro.
+235|I taxi neri fanno la fila agli arrivi e usano il tassametro; le app (Uber, Bolt, FREENOW) hanno un punto d'incontro segnalato.
+236|Il Regno Unito non è nell'Unione Europea: anche se hai una SIM europea, controlla prima se il tuo operatore fa pagare il roaming.
+237|Le SIM prepagate si vendono nei negozi degli operatori, in aeroporto e nei supermercati.
+238|Con la carta contactless paghi quasi ovunque, anche i trasporti: non ti serviranno quasi contanti.
+239|Preleva contanti ai bancomat delle banche, che di solito sono gratuiti.
+240|Se lo sportello o il POS ti propone di addebitare nella tua valuta, scegli di pagare in sterline.
+241|Carta contactless, tetto giornaliero e Oyster
+242|Transport for London
+243|Sito ufficiale dei trasporti
+244|Come pagare
+245|Carta contactless e Oyster
+246|La cosa più semplice è pagare tutto con la carta contactless o il telefono: è come la Oyster e ha un tetto giornaliero e settimanale.
+247|Usa sempre la stessa carta, e una a persona.
+248|Metro, autobus a due piani, treni e battelli
+249|Per muoversi a Londra non conviene: c'è molto traffico, si guida a sinistra, parcheggiare è caro e il centro fa pagare un pedaggio per entrare. Serve per uscire, per esempio verso i Cotswolds o la costa.
+250|Si guida a sinistra e la maggior parte delle auto ha il cambio manuale: se non sei abituato, chiedine una automatica.
+251|Il centro di Londra fa pagare un pedaggio per entrare in auto (Congestion Charge) e un altro per l'inquinamento (ULEZ): meglio ritirare l'auto in aeroporto.
+252|Nelle rotonde si gira verso sinistra e ha la precedenza chi arriva da destra.
+253|È nata a Londra: quale metro, autobus o treno prendere, con orari in tempo reale.
+254|Per chiamare i taxi neri dal telefono.
+255|L'app più usata a Londra per prenotare nei ristoranti.
+256|Cibo avanzato di panetterie e ristoranti, a prezzo ridotto.
+257|L'app ufficiale del governo britannico per ottenere l'autorizzazione di viaggio (ETA).
+258|uk.gov.HomeOffice.ho3
+259|Per parlare con il tuo alloggio e con chi viaggia con te.
+260|TfL: stato delle linee
+261|Metro, autobus e treni della città, oggi.
+262|National Rail: problemi sui treni
+263|Scioperi e lavori sui treni a lunga percorrenza.
+264|⭐ I consigli della settimana. Il programma completo della città è su Visit London e Time Out: controlla sulla loro pagina prima di andare.
+265|Visit London: cosa fare (programma ufficiale)
+266|Time Out London
+267|Londra ha sei aeroporti. Heathrow (LHR), a ovest, è il principale e la base di British Airways; Gatwick (LGW), a sud, è il secondo. Stansted (STN), Luton (LTN) e Southend (SEN) ricevono soprattutto voli low cost, e il London City (LCY), accanto a Canary Wharf, è il più vicino al centro. Controlla bene da quale parte il tuo volo: sono lontani tra loro.
+268|Buongiorno
+269|Grazie ("cheers" si usa anche per dire grazie)
+270|Scusa (si dice continuamente)
+271|Mi scusi, per passare o per attirare l'attenzione
+272|Una pinta di ale, per favore
+273|Mi porta il conto, per favore?
+274|Attenzione allo spazio tra il treno e la banchina (lo sentirai in metro)
+275|🛂 L'autorizzazione di viaggio (ETA) da ottenere prima di arrivare
+276|💳 Come pagare metro e autobus con la tua carta
+277|🚦 Perché devi guardare a destra prima di attraversare
+278|City of London Information Centre
+279|Il centro ufficiale di informazioni turistiche della City, di fronte alla Cattedrale di St Paul.
+280|Centro visitatori di Greenwich
+281|All'Old Royal Naval College: informazioni su Greenwich e i suoi musei.
+282|Charing Cross Police Station
+283|In centro, vicino a Trafalgar Square. Per le emergenze, chiama il 999.
+284|Bishopsgate Police Station
+285|Della Polizia della City, vicino a Liverpool Street.
+286|Kentish Town Police Station
+287|Per Camden e il nord.
+288|Brixton Police Station
+289|Per il sud di Londra.
+290|St Thomas' Hospital
+291|Ospedale pubblico con pronto soccorso (A&E) 24 ore su 24, di fronte al Parlamento.
+292|University College Hospital
+293|Ospedale pubblico con pronto soccorso 24 ore su 24, vicino a Euston e King's Cross.
+294|St Mary's Hospital
+295|Ospedale pubblico con pronto soccorso 24 ore su 24, accanto alla stazione di Paddington.
+296|Chelsea and Westminster Hospital
+297|Ospedale pubblico con pronto soccorso 24 ore su 24, a Chelsea.
+298|Royal London Hospital
+299|Ospedale pubblico con pronto soccorso 24 ore su 24, nell'East End.
+300|Indirizzo dall'elenco ufficiale delle ambasciate; la posizione sulla mappa è approssimativa.
+301|Nello stesso edificio dell'ambasciata.
+302|Pratiche e assistenza consolare, nella stessa ambasciata.
+303|Aeroporto di Heathrow (LHR)
+304|L'aeroporto principale: Elizabeth line, linea Piccadilly e Heathrow Express per il centro.
+305|Stazioni di King's Cross e St Pancras
+306|Treni verso nord e, a St Pancras, l'Eurostar per Parigi e Bruxelles. Sei linee della metro.
+307|Stazione di Paddington
+308|Heathrow Express, Elizabeth line e treni verso ovest (Oxford, Bath, Windsor).
+309|Stazione Victoria
+310|Gatwick Express, treni verso sud e il terminal dei pullman a lunga percorrenza lì vicino.
+311|Stazione di Waterloo
+312|La stazione più grande del Paese: treni verso sud-ovest, per Hampton Court e Windsor.
+313|Le farmacie aperte, sulla mappa.
+314|NHS 111
+315|Linea sanitaria: 111. Ti dicono dove andare se non è un'emergenza.
+316|Denunciare un furto
+317|Denunce online alla Polizia Metropolitana, per ciò che non è urgente.
+318|Una pinta, per favore
+319|2 pub
+320|Pub
+321|L'ora del tè
+322|Un tè del pomeriggio
+323|Tè del pomeriggio
+324|Fish and chips
+325|Un fish and chips
+326|Londra dall'alto
+327|2 belvedere
+328|Apprendista mago
+329|2 luoghi di Harry Potter
+330|harry potter
+331|Serata nel West End
+332|Uno spettacolo
+333|Londinese onorario
+334|L'ETA (autorizzazione di viaggio) approvata, o il visto se ti serve
+335|Adattatore per prese di tipo G, quello a tre spinotti (230 V)
+336|Una carta contactless per i trasporti, e avvisare la banca che la userai all'estero
+337|Ombrello piccolo o giacca impermeabile
+338|Prenotare in anticipo lo Sky Garden, i musei che lo richiedono e lo studio di Harry Potter
+339|Prendere la Elizabeth line o la metro da Heathrow
+340|Pagare i trasporti con la carta contactless, sempre la stessa
+341|Guardare a destra prima di attraversare la strada
+342|I classici di Londra
+343|Palazzi e famiglia reale
+344|Harry Potter
+345|Westminster e il West End
+346|La City e la riva sud
+347|Kensington e Notting Hill
+348|Bloomsbury, Camden e il nord
+349|Richmond e Kew
+350|1° gennaio
+351|Parata di Capodanno
+352|Una grande parata con bande, carri e gruppi da tutto il mondo per il centro di Londra.
+353|Parata e festeggiamenti a Chinatown, Soho e Trafalgar Square, tra i più grandi fuori dall'Asia.
+354|The Boat Race
+355|La regata tra le università di Oxford e Cambridge sul Tamigi, da Putney a Mortlake.
+356|Maratona di Londra
+357|Una delle maratone più grandi del mondo, con arrivo sul The Mall, davanti a Buckingham Palace.
+358|Chelsea Flower Show
+359|La mostra di giardini più famosa del mondo, nei giardini del Royal Hospital Chelsea.
+360|Trooping the Colour
+361|La parata militare per il compleanno ufficiale del re, da Buckingham a Horse Guards, con il saluto dal balcone.
+362|Il torneo di tennis più famoso del mondo, con fragole e panna e una fila famosa per i biglietti del giorno.
+363|Da luglio a settembre
+364|The Proms
+365|Otto settimane di concerti di musica classica alla Royal Albert Hall, con biglietti in piedi molto economici.
+366|Ponte di fine agosto
+367|Carnevale di Notting Hill
+368|Il più grande carnevale caraibico d'Europa: parata, musica in strada e cibo giamaicano.
+369|Open House London
+370|Alcuni giorni in cui si possono visitare gratis centinaia di edifici normalmente chiusi.
+371|5 novembre
+372|Notte di Guy Fawkes
+373|Fuochi d'artificio e falò nei parchi per ricordare la Congiura delle polveri del 1605.
+374|Natale a Londra
+375|Luci su Oxford Street, Regent Street e Covent Garden, mercatini di Natale e piste di pattinaggio.
+376|Fuochi d'artificio sul Tamigi accanto al London Eye. Per vederli da vicino bisogna comprare il biglietto.
+377|Si ordina al bancone
+378|Non c'è servizio al tavolo: ordina e paga al bancone, e porta tu la bevanda al tavolo.
+379|I giri
+380|Tra amici si offrono giri: ognuno a turno paga da bere a tutto il gruppo.
+381|Molti pub hanno la cucina, e la domenica servono il Sunday roast.
+382|Di giorno, molti pub con cucina accettano bambini accompagnati.
+383|Gratis davvero
+384|I grandi musei nazionali (il British Museum, la National Gallery, le Tate, il Museo di Storia Naturale, il V&A e lo Science Museum) non fanno pagare l'ingresso; le mostre temporanee sì.
+385|Prenota
+386|Alcuni chiedono di prenotare una fascia oraria gratuita sul loro sito, soprattutto nel fine settimana.
+387|Donazioni
+388|All'ingresso ci sono cassette per le donazioni: è volontario.
+389|Chiama il 999. Negli ospedali il pronto soccorso si chiama A&E (Accident and Emergency).
+390|Se non è un'emergenza
+391|La linea NHS 111 (o il suo sito) ti dice dove andare: un centro di cure urgenti, una farmacia o un medico.
+392|Per i disturbi lievi, i farmacisti consigliano e vendono molti farmaci senza ricetta.
+393|Molto consigliata: le cure mediche per i turisti si pagano.
+394|Columbia Road Flower Market: il mercato dei fiori della domenica nell'East End
+395|Maltby Street Market: cibo di strada sotto gli archi della ferrovia a Bermondsey
+396|La fortezza di quasi mille anni sul Tamigi: è stata palazzo, prigione e luogo di esecuzioni. Dentro ci sono i Gioielli della Corona e la guardia dei Beefeaters.
+397|Compra il biglietto prima e vai subito ai Gioielli della Corona, prima che si formi la fila. Le visite con i Beefeaters sono incluse.
+398|Il ponte levatoio vittoriano con due torri gotiche, il più famoso di Londra. In alto c'è una passerella con il pavimento di vetro.
+399|Attraversarlo a piedi è gratis; la passerella e la sala macchine sono a pagamento. Sul sito indicano quando si solleva.
+400|Il Palazzo di Westminster, sede del Parlamento, con la torre dell'orologio più famosa del mondo. Big Ben, in realtà, è il nome della campana.
+401|La foto migliore è dal ponte di Westminster o dall'altra riva. Alcuni giorni ci sono visite guidate al Parlamento: si prenotano sul suo sito.
+402|La chiesa gotica dove si incoronano i re dal 1066, con le tombe di Isaac Newton, Charles Darwin e molti re.
+403|L'ingresso è caro, ma alle funzioni si entra gratis (senza visitare). La domenica non si visita.
+404|La residenza ufficiale del re a Londra. Davanti alla cancellata si svolge il cambio della guardia, con banda e uniformi rosse.
+405|Il cambio della guardia non c'è tutti i giorni: controlla sul sito ufficiale e arriva presto per stare davanti. Le sale interne si visitano solo d'estate.
+406|La ruota panoramica sul Tamigi: un giro lento, in capsule di vetro, con tutta Londra ai tuoi piedi.
+407|Compra il biglietto online. Al tramonto è più bello.
+408|La grande piazza di Londra, con la colonna di Nelson, i quattro leoni di bronzo e la National Gallery sullo sfondo.
+409|Sali la scalinata della National Gallery: da lassù si vede il Big Ben in fondo a Whitehall.
+410|L'incrocio dei maxischermi, con la fontana di Eros, tra il West End e Soho.
+411|Di notte gli schermi risaltano di più. Attento al portafoglio: c'è sempre tanta gente.
+412|Due milioni di anni di storia in un solo museo: la Stele di Rosetta, le mummie egizie e le sculture del Partenone.
+413|È gratis, ma conviene prenotare sul sito. È enorme: scegli due o tre sale.
+414|La grande pinacoteca di Londra, con Van Gogh, Velázquez, Leonardo, Turner e Monet, e ingresso gratuito.
+415|Se hai poco tempo, vai dritto alle sale dell'Ottocento: Van Gogh, Monet e Turner.
+416|Il museo d'arte moderna in una vecchia centrale elettrica sul fiume, con Picasso, Warhol, Rothko e l'enorme Turbine Hall.
+417|Sali al belvedere dell'edificio Blavatnik: la vista sul fiume e sulla Cattedrale di St Paul è gratis.
+418|Un palazzo vittoriano pieno di dinosauri, con lo scheletro di una balenottera azzurra appeso nel salone principale.
+419|Ai bambini piace tantissimo. Prenota l'ingresso gratuito e arriva presto: nel fine settimana si riempie.
+420|Il grande museo del design e delle arti decorative: moda, gioielli, mobili, sculture e un cortile con caffè.
+421|Il caffè del museo, in sale vittoriane decorate, è tra i più belli di Londra.
+422|Il museo della scienza e della tecnica: locomotive, la capsula dell'Apollo 10 e sale per toccare e sperimentare.
+423|Alcune sale interattive per bambini si pagano a parte.
+424|L'arte britannica degli ultimi cinque secoli, con la migliore collezione di Turner e dei preraffaelliti.
+425|È a pochi minuti dal Parlamento lungo il fiume e c'è molta meno gente che alla National Gallery.
+426|Il bunker sotterraneo da cui Churchill diresse la Seconda guerra mondiale, così com'era nel 1945.
+427|Compra il biglietto prima: il posto è stretto e si forma la fila.
+428|Il museo delle guerre del XX e XXI secolo, con aerei appesi, carri armati e le gallerie dell'Olocausto.
+429|Le gallerie dell'Olocausto non sono adatte ai bambini piccoli.
+430|La casa di un architetto ossessionato dal collezionismo: è piena di sculture, quadri di Hogarth e perfino un sarcofago egizio.
+431|È piccola ed entrano poche persone alla volta: a volte bisogna aspettare fuori.
+432|La grande cattedrale di Christopher Wren, con una delle cupole più grandi del mondo. Si può salire fino in cima per più di 500 gradini.
+433|Nella Galleria dei Sussurri, se parli piano contro il muro, ti sentono dall'altra parte della cupola.
+434|La cattedrale cattolica di Londra, in mattoni a strisce rosse e bianche, con mosaici dorati all'interno. Da non confondere con l'abbazia.
+435|Al campanile si sale in ascensore (a pagamento) e la vista è molto bella.
+436|La chiesa bianca all'angolo di Trafalgar Square, famosa per i concerti di musica classica a lume di candela.
+437|Nella cripta c'è un caffè con prezzi ragionevoli per una pausa in centro.
+438|La cattedrale gotica più antica di Londra, nascosta accanto al Borough Market.
+439|Abbinala al mercato: è a due passi.
+440|Un giardino in cima al grattacielo "walkie-talkie", con vista a 360 gradi sulla città, gratis.
+441|È gratis ma bisogna prenotare una fascia oraria sul sito in anticipo: si esauriscono.
+442|Il belvedere gratuito più alto di Londra, al 58° piano di un grattacielo della City.
+443|Prenota sul sito. Di solito c'è meno gente che allo Sky Garden.
+444|Il grattacielo più alto del Regno Unito, con un belvedere agli ultimi piani.
+445|Se è nuvoloso non ne vale la pena: guarda le previsioni prima di comprare.
+446|Una collina erbosa a nord di Regent's Park, con una delle viste più belle sullo skyline di Londra.
+447|Porta qualcosa da bere e guarda il tramonto come i londinesi.
+448|Il grande parco del centro, con il lago Serpentine, barche, lo Speakers' Corner e i Kensington Gardens accanto.
+449|Giralo con una bici pubblica, o in barca sul Serpentine d'estate.
+450|Il parco più bello di Londra, tra Buckingham Palace e Whitehall, con pellicani e anatre sul lago.
+451|Dal ponte sul lago si vede il palazzo da un lato e Whitehall dall'altro.
+452|Un parco enorme con un roseto, un lago con le barche e lo zoo di Londra a un'estremità.
+453|Il roseto, il Queen Mary's Garden, dà il meglio di sé all'inizio dell'estate.
+454|Una distesa selvaggia di colline, boschi e laghetti nel nord di Londra. Da Parliament Hill si vede tutta la città.
+455|Abbinalo al paesino di Hampstead e a un pub come The Spaniards Inn.
+456|Il giardino botanico più famoso del mondo, con serre vittoriane, una pagoda e una passerella tra le chiome degli alberi. Patrimonio dell'Umanità.
+457|Calcola mezza giornata. Ci si arriva in metro (linea District) o, d'estate, in battello da Westminster.
+458|Il più grande parco reale di Londra, con centinaia di cervi liberi tra querce secolari.
+459|Non avvicinarti ai cervi, soprattutto in autunno e quando hanno i piccoli.
+460|Il palazzo dove nacque la regina Vittoria e visse la principessa Diana, con sale reali e abiti storici.
+461|Il giardino sommerso accanto, con la statua di Diana, si vede gratis.
+462|L'osservatorio del meridiano di Greenwich: puoi stare con un piede in ogni emisfero, sulla linea del tempo zero.
+463|Dalla collina del parco di Greenwich c'è una delle migliori viste di Londra, gratis.
+464|L'ultimo veliero veloce del commercio del tè, conservato in bacino: si cammina sul ponte e sotto lo scafo.
+465|Ci sono biglietti combinati con il Royal Observatory.
+466|Il palazzo di Enrico VIII, con cucine dell'epoca Tudor, giardini enormi e un labirinto di siepi.
+467|È lontano dal centro: treno da Waterloo, o battello sul Tamigi d'estate. Calcola la giornata.
+468|Un cimitero vittoriano romantico, con tombe coperte d'edera e quella di Karl Marx.
+469|La parte ovest si visita solo con visita guidata.
+470|Un mercato coperto vittoriano in ferro dipinto e vetro, che compare nei film di Harry Potter.
+471|Nel fine settimana è quasi tutto chiuso: vai in un giorno feriale.
+472|Il vecchio mercato della frutta trasformato in piazza pedonale, con artisti di strada, negozi e la Royal Opera House.
+473|Gli artisti di strada si esibiscono nella piazza ovest, davanti alla chiesa di St Paul.
+474|Il quartiere della notte, della musica e del cibo: stradine con bar, teatri, negozi di dischi e Chinatown accanto.
+475|Percorri Old Compton Street, Berwick Street e Gerrard Street, la via principale di Chinatown.
+476|Case color pastello, eleganti strade residenziali e il mercato di Portobello Road.
+477|Cammina dalla stazione di Notting Hill Gate fino a Portobello Road guardando le case colorate.
+478|Il quartiere della street art e dei bar alla moda, con murales enormi, Brick Lane e mercati la domenica.
+479|La domenica si uniscono Brick Lane, Columbia Road e Spitalfields: è il giorno migliore per andare.
+480|Il lungofiume pedonale del South Bank, dal London Eye al Tower Bridge, con teatri, bancarelle di libri e vista sull'altra riva.
+481|Percorrilo da ovest a est: passi per il Southbank Centre, la Tate Modern, il Globe e il Borough Market.
+482|La passerella d'acciaio che unisce la Tate Modern alla Cattedrale di St Paul, quella che i Mangiamorte distruggono in Harry Potter.
+483|Dal lato della Tate, la cupola di St Paul in fondo al ponte è la foto classica.
+484|Un canale con case galleggianti colorate che unisce Little Venice a Camden: un percorso tranquillo e verde da fare a piedi.
+485|Cammina da Little Venice al Camden Market: è circa un'ora.
+486|Le strisce pedonali della copertina dell'album dei Beatles, davanti agli studi dove registrarono.
+487|È una strada trafficata: fai la foto con attenzione e senza bloccare il passaggio.
+488|Fish and chips in stile anni Cinquanta, con camerieri col cappellino e jukebox, a Spitalfields.
+489|Ordina il merluzzo o l'eglefino (haddock) con il purè di piselli.
+490|Uno dei fish and chips più antichi di Londra, aperto dal 1914 a Marylebone.
+491|È vicino a Oxford Street: una buona pausa tra un acquisto e l'altro.
+492|Un fish and chips del 1871 a Covent Garden, con tavoli sul marciapiede.
+493|È tra i più antichi di Londra: mangia lì o prendilo da portar via.
+494|Un fish and chips di quartiere vicino a Waterloo, con porzioni abbondanti e prezzi di una volta.
+495|Ideale dopo il London Eye: è a pochi minuti a piedi.
+496|Cucina britannica
+497|Il ristorante più antico di Londra, aperto dal 1798: selvaggina, pasticci e pudding inglesi in sale di velluto rosso.
+498|Prenota. I piatti di selvaggina sono della stagione autunnale e invernale.
+499|Il ristorante che ha reso di moda la cucina inglese "dal muso alla coda": frattaglie, midollo arrosto e madeleine appena sfornate.
+500|Ordina il midollo arrosto con insalata di prezzemolo, il piatto che l'ha reso famoso.
+501|Carne britannica alla griglia in un vecchio magazzino di mattoni; la domenica servono uno dei migliori Sunday roast della città.
+502|Il Sunday roast è il tipico pranzo della domenica: carne arrosto, patate, verdure e Yorkshire pudding. Prenota.
+503|Una bottega di "pie and mash" del 1902: pasticcio di carne, purè e salsa verde al prezzemolo, tra piastrelle d'epoca.
+504|È il cibo operaio della Londra di sempre. Per i coraggiosi: anguille in gelatina.
+505|India e Pakistan
+506|Un caffè nello stile dei vecchi caffè iraniani di Bombay, con piatti indiani da condividere.
+507|Si forma la fila: vai presto o mettiti in lista dal telefono. La colazione con il naan al bacon è famosa.
+508|Un classico punjabi di Whitechapel: costolette d'agnello alla griglia e curry a buon prezzo.
+509|Puoi portare le tue bevande. C'è sempre tanta gente: prenota.
+510|Cucina indiana raffinata, con stelle Michelin, in una sala che imita i club dell'epoca coloniale.
+511|Piatti indiani moderni da condividere, al bancone vicino a Piccadilly Circus.
+512|Ordina diversi piattini da condividere.
+513|Uno dei tè del pomeriggio più fotografati di Londra, in una sala di design con arte contemporanea e bagni a forma di uovo.
+514|Prenota l'afternoon tea con anticipo. Dai un'occhiata ai bagni anche se non ti servono.
+515|Un grande caffè in stile viennese in un vecchio salone d'auto degli anni Venti: colazioni, tè del pomeriggio e cene eleganti.
+516|La colazione inglese completa è un classico, come il tè con gli scones.
+517|La drogheria dei re dal 1707: tè, biscotti e cesti da picnic, con una sala da tè al piano di sopra.
+518|Anche se non prendi il tè, le latte di tè e i biscotti sono un buon regalo.
+519|L'hotel art déco di Mayfair, con uno degli afternoon tea più classici di Londra, con pianista.
+520|C'è un codice di abbigliamento elegante: niente abbigliamento sportivo.
+521|Il mercato alimentare più famoso di Londra, sotto i binari della ferrovia: formaggi, pane, ostriche e bancarelle di cibo da tutto il mondo.
+522|Vai affamato e presto: a mezzogiorno non si cammina. Il lunedì aprono meno bancarelle.
+523|Un'enorme food hall in una vecchia fabbrica di Elephant and Castle, con banchi da tutto il mondo e un birrificio.
+524|Ideale in gruppo: ognuno sceglie quello che vuole.
+525|Un mercato alimentare coperto in un vecchio magazzino di banane di Covent Garden.
+526|Ha un nastro trasportatore di formaggi, come quelli del sushi.
+527|Un piccolo mercato di cibo di strada sotto gli archi della ferrovia a Bermondsey, più tranquillo del Borough Market.
+528|Aperto solo nel fine settimana.
+529|Caffè e colazione
+530|La caffetteria pioniera del caffè specialty a Londra, in un localino di Covent Garden.
+531|Si beve in piedi o nei pochi tavolini. C'è un altro locale al Borough Market.
+532|Un caffè operaio del 1946, con piastrelle nere: la colazione inglese completa come la mangiano i londinesi.
+533|Ordina il "full English": uova, bacon, salsiccia, fagioli, pomodoro e pane tostato. Si ordina e si paga al bancone.
+534|Una delle caffetterie specialty più rispettate di Londra, con brunch.
+535|È nella via del mercato di Leather Lane: a mezzogiorno nei giorni feriali ci sono bancarelle di cibo.
+536|Una panetteria ebraica di Brick Lane aperta fino a tardissimo: bagel con manzo salato caldo e senape.
+537|È economico e c'è sempre la fila, ma scorre veloce.
+538|Il ristorante di Clare Smyth, con stelle Michelin: cucina britannica di prodotto, raffinata e senza fronzoli.
+539|Uno dei grandi ristoranti di Londra, con stelle Michelin, in una via tranquilla di Notting Hill.
+540|C'è un menù degustazione; prenota con anticipo.
+541|Il ristorante di punta di Gordon Ramsay a Chelsea, con stelle Michelin da più di vent'anni.
+542|A pranzo c'è un menù più corto.
+543|Cucina alla griglia a legna ispirata ai Paesi Baschi, con stella Michelin, al primo piano di un vecchio pub.
+544|Il rombo intero alla griglia è il piatto forte: è da condividere.
+545|Cucina dal mondo
+546|Pasta fresca fatta a mano a prezzi bassi, accanto al Borough Market.
+547|Non prendono prenotazioni: mettiti in lista con il telefono e fai un giro al mercato nel frattempo.
+548|Tapas spagnole a un bancone con sgabelli, tra le migliori di Londra.
+549|Si mangia al bancone, guardando come cucinano.
+550|Panini taiwanesi al vapore, ripieni, in un localino minimalista di Soho.
+551|Di solito c'è la fila: vai fuori dalle ore di punta.
+552|Cucina del nord della Thailandia alla brace, a un bancone davanti al fuoco.
+553|Ordina i piatti uno alla volta e condividi: alcuni sono molto piccanti.
+554|Un classico di Soho dal 1988: cucina vegana da tutto il mondo, colorata e abbondante.
+555|All'ora di cena si riempie: prenota.
+556|Una pizzeria tutta vegana, con impasto a lievito madre e formaggi vegetali fatti in casa.
+557|È a due passi dal Camden Market e dal Jazz Café.
+558|Un diner vegano senza scopo di lucro: hamburger, "pollo" fritto e frappè, tutto a base vegetale.
+559|È a due passi da Brick Lane e dal mercato di Spitalfields.
+560|Cucina vegana elegante in una via tranquilla di Chelsea, ideale dopo Harrods o i musei.
+561|Ha tavoli all'aperto, in una via pedonale.
+562|Cucina cinese tutta vegana: noodles, ravioli al vapore e piatti piccanti con tofu e verdure.
+563|I piatti sono abbondanti: condividi.
+564|Un pub ricostruito dopo il Grande Incendio del 1666, con sale buie di legno dove bevevano Dickens e Mark Twain.
+565|Scendi nelle cantine: il pub continua e continua verso il basso.
+566|L'ultima locanda con ballatoi di legno di Londra, del XVII secolo, a due passi dal Borough Market.
+567|D'estate il cortile si riempie di gente.
+568|Un pub nascosto in un vicolo di Covent Garden, con secoli di storia e atmosfera di quartiere.
+569|Dopo il lavoro la gente beve in piedi nel vicolo.
+570|Un pub coperto di fiori all'esterno e pieno di ricordi di Churchill all'interno, con cucina thailandese in fondo.
+571|A Natale lo decorano con luci e alberi: è una cartolina.
+572|Un pub del XVI secolo ai margini di Hampstead Heath, con camini e un grande giardino.
+573|Ideale per un pranzo della domenica dopo una passeggiata nel parco.
+574|Uno dei migliori cocktail bar del mondo, dentro l'hotel The Connaught, famoso per il martini preparato su un carrello.
+575|C'è un codice di abbigliamento elegante. Prenota o arriva presto.
+576|Un bar diviso in due: davanti, drink veloci e rilassati; dietro, un bancone di cocktail d'autore premiato in tutto il mondo.
+577|Per qualcosa di veloce, resta all'Elementary, la parte davanti.
+578|Un bar su due piani a Soho: sopra, cocktail all'italiana; sotto, una sala buia di whisky.
+579|Prova l'Irish coffee, il classico della casa.
+580|Un bar nascosto in stile anni Venti, con jazz dal vivo e cocktail elaborati.
+581|Prenota: la porta non ha insegna e dentro c'è poco spazio.
+582|Il jazz club più famoso di Londra, aperto dal 1959, dove sono passate le grandi leggende.
+583|Prenota. Più tardi la sera ci sono sessioni più economiche.
+584|Un locale di Camden per soul, funk, jazz e hip hop dal vivo.
+585|Guarda il programma sul suo sito.
+586|Un vecchio teatro vittoriano di Camden trasformato in sala concerti e discoteca.
+587|Uno scantinato di Oxford Street dove suonarono i Rolling Stones e nacque il punk.
+588|Per le band famose, i biglietti finiscono in fretta.
+589|Il club di musica elettronica più famoso di Londra, in vecchie celle frigorifere di fronte al mercato della carne di Smithfield.
+590|Compra il biglietto online. All'ingresso chiedono un documento.
+591|Un club di Shoreditch con DJ rinomati e stagioni di residenze.
+592|La discoteca gay più famosa di Londra, sotto gli archi della stazione di Charing Cross.
+593|È aperto a tutti.
+594|Il club che ha reso famosa la musica house a Londra, a Elephant and Castle.
+595|Il sabato sono le serate più importanti.
+596|Passeggiate guidate in spagnolo per Westminster: il Parlamento, l'abbazia, Downing Street e il cambio della guardia. Si paga quello che si vuole.
+597|Prenota online. Alla fine si lascia una mancia in base a come ti è sembrato.
+598|Un percorso tra i murales e i graffiti di Shoreditch e Brick Lane, che cambiano di continuo.
+599|Porta il telefono carico: vorrai fotografare tutto.
+600|Una passeggiata notturna tra i vicoli di Whitechapel dove avvennero i delitti del 1888.
+601|Meglio d'inverno, quando fa buio presto.
+602|Un percorso con guida per assaggiare bagel, curry, fish and chips e formaggi a Spitalfields e Brick Lane.
+603|Vai senza fare colazione.
+604|I battelli di linea (Uber Boat by Thames Clippers) percorrono il fiume dal London Eye a Greenwich: una gita economica con tutta Londra sullo sfondo.
+605|Si paga con la carta contactless o con la Oyster, come in metro.
+606|Il giro più economico di Londra: il piano di sopra di un normale autobus rosso, al prezzo di un biglietto, tra Trafalgar Square, lo Strand e Westminster.
+607|Siediti davanti, al piano di sopra. Gli autobus non accettano contanti: paga con la carta contactless.
+608|Un giro su una barca stretta lungo il canale, tra Camden e Little Venice, passando per lo zoo.
+609|Funziona soprattutto dalla primavera all'autunno.
+610|Le bici pubbliche di Londra si noleggiano con il telefono, e Hyde Park ha percorsi per girarlo senza auto.
+611|La bici si riconsegna in qualsiasi stazione.
+612|Città
+613|L'università più antica del mondo anglofono: college di pietra dorata, biblioteche e il refettorio che ha ispirato quello di Harry Potter.
+614|Treno da Paddington o Marylebone. Il Christ Church College si visita con biglietto.
+615|College universitari lungo il fiume Cam, con la cappella del King's College e gite in barca.
+616|Treno da King's Cross o Liverpool Street. Prova il "punting", il giro su una barca spinta con una pertica.
+617|Una città georgiana di pietra color miele, con terme romane e una famosa mezzaluna di case. Patrimonio dell'Umanità.
+618|Treno da Paddington. Le terme romane si visitano con biglietto.
+619|Una città medievale murata con una cattedrale enorme, la chiesa madre degli anglicani.
+620|Treno veloce da St Pancras.
+621|Castelli e monumenti
+622|Il castello abitato più antico e grande del mondo, residenza del fine settimana del re.
+623|Treno da Paddington (con cambio a Slough) o da Waterloo. Controlla prima che non sia chiuso per qualche evento ufficiale.
+624|Il cerchio di pietre giganti di oltre 4.500 anni fa, in mezzo alla piana di Salisbury. Patrimonio dell'Umanità.
+625|La cosa più semplice è un'escursione organizzata da Londra, a volte combinata con Bath.
+626|Un enorme palazzo barocco dove nacque Winston Churchill, con giardini immensi. Patrimonio dell'Umanità.
+627|Abbinalo a Oxford, che è vicina.
+628|Un castello su un lago nel Kent, circondato da giardini, con labirinto e giochi.
+629|Non si trova nella città di Leeds: è nel Kent, a sud-est di Londra.
+630|Costa e campagna
+631|La spiaggia più famosa d'Inghilterra, di ciottoli, con un molo pieno di giostre, il Royal Pavilion in stile indiano e stradine piene di negozi.
+632|Treno diretto da Victoria o London Bridge.
+633|Scogliere bianche che cadono sulla Manica, con passeggiate lungo la costa.
+634|Cammina in cima ma lontano dal bordo: le scogliere franano.
+635|Le famose scogliere bianche, con un sentiero in cima e vista sulla Francia nei giorni limpidi.
+636|Abbinale al castello di Dover.
+637|Paesini di pietra dorata, tetti di paglia e colline verdi: l'Inghilterra da cartolina.
+638|Senza auto è difficile spostarsi: conviene un'escursione organizzata.
+639|Un ostello grande e socievole vicino a King's Cross, con bar e attività.
+640|Ben collegato con l'Eurostar e i treni verso nord.
+641|Un ostello in una vecchia casa dei marinai, vicino alla Torre di Londra.
+642|Oltre alle camerate, ha camere private.
+643|Un ostello moderno e tranquillo a Fitzrovia, vicino a Oxford Street e Regent's Park.
+644|Buono per le famiglie: ha camere private.
+645|Un ostello in un vecchio tribunale del XIX secolo, con letti nelle antiche celle.
+646|Chiedi di dormire in una cella: è il bello del posto.
+647|Un hotel di design tra Covent Garden e il British Museum, con una lobby sempre animata.
+648|Le camere più piccole sono parecchio più economiche.
+649|Un hotel moderno di fronte alla Torre di Londra, con camere piccole ma ben pensate e un bar in terrazza.
+650|Chiedi una camera con vista sulla Torre.
+651|Un hotel di catena affidabile nel vecchio edificio del County Hall, accanto al London Eye.
+652|Posizione ottima per quello che costa.
+653|Un hotel boutique con l'aria della casa di una zia eccentrica, con un salotto da cocktail.
+654|Il bar al piano di sotto merita anche se non alloggi lì.
+655|Il grande hotel del 1889 sulle rive del Tamigi, con l'American Bar, uno dei cocktail bar più antichi di Londra.
+656|All'American Bar si può andare senza alloggiare.
+657|L'hotel più famoso di Londra, del 1906, con il suo tè del pomeriggio nella sala Palm Court.
+658|Per il tè bisogna prenotare con molto anticipo e vestirsi in modo formale.
+659|Un grande hotel vittoriano del 1865, vicino a Regent's Park, con il premiato Artesian Bar.
+660|Al bar si può andare senza alloggiare.
+661|Un hotel ai piani alti dello Shard, con piscina e vista da tutte le camere.
+662|Anche se non alloggi, puoi salire a bere qualcosa al bar.
+663|Il mercato di antiquariato più famoso di Londra, con bancarelle di vestiti, cibo e cose vecchie lungo una strada colorata.
+664|Il giorno principale dell'antiquariato è il sabato.
+665|Un labirinto di bancarelle lungo il canale: moda alternativa, vintage, artigianato e cibo di strada da tutto il mondo.
+666|Mangia alle bancarelle del Camden Lock: c'è di tutto.
+667|Un mercato coperto vittoriano con design, antiquariato e bancarelle di cibo.
+668|Il giovedì è il giorno dell'antiquariato.
+669|Un mercato dei fiori che riempie la strada solo la domenica, con venditori che gridano le loro offerte.
+670|Aperto solo la domenica. Alla fine i prezzi scendono.
+671|Il grande magazzino più famoso del mondo: piani e piani di lusso, con spettacolari sale del cibo.
+672|Dai un'occhiata alle Food Halls anche se non compri niente.
+673|Un negozio in un edificio in stile Tudor, famoso per i suoi tessuti stampati.
+674|L'ingresso principale è su Great Marlborough Street.
+675|Il grande magazzino di Oxford Street, con vetrine famose e un'enorme sala del cibo.
+676|A Natale le vetrine sono uno spettacolo.
+677|Il negozio di giocattoli più antico del mondo, del 1760, con sette piani di giocattoli e dimostrazioni.
+678|Con i bambini, calcola un bel po' di tempo.
+679|Via dello shopping
+680|La via dello shopping più frequentata d'Europa, con grandi magazzini e marchi di ogni tipo.
+681|Il sabato è un formicaio: meglio un giorno feriale, presto.
+682|Un viale curvo ed elegante, da Piccadilly Circus a Oxford Circus, con negozi di marca.
+683|A Natale ha le luci più belle di Londra.
+684|La via della moda degli anni Sessanta, pedonale, con negozi indipendenti e Kingly Court, un cortile pieno di ristoranti.
+685|Kingly Court ha ristoranti su tre piani.
+686|Vecchi depositi di carbone vittoriani trasformati in negozi, ristoranti e gradinate sul canale.
+687|Abbinalo al binario 9¾ di King's Cross e a Granary Square.
+688|Una libreria edoardiana con una galleria di rovere e vetrate, ordinata per Paese.
+689|La sezione viaggi è nella galleria in fondo.
+690|Una delle grandi librerie di Londra, con diversi piani e un caffè in alto.
+691|Ha una buona sezione di libri su Londra.
+692|Il negozio di tè della famiglia Twining, nello stesso posto dal 1706, con un piccolo museo.
+693|Al bancone in fondo si possono assaggiare i tè.
+694|Un negozio di ombrelli del 1830 che sembra fermo nel tempo, con la vetrina vittoriana originale.
+695|Il miglior ricordo di una città dove piove spesso.
+696|Lo stadio nazionale dell'Inghilterra, con il suo arco gigante, sede di finali e grandi concerti.
+697|Quando non ci sono partite, ci sono visite guidate.
+698|Lo stadio dell'Arsenal, con visita guidata e museo.
+699|I biglietti per le partite si vendono prima ai soci: per un turista è difficile trovarli.
+700|Lo stadio del Chelsea, con visite guidate negli spogliatoi e il museo del club.
+701|Metro Fulham Broadway (linea District).
+702|Lo stadio più moderno di Londra, del Tottenham, con una passeggiata sul tetto e partite di football americano della NFL.
+703|Ci sono visite guidate e la passeggiata sul tetto, con imbracatura.
+704|Lo stadio olimpico del 2012, oggi casa del West Ham, nel Parco Olimpico di Stratford.
+705|Il parco olimpico è bello da girare e ha la torre ArcelorMittal Orbit, con uno scivolo.
+706|Tennis, cricket e rugby
+707|Il club del torneo di tennis più famoso del mondo, con museo e visite guidate al Campo Centrale.
+708|Durante il torneo, a luglio, si fa una fila famosa (The Queue) per avere i biglietti del giorno.
+709|Il tempio del cricket, con visite guidate allo stadio e al museo.
+710|Se non hai mai visto il cricket, una partita breve (T20) è il modo migliore per iniziare.
+711|Lo stadio nazionale del rugby inglese, il più grande del mondo dedicato al rugby.
+712|Ci sono visite guidate e un museo.
+713|Uno storico stadio di cricket a Kennington, dove si giocò la prima partita internazionale di cricket in Inghilterra.
+714|Nelle partite estive l'atmosfera è molto rilassata.
+715|La ricostruzione del teatro di Shakespeare, in legno e a cielo aperto, dove le opere si vedono come nel XVI secolo.
+716|I biglietti in piedi, davanti al palco, sono molto economici. Porta una giacca: al centro non c'è il tetto.
+717|La casa dell'opera e del Royal Ballet, a Covent Garden.
+718|Di giorno ci sono visite guidate.
+719|La grande sala da concerto circolare vittoriana, sede dei Proms d'estate.
+720|Durante i Proms ci sono biglietti in piedi molto economici venduti il giorno stesso.
+721|I grandi musical nei teatri del West End, la Broadway di Londra.
+722|Il botteghino TKTS di Leicester Square vende biglietti scontati per il giorno stesso.
+723|La grande arena per concerti sotto la cupola bianca della penisola di Greenwich. Si può anche camminare sul tetto.
+724|La passeggiata sul tetto si fa con imbracatura e guida.
+725|Lo zoo scientifico più antico del mondo, a Regent's Park, con gorilla, tigri e pinguini.
+726|Compra il biglietto online: costa meno.
+727|Un acquario accanto al London Eye, con squali, pinguini e un tunnel sott'acqua.
+728|Ci sono biglietti combinati con il London Eye.
+729|Gli studi dove è stato girato Harry Potter, con le scenografie originali: la Sala Grande, Diagon Alley e il binario dell'Espresso per Hogwarts.
+730|I biglietti finiscono con settimane di anticipo. Treno da Euston a Watford Junction e poi una navetta degli studi.
+731|Il carrello che attraversa il muro del binario di Harry Potter, per scattare foto, con un negozio accanto.
+732|La foto è gratis se la scatti con il tuo telefono; c'è sempre la fila.
+733|Una funivia che attraversa il fiume tra la penisola di Greenwich e i Royal Docks, con vista su Canary Wharf.
+734|Si paga con la carta contactless o con la Oyster.
+735|Tutto quello che ti serve per girare la città
+736|Shopping e mercati
+737|Giorno 1 · mattina
+738|Giorno 1 · mezzogiorno
+739|Giorno 1 · pomeriggio
+740|Giorno 1 · sera
+741|Giorno 2 · mattina
+742|Giorno 2 · mezzogiorno
+743|Giorno 2 · pomeriggio
+744|Giorno 2 · sera
+745|Giorno 3 · mattina
+746|Giorno 3 · mezzogiorno
+747|Giorno 3 · pomeriggio
+748|Giorno 3 · sera
+749|Giorno di pioggia
+750|Il meglio senza spendere in biglietti.
+751|Una giornata pensata per i bambini.
+752|Una carta a persona
+753|Scale mobili
+754|Treni e battelli
+755|A piedi e in bici
+756|Bici pubbliche
+757|Violenza domestica (gratuito, 24 ore su 24)
+758|Zone dove fare attenzione
+759|Con queste precauzioni, la grande maggioranza delle visite si svolge senza problemi.
+760|Se ti rubano il passaporto, dopo la denuncia vai al tuo consolato: sono sulla mappa in Info > Aiuto.
+761|Sportelli bancomat
+762|Primavera
+763|Estate
+764|Autunno
+765|Inverno
+766|Code
+767|Modi
+768|Sito ufficiale dell'aeroporto
+769|Se il tuo telefono supporta l'eSIM, puoi attivarla prima di partire: è la cosa più comoda.
+770|Linee della metro
+771|Europcar
+772|Hertz
+773|Avis
+774|Sixt
+775|Auto con autista. Vedi il prezzo prima di chiamare.
+776|Auto con autista, di solito la più economica.
+777|Mappe e percorsi con i mezzi, a piedi e in bici.
+778|Per mangiare
+779|Cibo a domicilio.
+780|Scioperi e chiusure nelle notizie del giorno.
+781|Ciao
+782|Per favore
+783|Parla spagnolo?
+784|Dove si trova…?
+785|Non capisco
+786|Ho bisogno di un medico
+787|Informazioni turistiche
+788|Ambasciate e consolati
+789|Aeroporto e stazioni
+790|Passaporti, pratiche e aiuto se ti rubano i documenti.
+791|Pratiche e assistenza consolare.
+792|Italia · Sezione consolare
+793|Messico · Ambasciata (sezione consolare)
+794|Uruguay · Ambasciata
+795|Servizi ai cittadini su appuntamento.
+796|Trova ambasciate e consolati sulla mappa.
+797|Bagno pubblico
+798|Di museo in museo
+799|Passaporto valido e una copia sul telefono
+800|Attivare la eSIM o comprare una SIM
+801|Belvedere
+802|Mercati
+803|Gite di un giorno
+804|Gennaio o febbraio
+805|Capodanno cinese
+806|Marzo o aprile
+807|Maggio
+808|Giugno
+809|Giugno e luglio
+810|31 dicembre
+811|Capodanno
+812|Cibo
+813|Emergenze
+814|La guida include solo luoghi con una reputazione solida: riconoscimenti ufficiali, guide autorevoli e buon consenso nelle recensioni pubbliche.
+815|Prenota con molto anticipo.
+816|Cocktail bar
+817|Escursioni
+818|Grandi magazzini
+819|Negozio storico
+820|Londra
+821|Perù · Ambasciata
+822|Pub e musical

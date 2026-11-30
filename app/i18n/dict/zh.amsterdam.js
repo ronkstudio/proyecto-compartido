@@ -90,7 +90,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "En tranvías, colectivos, metro y trenes de todo el país podés pasar tu tarjeta de débito o crédito sin contacto, o el celular, por el lector al subir y otra vez al bajar. No hace falta registrarse ni bajar ninguna app.": "在全国的有轨电车、公交、地铁和火车上，上车时把非接触式借记卡、信用卡或手机贴在读卡器上，下车时再贴一次。无需注册，也不用下载应用。",
 "Siempre marcá la salida": "一定要刷卡出站",
 "Hay que apoyar la misma tarjeta al subir y al bajar. Si te olvidás de marcar la salida, te cobran una tarifa alta.": "上下车必须用同一张卡。如果忘记刷卡出站，会被收取高额车费。",
-"Una tarjeta por persona": "一人一张卡",
 "Cada persona necesita su propia tarjeta o celular: con una misma tarjeta no pueden viajar dos.": "每人都需要自己的卡或手机：两个人不能用同一张卡乘车。",
 "Billetes de GVB por días": "GVB多日票",
 "Si vas a viajar mucho, hay billetes de 1 a 7 días para viajar sin límite en tranvía, metro y colectivos de GVB. Se compran en la app de GVB, en las máquinas y en las oficinas de GVB. No sirven en los trenes.": "如果乘车多，可买1到7天的车票，不限次数乘坐GVB有轨电车、地铁和公交。可在GVB应用、售票机和GVB服务处购买。火车上不能用。",

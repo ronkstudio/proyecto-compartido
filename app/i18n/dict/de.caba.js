@@ -639,7 +639,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "No toma reservas: andá temprano o armate de paciencia.": "Keine Reservierungen: früh hingehen oder Geduld haben.",
 "Almuerzo rápido y rico en Palermo Soho.": "Ein schnelles, leckeres Mittagessen in Palermo Soho.",
 "Elegí el que tenga más gente.": "Wähl den, in dem am meisten los ist.",
-"Reservá o llegá temprano.": "Reservieren oder früh kommen.",
 "Se llena: mejor entre semana.": "Es wird voll: besser unter der Woche.",
 "También se come muy bien.": "Das Essen ist auch sehr gut.",
 "Vestimenta un poco más arreglada.": "Zieh dich etwas schicker an.",

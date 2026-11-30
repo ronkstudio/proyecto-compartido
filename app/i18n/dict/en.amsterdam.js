@@ -90,7 +90,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "En tranvías, colectivos, metro y trenes de todo el país podés pasar tu tarjeta de débito o crédito sin contacto, o el celular, por el lector al subir y otra vez al bajar. No hace falta registrarse ni bajar ninguna app.": "On trams, buses, the metro and trains across the country you can tap your contactless debit or credit card, or your phone, on the reader when you get on and again when you get off. No need to register or download any app.",
 "Siempre marcá la salida": "Always check out",
 "Hay que apoyar la misma tarjeta al subir y al bajar. Si te olvidás de marcar la salida, te cobran una tarifa alta.": "You have to tap the same card when you get on and when you get off. If you forget to check out, you're charged a high fare.",
-"Una tarjeta por persona": "One card per person",
 "Cada persona necesita su propia tarjeta o celular: con una misma tarjeta no pueden viajar dos.": "Each person needs their own card or phone: two people can't travel on the same card.",
 "Billetes de GVB por días": "GVB day tickets",
 "Si vas a viajar mucho, hay billetes de 1 a 7 días para viajar sin límite en tranvía, metro y colectivos de GVB. Se compran en la app de GVB, en las máquinas y en las oficinas de GVB. No sirven en los trenes.": "If you'll travel a lot, there are tickets for 1 to 7 days with unlimited travel on GVB trams, metro and buses. They're sold in the GVB app, at the machines and at GVB offices. They're not valid on trains.",

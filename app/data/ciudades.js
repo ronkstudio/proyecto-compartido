@@ -30,5 +30,7 @@ window.GUIA_CIUDADES = [
   { id: "tokio", name: "Tokio", country: "Japón", flag: "🇯🇵", letra: "Shippori+Mincho+B1:wght@700;800",
     files: ["tokio", "tokio-coords", "tokio-extra", "tokio-zones", "tokio-lugares", "tokio-hoy", "tokio-local"] },
   { id: "pekin", name: "Pekín", country: "China", flag: "🇨🇳", letra: "Noto+Serif+SC:wght@600;700",
-    files: ["pekin", "pekin-coords", "pekin-extra", "pekin-zones", "pekin-lugares", "pekin-hoy", "pekin-local"] }
+    files: ["pekin", "pekin-coords", "pekin-extra", "pekin-zones", "pekin-lugares", "pekin-hoy", "pekin-local"] },
+  { id: "londres", name: "Londres", country: "Reino Unido", flag: "🇬🇧", letra: "Libre+Caslon+Text:wght@700",
+    files: ["londres", "londres-coords", "londres-extra", "londres-zones", "londres-lugares", "londres-hoy", "londres-local"] }
 ];

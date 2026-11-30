@@ -639,7 +639,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "No toma reservas: andá temprano o armate de paciencia.": "予約不可：早めに行くか、気長に待ちましょう。",
 "Almuerzo rápido y rico en Palermo Soho.": "パレルモ・ソーホーで手早くおいしいランチ。",
 "Elegí el que tenga más gente.": "いちばん人が多い店を選んで。",
-"Reservá o llegá temprano.": "予約するか早めに。",
 "Se llena: mejor entre semana.": "混むので平日がおすすめ。",
 "También se come muy bien.": "料理もとてもおいしい。",
 "Vestimenta un poco más arreglada.": "少しきれいめの服装で。",

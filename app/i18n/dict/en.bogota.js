@@ -259,7 +259,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Marzo o abril, algunos años": "March or April, some years",
 "Festival Iberoamericano de Teatro": "Ibero-American Theatre Festival",
 "Uno de los festivales de teatro más grandes del mundo, con funciones en salas y obras gratis en parques y calles.": "One of the world's largest theatre festivals, with shows in theatres and free performances in parks and streets.",
-"Marzo o abril": "March or April",
 "Procesiones en el centro y miles de peregrinos suben a Monserrate. Muchos bogotanos salen de la ciudad.": "Processions in the centre, and thousands of pilgrims climb Monserrate. Many Bogotanos leave the city.",
 "Festival Estéreo Picnic": "Festival Estéreo Picnic",
 "El gran festival de música internacional de la ciudad.": "The city's big international music festival.",
