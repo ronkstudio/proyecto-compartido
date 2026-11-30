@@ -718,5 +718,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El carrito que atraviesa la pared del andén de Harry Potter, para sacarse fotos, con una tienda al lado.": "Der Gepäckwagen, der in der Wand von Harry Potters Bahnsteig verschwindet, für Fotos, mit einem Laden nebenan.",
 "La foto es gratis si la sacás con tu celular; siempre hay fila.": "Das Foto ist kostenlos, wenn du es mit deinem Handy machst; es gibt immer eine Schlange.",
 "Un teleférico que cruza el río entre la península de Greenwich y los Royal Docks, con vista a Canary Wharf.": "Eine Seilbahn über den Fluss zwischen der Greenwich-Halbinsel und den Royal Docks, mit Blick auf Canary Wharf.",
-"Se paga con la tarjeta sin contacto o con la Oyster.": "Man zahlt kontaktlos mit der Karte oder mit der Oyster."
+"Se paga con la tarjeta sin contacto o con la Oyster.": "Man zahlt kontaktlos mit der Karte oder mit der Oyster.",
+"Pubs y musicales": "Pubs und Musicals"
 });

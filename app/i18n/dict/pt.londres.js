@@ -718,5 +718,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El carrito que atraviesa la pared del andén de Harry Potter, para sacarse fotos, con una tienda al lado.": "O carrinho que atravessa a parede da plataforma de Harry Potter, para tirar fotos, com uma loja ao lado.",
 "La foto es gratis si la sacás con tu celular; siempre hay fila.": "A foto é grátis se você tirar com o celular; sempre há fila.",
 "Un teleférico que cruza el río entre la península de Greenwich y los Royal Docks, con vista a Canary Wharf.": "Um teleférico que cruza o rio entre a península de Greenwich e as Royal Docks, com vista para Canary Wharf.",
-"Se paga con la tarjeta sin contacto o con la Oyster.": "Paga-se com o cartão por aproximação ou com o Oyster."
+"Se paga con la tarjeta sin contacto o con la Oyster.": "Paga-se com o cartão por aproximação ou com o Oyster.",
+"Pubs y musicales": "Pubs e musicais"
 });

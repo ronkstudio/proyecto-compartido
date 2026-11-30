@@ -2117,6 +2117,7 @@ window.I18N_FULL = {
 ["^¡Todo listo! Disfrutá (.+)\\.$", "Tout est prêt ! Profitez de {1}."],
 ["^Guía de (.+)$", "Guide de {1}"],
 ["^1 ([A-Z]{3}) ≈ ([\\d.,]+) euros$", "1 $1 ≈ $2 euros"],
-["^Desde el (\\d{1,2}/\\d{1,2})$", "À partir du $1"]
+["^Desde el (\\d{1,2}/\\d{1,2})$", "À partir du $1"],
+["^Hoy \\((.+)\\) no: suele cerrar los (.+)\\.$", "Pas aujourd'hui ({1}) : ferme généralement le {2}."]
 ]
 };

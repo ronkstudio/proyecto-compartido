@@ -718,5 +718,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El carrito que atraviesa la pared del andén de Harry Potter, para sacarse fotos, con una tienda al lado.": "穿过哈利·波特站台墙壁的手推车，可以拍照，旁边还有一家商店。",
 "La foto es gratis si la sacás con tu celular; siempre hay fila.": "用自己手机拍照免费；总是要排队。",
 "Un teleférico que cruza el río entre la península de Greenwich y los Royal Docks, con vista a Canary Wharf.": "横跨泰晤士河的缆车，连接格林尼治半岛和皇家码头，可眺望金丝雀码头。",
-"Se paga con la tarjeta sin contacto o con la Oyster.": "用非接触式银行卡或 Oyster 卡付款。"
+"Se paga con la tarjeta sin contacto o con la Oyster.": "用非接触式银行卡或 Oyster 卡付款。",
+"Pubs y musicales": "酒吧和音乐剧"
 });

@@ -718,5 +718,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El carrito que atraviesa la pared del andén de Harry Potter, para sacarse fotos, con una tienda al lado.": "ハリー・ポッターのホームの壁に消えていくカートで記念撮影。隣にはショップがある。",
 "La foto es gratis si la sacás con tu celular; siempre hay fila.": "自分のスマホで撮れば無料。いつも行列ができている。",
 "Un teleférico que cruza el río entre la península de Greenwich y los Royal Docks, con vista a Canary Wharf.": "グリニッジ半島とロイヤル・ドックスを結び、川を渡るロープウェイ。カナリー・ワーフが見える。",
-"Se paga con la tarjeta sin contacto o con la Oyster.": "タッチ決済のカードかオイスターで払える。"
+"Se paga con la tarjeta sin contacto o con la Oyster.": "タッチ決済のカードかオイスターで払える。",
+"Pubs y musicales": "パブとミュージカル"
 });

@@ -1,0 +1,70 @@
+# Fuentes de Londres (tarjeta #246)
+
+De dónde sale cada dato de Londres en la guía. Revisado entre el 25 y el 29/11/2026.
+
+## Transporte
+
+- **La web de TfL (tfl.gov.uk) y la de Visit London no se pudieron leer en forma automática**: piden una verificación anti-robots (Cloudflare) y no se salteó. Lo de pagar con la tarjeta sin contacto, el tope diario y semanal, el choque de tarjetas, la Oyster, la tarifa Hopper de los colectivos, que los colectivos no aceptan efectivo, el Night Tube (viernes y sábados en las líneas Central, Jubilee, Northern, Piccadilly y Victoria) y que los menores de 11 viajan gratis con un adulto **se escribió con lo que se sabe de TfL y hay que confirmarlo a mano en tfl.gov.uk desde el navegador**. Por eso en la app dice "si algo no coincide, valen los carteles del transporte y la web oficial".
+- heathrow.com (leída en el navegador de la sesión, 25/11/2026): el aeropuerto y su página de trenes (Elizabeth line, Piccadilly line y Heathrow Express). Lo de Gatwick, Stansted, Luton y London City está en términos generales.
+- Estaciones del metro por línea: **Wikidata** (25/11/2026), estaciones unidas a cada línea (propiedad "línea", P81) con su ubicación, porque los tres servidores de Overpass (OpenStreetMap) no respondían. Wikidata no une todas las estaciones a la Elizabeth line: se sumaron las del centro que comparte con el metro (Paddington, Bond Street, Tottenham Court Road, Farringdon, Whitechapel y Canary Wharf). Old Oak Common se sacó porque todavía no abre. 436 estaciones en 13 líneas.
+
+## Entrada al país
+
+- gov.uk, "Get an electronic travel authorisation (ETA)" (leída el 25/11/2026): la ETA la necesita la mayoría de los visitantes que no necesitan visa (Europa, Estados Unidos y otros), cada persona, chicos y bebés incluidos; hay que sacarla en gov.uk o en la app oficial y desconfiar de otras webs que cobran más. Algunas nacionalidades necesitan visa: se remite a "Check if you need a UK visa".
+- App UK ETA: el número del App Store y el nombre en Google Play salen de los enlaces de gov.uk.
+
+## Emergencias y salud
+
+- nhs.uk, "When to use NHS 111" (25/11/2026): para qué sirve el 111 y que en una emergencia se llama al 999 o se va a A&E.
+- 999 y 112 (emergencias), 101 (policía, no urgente), 0808 2000 247 (violencia doméstica, línea nacional) y 116 123 (Samaritans): números públicos del Reino Unido.
+
+## Información turística, policía y hospitales
+
+- OpenStreetMap con Nominatim (25/11/2026): City of London Information Centre (tourism=information) y el centro de visitantes del Old Royal Naval College en Greenwich.
+- Comisarías (amenity=police): Charing Cross, Bishopsgate (Policía de la City), Kentish Town y Brixton. No se encontraron en OpenStreetMap las de Kensington y Holborn.
+- Hospitales con guardia (amenity=hospital, emergency=yes): St Thomas', University College Hospital, St Mary's, Chelsea and Westminster y Royal London.
+
+## Consulados
+
+- Direcciones de la **lista oficial de embajadas del gobierno británico** (London Diplomatic List, gov.uk, noviembre de 2026), como en Tokio se usó la lista del gobierno japonés:
+  - Argentina: Consulado General, 27 Three Kings Yard, W1K 4DF.
+  - Brasil: Consulado General, 1-45 Durham Street, SE1 5JH (en la lista dice SE1; la calle está en Vauxhall, SE11).
+  - Chile: Consulado General, 37-41 Old Queen Street, SW1H 9JA (mismo edificio que la embajada).
+  - Colombia: Consulado General, 35 Portland Place, W1B 1AE.
+  - España: Consulado General, 20 Draycott Place, SW3 2RZ.
+  - Italia: Sección consular, Harp House, 83-86 Farringdon Street, EC4A 4BL.
+  - México: Sección consular, 16 St George Street, W1S 1FD.
+  - Perú: Embajada, 15 Buckingham Gate, SW1E 6LB.
+  - Uruguay: Embajada, 150 Brompton Road, SW3 1HX.
+  - Estados Unidos: Embajada, 33 Nine Elms Lane, SW11 7US.
+- Ubicación: OpenStreetMap (office=diplomatic). En OpenStreetMap, Brasil (3 Vere Street) y Perú (52 Sloane Street) siguen en sus direcciones viejas: se usó la dirección de la lista oficial y la ubicación quedó aproximada.
+
+## Lugares
+
+- 167 lugares en `app/data/londres-lugares.js`. Cada uno se buscó por nombre y por dirección en OpenStreetMap (Nominatim, 25/11/2026) con `herramientas/ciudad/geociudad.pl`; los que no coincidían se corrigieron a mano con su ficha de OpenStreetMap (por ejemplo, el Connaught Bar había caído en un bar homónimo de Newham, Seven Sisters en la estación de Tottenham y los Cotswolds en Hatfield).
+- 163 tienen ubicación; 4 tours sin punto fijo no la llevan.
+- Cambio por OpenStreetMap: Masters Superfish está en el 191 de Waterloo Road (no en Lower Marsh).
+- Excursiones: la ubicación es la del lugar (Bibury para los Cotswolds, el Seven Sisters Country Park para los acantilados).
+- Para no escribir horarios exactos se sacó que Beigel Bake abre las 24 horas ("abre hasta muy tarde").
+
+## Dietas
+
+- Solo veganos marcados "diet:vegan=only" en OpenStreetMap, leídos con Nominatim (25/11/2026): Mildreds (Soho), Purezza (Camden), Unity Diner, Wulf & Lamb y Tofu Vegan (Commercial Street). No hay lugares sin TACC con fuente.
+
+## Hoy en Londres
+
+- Columbia Road Flower Market (domingos) y Maltby Street Market (sábados y domingos): horario del mercado en OpenStreetMap (opening_hours), 25/11/2026.
+- Los días de antigüedades de Portobello (sábado) y Spitalfields (jueves) quedaron como consejo en la ficha, no en "Hoy": no se pudieron confirmar en una web oficial.
+
+## Apps
+
+- Número del App Store y nombre en Google Play: Citymapper (también en Wikidata), Uber, Bolt, FREENOW, Google Maps, Uber Eats, Too Good To Go y WhatsApp, los mismos que ya se revisaron para otras ciudades; OpenTable (apps.apple.com y play.google.com, 25/11/2026), Deliveroo (ya revisada) y UK ETA (enlaces de gov.uk). TfL Go no se cargó: no se pudo confirmar su número en las tiendas.
+
+## Direcciones web
+
+- Las de las aerolíneas son las mismas que se revisaron para las otras ciudades.
+- heathrow.com abrió; tfl.gov.uk y visitlondon.com responden con la verificación anti-robots (existen, pero no se pueden abrir desde un programa).
+
+## Fotos
+
+- (Se completa al cargar las fotos.)
