@@ -92,3 +92,15 @@ La ubicación en el mapa sale de OpenStreetMap (office=diplomatic), 26/11/2026.
 - 28 fotos más de Wikidata y Wikimedia Commons, revisadas una por una. Se descartaron 4: una repetida, dos que no mostraban el lugar y una plaza vacía.
 - "Hoy": función diaria de acrobacia en el Teatro Chaoyang, según chaoyangtheatre.com (leída el 28/11/2026).
   - No se sumaron el show de kung fu del Teatro Rojo ni la casa de té Lao She: sus sitios no confirman una función diaria (el del kung fu no abre).
+
+## Fotos sumadas el 30/11/2026 (tarjeta #255)
+
+- 38 fotos más de Wikidata y Wikimedia Commons, buscadas por nombre en castellano y en chino:
+  - cerca del lugar (`fotos4.js cerca` y `commons`);
+  - por texto (`fotos4.js texto`).
+- Se revisaron 84 candidatas una por una. Se descartaron las que no mostraban el lugar, por ejemplo:
+  - una foto del espacio para Atmosphere;
+  - locales de la misma cadena en otras ciudades (Suzhou, Shenzhen, Zhengzhou) y un bar de Lisboa;
+  - carteles informativos;
+  - una muralla que era Jinshanling y no Jiankou.
+- Las 133 fotos de Pekín se probaron a 960 px el 30/11/2026: cargan todas.
