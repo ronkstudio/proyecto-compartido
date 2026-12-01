@@ -56,7 +56,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Cena con fado en vivo.": "生のファドを聴きながら夕食。",
 "Un pastel de nata recién salido.": "焼きたてのパステル・デ・ナタ。",
 "Mariscos y un prego de postre.": "シーフードと、デザート代わりのプレゴ。",
-"Día 3 · todo el día": "3日目・終日",
 "Tren desde Rossio. Comprá la entrada antes.": "ロシオから電車。入場券は事前に購入を。",
 "Un café en el Chiado.": "シアードでコーヒーを。",
 "Fado en una tasca chiquita.": "小さなタスカでファドを。",

@@ -56,7 +56,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Cena con fado en vivo.": "Dinner with live fado.",
 "Un pastel de nata recién salido.": "A pastel de nata straight from the oven.",
 "Mariscos y un prego de postre.": "Seafood and a prego for dessert.",
-"Día 3 · todo el día": "Day 3 · all day",
 "Tren desde Rossio. Comprá la entrada antes.": "Train from Rossio. Buy your ticket in advance.",
 "Un café en el Chiado.": "A coffee in the Chiado.",
 "Fado en una tasca chiquita.": "Fado in a tiny tasca.",

@@ -61,7 +61,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un café en la confitería de 1894.": "1894年創業の菓子店でコーヒーを。",
 "Subí para el atardecer.": "夕日の時間に上りましょう。",
 "Una caipirinha en un quiosco de la playa.": "ビーチのキオスクでカイピリーニャを。",
-"Día 1 · atardecer": "1日目 · 夕暮れ",
 "El atardecer más aplaudido de Río.": "リオでいちばん拍手が起こる夕日。",
 "Chopp y bolinhos en Leblon.": "レブロンでショッピ（生ビール）とボリーニョ。",
 "Samba en la calle; mirá qué días hay rueda.": "路上のサンバ。ホーダ（演奏の輪）がある曜日を確認して。",

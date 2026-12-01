@@ -61,7 +61,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un café en la confitería de 1894.": "在1894年开业的甜品店喝杯咖啡。",
 "Subí para el atardecer.": "上去看日落。",
 "Una caipirinha en un quiosco de la playa.": "在海滩小亭来一杯凯匹林纳。",
-"Día 1 · atardecer": "第1天 · 日落",
 "El atardecer más aplaudido de Río.": "里约最受掌声欢迎的日落。",
 "Chopp y bolinhos en Leblon.": "在莱布伦喝生啤配炸丸子。",
 "Samba en la calle; mirá qué días hay rueda.": "街头桑巴；看看哪几天有桑巴圈。",

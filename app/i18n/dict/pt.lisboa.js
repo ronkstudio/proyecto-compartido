@@ -56,7 +56,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Cena con fado en vivo.": "Jantar com fado ao vivo.",
 "Un pastel de nata recién salido.": "Um pastel de nata acabado de sair.",
 "Mariscos y un prego de postre.": "Marisco e um prego de sobremesa.",
-"Día 3 · todo el día": "Dia 3 · todo o dia",
 "Tren desde Rossio. Comprá la entrada antes.": "Comboio do Rossio. Compra o bilhete antes.",
 "Un café en el Chiado.": "Um café no Chiado.",
 "Fado en una tasca chiquita.": "Fado numa tasca pequenina.",

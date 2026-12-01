@@ -680,7 +680,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un hotel chico en un palacio medieval, junto a la plaza de Sant Felip Neri.": "サン・フェリップ・ネリ広場のそば、中世の邸宅にある小さなホテル。",
 "Muy tranquilo para estar en el Gòtic.": "ゴシック地区にしてはとても静か。",
 "Un hotel de diseño con pileta en la terraza, al pie de Montjuïc.": "モンジュイックのふもと、屋上プール付きのデザインホテル。",
-"Buena relación precio-calidad.": "コスパがいい。",
 "Un hotel en un palacio del siglo XIX, con pileta en el patio, a pasos de la Plaça de Catalunya.": "19世紀の邸宅を使ったホテル。中庭にプールがあり、カタルーニャ広場のすぐそば。",
 "Muy céntrico.": "とても中心部。",
 "La calle peatonal de las grandes cadenas de ropa, entre la Plaça de Catalunya y la catedral.": "カタルーニャ広場と大聖堂の間の歩行者天国。大手アパレルチェーンが並ぶ。",
