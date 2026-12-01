@@ -183,5 +183,14 @@ window.CITY_COORDS.bangkok = {
   "kidzania-bangkok": [13.74677, 100.53517],
   "safari-world": [13.86502, 100.70306],
   "museo-de-los-ninos-de-bangkok": [13.80342, 100.55071],
-  "dream-world": [13.99095, 100.67518]
+  "dream-world": [13.99095, 100.67518],
+  "manohra-cruises": [13.70430, 100.49209],
+  "chao-phraya-sky-park": [13.73897, 100.49850],
+  "clase-de-cocina-del-mandarin-oriental": [13.72389, 100.51415],
+  "central-embassy": [13.74401, 100.54670],
+  "gaysorn-village": [13.74510, 100.54073],
+  "emporium": [13.73020, 100.56889],
+  "platinum-fashion-mall": [13.75001, 100.53939],
+  "elephants-world": [14.13828, 99.32327],
+  "the-oriental-spa": [13.72389, 100.51415]
 };
