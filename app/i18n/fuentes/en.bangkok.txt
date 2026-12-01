@@ -151,7 +151,7 @@
 151|Carry your passport or a copy: it's sometimes requested at checkpoints and in clubs.
 152|To enter Thailand
 153|Visa-free, for 30 days
-154|Since 15 September 2026, passports from Spain, Italy, France, the United States and many other countries can enter visa-free for up to 30 days for tourism. You can ask for an extension at an immigration office.
+154|Since 15 September 2026, passports from Spain, Italy, the United States and many other countries can enter visa-free for up to 30 days for tourism. You can ask for an extension at an immigration office.
 155|Argentina, Brazil, Chile and Peru
 156|They have agreements with Thailand that allow longer visa-free stays. Confirm the number of days with the Thai embassy in your country before you travel.
 157|Colombia, Mexico and Uruguay are not on the new 30-day list. If your country isn't on it, check with the Thai embassy whether you need a visa: it's applied for online through Thailand's e-visa system.
@@ -505,7 +505,7 @@
 505|Specialty coffee roasted on site, in Ari, Bangkok's café neighborhood.
 506|Afterwards, wander the streets of Ari: there are cafés and food on every corner.
 507|Thailand's most famous dessert chain, with its shaved-ice kakigori and toast with ice cream.
-508|There are several branches; the Siam Square one is the one in this listing.
+508|There are several branches; the one in this listing is in Siam Paragon.
 509|Entirely vegan Thai cooking, with curry, pad thai and stir-fries, near Asok.
 510|Ideal for trying the classic dishes without meat.
 511|A vegan café and restaurant with breakfasts, bowls and Thai dishes.
@@ -514,8 +514,8 @@
 514|For something light before going out.
 515|A tiny vegan spot in the backpacker area, with home-style Thai food.
 516|A few steps from Khao San, to escape the noise.
-517|Thai and Chinese vegan food in Chinatown, with dishes that imitate meat.
-518|Good for lunch while you explore Chinatown.
+517|Thai and Chinese vegan food in the Phenix mall in Pratunam, with dishes that imitate meat.
+518|Good for lunch while you explore the Pratunam markets.
 519|Food markets
 520|Bangkok's cleanest and tidiest fruit and food market: mangoes, durians, curries to take away and food stalls with seating.
 521|It's opposite Chatuchak market: do both on the same day.
@@ -857,3 +857,4 @@
 857|Nakhon Ratchasima Province
 858|Rayong Province
 859|Avis Thailand
+860|Tha Phra – Lak Song

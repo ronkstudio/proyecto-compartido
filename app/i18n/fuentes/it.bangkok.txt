@@ -151,7 +151,7 @@
 151|Porta il passaporto o una copia: a volte lo chiedono ai controlli e in discoteca.
 152|Per entrare in Thailandia
 153|Senza visto, per 30 giorni
-154|Dal 15 settembre 2026 i passaporti di Spagna, Italia, Francia, Stati Uniti e molti altri paesi entrano senza visto fino a 30 giorni per turismo. Si può chiedere una proroga in un ufficio immigrazione.
+154|Dal 15 settembre 2026 i passaporti di Spagna, Italia, Stati Uniti e molti altri paesi entrano senza visto fino a 30 giorni per turismo. Si può chiedere una proroga in un ufficio immigrazione.
 155|Argentina, Brasile, Cile e Perù
 156|Hanno accordi con la Thailandia che permettono soggiorni più lunghi senza visto. Conferma i giorni con l'ambasciata thailandese nel tuo paese prima di partire.
 157|Colombia, Messico e Uruguay non sono nella nuova lista dei 30 giorni. Se il tuo paese non c'è, chiedi all'ambasciata thailandese se ti serve il visto: si richiede online con il sistema di visti elettronici della Thailandia.
@@ -505,7 +505,7 @@
 505|Caffè specialty tostato sul posto, ad Ari, il quartiere dei caffè di Bangkok.
 506|Poi gira per le strade di Ari: ci sono caffè e cibo a ogni angolo.
 507|La catena di dolci più famosa della Thailandia, con il kakigori di ghiaccio tritato e i toast con gelato.
-508|Ci sono varie sedi; quella di Siam Square è quella di questa scheda.
+508|Ci sono varie sedi; quella di questa scheda è al Siam Paragon.
 509|Cucina thailandese totalmente vegana, con curry, pad thai e saltati, vicino ad Asok.
 510|Ideale per provare i piatti tipici senza carne.
 511|Un caffè e ristorante vegano con colazioni, bowl e piatti thailandesi.
@@ -514,8 +514,8 @@
 514|Per mangiare qualcosa di leggero prima di uscire.
 515|Un localino vegano nella zona dei backpacker, con cucina thailandese casalinga.
 516|A due passi da Khao San, per sfuggire al rumore.
-517|Cibo vegano thailandese e cinese a Chinatown, con piatti che imitano la carne.
-518|Buono per pranzo mentre giri per Chinatown.
+517|Cibo vegano thailandese e cinese nel centro commerciale Phenix di Pratunam, con piatti che imitano la carne.
+518|Buono per pranzo mentre giri per i mercati di Pratunam.
 519|Mercati del cibo
 520|Il mercato di frutta e cibo più pulito e ordinato di Bangkok: manghi, durian, curry da asporto e bancarelle con posti a sedere.
 521|È di fronte al mercato di Chatuchak: visitali nello stesso giorno.
@@ -857,3 +857,4 @@
 857|Provincia di Nakhon Ratchasima
 858|Provincia di Rayong
 859|Avis Thailandia
+860|Tha Phra – Lak Song

@@ -89,7 +89,7 @@
     ["comer", "Cafés y postres", "Mont Nom Sod", "Banglamphu y Khao San", "Dinso Rd, Phra Nakhon · มนต์นมสด", 1, "La lechería de toda la vida: pan tostado con manteca y leche condensada, y vasos de leche fría.", "Buen corte de la tarde, frente a la Municipalidad.", ["merienda","dulce","económico","clásico"]],
     ["comer", "Cafés y postres", "Kor Panich", "Banglamphu y Khao San", "Tanao Rd, Phra Nakhon · ก.พานิช", 1, "Una casa centenaria del arroz glutinoso con mango, el postre más famoso de Tailandia.", "Es la temporada alta del mango entre marzo y junio, pero lo tienen casi todo el año.", ["dulce","clásico","al paso"]],
     ["comer", "Cafés y postres", "Nana Coffee Roasters", "Chatuchak y Ari", "Phahon Yothin Soi 7, Phaya Thai · นานา คอฟฟี่ โรสเตอร์", 2, "Café de especialidad tostado en el lugar, en Ari, el barrio de cafés de Bangkok.", "Recorré después las calles de Ari: hay cafés y comida en cada esquina.", ["café","desayuno","especial"]],
-    ["comer", "Cafés y postres", "After You", "Siam", "Siam Square, Pathum Wan · อาฟเตอร์ ยู", 2, "La cadena de postres más famosa de Tailandia, con su kakigori de hielo raspado y tostadas con helado.", "Hay varias sucursales; la de Siam Square es la de esta ficha.", ["dulce","merienda","helado"]],
+    ["comer", "Cafés y postres", "After You", "Siam", "Siam Paragon, Rama I Rd, Pathum Wan · อาฟเตอร์ ยู", 2, "La cadena de postres más famosa de Tailandia, con su kakigori de hielo raspado y tostadas con helado.", "Hay varias sucursales; la de esta ficha es la de Siam Paragon.", ["dulce","merienda","helado"]],
 
     ["comer", "Vegano", "May Veggie Home", "Sukhumvit", "Sukhumvit Soi 16, Khlong Toei · เมย์ เวจจี้ โฮม", 1, "Cocina tailandesa totalmente vegana, con curry, pad thai y salteados, cerca de Asok.", "Ideal para probar los platos típicos sin carne.", ["vegano","económico","tradicional"]],
 
@@ -99,7 +99,7 @@
 
     ["comer", "Vegano", "Kem-Kon", "Banglamphu y Khao San", "Rambuttri Rd, Phra Nakhon · เข้ม-ข้น", 1, "Un localcito vegano en la zona mochilera, con comida tailandesa casera.", "A pasos de Khao San, para escaparse del ruido.", ["vegano","económico","mochileros"]],
 
-    ["comer", "Vegano", "So Vegan", "Chinatown y Talat Noi", "Charoen Krung Rd, Samphanthawong · โซ วีแกน", 1, "Comida vegana tailandesa y china en Chinatown, con platos que imitan la carne.", "Bueno para el almuerzo mientras recorrés Chinatown.", ["vegano","económico"]],
+    ["comer", "Vegano", "So Vegan", "Ratchaprasong", "Phenix Pratunam, Phetchaburi Rd, Ratchathewi · โซ วีแกน", 1, "Comida vegana tailandesa y china en el shopping Phenix de Pratunam, con platos que imitan la carne.", "Bueno para el almuerzo mientras recorrés los mercados de Pratunam.", ["vegano","económico"]],
 
     ["comer", "Mercados de comida", "Mercado Or Tor Kor", "Chatuchak y Ari", "Kamphaeng Phet Rd, Chatuchak · ตลาด อ.ต.ก.", 1, "El mercado de frutas y comida más limpio y prolijo de Bangkok: mangos, durianes, currys para llevar y puestos de comida para sentarse.", "Queda enfrente del mercado de Chatuchak: hacelos el mismo día.", ["mercado","al paso","económico"]],
     ["comer", "Mercados de comida", "Mercado de Wang Lang", "Thonburi y la otra orilla", "Wang Lang Rd, Bangkok Noi · ตลาดวังหลัง", 1, "Un mercado de calle junto al hospital Siriraj, con comida tailandesa barata y casi sin turistas.", "Cruzá en el barquito desde el muelle de Tha Chang.", ["mercado","al paso","económico","vida de barrio"]],

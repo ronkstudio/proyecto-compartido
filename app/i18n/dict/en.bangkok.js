@@ -148,7 +148,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Llevá el pasaporte o una copia: a veces lo piden en los controles y en los boliches.": "Carry your passport or a copy: it's sometimes requested at checkpoints and in clubs.",
 "Para entrar a Tailandia": "To enter Thailand",
 "Sin visa, por 30 días": "Visa-free, for 30 days",
-"Desde el 15 de septiembre de 2026, los pasaportes de España, Italia, Francia, Estados Unidos y muchos otros países entran sin visa hasta 30 días, por turismo. Se puede pedir una prórroga en una oficina de inmigración.": "Since 15 September 2026, passports from Spain, Italy, France, the United States and many other countries can enter visa-free for up to 30 days for tourism. You can ask for an extension at an immigration office.",
+"Desde el 15 de septiembre de 2026, los pasaportes de España, Italia, Estados Unidos y muchos otros países entran sin visa hasta 30 días, por turismo. Se puede pedir una prórroga en una oficina de inmigración.": "Since 15 September 2026, passports from Spain, Italy, the United States and many other countries can enter visa-free for up to 30 days for tourism. You can ask for an extension at an immigration office.",
 "Argentina, Brasil, Chile y Perú": "Argentina, Brazil, Chile and Peru",
 "Tienen acuerdos con Tailandia que permiten estadías más largas sin visa. Confirmá los días con la embajada de Tailandia en tu país antes de viajar.": "They have agreements with Thailand that allow longer visa-free stays. Confirm the number of days with the Thai embassy in your country before you travel.",
 "Colombia, México y Uruguay no figuran en la lista nueva de 30 días. Si tu país no está, consultá en la embajada de Tailandia si necesitás visa: se pide por internet en el sistema de visas electrónicas de Tailandia.": "Colombia, Mexico and Uruguay are not on the new 30-day list. If your country isn't on it, check with the Thai embassy whether you need a visa: it's applied for online through Thailand's e-visa system.",
@@ -498,7 +498,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Café de especialidad tostado en el lugar, en Ari, el barrio de cafés de Bangkok.": "Specialty coffee roasted on site, in Ari, Bangkok's café neighborhood.",
 "Recorré después las calles de Ari: hay cafés y comida en cada esquina.": "Afterwards, wander the streets of Ari: there are cafés and food on every corner.",
 "La cadena de postres más famosa de Tailandia, con su kakigori de hielo raspado y tostadas con helado.": "Thailand's most famous dessert chain, with its shaved-ice kakigori and toast with ice cream.",
-"Hay varias sucursales; la de Siam Square es la de esta ficha.": "There are several branches; the Siam Square one is the one in this listing.",
+"Hay varias sucursales; la de esta ficha es la de Siam Paragon.": "There are several branches; the one in this listing is in Siam Paragon.",
 "Cocina tailandesa totalmente vegana, con curry, pad thai y salteados, cerca de Asok.": "Entirely vegan Thai cooking, with curry, pad thai and stir-fries, near Asok.",
 "Ideal para probar los platos típicos sin carne.": "Ideal for trying the classic dishes without meat.",
 "Un café y restaurante vegano con desayunos, bowls y platos tailandeses.": "A vegan café and restaurant with breakfasts, bowls and Thai dishes.",
@@ -507,8 +507,8 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Para comer algo liviano antes de salir.": "For something light before going out.",
 "Un localcito vegano en la zona mochilera, con comida tailandesa casera.": "A tiny vegan spot in the backpacker area, with home-style Thai food.",
 "A pasos de Khao San, para escaparse del ruido.": "A few steps from Khao San, to escape the noise.",
-"Comida vegana tailandesa y china en Chinatown, con platos que imitan la carne.": "Thai and Chinese vegan food in Chinatown, with dishes that imitate meat.",
-"Bueno para el almuerzo mientras recorrés Chinatown.": "Good for lunch while you explore Chinatown.",
+"Comida vegana tailandesa y china en el shopping Phenix de Pratunam, con platos que imitan la carne.": "Thai and Chinese vegan food in the Phenix mall in Pratunam, with dishes that imitate meat.",
+"Bueno para el almuerzo mientras recorrés los mercados de Pratunam.": "Good for lunch while you explore the Pratunam markets.",
 "Mercados de comida": "Food markets",
 "El mercado de frutas y comida más limpio y prolijo de Bangkok: mangos, durianes, currys para llevar y puestos de comida para sentarse.": "Bangkok's cleanest and tidiest fruit and food market: mangoes, durians, curries to take away and food stalls with seating.",
 "Queda enfrente del mercado de Chatuchak: hacelos el mismo día.": "It's opposite Chatuchak market: do both on the same day.",
@@ -761,5 +761,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Provincia de Kanchanaburi": "Kanchanaburi Province",
 "Provincia de Nakhon Ratchasima": "Nakhon Ratchasima Province",
 "Provincia de Rayong": "Rayong Province",
-"Avis Tailandia": "Avis Thailand"
+"Avis Tailandia": "Avis Thailand",
+"Tha Phra – Lak Song": "Tha Phra – Lak Song"
 });

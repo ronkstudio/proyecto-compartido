@@ -148,7 +148,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Llevá el pasaporte o una copia: a veces lo piden en los controles y en los boliches.": "パスポートかコピーを携帯して。検問やクラブで求められることがあります。",
 "Para entrar a Tailandia": "タイへの入国",
 "Sin visa, por 30 días": "ビザなしで30日",
-"Desde el 15 de septiembre de 2026, los pasaportes de España, Italia, Francia, Estados Unidos y muchos otros países entran sin visa hasta 30 días, por turismo. Se puede pedir una prórroga en una oficina de inmigración.": "2026年9月15日から、スペイン、イタリア、フランス、アメリカなど多くの国のパスポートは観光目的なら30日までビザなしで入国できます。入国管理局で延長を申請できます。",
+"Desde el 15 de septiembre de 2026, los pasaportes de España, Italia, Estados Unidos y muchos otros países entran sin visa hasta 30 días, por turismo. Se puede pedir una prórroga en una oficina de inmigración.": "2026年9月15日から、スペイン、イタリア、アメリカなど多くの国のパスポートは観光目的なら30日までビザなしで入国できます。入国管理局で延長を申請できます。",
 "Argentina, Brasil, Chile y Perú": "アルゼンチン、ブラジル、チリ、ペルー",
 "Tienen acuerdos con Tailandia que permiten estadías más largas sin visa. Confirmá los días con la embajada de Tailandia en tu país antes de viajar.": "タイとの協定により、ビザなしで長めに滞在できます。日数は出発前に自国のタイ大使館で確認を。",
 "Colombia, México y Uruguay no figuran en la lista nueva de 30 días. Si tu país no está, consultá en la embajada de Tailandia si necesitás visa: se pide por internet en el sistema de visas electrónicas de Tailandia.": "コロンビア、メキシコ、ウルグアイは新しい30日リストに入っていません。自国が載っていない場合は、ビザが必要かタイ大使館に確認を。ビザはタイの電子ビザシステムでオンライン申請します。",
@@ -498,7 +498,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Café de especialidad tostado en el lugar, en Ari, el barrio de cafés de Bangkok.": "バンコクのカフェ街アーリーで、自家焙煎のスペシャルティコーヒー。",
 "Recorré después las calles de Ari: hay cafés y comida en cada esquina.": "そのあとアーリーの街を散策。角ごとにカフェや食べ物があります。",
 "La cadena de postres más famosa de Tailandia, con su kakigori de hielo raspado y tostadas con helado.": "タイで一番有名なデザートチェーン。かき氷とアイスのせトースト。",
-"Hay varias sucursales; la de Siam Square es la de esta ficha.": "支店は複数あり、このページはサイアム・スクエア店です。",
+"Hay varias sucursales; la de esta ficha es la de Siam Paragon.": "支店は複数あり、このページはサイアム・パラゴン店です。",
 "Cocina tailandesa totalmente vegana, con curry, pad thai y salteados, cerca de Asok.": "アソーク近くの完全ヴィーガンのタイ料理。カレー、パッタイ、炒め物。",
 "Ideal para probar los platos típicos sin carne.": "定番料理を肉なしで味わうのにぴったり。",
 "Un café y restaurante vegano con desayunos, bowls y platos tailandeses.": "朝食、ボウル、タイ料理があるヴィーガンのカフェレストラン。",
@@ -507,8 +507,8 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Para comer algo liviano antes de salir.": "夜遊びの前に軽く食べるのに。",
 "Un localcito vegano en la zona mochilera, con comida tailandesa casera.": "バックパッカー街の小さなヴィーガン食堂。家庭的なタイ料理。",
 "A pasos de Khao San, para escaparse del ruido.": "カオサンからすぐ。喧騒から逃れたいときに。",
-"Comida vegana tailandesa y china en Chinatown, con platos que imitan la carne.": "チャイナタウンのタイ・中華のヴィーガン料理。肉に似せた料理もあります。",
-"Bueno para el almuerzo mientras recorrés Chinatown.": "チャイナタウン散策中のランチに。",
+"Comida vegana tailandesa y china en el shopping Phenix de Pratunam, con platos que imitan la carne.": "プラトゥーナムのショッピングモール、フェニックスにあるタイ・中華のヴィーガン料理。肉に似せた料理もあります。",
+"Bueno para el almuerzo mientras recorrés los mercados de Pratunam.": "プラトゥーナムの市場めぐりの合間のランチに。",
 "Mercados de comida": "食の市場",
 "El mercado de frutas y comida más limpio y prolijo de Bangkok: mangos, durianes, currys para llevar y puestos de comida para sentarse.": "バンコクで一番清潔で整った果物と食の市場。マンゴー、ドリアン、持ち帰りのカレー、座って食べられる屋台。",
 "Queda enfrente del mercado de Chatuchak: hacelos el mismo día.": "チャトゥチャック市場の向かいなので同じ日に回ろう。",
@@ -761,5 +761,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Provincia de Kanchanaburi": "カーンチャナブリー県",
 "Provincia de Nakhon Ratchasima": "ナコーンラーチャシーマー県",
 "Provincia de Rayong": "ラヨーン県",
-"Avis Tailandia": "エイビス・タイ"
+"Avis Tailandia": "エイビス・タイ",
+"Tha Phra – Lak Song": "Tha Phra – Lak Song"
 });

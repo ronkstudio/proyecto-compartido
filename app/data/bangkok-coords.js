@@ -74,7 +74,7 @@ window.CITY_COORDS.bangkok = {
   "goodsouls-kitchen": [13.72392, 100.57093],
   "the-vegan-table": [13.74495, 100.55609],
   "kem-kon": [13.75987, 100.49884],
-  "so-vegan": [13.74156, 100.51122],
+  "so-vegan": [13.75086, 100.53716],
   "mercado-or-tor-kor": [13.79713, 100.54757],
   "mercado-de-wang-lang": [13.75451, 100.48596],
   "mercado-de-sam-yan": [13.73693, 100.52481],

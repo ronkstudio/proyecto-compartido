@@ -151,7 +151,7 @@
 151|Ayez votre passeport ou une copie : on le demande parfois aux contrôles et en boîte.
 152|Pour entrer en Thaïlande
 153|Sans visa, pour 30 jours
-154|Depuis le 15 septembre 2026, les passeports d'Espagne, d'Italie, de France, des États-Unis et de nombreux autres pays entrent sans visa jusqu'à 30 jours pour du tourisme. On peut demander une prolongation dans un bureau d'immigration.
+154|Depuis le 15 septembre 2026, les passeports d'Espagne, d'Italie, des États-Unis et de nombreux autres pays entrent sans visa jusqu'à 30 jours pour du tourisme. On peut demander une prolongation dans un bureau d'immigration.
 155|Argentine, Brésil, Chili et Pérou
 156|Ces pays ont des accords avec la Thaïlande qui permettent des séjours plus longs sans visa. Vérifiez le nombre de jours auprès de l'ambassade de Thaïlande dans votre pays avant de partir.
 157|La Colombie, le Mexique et l'Uruguay ne figurent pas sur la nouvelle liste des 30 jours. Si votre pays n'y est pas, demandez à l'ambassade de Thaïlande si vous avez besoin d'un visa : il se demande en ligne sur le système de visa électronique thaïlandais.
@@ -505,7 +505,7 @@
 505|Café de spécialité torréfié sur place, à Ari, le quartier des cafés de Bangkok.
 506|Ensuite, flânez dans les rues d'Ari : cafés et nourriture à chaque coin.
 507|La chaîne de desserts la plus célèbre de Thaïlande, avec son kakigori de glace pilée et ses toasts glacés.
-508|Il y a plusieurs adresses ; celle de Siam Square est celle de cette fiche.
+508|Il y a plusieurs adresses ; celle de cette fiche est à Siam Paragon.
 509|Cuisine thaïe entièrement végane, avec curry, pad thaï et sautés, près d'Asok.
 510|Idéal pour goûter les plats typiques sans viande.
 511|Un café-restaurant végane avec petits-déjeuners, bowls et plats thaïs.
@@ -514,8 +514,8 @@
 514|Pour manger léger avant de sortir.
 515|Une petite adresse végane dans le quartier des routards, avec une cuisine thaïe maison.
 516|À deux pas de Khao San, pour échapper au bruit.
-517|Cuisine végane thaïe et chinoise à Chinatown, avec des plats qui imitent la viande.
-518|Bien pour déjeuner pendant la visite de Chinatown.
+517|Cuisine végane thaïe et chinoise dans le centre commercial Phenix de Pratunam, avec des plats qui imitent la viande.
+518|Bien pour déjeuner pendant la visite des marchés de Pratunam.
 519|Marchés alimentaires
 520|Le marché de fruits et de nourriture le plus propre et le mieux tenu de Bangkok : mangues, durians, currys à emporter et stands où s'asseoir.
 521|C'est en face du marché de Chatuchak : faites les deux le même jour.
@@ -857,3 +857,4 @@
 857|Province de Nakhon Ratchasima
 858|Province de Rayong
 859|Avis Thaïlande
+860|Tha Phra – Lak Song

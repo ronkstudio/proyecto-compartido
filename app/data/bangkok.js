@@ -102,7 +102,7 @@ window.CITY_DATA.bangkok = {
     { line: "BTS Sukhumvit", color: "#77b82a", route: "Khu Khot – Kheha", useful: "Mo Chit (mercado de Chatuchak), Victory Monument, Siam, Chit Lom, Nana, Asok, Phrom Phong, Thong Lo y Ekkamai" },
     { line: "BTS Silom", color: "#00714a", route: "National Stadium – Bang Wa", useful: "National Stadium (Jim Thompson y MBK), Siam, Sala Daeng (Silom y Lumphini), Chong Nonsi y Saphan Taksin (muelle de los barcos)" },
     { line: "BTS Gold", color: "#c2a04a", route: "Krung Thon Buri – Khlong San", useful: "Charoen Nakhon, frente a ICONSIAM" },
-    { line: "MRT Azul", color: "#1e4b9c", route: "Circular", useful: "Wat Mangkon (Chinatown), Sanam Chai (Wat Pho y el Gran Palacio), Hua Lamphong, Sam Yan, Si Lom, Lumphini, Sukhumvit, Phra Ram 9 y Chatuchak Park" },
+    { line: "MRT Azul", color: "#1e4b9c", route: "Tha Phra – Lak Song", useful: "Wat Mangkon (Chinatown), Sanam Chai (Wat Pho y el Gran Palacio), Hua Lamphong, Sam Yan, Si Lom, Lumphini, Sukhumvit, Phra Ram 9 y Chatuchak Park" },
     { line: "MRT Púrpura", color: "#6b3a96", route: "Khlong Bang Phai – Tao Poon", useful: "El norte de la ciudad y Nonthaburi; combina con la azul en Tao Poon" },
     { line: "MRT Amarilla", color: "#e2b20b", route: "Lat Phrao – Samrong", useful: "El este de la ciudad, en monorriel; combina con la azul en Lat Phrao" },
     { line: "MRT Rosa", color: "#e4007c", route: "Nonthaburi Civic Center – Min Buri", useful: "El norte, en monorriel; combina con la Línea Roja Oscura en Lak Si y con la púrpura en Nonthaburi Civic Center" },
@@ -183,7 +183,7 @@ window.CITY_DATA.bangkok = {
   /* ───────────── INFO PRÁCTICA ───────────── */
   practical: [
     { icon: "🛂", title: "Para entrar a Tailandia", items: [
-      { t: "Sin visa, por 30 días", d: "Desde el 15 de septiembre de 2026, los pasaportes de España, Italia, Francia, Estados Unidos y muchos otros países entran sin visa hasta 30 días, por turismo. Se puede pedir una prórroga en una oficina de inmigración." },
+      { t: "Sin visa, por 30 días", d: "Desde el 15 de septiembre de 2026, los pasaportes de España, Italia, Estados Unidos y muchos otros países entran sin visa hasta 30 días, por turismo. Se puede pedir una prórroga en una oficina de inmigración." },
       { t: "Argentina, Brasil, Chile y Perú", d: "Tienen acuerdos con Tailandia que permiten estadías más largas sin visa. Confirmá los días con la embajada de Tailandia en tu país antes de viajar." },
       { t: "Otros países", d: "Colombia, México y Uruguay no figuran en la lista nueva de 30 días. Si tu país no está, consultá en la embajada de Tailandia si necesitás visa: se pide por internet en el sistema de visas electrónicas de Tailandia." },
       { t: "Tarjeta de llegada digital (TDAC)", d: "Hay que completarla gratis en la web oficial de inmigración en los tres días antes de llegar. Te mandan un código QR: guardalo en el celular. No pagues en webs que la cobran." }

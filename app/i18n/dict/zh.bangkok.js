@@ -148,7 +148,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Llevá el pasaporte o una copia: a veces lo piden en los controles y en los boliches.": "随身带护照或复印件：检查时和进夜店有时会要。",
 "Para entrar a Tailandia": "入境泰国",
 "Sin visa, por 30 días": "免签30天",
-"Desde el 15 de septiembre de 2026, los pasaportes de España, Italia, Francia, Estados Unidos y muchos otros países entran sin visa hasta 30 días, por turismo. Se puede pedir una prórroga en una oficina de inmigración.": "自2026年9月15日起，西班牙、意大利、法国、美国等许多国家的护照可免签入境旅游最多30天。可在移民局办理延期。",
+"Desde el 15 de septiembre de 2026, los pasaportes de España, Italia, Estados Unidos y muchos otros países entran sin visa hasta 30 días, por turismo. Se puede pedir una prórroga en una oficina de inmigración.": "自2026年9月15日起，西班牙、意大利、美国等许多国家的护照可免签入境旅游最多30天。可在移民局办理延期。",
 "Argentina, Brasil, Chile y Perú": "阿根廷、巴西、智利和秘鲁",
 "Tienen acuerdos con Tailandia que permiten estadías más largas sin visa. Confirmá los días con la embajada de Tailandia en tu país antes de viajar.": "这些国家与泰国有协议，可免签停留更久。出发前向本国的泰国大使馆确认天数。",
 "Colombia, México y Uruguay no figuran en la lista nueva de 30 días. Si tu país no está, consultá en la embajada de Tailandia si necesitás visa: se pide por internet en el sistema de visas electrónicas de Tailandia.": "哥伦比亚、墨西哥和乌拉圭不在新的30天名单上。如果你的国家不在名单上，请向泰国大使馆咨询是否需要签证：签证可在泰国电子签证系统网上申请。",
@@ -498,7 +498,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Café de especialidad tostado en el lugar, en Ari, el barrio de cafés de Bangkok.": "在曼谷的咖啡馆聚集区阿里现场烘焙的精品咖啡。",
 "Recorré después las calles de Ari: hay cafés y comida en cada esquina.": "之后逛逛阿里的街道：每个街角都有咖啡馆和美食。",
 "La cadena de postres más famosa de Tailandia, con su kakigori de hielo raspado y tostadas con helado.": "泰国最有名的甜品连锁店，有刨冰和冰淇淋吐司。",
-"Hay varias sucursales; la de Siam Square es la de esta ficha.": "有好几家分店；本条目是暹罗广场那家。",
+"Hay varias sucursales; la de esta ficha es la de Siam Paragon.": "有好几家分店；本条目是暹罗百丽宫那家。",
 "Cocina tailandesa totalmente vegana, con curry, pad thai y salteados, cerca de Asok.": "完全纯素的泰国菜，有咖喱、炒河粉和炒菜，在阿索克附近。",
 "Ideal para probar los platos típicos sin carne.": "想吃不含肉的经典泰国菜就来这里。",
 "Un café y restaurante vegano con desayunos, bowls y platos tailandeses.": "纯素咖啡馆兼餐厅，有早餐、碗餐和泰国菜。",
@@ -507,8 +507,8 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Para comer algo liviano antes de salir.": "出去玩之前吃点清淡的。",
 "Un localcito vegano en la zona mochilera, con comida tailandesa casera.": "背包客区的小纯素店，做家常泰国菜。",
 "A pasos de Khao San, para escaparse del ruido.": "离考山路几步，可以躲开喧闹。",
-"Comida vegana tailandesa y china en Chinatown, con platos que imitan la carne.": "唐人街的泰式和中式纯素料理，有仿肉菜。",
-"Bueno para el almuerzo mientras recorrés Chinatown.": "逛唐人街时吃午餐的好去处。",
+"Comida vegana tailandesa y china en el shopping Phenix de Pratunam, con platos que imitan la carne.": "水门Phenix商场里的泰式和中式纯素料理，有仿肉菜。",
+"Bueno para el almuerzo mientras recorrés los mercados de Pratunam.": "逛水门市场时吃午餐的好去处。",
 "Mercados de comida": "美食市场",
 "El mercado de frutas y comida más limpio y prolijo de Bangkok: mangos, durianes, currys para llevar y puestos de comida para sentarse.": "曼谷最干净整洁的水果和美食市场：芒果、榴莲、外带咖喱，还有可以坐下吃的摊位。",
 "Queda enfrente del mercado de Chatuchak: hacelos el mismo día.": "在乍都乍市场对面：同一天去两个地方。",
@@ -761,5 +761,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Provincia de Kanchanaburi": "北碧府",
 "Provincia de Nakhon Ratchasima": "呵叻府",
 "Provincia de Rayong": "罗勇府",
-"Avis Tailandia": "安飞士泰国"
+"Avis Tailandia": "安飞士泰国",
+"Tha Phra – Lak Song": "Tha Phra – Lak Song"
 });
