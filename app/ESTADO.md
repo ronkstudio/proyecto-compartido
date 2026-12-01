@@ -8,6 +8,7 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 
 ## Últimos cambios
 
+- 01/12 · #264 · Buenos Aires suma el barrio Parque Chas: el laberinto, la fuente, cinco plazas (con los nombres que usan los vecinos), La Vuelta Café, MalaTesta Libros, bares de vinos, la Feria de la Fuente, un club y almacenes, kioscos y supermercados del barrio (tipos nuevos).
 - 01/12 · #262 · Bangkok con más opciones por precio: 9 lugares nuevos (crucero en barcaza, clase de cocina y spa del Mandarin Oriental, 3 shoppings de lujo, Platinum, Elephants World y el Chao Phraya Sky Park) y 9 ferias y mercados pasan a gratis según la regla nueva. Quedan huecos anotados en las fuentes.
 - 01/12 · #260 · Regla única de qué mide cada nivel de precio (README) y precio para los 113 lugares que no tenían (compras de 8 ciudades, excursiones de Madrid y dos templos), para que aparezcan en el filtro de precio.
 - 01/12 · #258 · Bangkok, ciudad 14: 185 lugares ubicados con OpenStreetMap (nombre en tailandés para el taxista), 10 líneas de tren aéreo, metro y trenes con 191 estaciones, ayuda, 9 embajadas (a Uruguay la atiende Kuala Lumpur), "Hoy", traducciones a los 7 idiomas, 72 fotos, colores de río al atardecer y taxi rosa e intro propia (Wat Arun, el río y un tuk-tuk). Se tradujo "Mucho calor…" del clima, que faltaba en todas las ciudades.
@@ -17,7 +18,6 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 - 28/11 · #249 · Pekín con más para hacer: 57 lugares y actividades nuevos (teatros, ópera, museos para chicos, parques, caminatas, esquí, paseos, bares con música, librerías y comida), de 165 a 222 lugares y de 67 a 95 con foto; acrobacia diaria en "Hoy".
 - 28/11 · #247 · Pekín, ciudad 12: 165 lugares ubicados con su nombre en chino, 15 líneas de metro, ayuda, embajadas, "Hoy", traducciones a los 7 idiomas, 67 fotos, colores rojo y dorado e intro propia (la puerta de Tiananmen y el nombre como sello).
 - 23/11 · #244 · 404 fotos más, revisadas una por una (`herramientas/ciudad/fotos4.js` y búsquedas a mano con el nombre local): de 1.418 a 1.822 lugares con foto. Entre otras, el Reichstag, la Iglesia del Recuerdo, la Opéra Bastille, el Altar de la Patria y 63 de los 92 tours.
-- 22/11 · #242 · 259 fotos nuevas de Wikidata (`herramientas/ciudad/fotos3.js`), revisadas una por una: de 1.159 a 1.418 lugares con foto. Entre otras, Cristo Redentor y Torre de Belém, que no tenían.
 
 ## Decidido
 
@@ -46,7 +46,7 @@ Todas tienen la misma estructura: lugares en 9 categorías, mapa con puntos de a
 
 | Ciudad | Lugares | "Hoy" | Fuentes | Lo que le falta |
 |---|---|---|---|---|
-| Buenos Aires (`caba`) | 565 | Agenda oficial automática + agenda fija | `docs/fuentes-de-informacion.md` | Fotos de restaurantes, bares y hoteles; unas 45 ubicaciones aproximadas; el consulado general de Uruguay (va la embajada); no entró en la revisión de que sigan abiertos (#179) |
+| Buenos Aires (`caba`) | 588 | Agenda oficial automática + agenda fija | `docs/fuentes-de-informacion.md` | Fotos de restaurantes, bares y hoteles; unas 45 ubicaciones aproximadas; el consulado general de Uruguay (va la embajada); no entró en la revisión de que sigan abiertos (#179) |
 | Berlín | 400 | Agenda oficial automática + agenda fija | `docs/fuentes-berlin.md` | Capas de zonas y límites de barrios en el mapa; fotos; confirmar Brotquelle para volver a ponerle sin TACC |
 | París | 249 | Agenda oficial automática + agenda fija | — | Capas de zonas; fotos; el pago con tarjeta en el metro sale de la prensa |
 | Roma | 245 | Agenda fija (no hay agenda oficial legible) | `docs/fuentes-roma.md` | Capas de zonas; fotos de comida y noche |

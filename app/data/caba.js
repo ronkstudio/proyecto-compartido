@@ -756,6 +756,7 @@ window.CITY_DATA.caba = {
     { name: "Belgrano", vibe: "Residencial y arbolado", desc: "Barrio Chino, las Barrancas, museos chicos y vida de barrio acomodado.", stay: "Tranquilo y con subte D, pero lejos del centro histórico." },
     { name: "Villa Crespo", vibe: "Auténtico y en ascenso", desc: "Outlets, bodegones, cocina de Medio Oriente y bares nuevos, pegado a Palermo.", stay: "Alternativa más económica a Palermo." },
     { name: "Chacarita", vibe: "El nuevo polo gastronómico", desc: "Vermuterías, restaurantes de moda y el cementerio de Gardel.", stay: "Para repetidores que buscan algo menos turístico." },
+    { name: "Parque Chas", vibe: "El barrio laberinto", desc: "Calles curvas y concéntricas con nombres de ciudades europeas, la fuente con el mapa del barrio, plazas tranquilas, un café de especialidad y una librería independiente.", stay: "Barrio residencial y tranquilo, con subte B en De los Incas." },
     { name: "Retiro", vibe: "Señorial y de paso", desc: "Plaza San Martín, palacios y embajadas, junto a las terminales de tren y micros.", stay: "La parte alta (Plaza San Martín, Arroyo) es muy linda; evitá los alrededores de la terminal." },
     { name: "Almagro", vibe: "Tango y vida de barrio", desc: "Milongas, teatro independiente, Las Violetas y el Abasto de Gardel.", stay: "Barrio porteño de verdad, bien conectado por subte A y B." }
   ],

@@ -1125,6 +1125,8 @@ window.I18N_FULL = {
 "Monto en euros": "Montant en euros",
 "Transporte y aeropuertos": "Transports et aéroports",
 "Mucho calor: museos al mediodía, parques al atardecer.": "Très chaud : musées à midi, parcs au coucher du soleil.",
+"Almacenes y kioscos": "Épiceries et kiosques",
+"Supermercados": "Supermarchés",
 "Siempre hay fila, pero avanza rápido.": "Il y a toujours la queue, mais elle avance vite.",
 "Reservá o llegá temprano.": "Réservez ou arrivez tôt.",
 "Reservá para el atardecer.": "Réservez pour le coucher du soleil.",

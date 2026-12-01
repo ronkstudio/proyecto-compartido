@@ -1124,6 +1124,8 @@ window.I18N_FULL = {
 "Monto en euros": "欧元金额",
 "Transporte y aeropuertos": "交通与机场",
 "Mucho calor: museos al mediodía, parques al atardecer.": "天气很热：中午去博物馆，傍晚去公园。",
+"Almacenes y kioscos": "杂货店和小卖部",
+"Supermercados": "超市",
 "Siempre hay fila, pero avanza rápido.": "总是要排队，但很快。",
 "Reservá o llegá temprano.": "预订或早点到。",
 "Reservá para el atardecer.": "预订日落时段。",

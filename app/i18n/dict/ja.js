@@ -1124,6 +1124,8 @@ window.I18N_FULL = {
 "Monto en euros": "ユーロでの金額",
 "Transporte y aeropuertos": "交通機関と空港",
 "Mucho calor: museos al mediodía, parques al atardecer.": "とても暑い日：昼は博物館、夕方は公園へ。",
+"Almacenes y kioscos": "食料品店・キオスク",
+"Supermercados": "スーパーマーケット",
 "Siempre hay fila, pero avanza rápido.": "いつも行列ですが、進むのは早いです。",
 "Reservá o llegá temprano.": "予約するか早めに。",
 "Reservá para el atardecer.": "夕暮れの時間に予約を。",

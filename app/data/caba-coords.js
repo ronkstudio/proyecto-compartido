@@ -303,5 +303,30 @@ window.CITY_COORDS.caba = {
   "unicenter": [-34.5087, -58.5266], // aprox.
   "tecnopolis": [-34.56, -58.508], // aprox.
   "parque-de-la-costa": [-34.4196, -58.579], // aprox.
-  "republica-de-los-ninos": [-34.888, -58.017] // aprox.
+  "republica-de-los-ninos": [-34.888, -58.017], // aprox.
+  /* Parque Chas (tarjeta #264): OpenStreetMap, 1/12/2026 */
+  "laberinto-de-parque-chas": [-34.58325, -58.47985],
+  "fuente-de-parque-chas-sopa-de-piedra": [-34.58247, -58.47925],
+  "plaza-exodo-jujeno": [-34.58300, -58.48113],
+  "plaza-doctor-alfred-nobel-plaza-hamburgo": [-34.58777, -58.48440],
+  "plaza-capitan-domingo-fidel-sarmiento-plaza-gamarra": [-34.58227, -58.47782],
+  "plazoleta-andres-chazarreta": [-34.58731, -58.48092],
+  "tanque-con-forma-de-barco": [-34.58630, -58.48199],
+  "malatesta-libros": [-34.58423, -58.48233],
+  "la-vuelta-cafe": [-34.58425, -58.48239],
+  "mabra": [-34.58361, -58.47810],
+  "la-tia-meche": [-34.58568, -58.47826],
+  "zapallo-cosmo": [-34.58389, -58.48279],
+  "apotheke": [-34.58599, -58.48034],
+  "feria-de-la-fuente": [-34.58232, -58.47932],
+  "club-el-trebol": [-34.58342, -58.48106],
+  "la-cabana-sorianita": [-34.58287, -58.47617],
+  "fiambreria-la-estancia": [-34.58665, -58.48171],
+  "maxikiosco-parque-chas": [-34.58112, -58.47464],
+  "las-24-horas": [-34.58283, -58.47668],
+  "dia-market-gamarra": [-34.58298, -58.47686],
+  "supermercado-cba": [-34.58430, -58.47898],
+  "jiang-rong": [-34.58515, -58.47897],
+  "supermercado-hugo": [-34.58311, -58.47704]
+
 };
