@@ -1,0 +1,81 @@
+# Fuentes de Bangkok (tarjeta #258)
+
+De dónde sale cada dato de Bangkok en la guía. Revisado el 1/12/2026.
+
+## Entrar a Tailandia
+
+- tatnews.org (Autoridad de Turismo de Tailandia), nota del 9/2026 «Thailand introduces new 30-day and 15-day visa exemption rules from 15 September»:
+  - Desde el 15/9/2026, ingreso sin visa por 30 días para 60 países, entre ellos España, Italia, Francia y Estados Unidos. Reemplaza al régimen de 60 días.
+  - Los acuerdos bilaterales dan "90, 30 o 14 días", pero la nota no dice qué países. Por eso en la guía Argentina, Brasil, Chile y Perú van con "estadías más largas: confirmalo con la embajada", sin número de días.
+  - Colombia, México y Uruguay no figuran en la lista de 30 días: la guía dice que consulten si necesitan visa.
+  - La prensa (Visas News, Travel and Tour World y otras) solo se usó para encontrar la nota.
+- Tarjeta de llegada digital (TDAC): aviso de la Embajada de Tailandia en Buenos Aires (buenos-aires.thaiembassy.org, 7/8/2025): obligatoria desde el 1/5/2025 y se completa en los 3 días antes de llegar. La web tdac.immigration.go.th no se pudo leer (responde vacía a los programas): **confirmar a mano**.
+
+## Moverse
+
+- Metro MRT: metro.bemplc.co.th/EMV-Contactless.aspx y Legacy-Transition.aspx (leídas el 1/12/2026): pago con tarjeta de crédito Visa, Mastercard o UnionPay sin contacto en las líneas azul y púrpura; débito solo de algunos bancos tailandeses; las tarjetas viejas del MRT dejaron de funcionar el 1/6/2026.
+- Tren aéreo BTS: bts.co.th no explica cómo pagar (se leyó el 1/12/2026). Lo de boleto de un viaje y tarjeta Rabbit, y que la tarjeta del banco recién se anunció para 2027, sale de la prensa (Nation Thailand y Pattaya Mail, 2026) y del informe anual de BTS Group. **Confirmar a mano en las estaciones.**
+- Airport Rail Link (Suvarnabhumi – Makkasan – Phaya Thai): prensa de 7/2026 (Nation Thailand). srtet.co.th solo describe las líneas rojas; de ahí sale el enlace de la Línea Roja.
+- Líneas y estaciones: relaciones de OpenStreetMap del 1/12/2026 (BTS Sukhumvit, Silom y Gold; MRT azul, púrpura, amarilla y rosa; Airport Rail Link; líneas rojas oscura y clara): 194 estaciones, con su nombre en inglés (`name:en`).
+- Uber no funciona en Tailandia (se fue en 2018, comprado por Grab): por eso no aparece.
+
+## Emergencias y ayuda
+
+- Policía turística 1155 (24 horas): tatnews.org/visitor-information. Línea de la Autoridad de Turismo 1672: tatnews.org.
+- Policía 191, ambulancia 1669 y bomberos 199: números nacionales de Tailandia (conocidos; confirmar si cambian).
+- Comisarías, hospitales con guardia (emergency=yes) y oficinas de información turística: OpenStreetMap (amenity=police, amenity=hospital, tourism=information), 1/12/2026.
+
+## Embajadas
+
+| País | Fuente de la dirección |
+|---|---|
+| Argentina | etail.cancilleria.gob.ar (web oficial) |
+| Brasil | Lista oficial de la cancillería tailandesa (Diplomatic and Consular List, junio de 2026, image.mfa.go.th): la web de la embajada no cargó |
+| Chile | chile.gob.cl/tailandia ("¿Dónde estamos?") |
+| Colombia | Lista oficial de la cancillería tailandesa (junio de 2026): la web de la embajada respondió con error 403 |
+| España | exteriores.gob.es/Embajadas/bangkok |
+| Italia | ambbangkok.esteri.it |
+| México | embamex.sre.gob.mx/tailandia (leída en el navegador) |
+| Perú | Lista oficial de la cancillería tailandesa (junio de 2026): gob.pe bloquea a los programas |
+| Uruguay | No tiene embajada en Tailandia: la lista oficial tailandesa dice que la atiende la de Kuala Lumpur. Va como canal en Info > Ayuda, no como punto en el mapa |
+| Estados Unidos | th.usembassy.gov (leída en el navegador) |
+
+La ubicación de cada una sale de OpenStreetMap (office=diplomatic), 1/12/2026.
+
+## Lugares y ubicaciones
+
+- Cada lugar se buscó en OpenStreetMap (Nominatim, 1/12/2026) por su nombre en tailandés, en inglés o con la calle, con `herramientas/ciudad/geobangkok.pl`, y se aceptó cuando cayó en el distrito (khet) de la dirección. Los dudosos se revisaron a mano (correcciones en el archivo de trabajo, no en el repositorio).
+- En las cadenas, la sucursal es la de la ficha: Supanniga Eating Room (Sathorn), Baan Khanitha (Suan Phlu), Lub d (Siam), May Veggie Home (Sukhumvit 16), Health Land (Sathorn), Jodd Fairs (Ratchada).
+- **Se sacaron** porque no aparecieron en OpenStreetMap o caían en otro lugar: Parque Benjasiri, los fideos de bote de Victory Monument, Sorn, Nusara, Roots, ThreeSixty, Capella, Ariyasom Villa, Sala Rattanakosin, Baipai, Sor Vorapin, Rock Domain, Let's Relax de Siam Square One, Divana, Bed Station Hostel, el golf de Thana City y Brown Sugar (tiene dos direcciones distintas en el mapa).
+- También se sacaron Broccoli Revolution, Ethos y Veganerie (no hay fuente de que sean vegetarianos) y el mercado del tren de Ratchada (lo reemplazó Jodd Fairs Ratchada).
+- Sin punto fijo en el mapa: crucero con cena, bici de noche, tuk-tuk de noche, clase de cocina en Chinatown, tour de comida por Chinatown y paseo por la ciudad vieja. El barco turístico y el paseo por los canales van en el muelle Tha Chang.
+- Nombres en tailandés de la dirección: se confirmaron con la búsqueda en OpenStreetMap cuando el lugar apareció por ese nombre; los demás (sobre todo bares y restaurantes) son una transcripción para mostrarle al taxista.
+
+## Dietas
+
+- Solo veganos con fuente: OpenStreetMap (`diet:vegan=only`), consulta del 1/12/2026 con `herramientas/ciudad/dietas.pl`: May Veggie Home, Goodsouls Kitchen, The Vegan Table, Kem-Kon y So Vegan (Chinatown). Ningún sin TACC con fuente.
+
+## Hoy
+
+- Mercado de fin de semana de Chatuchak, completo sábados y domingos: chatuchakmarket.org/opening-times (1/12/2026).
+- Peleas de muay thai todos los días en el estadio Rajadamnern: rajadamnern.com (1/12/2026).
+- Mercado flotante de Amphawa, de viernes a domingo: tourismthailand.org/Attraction/amphawa-floating-market (leída en el navegador, 1/12/2026).
+- La feria del Monte Dorado **no** va en "Hoy": no se encontró una fuente oficial con la fecha. Queda en la ficha y en el calendario como fecha habitual, a confirmar.
+
+## Fotos
+
+- 73 de 185 lugares, de Wikidata (foto principal P18 de un elemento a menos de 150 m del lugar; 2 km en las excursiones), revisadas una por una a ojo el 1/12/2026. Se descartaron 9: un cartel (barcazas reales), gente en primer plano (Jay Fai, Sea Life), interiores o edificios que no son el lugar (Casa Kamthieng, Red Sky, Chakrabongse Villas, Novotel, Terminal 21, EmQuartier).
+- Las de menos de 960 px van con "!" adelante (9 fotos).
+
+## Direcciones web
+
+- Se abrieron una por una el 1/12/2026 (las que bloquean a los programas, en el navegador): aeropuertos (airportthai.co.th), BTS, MRT, Línea Roja (srtet.co.th), Grab, AIS, True, Hertz y Avis Tailandia, tatnews.org, tourismthailand.org y las pantallas de check-in de las 10 aerolíneas.
+- Se corrigieron Qatar Airways (cki.qatarairways.com) y Singapore Airlines (travel-info/check-in), que daban error, y se cambió Thai Rent a Car (certificado de seguridad roto) por Avis Tailandia.
+- bacc.or.th (Centro de Arte y Cultura) muestra una verificación de Cloudflare antes de abrir: no se saltó; el enlace queda porque es la web oficial.
+- Apps: número del App Store y nombre en Google Play confirmados uno por uno (Grab, Bolt, Google Maps, LINE, Google Traductor, IQAir AirVisual).
+
+## Sin fuente leída (a confirmar)
+
+- Horas en que no se vende alcohol y días budistas sin venta: se dice en general, sin horas.
+- Fechas del calendario (Songkran, Loy Krathong, festival vegetariano, Visakha Bucha, feria del Monte Dorado): fechas habituales, a confirmar cada año.
+- Que la Ciudad Antigua, Safari World, KidZania y el Museo de los Niños sigan abiertos con esos nombres: confirmados en OpenStreetMap, no en sus webs.

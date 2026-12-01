@@ -143,9 +143,9 @@
       s += prang(110, 238, 22, 92, .14) + prang(290, 238, 22, 92, .2) + prang(200, 238, 40, 186, 0);
       s += '<path class="a-draw" style="' + D(.45) + '" pathLength="1" d="M40 238H360" fill="none" stroke="#f3e6d8" stroke-width="4" stroke-linecap="round"/>';
       s += '<g class="a-agua" style="' + D(.35) + '" fill="none" stroke="#7fd1c6" stroke-width="4" stroke-linecap="round"><path d="M-40 258q20-10 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0"/><path d="M-20 276q20-10 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0" opacity=".6"/></g>';
-      s += '<g class="a-tren" style="' + D(.3) + '"><path d="M236 252V214Q236 204 246 204H318Q332 204 336 216L344 252Z" fill="#e0157a"/><rect x="240" y="200" width="98" height="8" rx="4" fill="#0e2f33"/>' +
+      s += '<g class="a-tren" style="' + D(.3) + '"><g transform="translate(0 -20) scale(.9)" transform-origin="290 238"><path d="M236 252V214Q236 204 246 204H318Q332 204 336 216L344 252Z" fill="#e0157a"/><rect x="240" y="200" width="98" height="8" rx="4" fill="#0e2f33"/>' +
         '<path d="M300 212H326L332 236H300Z" fill="#0e2f33" opacity=".75"/><rect x="246" y="220" width="40" height="6" rx="3" fill="#fff" opacity=".85"/>' +
-        '<circle cx="252" cy="256" r="11" fill="#0e2f33"/><circle cx="252" cy="256" r="4" fill="#f3e6d8"/><circle cx="330" cy="256" r="11" fill="#0e2f33"/><circle cx="330" cy="256" r="4" fill="#f3e6d8"/></g>';
+        '<circle cx="252" cy="256" r="11" fill="#0e2f33"/><circle cx="252" cy="256" r="4" fill="#f3e6d8"/><circle cx="330" cy="256" r="11" fill="#0e2f33"/><circle cx="330" cy="256" r="4" fill="#f3e6d8"/></g></g>';
       return s;
     }
   };

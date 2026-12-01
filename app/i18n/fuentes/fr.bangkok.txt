@@ -13,7 +13,7 @@
 13|L'île des rois
 14|La vieille ville entre le fleuve et les canaux : le Grand Palais, Wat Pho, le Musée national, le marché aux fleurs et les embarcadères.
 15|Charmant, avec des hôtels de charme au bord du fleuve ; calme le soir.
-16|Banglamphu y Khao San
+16|Banglamphu et Khao San
 17|Routards et vieille ville
 18|La rue Khao San et ses bars, Phra Athit au bord du fleuve, le Mont d'Or, le monument de la Démocratie et des cantines de toujours.
 19|Bon marché et plein de monde pour sortir ; loin du métro aérien.
@@ -90,7 +90,7 @@
 90|Krung Thep Aphiwat – Taling Chan
 91|L'ouest de la ville, depuis la gare Krung Thep Aphiwat
 92|Métro MRT : avec votre carte bancaire
-93|Dans le métro MRT, on passe le portillon en présentant une carte Visa, Mastercard ou UnionPay sans contact. Les anciennes cartes et jetons du MRT ne sont plus utilisés depuis 2026.
+93|Dans le métro MRT, on passe le portillon en présentant une carte de crédit Visa, Mastercard ou UnionPay sans contact (les cartes de débit, seulement de certaines banques thaïlandaises). Les anciennes cartes du MRT ne sont plus utilisées depuis 2026.
 94|Métro aérien BTS : carte Rabbit ou ticket
 95|Le BTS (Skytrain) n'accepte pas encore les cartes bancaires au portillon. On paie avec un ticket à l'unité, acheté aux machines ou au guichet, ou avec la carte rechargeable Rabbit.
 96|Chaque réseau séparément
@@ -222,7 +222,7 @@
 222|Métro MRT
 223|Lignes et moyens de paiement, sur le site officiel
 224|Lignes de train et de métro
-225|Dans le métro MRT, vous passez le portillon en présentant votre carte de crédit ou de débit sans contact.
+225|Dans le métro MRT, vous passez le portillon en présentant votre carte de crédit sans contact.
 226|Dans le métro aérien BTS, on paie avec un ticket ou la carte Rabbit, en espèces.
 227|Pour aller aux temples du fleuve, le bateau est plus rapide que la voiture.
 228|Métro aérien, métro, bateaux, aéroports et Grab
@@ -843,3 +843,17 @@
 843|Demandez un étage élevé.
 844|Bon rapport qualité-prix.
 845|C'est loin : comptez une journée entière.
+846|Rooftops et marchés de nuit
+847|Temples chinois, ruelles, cafés et cuisine sur le trottoir. Touchez chaque étape pour voir le détail.
+848|Embarcadère d'ICONSIAM, Khlong San
+849|Départ du quartier de Rattanakosin
+850|Départ de Chinatown
+851|Province d'Ayutthaya
+852|Province de Samut Prakan
+853|Province de Ratchaburi
+854|Province de Samut Songkhram
+855|Province de Nonthaburi
+856|Province de Kanchanaburi
+857|Province de Nakhon Ratchasima
+858|Province de Rayong
+859|Avis Thaïlande

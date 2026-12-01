@@ -8,6 +8,7 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 
 ## Últimos cambios
 
+- 01/12 · #258 · Bangkok, ciudad 14: 185 lugares ubicados con OpenStreetMap (nombre en tailandés para el taxista), 10 líneas de tren aéreo, metro y trenes con 194 estaciones, ayuda, 9 embajadas (a Uruguay la atiende Kuala Lumpur), "Hoy", traducciones a los 7 idiomas, 73 fotos, colores de río al atardecer y taxi rosa e intro propia (Wat Arun, el río y un tuk-tuk). Se tradujo "Mucho calor…" del clima, que faltaba en todas las ciudades.
 - 30/11 · #254 · Londres: 21 fotos más revisadas a ojo (The O2, el andén 9¾, pubs, hostels, tours y paseos), de 136 a 157 de 167 lugares.
 - 30/11 · #255 · Pekín: 38 fotos más, revisadas una por una (restaurantes, tiendas, hoteles, templos y parques): de 95 a 133 lugares con foto.
 - 30/11 · #246 · Londres, ciudad 13: 167 lugares ubicados con OpenStreetMap, 13 líneas de metro con 436 estaciones (Wikidata), ayuda, 10 consulados de la lista oficial británica, "Hoy", traducciones a los 7 idiomas, 136 fotos, colores de niebla y colectivo rojo e intro propia (London Eye, Big Ben, colectivo de dos pisos y lluvia). Regla nueva para traducir "Hoy (día) no: suele cerrar…" en todas las ciudades.
@@ -17,7 +18,6 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 - 22/11 · #242 · 259 fotos nuevas de Wikidata (`herramientas/ciudad/fotos3.js`), revisadas una por una: de 1.159 a 1.418 lugares con foto. Entre otras, Cristo Redentor y Torre de Belém, que no tenían.
 - 22/11 · #240 · Decisiones del 22/11 anotadas (quedan 8 idiomas, sin cartel por ahora, sin TACC solo confirmado); Brotquelle (Berlín) y La Unión (Buenos Aires) siguen, pero sin la etiqueta sin TACC.
 - 22/11 · #238 · Río de Janeiro ya no queda en el mar en el globo (los puntos de la costa suben con su continente) y los nombres que no entran a la derecha van a la izquierda; "El mapa necesita conexión" traducido.
-- 22/11 · #189 · Ninguna pantalla se sale del ancho a 320 px (alemán y castellano, 5 ciudades): se repuso el arreglo del 15/11, que se había perdido, y se sumaron emergencias y tarjetas de Explorar; "Cerrado hoy" y el aviso sin conexión de la cotización traducidos; aviso vencido de Buenos Aires borrado.
 
 ## Decidido
 
@@ -37,7 +37,7 @@ Las decisiones del proyecto y las que faltan están en el `README.md` de la carp
 
 ## Para decidir entre Bautista y Besser
 
-1. **El nombre de la app** (al 22/11, sin decidir). La app instalada en el celular, el título y la descripción todavía dicen "Guía de Buenos Aires" / "Guía BA" (`manifest.webmanifest` e `index.html`), aunque ya son 13 ciudades.
+1. **El nombre de la app** (al 22/11, sin decidir). La app instalada en el celular, el título y la descripción todavía dicen "Guía de Buenos Aires" / "Guía BA" (`manifest.webmanifest` e `index.html`), aunque ya son 14 ciudades.
 
 ## Las ciudades
 
@@ -58,6 +58,7 @@ Todas tienen la misma estructura: lugares en 9 categorías, mapa con puntos de a
 | Tokio | 217 | Agenda fija (torneos de sumo y cerezos) | `docs/fuentes-tokio.md` | Fotos de 53 lugares; ubicación aproximada de la embajada de Uruguay (se mudó en 2023) |
 | Pekín | 222 | Agenda fija (bandera, flores del Día Nacional y acrobacia) | `docs/fuentes-pekin.md` | Fotos de 89 lugares (sobre todo restaurantes, bares y tours); límites de barrios y capas de zonas; revisar la regla de ingreso sin visa (vence el 31/12/2026) |
 | Londres | 167 | Agenda fija (mercados de Columbia Road y Maltby Street) | `docs/fuentes-londres.md` | Confirmar a mano en tfl.gov.uk lo de pagar el transporte (la web bloquea a los robots); fotos de 10 restaurantes y bares (no hay libres); capas de zonas |
+| Bangkok | 185 | Agenda fija (mercado de Chatuchak, Amphawa y muay thai en Rajadamnern) | `docs/fuentes-bangkok.md` | Fotos de 112 lugares (sobre todo restaurantes, bares, hoteles y tours); confirmar a mano cómo se paga el BTS y la tarjeta TDAC; capas de zonas y límites de barrios |
 
 La cantidad de lugares se contó el 19/11/2026 desde `data/` (lista `places` de cada ciudad). Las agendas automáticas las baja `.github/workflows/publicar-guia.yml` dos veces por día con los scripts de `herramientas/`. Solo Buenos Aires tiene las 6 capas de zonas del mapa.
 

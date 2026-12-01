@@ -1124,6 +1124,7 @@ window.I18N_FULL = {
 "Hay lluvia: buscá planes bajo techo.": "Piove: cerca programmi al coperto.",
 "Monto en euros": "Importo in euro",
 "Transporte y aeropuertos": "Trasporti e aeroporti",
+"Mucho calor: museos al mediodía, parques al atardecer.": "Molto caldo: musei a mezzogiorno, parchi al tramonto.",
 "Siempre hay fila, pero avanza rápido.": "C'è sempre la fila, ma scorre veloce.",
 "Reservá o llegá temprano.": "Prenota o arriva presto.",
 "Reservá para el atardecer.": "Prenota per il tramonto.",

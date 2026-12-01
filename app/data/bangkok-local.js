@@ -1,6 +1,6 @@
 /* Lo que es propio de Bangkok y la guía usa en Recién llegado, Tu vuelo, Práctica, Hoy y el aviso de bienvenida (tarjeta #258).
    Mismo formato que data/pekin-local.js. Los textos van en castellano: los traduce i18n/traductor.js (lista i18n/fuentes/bangkok.txt).
-   Todas las direcciones web se abrieron y revisaron el 1/12/2026 (detalle en docs/fuentes-bangkok.md). */
+   Todas las direcciones web se abrieron el 1/12/2026 (las que bloquean a los programas, en el navegador). Detalle en docs/fuentes-bangkok.md. */
 (() => {
   "use strict";
   const X = window.CITY_EXTRA && window.CITY_EXTRA.bangkok;
@@ -58,7 +58,7 @@
         ["🚇", "Metro MRT", "https://metro.bemplc.co.th/?lang=en", "Recorridos y cómo pagar, en la web oficial"],
         ["🚇", "Líneas de tren y metro", "#/info/moverse", "Recorridos y consejos"]
       ],
-      tips: ["En el metro MRT pasás el molinete apoyando tu tarjeta de crédito o débito sin contacto.",
+      tips: ["En el metro MRT pasás el molinete apoyando tu tarjeta de crédito sin contacto.",
         "En el tren aéreo BTS se paga con boleto o con la tarjeta Rabbit, en efectivo.",
         "Para ir a los templos del río, el barco es más rápido que el auto."]
     },
@@ -67,7 +67,7 @@
     autos: {
       intro: "No conviene dentro de la ciudad: el tránsito es lentísimo y estacionar es difícil. Para salir de Bangkok, mejor tren, una excursión o un auto con chofer.",
       acts: [
-        ["🚗", "Thai Rent a Car", "https://www.thairentacar.com/en/", "Alquiler de autos tailandés"],
+        ["🚗", "Avis Tailandia", "https://www.avisthailand.com/", "Alquiler de autos"],
         ["🚗", "Hertz Tailandia", "https://www.hertzthailand.com/", "Alquiler de autos"]
       ],
       tips: ["Para manejar hace falta el Permiso Internacional de Conducir, además de tu licencia.",
@@ -105,10 +105,10 @@
     aerolineas: [
     ["Thai Airways", "https://www.thaiairways.com/en/manage/check-in.page"],
     ["Emirates", "https://www.emirates.com/english/manage-booking/online-check-in/"],
-    ["Qatar Airways", "https://www.qatarairways.com/en/manage-booking/online-check-in.html"],
+    ["Qatar Airways", "https://cki.qatarairways.com/cki/dashboard"],
     ["Turkish Airlines", "https://www.turkishairlines.com/en-int/flights/manage-booking/"],
     ["Etihad", "https://www.etihad.com/en/manage/check-in"],
-    ["Singapore Airlines", "https://www.singaporeair.com/en_UK/ppsclub-krisflyer/flying-with-us/check-in/"],
+    ["Singapore Airlines", "https://www.singaporeair.com/en_UK/us/travel-info/check-in/"],
     ["Lufthansa", "https://www.lufthansa.com/de/en/online-check-in"],
     ["KLM", "https://www.klm.com/check-in"],
     ["Air France", "https://wwws.airfrance.fr/check-in"],

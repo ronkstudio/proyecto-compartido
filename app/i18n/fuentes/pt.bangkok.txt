@@ -13,7 +13,7 @@
 13|A ilha dos reis
 14|A cidade velha entre o rio e os canais: o Grande Palácio, Wat Pho, o Museu Nacional, o mercado de flores e os píeres.
 15|Bonito e com hotéis boutique à beira do rio; à noite fica tranquilo.
-16|Banglamphu y Khao San
+16|Banglamphu e Khao San
 17|Mochileiros e cidade velha
 18|A rua Khao San e seus bares, Phra Athit à beira do rio, o Monte Dourado, o Monumento à Democracia e restaurantes tradicionais.
 19|Barato e com muita gente para sair; longe do trem elevado.
@@ -90,7 +90,7 @@
 90|Krung Thep Aphiwat – Taling Chan
 91|O oeste da cidade, a partir da estação Krung Thep Aphiwat
 92|Metrô MRT: com o cartão do banco
-93|No metrô MRT você passa a catraca encostando um cartão Visa, Mastercard ou UnionPay por aproximação. Os antigos cartões e fichas do MRT deixaram de ser usados em 2026.
+93|No metrô MRT você passa a catraca encostando um cartão de crédito Visa, Mastercard ou UnionPay por aproximação (os de débito, só de alguns bancos tailandeses). Os antigos cartões do MRT deixaram de ser usados em 2026.
 94|Trem elevado BTS: cartão Rabbit ou bilhete
 95|O BTS (Skytrain) ainda não aceita cartão do banco na catraca. Paga-se com um bilhete de uma viagem, comprado nas máquinas ou no guichê, ou com o cartão recarregável Rabbit.
 96|Cada sistema separado
@@ -222,7 +222,7 @@
 222|Metrô MRT
 223|Trajetos e como pagar, no site oficial
 224|Linhas de trem e metrô
-225|No metrô MRT você passa a catraca encostando seu cartão de crédito ou débito por aproximação.
+225|No metrô MRT você passa a catraca encostando seu cartão de crédito por aproximação.
 226|No trem elevado BTS se paga com bilhete ou com o cartão Rabbit, em dinheiro.
 227|Para ir aos templos do rio, o barco é mais rápido que o carro.
 228|Trem elevado, metrô, barcos, aeroportos e Grab
@@ -843,3 +843,17 @@
 843|Peça andar alto.
 844|Boa relação custo-benefício.
 845|Fica longe: é um dia inteiro.
+846|Terraços e mercados noturnos
+847|Templos chineses, becos, cafés e comida na calçada. Toque em cada parada para ver os detalhes.
+848|Píer do ICONSIAM, Khlong San
+849|Sai da região de Rattanakosin
+850|Sai de Chinatown
+851|Província de Ayutthaya
+852|Província de Samut Prakan
+853|Província de Ratchaburi
+854|Província de Samut Songkhram
+855|Província de Nonthaburi
+856|Província de Kanchanaburi
+857|Província de Nakhon Ratchasima
+858|Província de Rayong
+859|Avis Tailândia

@@ -13,7 +13,7 @@
 13|L'isola dei re
 14|La città vecchia tra il fiume e i canali: il Grande Palazzo, Wat Pho, il Museo Nazionale, il mercato dei fiori e i moli.
 15|Bello e con hotel boutique sul fiume; la sera è tranquillo.
-16|Banglamphu y Khao San
+16|Banglamphu e Khao San
 17|Zaino in spalla e città vecchia
 18|Khao San Road e i suoi bar, Phra Athit sul fiume, il Monte d'Oro, il Monumento alla Democrazia e trattorie di sempre.
 19|Economico e pieno di gente con cui uscire; lontano dalla sopraelevata.
@@ -90,7 +90,7 @@
 90|Krung Thep Aphiwat – Taling Chan
 91|L'ovest della città, dalla stazione Krung Thep Aphiwat
 92|Metro MRT: con la carta bancaria
-93|Nella metro MRT si passa il tornello appoggiando una carta Visa, Mastercard o UnionPay contactless. Le vecchie tessere e i gettoni MRT non si usano più dal 2026.
+93|Nella metro MRT si passa il tornello appoggiando una carta di credito Visa, Mastercard o UnionPay contactless (quelle di debito, solo di alcune banche thailandesi). Le vecchie tessere MRT non si usano più dal 2026.
 94|Sopraelevata BTS: carta Rabbit o biglietto
 95|Il BTS (Skytrain) non accetta ancora la carta bancaria al tornello. Si paga con un biglietto di corsa singola, alle macchinette o allo sportello, o con la carta ricaricabile Rabbit.
 96|Ogni sistema a parte
@@ -222,7 +222,7 @@
 222|Metro MRT
 223|Percorsi e come pagare, sul sito ufficiale
 224|Linee di treno e metro
-225|Nella metro MRT passi il tornello appoggiando la tua carta di credito o di debito contactless.
+225|Nella metro MRT passi il tornello appoggiando la tua carta di credito contactless.
 226|Sulla sopraelevata BTS si paga con biglietto o con la carta Rabbit, in contanti.
 227|Per andare ai templi sul fiume, la barca è più veloce dell'auto.
 228|Sopraelevata, metro, barche, aeroporti e Grab
@@ -843,3 +843,17 @@
 843|Chiedi un piano alto.
 844|Buon rapporto qualità-prezzo.
 845|È lontano: ci vuole un giorno intero.
+846|Rooftop e mercati notturni
+847|Templi cinesi, vicoli, caffè e cibo sul marciapiede. Tocca ogni tappa per vedere i dettagli.
+848|Molo di ICONSIAM, Khlong San
+849|Parte dalla zona di Rattanakosin
+850|Parte da Chinatown
+851|Provincia di Ayutthaya
+852|Provincia di Samut Prakan
+853|Provincia di Ratchaburi
+854|Provincia di Samut Songkhram
+855|Provincia di Nonthaburi
+856|Provincia di Kanchanaburi
+857|Provincia di Nakhon Ratchasima
+858|Provincia di Rayong
+859|Avis Thailandia

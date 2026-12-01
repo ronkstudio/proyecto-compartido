@@ -10,10 +10,9 @@
   const X = window.CITY_EXTRA && window.CITY_EXTRA.bangkok;
   if (!X) return;
   X.agenda = [
-    { dias: [0, 6], franja: "dia", lugar: "mercado-de-chatuchak", que: "Mercado de fin de semana de Chatuchak: todos los puestos abiertos. Andá temprano, antes del calor", fuente: "chatuchakmarket.org, 1/12/2026" },
-    { dias: [0, 6], franja: "dia", lugar: "mercado-flotante-de-amphawa", que: "Mercado flotante de Amphawa, que se arma los fines de semana a la tarde", fuente: "tourismthailand.org, 1/12/2026" },
-    { dias: [0, 1, 2, 3, 4, 5, 6], franja: "noche", lugar: "estadio-rajadamnern", que: "Peleas de muay thai en el estadio Rajadamnern: fijate la cartelera y sacá entrada antes", fuente: "rajadamnern.com, 1/12/2026" },
-    { dias: [0, 1, 2, 3, 4, 5, 6], meses: [11], franja: "noche", lugar: "monte-dorado", que: "Feria anual del Monte Dorado, con luces, comida y juegos alrededor del templo", fuente: "tourismthailand.org, 1/12/2026" }
+    { dias: [0, 6], franja: "dia", lugar: "mercado-de-chatuchak", que: "Mercado de fin de semana de Chatuchak: todos los puestos abiertos. Andá temprano, antes del calor", fuente: "chatuchakmarket.org/opening-times, 1/12/2026" },
+    { dias: [0, 5, 6], franja: "dia", lugar: "mercado-flotante-de-amphawa", que: "Mercado flotante de Amphawa, que se arma los fines de semana a la tarde", fuente: "tourismthailand.org (de viernes a domingo), 1/12/2026" },
+    { dias: [0, 1, 2, 3, 4, 5, 6], franja: "noche", lugar: "estadio-rajadamnern", que: "Peleas de muay thai en el estadio Rajadamnern: fijate la cartelera y sacá entrada antes", fuente: "rajadamnern.com, 1/12/2026" }
   ];
   X.destacados = [];
 })();

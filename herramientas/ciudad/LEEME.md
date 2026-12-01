@@ -31,4 +31,5 @@ Los que consultan internet (OpenStreetMap, Wikimedia Commons, Wikidata) se prese
 | `contraste.pl` | Mide el contraste de los colores de cada ciudad en `css/temas.css`, en claro y oscuro. |
 | `estaciones-metro.pl` | Trae de OpenStreetMap las estaciones de cada línea de metro, para "la estación más cercana" (bloque `stations`). |
 | `geotokio.pl` | Ubicaciones cuando las direcciones no las entiende el mapa (Tokio): busca el nombre en OpenStreetMap y controla que caiga en el distrito de la dirección. |
+| `geobangkok.pl` | Ubicaciones para Bangkok (tarjeta #258): busca cada lugar por su nombre en tailandés (después de " · "), por el nombre de la ficha y por nombre + calle, y lo da por bueno si cae en el distrito (khet) de la dirección. |
 | `estaciones-tokio.pl` | Estaciones por línea cuando hay varias empresas de metro y trenes (Tokyo Metro, Toei y la Yamanote de JR), con el nombre en `name:en`. |

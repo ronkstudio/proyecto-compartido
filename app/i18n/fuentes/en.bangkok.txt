@@ -13,7 +13,7 @@
 13|The island of the kings
 14|The old city between the river and the canals: the Grand Palace, Wat Pho, the National Museum, the flower market and the piers.
 15|Lovely, with boutique hotels on the river; quiet at night.
-16|Banglamphu y Khao San
+16|Banglamphu and Khao San
 17|Backpackers and the old city
 18|Khao San Road and its bars, Phra Athit by the river, the Golden Mount, the Democracy Monument and old-time eateries.
 19|Cheap and full of people to go out with; far from the Skytrain.
@@ -90,7 +90,7 @@
 90|Krung Thep Aphiwat – Taling Chan
 91|The west of the city, from Krung Thep Aphiwat station
 92|MRT metro: with your bank card
-93|On the MRT you go through the gate by tapping a contactless Visa, Mastercard or UnionPay card. The old MRT cards and tokens stopped being used in 2026.
+93|On the MRT you go through the gate by tapping a contactless Visa, Mastercard or UnionPay credit card (debit cards only from some Thai banks). The old MRT cards stopped being used in 2026.
 94|BTS Skytrain: Rabbit card or ticket
 95|The BTS (Skytrain) doesn't yet accept bank cards at the gate. You pay with a single-journey ticket, bought at the machines or the counter, or with the rechargeable Rabbit card.
 96|Each system separately
@@ -222,7 +222,7 @@
 222|MRT metro
 223|Routes and how to pay, on the official website
 224|Train and metro lines
-225|On the MRT metro you go through the gate by tapping your contactless credit or debit card.
+225|On the MRT metro you go through the gate by tapping your contactless credit card.
 226|On the BTS Skytrain you pay with a ticket or with the Rabbit card, in cash.
 227|To get to the riverside temples, the boat is faster than a car.
 228|Skytrain, metro, boats, airports and Grab
@@ -843,3 +843,17 @@
 843|Ask for a high floor.
 844|Good value for money.
 845|It's far: it takes a full day.
+846|Rooftops and night markets
+847|Chinese temples, alleys, cafés and food on the sidewalk. Tap each stop to see the details.
+848|ICONSIAM pier, Khlong San
+849|Departs from the Rattanakosin area
+850|Departs from Chinatown
+851|Ayutthaya Province
+852|Samut Prakan Province
+853|Ratchaburi Province
+854|Samut Songkhram Province
+855|Nonthaburi Province
+856|Kanchanaburi Province
+857|Nakhon Ratchasima Province
+858|Rayong Province
+859|Avis Thailand

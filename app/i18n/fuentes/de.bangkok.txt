@@ -13,7 +13,7 @@
 13|Die Insel der Könige
 14|Die Altstadt zwischen Fluss und Kanälen: der Große Palast, Wat Pho, das Nationalmuseum, der Blumenmarkt und die Anlegestellen.
 15|Schön, mit Boutiquehotels am Fluss; abends ruhig.
-16|Banglamphu y Khao San
+16|Banglamphu und Khao San
 17|Backpacker und Altstadt
 18|Die Khao San Road mit ihren Bars, Phra Athit am Fluss, der Goldene Berg, das Demokratiedenkmal und alteingesessene Garküchen.
 19|Günstig und voller Leute zum Ausgehen; weit vom Skytrain.
@@ -90,7 +90,7 @@
 90|Krung Thep Aphiwat – Taling Chan
 91|Der Westen der Stadt, ab dem Bahnhof Krung Thep Aphiwat
 92|MRT-U-Bahn: mit deiner Bankkarte
-93|In der MRT gehst du durch die Sperre, indem du eine kontaktlose Visa-, Mastercard- oder UnionPay-Karte auflegst. Die alten MRT-Karten und -Chips werden seit 2026 nicht mehr verwendet.
+93|In der MRT gehst du durch die Sperre, indem du eine kontaktlose Visa-, Mastercard- oder UnionPay-Kreditkarte auflegst (Debitkarten nur von einigen thailändischen Banken). Die alten MRT-Karten werden seit 2026 nicht mehr verwendet.
 94|BTS Skytrain: Rabbit-Karte oder Fahrschein
 95|Der BTS (Skytrain) akzeptiert an der Sperre noch keine Bankkarten. Du zahlst mit einem Einzelfahrschein vom Automaten oder Schalter oder mit der aufladbaren Rabbit-Karte.
 96|Jedes System für sich
@@ -222,7 +222,7 @@
 222|MRT-U-Bahn
 223|Linien und Bezahlung auf der offiziellen Website
 224|Bahn- und U-Bahn-Linien
-225|In der MRT gehst du durch die Sperre, indem du deine kontaktlose Kredit- oder Debitkarte auflegst.
+225|In der MRT gehst du durch die Sperre, indem du deine kontaktlose Kreditkarte auflegst.
 226|Im BTS Skytrain zahlst du mit Fahrschein oder Rabbit-Karte, bar.
 227|Zu den Tempeln am Fluss ist das Boot schneller als das Auto.
 228|Skytrain, U-Bahn, Boote, Flughäfen und Grab
@@ -843,3 +843,17 @@
 843|Frag nach einem hohen Stockwerk.
 844|Gutes Preis-Leistungs-Verhältnis.
 845|Es ist weit: ein ganzer Tag.
+846|Rooftops und Nachtmärkte
+847|Chinesische Tempel, Gassen, Cafés und Essen auf dem Gehweg. Tippe auf jeden Halt, um die Details zu sehen.
+848|Anleger ICONSIAM, Khlong San
+849|Start im Gebiet Rattanakosin
+850|Start in Chinatown
+851|Provinz Ayutthaya
+852|Provinz Samut Prakan
+853|Provinz Ratchaburi
+854|Provinz Samut Songkhram
+855|Provinz Nonthaburi
+856|Provinz Kanchanaburi
+857|Provinz Nakhon Ratchasima
+858|Provinz Rayong
+859|Avis Thailand

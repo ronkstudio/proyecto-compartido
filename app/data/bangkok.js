@@ -2,9 +2,9 @@
    Tiene la estructura y toda la información de "Info". Los lugares están en data/bangkok-lugares.js.
    price: 0 = gratis, 1 = $, 2 = $$, 3 = $$$, 4 = $$$$, null = no aplica.
 
-   De dónde salen los datos (revisados el 1/12/2026; detalle en docs/fuentes-bangkok.md): la Oficina de Inmigración de Tailandia
-   (ingreso sin visa y tarjeta de llegada digital TDAC), las webs del tren aéreo BTS, del metro MRT y del Airport Rail Link,
-   la Autoridad de Turismo de Tailandia y OpenStreetMap (líneas y estaciones). Sin precios ni horarios exactos: cambian seguido. */
+   De dónde salen los datos (revisados el 1/12/2026; detalle en docs/fuentes-bangkok.md): tatnews.org de la Autoridad de Turismo
+   de Tailandia (ingreso sin visa, policía turística), la embajada de Tailandia en Buenos Aires (tarjeta de llegada digital TDAC),
+   la web del metro MRT, la prensa para el tren aéreo BTS y el Airport Rail Link, y OpenStreetMap (líneas y estaciones). Sin precios ni horarios exactos: cambian seguido. */
 window.CITY_DATA = window.CITY_DATA || {};
 window.CITY_DATA.bangkok = {
   id: "bangkok",
@@ -112,7 +112,7 @@ window.CITY_DATA.bangkok = {
   ],
   transport: [
     { icon: "💳", title: "Cómo pagar: lo primero", items: [
-      { t: "Metro MRT: con la tarjeta del banco", d: "En el metro MRT se pasa el molinete apoyando una tarjeta Visa, Mastercard o UnionPay sin contacto. Las viejas tarjetas y fichas del MRT dejaron de usarse en 2026." },
+      { t: "Metro MRT: con la tarjeta del banco", d: "En el metro MRT se pasa el molinete apoyando una tarjeta de crédito Visa, Mastercard o UnionPay sin contacto (las de débito, solo de algunos bancos tailandeses). Las viejas tarjetas del MRT dejaron de usarse en 2026." },
       { t: "Tren aéreo BTS: tarjeta Rabbit o boleto", d: "El BTS (Skytrain) todavía no acepta la tarjeta del banco en el molinete. Se paga con un boleto de un viaje, que se compra en las máquinas o en la ventanilla, o con la tarjeta recargable Rabbit." },
       { t: "Cada sistema por separado", d: "El BTS, el MRT y el Airport Rail Link son empresas distintas: al cambiar de uno a otro salís y volvés a pagar." },
       { t: "Efectivo", d: "Para el BTS, los barcos y muchos puestos de comida llevá billetes chicos y monedas." },

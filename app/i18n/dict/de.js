@@ -1123,6 +1123,7 @@ window.I18N_FULL = {
 "Hay lluvia: buscá planes bajo techo.": "Es regnet: Such dir etwas für drinnen.",
 "Monto en euros": "Betrag in Euro",
 "Transporte y aeropuertos": "Verkehrsmittel und Flughäfen",
+"Mucho calor: museos al mediodía, parques al atardecer.": "Sehr heiß: mittags ins Museum, abends in den Park.",
 "Siempre hay fila, pero avanza rápido.": "Es gibt immer eine Schlange, aber sie geht schnell.",
 "Reservá o llegá temprano.": "Reservieren oder früh kommen.",
 "Reservá para el atardecer.": "Für den Sonnenuntergang reservieren.",

@@ -1,6 +1,6 @@
 # La guía de viaje
 
-Esta carpeta es la app: una guía de viaje con 13 ciudades (Buenos Aires, Berlín, París, Roma, Madrid, Barcelona, Ámsterdam, Río de Janeiro, Bogotá, Lisboa, Tokio, Pekín y Londres) en 8 idiomas. Es una página web hecha con HTML, CSS y JavaScript, sin programas extra, que también se instala en el celular y anda sin internet.
+Esta carpeta es la app: una guía de viaje con 14 ciudades (Buenos Aires, Berlín, París, Roma, Madrid, Barcelona, Ámsterdam, Río de Janeiro, Bogotá, Lisboa, Tokio, Pekín, Londres y Bangkok) en 8 idiomas. Es una página web hecha con HTML, CSS y JavaScript, sin programas extra, que también se instala en el celular y anda sin internet.
 
 Qué está hecho, qué falta y qué se decidió: [ESTADO.md](ESTADO.md). Leelo antes de cambiar algo.
 
