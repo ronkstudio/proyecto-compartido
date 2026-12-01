@@ -145,3 +145,15 @@ Falta decidirlo; depende del reparto de áreas de la tarjeta #2. Propongo:
 - **Perú**: Consulado General, San Martín 128-136, Microcentro, según gob.pe (leído con el buscador). [fuente](https://www.gob.pe/institucion/consulado-del-peru-en-buenos-aires/institucional)
 - **Uruguay**: va la embajada (Arenales 1392), de la guía de representaciones extranjeras de la Cancillería argentina. El consulado general se está mudando (resolución de Uruguay del 10/12/2025) y su dirección nueva no está en una fuente oficial que se pueda leer. [fuente](https://cancilleria.gob.ar/es/representaciones-extranjeras/embajada/22)
 Ubicación: OpenStreetMap (office=diplomatic o la dirección en Nominatim).
+
+## Parque Chas (tarjeta #264, 1/12/2026)
+
+Pedido de Bautista: sumar su barrio con todo lo que hay.
+
+- Qué hay en el barrio: barriada.com.ar (plazas, monumentos y fuentes, 2017), almasinger.com (enero de 2025), buenosairesconnect.com, soloporgusto.com (recorrido por Villa Ortúzar y Parque Chas), estebanierardo.com (2024) y es.wikipedia.org/wiki/Parque_Chas.
+- Ubicaciones: OpenStreetMap (Nominatim y Overpass), filtradas con el límite oficial del barrio que ya usa el mapa (`data/caba-zones.js`). Las direcciones con número (Gándara 2996, Gándara 2994, Bauness 1302, Varsovia 2994, Av. de los Incas 5080, Gándara 2840, Victorica 2649, Turín 3100) se ubicaron por calle y número.
+- "Plaza Hamburgo" y "plaza Gamarra" son como les dicen los vecinos: en el mapa oficial son la Plaza Doctor Alfred Nobel (Hamburgo, Bucarest, Burela y Turín) y la Plaza Capitán Domingo Fidel Sarmiento (Gándara, Gamarra, Marsella y Berlín). Van con los dos nombres.
+- La fuente: "Sopa de Piedra" según buenosairesconnect; la rotonda de Victorica, Gándara y Ávalos según Wikipedia.
+- Almacenes, kioscos y supermercados: OpenStreetMap (shop=convenience, deli, cheese, greengrocer y supermarket) dentro del barrio. Tipos nuevos "Almacenes y kioscos" y "Supermercados" (tarjeta #265 los suma en las otras ciudades).
+- Sin horarios: las notas dan horarios de La Vuelta y MalaTesta que no coinciden entre sí; la guía remite a sus redes.
+- Quedaron afuera: la Plaza Jamaica (no figura en OpenStreetMap), Club Saber y Bar El Faro (fuera del límite del barrio), Gamarra (bar), Biblioteca El Resplandor, Masala y Cafeses (sin dirección en las fuentes).
