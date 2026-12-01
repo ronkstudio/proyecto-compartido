@@ -8,6 +8,7 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 
 ## Últimos cambios
 
+- 01/12 · #260 · Regla única de qué mide cada nivel de precio (README) y precio para los 113 lugares que no tenían (compras de 8 ciudades, excursiones de Madrid y dos templos), para que aparezcan en el filtro de precio.
 - 01/12 · #258 · Bangkok, ciudad 14: 185 lugares ubicados con OpenStreetMap (nombre en tailandés para el taxista), 10 líneas de tren aéreo, metro y trenes con 191 estaciones, ayuda, 9 embajadas (a Uruguay la atiende Kuala Lumpur), "Hoy", traducciones a los 7 idiomas, 72 fotos, colores de río al atardecer y taxi rosa e intro propia (Wat Arun, el río y un tuk-tuk). Se tradujo "Mucho calor…" del clima, que faltaba en todas las ciudades.
 - 30/11 · #254 · Londres: 21 fotos más revisadas a ojo (The O2, el andén 9¾, pubs, hostels, tours y paseos), de 136 a 157 de 167 lugares.
 - 30/11 · #255 · Pekín: 38 fotos más, revisadas una por una (restaurantes, tiendas, hoteles, templos y parques): de 95 a 133 lugares con foto.
@@ -17,7 +18,6 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 - 23/11 · #244 · 404 fotos más, revisadas una por una (`herramientas/ciudad/fotos4.js` y búsquedas a mano con el nombre local): de 1.418 a 1.822 lugares con foto. Entre otras, el Reichstag, la Iglesia del Recuerdo, la Opéra Bastille, el Altar de la Patria y 63 de los 92 tours.
 - 22/11 · #242 · 259 fotos nuevas de Wikidata (`herramientas/ciudad/fotos3.js`), revisadas una por una: de 1.159 a 1.418 lugares con foto. Entre otras, Cristo Redentor y Torre de Belém, que no tenían.
 - 22/11 · #240 · Decisiones del 22/11 anotadas (quedan 8 idiomas, sin cartel por ahora, sin TACC solo confirmado); Brotquelle (Berlín) y La Unión (Buenos Aires) siguen, pero sin la etiqueta sin TACC.
-- 22/11 · #238 · Río de Janeiro ya no queda en el mar en el globo (los puntos de la costa suben con su continente) y los nombres que no entran a la derecha van a la izquierda; "El mapa necesita conexión" traducido.
 
 ## Decidido
 
@@ -31,6 +31,7 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 - **Quedan los 8 idiomas** (`ezebesserr`, 22/11). Tarjetas #11 y #240.
 - **Sin cartel de "versión de prueba" por ahora:** la guía no se va a difundir pronto (`ezebesserr`, 22/11, tarjeta #240).
 - **Sin TACC, solo lo confirmado:** si un lugar no está confirmado, se muestra igual pero sin la etiqueta (`ezebesserr`, 22/11, tarjeta #240).
+- **3 opciones por cada nivel de precio en cada categoría** (Bautista, 1/12, tarjeta #260). Comer y hospedaje sin gratis; qué mide cada nivel: README.
 - **Variedad de planes armados** (`ezebesserr`, 11/11). Tarjeta #48.
 
 Las decisiones del proyecto y las que faltan están en el `README.md` de la carpeta principal.

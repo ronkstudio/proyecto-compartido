@@ -311,7 +311,7 @@
     ["noche", "Bar de vinos", "Gran Bar Danzón", "Retiro", "Libertad 1161", 3, "Bar de vinos y cócteles en un primer piso, abierto desde 1998. Fue escuela de muchos bartenders y cocineros de la ciudad.", "Buena carta de vinos por copa. Se llena después de la oficina.", ["vinos", "cócteles", "clásico"]],
     ["noche", "Bar de vinos", "Lo de Joaquín Alberdi", "Palermo", "Jorge Luis Borges 1772", 3, "Vinoteca y sala de degustación en Palermo Soho, con catas guiadas de vinos argentinos y quesos.", "Reservá para las catas. Te ayudan a elegir un vino para llevar.", ["vinos", "degustación", "malbec"]],
     ["noche", "Cervecería", "Buller", "Recoleta", "Junín 1747", 2, "Una de las primeras cervecerías artesanales de la ciudad, con cerveza hecha en el lugar, a metros del Cementerio de la Recoleta.", "Pedí una tabla de degustación para probar varias.", ["cerveza", "pub", "relajado"]],
-    ["ver", "Templo", "Gran Templo Paso", "Centro", "Paso 423", null, "Sinagoga de fines de la década de 1920, una de las más antiguas del país, en el corazón del barrio de Once.", "Para entrar, consultá antes por visitas: es un templo en uso. Combinala con el Templo Libertad.", ["templo", "historia", "colectividades"]],
+    ["ver", "Templo", "Gran Templo Paso", "Centro", "Paso 423", 0, "Sinagoga de fines de la década de 1920, una de las más antiguas del país, en el corazón del barrio de Once.", "Para entrar, consultá antes por visitas: es un templo en uso. Combinala con el Templo Libertad.", ["templo", "historia", "colectividades"]],
   ];
 
   /* Barrios que aparecen en el filtro de Explorar y del Mapa (tarjeta #56): los que más recorre un turista.
