@@ -131,7 +131,23 @@
         '<rect x="142" y="228" width="22" height="18" rx="3"/><rect x="170" y="228" width="22" height="18" rx="3"/><rect x="198" y="228" width="22" height="18" rx="3"/><rect x="236" y="226" width="20" height="30" rx="2"/></g>' +
         '<circle cx="160" cy="258" r="9" fill="#1a2029"/><circle cx="252" cy="258" r="9" fill="#1a2029"/></g><g class="a-lluvia" style="' + D(.2) + '" stroke="#bcd3e6" stroke-width="2" stroke-linecap="round">';
       for (let i = 0; i < 26; i++) { const x = (i * 67) % 400 + 6, y = (i * 41) % 170 + 4; s += '<line x1="' + x + '" y1="' + y + '" x2="' + (x - 4) + '" y2="' + (y + 12) + '"/>'; }
-      return s + "</g>"; }
+      return s + "</g>"; },
+    /* Bangkok (tarjeta #258): el sol que se pone sobre el río, Wat Arun que sube con sus torres de porcelana,
+       el contorno que se dibuja, el agua del Chao Phraya y un tuk-tuk rosa que cruza. */
+    bangkok: () => {
+      const prang = (x, b, w, h, n) => { const t = b - h; let p = '<g class="a-sube" style="' + D(.12 + n) + '"><path d="M' + (x - w) + " " + b + "L" + (x - w * .62) + " " + (b - h * .45) + "L" + (x - w * .3) + " " + (b - h * .8) + "L" + x + " " + t +
+        "L" + (x + w * .3) + " " + (b - h * .8) + "L" + (x + w * .62) + " " + (b - h * .45) + "L" + (x + w) + " " + b + 'Z" fill="#f3e6d8"/><g fill="#5fbfb4">';
+        for (let i = 1; i < 5; i++) { const y = b - h * i * .18, ww = w * (1 - i * .19); p += '<rect x="' + (x - ww) + '" y="' + (y - 3) + '" width="' + (ww * 2) + '" height="4" rx="2"/>'; }
+        return p + '</g><g fill="#ff7ab6">' + [.3, .55].map(k => '<circle cx="' + x + '" cy="' + (b - h * k) + '" r="' + (w * .14) + '"/>').join("") + "</g></g>"; };
+      let s = '<circle class="a-amanece" style="' + D(0) + '" cx="200" cy="150" r="64" fill="#ff8a4c" opacity=".85"/>';
+      s += prang(110, 238, 22, 92, .14) + prang(290, 238, 22, 92, .2) + prang(200, 238, 40, 186, 0);
+      s += '<path class="a-draw" style="' + D(.45) + '" pathLength="1" d="M40 238H360" fill="none" stroke="#f3e6d8" stroke-width="4" stroke-linecap="round"/>';
+      s += '<g class="a-agua" style="' + D(.35) + '" fill="none" stroke="#7fd1c6" stroke-width="4" stroke-linecap="round"><path d="M-40 258q20-10 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0"/><path d="M-20 276q20-10 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0" opacity=".6"/></g>';
+      s += '<g class="a-tren" style="' + D(.3) + '"><path d="M236 252V214Q236 204 246 204H318Q332 204 336 216L344 252Z" fill="#e0157a"/><rect x="240" y="200" width="98" height="8" rx="4" fill="#0e2f33"/>' +
+        '<path d="M300 212H326L332 236H300Z" fill="#0e2f33" opacity=".75"/><rect x="246" y="220" width="40" height="6" rx="3" fill="#fff" opacity=".85"/>' +
+        '<circle cx="252" cy="256" r="11" fill="#0e2f33"/><circle cx="252" cy="256" r="4" fill="#f3e6d8"/><circle cx="330" cy="256" r="11" fill="#0e2f33"/><circle cx="330" cy="256" r="4" fill="#f3e6d8"/></g>';
+      return s;
+    }
   };
 
   /* Figuras que salen al tocar la portada. */
@@ -152,10 +168,12 @@
     /* Pekín: farolitos rojos que suben, como en la Fiesta de los Faroles */
     pekin: '<rect x="6" y="1" width="8" height="2.5" rx="1" fill="#f0b323"/><ellipse cx="10" cy="10" rx="7" ry="7.5" fill="#d8281c"/><path d="M7 4Q4.5 10 7 16M13 4Q15.5 10 13 16" fill="none" stroke="#8f1d12" stroke-width="1"/><rect x="6" y="16.5" width="8" height="2.5" rx="1" fill="#f0b323"/>',
     /* Londres: paraguas rojos que se van volando, como el de Mary Poppins */
-    londres: '<path d="M1 10A9 9 0 0 1 19 10Q16.8 8.4 14.5 10 12.2 8.4 10 10 7.8 8.4 5.5 10 3.2 8.4 1 10Z" fill="#c8102e" stroke="#fff" stroke-width=".8"/><path d="M10 10V17Q10 19.2 7.8 19.2" fill="none" stroke="#f2efe6" stroke-width="1.6" stroke-linecap="round"/>'
+    londres: '<path d="M1 10A9 9 0 0 1 19 10Q16.8 8.4 14.5 10 12.2 8.4 10 10 7.8 8.4 5.5 10 3.2 8.4 1 10Z" fill="#c8102e" stroke="#fff" stroke-width=".8"/><path d="M10 10V17Q10 19.2 7.8 19.2" fill="none" stroke="#f2efe6" stroke-width="1.6" stroke-linecap="round"/>',
+    /* Bangkok: flores de frangipani, las de las guirnaldas de los templos, que salen para todos lados */
+    bangkok: '<g fill="#fff" stroke="#ff9bc6" stroke-width=".8"><ellipse cx="10" cy="5" rx="3.2" ry="5"/><ellipse cx="10" cy="5" rx="3.2" ry="5" transform="rotate(72 10 10)"/><ellipse cx="10" cy="5" rx="3.2" ry="5" transform="rotate(144 10 10)"/><ellipse cx="10" cy="5" rx="3.2" ry="5" transform="rotate(216 10 10)"/><ellipse cx="10" cy="5" rx="3.2" ry="5" transform="rotate(288 10 10)"/></g><circle cx="10" cy="10" r="2.6" fill="#ffb88a"/>'
   };
   /* Cómo se mueven: "cae" (con gravedad, como monedas tiradas), "sube" (como burbujas) o "explota" (para todos lados). */
-  const MOV = { roma: "cae", rio: "sube", amsterdam: "cae", paris: "explota", madrid: "explota", berlin: "explota", caba: "explota", barcelona: "explota", bogota: "explota", lisboa: "cae", tokio: "cae", pekin: "sube", londres: "sube" };
+  const MOV = { roma: "cae", rio: "sube", amsterdam: "cae", paris: "explota", madrid: "explota", berlin: "explota", caba: "explota", barcelona: "explota", bogota: "explota", lisboa: "cae", tokio: "cae", pekin: "sube", londres: "sube", bangkok: "explota" };
 
   const nombreCiudad = id => {
     const c = (window.GUIA_CIUDADES || []).find(x => x.id === id);

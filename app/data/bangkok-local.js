@@ -33,7 +33,7 @@
     traslados: [   // [ícono, nombre, web, aclaración]
       ["✈️", "Aeropuerto Suvarnabhumi", "https://suvarnabhumi.airportthai.co.th/", "Sitio oficial del aeropuerto"],
       ["✈️", "Aeropuerto Don Mueang", "https://donmueang.airportthai.co.th/", "Sitio oficial del aeropuerto"],
-      ["🚆", "Airport Rail Link", "https://www.srtet.co.th/en/", "El tren de Suvarnabhumi a la ciudad"],
+      ["🚆", "Línea Roja (SRT)", "https://www.srtet.co.th/en/", "El tren de Don Mueang a Krung Thep Aphiwat"],
       ["🚕", "Grab", "https://www.grab.com/th/en/", "Autos y taxis por app"]
     ],
     aeropuertoTips: ["Desde Suvarnabhumi, el Airport Rail Link sale del subsuelo y te deja en Makkasan (metro) o Phaya Thai (tren aéreo).",
@@ -49,7 +49,7 @@
       "Una eSIM de viaje comprada antes de salir te deja conectado apenas aterrizás.",
       "Casi todos los cafés, hoteles y shoppings tienen wifi gratis."],
     plataTips: ["Llevá algo de efectivo en billetes chicos: los puestos, los barcos y los tuk-tuks no aceptan tarjeta.",
-      "Los cajeros cobran un cargo fijo por cada extracción con tarjeta del exterior: sacá más de una vez por poco.",
+      "Los cajeros cobran un cargo fijo por cada extracción con tarjeta del exterior: conviene sacar pocas veces y más plata cada vez.",
       "Si el cajero o el lector de tarjetas te ofrece cobrarte en tu moneda, elegí pagar en bahts."],
     transporte: {
       t: "Prepará el transporte", s: "Tren aéreo, metro, barcos y Grab",

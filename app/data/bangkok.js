@@ -116,7 +116,7 @@ window.CITY_DATA.bangkok = {
       { t: "Tren aéreo BTS: tarjeta Rabbit o boleto", d: "El BTS (Skytrain) todavía no acepta la tarjeta del banco en el molinete. Se paga con un boleto de un viaje, que se compra en las máquinas o en la ventanilla, o con la tarjeta recargable Rabbit." },
       { t: "Cada sistema por separado", d: "El BTS, el MRT y el Airport Rail Link son empresas distintas: al cambiar de uno a otro salís y volvés a pagar." },
       { t: "Efectivo", d: "Para el BTS, los barcos y muchos puestos de comida llevá billetes chicos y monedas." },
-      { t: "Última revisión", d: "1 de diciembre de 2026, con las webs oficiales del BTS, del MRT y del Airport Rail Link. Si algo no coincide, valen los carteles de las estaciones." }
+      { t: "Última revisión", d: "1 de diciembre de 2026, con la web oficial del metro MRT y las noticias sobre el tren aéreo BTS, que anunció el pago con tarjeta para 2027. Si algo no coincide, valen los carteles de las estaciones." }
     ] },
     { icon: "🚝", title: "Tren aéreo y metro", items: [
       { t: "La forma más rápida", d: "El tren aéreo BTS y el metro MRT esquivan el tránsito, que en Bangkok es lentísimo. Tienen carteles y anuncios en tailandés e inglés." },
@@ -185,14 +185,14 @@ window.CITY_DATA.bangkok = {
     { icon: "🛂", title: "Para entrar a Tailandia", items: [
       { t: "Sin visa, por 30 días", d: "Desde el 15 de septiembre de 2026, los pasaportes de España, Italia, Francia, Estados Unidos y muchos otros países entran sin visa hasta 30 días, por turismo. Se puede pedir una prórroga en una oficina de inmigración." },
       { t: "Argentina, Brasil, Chile y Perú", d: "Tienen acuerdos con Tailandia que permiten estadías más largas sin visa. Confirmá los días con la embajada de Tailandia en tu país antes de viajar." },
-      { t: "Otros países", d: "Si tu país no está en la lista, necesitás visa: se pide por internet en el sistema de visas electrónicas de Tailandia." },
+      { t: "Otros países", d: "Colombia, México y Uruguay no figuran en la lista nueva de 30 días. Si tu país no está, consultá en la embajada de Tailandia si necesitás visa: se pide por internet en el sistema de visas electrónicas de Tailandia." },
       { t: "Tarjeta de llegada digital (TDAC)", d: "Hay que completarla gratis en la web oficial de inmigración en los tres días antes de llegar. Te mandan un código QR: guardalo en el celular. No pagues en webs que la cobran." }
     ] },
     { icon: "💵", title: "Dinero y pagos", items: [
       { t: "Moneda", d: "Baht tailandés (THB)." },
       { t: "Efectivo", d: "Los puestos de comida, los mercados, los tuk-tuks y los barcos cobran en efectivo: llevá billetes chicos." },
       { t: "Tarjetas", d: "Los shoppings, hoteles y restaurantes grandes aceptan tarjeta sin contacto." },
-      { t: "Cajeros", d: "Los cajeros cobran un cargo fijo a las tarjetas del exterior: conviene sacar más de una vez por poco. Hay casas de cambio en todos los centros comerciales." },
+      { t: "Cajeros", d: "Los cajeros cobran un cargo fijo a las tarjetas del exterior: conviene sacar pocas veces y más plata cada vez. Hay casas de cambio en todos los centros comerciales." },
       { t: "Propina", d: "No es obligatoria. Se suele redondear o dejar unas monedas; en los masajes se deja algo al terapeuta." },
       { t: "Devolución de impuestos", d: "Si comprás en tiendas con el cartel «VAT Refund for Tourists», pedí el formulario con el pasaporte y presentalo en el aeropuerto antes de embarcar." }
     ] },

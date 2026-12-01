@@ -61,7 +61,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un café en la confitería de 1894.": "Um café na confeitaria de 1894.",
 "Subí para el atardecer.": "Suba para o pôr do sol.",
 "Una caipirinha en un quiosco de la playa.": "Uma caipirinha num quiosque da praia.",
-"Día 1 · atardecer": "Dia 1 · pôr do sol",
 "El atardecer más aplaudido de Río.": "O pôr do sol mais aplaudido do Rio.",
 "Chopp y bolinhos en Leblon.": "Chope e bolinhos no Leblon.",
 "Samba en la calle; mirá qué días hay rueda.": "Samba na rua; veja em que dias tem roda.",

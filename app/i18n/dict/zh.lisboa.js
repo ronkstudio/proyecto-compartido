@@ -56,7 +56,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Cena con fado en vivo.": "晚餐配现场法朵。",
 "Un pastel de nata recién salido.": "刚出炉的葡式蛋挞。",
 "Mariscos y un prego de postre.": "海鲜，最后来个牛排三明治当甜点。",
-"Día 3 · todo el día": "第3天 · 全天",
 "Tren desde Rossio. Comprá la entrada antes.": "从罗西奥坐火车。提前买门票。",
 "Un café en el Chiado.": "在希亚多喝杯咖啡。",
 "Fado en una tasca chiquita.": "在小酒馆听法朵。",

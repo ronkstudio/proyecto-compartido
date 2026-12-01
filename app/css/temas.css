@@ -518,6 +518,46 @@
   }
 }
 
+/* Bangkok: El río Chao Phraya al atardecer (verde de agua profunda, ciruela y naranja de tuk-tuk), el rosa de los taxis
+   y las flores de porcelana de Wat Arun en la portada. Esquinas bien redondeadas, como un tuk-tuk. Letra Prompt, de diseño tailandés. */
+:root[data-ciudad="bangkok"] {
+  --accent: #b0105c;
+  --accent-ink: #ffffff;
+  --bg: #f7f3ee;
+  --brand: #0e2f33;
+  --hero-bg: linear-gradient(160deg, #0e2f33 0%, #17494b 42%, #6a1d55 78%, #a4381f 100%);
+  --hero-glow: radial-gradient(circle, rgba(255, 122, 182, .42), rgba(255, 122, 182, 0) 66%);
+  --hero-motif: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='44' viewBox='0 0 44 44' fill='none' stroke='%23fff' stroke-width='1.3'%3E%3Ccircle cx='22' cy='22' r='3'/%3E%3Cpath d='M22 19c-3-4-3-9 0-12 3 3 3 8 0 12zM22 25c3 4 3 9 0 12-3-3-3-8 0-12zM19 22c-4 3-9 3-12 0 3-3 8-3 12 0zM25 22c4-3 9-3 12 0-3 3-8 3-12 0z'/%3E%3Ccircle cx='2' cy='2' r='1.4'/%3E%3Ccircle cx='42' cy='42' r='1.4'/%3E%3C/svg%3E");
+  --hero-motif-op: .16;
+  --hero-motif-size: 44px 44px;
+  --hero-shadow: rgba(14, 47, 51, .28);
+  --ink: #1c1a1d;
+  --ink-2: #4a4550;
+  --ink-3: #6a6370;
+  --line: #e5dccf;
+  --radius: 22px;
+  --serif: "Prompt", "Helvetica Neue", Arial, sans-serif;
+  --shadow: 0 1px 2px rgba(106, 29, 85, .08), 0 8px 22px rgba(106, 29, 85, .1);
+  --sun: #ff9c6b;
+  --sun-ink: #3a1200;
+  --surface: #ffffff;
+  --surface-2: #f0e7dc;
+}
+@media (prefers-color-scheme: dark) {
+  :root[data-ciudad="bangkok"] {
+    --accent: #ff7ab6;
+    --accent-ink: #3a0020;
+    --bg: #0c1517;
+    --brand: #081012;
+    --ink: #f2eee9;
+    --ink-2: #cdc6be;
+    --ink-3: #9a928a;
+    --line: #263335;
+    --surface: #121d20;
+    --surface-2: #1a272a;
+  }
+}
+
 /* Detalles propios de algunas ciudades */
 /* Buenos Aires: la letra fileteada viene en un solo grosor; no se inventa negrita. */
 :root[data-ciudad="caba"] { font-synthesis: none; }

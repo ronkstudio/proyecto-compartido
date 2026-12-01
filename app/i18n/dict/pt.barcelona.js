@@ -680,7 +680,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un hotel chico en un palacio medieval, junto a la plaza de Sant Felip Neri.": "Um hotel pequeno em um palácio medieval, junto à praça de Sant Felip Neri.",
 "Muy tranquilo para estar en el Gòtic.": "Muito tranquilo para estar no Gòtic.",
 "Un hotel de diseño con pileta en la terraza, al pie de Montjuïc.": "Um hotel de design com piscina no terraço, ao pé de Montjuïc.",
-"Buena relación precio-calidad.": "Boa relação custo-benefício.",
 "Un hotel en un palacio del siglo XIX, con pileta en el patio, a pasos de la Plaça de Catalunya.": "Um hotel em um palácio do século XIX, com piscina no pátio, a poucos passos da Plaça de Catalunya.",
 "Muy céntrico.": "Muito central.",
 "La calle peatonal de las grandes cadenas de ropa, entre la Plaça de Catalunya y la catedral.": "A rua de pedestres das grandes redes de roupa, entre a Plaça de Catalunya e a catedral.",

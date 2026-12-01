@@ -1,0 +1,845 @@
+1|Bangkok
+2|Thaïlande
+3|Temples, palais, musées, parcs et quartiers
+4|Cuisine de rue, curry, fruits de mer et marchés
+5|Bars en rooftop, cocktails, jazz et marchés de nuit
+6|Bateaux sur le fleuve et les canaux, vélo et cours de cuisine
+7|Ayutthaya, marchés flottants et la rivière Kwaï
+8|Auberges, hôtels au bord du fleuve et luxe
+9|Marchés, centres commerciaux, soie et design
+10|Muay-thaï, parcs pour courir et faire du vélo
+11|Danse khon, cabaret, massages et sorties avec enfants
+12|Rattanakosin
+13|L'île des rois
+14|La vieille ville entre le fleuve et les canaux : le Grand Palais, Wat Pho, le Musée national, le marché aux fleurs et les embarcadères.
+15|Charmant, avec des hôtels de charme au bord du fleuve ; calme le soir.
+16|Banglamphu y Khao San
+17|Routards et vieille ville
+18|La rue Khao San et ses bars, Phra Athit au bord du fleuve, le Mont d'Or, le monument de la Démocratie et des cantines de toujours.
+19|Bon marché et plein de monde pour sortir ; loin du métro aérien.
+20|Chinatown et Talat Noi
+21|Néons, or et cuisine sur le trottoir
+22|La rue Yaowarat et ses stands de nuit, des temples chinois, la ruelle Sampeng, les cafés de Song Wat et les ateliers de Talat Noi.
+23|Le plus authentique pour manger ; desservi par le métro.
+24|Thonburi et l'autre rive
+25|Canaux et temples
+26|Wat Arun, les canaux bordés de maisons sur l'eau, le quartier portugais de Kudi Chin et le centre commercial ICONSIAM.
+27|De grands hôtels au bord du fleuve, avec des navettes fluviales vers le métro aérien.
+28|Dusit
+29|Palais et avenues
+30|Le quartier royal, avec le temple de Marbre, la salle du Trône et de larges avenues arborées.
+31|Calme et avec peu d'hôtels : plutôt pour une visite.
+32|Siam
+33|Centres commerciaux et étudiants
+34|Siam Paragon, MBK et Siam Square, le centre d'art, la maison de Jim Thompson et l'université Chulalongkorn.
+35|Le cœur du métro aérien : pratique pour aller partout.
+36|Ratchaprasong
+37|Des temples entre les tours
+38|Le sanctuaire d'Erawan, CentralWorld, le marché de Pratunam et la rue des ambassades.
+39|Central, avec des hôtels de toutes catégories.
+40|Silom et Sathorn
+41|Des banques le jour, des bars la nuit
+42|Le parc Lumphini, le gratte-ciel Mahanakhon, les bars de Silom, Patpong et les rooftops.
+43|Central, avec métro aérien et métro.
+44|Bang Rak et le fleuve
+45|Le Bangkok colonial
+46|Charoen Krung, la première rue de la ville, avec ses vieux immeubles, ses galeries, le Mandarin Oriental et Asiatique.
+47|Des hôtels de luxe au bord du fleuve et des bateaux vers les temples.
+48|Sukhumvit
+49|La ville moderne
+50|L'interminable avenue du métro aérien, avec Terminal 21, EmQuartier, le parc Benjakitti, des bars et des restaurants du monde entier.
+51|Énormément d'hôtels et de vie nocturne ; les temples sont loin.
+52|Thong Lo et Ekkamai
+53|Le quartier branché
+54|Cafés de spécialité, restaurants d'auteur, rooftops et boîtes de nuit dans les rues de Sukhumvit 55 et 63.
+55|Plus calme et plus cher que le reste de Sukhumvit.
+56|Chatuchak et Ari
+57|Marchés et cafés
+58|Le marché du week-end, les parcs du nord, le musée MOCA, le monument de la Victoire, les cafés d'Ari et, plus à l'est, le quartier de Ratchada avec le Centre culturel et la rue des boîtes RCA.
+59|Pour visiter ; bien desservi par le métro aérien et le métro.
+60|Bangkok en 1 jour
+61|Épaules et genoux couverts.
+62|Pour déjeuner près de Wat Pho.
+63|Traversez en petit bac.
+64|Dîner aux stands de Chinatown.
+65|Au coucher du soleil.
+66|Partez tôt en train ou en minibus.
+67|Une journée à Chinatown et sur le fleuve
+68|Temples chinois, ruelles, cafés et cuisine sur le trottoir.
+69|Ensuite
+70|Bangkok gratuit
+71|Pour voir les varans.
+72|La grande roue au bord du fleuve.
+73|Khu Khot – Kheha
+74|Mo Chit (marché de Chatuchak), Victory Monument, Siam, Chit Lom, Nana, Asok, Phrom Phong, Thong Lo et Ekkamai
+75|National Stadium – Bang Wa
+76|National Stadium (Jim Thompson et MBK), Siam, Sala Daeng (Silom et Lumphini), Chong Nonsi et Saphan Taksin (embarcadère)
+77|Krung Thon Buri – Khlong San
+78|Charoen Nakhon, face à ICONSIAM
+79|Wat Mangkon (Chinatown), Sanam Chai (Wat Pho et le Grand Palais), Hua Lamphong, Sam Yan, Si Lom, Lumphini, Sukhumvit, Phra Ram 9 et Chatuchak Park
+80|Khlong Bang Phai – Tao Poon
+81|Le nord de la ville et Nonthaburi ; correspondance avec la ligne bleue à Tao Poon
+82|Lat Phrao – Samrong
+83|L'est de la ville, en monorail ; correspondance avec la ligne bleue à Lat Phrao
+84|Nonthaburi Civic Center – Min Buri
+85|Le nord, en monorail ; correspondance avec la ligne rouge foncé à Lak Si et la ligne violette à Nonthaburi Civic Center
+86|Suvarnabhumi – Phaya Thai
+87|De l'aéroport de Suvarnabhumi à Makkasan (métro Phetchaburi), Ratchaprarop et Phaya Thai (métro aérien)
+88|Krung Thep Aphiwat – Rangsit
+89|La grande gare Krung Thep Aphiwat et l'aéroport de Don Mueang
+90|Krung Thep Aphiwat – Taling Chan
+91|L'ouest de la ville, depuis la gare Krung Thep Aphiwat
+92|Métro MRT : avec votre carte bancaire
+93|Dans le métro MRT, on passe le portillon en présentant une carte Visa, Mastercard ou UnionPay sans contact. Les anciennes cartes et jetons du MRT ne sont plus utilisés depuis 2026.
+94|Métro aérien BTS : carte Rabbit ou ticket
+95|Le BTS (Skytrain) n'accepte pas encore les cartes bancaires au portillon. On paie avec un ticket à l'unité, acheté aux machines ou au guichet, ou avec la carte rechargeable Rabbit.
+96|Chaque réseau séparément
+97|Le BTS, le MRT et l'Airport Rail Link sont des compagnies différentes : pour passer de l'un à l'autre, on ressort et on repaie.
+98|Pour le BTS, les bateaux et beaucoup de stands de nourriture, prévoyez des petites coupures et de la monnaie.
+99|1er décembre 2026, avec le site officiel du métro MRT et l'actualité du métro aérien BTS, qui a annoncé le paiement par carte pour 2027. En cas de différence, les panneaux des stations font foi.
+100|Métro aérien et métro
+101|Le moyen le plus rapide
+102|Le métro aérien BTS et le métro MRT évitent la circulation, très lente à Bangkok. Panneaux et annonces en thaï et en anglais.
+103|Le matin et à la sortie du travail, les trains sont bondés, surtout à Siam et Asok.
+104|Ils ne circulent pas toute la nuit. Si vous rentrez tard, prenez Grab, Bolt ou un taxi au compteur.
+105|Laissez les sièges aux moines, aux personnes âgées et aux femmes enceintes. On ne mange ni ne boit dans les trains.
+106|Bateaux sur le fleuve et les canaux
+107|Bateaux du Chao Phraya
+108|Le fleuve est une avenue : les bateaux express s'arrêtent aux embarcadères des temples, du Grand Palais, de Chinatown et de Saphan Taksin, en correspondance avec le métro aérien. Le drapeau indique la ligne ; celui à drapeau bleu est le bateau touristique.
+109|Petits bacs pour traverser
+110|Ils traversent d'une rive à l'autre, par exemple de Tha Tien à Wat Arun. On paie une pièce en montant.
+111|Canal Saen Saep
+112|Des bateaux rapides et très bon marché qui suivent un canal depuis le Mont d'Or jusqu'à Pratunam et Sukhumvit.
+113|Suvarnabhumi (BKK)
+114|L'aéroport principal, à l'est. L'Airport Rail Link part du sous-sol et dessert Makkasan, en correspondance avec le métro, et Phaya Thai, avec le métro aérien.
+115|Don Mueang (DMK)
+116|Celui des compagnies low cost, au nord. La ligne rouge foncé va de l'aéroport à la gare Krung Thep Aphiwat, en correspondance avec le métro bleu. Il y a aussi des bus vers le centre.
+117|Ne prenez un taxi qu'à la file officielle du rez-de-chaussée des arrivées et demandez le compteur. Les péages d'autoroute sont à votre charge.
+118|Taxis, tuk-tuks et applis
+119|Grab et Bolt
+120|Les applis pour commander voitures, taxis et motos, en anglais et avec une carte étrangère. Uber ne fonctionne pas en Thaïlande.
+121|Ils sont colorés et bon marché. Demandez le compteur (« meter, please ») ; s'ils refusent, prenez-en un autre. Montrez le nom thaï du lieu, indiqué dans l'adresse de chaque fiche de ce guide.
+122|Tuk-tuks
+123|Ils sont amusants pour un court trajet, mais sans compteur : fixez le prix avant. Si on vous propose une balade très bon marché, c'est pour vous emmener dans des boutiques.
+124|Mototaxis
+125|Ceux en gilet orange attendent aux coins de rue et passent par les petites rues. Demandez un casque.
+126|Chaleur
+127|Marcher dans la chaleur et l'humidité fatigue vite : prévoyez moins que chez vous, buvez de l'eau et cherchez l'ombre.
+128|Trottoirs
+129|Les trottoirs sont pleins de stands, de marches et de trous. Regardez où vous mettez les pieds.
+130|Traverser la rue
+131|On roule à gauche : regardez d'abord à droite. Utilisez les passerelles quand il y en a.
+132|Police touristique, en anglais et d'autres langues
+133|Ambulance et urgences médicales
+134|Ligne de l'Office du tourisme de Thaïlande (pas pour les urgences)
+135|Une ville tranquille
+136|Bangkok est une ville sûre pour marcher, la nuit aussi, et les gens sont très aimables avec les touristes.
+137|Gardez quand même un œil sur votre téléphone et votre portefeuille dans les marchés, le train et à Khao San.
+138|La police touristique (1155) parle anglais et est présente dans les zones les plus visitées.
+139|La plus célèbre : quelqu'un d'aimable vous dit que le Grand Palais ou un temple est fermé aujourd'hui et vous propose un tuk-tuk bon marché. C'est faux : la balade finit dans une bijouterie ou chez un tailleur. Passez votre chemin.
+140|Méfiez-vous des offres de pierres précieuses « à revendre » : c'est une arnaque connue.
+141|En taxi, demandez le compteur. En tuk-tuk et en bateau, fixez le prix avant de monter.
+142|À Patpong et Nana, n'entrez pas dans les spectacles proposés dans la rue : l'addition peut être énorme.
+143|Chaleur, pluie et air
+144|Il fait chaud toute l'année : buvez beaucoup, mettez de la crème solaire et un chapeau, et marchez tôt ou au coucher du soleil.
+145|À la saison des pluies, il y a de fortes averses et certaines rues sont inondées un moment.
+146|Entre décembre et mars, il peut y avoir beaucoup de fumée et de particules fines : consultez l'indice de qualité de l'air et, s'il est élevé, portez un masque.
+147|Lois et respect
+148|Critiquer la famille royale est un délit en Thaïlande : évitez les commentaires et respectez ses images.
+149|Dans les temples, épaules et genoux couverts, pas de chaussures dans les salles et ne pointez pas vos pieds vers les bouddhas.
+150|Les cigarettes électroniques sont interdites et sanctionnées d'amendes. Les drogues sont très sévèrement punies.
+151|Ayez votre passeport ou une copie : on le demande parfois aux contrôles et en boîte.
+152|Pour entrer en Thaïlande
+153|Sans visa, pour 30 jours
+154|Depuis le 15 septembre 2026, les passeports d'Espagne, d'Italie, de France, des États-Unis et de nombreux autres pays entrent sans visa jusqu'à 30 jours pour du tourisme. On peut demander une prolongation dans un bureau d'immigration.
+155|Argentine, Brésil, Chili et Pérou
+156|Ces pays ont des accords avec la Thaïlande qui permettent des séjours plus longs sans visa. Vérifiez le nombre de jours auprès de l'ambassade de Thaïlande dans votre pays avant de partir.
+157|La Colombie, le Mexique et l'Uruguay ne figurent pas sur la nouvelle liste des 30 jours. Si votre pays n'y est pas, demandez à l'ambassade de Thaïlande si vous avez besoin d'un visa : il se demande en ligne sur le système de visa électronique thaïlandais.
+158|Carte d'arrivée numérique (TDAC)
+159|Elle se remplit gratuitement sur le site officiel de l'immigration dans les trois jours précédant l'arrivée. Vous recevez un code QR : gardez-le sur votre téléphone. Ne payez pas sur des sites qui la font payer.
+160|Baht thaïlandais (THB).
+161|Les stands de nourriture, les marchés, les tuk-tuks et les bateaux se paient en espèces : prévoyez des petites coupures.
+162|Les centres commerciaux, hôtels et grands restaurants acceptent le sans contact.
+163|Les distributeurs prélèvent des frais fixes aux cartes étrangères : mieux vaut retirer moins souvent et davantage à chaque fois. Il y a des bureaux de change dans tous les centres commerciaux.
+164|Il n'est pas obligatoire. On arrondit ou on laisse quelques pièces ; pour les massages, on laisse un petit quelque chose au masseur.
+165|Si vous achetez dans des magasins affichant « VAT Refund for Tourists », demandez le formulaire avec votre passeport et présentez-le à l'aéroport avant d'embarquer.
+166|Le salut
+167|On salue avec le wai : les paumes jointes à hauteur de poitrine et une légère inclinaison. Un sourire suffit.
+168|La tête et les pieds
+169|Ne touchez la tête de personne, même pas des enfants. Ne pointez rien avec les pieds et ne les posez pas sur une table.
+170|Les moines
+171|Les femmes ne peuvent pas toucher un moine ni lui remettre quelque chose en main propre. Dans les transports, on leur laisse sa place.
+172|L'hymne
+173|Dans les parcs, l'hymne retentit le matin et au coucher du soleil, et au cinéma avant le film : tout le monde se lève et s'immobilise.
+174|Pad thaï, som tam (salade de papaye), tom yum, curry vert, khao man gai, mangue au riz gluant et jus de coco.
+175|Saison fraîche
+176|De novembre à février, c'est la meilleure période : moins de chaleur, moins de pluie et un ciel dégagé. C'est aussi là qu'il y a le plus de touristes.
+177|Saison chaude
+178|De mars à mai, il fait extrêmement chaud. En avril, c'est Songkran, le Nouvel An thaï.
+179|Pluies
+180|De juin à octobre, il pleut presque tous les jours, mais par courtes averses. Il y a moins de monde et les hôtels sont moins chers.
+181|220 V. Les prises acceptent deux fiches plates ou rondes, et beaucoup trois fiches. Prévoyez un adaptateur universel.
+182|L'eau du robinet n'est pas potable : achetez de l'eau en bouteille. La glace des bars et restaurants est industrielle et en général sans risque.
+183|On parle thaï. Dans les zones touristiques, on parle un anglais de base. Chaque fiche de ce guide indique le nom thaï du lieu, à montrer.
+184|Alcohol
+185|À certaines heures de la journée, les magasins ne peuvent pas vendre d'alcool, et certains jours fériés bouddhistes, il n'en est vendu nulle part dans le pays.
+186|Il y en a un à chaque coin de rue : eau, nourriture, cartes SIM et recharges de la carte Rabbit.
+187|Hors de Bangkok
+188|Passeport de Bangkok
+189|Marquez les lieux visités et gagnez des tampons : temples, cuisine de rue, bateaux, marchés, muay-thaï…
+190|Nuit blanche à Bangkok
+191|🌃 Rooftops et marchés de nuit
+192|Pas de gare à proximité : mieux vaut le bateau, le taxi ou Grab
+193|Que cherchez-vous ? Temples, pad thaï, marchés, fleuve…
+194|Ex. : Grand Palais, Wat Pho, Wat Arun…
+195|Ex. : Siam, Silom, Sukhumvit…
+196|Ex. : Thai Airways, Emirates, Qatar…
+197|Cuisine de rue
+198|Baht
+199|Montant en bahts
+200|Jusqu'au centre (Siam)
+201|Depuis l'aéroport de Suvarnabhumi
+202|Depuis l'aéroport de Don Mueang
+203|Aéroport de Suvarnabhumi
+204|Aéroport de Don Mueang
+205|Ligne rouge (SRT)
+206|Le train de Don Mueang à Krung Thep Aphiwat
+207|Depuis Suvarnabhumi, l'Airport Rail Link part du sous-sol et vous dépose à Makkasan (métro) ou Phaya Thai (métro aérien).
+208|Depuis Don Mueang, la ligne rouge foncé part de la passerelle face au terminal et va jusqu'à Krung Thep Aphiwat, en correspondance avec le métro.
+209|Ne prenez un taxi qu'à la file officielle du rez-de-chaussée des arrivées et demandez le compteur.
+210|Dans le hall des arrivées, des stands d'opérateurs mobiles vendent des cartes SIM pour touristes sur présentation du passeport.
+211|Le premier opérateur mobile de Thaïlande
+212|L'autre grand opérateur, avec des cartes SIM pour touristes
+213|Les aéroports et les 7-Eleven vendent des cartes SIM touristiques avec data : elles s'achètent avec le passeport.
+214|Une eSIM de voyage achetée avant le départ vous connecte dès l'atterrissage.
+215|Presque tous les cafés, hôtels et centres commerciaux ont le wifi gratuit.
+216|Ayez un peu d'espèces en petites coupures : les stands, bateaux et tuk-tuks n'acceptent pas la carte.
+217|Les distributeurs prélèvent des frais fixes à chaque retrait avec une carte étrangère : mieux vaut retirer moins souvent et davantage à chaque fois.
+218|Si le distributeur ou le terminal vous propose de payer dans votre devise, choisissez de payer en bahts.
+219|Métro aérien, métro, bateaux et Grab
+220|Métro aérien BTS
+221|Lignes et billets, sur le site officiel
+222|Métro MRT
+223|Lignes et moyens de paiement, sur le site officiel
+224|Lignes de train et de métro
+225|Dans le métro MRT, vous passez le portillon en présentant votre carte de crédit ou de débit sans contact.
+226|Dans le métro aérien BTS, on paie avec un ticket ou la carte Rabbit, en espèces.
+227|Pour aller aux temples du fleuve, le bateau est plus rapide que la voiture.
+228|Métro aérien, métro, bateaux, aéroports et Grab
+229|Ça ne vaut pas la peine en ville : la circulation est très lente et se garer est difficile. Pour quitter Bangkok, mieux vaut le train, une excursion ou une voiture avec chauffeur.
+230|Thai Rent a Car
+231|Location de voitures thaïlandaise
+232|Hertz Thaïlande
+233|Location de voitures
+234|Pour conduire, il faut le permis international en plus de votre permis.
+235|En Thaïlande, on roule à gauche.
+236|Les motos surgissent de partout : conduisez très prudemment et ne louez jamais de moto sans permis.
+237|Voitures, taxis, motos et livraison de repas, en anglais et avec carte étrangère.
+238|Une autre appli pour commander voitures et tuk-tuks, parfois moins chère.
+239|Itinéraires en métro aérien, métro et bateau.
+240|Pour communiquer
+241|L'appli de messagerie que tout le monde utilise en Thaïlande, hôtels et restaurants compris.
+242|Office du tourisme de Thaïlande : actualités
+243|Changements dans les sites et les transports.
+244|Coupures, inondations et fermetures dans l'actualité du jour.
+245|⭐ Temps forts de la semaine. Pour plus d'idées, consultez l'agenda de l'Office du tourisme de Thaïlande : vérifiez avant d'y aller.
+246|Tourisme Thaïlande : événements (site officiel)
+247|Centre d'art et de culture de Bangkok : expositions
+248|Bangkok a deux aéroports : Suvarnabhumi (BKK), à l'est, pour la plupart des vols internationaux, et Don Mueang (DMK), au nord, pour les compagnies low cost. Vérifiez lequel dessert votre vol : cela change la façon d'aller à l'hôtel.
+249|Bonjour (et au revoir)
+250|Pas de souci
+251|Au secours !
+252|🛬 Comment aller de Suvarnabhumi ou Don Mueang à votre logement
+253|💳 Comment payer le métro aérien, le métro et les bateaux
+254|🛂 La carte d'arrivée numérique et combien de jours vous pouvez rester sans visa
+255|Centre d'information touristique de Chinatown
+256|Plans et aide en anglais, à l'entrée de Chinatown.
+257|Information touristique de Bangkok
+258|Office d'information touristique de la ville.
+259|Police touristique
+260|Accueil en anglais et d'autres langues. Depuis n'importe quel téléphone : 1155.
+261|Bureau de la police touristique (vieille ville)
+262|Près du Grand Palais, pour les plaintes et l'aide aux touristes.
+263|Commissariat de Phra Ratchawang
+264|Le commissariat du quartier du Grand Palais et de Wat Pho.
+265|Commissariat de Chana Songkhram
+266|Le commissariat de Khao San et Banglamphu.
+267|Commissariat de Phlapphla Chai
+268|Près de Chinatown.
+269|Commissariat de Pathum Wan
+270|Le quartier de Siam et MBK.
+271|Commissariat de Lumphini
+272|Près du parc Lumphini et des ambassades.
+273|Commissariat de Bang Rak
+274|Silom, Patpong et le fleuve.
+275|Commissariat de Thong Lo
+276|Sukhumvit, Thong Lo et Ekkamai.
+277|Hôpital Bumrungrad International
+278|Hôpital privé avec urgences et accueil dans de nombreuses langues. Cher : gardez votre assurance voyage à portée de main.
+279|Hôpital de Bangkok
+280|Grand hôpital privé, avec urgences et service international.
+281|Hôpital BNH
+282|Hôpital privé avec urgences, près de Silom.
+283|Hôpital King Chulalongkorn Memorial
+284|Hôpital universitaire public avec urgences, face au parc Lumphini.
+285|Hôpital Siriraj
+286|Le plus ancien hôpital public du pays, avec urgences, sur l'autre rive face à la vieille ville.
+287|Hôpital Samitivej Chinatown
+288|Hôpital privé avec urgences à Chinatown.
+289|La section consulaire est dans le même enclos, sur Witthayu Rd.
+290|L'Airport Rail Link part du sous-sol vers Makkasan et Phaya Thai.
+291|La ligne rouge foncé va jusqu'à Krung Thep Aphiwat, en correspondance avec le métro.
+292|Gare Krung Thep Aphiwat
+293|La grande gare des trains grandes lignes et des lignes rouges. Métro bleu : Bang Sue.
+294|L'ancienne gare centrale, avec quelques trains régionaux. Métro bleu : Hua Lamphong.
+295|Embarcadère Saphan Taksin (Sathorn)
+296|L'embarcadère central des bateaux du fleuve, à côté de la station de métro aérien Saphan Taksin.
+297|Gare de Makkasan
+298|Airport Rail Link ; correspondance avec le métro bleu à Phetchaburi.
+299|Police touristique : 1155
+300|Aide aux touristes en anglais et d'autres langues, 24 h/24.
+301|Tourisme Thaïlande : 1672
+302|La ligne de l'Office du tourisme, pour les questions et informations (pas pour les urgences).
+303|Ambassade d'Uruguay (à Kuala Lumpur)
+304|L'Uruguay n'a pas d'ambassade en Thaïlande : c'est celle de Malaisie qui est compétente.
+305|Massage
+306|4 temples
+307|Cuisine de la rue
+308|3 stands de cuisine de rue
+309|Nuit à Yaowarat
+310|2 adresses de fruits de mer à Chinatown
+311|Fruits de mer de Chinatown
+312|Sur l'eau
+313|Une balade en bateau
+314|Marchandeur
+315|3 marchés
+316|Tout là-haut
+317|Un rooftop sur un gratte-ciel
+318|Bars en rooftop
+319|Ring de muay-thaï
+320|Un combat ou un cours de muay-thaï
+321|Muay-thaï
+322|Bien détendu
+323|Un massage thaï
+324|Massages et spa
+325|Bangkokien d'honneur
+326|Vérifier combien de jours vous pouvez rester sans visa avec votre passeport
+327|Remplir la carte d'arrivée numérique (TDAC) dans les trois jours avant l'arrivée
+328|Installer Grab et un traducteur
+329|Prévoir des vêtements légers qui couvrent épaules et genoux, pour les temples
+330|Acheter une carte SIM touristique à l'aéroport, si vous n'avez pas d'eSIM
+331|Acheter la carte Rabbit pour le métro aérien, si vous allez beaucoup l'utiliser
+332|Les classiques de Bangkok
+333|Chinatown
+334|Au fil du fleuve
+335|Massages
+336|Rattanakosin et Banglamphu
+337|Chinatown et le fleuve
+338|Siam et Ratchaprasong
+339|Sukhumvit, Thong Lo et Ekkamai
+340|Chatuchak, Ari et Dusit
+341|Chinatown, le fleuve et Siam
+342|Chinatown se remplit de lanternes rouges, de dragons, de pétards et de stands de nourriture sur la rue Yaowarat.
+343|Saison des cerfs-volants
+344|Avec le vent de la saison sèche, on fait voler des cerfs-volants dans les parcs et sur l'esplanade de Sanam Luang.
+345|Mi-avril
+346|Songkran
+347|Le Nouvel An thaï : trois jours de batailles d'eau dans la rue, surtout à Khao San et Silom. Mettez votre téléphone dans une pochette étanche.
+348|Visakha Bucha
+349|Le jour le plus sacré du bouddhisme : processions aux chandelles autour des temples. Pas de vente d'alcool ce jour-là.
+350|Début du carême bouddhiste
+351|Les temples reçoivent des bougies géantes et la retraite des moines commence pour la saison des pluies. Pas de vente d'alcool ce jour-là.
+352|Festival végétarien
+353|Neuf jours de cuisine végétarienne à Chinatown, avec des fanions jaunes sur chaque stand participant.
+354|Loy Krathong
+355|La nuit de pleine lune, on dépose sur le fleuve et les lacs des parcs de petits paniers de feuilles avec des bougies et des fleurs.
+356|Fête du Mont d'Or
+357|Une fête traditionnelle avec des lumières, de la nourriture et des jeux autour du temple.
+358|Feux d'artifice sur le fleuve face à ICONSIAM et sur la place de CentralWorld.
+359|Manger en Thaïlande
+360|Beaucoup de plats thaïs sont assez épicés. Si vous n'en voulez pas, dites « mai phet » (pas épicé).
+361|Cuillère et fourchette
+362|On mange avec la cuillère dans la main droite et la fourchette sert à pousser la nourriture. Les baguettes, c'est seulement pour les nouilles.
+363|Les plats se commandent pour le centre de la table, avec du riz pour chacun.
+364|Choisissez les stands avec du monde et des plats préparés à la minute. Ça fait partie de l'expérience.
+365|Ambulance et urgences médicales : 1669. Police touristique : 1155.
+366|Les grands hôpitaux privés parlent anglais et sont très bons, mais chers. Ils sont sur la carte dans Infos > Aide.
+367|Il y a des pharmacies partout, y compris dans les centres commerciaux. Emportez vos médicaments avec l'ordonnance et la boîte d'origine.
+368|Mettez du répulsif, surtout au coucher du soleil et à la saison des pluies.
+369|Vivement conseillée : les soins dans les hôpitaux privés coûtent cher.
+370|Marché du week-end de Chatuchak : tous les stands ouverts. Allez-y tôt, avant la chaleur
+371|Marché flottant d'Amphawa, qui s'installe le week-end l'après-midi
+372|Combats de muay-thaï au stade Rajadamnern : consultez le programme et achetez votre billet à l'avance
+373|Fête annuelle du Mont d'Or, avec lumières, nourriture et jeux autour du temple
+374|Le palais des rois de Thaïlande et, à l'intérieur, le temple du Bouddha d'émeraude, le plus sacré du pays : toits dorés, mosaïques de verre et géants de pierre qui gardent les portes.
+375|Épaules et genoux couverts, sans exception. Allez-y dès l'ouverture : à midi, la chaleur et la foule sont pesantes. Si quelqu'un dans la rue vous dit que c'est fermé, c'est une arnaque.
+376|Le temple du Bouddha couché, long de 46 mètres et couvert d'or, aux pieds incrustés de nacre. C'est aussi le berceau du massage thaï.
+377|C'est à deux pas du Grand Palais : faites les deux le même jour. L'école de massage du temple est au fond.
+378|Le temple de l'Aube, avec sa tour centrale couverte de porcelaine chinoise colorée, au bord du fleuve Chao Phraya.
+379|Traversez en petit bac depuis l'embarcadère de Tha Tien. Le plus beau, c'est de le voir illuminé la nuit depuis l'autre rive.
+380|Un temple sur une colline artificielle, avec un escalier en colimaçon entre cloches et cascades qui mène à un stupa doré dominant la vieille ville.
+381|Montez au coucher du soleil. Faites sonner les cloches en chemin : ça porte bonheur.
+382|Les maisons thaïes en bois réunies par l'Américain qui a relancé la soie thaïe avant de disparaître dans la jungle malaisienne en 1967. Pleines d'art, avec un jardin tropical.
+383|La visite est guidée, en petits groupes. Il y a un restaurant et une boutique de soie.
+384|Un sanctuaire du dieu Brahma en plein carrefour de centres commerciaux, toujours avec de l'encens, des fleurs et des danseuses qui remercient pour les vœux exaucés.
+385|C'est gratuit et plein à toute heure. Regardez un moment les danses : quelqu'un les paie pour remercier.
+386|Une immense balançoire rouge utilisée autrefois lors de cérémonies brahmanes et, à côté, l'un des plus beaux temples de la ville, aux murs couverts de fresques.
+387|Peu de touristes. Autour, les boutiques d'objets religieux de la rue Bamrung Mueang.
+388|Le monument qui commémore la fin de la monarchie absolue en 1932, au milieu de l'avenue Ratchadamnoen.
+389|On le voit en passant, en allant au Mont d'Or. On ne traverse pas à pied jusqu'au centre : il y a beaucoup de circulation.
+390|Un palais de marbre de style italien avec coupole, face à la place royale de Dusit et à la statue équestre du roi Rama V.
+391|L'intérieur n'ouvre qu'occasionnellement : renseignez-vous avant. La place devant est jolie au coucher du soleil.
+392|Le temple de Marbre, en marbre blanc de Carrare aux toits orange, avec une galerie de 52 bouddhas de styles différents.
+393|Tôt le matin, les moines font leur tournée d'aumônes sur le trottoir.
+394|Le temple du Bouddha en or massif, de plus de cinq tonnes : caché sous du plâtre pendant des siècles, il a été découvert par hasard en 1955.
+395|C'est à l'entrée de Chinatown : commencez-y votre visite du quartier.
+396|Le temple du Loha Prasat, une tour de métal à 37 flèches que l'on gravit par des couloirs de pierre jusqu'à une terrasse.
+397|C'est en face du Mont d'Or : faites les deux ensemble. À côté, il y a un marché aux amulettes.
+398|Le temple au pied du Mont d'Or, avec des salles et des cours paisibles. En novembre s'y tient sa grande fête, avec lumières et jeux.
+399|Se visite avec la montée au Mont d'Or.
+400|Le temple chinois le plus important de Bangkok, entre la fumée d'encens et les gens venus demander chance.
+401|Il est bondé au Nouvel An chinois et pendant la fête végétarienne : c'est là qu'il est le plus vivant.
+402|Le temple du Bouddha debout de 32 mètres, couvert de mosaïques dorées, dans un quartier sans touristes.
+403|Combinez-le avec le Mont d'Or ou le quartier de Khao San. Méfiez-vous de ceux qui proposent un tuk-tuk bon marché devant l'entrée.
+404|Un temple au bord du fleuve abritant l'un des plus grands bouddhas assis de Bangkok, dans une salle très haute.
+405|Venez à pied depuis l'église Santa Cruz et la communauté de Kudi Chin.
+406|Un temple avec un stupa blanc géant et une petite colline de pierre avec des tortues dans le bassin.
+407|Il est au pied du pont Memorial : on y va à pied depuis le marché aux fleurs.
+408|Un temple royal très aimé, où plusieurs rois ont été ordonnés moines, avec un stupa doré et des fresques d'un autre monde.
+409|C'est à une rue de Khao San et il n'y a presque pas de touristes.
+410|Le plus grand musée d'Asie du Sud-Est, dans un ancien palais : art thaï, chars funéraires royaux et salles pour chaque époque du pays.
+411|Prévoyez une demi-journée. Il ferme généralement le lundi et le mardi.
+412|Un musée moderne et ludique sur ce que signifie être thaï, avec des salles interactives, dans un bâtiment de style européen près de Wat Pho.
+413|Idéal avec des enfants et pour comprendre le pays avant de le parcourir. Il ferme généralement le lundi.
+414|Un bâtiment blanc en spirale, façon Guggenheim, avec des expositions d'art contemporain, des boutiques de design et des cafés.
+415|C'est gratuit, face au centre commercial MBK, avec accès direct au métro aérien. Il ferme généralement le lundi.
+416|Le musée d'Art contemporain, avec cinq étages de peinture et de sculpture thaïes modernes, beaucoup sur le bouddhisme et les mythes.
+417|C'est loin du centre : combinez-le avec le marché de Chatuchak. Il ferme généralement le lundi.
+418|Cinq maisons traditionnelles en bois ayant appartenu à une princesse, avec un jardin et un pavillon laqué or et noir.
+419|Une pause au calme à deux rues de la station de métro aérien Phaya Thai.
+420|Costumes de cour et tissus de tout le pays, dans l'enceinte du Grand Palais.
+421|Il est généralement inclus dans le billet du Grand Palais : ne le manquez pas pour souffler loin de la chaleur.
+422|Les longues barges dorées sculptées de têtes de dragon que le roi utilise lors des processions sur le fleuve.
+423|On y accède par une ruelle du quartier ou lors des balades en bateau sur les canaux.
+424|Une maison en bois du nord de la Thaïlande, vieille de plus de 150 ans, déplacée à Sukhumvit et transformée en musée de la vie rurale.
+425|Elle se trouve dans la Siam Society, à deux pas de la station de métro aérien Asok.
+426|Parcs et belvédères
+427|Le grand parc du centre, avec un lac, des gens qui courent et font du tai-chi, et d'énormes varans qui nagent tranquillement.
+428|Allez-y tôt ou au coucher du soleil, quand la chaleur baisse. Les varans n'attaquent pas, mais ne vous approchez pas.
+429|Un nouveau parc avec une forêt humide, des passerelles surélevées au-dessus de l'eau et une vue sur les gratte-ciel.
+430|Les passerelles sont idéales pour marcher au coucher du soleil. On y accède depuis le métro Queen Sirikit.
+431|Le gratte-ciel pixelisé, avec un belvédère au 78e étage et un sol en verre pour regarder en bas depuis plus de 300 mètres.
+432|Achetez votre billet pour le coucher du soleil. S'il y a des nuages bas, mieux vaut un autre jour.
+433|Un grand parc avec un lac, à côté du marché du week-end, entouré de musées pour enfants.
+434|Reposez-vous ici à l'ombre entre deux tours du marché.
+435|Quartiers et rues
+436|La rue des routards la plus célèbre d'Asie : stands de nourriture, vêtements, massages sur le trottoir et bars à la musique forte jusque tard.
+437|Le jour, c'est calme ; la fête, c'est la nuit. La rue parallèle Rambuttri est plus détendue.
+438|L'avenue principale de Chinatown, avec ses enseignes au néon, ses bijouteries et, au coucher du soleil, des dizaines de stands de nourriture sur le trottoir.
+439|Venez affamé après le coucher du soleil et goûtez un peu à plusieurs stands.
+440|Un quartier de ruelles au bord du fleuve, avec des ateliers de pièces auto, des fresques, de vieilles maisons chinoises et des cafés.
+441|Cherchez la maison So Heng Tai, d'une famille chinoise, et les fresques de la Soi Charoen Krung 22.
+442|Une rue avec de vieilles maisons, de petits bars et le fort Phra Sumen, avec un parc au bord du fleuve.
+443|Au coucher du soleil, le parc Santichaiprakan près du fort se remplit d'habitants.
+444|Une rue d'entrepôts d'épices et de graines qui s'est remplie de cafés, de galeries et de fresques sans perdre ses marchands de toujours.
+445|Parcourez-la d'un bout à l'autre et entrez dans les entrepôts : on peut regarder.
+446|La première rue pavée de Bangkok, avec ses bâtiments coloniaux, l'ancienne douane, des galeries d'art et des restaurants de toujours.
+447|Marchez de l'embarcadère Si Phraya jusqu'à Saphan Taksin en admirant les vieux bâtiments.
+448|Architecture
+449|L'ancienne gare centrale, de 1916, avec sa grande voûte et ses vitraux. Les trains grandes lignes sont partis, mais elle reste ouverte.
+450|Il est prévu d'en faire un musée : renseignez-vous avant. Elle a sa propre station de métro.
+451|Un bâtiment colonial de trois étages au bord du fleuve, de la fin du XIXe siècle, qui fut la douane du port.
+452|On le voit de l'extérieur ; il est en travaux pour devenir un hôtel.
+453|La cathédrale catholique de Bangkok, en brique rouge et de style roman, cachée derrière le Mandarin Oriental.
+454|Entrez voir le plafond bleu étoilé. Il y a une messe en anglais le dimanche.
+455|Une église à coupole rose et verte à Kudi Chin, le quartier fondé par les Portugais il y a plus de deux siècles.
+456|Goûtez les kanom farang, de petits gâteaux portugais cuits dans le quartier.
+457|La grande esplanade devant la salle du Trône, avec la statue équestre du roi Rama V, à laquelle les Thaïlandais apportent des fleurs.
+458|Belle au coucher du soleil, quand la salle du Trône s'illumine. Respectez la statue et le lieu : il est très aimé.
+459|La cuisinière à lunettes de plongée qui prépare des omelettes au crabe et des nouilles aux fruits de mer dans un wok sur la braise : l'une des cuisinières les plus célèbres de Bangkok.
+460|L'attente peut durer des heures. Inscrivez-vous sur la liste dès l'ouverture ou tentez votre chance en semaine.
+461|Le pad thaï le plus célèbre de Bangkok, enveloppé dans une fine omelette, avec un jus d'orange pressé.
+462|Il y a la queue, mais ça avance vite. Prenez celui aux grosses crevettes.
+463|Un stand de Chinatown célèbre pour son kuay jab : une soupe poivrée de nouilles roulées au porc croustillant.
+464|C'est le soir, sur le trottoir. Si vous craignez le piment, ce plat n'est pas épicé.
+465|Une adresse de toujours à Chinatown pour la soupe poivrée de nouilles roulées au porc croustillant.
+466|Climatisé : un bon refuge contre la chaleur de la rue.
+467|Un petit stand célèbre pour son jok, une épaisse soupe de riz au porc et à l'œuf, au goût fumé de charbon.
+468|C'est le petit-déjeuner typique de Bangkok : goûtez-le le matin.
+469|Cuisine thaïe
+470|Une cuisine familiale qui cuisinait pour la famille royale : omelette au crabe, curry vert et lotus sauté.
+471|Sans prétention et climatisé. Il ferme tôt le soir.
+472|Les recettes de la grand-mère des propriétaires, de la province de Trat, dans l'est du pays, avec des plats qu'on voit rarement ailleurs.
+473|Commandez le porc aux feuilles de cha-muang, typique de Trat. Réservez le soir.
+474|Salade de papaye verte, poulet grillé et riz gluant : la cuisine de l'Isan, le nord-est du pays, très bien faite.
+475|Demandez le som tam moins épicé si vous n'êtes pas habitué : il piquera quand même.
+476|Des en-cas et plats de bar à la thaïe, dans une vieille maison à deux pas de Wat Pho, avec des cocktails aux herbes.
+477|Idéal pour déjeuner après le Grand Palais.
+478|Cuisine thaïe classique dans une maison avec jardin, avec curry de crabe et salades de pomelo.
+479|Une bonne option pour un dîner tranquille à Sathorn.
+480|Poulet frit couvert d'ail croustillant, avec salade de papaye et riz gluant, à côté du parc Lumphini.
+481|Pour déjeuner après une balade dans le parc.
+482|Des tables sur le trottoir, des serveurs en t-shirt vert, des crevettes grillées et du crabe au curry, au coin le plus animé de Yaowarat.
+483|Allez-y le soir. En face se trouve Lek & Rut, son éternel rival.
+484|Ceux en t-shirt rouge, face à T&K : fruits de mer grillés et sautés sur le trottoir de Yaowarat.
+485|Choisissez celui qui a le moins de queue. Prenez les crevettes de rivière.
+486|Une adresse de toujours pour le hoi tod, une omelette croustillante aux huîtres ou aux moules.
+487|On le prépare devant vous sur une immense plaque. C'est à quelques rues de Yaowarat.
+488|Un grand restaurant cantonais bruyant à l'ancienne, avec dim sum, canard et aileron.
+489|Bien pour y aller en groupe et commander des plats à partager.
+490|Le chef indien qui a révolutionné la cuisine de Bangkok : un menu ludique de nombreuses bouchées, avec musique et surprises.
+491|Réservez des mois à l'avance. C'est une longue expérience.
+492|Le restaurant français classique du Mandarin Oriental, avec vue sur le fleuve : l'une des salles les plus élégantes de la ville.
+493|Tenue soignée. Le déjeuner est plus abordable que le dîner.
+494|Une cuisine thaïe d'auteur aux produits de saison, dans un menu dégustation très salué.
+495|Réservez à l'avance. Accords mets-vins proposés.
+496|Deux frères jumeaux allemands cuisinent les plats de leur enfance dans une maison avec jardin, en menu dégustation.
+497|Réservez à l'avance. Un long dîner, différent, à Bangkok.
+498|Une cuisine thaï-chinoise d'auteur dans l'ancienne pharmacie de la famille de la cheffe, un immeuble de cinq étages à Chinatown.
+499|Réservez. Terminez par un verre au bar sur le toit.
+500|Cafés et desserts
+501|Le bar à lait d'antan : pain grillé au beurre et lait concentré, et verres de lait froid.
+502|Une bonne pause l'après-midi, face à l'hôtel de ville.
+503|Une maison centenaire du riz gluant à la mangue, le dessert le plus célèbre de Thaïlande.
+504|La pleine saison de la mangue va de mars à juin, mais il y en a presque toute l'année.
+505|Café de spécialité torréfié sur place, à Ari, le quartier des cafés de Bangkok.
+506|Ensuite, flânez dans les rues d'Ari : cafés et nourriture à chaque coin.
+507|La chaîne de desserts la plus célèbre de Thaïlande, avec son kakigori de glace pilée et ses toasts glacés.
+508|Il y a plusieurs adresses ; celle de Siam Square est celle de cette fiche.
+509|Cuisine thaïe entièrement végane, avec curry, pad thaï et sautés, près d'Asok.
+510|Idéal pour goûter les plats typiques sans viande.
+511|Un café-restaurant végane avec petits-déjeuners, bowls et plats thaïs.
+512|Bien pour déjeuner si vous êtes vers Phrom Phong.
+513|Un café végane dans la rue des bars de Sukhumvit 11, avec des plats thaïs et du monde.
+514|Pour manger léger avant de sortir.
+515|Une petite adresse végane dans le quartier des routards, avec une cuisine thaïe maison.
+516|À deux pas de Khao San, pour échapper au bruit.
+517|Cuisine végane thaïe et chinoise à Chinatown, avec des plats qui imitent la viande.
+518|Bien pour déjeuner pendant la visite de Chinatown.
+519|Marchés alimentaires
+520|Le marché de fruits et de nourriture le plus propre et le mieux tenu de Bangkok : mangues, durians, currys à emporter et stands où s'asseoir.
+521|C'est en face du marché de Chatuchak : faites les deux le même jour.
+522|Un marché de rue près de l'hôpital Siriraj, avec de la cuisine thaïe bon marché et presque pas de touristes.
+523|Traversez en petit bac depuis l'embarcadère de Tha Chang.
+524|Le marché des étudiants de l'université Chulalongkorn : viande et légumes en bas, des dizaines de stands de nourriture en haut.
+525|On y accède depuis le métro Sam Yan. Très bon marché et presque pas de touristes.
+526|Un marché de quartier avec des stands réputés chez les Thaïlandais : nouilles, curry et douceurs.
+527|Il n'y a presque pas de touristes. Combinez-le avec le temple de Marbre.
+528|Le grand marché de gros de produits frais de Bangkok, avec fruits, légumes, poissons et épices, et des stands pour manger.
+529|Allez-y tôt le matin, en chaussures fermées : le sol est mouillé.
+530|Un quartier-marché de l'autre rive réputé pour sa cuisine : nouilles, porc rôti, douceurs et café à l'ancienne, le long de la voie ferrée.
+531|Venez affamé l'après-midi. On y va en métro aérien jusqu'à Talat Phlu.
+532|Le bar sous le dôme doré de l'hôtel Lebua, au 63e étage, célèbre grâce au film Very Bad Trip 2.
+533|Il y a un code vestimentaire (ni tongs ni bermudas). Allez-y au coucher du soleil.
+534|Un rooftop sur trois niveaux au Marriott de Thong Lo, avec une vue à 360 degrés sur les gratte-ciel.
+535|Plus détendu que ceux de Silom. Happy hour en début de soirée.
+536|Un restaurant-bar en plein air sur le toit du Banyan Tree, au 61e étage, avec une vue dégagée de tous côtés.
+537|Il ferme s'il pleut. Réservez pour dîner ou passez juste boire un verre.
+538|Un rooftop au 33e étage avec une cuisine péruano-japonaise et vue sur le Central Park de Bangkok, le parc Benjakitti.
+539|Réservez une table près de la rambarde.
+540|Le rooftop de l'hôtel Centara Grand, au-dessus de CentralWorld, avec une arche rouge illuminée et vue sur le centre.
+541|Il y a un code vestimentaire. Il ferme s'il pleut.
+542|Le bar de jazz du Mandarin Oriental, de 1953, avec des cocktails maison et de la musique live.
+543|Il y a un code vestimentaire. Réservez pour la soirée jazz.
+544|Un bar avec des cocktails aux herbes thaïes, de l'alcool de riz et de la musique traditionnelle live, dans une ruelle de Chinatown.
+545|La rue Soi Nana de Chinatown compte d'autres petits bars : explorez-la.
+546|Un minuscule bar à gin, dans une vieille maison à porte en bois, l'un de ceux qui ont rendu Soi Nana branchée.
+547|C'est petit : venez tôt ou attendez un peu.
+548|Un bar élégant au long comptoir, très apprécié pour ses cocktails classiques.
+549|Bien pour commencer la soirée à Silom.
+550|Un bar sur trois étages caché derrière une porte en bois sans enseigne, avec des cocktails maison.
+551|Cherchez la porte en bois à Thong Lo : il n'y a pas d'enseigne.
+552|Un bar caché derrière un vestiaire d'école, avec des cocktails inspirés de souvenirs d'enfance thaïlandais.
+553|Venez tôt ou réservez.
+554|Le bar de l'hôtel Four Seasons, à l'ambiance de Buenos Aires des années 1920, avec des cocktails très appréciés.
+555|Habillez-vous bien. Prenez l'un des cocktails maison.
+556|Le bar de jazz et de blues le plus aimé de Bangkok, avec des groupes tous les soirs sur deux étages.
+557|Il se remplit après le dîner : arrivez tôt pour avoir une table près de la scène. C'est à côté de Victory Monument.
+558|Un minuscule bar de blues live avec ses groupes maison, à quelques rues de Khao San.
+559|Peu de place : venez tôt ou restez sur le trottoir à écouter.
+560|Un petit bar où jouent des étudiants en musique de l'université, avec une bonne ambiance et des prix bas.
+561|La rue Phra Athit compte d'autres bars pour continuer.
+562|Boîtes et fête
+563|La plus grande boîte de RCA, la rue de la nuit, avec des salles hip-hop, électro et musique thaïe.
+564|Les Thaïlandais sortent tard. Prenez votre passeport : on demande une pièce d'identité.
+565|Une boîte avec terrasse dans la rue des bars de Sukhumvit Soi 11.
+566|Il y a un code vestimentaire : pas de tongs.
+567|Une boîte théâtrale décorée comme le Shanghai des années 1930, avec lanternes rouges et spectacles au milieu de la piste.
+568|C'est plus pour regarder que pour danser : habillez-vous bien.
+569|La rue parallèle à Khao San, avec des bars et des restaurants à l'ombre des arbres du temple, plus calme.
+570|Pour boire un verre sans le volume de Khao San.
+571|Marchés de nuit
+572|Un marché de nuit aux tentes colorées, avec beaucoup de plats à partager, des bars et des vêtements.
+573|Goûtez le lang zaab, une montagne d'os de porc épicés. On y accède depuis le métro Thailand Cultural Centre.
+574|Un marché de nuit dans de vieux entrepôts au bord du fleuve, avec des boutiques, des restaurants et une grande roue illuminée.
+575|Venez avec le bateau gratuit depuis l'embarcadère Saphan Taksin.
+576|Des stands de t-shirts, de montres et de souvenirs au milieu de la rue des bars la plus célèbre de Silom.
+577|Marchandez. Ignorez ceux qui proposent les spectacles à l'étage.
+578|Le plus grand marché de nuit d'objets anciens et de nourriture, avec voitures anciennes, meubles vintage et des centaines de stands.
+579|C'est loin : allez-y en taxi ou en Grab et revenez de même.
+580|Le bateau à drapeau bleu qui remonte et descend le fleuve en s'arrêtant aux embarcadères des temples, du Grand Palais et d'Asiatique.
+581|Avec le pass journée, vous montez et descendez autant que vous voulez. Le bateau à drapeau orange est le bateau local, moins cher.
+582|Une barque à longue queue sur les canaux de l'autre rive, entre maisons en bois sur pilotis, temples et jardins.
+583|Fixez le prix et la durée avant de monter, à l'embarcadère officiel.
+584|Des bateaux avec dîner et musique qui naviguent la nuit devant Wat Arun et le Grand Palais illuminés.
+585|Choisissez un bateau de taille moyenne : les plus grands sont bruyants.
+586|Le bateau collectif qu'utilisent les habitants pour traverser la ville par un canal, du Mont d'Or à Pratunam et Sukhumvit.
+587|Asseyez-vous loin du bord : ça éclabousse. C'est rapide et très bon marché.
+588|Des balades à vélo dans Chinatown, Thonburi et le long des canaux, avec des guides qui vous emmènent dans les ruelles.
+589|Prenez de l'eau et de la crème solaire. Les vélos ont un panier pour le sac.
+590|Le poumon vert de Bangkok, dans une boucle du fleuve : des sentiers surélevés entre plantations et mangroves, à vélo.
+591|Traversez en bateau depuis l'embarcadère de Khlong Toei et louez le vélo de l'autre côté.
+592|Des balades à vélo au crépuscule devant les temples illuminés, le marché aux fleurs et Chinatown.
+593|Faites-le quand la chaleur retombe. Plusieurs agences le proposent.
+594|Une balade guidée en tuk-tuk dans Chinatown, au marché aux fleurs et devant les temples illuminés, en goûtant des plats en route.
+595|Faites-le avec une agence qui a des avis. Ne montez pas dans les tuk-tuks qui proposent des balades bon marché dans la rue : elles finissent dans des boutiques.
+596|Cours de cuisine
+597|Des cours courts où l'on va au marché, achète les ingrédients et cuisine quatre ou cinq plats thaïs.
+598|Réservez à l'avance. À la fin, on vous donne les recettes.
+599|L'école de cuisine d'un restaurant classique, dans une demeure coloniale, avec visite du marché.
+600|Il y a des cours le matin et l'après-midi.
+601|Des cours de cuisine avec visite du marché du quartier, où l'on prépare plusieurs plats thaïs.
+602|Réservez à l'avance. Prévenez s'il y a quelque chose que vous ne mangez pas.
+603|Plusieurs petites écoles de Chinatown combinent une visite du marché et un cours de cuisine.
+604|Choisissez-en une avec des avis récents.
+605|Balades à pied
+606|Une balade guidée de nuit parmi les stands de Yaowarat, pour goûter ce que vous n'oseriez pas commander seul.
+607|Venez affamé, sans avoir dîné.
+608|Des visites guidées à pied des temples, des marchés aux amulettes et des embarcadères de l'île de Rattanakosin.
+609|Les guides indépendants qui ont des avis sont souvent les meilleurs.
+610|Des stands et des stands d'amulettes bouddhistes, avec des collectionneurs qui les examinent à la loupe, près du temple du Loha Prasat.
+611|Regardez, mais ne touchez pas sans demander. Combinez-le avec Wat Ratchanatdaram et le Mont d'Or.
+612|Le marché aux fleurs de gros, avec des montagnes d'orchidées, des guirlandes de jasmin et des œillets d'Inde, ouvert jour et nuit.
+613|Allez-y la nuit, quand arrivent les fleurs : c'est là qu'il est le plus beau.
+614|Villes historiques
+615|L'ancienne capitale du royaume de Siam, détruite en 1767 : ruines de temples, bouddhas sans tête et la tête de bouddha prise dans les racines d'un arbre.
+616|Une journée complète. On y va en train ou en minibus. Visitez-la à vélo ou en tuk-tuk.
+617|Le palais d'été des rois, avec des pavillons européens, chinois et thaïs autour d'un lac.
+618|C'est sur la route d'Ayutthaya : ajoutez-le à cette journée. Tenue couvrante.
+619|Un immense parc avec des copies des temples et palais les plus célèbres de Thaïlande, certains grandeur nature.
+620|Visitez-le à vélo ou en voiturette électrique : il est très grand.
+621|Un éléphant géant en bronze à trois têtes abritant un musée, près de la Cité antique.
+622|Combinez-le avec la Cité antique le même jour.
+623|Marchés flottants et du train
+624|Le marché flottant le plus célèbre, avec des vendeuses en pirogue qui proposent fruits et nouilles sur l'eau.
+625|Il est très touristique : allez-y tôt. On le combine souvent avec le marché du train de Maeklong.
+626|Un marché installé sur les rails : quand le train arrive, les stands replient leurs auvents et il passe à ras des marchandises.
+627|Vérifiez à quelle heure passe le train ce jour-là et arrivez avant.
+628|Un marché flottant du week-end dans un village de canaux, avec des fruits de mer grillés et des balades pour voir les lucioles.
+629|Il s'installe l'après-midi, le week-end. Restez pour voir les lucioles.
+630|Une île sur le fleuve habitée par la communauté môn, avec des ateliers de poterie, de la nourriture et des chemins cyclables sans voitures.
+631|Le week-end, il y a un marché et plus d'animation.
+632|Le pont du chemin de fer de la mort de la Seconde Guerre mondiale, des cimetières militaires, des cascades et des balades en radeau.
+633|Mieux vaut y passer une nuit. Les cascades d'Erawan sont à une heure de plus.
+634|Une jungle avec éléphants sauvages, gibbons, cascades et vignobles, inscrite au patrimoine mondial.
+635|Ça vaut la peine de rester deux jours et de faire un safari guidé.
+636|Sept niveaux de cascades turquoise dans la jungle, avec des bassins pour se baigner.
+637|Prenez un maillot de bain et des chaussures qui peuvent être mouillées. Monter jusqu'en haut prend du temps.
+638|L'île aux plages de sable blanc la plus proche de Bangkok, pour une escapade d'un ou deux jours.
+639|On y va en bus puis en bateau. Il faut payer l'entrée du parc national.
+640|Une grande auberge bien tenue, avec dortoirs et chambres privées, et beaucoup de monde pour sortir.
+641|À deux pas de la station de métro aérien National Stadium et de MBK.
+642|Une auberge aux lits de type capsule avec rideau, à une rue de Khao San mais dans une rue plus calme.
+643|Idéal pour être près de la fête sans l'entendre.
+644|Une auberge design avec un café au rez-de-chaussée, dans un quartier de vieilles maisons près du Mont d'Or.
+645|Ils organisent des activités avec les voisins.
+646|Une auberge avec piscine et bar, beaucoup de jeunes et des activités tous les soirs.
+647|Pour sortir et rencontrer du monde ; pas pour se coucher tôt.
+648|Une auberge faite de conteneurs autour d'un jardin, dans le quartier des cafés d'Ari.
+649|À deux pas de la station de métro aérien Ari. Prêt de vélos.
+650|Hôtel de charme
+651|Quelques chambres dans une vieille maison au bord du fleuve, avec vue sur Wat Arun.
+652|Demandez une chambre avec vue sur le temple.
+653|Un hôtel au bord du fleuve, avec piscine face à l'eau, rue Phra Athit.
+654|Il a son propre embarcadère à deux pas.
+655|Quelques villas thaïes en bois dans le jardin d'un palais du début du XXe siècle, au bord du fleuve et face à Wat Arun.
+656|Réservez à l'avance : il y a très peu de chambres.
+657|Un hôtel de lanternes rouges et de meubles chinois en plein Yaowarat.
+658|Idéal pour vivre Chinatown la nuit.
+659|Un hôtel confortable au milieu de Siam Square, à deux pas des centres commerciaux et du métro aérien.
+660|Idéal si vous voyagez pour faire du shopping ou avec des enfants.
+661|De grandes chambres avec vue sur le fleuve, une piscine et un bateau privé jusqu'au métro aérien.
+662|Un hôtel simple au bord du fleuve, avec piscine et bateau gratuit jusqu'au métro aérien.
+663|Un hôtel design avec piscine sur le toit et vue sur la ville.
+664|Il se trouve dans la rue des ambassades.
+665|L'hôtel le plus légendaire d'Asie, ouvert en 1876 au bord du fleuve, où ont séjourné des écrivains comme Somerset Maugham.
+666|Même sans y loger, prenez le thé de l'après-midi au Salon des Auteurs.
+667|Un gratte-ciel sur l'autre rive : toutes les chambres donnent sur le fleuve.
+668|Le bateau de l'hôtel vous fait traverser jusqu'au métro aérien.
+669|Une oasis aux piscines tropicales derrière le centre commercial Siam Paragon.
+670|Idéal pour le shopping : accès direct au centre commercial.
+671|Une tour design en forme de mains jointes pour saluer, avec piscines privées.
+672|Relié à la station de métro aérien Ploenchit.
+673|Un hôtel Art déco au bord du fleuve, avec piscines, une salle de muay-thaï et la collection d'antiquités du propriétaire.
+674|Il a son propre bateau jusqu'aux temples du centre.
+675|Le plus grand marché du week-end au monde : plus de dix mille stands de vêtements, d'artisanat, de plantes, d'antiquités et de nourriture.
+676|Allez-y tôt le samedi ou le dimanche, avec de l'eau et un plan. Peu de stands ouvrent en semaine.
+677|Une ruelle très étroite et interminable de Chinatown avec des grossistes de tout : bijoux fantaisie, jouets, tissus et articles de fête.
+678|Allez-y le matin. On vend en gros, mais beaucoup vendent à l'unité.
+679|Le marché de gros de vêtements de Bangkok, avec des milliers de stands et des prix très bas.
+680|Juste à côté se trouve Platinum, un centre commercial de vêtements bon marché climatisé.
+681|Le Little India de Bangkok, avec tissus, saris et épiceries, collé à Chinatown.
+682|Mangez dans l'un des restaurants indiens du quartier.
+683|Centres commerciaux
+684|Le centre commercial de luxe le plus célèbre de Bangkok, avec une immense aire de restauration et un aquarium au sous-sol.
+685|L'aire de restauration du sous-sol est idéale pour tout goûter au frais.
+686|Un centre commercial géant au bord du fleuve, avec un marché flottant couvert au rez-de-chaussée et un spectacle de fontaines le soir.
+687|Venez en bateau : il a son propre embarcadère. Le marché du bas, SookSiam, vaut le détour.
+688|Huit étages de stands de téléphones, vêtements, valises et souvenirs à bon prix.
+689|On marchande. Essayez l'aire de restauration du sixième étage.
+690|Un centre commercial à thème où chaque étage est une ville : Tokyo, Londres, Istanbul, San Francisco.
+691|L'aire de restauration du haut est l'une des moins chères de la ville.
+692|L'un des plus grands centres commerciaux d'Asie, avec une place devant où s'installent des foires et le sapin de fin d'année.
+693|Relié au métro aérien par des passerelles surélevées.
+694|Un centre commercial moderne avec un jardin suspendu et une rampe en spirale pleine de restaurants.
+695|Il est face à l'Emporium, à la station de métro aérien Phrom Phong.
+696|Design et artisanat
+697|La boutique principale de la marque de soie thaïe, avec foulards, cravates et tissus.
+698|C'est la boutique de la rue Surawong.
+699|Un centre commercial design avec un étage de marques et d'objets thaïs.
+700|Cherchez l'étage de design local pour des cadeaux originaux.
+701|Un centre d'antiquités et d'art asiatique au bord du fleuve, avec galeries et expositions.
+702|Il a son propre embarcadère : venez en bateau.
+703|De vieux entrepôts de la Seconde Guerre mondiale transformés en boutiques de design, café et expositions.
+704|Combinez-le avec une balade sur Charoen Krung.
+705|Le plus ancien stade de muay-thaï du pays, de 1945, avec les combats des meilleurs boxeurs.
+706|Le bord du ring coûte cher ; les tribunes du haut sont moins chères et plus amusantes.
+707|muay-thaï
+708|L'autre grand stade de muay-thaï, désormais en périphérie nord, avec des combats presque chaque semaine.
+709|Consultez le programme sur son site avant d'y aller : c'est loin.
+710|Une salle de muay-thaï avec des cours pour débutants et des entraîneurs très expérimentés.
+711|Un cours suffit pour comprendre pourquoi c'est si dur.
+712|Une grande salle de muay-thaï avec des cours de tous niveaux et des entraîneurs anglophones.
+713|C'est près de la station de métro aérien On Nut.
+714|Course et vélo
+715|Un circuit vélo de plus de 20 kilomètres autour de l'aéroport, avec des avions qui passent au-dessus.
+716|On loue des vélos à l'entrée. Allez-y tôt : il n'y a pas d'ombre.
+717|Un grand parc avec piste cyclable, location de vélos et un lac, à côté de Chatuchak.
+718|Louez un vélo à l'entrée pour le parcourir.
+719|La boucle d'environ deux kilomètres et demi autour du lac du parc Lumphini, la préférée des coureurs.
+720|Au coucher du soleil, l'hymne retentit et tout le monde s'arrête une minute : faites de même.
+721|Les passerelles surélevées et la piste cyclable du parc Benjakitti, avec vue sur la forêt et les gratte-ciel.
+722|Il y a des vélos de location dans le parc.
+723|Pour regarder et jouer
+724|Le stade national, où joue l'équipe de Thaïlande de football et où ont lieu les plus grands concerts.
+725|Consultez le calendrier avant : il n'y a pas toujours de matchs.
+726|L'ancien stade national, dans le centre, avec des matchs de championnat de football et des compétitions d'athlétisme.
+727|C'est à côté de MBK et de la station de métro aérien National Stadium.
+728|Le stade du Port FC, le club du port, avec des supporters fervents et des tribunes collées au terrain.
+729|Consultez le calendrier du championnat thaïlandais. Portez de l'orange et du bleu.
+730|Une vague artificielle pour le surf et le bodyboard, avec un bar et des cours pour débutants.
+731|Le premier cours est amusant même si vous n'avez jamais surfé.
+732|Un théâtre Art déco de 1933 où l'on joue le khon, la danse masquée de la cour thaïe.
+733|Consultez le programme : le khon n'est pas joué tous les jours.
+734|Un spectacle de cabaret avec des artistes trans, des plumes et des chansons du monde entier, à Asiatique.
+735|Il y a des représentations tous les soirs. Achetez votre billet à l'avance.
+736|Le grand théâtre de Bangkok, avec ballet, orchestre symphonique et comédies musicales.
+737|Consultez le programme sur son site.
+738|La Maison de l'artiste, une maison en bois sur un canal où l'on donne des spectacles de marionnettes traditionnelles.
+739|Venez en bateau par les canaux. Laissez un don.
+740|Des massages thaïs traditionnels dans le temple de Wat Pho, où l'on enseigne le massage depuis des siècles.
+741|Il y a la queue : inscrivez-vous en arrivant et continuez la visite du temple.
+742|Un grand salon de massage bien tenu, au très bon rapport qualité-prix.
+743|Réservez par téléphone ou en ligne. Il y a plusieurs adresses ; celle-ci est celle de Sathorn.
+744|Des massages thaïs aux compresses chaudes d'herbes, une spécialité de la maison.
+745|Demandez le massage aux compresses d'herbes.
+746|Des massages par des thérapeutes aveugles très bien formés, dans un projet qui leur donne du travail.
+747|Réservez : il y a peu de tables de massage.
+748|Un immense aquarium au sous-sol de Siam Paragon, avec un tunnel à requins et des manchots.
+749|Achetez votre billet en ligne : c'est moins cher.
+750|Un institut qui élève des serpents pour fabriquer des antivenins, avec des spectacles de cobras et de pythons.
+751|Vérifiez les horaires des spectacles le jour même.
+752|Une ville miniature où les enfants jouent aux pompiers, aux pilotes ou aux médecins.
+753|Pour les enfants de 4 à 14 ans. Prévoyez plusieurs heures.
+754|Un safari en voiture parmi les girafes, zèbres et lions, et un parc marin avec des spectacles d'animaux.
+755|Un musée pour enfants avec des jeux de science, d'eau et de métiers, dans le parc Chatuchak.
+756|Idéal à combiner avec le marché. Il ferme généralement le lundi.
+757|Un parc d'attractions avec des montagnes russes, des châteaux et une salle de neige.
+758|C'est au nord, près de Don Mueang. Prévoyez la journée.
+759|Tout ce qu'il vous faut pour parcourir la ville
+760|Visites et expériences
+761|Jour 1 · matin
+762|Jour 1 · midi
+763|Jour 1 · après-midi
+764|Jour 1 · coucher du soleil
+765|Jour 1 · soir
+766|Jour 2 · matin
+767|Jour 2 · midi
+768|Jour 2 · après-midi
+769|Jour 2 · soir
+770|Jour 3 · toute la journée
+771|Jour 3 · soir
+772|Café
+773|Le meilleur sans payer d'entrées.
+774|Une journée pensée pour les enfants.
+775|Circulaire
+776|Heures de pointe
+777|Dernier train
+778|Police
+779|Arnaques aux touristes
+780|Autres pays
+781|Distributeurs
+782|Détaxe
+783|Temples
+784|Site officiel de l'aéroport
+785|Voitures et taxis par appli
+786|Traduit panneaux et menus avec l'appareil photo.
+787|Pour être tranquille
+788|La qualité de l'air, pour savoir s'il faut porter un masque.
+789|Merci
+790|Pardon, excusez-moi
+791|Parlez-vous anglais ?
+792|Je veux ceci (en montrant)
+793|Combien ça coûte ?
+794|C'est trop cher
+795|Où se trouve… ?
+796|Où sont les toilettes ?
+797|Pas épicé, s'il vous plaît
+798|Je ne comprends pas
+799|Aide aux touristes
+800|Hôpitaux avec urgences
+801|Ambassades
+802|Aéroports et gares
+803|Ambassade d'Argentine
+804|Elle traite aussi les démarches consulaires.
+805|Ambassade du Brésil
+806|Avec une section consulaire.
+807|Ambassade du Chili
+808|Ambassade de Colombie
+809|Ambassade d'Espagne
+810|Avec une section consulaire.
+811|Ambassade d'Italie
+812|Avec une chancellerie consulaire.
+813|Ambassade du Mexique
+814|Ambassade du Pérou
+815|Ambassade des États-Unis
+816|Pharmacies à proximité, sur la carte.
+817|Trouver mon ambassade
+818|Cherche les ambassades sur la carte.
+819|Supérette 24 h/24
+820|Toilettes
+821|Pèlerin
+822|En bateau
+823|Passeport valable au moins 6 mois et une copie sur le téléphone
+824|Acheter une eSIM de voyage ou activer l'itinérance
+825|Télécharger ce guide avant de partir
+826|Retirer un peu de liquide en petites coupures
+827|Consulter la qualité de l'air du jour avant de sortir
+828|Marchés
+829|Points de vue
+830|Excursions d'une journée
+831|Janvier ou février
+832|Nouvel An chinois
+833|Février ou mars
+834|Mai ou juin
+835|Septembre ou octobre
+836|Nouvel An
+837|Épicé
+838|À partager
+839|Urgences
+840|Hôpitaux
+841|Le guide ne retient que des lieux à la réputation durable : distinctions officielles, guides reconnus et bon consensus dans les avis publics.
+842|Cocktails
+843|Demandez un étage élevé.
+844|Bon rapport qualité-prix.
+845|C'est loin : comptez une journée entière.
