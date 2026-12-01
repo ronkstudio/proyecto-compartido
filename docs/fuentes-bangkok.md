@@ -74,6 +74,19 @@ La ubicación de cada una sale de OpenStreetMap (office=diplomatic), 1/12/2026.
 - bacc.or.th (Centro de Arte y Cultura) muestra una verificación de Cloudflare antes de abrir: no se saltó; el enlace queda porque es la web oficial.
 - Apps: número del App Store y nombre en Google Play confirmados uno por uno (Grab, Bolt, Google Maps, LINE, Google Traductor, IQAir AirVisual).
 
+## Opciones por precio (tarjeta #262, parte de #260, 1/12/2026)
+
+- Regla de README: gratis en noche y compras = ferias y mercados que valen la pena aunque no gastes; en excursiones, sin entrada (sin contar el viaje). Por eso pasaron a gratis Jodd Fairs, Asiatique, el mercado nocturno de Patpong, Chatuchak, Sampeng Lane, Pahurat, Ko Kret, Amphawa y el mercado del tren de Maeklong.
+- Lugares nuevos y de dónde sale su nivel (sin montos en la guía):
+  - Manohra Cruises: anantara.com (Anantara Riverside), cena en barcaza: $$$$.
+  - Clase de cocina del Mandarin Oriental y The Oriental Spa: mandarinoriental.com (clases y paquetes de spa): $$$$. Ubicados en el hotel (se llega en su barco).
+  - Central Embassy y Emporium: sus webs oficiales se presentan como shoppings de lujo; Gaysorn Village, ídem (gaysornvillage.com, leída en el navegador): $$$$.
+  - Platinum Fashion Mall: platinumfashionmall.com (mayorista): $.
+  - Elephants World: elephantsworld.org (programas de medio día y día entero): $$$.
+  - Chao Phraya Sky Park: parque público, gratis.
+- Ubicaciones de OpenStreetMap (Nominatim, 1/12/2026).
+- **Quedan huecos** (menos de 3 opciones): imperdibles $$$, comer $$$, tours $$$, excursiones $$$ y $$$$, deportes $, $$$ y $$$$, entretenimiento gratis, $ y $$$$. No se sumaron Supanniga Cruise (su web no abre), los campos de golf (la web de Panya Indra no abre y no hay tarifa leída), Baiyoke Sky (solo hay precio de un paquete especial), el planetario y los spas del Peninsula y el Shangri-La (sus webs bloquean). El show de agua de ICONSIAM es gratis pero termina el 31/12/2026, por eso no entró.
+
 ## Sin fuente leída (a confirmar)
 
 - Horas en que no se vende alcohol y días budistas sin venta: se dice en general, sin horas, y puede haber cambiado.

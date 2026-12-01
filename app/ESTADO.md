@@ -8,6 +8,7 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 
 ## Últimos cambios
 
+- 01/12 · #262 · Bangkok con más opciones por precio: 9 lugares nuevos (crucero en barcaza, clase de cocina y spa del Mandarin Oriental, 3 shoppings de lujo, Platinum, Elephants World y el Chao Phraya Sky Park) y 9 ferias y mercados pasan a gratis según la regla nueva. Quedan huecos anotados en las fuentes.
 - 01/12 · #260 · Regla única de qué mide cada nivel de precio (README) y precio para los 113 lugares que no tenían (compras de 8 ciudades, excursiones de Madrid y dos templos), para que aparezcan en el filtro de precio.
 - 01/12 · #258 · Bangkok, ciudad 14: 185 lugares ubicados con OpenStreetMap (nombre en tailandés para el taxista), 10 líneas de tren aéreo, metro y trenes con 191 estaciones, ayuda, 9 embajadas (a Uruguay la atiende Kuala Lumpur), "Hoy", traducciones a los 7 idiomas, 72 fotos, colores de río al atardecer y taxi rosa e intro propia (Wat Arun, el río y un tuk-tuk). Se tradujo "Mucho calor…" del clima, que faltaba en todas las ciudades.
 - 30/11 · #254 · Londres: 21 fotos más revisadas a ojo (The O2, el andén 9¾, pubs, hostels, tours y paseos), de 136 a 157 de 167 lugares.
@@ -17,7 +18,6 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 - 28/11 · #247 · Pekín, ciudad 12: 165 lugares ubicados con su nombre en chino, 15 líneas de metro, ayuda, embajadas, "Hoy", traducciones a los 7 idiomas, 67 fotos, colores rojo y dorado e intro propia (la puerta de Tiananmen y el nombre como sello).
 - 23/11 · #244 · 404 fotos más, revisadas una por una (`herramientas/ciudad/fotos4.js` y búsquedas a mano con el nombre local): de 1.418 a 1.822 lugares con foto. Entre otras, el Reichstag, la Iglesia del Recuerdo, la Opéra Bastille, el Altar de la Patria y 63 de los 92 tours.
 - 22/11 · #242 · 259 fotos nuevas de Wikidata (`herramientas/ciudad/fotos3.js`), revisadas una por una: de 1.159 a 1.418 lugares con foto. Entre otras, Cristo Redentor y Torre de Belém, que no tenían.
-- 22/11 · #240 · Decisiones del 22/11 anotadas (quedan 8 idiomas, sin cartel por ahora, sin TACC solo confirmado); Brotquelle (Berlín) y La Unión (Buenos Aires) siguen, pero sin la etiqueta sin TACC.
 
 ## Decidido
 
@@ -59,7 +59,7 @@ Todas tienen la misma estructura: lugares en 9 categorías, mapa con puntos de a
 | Tokio | 217 | Agenda fija (torneos de sumo y cerezos) | `docs/fuentes-tokio.md` | Fotos de 53 lugares; ubicación aproximada de la embajada de Uruguay (se mudó en 2023) |
 | Pekín | 222 | Agenda fija (bandera, flores del Día Nacional y acrobacia) | `docs/fuentes-pekin.md` | Fotos de 89 lugares (sobre todo restaurantes, bares y tours); límites de barrios y capas de zonas; revisar la regla de ingreso sin visa (vence el 31/12/2026) |
 | Londres | 167 | Agenda fija (mercados de Columbia Road y Maltby Street) | `docs/fuentes-londres.md` | Confirmar a mano en tfl.gov.uk lo de pagar el transporte (la web bloquea a los robots); fotos de 10 restaurantes y bares (no hay libres); capas de zonas |
-| Bangkok | 185 | Agenda fija (mercado de Chatuchak, Amphawa y muay thai en Rajadamnern) | `docs/fuentes-bangkok.md` | Fotos de 113 lugares (sobre todo restaurantes, bares, hoteles y tours); confirmar a mano cómo se paga el BTS, la tarjeta TDAC y las estadías sin visa de Argentina, Brasil, Chile y Perú; capas de zonas y límites de barrios |
+| Bangkok | 194 | Agenda fija (mercado de Chatuchak, Amphawa y muay thai en Rajadamnern) | `docs/fuentes-bangkok.md` | Fotos de 113 lugares (sobre todo restaurantes, bares, hoteles y tours); confirmar a mano cómo se paga el BTS, la tarjeta TDAC y las estadías sin visa de Argentina, Brasil, Chile y Perú; capas de zonas y límites de barrios |
 
 La cantidad de lugares se contó el 19/11/2026 desde `data/` (lista `places` de cada ciudad). Las agendas automáticas las baja `.github/workflows/publicar-guia.yml` dos veces por día con los scripts de `herramientas/`. Solo Buenos Aires tiene las 6 capas de zonas del mapa.
 
