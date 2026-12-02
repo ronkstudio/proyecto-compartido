@@ -84,3 +84,10 @@ No aparecieron con esa consulta (probar de nuevo con otro nombre): Edge, MoMA, F
 
 Existen y caen en Nueva York o sus alrededores (excursiones). Lo que Nominatim no encontró se dejó afuera por ahora y se reintenta con Overpass: Edge (Hudson Yards), Joe's Shanghai, Nathan's Famous, Shake Shack, Absolute Bagels, Masa, Jackson Diner, Bemelmans Bar, Rainbow Room, The Carlyle, Greenmarket de Union Square, Artists & Fleas, Bloomingdale's, Tiffany, Cartier, Hudson News, bodegas de Chinatown, Loeb Boathouse, Rucker Park, Citi Bike, Metropolitan Opera, Delacorte, SummerStage, Big Apple Greeter, NYC Ferry, Bike and Roll, Liberty Helicopters.
 Las descripciones de la tanda 2 son generales y sin horarios ni precios; pendiente contrastarlas con webs oficiales en la corrida de textos.
+
+## Lugares verificados en OpenStreetMap, tanda 4 (Nominatim y Overpass, 2/12/2026)
+
+Existen y caen en Nueva York o sus alrededores: Roosevelt Island Tramway, Downtown Manhattan Heliport, Brooklyn Brewery, Central Park Tennis Center, MetLife Stadium, Belmont Park, The Rink at Rockefeller Center, Pier 25 (Hudson River Park), New York Botanical Garden, Brooklyn Botanic Garden, Brooklyn Bridge Park, Hudson River Park, Rockaway Beach, Jacob Riis Park, Please Don't Tell, Bowery Ballroom, Hermès (Madison Avenue), Fairway Market, Key Food, Barney Greengrass, Bronx Zoo.
+Bodegas y delis (tienda de barrio, `shop=convenience` en OpenStreetMap): Hanover Gourmet Deli, Chelsea Gourmet Deli, Sunset Gourmet Deli, Soha Gourmet Market.
+No aparecieron (se reintentan o se dejan afuera): Circle Line (ya cargada con otra búsqueda), Classic Harbor Line, Big Bus, Chelsea Piers Golf, Wollman Rink, Bloomingdale's, Tiffany, Cartier, Rainbow Room, Bemelmans Bar, Union Square Greenmarket.
+Las descripciones son generales, sin horarios ni precios; pendiente contrastar con webs oficiales en la corrida de textos.
