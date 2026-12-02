@@ -140,3 +140,9 @@ madison-square-garden	40.7505129	-73.9935159
 bethpage-black	40.7484602	-73.4612816
 ```
 No aparecieron en el mapa y quedaron afuera: Metropolitan Opera (se ubicó el Lincoln Center), Skyports, NYC Ferry, Jane's Carousel, Gurney's, Kykuit, Boscobel.
+
+## Corrida del 2/12/2026 (tarde)
+- https://flynyon.com/ — vuelos en helicóptero con puertas abiertas para sacar fotos de Nueva York; ubicación en OpenStreetMap: Kearny Point, Nueva Jersey (fila "FlyNYON").
+- https://www.nyc.gov/site/911reporting/index.page — el 911 lo operan en conjunto la policía (NYPD) y los bomberos (FDNY); la misma página enlaza al 311.
+- https://esta.cbp.dhs.gov/ — sitio oficial del ESTA (Aduanas y Protección de Fronteras de EE. UU.); el contenido necesita JavaScript, así que las condiciones del trámite se confirman en esa web y no se detallan en la guía.
+- Ubicaciones de los 247 lugares: OpenStreetMap (Nominatim) con geociudad.pl, 2/12/2026.
