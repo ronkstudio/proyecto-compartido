@@ -91,6 +91,8 @@ window.CITY_COORDS.estambul = {
   "museo-de-historia-de-la-ciencia-islamica": [41.01385, 28.97956],
   "museo-del-ferrocarril": [41.01530, 28.97710],
   "museo-del-oriente-antiguo": [41.01134, 28.98031],
+  "parque-de-moda": [40.98095, 29.02120],
+  "parque-fenerbahce": [40.96782, 29.03449],
   "mikla": [41.03105, 28.97410],
   "neolokal": [41.02380, 28.97340],
   "turk-fatih-tutak": [41.05844, 28.97769],
@@ -186,6 +188,7 @@ window.CITY_COORDS.estambul = {
   "crucero-con-cena-de-mega-lufer": [41.03490, 28.99370],
   "crucero-con-cena-de-nox-bosphorus": [41.03585, 28.99457],
   "yate-privado-por-el-bosforo": [41.03482, 28.99367],
+  "ruta-a-pie-por-kad-koy-y-moda": [40.99010, 29.02335],
   "isla-buyukada": [40.85778, 29.12000],
   "isla-heybeliada": [40.87778, 29.09167],
   "parque-natural-de-buyukada": [40.84889, 29.12306],
@@ -312,5 +315,7 @@ window.CITY_COORDS.estambul = {
   "parque-tematico-isfanbul-vialand": [41.07071, 28.92152],
   "kidzania-estambul": [41.00058, 29.05493],
   "sureyya-operas": [40.98800, 29.02903],
-  "mirador-de-sapphire": [41.08497, 29.00605]
+  "mirador-de-sapphire": [41.08497, 29.00605],
+  "miniaturk": [41.05997, 28.94877],
+  "delfinario-de-estambul": [41.06176, 28.94311]
 };

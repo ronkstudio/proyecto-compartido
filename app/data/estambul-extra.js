@@ -13,7 +13,7 @@ window.CITY_EXTRA.estambul = {
     { id: "mezquitas", icon: "🕌", name: "Cúpulas y minaretes", desc: "3 mezquitas", n: 3, sub: "Mezquita" },
     { id: "hammam", icon: "♨️", name: "Baño turco", desc: "Un hammam", n: 1, sub: "Hammam" },
     { id: "bazar", icon: "🛍️", name: "Entre bazares", desc: "2 bazares o mercados", n: 2, sub: "Bazares y mercados" },
-    { id: "barco", icon: "⛴️", name: "Por el agua", desc: "Un paseo en barco o ferry", n: 1, sub: "Paseos en barco" },
+    { id: "barco", icon: "⛴️", name: "Por el agua", desc: "Un paseo en barco o ferry", n: 1, sub: "Paseos en barco y cruceros" },
     { id: "pescado", icon: "🐟", name: "Pescado del Bósforo", desc: "Un restaurante de pescado", n: 1, sub: "Pescados y mariscos" },
     { id: "desayuno", icon: "🍳", name: "Desayuno a la turca", desc: "2 cafés y desayunos", n: 2, sub: "Cafés y desayunos" },
     { id: "islas", icon: "🏝️", name: "Islas de los Príncipes", desc: "Una isla", n: 1, sub: "Islas" },
@@ -64,7 +64,7 @@ window.CITY_EXTRA.estambul = {
     { name: "Cocina turca", icon: "🥙", filter: { cat: "comer", sub: "Cocina turca" }, cover: "ciya-sofras" },
     { name: "Pescados y mariscos", icon: "🐟", filter: { cat: "comer", sub: "Pescados y mariscos" } },
     { name: "Estambul gratis", icon: "💸", filter: { prices: [0] }, cover: "mezquita-azul" },
-    { name: "Por el agua", icon: "⛴️", filter: { cat: "tours", sub: "Paseos en barco" }, cover: "paseo-en-barco-por-el-bosforo" },
+    { name: "Por el agua", icon: "⛴️", filter: { cat: "tours", sub: "Paseos en barco y cruceros" }, cover: "paseo-en-barco-por-el-bosforo" },
     { name: "Con chicos", icon: "🧒", filter: { q: "chicos" } },
     { name: "Excursiones de un día", icon: "🌲", filter: { cat: "escapadas" }, cover: "isla-buyukada" }
   ],
