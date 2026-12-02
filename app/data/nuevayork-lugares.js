@@ -1,4 +1,4 @@
-/* Lugares de Nueva York (tarjeta #272). EN ARMADO: tandas 1 y 2 (lugares verificados en OpenStreetMap el 2/12/2026; ver docs/fuentes-nuevayork.md).
+/* Lugares de Nueva York (tarjeta #272). EN ARMADO: tandas 1 a 3 (lugares verificados en OpenStreetMap el 2/12/2026; ver docs/fuentes-nuevayork.md).
    Cada fila: [categoría, tipo, nombre, barrio, dirección, precio, descripción, consejo, etiquetas, destacado (1 = imperdible, opcional)]
    precio: 0 = gratis, 1 = $, 2 = $$, 3 = $$$, 4 = $$$$, null = no aplica.
    Sin precios ni horarios exactos. */
@@ -188,6 +188,19 @@
     ["escapadas", "Pueblos", "Cold Spring", "Fuera de Nueva York", "Valle del Hudson", 0, "Un pueblo chico a orillas del río, con tiendas de antigüedades y cafés.", "Se llega en tren desde Grand Central.", ["pueblo","tren","gratis"]],
     ["escapadas", "Naturaleza", "Fire Island", "Fuera de Nueva York", "Isla frente a Long Island", 0, "Una isla de playas largas y pueblos sin autos, a la que se llega en ferry.", "Se llega en tren y ferry desde la ciudad.", ["playa","naturaleza","gratis"]],
     ["escapadas", "Naturaleza", "Faro de Montauk", "Fuera de Nueva York", "Punta de Long Island", 1, "El faro más antiguo del estado de Nueva York, en la punta de Long Island.", "Es largo de ir: dejá un día.", ["faro","playa"]],
+    /* ───────────── TANDA 3 ───────────── */
+    ["comer", "Alta cocina", "Masa", "Manhattan", "Columbus Circle", 4, "Un restaurante de sushi omakase con cocinero frente a la barra, de los más caros de la ciudad.", "Es una experiencia de ocasión especial.", ["japonés","alta cocina"]],
+    ["comer", "Cocina india", "Jackson Diner", "Queens", "Jackson Heights, Queens", 1, "Un clásico indio de Jackson Heights, con almuerzo buffet y platos típicos.", "El barrio entero vale para caminar: tiendas y comida del sur de Asia.", ["indio","económico"]],
+    ["deporte", "Para ver y jugar", "Rucker Park", "Manhattan", "Harlem", 0, "La cancha de básquet al aire libre más famosa del mundo, en Harlem.", "En verano hay partidos de calle.", ["básquet","Harlem","gratis"]],
+    ["deporte", "Para ver y jugar", "Pista de patinaje de Bryant Park", "Manhattan", "Bryant Park", 0, "Una pista de patinaje al aire libre sin costo de entrada en invierno, rodeada de rascacielos.", "Llevás o alquilás los patines.", ["patinaje","invierno","gratis"]],
+    ["noche", "Bares", "Pete's Tavern", "Manhattan", "Gramercy", 1, "Una taberna de 1864 con ambiente de otra época.", "Es un clásico para una cerveza.", ["bar","histórico","económico"]],
+    ["noche", "Música en vivo", "Arlene's Grocery", "Manhattan", "Lower East Side", 1, "Un local de rock en vivo y karaoke con banda, chico y ruidoso.", "Es de ambiente local.", ["música en vivo","económico"]],
+    ["noche", "Música en vivo", "Mercury Lounge", "Manhattan", "Lower East Side", 2, "Una sala de rock independiente, con bandas nuevas casi todas las noches.", "Mirá la cartelera para elegir.", ["música en vivo","rock"]],
+    ["noche", "Jazz", "Birdland", "Manhattan", "Calle 44, Midtown", 3, "Un club de jazz con historia, en pleno Midtown.", "Reservá con tiempo.", ["jazz","histórico"]],
+    ["noche", "Terrazas en las alturas", "Terraza del Standard", "Manhattan", "Meatpacking District", 3, "Una terraza de moda junto al High Line, con vistas del río Hudson.", "Se llena en noches de verano.", ["terraza","vista"]],
+    ["tours", "En barco", "New York Water Taxi", "Manhattan", "Muelle 1, Brooklyn Bridge Park", 1, "Un taxi acuático con paradas a lo largo de las costas de Manhattan y Brooklyn.", "Es una forma barata de ver la ciudad desde el agua.", ["barco","económico"]],
+    ["tours", "Paseos a pie", "South Street Seaport", "Manhattan", "Bajo Manhattan", 0, "El puerto histórico bajo el puente de Brooklyn, con barcos antiguos y calles de adoquines.", "Va bien combinado con el puente.", ["puerto","historia","gratis"]],
+    ["tours", "Paseos a pie", "Paseo por el High Line y Chelsea", "Manhattan", "Chelsea", 0, "Una caminata guiada o por tu cuenta por el parque elevado, con cierre en Hudson Yards.", "Se puede hacer sin guía.", ["caminata","gratis"]],
   ];
 
   /* Barrios que se ofrecen en el filtro de Explorar. */
