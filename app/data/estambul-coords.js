@@ -205,7 +205,6 @@ window.CITY_COORDS.estambul = {
   "edirne": [41.67593, 26.55872],
   "monte-uludag": [40.07053, 29.22201],
   "parque-nacional-lago-abant": [40.60819, 31.27951],
-  "capadocia": [38.63861, 34.84552],
   "pera-palace-hotel": [41.03111, 28.97361],
   "raffles-estambul": [41.06798, 29.01530],
   "swissotel-the-bosphorus": [41.04083, 28.99778],
