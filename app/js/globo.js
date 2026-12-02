@@ -20,7 +20,7 @@
   "use strict";
 
   /* Ubicación de cada ciudad: [longitud, latitud]. */
-  const GEO = { caba: [-58.38, -34.60], berlin: [13.40, 52.52], paris: [2.35, 48.86], madrid: [-3.70, 40.42], roma: [12.50, 41.90], barcelona: [2.17, 41.39], amsterdam: [4.90, 52.37], rio: [-43.20, -22.91], bogota: [-74.07, 4.71], lisboa: [-9.14, 38.72], tokio: [139.69, 35.69], pekin: [116.40, 39.90], londres: [-0.13, 51.51], bangkok: [100.50, 13.75], nuevayork: [-74.01, 40.71] };
+  const GEO = { caba: [-58.38, -34.60], berlin: [13.40, 52.52], paris: [2.35, 48.86], madrid: [-3.70, 40.42], roma: [12.50, 41.90], barcelona: [2.17, 41.39], amsterdam: [4.90, 52.37], rio: [-43.20, -22.91], bogota: [-74.07, 4.71], lisboa: [-9.14, 38.72], tokio: [139.69, 35.69], pekin: [116.40, 39.90], londres: [-0.13, 51.51], bangkok: [100.50, 13.75], nuevayork: [-74.01, 40.71], estambul: [28.98, 41.01] };
   /* Ciudades que vienen: se ven en el globo con un círculo vacío y "pronto". Madrid se sumó en la tarjeta #100: ya no hay ninguna. */
   const PRONTO = [];
 
@@ -46,6 +46,7 @@
     { name: "Pekín", id: "pekin", p: [116.40, 39.90], tz: ["Asia/Shanghai"] },
     { name: "Bangkok", id: "bangkok", p: [100.50, 13.75], tz: ["Asia/Bangkok"] },
     { name: "Nueva York", id: "nuevayork", p: [-74.01, 40.71], tz: ["America/New_York"] },
+    { name: "Estambul", id: "estambul", p: [28.98, 41.01], tz: ["Europe/Istanbul"] },
     { name: "Sídney", p: [151.21, -33.87], tz: ["Australia/Sydney"] }
   ];
 
