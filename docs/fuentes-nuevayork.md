@@ -122,3 +122,21 @@ brooklyn-flea	40.5743088	-73.9838191
 ```
 
 No aparecieron (se reintentan o se dejan afuera): Edge de Hudson Yards, Le Bain, Overstory, Rainbow Room, Bemelmans Bar, Statue City Cruises, Spirit Cruises, Bloomingdale's, Tiffany, Cartier, Kykuit, Boscobel, Lyndhurst, Olana, Hunter Mountain. Las descripciones son generales, sin horarios ni precios; pendiente contrastar con webs oficiales.
+
+## Tanda 6 (OpenStreetMap, Nominatim, 2/12/2026): id, latitud, longitud
+
+```
+carnegie-hall	40.7650300	-73.9798868
+lincoln-center	40.7725184	-73.9842184
+seaglass-carousel	40.7021621	-74.0150044
+radio-city-visita	40.7598116	-73.9792791
+helipuerto-calle-30	40.7552901	-74.0067406
+lyndhurst	41.0539676	-73.8673634
+wolffer-estate	40.9440882	-72.2741646
+mirbeau-rhinebeck	41.9257660	-73.9144188
+blantyre-lenox	42.3367778	-73.2587564
+van-cortlandt-golf	40.8872792	-73.8904568
+madison-square-garden	40.7505129	-73.9935159
+bethpage-black	40.7484602	-73.4612816
+```
+No aparecieron en el mapa y quedaron afuera: Metropolitan Opera (se ubicó el Lincoln Center), Skyports, NYC Ferry, Jane's Carousel, Gurney's, Kykuit, Boscobel.
