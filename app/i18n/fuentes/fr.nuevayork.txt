@@ -860,73 +860,97 @@
 860|Parcs et jardins
 861|Balades et visites guidées
 862|Villages, vins et repos
-863|Tout ce qu'il vous faut pour parcourir la ville
-864|Visites et expériences
-865|Jour 1 · matin
-866|Jour 1 · midi
-867|Jour 1 · après-midi
-868|Jour 1 · coucher du soleil
-869|Jour 1 · soir
-870|Jour 2 · matin
-871|Jour 2 · midi
-872|Jour 2 · après-midi
-873|Jour 2 · soir
-874|Jour 3 · matin
-875|Jour 3 · midi
-876|Jour 3 · après-midi
-877|Jour 3 · soir
-878|Ensuite
-879|Le meilleur sans payer d'entrées.
-880|Une journée pensée pour les enfants.
-881|Taxis jaunes
-882|Traverser la rue
-883|Arnaques aux touristes
-884|Distributeurs
-885|Réservations
-886|Printemps et automne
-887|Été
-888|Hiver
-889|Toilettes
-890|Pizza
-891|Site officiel de l'aéroport
-892|Pour communiquer
-893|Traduit panneaux et menus avec l'appareil photo.
-894|Coupures, tempêtes et fermetures dans l'actualité du jour.
-895|Bonjour
-896|Merci
-897|Pardon, excusez-moi
-898|Parlez-vous espagnol ?
-899|Combien ça coûte ?
-900|Puis-je payer par carte ?
-901|Où se trouve… ?
-902|Où sont les toilettes ?
-903|Je ne comprends pas
-904|Au secours !
-905|Aide aux touristes
-906|Police
-907|Hôpitaux avec urgences
-908|Consulats
-909|Aéroports et gares
-910|Pharmacies à proximité, sur la carte.
-911|Trouvez les consulats sur la carte.
-912|Toilettes
-913|Jazz
-914|Un spectacle
-915|En bateau
-916|Tout là-haut
-917|Parcs et belvédères
-918|Janvier ou février
-919|Juin
-920|Marche des fiertés
-921|31 octobre
-922|Fin novembre et décembre
-923|31 décembre
-924|Pizza à la coupe
-925|Urgences
-926|Le guide ne retient que des lieux à la réputation durable : distinctions officielles, guides reconnus et bon consensus dans les avis publics.
-927|Quartiers et rues
-928|Pour regarder et jouer
-929|Cafés et desserts
-930|Réservez longtemps à l'avance.
-931|musique live
-932|Consultez la programmation sur leur site.
+863|Adaptateur de prise pour 120 V
+864|Lower Manhattan et Brooklyn
+865|Broadway et spectacles
+866|Les classiques de New York
+867|Acheter une eSIM de voyage ou activer l'itinérance
+868|Télécharger ce guide avant de partir
+869|Le Village et Chelsea
+870|Excursions d'une journée
+871|Harlem, Queens et le Bronx
+872|Installer Uber ou Lyft, l'appli du métro et un traducteur
+873|Midtown et Central Park
+874|Points de vue
+875|Regarder la météo : le temps change beaucoup d'un jour à l'autre
+876|Passeport valide et une copie sur le téléphone
+877|Vérifier que ta carte sans contact fonctionne au tourniquet du métro
+878|Réserver les billets à horaire fixe (statue de la Liberté, points de vue, Broadway)
+879|Assurance voyage avec couverture médicale : les soins aux États-Unis sont très chers
+880|Garder un peu d'espèces pour les pourboires et les petits stands
+881|Upper East et Upper West
+882|Visa touristique ou autorisation ESTA, selon ton passeport (uniquement sur les sites .gov)
+883|Central Park, au niveau de la 65e rue
+884|Huitième Avenue et 33e rue
+885|Jazz, bars et Broadway
+886|Ponts, parcs, pizza et quartiers animés. Touche chaque étape pour voir le détail.
+887|Tout ce qu'il vous faut pour parcourir la ville
+888|Visites et expériences
+889|Jour 1 · matin
+890|Jour 1 · midi
+891|Jour 1 · après-midi
+892|Jour 1 · coucher du soleil
+893|Jour 1 · soir
+894|Jour 2 · matin
+895|Jour 2 · midi
+896|Jour 2 · après-midi
+897|Jour 2 · soir
+898|Jour 3 · matin
+899|Jour 3 · midi
+900|Jour 3 · après-midi
+901|Jour 3 · soir
+902|Ensuite
+903|Le meilleur sans payer d'entrées.
+904|Une journée pensée pour les enfants.
+905|Taxis jaunes
+906|Traverser la rue
+907|Arnaques aux touristes
+908|Distributeurs
+909|Réservations
+910|Printemps et automne
+911|Été
+912|Hiver
+913|Toilettes
+914|Pizza
+915|Site officiel de l'aéroport
+916|Pour communiquer
+917|Traduit panneaux et menus avec l'appareil photo.
+918|Coupures, tempêtes et fermetures dans l'actualité du jour.
+919|Bonjour
+920|Merci
+921|Pardon, excusez-moi
+922|Parlez-vous espagnol ?
+923|Combien ça coûte ?
+924|Puis-je payer par carte ?
+925|Où se trouve… ?
+926|Où sont les toilettes ?
+927|Je ne comprends pas
+928|Au secours !
+929|Aide aux touristes
+930|Police
+931|Hôpitaux avec urgences
+932|Consulats
+933|Aéroports et gares
+934|Pharmacies à proximité, sur la carte.
+935|Trouvez les consulats sur la carte.
+936|Toilettes
+937|Jazz
+938|Un spectacle
+939|En bateau
+940|Tout là-haut
+941|Parcs et belvédères
+942|Janvier ou février
+943|Juin
+944|Marche des fiertés
+945|31 octobre
+946|Fin novembre et décembre
+947|31 décembre
+948|Pizza à la coupe
+949|Urgences
+950|Le guide ne retient que des lieux à la réputation durable : distinctions officielles, guides reconnus et bon consensus dans les avis publics.
+951|Quartiers et rues
+952|Pour regarder et jouer
+953|Cafés et desserts
+954|Réservez longtemps à l'avance.
+955|musique live
+956|Consultez la programmation sur leur site.

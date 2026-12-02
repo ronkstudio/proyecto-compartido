@@ -860,73 +860,97 @@
 860|Parks und Gärten
 861|Spaziergänge und Führungen
 862|Orte, Wein und Erholung
-863|Alles, was du brauchst, um die Stadt zu entdecken
-864|Touren und Erlebnisse
-865|Tag 1 · Vormittag
-866|Tag 1 · Mittag
-867|Tag 1 · Nachmittag
-868|Tag 1 · Sonnenuntergang
-869|Tag 1 · Abend
-870|Tag 2 · Vormittag
-871|Tag 2 · Mittag
-872|Tag 2 · Nachmittag
-873|Tag 2 · Abend
-874|Tag 3 · Vormittag
-875|Tag 3 · Mittag
-876|Tag 3 · Nachmittag
-877|Tag 3 · Abend
-878|Danach
-879|Das Beste, ohne für Eintritte zu zahlen.
-880|Ein Tag für Kinder.
-881|Gelbe Taxis
-882|Die Straße überqueren
-883|Touristenfallen
-884|Geldautomaten
-885|Reservierungen
-886|Frühling und Herbst
-887|Sommer
-888|Winter
-889|Toiletten
-890|Pizza
-891|Offizielle Website des Flughafens
-892|Zum Kommunizieren
-893|Übersetzt Schilder und Speisekarten mit der Kamera.
-894|Sperrungen, Unwetter und Schließungen in den heutigen Nachrichten.
-895|Hallo
-896|Danke
-897|Entschuldigung
-898|Sprechen Sie Spanisch?
-899|Wie viel kostet das?
-900|Kann ich mit Karte zahlen?
-901|Wo ist…?
-902|Wo ist die Toilette?
-903|Ich verstehe nicht
-904|Hilfe!
-905|Hilfe für Touristen
-906|Polizei
-907|Krankenhäuser mit Notaufnahme
-908|Konsulate
-909|Flughäfen und Bahnhöfe
-910|Apotheken in der Nähe, auf der Karte.
-911|Konsulate auf der Karte finden.
-912|Toilette
-913|Jazz
-914|Eine Vorstellung
-915|Mit dem Boot
-916|Ganz oben
-917|Parks und Aussichtspunkte
-918|Januar oder Februar
-919|Juni
-920|Pride-Parade
-921|31. Oktober
-922|Ende November und Dezember
-923|31. Dezember
-924|Pizza vom Blech
-925|Notfälle
-926|Der Reiseführer enthält nur Orte mit dauerhaft gutem Ruf: offizielle Auszeichnungen, anerkannte Führer und gute Übereinstimmung in öffentlichen Bewertungen.
-927|Viertel und Straßen
-928|Zuschauen und mitmachen
-929|Cafés und Desserts
-930|Lange im Voraus reservieren.
-931|Livemusik
-932|Schau dir das Programm auf der Website an.
+863|Steckdosenadapter für 120 V
+864|Lower Manhattan und Brooklyn
+865|Broadway und Shows
+866|New-York-Klassiker
+867|Eine Reise-eSIM kaufen oder Roaming aktivieren
+868|Diesen Reiseführer vor der Abreise herunterladen
+869|Das Village und Chelsea
+870|Tagesausflüge
+871|Harlem, Queens und die Bronx
+872|Uber oder Lyft, die U-Bahn-App und einen Übersetzer installieren
+873|Midtown und Central Park
+874|Aussichtspunkte
+875|Den Wetterbericht ansehen: Das Wetter ändert sich von Tag zu Tag stark
+876|Gültiger Reisepass und eine Kopie auf dem Handy
+877|Prüfen, ob deine kontaktlose Karte am U-Bahn-Drehkreuz funktioniert
+878|Tickets mit Zeitfenster buchen (Freiheitsstatue, Aussichtsplattformen, Broadway)
+879|Reiseversicherung mit Krankenschutz: Ärztliche Behandlung ist in den USA sehr teuer
+880|Etwas Bargeld für Trinkgeld und kleine Stände dabeihaben
+881|Upper East und Upper West
+882|Touristenvisum oder ESTA-Genehmigung, je nach Reisepass (nur auf .gov-Seiten)
+883|Central Park, auf Höhe der 65th Street
+884|Eighth Avenue und 33rd Street
+885|Jazz, Bars und Broadway
+886|Brücken, Parks, Pizza und lebendige Viertel. Tippe auf jeden Halt, um die Details zu sehen.
+887|Alles, was du brauchst, um die Stadt zu entdecken
+888|Touren und Erlebnisse
+889|Tag 1 · Vormittag
+890|Tag 1 · Mittag
+891|Tag 1 · Nachmittag
+892|Tag 1 · Sonnenuntergang
+893|Tag 1 · Abend
+894|Tag 2 · Vormittag
+895|Tag 2 · Mittag
+896|Tag 2 · Nachmittag
+897|Tag 2 · Abend
+898|Tag 3 · Vormittag
+899|Tag 3 · Mittag
+900|Tag 3 · Nachmittag
+901|Tag 3 · Abend
+902|Danach
+903|Das Beste, ohne für Eintritte zu zahlen.
+904|Ein Tag für Kinder.
+905|Gelbe Taxis
+906|Die Straße überqueren
+907|Touristenfallen
+908|Geldautomaten
+909|Reservierungen
+910|Frühling und Herbst
+911|Sommer
+912|Winter
+913|Toiletten
+914|Pizza
+915|Offizielle Website des Flughafens
+916|Zum Kommunizieren
+917|Übersetzt Schilder und Speisekarten mit der Kamera.
+918|Sperrungen, Unwetter und Schließungen in den heutigen Nachrichten.
+919|Hallo
+920|Danke
+921|Entschuldigung
+922|Sprechen Sie Spanisch?
+923|Wie viel kostet das?
+924|Kann ich mit Karte zahlen?
+925|Wo ist…?
+926|Wo ist die Toilette?
+927|Ich verstehe nicht
+928|Hilfe!
+929|Hilfe für Touristen
+930|Polizei
+931|Krankenhäuser mit Notaufnahme
+932|Konsulate
+933|Flughäfen und Bahnhöfe
+934|Apotheken in der Nähe, auf der Karte.
+935|Konsulate auf der Karte finden.
+936|Toilette
+937|Jazz
+938|Eine Vorstellung
+939|Mit dem Boot
+940|Ganz oben
+941|Parks und Aussichtspunkte
+942|Januar oder Februar
+943|Juni
+944|Pride-Parade
+945|31. Oktober
+946|Ende November und Dezember
+947|31. Dezember
+948|Pizza vom Blech
+949|Notfälle
+950|Der Reiseführer enthält nur Orte mit dauerhaft gutem Ruf: offizielle Auszeichnungen, anerkannte Führer und gute Übereinstimmung in öffentlichen Bewertungen.
+951|Viertel und Straßen
+952|Zuschauen und mitmachen
+953|Cafés und Desserts
+954|Lange im Voraus reservieren.
+955|Livemusik
+956|Schau dir das Programm auf der Website an.

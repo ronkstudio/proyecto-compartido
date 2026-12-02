@@ -1894,6 +1894,7 @@ window.I18N_FULL = {
 "Impuestos": "税费",
 "Bodegas": "街角小店（Bodega）",
 "Broadway": "Broadway",
+"dólares": "美元",
 "Un club de jazz": "一家爵士俱乐部",
 "4 de julio": "7月4日",
 "niños": "儿童",

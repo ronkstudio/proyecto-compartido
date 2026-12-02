@@ -9,7 +9,8 @@
    LÍMITES DE BARRIOS Y CAPAS: todavía no están (son opcionales). */
 window.CITY_ZONES = window.CITY_ZONES || {};
 window.CITY_ZONES.nuevayork = {
-  guide: {},
+  guide: {
+  },
   layers: [],
 
   helpTypes: {
@@ -73,5 +74,6 @@ window.CITY_ZONES.nuevayork = {
   ],
   nearby: [["💊", "Farmacia", "pharmacy"], ["🏧", "Cajero", "ATM"], ["🏪", "Bodega o deli", "bodega deli"], ["🛒", "Supermercado", "supermarket"], ["🧺", "Lavandería", "laundromat"], ["🚻", "Baño", "public restroom"]],
 
-  barrios: {}
+  barrios: {
+  }
 };

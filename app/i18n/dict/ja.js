@@ -1894,6 +1894,7 @@ window.I18N_FULL = {
 "Impuestos": "税金",
 "Bodegas": "ボデガ",
 "Broadway": "Broadway",
+"dólares": "ドル",
 "Un club de jazz": "ジャズクラブ1軒",
 "4 de julio": "7月4日",
 "niños": "子ども",

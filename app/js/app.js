@@ -275,7 +275,7 @@
   /* Monedas para convertir. Fuera de la Argentina se suma el peso argentino y se saca la moneda de la ciudad (no tiene sentido convertir euros a euros). */
   const CURS = [["USD", "US$", "Dólar"], ["EUR", "€", "Euro"], ["BRL", "R$", "Real"], ["UYU", "$U", "Peso uruguayo"], ["CLP", "CLP$", "Peso chileno"], ["MXN", "MX$", "Peso mexicano"], ["COP", "COL$", "Peso colombiano"], ["GBP", "£", "Libra"]]
     .concat(local === "ARS" ? [] : [["ARS", "AR$", "Peso argentino"]]).filter(c => c[0] !== local);
-  if (!CURS.some(c => c[0] === prefs.cur)) prefs.cur = "USD";
+  if (!CURS.some(c => c[0] === prefs.cur)) prefs.cur = CURS.some(c => c[0] === "USD") ? "USD" : CURS[0][0]; /* En una ciudad en dólares, la primera de la lista. */
   const rate = () => fx && fx.rates[local] && fx.rates[prefs.cur] ? fx.rates[local] / fx.rates[prefs.cur] : 0;
   const money = (n, dec) => n.toLocaleString(MON.formato || "es-AR", { maximumFractionDigits: dec, minimumFractionDigits: 0 });
   const convHtml = () => '<div class="conv" id="conv">' +

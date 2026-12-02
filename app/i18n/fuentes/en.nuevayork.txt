@@ -860,73 +860,97 @@
 860|Parks and gardens
 861|Walks and guided tours
 862|Towns, wine and rest
-863|Everything you need to explore the city
-864|Tours and experiences
-865|Day 1 · morning
-866|Day 1 · midday
-867|Day 1 · afternoon
-868|Day 1 · sunset
-869|Day 1 · evening
-870|Day 2 · morning
-871|Day 2 · midday
-872|Day 2 · afternoon
-873|Day 2 · evening
-874|Day 3 · morning
-875|Day 3 · midday
-876|Day 3 · afternoon
-877|Day 3 · evening
-878|Afterwards
-879|The best without paying for tickets.
-880|A day designed for kids.
-881|Yellow taxis
-882|Crossing the street
-883|Tourist scams
-884|ATMs
-885|Bookings
-886|Spring and autumn
-887|Summer
-888|Winter
-889|Toilets
-890|Pizza
-891|Official airport website
-892|To communicate
-893|Translates signs and menus with the camera.
-894|Closures, storms and shutdowns in today's news.
-895|Hello
-896|Thank you
-897|Sorry, excuse me
-898|Do you speak Spanish?
-899|How much is it?
-900|Can I pay by card?
-901|Where is…?
-902|Where is the toilet?
-903|I don't understand
-904|Help!
-905|Tourist help
-906|Police
-907|Hospitals with emergency room
-908|Consulates
-909|Airports and stations
-910|Pharmacies nearby, on the map.
-911|Find consulates on the map.
-912|Toilet
-913|Jazz
-914|A show
-915|By boat
-916|Up high
-917|Parks and viewpoints
-918|January or February
-919|June
-920|Pride March
-921|31 October
-922|Late November and December
-923|31 December
-924|Pizza by the slice
-925|Emergencies
-926|The guide only includes places with a lasting reputation: official distinctions, recognised guides and good consensus in public reviews.
-927|Neighborhoods and streets
-928|To watch and play
-929|Cafés and desserts
-930|Book well in advance.
-931|live music
-932|Check the programme on its website.
+863|Plug adapter for 120 V
+864|Lower Manhattan and Brooklyn
+865|Broadway and shows
+866|New York classics
+867|Buy a travel eSIM or turn on roaming
+868|Download this guide before you leave
+869|The Village and Chelsea
+870|Day trips
+871|Harlem, Queens and the Bronx
+872|Install Uber or Lyft, the subway app and a translator
+873|Midtown and Central Park
+874|Viewpoints
+875|Check the forecast: the weather changes a lot from one day to the next
+876|Valid passport and a copy on your phone
+877|Check that your contactless card works at the subway turnstile
+878|Book timed tickets (Statue of Liberty, observation decks, Broadway)
+879|Travel insurance with medical coverage: healthcare in the United States is very expensive
+880|Keep some cash handy for tips and small stalls
+881|Upper East and Upper West
+882|Tourist visa or ESTA authorization, depending on your passport (only on .gov websites)
+883|Central Park, at 65th Street
+884|Eighth Avenue and 33rd Street
+885|Jazz, bars and Broadway
+886|Bridges, parks, pizza and lively neighborhoods. Tap each stop to see the details.
+887|Everything you need to explore the city
+888|Tours and experiences
+889|Day 1 · morning
+890|Day 1 · midday
+891|Day 1 · afternoon
+892|Day 1 · sunset
+893|Day 1 · evening
+894|Day 2 · morning
+895|Day 2 · midday
+896|Day 2 · afternoon
+897|Day 2 · evening
+898|Day 3 · morning
+899|Day 3 · midday
+900|Day 3 · afternoon
+901|Day 3 · evening
+902|Afterwards
+903|The best without paying for tickets.
+904|A day designed for kids.
+905|Yellow taxis
+906|Crossing the street
+907|Tourist scams
+908|ATMs
+909|Bookings
+910|Spring and autumn
+911|Summer
+912|Winter
+913|Toilets
+914|Pizza
+915|Official airport website
+916|To communicate
+917|Translates signs and menus with the camera.
+918|Closures, storms and shutdowns in today's news.
+919|Hello
+920|Thank you
+921|Sorry, excuse me
+922|Do you speak Spanish?
+923|How much is it?
+924|Can I pay by card?
+925|Where is…?
+926|Where is the toilet?
+927|I don't understand
+928|Help!
+929|Tourist help
+930|Police
+931|Hospitals with emergency room
+932|Consulates
+933|Airports and stations
+934|Pharmacies nearby, on the map.
+935|Find consulates on the map.
+936|Toilet
+937|Jazz
+938|A show
+939|By boat
+940|Up high
+941|Parks and viewpoints
+942|January or February
+943|June
+944|Pride March
+945|31 October
+946|Late November and December
+947|31 December
+948|Pizza by the slice
+949|Emergencies
+950|The guide only includes places with a lasting reputation: official distinctions, recognised guides and good consensus in public reviews.
+951|Neighborhoods and streets
+952|To watch and play
+953|Cafés and desserts
+954|Book well in advance.
+955|live music
+956|Check the programme on its website.

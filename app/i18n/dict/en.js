@@ -1894,6 +1894,7 @@ window.I18N_FULL = {
 "Impuestos": "Taxes",
 "Bodegas": "Bodegas",
 "Broadway": "Broadway",
+"dólares": "dollars",
 "Un club de jazz": "A jazz club",
 "4 de julio": "July 4",
 "niños": "kids",

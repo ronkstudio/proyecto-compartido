@@ -860,73 +860,97 @@
 860|Parques e jardins
 861|Passeios e visitas guiadas
 862|Vilarejos, vinhos e descanso
-863|Tudo o que você precisa para percorrer a cidade
-864|Passeios e experiências
-865|Dia 1 · manhã
-866|Dia 1 · meio-dia
-867|Dia 1 · tarde
-868|Dia 1 · pôr do sol
-869|Dia 1 · noite
-870|Dia 2 · manhã
-871|Dia 2 · meio-dia
-872|Dia 2 · tarde
-873|Dia 2 · noite
-874|Dia 3 · manhã
-875|Dia 3 · meio-dia
-876|Dia 3 · tarde
-877|Dia 3 · noite
-878|Depois
-879|O melhor sem gastar com ingressos.
-880|Um dia pensado para crianças.
-881|Táxis amarelos
-882|Atravessar a rua
-883|Golpes contra turistas
-884|Caixas eletrônicos
-885|Reservas
-886|Primavera e outono
-887|Verão
-888|Inverno
-889|Banheiros
-890|Pizza
-891|Site oficial do aeroporto
-892|Para se comunicar
-893|Traduz placas e cardápios com a câmera.
-894|Interrupções, tempestades e fechamentos nas notícias do dia.
-895|Olá
-896|Obrigado
-897|Desculpe
-898|Fala espanhol?
-899|Quanto custa?
-900|Posso pagar com cartão?
-901|Onde fica…?
-902|Onde fica o banheiro?
-903|Não percebo
-904|Socorro!
-905|Ajuda ao turista
-906|Polícia
-907|Hospitais com pronto-socorro
-908|Consulados
-909|Aeroportos e estações
-910|Farmácias perto, no mapa.
-911|Encontre consulados no mapa.
-912|Banheiro
-913|Jazz
-914|Um espetáculo
-915|De barco
-916|Nas alturas
-917|Parques e mirantes
-918|Janeiro ou fevereiro
-919|Junho
-920|Marcha do Orgulho
-921|31 de outubro
-922|Fim de novembro e dezembro
-923|31 de dezembro
-924|Pizza al taglio
-925|Emergências
-926|O guia inclui só lugares com reputação sólida: distinções oficiais, guias reconhecidos e bom consenso em avaliações públicas.
-927|Bairros e ruas
-928|Para ver e jogar
-929|Cafés e sobremesas
-930|Reserve com muita antecedência.
-931|música ao vivo
-932|Veja a programação no site.
+863|Adaptador de tomada para 120 V
+864|Lower Manhattan e Brooklyn
+865|Broadway e espetáculos
+866|Clássicos de Nova York
+867|Comprar um eSIM de viagem ou ativar o roaming
+868|Baixar este guia antes de sair
+869|O Village e Chelsea
+870|Passeios de um dia
+871|Harlem, Queens e o Bronx
+872|Instalar Uber ou Lyft, o app do metrô e um tradutor
+873|Midtown e Central Park
+874|Mirantes
+875|Ver a previsão: o clima muda muito de um dia para o outro
+876|Passaporte válido e uma cópia no celular
+877|Testar se o seu cartão por aproximação funciona na catraca do metrô
+878|Reservar os ingressos com horário (Estátua da Liberdade, mirantes, Broadway)
+879|Seguro de viagem com cobertura médica: o atendimento nos Estados Unidos é muito caro
+880|Ter um pouco de dinheiro em espécie para gorjetas e barraquinhas
+881|Upper East e Upper West
+882|Visto de turista ou autorização ESTA, conforme o seu passaporte (só em sites .gov)
+883|Central Park, na altura da rua 65
+884|Oitava Avenida com a rua 33
+885|Jazz, bares e Broadway
+886|Pontes, parques, pizza e bairros cheios de vida. Toque em cada parada para ver os detalhes.
+887|Tudo o que você precisa para percorrer a cidade
+888|Passeios e experiências
+889|Dia 1 · manhã
+890|Dia 1 · meio-dia
+891|Dia 1 · tarde
+892|Dia 1 · pôr do sol
+893|Dia 1 · noite
+894|Dia 2 · manhã
+895|Dia 2 · meio-dia
+896|Dia 2 · tarde
+897|Dia 2 · noite
+898|Dia 3 · manhã
+899|Dia 3 · meio-dia
+900|Dia 3 · tarde
+901|Dia 3 · noite
+902|Depois
+903|O melhor sem gastar com ingressos.
+904|Um dia pensado para crianças.
+905|Táxis amarelos
+906|Atravessar a rua
+907|Golpes contra turistas
+908|Caixas eletrônicos
+909|Reservas
+910|Primavera e outono
+911|Verão
+912|Inverno
+913|Banheiros
+914|Pizza
+915|Site oficial do aeroporto
+916|Para se comunicar
+917|Traduz placas e cardápios com a câmera.
+918|Interrupções, tempestades e fechamentos nas notícias do dia.
+919|Olá
+920|Obrigado
+921|Desculpe
+922|Fala espanhol?
+923|Quanto custa?
+924|Posso pagar com cartão?
+925|Onde fica…?
+926|Onde fica o banheiro?
+927|Não percebo
+928|Socorro!
+929|Ajuda ao turista
+930|Polícia
+931|Hospitais com pronto-socorro
+932|Consulados
+933|Aeroportos e estações
+934|Farmácias perto, no mapa.
+935|Encontre consulados no mapa.
+936|Banheiro
+937|Jazz
+938|Um espetáculo
+939|De barco
+940|Nas alturas
+941|Parques e mirantes
+942|Janeiro ou fevereiro
+943|Junho
+944|Marcha do Orgulho
+945|31 de outubro
+946|Fim de novembro e dezembro
+947|31 de dezembro
+948|Pizza al taglio
+949|Emergências
+950|O guia inclui só lugares com reputação sólida: distinções oficiais, guias reconhecidos e bom consenso em avaliações públicas.
+951|Bairros e ruas
+952|Para ver e jogar
+953|Cafés e sobremesas
+954|Reserve com muita antecedência.
+955|música ao vivo
+956|Veja a programação no site.

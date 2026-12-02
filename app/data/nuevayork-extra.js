@@ -28,10 +28,12 @@ window.CITY_EXTRA.nuevayork = {
       "museo-americano-de-historia-natural", "museo-guggenheim", "the-frick-collection", "le-bernardin", "di-fara-pizza", "biblioteca-publica-de-nueva-york"],
     1: ["madame-tussauds", "duane-reade-times-square", "cvs-union-square", "canal-street", "lucky-strike-hudson-yards", "moxy-nyc-times-square"]
   },
-  awards: {},
+  awards: {
+  },
 
   /* Dietas: sin datos con fuente todavía (no se cargan de memoria). */
-  diet: {},
+  diet: {
+  },
   dietFull: [],
 
   /* Lista de preparación del viaje (se tilda y queda guardada en el dispositivo). */
@@ -138,7 +140,8 @@ window.CITY_EXTRA.nuevayork = {
   ],
 
   /* Fotos: de Wikimedia Commons con licencia libre (ver docs/fuentes-nuevayork.md). */
-  photos: {},
+  photos: {
+  },
 
   /* Estaciones de subte por línea: [nombre, latitud, longitud]. Fuente: OpenStreetMap. */
   stations: {
