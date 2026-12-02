@@ -91,3 +91,34 @@ Existen y caen en Nueva York o sus alrededores: Roosevelt Island Tramway, Downto
 Bodegas y delis (tienda de barrio, `shop=convenience` en OpenStreetMap): Hanover Gourmet Deli, Chelsea Gourmet Deli, Sunset Gourmet Deli, Soha Gourmet Market.
 No aparecieron (se reintentan o se dejan afuera): Circle Line (ya cargada con otra búsqueda), Classic Harbor Line, Big Bus, Chelsea Piers Golf, Wollman Rink, Bloomingdale's, Tiffany, Cartier, Rainbow Room, Bemelmans Bar, Union Square Greenmarket.
 Las descripciones son generales, sin horarios ni precios; pendiente contrastar con webs oficiales en la corrida de textos.
+
+## Lugares verificados en OpenStreetMap, tanda 5 (Nominatim, 2/12/2026)
+
+Existen y caen donde se indica (coordenadas para el paso 3):
+
+```
+liberty-state	40.7012953	-74.0526349
+walkway	41.7105813	-73.9417999
+jones-beach	40.5903821	-73.5463473
+vanderbilt	41.7970380	-73.9420024
+philipsburg	41.0886008	-73.8639840
+massmoca	42.7012857	-73.1158854
+phila	39.9655661	-75.1815202
+newport-breakers	41.4697373	-71.2982119
+mohonk	41.7764373	-74.1490884
+kings-county	40.6997885	-73.9802043
+navy-yard	40.6993266	-73.9755562
+nbc-tour	40.7591232	-73.9795560
+nordstrom	40.7666194	-73.9820476
+ralph	40.7714825	-73.9654692
+vuitton	40.7624493	-73.9734192
+lucky-strike	40.7614528	-74.0009667
+mckittrick	40.7506815	-74.0038103
+rodgers	40.7590309	-73.9867479
+gershwin	40.7623619	-73.9852044
+cp-carousel	40.7699427	-73.9752475
+coney-ferris	40.5740414	-73.9791450
+brooklyn-flea	40.5743088	-73.9838191
+```
+
+No aparecieron (se reintentan o se dejan afuera): Edge de Hudson Yards, Le Bain, Overstory, Rainbow Room, Bemelmans Bar, Statue City Cruises, Spirit Cruises, Bloomingdale's, Tiffany, Cartier, Kykuit, Boscobel, Lyndhurst, Olana, Hunter Mountain. Las descripciones son generales, sin horarios ni precios; pendiente contrastar con webs oficiales.
