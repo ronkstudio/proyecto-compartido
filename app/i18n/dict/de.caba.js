@@ -672,7 +672,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Andá y volvé en taxi o app; la zona no es para caminar de noche.": "Hin und zurück mit Taxi oder App; die Gegend ist nachts nichts für Fußgänger.",
 "Una milanesa alcanza para dos.": "Eine Milanesa reicht für zwei.",
 "Cocina porteña-española de las de antes.": "Spanisch-porteñische Küche wie früher.",
-"Muy concurrido los fines de semana.": "Am Wochenende sehr voll.",
 "Las empanadas de carne picante son las más pedidas.": "Die scharfen Rindfleisch-Empanadas sind am beliebtesten.",
 "Para comer al paso.": "Für einen schnellen Imbiss.",
 "Para evitar la fila, andá temprano por la mañana. Chocolate con churros.": "Gegen die Schlange früh morgens hingehen. Heiße Schokolade mit Churros.",

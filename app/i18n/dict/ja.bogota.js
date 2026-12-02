@@ -476,7 +476,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Queda en el norte lejano.": "北の外れにあります。",
 "Un centro comercial grande y tradicional del norte.": "北部の大きな老舗ショッピングセンター。",
 "Calles peatonales en forma de T con tiendas, bares y restaurantes.": "ショップ、バー、レストランが並ぶT字形の歩行者通り。",
-"De noche se llena.": "夜は混み合います。",
 "La tienda oficial de artesanías de todo el país, con piezas de comunidades indígenas.": "全国の工芸品を扱う公式ショップ。先住民コミュニティの作品も。",
 "Lindo para regalos de calidad.": "質の高いお土産選びに。",
 "Réplicas de piezas del Museo del Oro y joyería con diseño precolombino.": "黄金博物館の収蔵品のレプリカとプレ・コロンブス様式のジュエリー。",

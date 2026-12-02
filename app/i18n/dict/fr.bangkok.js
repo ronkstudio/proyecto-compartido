@@ -717,7 +717,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un show de cabaret con artistas trans, plumas y canciones de todo el mundo, dentro de Asiatique.": "Un spectacle de cabaret avec des artistes trans, des plumes et des chansons du monde entier, à Asiatique.",
 "Hay funciones todas las noches. Comprá la entrada antes.": "Il y a des représentations tous les soirs. Achetez votre billet à l'avance.",
 "El gran teatro de Bangkok, con ballet, orquesta sinfónica y musicales.": "Le grand théâtre de Bangkok, avec ballet, orchestre symphonique et comédies musicales.",
-"Mirá la cartelera en su web.": "Consultez le programme sur son site.",
 "La Casa del Artista, una casa de madera sobre un canal donde hacen funciones de títeres tradicionales.": "La Maison de l'artiste, une maison en bois sur un canal où l'on donne des spectacles de marionnettes traditionnelles.",
 "Llegá en barco por los canales. Dejá una colaboración.": "Venez en bateau par les canaux. Laissez un don.",
 "Masajes tailandeses tradicionales dentro del templo de Wat Pho, donde se enseña el masaje desde hace siglos.": "Des massages thaïs traditionnels dans le temple de Wat Pho, où l'on enseigne le massage depuis des siècles.",

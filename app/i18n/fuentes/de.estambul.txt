@@ -1,0 +1,809 @@
+1|Istanbul
+2|Türkei
+3|Alles, was du brauchst, um die Stadt zwischen zwei Kontinenten zu erkunden
+4|Moscheen, Paläste, Zisternen, Museen und Viertel
+5|Kebabs, Meze, türkisches Frühstück, Fisch und Süßes
+6|Terrassen, Bars, Livemusik und Nachtleben
+7|Bosporus-Fahrten, Hammams und Aussichtspunkte
+8|Inseln, Wälder und Dörfer für Tagesausflüge
+9|Hostels, Hotels und Paläste
+10|Basare, Läden, Bakkal und Supermärkte
+11|Stadien, Laufparks und Radtouren
+12|Shows, Parks und Ideen für Ausflüge mit Kindern
+13|Das historische Herz
+14|Hagia Sophia, die Blaue Moschee, der Topkapı-Palast, die Basilika-Zisterne und der Hippodrom, alles nur wenige Schritte entfernt.
+15|Am bequemsten für einen ersten Besuch; nachts ist es ruhig.
+16|Eminönü und Fatih
+17|Basare und Moscheen
+18|Der Große Basar, der Gewürzbasar, die Süleymaniye-Moschee und die Galatabrücke, mit viel lokalem Leben.
+19|Tagsüber sehr belebt und mit guten Preisen.
+20|Beyoğlu und Taksim
+21|Das moderne Istanbul
+22|Die İstiklal-Straße mit ihrer alten Straßenbahn, der Taksim-Platz, Passagen mit Bars und Cafés und das Viertel Cihangir.
+23|Gut zum Ausgehen am Abend; es gibt Hotels in jeder Preisklasse.
+24|Karaköy und Galata
+25|Kunst, Cafés und Aussichten
+26|Der Galataturm, Galerien, Spezialitätencafés und der Hafen von Karaköy.
+27|Ein angesagtes Viertel voller Orte zum Essen.
+28|Beşiktaş und Ortaköy
+29|Paläste am Bosporus
+30|Der Dolmabahçe-Palast, das Stadion, der Markt von Beşiktaş und die Ortaköy-Moschee unter der Brücke.
+31|Elegant und nah am Wasser.
+32|Die lebendigste Gegend der asiatischen Seite
+33|Der Markt von Kadıköy, Straßen mit Bars und Buchläden und die Promenade von Moda am Meer.
+34|Günstig und sehr lokal; man kommt mit der Fähre hin.
+35|Moscheen am Meer
+36|Der Mädchenturm, die Moscheen am Hafen und die Cafés mit Blick auf die Altstadt.
+37|Ruhig und traditionell.
+38|Steile Straßen mit bunt bemalten Häusern, Antiquitätenläden, Kirchen und Cafés am Ufer des Goldenen Horns.
+39|Wenige Hotels; besser für einen Spaziergang tagsüber.
+40|Der Bosporus und die Umgebung
+41|Dörfer am Wasser
+42|Die Dörfer am Ufer des Bosporus, Festungen und Parks mit Blick auf die Meerenge.
+43|Für einen Tagesbesuch.
+44|Prinzeninseln
+45|Ohne Autos, eine Stunde mit dem Boot
+46|Büyükada und andere Inseln im Marmarameer, mit Holzhäusern und Fahrten mit dem Fahrrad oder der Pferdekutsche.
+47|Istanbul an 1 Tag
+48|Das Wichtigste der Altstadt, wenn du nur einen Tag hast.
+49|Ein Tag auf der asiatischen Seite
+50|Fahre mit der Fähre hinüber und erkunde Kadıköy, Moda und Üsküdar.
+51|Istanbul kostenlos
+52|Yenikapı – Westen der Stadt (zwei Äste)
+53|Yenikapı (Umstieg zu Marmaray und M2) und Aksaray
+54|Yenikapı – Haciosman, über Vezneciler, Şişhane, Taksim und Şişli
+55|Vezneciler (Basar und Universität), Şişhane (Galata), Taksim und Osmanbey
+56|Kirazlı – Başakşehir und MetroKent
+57|Westliche Gegend: kaum zum Sightseeing genutzt
+58|Kadıköy – Sabiha Gökçen (asiatische Seite)
+59|Kadıköy, Ayrılık Çeşmesi und der Flughafen Sabiha Gökçen
+60|Üsküdar – Samandıra (asiatische Seite)
+61|Üsküdar, mit Fähre und Marmaray
+62|Mecidiyeköy – Mahmutbey
+63|Nördliche Gegend, für den lokalen Verkehr
+64|Bağcılar – Kabataş, über Sultanahmet, Eminönü und Karaköy
+65|Sultanahmet, Gülhane, Sirkeci, Eminönü, Karaköy und Kabataş: die nützlichste Linie für die Altstadt
+66|Halkalı – Gebze, unter dem Wasser durch den Bosporus
+67|Sirkeci, Üsküdar und Ayrılıkçeşmesi: verbindet Europa und Asien in wenigen Minuten
+68|Istanbulkart
+69|Das ist eine kontaktlose Karte, die in Bussen, U-Bahnen, Straßenbahnen, der Marmaray und den Stadtfähren gilt. Man kauft sie mit einem Pfand, das nicht zurückgezahlt wird, und lädt sie wie eine Geldbörse auf.
+70|Eine Karte für mehrere Personen
+71|Die Touristenkarte kann von mehreren Personen benutzt werden, laut Quelle bis zu fünf. Bezahle jede Fahrt, indem du sie an das Lesegerät hältst.
+72|Wo man sie kauft
+73|An Automaten in den Stationen und an Kiosken. Die Automaten nehmen Bargeld und Karte; probiere mehrere aus, falls einer nicht funktioniert.
+74|2. Dezember 2026 (Wikipedia: Istanbulkart und Public transport in Istanbul). Was sie heute kostet, siehst du auf den Schildern im Bahnhof oder in der offiziellen App: Die Preise ändern sich wegen der Inflation oft.
+75|U-Bahn und Straßenbahn
+76|Zwei Seiten ohne direkte Verbindung
+77|Die Linien auf der europäischen und der asiatischen Seite sind nicht miteinander verbunden: Sie treffen sich in der Marmaray, die die Meerenge durch einen Tunnel quert.
+78|Straßenbahn T1
+79|Das ist die nützlichste Linie, um die Altstadt zu besuchen: Sultanahmet, Eminönü, Karaköy und Kabataş liegen an ihrer Strecke.
+80|Tünel und Standseilbahnen
+81|Der Tünel, der von Karaköy in die Gegend der İstiklal hinaufführt, wurde 1875 eröffnet und ist eine der ältesten U-Bahnen der Welt. Es gibt auch Standseilbahnen nach Taksim.
+82|Historische Straßenbahn der İstiklal
+83|Die rote Straßenbahn, die zwischen Taksim und dem Tünel durch die Straße fährt, ist schon ein Erlebnis für sich.
+84|Fähren
+85|Das schönste Verkehrsmittel
+86|Die Fähren fahren zwischen Europa und Asien (zum Beispiel Eminönü – Kadıköy) und durch den Bosporus. Man bezahlt mit derselben Istanbulkart.
+87|Von Kabataş und anderen Häfen fahren Fähren zu den Inseln im Marmarameer; die Fahrt dauert etwa eine Stunde.
+88|Lange Fahrten
+89|Die öffentliche Fähre entlang des Bosporus ist viel billiger als die Touren und zeigt fast dasselbe. Die Routen findest du auf der Website von Şehir Hatları.
+90|Istanbul (IST)
+91|Er liegt auf der europäischen Seite, in Arnavutköy, etwa 35 km von Atatürk entfernt. Er ist der größte der Türkei und das Drehkreuz von Turkish Airlines. Wie du ins Zentrum kommst, siehst du auf den Schildern am Flughafen oder auf der offiziellen Website: Es gibt Busse, U-Bahn und Taxis.
+92|Sabiha Gökçen (SAW)
+93|Er liegt auf der asiatischen Seite, etwa 32 km vom Zentrum entfernt. Die U-Bahn M4 fährt von Kadıköy bis zum Flughafen; es gibt auch Busse und Taxis. Er ist die Basis von AJet und Pegasus.
+94|Bestehe immer auf dem Taxameter oder nutze eine App. Meide Leute, die dir in der Ankunftshalle eine Fahrt anbieten.
+95|Man hält sie mit der Hand an. Sie müssen das Taxameter benutzen: Wenn der Fahrer sich weigert, steig aus.
+96|Taxi-Apps funktionieren: Lade vor der Reise eine herunter. Es ist gut, das Ziel auf Türkisch aufgeschrieben zu haben.
+97|Dolmuş
+98|Das sind Sammel-Minibusse mit festen Strecken. Billiger, aber um sie zu benutzen, muss man die Strecke kennen.
+99|Hügel und Treppen
+100|Istanbul ist sehr hügelig: Die Straßen von Galata, Balat und Fener gehen ständig bergauf und bergab. Trag bequeme Schuhe.
+101|Sultanahmet, Eminönü und Galata lassen sich an einem Tag zu Fuß erkunden. Um das Goldene Horn zu überqueren, nimm die Galatabrücke oder die Straßenbahn.
+102|Beachte die Ampel: Autos und Motorräder halten nicht immer an.
+103|Notfälle (Polizei, Krankenwagen, Feuerwehr)
+104|Eine stark besuchte Touristenstadt
+105|Die Touristenviertel sind meist voller Menschen und mit Präsenz der Touristenpolizei.
+106|Pass trotzdem in Straßenbahnen, auf Fähren und in vollen Basaren auf dein Handy und dein Portemonnaie auf.
+107|Rund um Sultanahmet und Eminönü sprechen dich Leute an, um dich in ihren Laden oder ihr Restaurant zu bringen; wenn du nicht willst, geh einfach weiter.
+108|Wenn ein Taxi das Taxameter nicht benutzt oder dich auf einem anderen Weg fährt, lass es anhalten und steig aus.
+109|In den Basaren wird gefeilscht: Nimm nicht das erste Angebot an und sei bei Preisen misstrauisch, die nicht ausgezeichnet sind.
+110|Wetter und Erdbeben
+111|Im Sommer ist es heiß und sehr feucht: Trink Wasser und such mittags den Schatten.
+112|Im Winter kann es kalt sein und viel regnen: Nimm einen warmen Mantel und einen Regenmantel mit.
+113|Die Türkei ist ein Erdbebengebiet: Schau in deiner Unterkunft nach, wo du hinausgehst, und folge den Anweisungen der Behörden, wenn etwas passiert.
+114|In Moscheen muss man die Schuhe ausziehen und Schultern und Knie bedecken; Frauen tragen außerdem ein Kopftuch. Man kann sie am Eingang mancher Moscheen ausleihen.
+115|Trag deinen Reisepass oder eine Kopie bei dir: Er wird bei mehreren Formalitäten verlangt.
+116|Antike Gegenstände dürfen ohne Genehmigung nicht aus der Türkei ausgeführt werden: Kauf nur Nachbildungen mit Rechnung.
+117|Einreise in die Türkei
+118|Visum je nach Reisepass
+119|Bürger einiger Länder dürfen bis zu 90 Tage innerhalb von 180 Tagen ohne Visum einreisen; andere brauchen ein elektronisches Visum oder eines vom Konsulat. Prüfe deinen Fall vor der Reise auf der offiziellen Website der türkischen Regierung (evisa.gov.tr).
+120|Reisepass mit genügend Gültigkeit
+121|Die Türkei verlangt, dass der Reisepass mindestens 60 Tage über den maximalen Aufenthalt hinaus gültig ist.
+122|Viele Websites verlangen zu viel für das elektronische Visum: Nutze nur die offizielle, die auf .gov.tr endet.
+123|Türkische Lira (TRY, Symbol ₺).
+124|In den meisten Geschäften zahlt man mit Karte; in Basaren und an kleinen Ständen ist Bargeld besser.
+125|Geldwechsel
+126|Wechsle in offiziellen Wechselstuben oder an Geldautomaten von Banken. Sei bei Geldwechslern auf der Straße misstrauisch.
+127|In Restaurants gibt man meist Trinkgeld; im Taxi rundet man auf. Frag vorher, ob die Rechnung den Service schon enthält.
+128|Feilschen
+129|In den Basaren wird gefeilscht; in Geschäften mit Festpreisen nicht.
+130|Moscheen
+131|Das sind Gotteshäuser, die in Gebrauch sind: Zu den Gebetszeiten werden sie nicht besichtigt. Zieh die Schuhe aus, bedecke deinen Körper und sprich leise.
+132|Gastfreundschaft
+133|Es ist üblich, dass man dir in Läden und Hotels Tee (çay) anbietet: Das ist eine freundliche Geste, keine Verpflichtung zum Kauf.
+134|Bakkal
+135|Die Nachbarschaftsläden heißen Bakkal: Dort gibt es Wasser, Snacks, Brot und von allem ein bisschen.
+136|Türkisches Frühstück, Simit (Sesamring), Kebab, Meze, Fisch in einem Boot an der Galatabrücke, Baklava und Tee.
+137|April bis Juni und September bis November ist die beste Zeit: angenehme Temperaturen und weniger Hitze.
+138|Juli und August sind heiß und feucht, mit vielen Touristen.
+139|Kalt und regnerisch, aber mit weniger Leuten an den Sehenswürdigkeiten.
+140|230 V. Steckdosen mit zwei runden Stiften, wie in Europa.
+141|Frag in deiner Unterkunft, ob man das Leitungswasser trinken kann; viele Leute trinken Wasser aus Flaschen.
+142|Man spricht Türkisch; in den Touristengegenden verstehen viele Englisch.
+143|An Sehenswürdigkeiten und in Moscheen gibt es öffentliche Toiletten, manchmal kostenpflichtig.
+144|Außerhalb von Istanbul
+145|Istanbul-Pass
+146|Markiere die Orte, die du kennst, und sammle Stempel: Moscheen, Hammams, Basare, Fähren…
+147|Istanbul nach Mitternacht
+148|🌃 Bars, Terrassen und Musik
+149|Keine U-Bahn-Station in der Nähe: besser mit Straßenbahn, Fähre oder Taxi
+150|Was suchst du? Moscheen, Hammams, Basare, Fisch…
+151|Z. B.: Hagia Sophia, Großer Basar, Galataturm…
+152|Z. B.: Sultanahmet, Beyoğlu, Kadıköy…
+153|Z. B.: Turkish Airlines, Pegasus, Aerolíneas Argentinas…
+154|Hamam
+155|Türkische Lira
+156|türkische Lira
+157|Betrag in türkischen Lira
+158|Bis ins Zentrum (Sultanahmet)
+159|Vom Flughafen Istanbul (IST)
+160|Vom Flughafen Sabiha Gökçen (SAW)
+161|Flughafen Istanbul (IST)
+162|Flughafen Sabiha Gökçen (SAW)
+163|Havaist (Flughafenbusse)
+164|Busse von und zu den Flughäfen
+165|İETT (Stadtbusse)
+166|Linien und Strecken der Stadtbusse
+167|Vom Flughafen Istanbul fährt die U-Bahn-Linie M11 nach Gayrettepe, außerdem gibt es Havaist-Busse und Stadtbusse.
+168|Zum Flughafen Sabiha Gökçen fährt die Linie M4, und Havaist-Busse fahren nach Taksim und Kadıköy.
+169|Nimm ein Taxi nur an der offiziellen Schlange vor den Terminals: Akzeptiere nie jemanden, der dir im Gebäude eine Fahrt anbietet.
+170|Die Taxifahrt vom Flughafen Istanbul ins Zentrum dauert etwa eine Stunde.
+171|Ein weiterer großer Anbieter
+172|Der dritte große Anbieter
+173|In den Läden der Anbieter werden Prepaid-SIM-Karten verkauft: Bring deinen Reisepass mit.
+174|In vielen Cafés und Hotels gibt es WLAN.
+175|Kontaktlose Karten werden fast überall akzeptiert.
+176|Hab etwas Bargeld für kleine Stände und Basare dabei.
+177|Wenn das Kartenlesegerät anbietet, in deiner Währung abzurechnen, wähle die Zahlung in Lira.
+178|U-Bahn, Straßenbahn, Fähren, Flughäfen und Apps
+179|İETT
+180|Buslinien und Strecken auf der offiziellen Website
+181|Şehir Hatları (Fähren)
+182|Fährrouten und Fahrpläne
+183|Die Fähren fahren zwischen Europa und Asien und werden mit derselben Istanbulkart bezahlt wie der übrige Nahverkehr.
+184|Schau auf die Bildschirme in jeder Station: Preise und Linien ändern sich mit der Zeit.
+185|Am Wochenende kann sich der Fahrplan ändern: Schau auf der offiziellen Website nach.
+186|U-Bahn, Straßenbahn, Fähren, Flughäfen und Taxis
+187|In der Stadt ist es nicht empfehlenswert: Der Verkehr ist dicht, und die öffentlichen Verkehrsmittel (U-Bahn, Straßenbahn und Fähren) fahren zu fast allen Sehenswürdigkeiten. Wenn du Istanbul verlassen willst, schau dir die Busverbindungen an.
+188|Auf einigen Brücken und Autobahnen wird elektronisch Maut erhoben: Frag die Agentur, wie sie abgerechnet wird.
+189|So kommst du mit U-Bahn, Bus, Fähre oder zu Fuß hin, Schritt für Schritt.
+190|Strecken mit U-Bahn, Straßenbahn, Bus und zu Fuß.
+191|İETT: Hinweise zum Betrieb
+192|Bauarbeiten und Umleitungen der Busse.
+193|⭐ Highlights der Woche. Für weitere Ideen schau in die offiziellen Veranstaltungskalender: Bestätige vor dem Besuch.
+194|Biletix: Veranstaltungen in Istanbul
+195|Museen der Türkei: offizielle Website
+196|Istanbul hat zwei große Flughäfen: den Flughafen Istanbul (IST) auf der europäischen Seite, weit vom Zentrum entfernt, und Sabiha Gökçen (SAW) auf der asiatischen Seite. Schau nach, auf welchem dein Flug landet: Davon hängt ab, wie du zu deiner Unterkunft kommst.
+197|🛬 So kommst du vom Flughafen Istanbul oder Sabiha Gökçen zu deiner Unterkunft
+198|💳 So bezahlst du den Nahverkehr mit der Istanbulkart
+199|🛂 Visum: Was du für die Einreise brauchst
+200|🎭 Vorsicht in den Touristengebieten
+201|Touristeninformation Aksaray
+202|Informationsstelle, die auf OpenStreetMap verzeichnet ist; frag vor Ort nach, wie sie arbeitet.
+203|Polizeiwache Beyoğlu
+204|Polizeiwache am Anleger Kadıköy
+205|Krankenhaus Şişli Hamidiye Etfal
+206|Öffentliches Krankenhaus. Ruf in einem Notfall die 112 an.
+207|Aktif International Hospital
+208|Florence-Nightingale-Krankenhaus
+209|Öffentliches Krankenhaus Üsküdar
+210|Stadtkrankenhaus Göztepe
+211|Krankenhaus Acıbadem Kadıköy
+212|Honorarkonsulat von Chile
+213|Honorarkonsulat: Frag nach, ob es Reisende betreut.
+214|Honorarkonsulat von Kolumbien
+215|Honorarkonsulat von Uruguay
+216|Honorarkonsulat von Peru
+217|Der Hauptflughafen auf der europäischen Seite, weit vom Zentrum entfernt.
+218|Der zweite Flughafen, auf der asiatischen Seite.
+219|Historischer Bahnhof neben der Straßenbahn und dem Anleger von Eminönü.
+220|Bahnhof Yenikapı
+221|Knotenpunkt von U-Bahn und Marmaray auf der europäischen Seite.
+222|Fähren und Bootsfahrten nach Kadıköy und auf dem Bosporus.
+223|Notruf: 112
+224|Polizei, Rettungsdienst und Feuerwehr in der Türkei.
+225|Konsulat von Chile
+226|Konsulat von Kolumbien
+227|Konsulat von Uruguay
+228|Apotheken (eczane)
+229|Apotheke (eczane)
+230|Kramladen (bakkal)
+231|Kuppeln und Minarette
+232|3 Moscheen
+233|Moschee
+234|Türkisches Bad
+235|Ein Hamam
+236|Zwischen Basaren
+237|2 Basare oder Märkte
+238|Basare und Märkte
+239|Bootsfahrten und Kreuzfahrten
+240|Fisch vom Bosporus
+241|Ein Fischrestaurant
+242|Fisch und Meeresfrüchte
+243|Türkisches Frühstück
+244|2 Cafés und Frühstückslokale
+245|Cafés und Frühstück
+246|Eine Insel
+247|Inseln
+248|Ehrenbürger von Istanbul
+249|Auf der offiziellen Website der türkischen Regierung (evisa.gov.tr) prüfen, ob du je nach Reisepass ein Visum brauchst
+250|Einen Übersetzer und die Nahverkehrs-App installieren
+251|Steckdosenadapter (in der Türkei gibt es den europäischen Stecker mit zwei runden Stiften)
+252|Schultern und Knie bedecken, um Moscheen zu betreten, und für Frauen etwas für die Haare mitnehmen
+253|Etwas Bargeld für kleine Stände bereithalten
+254|Den Wetterbericht ansehen: Im Winter ist es kalt und regnerisch
+255|Klassiker von Istanbul
+256|Hamams
+257|Türkische Küche
+258|Basare und Goldenes Horn
+259|Galata und Beyoğlu
+260|Bosporus
+261|Asiatische Seite
+262|Sultanahmet und Basare
+263|Galata, Bosporus und asiatische Seite
+264|Türkische Küche
+265|çay
+266|5. und 6. Mai
+267|Hıdırellez
+268|Türkisches Volksfest, das in der Nacht zum 5. Mai beginnt und am 6. Mai endet (Wikipedia).
+269|Istanbul Jazz Festival
+270|Ein Festival, das jedes Jahr im Juli stattfindet, mit Künstlern aus aller Welt (Wikipedia).
+271|28. und 29. Oktober
+272|Tag der Republik
+273|Nationalfeiertag zur Ausrufung der Republik am 29. Oktober 1923, mit Feierlichkeiten ab dem Nachmittag des 28. (Wikipedia).
+274|Istanbul-Marathon
+275|Der einzige Marathon der Welt, dessen Strecke über zwei Kontinente führt (Wikipedia). Straßen werden gesperrt sein.
+276|Das Datum ändert sich jedes Jahr
+277|Religiöse Feiertage (Bayram)
+278|Die Feste des islamischen Kalenders, wie das Opferfest (Kurban Bayramı), wechseln jedes Jahr das Datum: Die Stadt ist voller Menschen, und viele Geschäfte schließen. Schau vor der Reise im offiziellen Kalender nach.
+279|Essen in Istanbul
+280|Türkisches Frühstück
+281|Ein Frühstück aus vielen kleinen Tellern mit Käse, Oliven, Eiern und Brot, immer mit Tee.
+282|Lokantas
+283|Einfache Lokale, in denen die Tagesgerichte in einer Vitrine stehen: Du zeigst auf das, was du möchtest.
+284|Fisch am Hafen
+285|In der Nähe der Galatabrücke und an den Anlegern werden Fischsandwiches und gegrillter Fisch verkauft.
+286|In Restaurants mit Bedienung ist es üblich, etwas Trinkgeld zu geben; prüfe auf der Rechnung, ob die Bedienung schon enthalten ist.
+287|Ruf die 112 an für Rettungsdienst, Polizei oder Feuerwehr.
+288|Auf Türkisch heißen sie eczane: Such sie auf der Karte unter diesem Namen.
+289|Reise mit einer Versicherung, die ärztliche Behandlung im Ausland abdeckt.
+290|Der Führer enthält Orte mit Quellenangabe: Wikipedia, OpenStreetMap und offizielle Websites. Jeder Eintrag sagt, woher er stammt.
+291|Wir verwenden Stufen ($ bis $$$$) statt Beträge, weil sich die Preise oft ändern. An vielen Orten ist die Stufe eine Schätzung, und das wird angegeben.
+292|Mit der Fähre von Eminönü nach Kadıköy von Europa nach Asien fahren, mit Blick auf Sultanahmet
+293|Eine Bootsfahrt auf dem Bosporus mit der städtischen Gesellschaft
+294|Der Markt von Kadıköy an der asiatischen Küste, für einen Happen im Vorbeigehen
+295|Nevizade, die Fußgängerstraße in Beyoğlu mit Bars und Restaurants
+296|Die Kadife-Straße und ihre Umgebung in Kadıköy: Bars und Lokale
+297|Eines der großen Werke der Architekturgeschichte: Sie entstand als byzantinische Kathedrale, war Moschee und ist heute Moschee und eine historische Stätte von höchstem Rang in der Altstadt.
+298|Es ist ein aktiver Ort des Gebets: Komm mit bedeckten Schultern und Knien und schau auf der offiziellen Website nach, wie der Einlass geregelt ist, denn die Regeln haben sich in den letzten Jahren geändert.
+299|Die berühmteste osmanische Kaisermoschee der Stadt, bekannt für ihre blauen Fliesen und ihre sechs Minarette, gegenüber der Hagia Sophia.
+300|Es ist ein aktiver Gebetsort: Zu den Gebetszeiten ist er für Besucher geschlossen. Zieh die Schuhe aus und bedecke Schultern und Knie.
+301|Die Residenz der osmanischen Sultane über Jahrhunderte, heute Museum und Bibliothek, mit Höfen, Pavillons und Blick auf den Bosporus.
+302|Er ist riesig: Plane einen halben Tag ein und schau auf der offiziellen Website, welche Bereiche geöffnet sind, denn manche müssen separat gebucht werden.
+303|Die größte der antiken überdachten Zisternen der Stadt, eine unterirdische Halle mit Säulen, auf Türkisch „versunkener Palast“ genannt.
+304|Nimm etwas Warmes mit, denn drinnen ist es kühl und feucht. In der Hochsaison wird es schnell voll.
+305|unterirdisch
+306|Ein kaiserlicher Palast aus dem 19. Jahrhundert am Ufer des Bosporus, der in der letzten Phase der Hauptsitz der osmanischen Verwaltung war.
+307|Man besichtigt ihn mit einer Führung. Verbinde ihn mit einem Spaziergang am Ufer entlang bis nach Ortaköy.
+308|Ein mittelalterlicher Turm, der zu Museum und Aussichtspunkt wurde, im Stadtteil Beyoğlu, mit einer der besten Aussichten auf das Goldene Horn und die Altstadt.
+309|Plane Zeit für die Warteschlange ein oder buche online. Der Sonnenuntergang ist die gefragteste Zeit.
+310|Einer der größten und ältesten überdachten Märkte der Welt, mit mehr als sechzig Gassen voller Läden für Teppiche, Keramik, Schmuck und Leder.
+311|Feilschen ist üblich. Man verirrt sich leicht: Merke dir einen Orientierungspunkt und lass dich nicht in Läden führen, die du nicht selbst ausgesucht hast.
+312|Der Ägyptische Basar von Istanbul, einer der größten der Stadt, berühmt für Gewürze, Süßigkeiten, Tee und Trockenfrüchte und Nüsse.
+313|Probiere vor dem Kauf und vergleiche die Preise mehrerer Stände. Er liegt direkt neben der Galatabrücke.
+314|Eine osmanische Kaisermoschee auf dem dritten Hügel der Stadt, ein Werk des Architekten Sinan, mit einer der besten Aussichten auf das Goldene Horn.
+315|Es ist ein aktiver Ort des Gebets. Die Gärten auf der Rückseite bieten Blick auf das Goldene Horn, und in der Nähe gibt es Cafés zum Sitzen.
+316|Ein kleiner Turm auf einem Inselchen am Eingang des Bosporus, gegenüber von Üsküdar, heute mit Café und Restaurant und ein Wahrzeichen der Stadt.
+317|Man erreicht ihn per Boot von der Küste aus. Vom Ufer von Üsküdar oder Salacak sieht man ihn sehr gut, ohne etwas auszugeben.
+318|Eine byzantinische Kirche, berühmt für ihre Mosaike und Fresken, die in eine Moschee umgewandelt wurde, im Stadtteil Edirnekapı.
+319|Heute dient sie als Moschee: Schau auf der offiziellen Website nach, wie man sie besichtigt, und bedecke zum Eintreten deinen Körper.
+320|Eine große kaiserliche Moschee neben der Galatabrücke, auch Moschee der Sultansmutter genannt, direkt am Wasser in Eminönü.
+321|Die Tauben und die Händler ringsum gehören zum Bild; der Platz ist ein guter Treffpunkt.
+322|Eine kleine osmanische Moschee im Markt der Mattenflechter in Tahtakale, berühmt für ihre Fliesen.
+323|Sie liegt im ersten Stock über den Läden: Such die Treppe, man geht leicht daran vorbei.
+324|Eine kaiserliche Moschee aus dem 16. Jahrhundert auf dem dritten Hügel der Stadt, die zum Gedenken an einen Prinzen erbaut wurde.
+325|Sie ist viel ruhiger als die Blaue Moschee: gut, um eine große Moschee ohne Menschenmassen zu sehen.
+326|Eine barocke Moschee am Ufer des Bosporus, unter der Brücke, viel fotografiert mit der Meerenge im Hintergrund.
+327|Für das klassische Foto stell dich an den Anleger. Kauf an den Ständen im Viertel einen Kumpir (gefüllte Kartoffel).
+328|Eine reich verzierte Moschee im Stadtteil Tophane im osmanischen Barockstil, nur wenige Schritte vom Ufer entfernt.
+329|Sie liegt an der Promenade zwischen Karaköy und Kabataş: ein guter Stopp zu Fuß.
+330|Eine kaiserliche Moschee aus dem 18. Jahrhundert im Bezirk Üsküdar, wenige Schritte vom Hafen entfernt.
+331|Sie eignet sich, um der Fährfahrt nach Üsküdar ein Stück Asien hinzuzufügen.
+332|Ein ehemaliges byzantinisches Pantokrator-Kloster, das in eine Moschee umgewandelt wurde, auf einem der geschichtsträchtigsten Hügel.
+333|Schau nach, wann man hinein darf, denn es ist ein Ort des Gebets.
+334|Eine kaiserliche Moschee aus dem 16. Jahrhundert auf der Spitze des fünften Hügels, mit Blick auf das Goldene Horn.
+335|Sie liegt nahe Balat: Verbinde sie mit einem Spaziergang durch das Viertel.
+336|Eine der ältesten byzantinischen Kirchen der Stadt, im ersten Hof des Topkapı-Palastes.
+337|Sie gehört zum Rundgang durch Topkapı, wird aber separat besichtigt; schau auf der offiziellen Website nach. Manchmal gibt es Konzerte.
+338|Eine byzantinische Kirche der Heiligen Sergios und Bacchos, heute Moschee, die als Vorbild der Hagia Sophia gilt und nahe dem Marmarameer liegt.
+339|Sie ist ruhig und fast ohne Touristen. Es ist ein aktiver Ort des Gebets.
+340|Eine der berühmtesten byzantinischen Kirchen der Stadt, mit Mosaiken, bekannt als die Kirche der Gottesmutter Pammakaristos.
+341|Der Teil mit den Mosaiken wird getrennt von der Moschee besichtigt: Frag am Eingang nach.
+342|Der Sitz des Ökumenischen Patriarchats von Konstantinopel, der wichtigsten orthodoxen Kirche, im Stadtteil Fener.
+343|Es ist ein Ort des Gebets: Tritt leise ein und mit bedecktem Körper.
+344|Die antike Wagenrennbahn der byzantinischen Hauptstadt, heute der Sultanahmet-Platz, mit Obelisken und antiken Säulen.
+345|Es ist der beste Punkt zur Orientierung: Er liegt zwischen der Hagia Sophia und der Blauen Moschee.
+346|Ein Obelisk aus dem alten Ägypten des Pharaos Thutmosis III., der in römischer Zeit zum Hippodrom von Konstantinopel gebracht wurde.
+347|Er steht mitten auf dem Platz und ist kostenlos: ideal für einen kurzen Halt.
+348|Ein Bronzedenkmal aus drei ineinander verschlungenen Schlangen aus dem antiken Griechenland, das im Hippodrom steht.
+349|Es zeigt, wie alt das Stadtzentrum ist: Es steht zwischen der Hagia Sophia und der Blauen Moschee.
+350|Eine monumentale Säule, die an die Einweihung Konstantinopels als Hauptstadt erinnert, auch Çemberlitaş genannt.
+351|In der Nähe gibt es ein historisches Badehaus und Cafés an der Allee.
+352|Ein römisches Aquädukt aus der Zeit von Kaiser Valens, das den Atatürk-Boulevard im Stadtteil Fatih überquert.
+353|Man sieht es vom Auto oder von der Straßenbahn aus; für Fotos steig am Boulevard aus.
+354|Eine der antiken Zisternen der Stadt, auch Şerefiye genannt, unter den Straßen des historischen Zentrums.
+355|Weniger bekannt und weniger überlaufen als die Basilika.
+356|Eine mittelalterliche osmanische Festung auf der europäischen Seite des Bosporus, auch als die bekannt, die die Meerenge abschneidet, direkt am Wasser.
+357|Man erreicht sie mit dem Bus an der Küste entlang; der Blick auf die Brücke und die Meerenge gehört zu den besten.
+358|Eine mittelalterliche osmanische Festung auf der asiatischen Seite des Bosporus, gegenüber von Rumelihisarı.
+359|Man sieht sie gut vom Bosporus-Schiff aus.
+360|Ein osmanischer Palast aus dem 19. Jahrhundert an der asiatischen Küste des Bosporus, im Bezirk Üsküdar.
+361|Direkt am Wasser, unter der Brücke. Man besichtigt ihn mit Führung.
+362|Eine riesige Anlage ehemaliger osmanischer Kaiserpavillons und Villen in Beşiktaş, erbaut zwischen dem 19. und 20. Jahrhundert.
+363|Sie ist groß und hat einen Park: Zieh bequeme Schuhe an.
+364|Ein kaiserlicher Pavillon am Bosporus, an der asiatischen Küste, bekannt als der Pavillon der Kleinen Wasser.
+365|Er ist klein: Man sieht ihn in kurzer Zeit, und er liegt an einem schönen Küstenabschnitt.
+366|Ein ehemaliger osmanischer Palast am Ufer des Bosporus, heute ein Fünf-Sterne-Hotel.
+367|Auch wenn du dort nicht übernachtest, sieht man ihn gut von der Uferpromenade aus.
+368|Eine Anlage kaiserlicher Pavillons mit Garten in Beşiktaş.
+369|Ein ruhiger Ort für eine Pause abseits der Menschenmassen.
+370|Die ehemalige Residenz des Großwesirs Ibrahim Pascha, heute ein Museum am Hippodrom-Platz.
+371|Passt gut zum Rundgang durch Sultanahmet.
+372|Ein Uhrturm im osmanischen Stil vor dem Dolmabahçe-Palast am Bosporus.
+373|Er ist auf fast jedem Foto von Beşiktaş zu sehen.
+374|Eine Kaserne der Armee auf dem Hügel von Üsküdar, auf der asiatischen Seite.
+375|Vom Meer aus sieht man es gut.
+376|Florence Nightingale
+377|Ein pavillonförmiger Brunnen am nördlichen Ende des alten Hippodroms, ein Geschenk des deutschen Kaisers.
+378|Ein kurzer Halt ab dem Sultanahmet-Platz.
+379|Ein osmanischer Rokoko-Brunnen auf dem Platz vor dem Eingang zum Topkapı-Palast.
+380|Sehr oft fotografiert: Er steht auf dem Platz vor dem Palasteingang.
+381|Der historische Bahnhof von Istanbul, heute mit dem Eisenbahnmuseum und einer Haltestelle der Straßenbahn und des Marmaray.
+382|Das Gebäude ist einen Halt wert, auch wenn du nicht verreist.
+383|Ein historischer Bahnhof an der asiatischen Küste, der bis 2012 der Hauptbahnhof für die Züge nach Anatolien war.
+384|Man sieht ihn von der Kadıköy-Fähre aus.
+385|Die Brücke über das Goldene Horn zwischen Eminönü und Karaköy, bekannt für die Angler und die Fischrestaurants.
+386|Für den Sonnenuntergang bleib in der Mitte der Brücke; die Restaurants darunter sind für Touristen oft teuer.
+387|Ein Uhrturm neben dem Hof der Yıldız-Hamidiye-Moschee in Beşiktaş.
+388|Ein kurzer Halt im Bereich Yıldız.
+389|Eine der ältesten Synagogen der Stadt, in Balat, dem alten jüdischen Viertel.
+390|Schau auf der offiziellen Website nach, wie man sie besichtigen kann.
+391|Eine der wichtigsten Synagogen der Stadt, in der Büyük-Hendek-Straße, neben dem Jüdischen Museum.
+392|Nimm deinen Reisepass mit, falls er am Eingang verlangt wird.
+393|Eine historische Passage an der İstiklal-Straße, früher Cité de Péra genannt, heute mit Restaurants und Bars.
+394|Ein guter Ort zum Sitzen, abseits des Gedränges der Straße.
+395|Eine historische Einkaufspassage zwischen der Meşrutiyet- und der Sahne-Straße in Beyoğlu.
+396|Gut für einen Rundgang bei Regen.
+397|Die alte Bankenstraße von Galata in Karaköy, mit Gebäuden des osmanischen Finanzzentrums.
+398|Eine Straße zum Bummeln und zum Anschauen der Architektur.
+399|Eine in Regenbogenfarben bemalte Treppe in Beyoğlu, viel fotografiert.
+400|Für das Foto komm früh, um die Schlange zu vermeiden.
+401|Das Herz des modernen Istanbul: Restaurants, Geschäfte und der Beginn der İstiklal-Straße.
+402|Es ist der große Umsteigepunkt der Stadt: Man erreicht ihn mit der Metro M2.
+403|Eine 1,4 km lange Fußgängerstraße in Beyoğlu, die lebendigste der Stadt, mit Geschäften, Cafés und einer alten Straßenbahn.
+404|Abends wird es voll. Pass auf Geldbeutel und Handy auf.
+405|Straßenbahn
+406|Ein Viertel am Ufer des Bosporus mit der Moschee, Bars und Imbissständen, bekannt für Kumpir.
+407|Am Wochenende und bei Sonnenuntergang ist am meisten los.
+408|Ein Viertel im Bezirk Fatih mit bunten Häusern, Antiquitätenläden und Cafés, direkt am Goldenen Horn.
+409|Die Straßen sind steil: Trag bequeme Schuhe.
+410|bunte Häuser
+411|Ein Viertel auf halbem Weg am Goldenen Horn, mit dem Sitz des Ökumenischen Patriarchats und Häusern im alten Stil.
+412|Verbinde es mit Balat in demselben Spaziergang.
+413|Ein Viertel auf der asiatischen Seite, in Üsküdar, in dem Kirchen, eine Synagoge und Moscheen auf wenigen Straßenzügen nebeneinander liegen.
+414|Sehr ruhig. Ein guter Ort für Cafés und zum gemütlichen Spazieren.
+415|Ein Viertel an der asiatischen Küste, am Bosporus, bekannt für seine Cafés am Wasser.
+416|Ein guter Ort für Tee mit Blick auf die Meerenge.
+417|Ein Viertel am Bosporus, in Beşiktaş, mit Holzhäusern über dem Wasser.
+418|Man erreicht es mit dem Bus entlang der Küste.
+419|Holzhäuser
+420|Ein Viertel am Bosporus, in Beşiktaş, mit Cafés und einer Uferpromenade.
+421|Cafés
+422|Ein Viertel im Bezirk Sarıyer, am Bosporus, bekannt für seinen Park.
+423|Die beste Zeit ist der Frühling, wenn die Tulpen blühen.
+424|Ein historischer Stadtteil mit Schreinen und einem Friedhof mit Blick auf das Goldene Horn.
+425|Es ist ein Pilgerort: Kleide dich respektvoll.
+426|Ein Viertel in Fatih, bekannt für seine Fischrestaurants und das lebhafte Nachtleben.
+427|Die Kellner laden dich auf die Straße ein: Wähle in Ruhe aus.
+428|Ein Viertel in Beyoğlu, wohnlich und angesagt, mit Cafés, Künstlern und Blick auf den Bosporus.
+429|Es ist nur wenige Schritte von Taksim entfernt: ideal für einen Kaffee am Nachmittag.
+430|Ein Wohn- und Einkaufsviertel im Bezirk Şişli, mit Modegeschäften.
+431|Für Schaufensterbummel und Cafés, nicht für Sehenswürdigkeiten.
+432|Ein Viertel in Kadıköy, an der Küste, mit Park, Cafés und Promenade am Meer.
+433|Für einen ruhigen Sonnenuntergang, abseits der Altstadt.
+434|Ein Bezirk auf der asiatischen Seite, einer der lebhaftesten, mit Markt, Cafés und Nachtleben.
+435|Man erreicht es mit der Fähre ab Eminönü, Karaköy oder Beşiktaş.
+436|Das historische Viertel Galata an der Mündung des Goldenen Horns, heute mit Cafés, Galerien und Restaurants.
+437|Es lässt sich mit dem Galataturm und der Brücke verbinden.
+438|Ein Viertel in Beyoğlu, bekannt für seine Antiquitätenläden.
+439|Neben dem Museum der Unschuld.
+440|Ein Viertel im Bezirk Eminönü, in der Nähe des Bahnhofs und der Straßenbahn.
+441|Eine gute Basis, wenn du in der Nähe der Altstadt sein möchtest.
+442|Ein historischer Park von 9,7 Hektar direkt am Topkapı-Palast, mit Gärten, Bäumen und Wegen.
+443|Ein guter Ort zum Ausruhen zwischen den Sehenswürdigkeiten. Im Frühling blühen die Tulpen.
+444|Ein Fernmeldeturm mit Aussichtsplattformen und einem Restaurant, auf einem der höchsten Hügel der asiatischen Seite.
+445|An einem klaren Tag sieht man die ganze Stadt.
+446|Drei Archäologiemuseen neben dem Gülhane-Park und dem Topkapı-Palast, mit Stücken aus den Zivilisationen der Region.
+447|Direkt neben Topkapı: Heb sie dir für einen anderen Tag auf, damit es nicht zu viel wird.
+448|Ein Museum am Sultanahmet-Platz, in einem Palast, mit Teppichen, Manuskripten und islamischer Kunst.
+449|Es hat eine bemerkenswerte Teppichsammlung.
+450|Ein Museum neben dem Arasta-Basar, das die Mosaike des alten byzantinischen Kaiserpalastes bewahrt.
+451|Es ist klein: ein kurzer Besuch.
+452|Ein Kunstmuseum in der Meşrutiyet-Straße, neben der İstiklal, in Beyoğlu.
+453|Es liegt nahe Taksim: Verbinde es mit der İstiklal.
+454|Ein Museum in einem Haus aus dem 19. Jahrhundert in Çukurcuma, vom Schriftsteller Orhan Pamuk als Ergänzung zu seinem Roman geschaffen.
+455|Es ist besser, wenn du den Roman gelesen hast, aber man genießt es auch so.
+456|Pamuk
+457|Das Museum für moderne und zeitgenössische Kunst im Galataport-Komplex.
+458|In der Nähe des Kreuzfahrthafens: Verbinde es mit einem Spaziergang durch Karaköy.
+459|Ein Museum für Verkehr, Industrie und Kommunikation am Ufer des Goldenen Horns.
+460|Ideal für einen Besuch mit Kindern.
+461|Ein Museum, das den Fall Konstantinopels im Jahr 1453 nachstellt, geöffnet seit 2009.
+462|Man besichtigt es in kurzer Zeit.
+463|Ein privates Kunstmuseum für Kalligrafie, Dokumente und Gemälde am Bosporus.
+464|Es liegt weit vom Zentrum entfernt: Mach es, wenn dich Kunst interessiert.
+465|Ein Museum für Militärgeschichte in Şişli.
+466|Es ist nur wenige Schritte von Taksim entfernt.
+467|Das Nationale Marinemuseum in Beşiktaş, direkt am Bosporus.
+468|In der Nähe des Dolmabahçe-Palastes.
+469|Ein Museum über die Geschichte der Juden in der Türkei, neben der Neve-Shalom-Synagoge.
+470|Ein Museum in einem ehemaligen Derwischhaus in Beyoğlu.
+471|Schau auf der offiziellen Website nach, welche Aktivitäten es gibt.
+472|Ein Spielzeugmuseum im Viertel Göztepe in Kadıköy.
+473|Zum Hingehen mit Kindern.
+474|Ein Museum in den alten kaiserlichen Stallungen im Gülhane-Park.
+475|Direkt neben Topkapı und den Archäologischen Museen.
+476|Ein Museum im historischen Bahnhof Sirkeci in Fatih.
+477|Verbinde es mit einem Besuch des Bahnhofs.
+478|Ein Museum im Komplex der Archäologischen Museen, gegenüber dem Hauptgebäude.
+479|Es gehört zur selben Route.
+480|Ein Park im Viertel Moda an der asiatischen Küste, zum Spazieren am Marmarameer. Lage und Art stammen von OpenStreetMap.
+481|Verbinde es mit einem Spaziergang auf der Küstenpromenade und einer Pause in einem Café des Viertels.
+482|Ein Park an der Küste von Fenerbahçe, auf der asiatischen Seite. Lage und Art stammen von OpenStreetMap.
+483|Es liegt in der Nähe der Yachthäfen von Kalamış und Fenerbahçe und lässt sich daher mit einem Küstenspaziergang verbinden.
+484|Ein zeitgenössisches Restaurant in Istanbul, bekannt für seine „neue anatolische“ Küche, mit Blick auf die Stadt.
+485|Für besondere Anlässe: Reserviere rechtzeitig auf der offiziellen Website.
+486|Ein Michelin-Stern-Restaurant im Gebäude SALT Galata in Karaköy, das die türkische Küche neu interpretiert.
+487|Reserviere rechtzeitig und sieh dir auf der offiziellen Website die aktuelle Speisekarte an.
+488|Ein Gourmetrestaurant in Istanbul mit einem eigenen Konzept des Küchenchefs.
+489|Es ist ein Degustationsmenü-Erlebnis: Frag auf der offiziellen Website nach den Bedingungen und reserviere.
+490|Ein traditionelles Restaurant, 1950 gegründet, heute in Nişantaşı, spezialisiert auf türkische Hausmannskost.
+491|Um klassische türkische Gerichte in Ruhe zu probieren, in einem eleganten Viertel.
+492|Ein historisches traditionelles Restaurant, spezialisiert auf die Küche des osmanischen Hofes und die türkische Küche.
+493|Ein Klassiker für alle, die osmanische Gerichte probieren möchten.
+494|osmanische Küche
+495|Der Spitzname des Restaurants Lale in Sultanahmet, ein klassischer Ort in der Altstadt.
+496|Es liegt mitten im Touristenpfad: Vergleiche es mit Alternativen in den Seitenstraßen.
+497|Ein Fisch- und Meeresfrüchte-Restaurant in Istanbul, einer Hafenstadt. Lage und Art stammen von OpenStreetMap.
+498|Frag nach dem Fisch des Tages und wie er zubereitet wird; prüfe das Preisniveau vorher auf der Website.
+499|Ein Restaurant mit türkischer Küche (Kebabs, Ocakbaşı und traditionelle Gerichte). Lage und Art stammen von OpenStreetMap.
+500|In einem Ocakbaşı isst man direkt am Grill; auf der Website findest du die aktuelle Speisekarte.
+501|Pides, Döner und Lokantas
+502|Ein Lokal für schnelles, hausgemachtes türkisches Essen (Döner, Pide, Köfte oder Lokanta), wo man ein leckeres Gericht bekommt, ohne viel auszugeben. Lage und Art stammen von OpenStreetMap.
+503|Lokantas zeigen die Tagesgerichte in einer Vitrine: Zeig einfach auf das, was du willst.
+504|türkisches Essen
+505|Ein Café im Zentrum von Istanbul, wo es Kaffee, Tee und etwas Süßes für eine Pause gibt. Lage und Art stammen von OpenStreetMap.
+506|Für ein türkisches Frühstück oder einen ruhigen Çay; schau auf der Website oder der Karte nach, wie es heute aussieht.
+507|Ein Restaurant mit türkischer Küche im Zentrum von Kadıköy. Lage und Art stammen von OpenStreetMap.
+508|Man kann mehrere regionale Gerichte probieren; frag vor Ort nach.
+509|Bars
+510|Eine Bar im Zentrum von Istanbul für einen Drink am Abend. Lage und Art stammen von OpenStreetMap; das Preisniveau ist eine Schätzung für die Gegend.
+511|Schau auf der Website oder in den sozialen Medien nach, an welchen Tagen es Musik gibt; die Gegend von Beyoğlu ist am lebhaftesten.
+512|Ein Pub im Zentrum von Istanbul für einen Drink am Abend. Lage und Art stammen von OpenStreetMap; das Preisniveau ist eine Schätzung für die Gegend.
+513|Straßen und Clubs
+514|Eine Fußgängerstraße in Beyoğlu, mitten im Bar- und Restaurantviertel, mit Lokalen an der Straße (bei OpenStreetMap ist zum Beispiel ein Fischrestaurant verzeichnet). Lage und Art stammen von OpenStreetMap.
+515|Spazieren kostet nichts; wenn du dich zum Essen oder Trinken hinsetzt, prüf den Preis genau, bevor du bestellst.
+516|Eine Straße im Zentrum von Kadıköy, an der asiatischen Küste, umgeben von Bars und Nachtlokalen (OpenStreetMap verzeichnet mehrere Bars an ihr und in den Nachbarstraßen). Lage und Art stammen von OpenStreetMap.
+517|Spazieren und Schauen kostet nichts; die Gegend hat eine einheimischere Atmosphäre als Beyoğlu.
+518|Eine Straße im Viertel Asmalımescit in Beyoğlu, wo OpenStreetMap Bars wie einen Jazz- und Blues-Club verzeichnet. Lage und Art stammen von OpenStreetMap.
+519|Eine Gegend, die man zu Fuß erkundet und sich aussucht, wo man einkehrt; schau in den sozialen Medien der Lokale nach, ob es Livemusik gibt.
+520|Ein Nachtclub im Küstenbereich von Ortaköy, am Bosporus. Lage und Art stammen von OpenStreetMap; das Preisniveau ist eine Schätzung für die Gegend.
+521|Clubs an der Küste haben oft Einlass- und Kleiderregeln: Schau vorher in ihren sozialen Medien nach.
+522|Ein Nachtclub im Küstenviertel Kuruçeşme, am Bosporus. Lage und Art stammen von OpenStreetMap; das Preisniveau ist eine Schätzung für die Gegend.
+523|Schau in ihren sozialen Medien nach den Partytagen und den Einlassbedingungen.
+524|Ein Nachtclub in Kuruçeşme, an der Küste des Bosporus. Lage und Art stammen von OpenStreetMap; das Preisniveau ist eine Schätzung für die Gegend.
+525|Schau in ihren sozialen Medien nach, wann sie öffnen und welche Einlassregeln gelten.
+526|Ein historisches Hamam im Herzen der Altstadt von Sultanahmet.
+527|Frag vorher, welche Leistungen jede Option enthält, und sei misstrauisch gegenüber jedem, der dich zu einem anderen Hamam bringt.
+528|Ein historisches Hamam neben der Divan Yolu, der alten byzantinischen Prozessionsstraße.
+529|Es liegt an der Straßenbahnlinie, nur wenige Schritte von der Konstantinsäule entfernt.
+530|Ein historisches Hamam, das zum Komplex der Süleymaniye-Moschee gehört.
+531|Eine gute Option nach dem Besuch der Moschee.
+532|Ein historisches Hamam in der Divanyolu-Straße.
+533|Frag, was jede Leistung beinhaltet, bevor du bezahlst.
+534|Ein historisches osmanisches Hamam in der Nähe des Großen Basars.
+535|Es ist nur wenige Schritte vom Großen Basar entfernt.
+536|Ein historisches osmanisches Hamam zwischen dem Großen Basar und Eminönü, in der Nähe der Rüstem-Pascha-Moschee.
+537|Es lässt sich mit einem Spaziergang durch die Basare verbinden.
+538|Eine Bootsfahrt auf dem Bosporus ab Eminönü mit der städtischen Gesellschaft Şehir Hatları (OpenStreetMap verzeichnet ihren Schalter für die Boğaz turu am Anleger). Lage und Art stammen von OpenStreetMap; das Preisniveau ist eine Schätzung, da es die städtische Gesellschaft ist.
+539|Schau auf der Website von Şehir Hatları nach den aktuellen Zeiten und Abfahrten der Fahrt.
+540|Eine Fährüberfahrt über das Goldene Horn zur asiatischen Küste, vom Anleger Eminönü aus, mit Blick auf Sultanahmet. Lage des Anlegers stammt von OpenStreetMap; das Preisniveau ist eine Schätzung, da es öffentlicher Nahverkehr ist.
+541|Schau auf der Website von Şehir Hatları nach den aktuellen Linien und Fahrplänen.
+542|Eine Bootsfahrt auf dem Bosporus mit einem privaten Anbieter, dessen Schalter bei OpenStreetMap in Karaköy verzeichnet ist. Lage und Art stammen von OpenStreetMap; das Preisniveau ist eine Schätzung.
+543|Vergleiche mit dem Angebot der städtischen Gesellschaft und bestätige, was enthalten ist, bevor du bezahlst.
+544|Wanderrouten
+545|Eine Wanderroute durch die Altstadt, die Orte dieses Führers verbindet: die Hagia Sophia, die Blaue Moschee, den Hippodrom von Konstantinopel und den Gülhane-Park. Es ist eine Route auf eigene Faust, ohne Führer.
+546|Mach es in bequemen Schuhen und prüfe vor dem Betreten, welche Orte Eintritt kosten.
+547|Altstadt
+548|Eine Wanderroute durch die Viertel Balat und Fener am Goldenen Horn, die an Orten dieses Führers wie der Georgskirche und der Pammakaristos-Kirche vorbeiführt. Es ist eine Route auf eigene Faust, ohne Führer.
+549|Die Straßen haben Steigungen: Trag bequeme Schuhe.
+550|Goldenes Horn
+551|Eine Wanderroute, die vom Galataturm in Richtung İstiklal-Straße und Taksim-Platz hinaufführt, mit Orten dieses Führers am Weg. Es ist eine Route auf eigene Faust, ohne Führer.
+552|Es gibt Anstiege; du kannst es in Etappen machen und in einem Café Pause einlegen.
+553|Galata
+554|İstiklal
+555|Eine Bootsfahrt vom Anleger Kabataş zu den Prinzeninseln im Marmarameer (der Anleger ist in OpenStreetMap verzeichnet). Die Preisstufe ist eine Schätzung, da es sich um öffentlichen Nahverkehr handelt.
+556|Prüfe vor der Fahrt auf der Website von Şehir Hatları, welche Linien und Abfahrten aktuell gelten.
+557|Marmara
+558|Eine Dinner-Kreuzfahrt auf dem Bosporus eines privaten Anbieters, dessen Verkaufsstelle in OpenStreetMap verzeichnet ist, in der Nähe des Anlegers Kabataş. Die Preisstufe ist eine Schätzung nach Art der Leistung.
+559|Vergleiche Anbieter und prüfe vor dem Bezahlen auf deren Website, was enthalten ist.
+560|Ein Service für Dinner-Kreuzfahrten und Yachtcharter auf dem Bosporus, dessen Verkaufsstelle in OpenStreetMap verzeichnet ist, in der Nähe des Anlegers Kabataş. Die Preisstufe ist eine Schätzung nach Art der Leistung.
+561|Es ist ein privater Service: Frage ein schriftliches Angebot an und prüfe, was enthalten ist.
+562|Eine Wanderroute an der asiatischen Küste, die den Markt von Kadıköy mit dem Viertel Moda und seiner Uferpromenade verbindet, alles Orte dieses Reiseführers. Es ist eine Route auf eigene Faust, ohne Führer.
+563|Mach sie in bequemen Schuhen und halte auf dem Markt für einen Imbiss an.
+564|Die größte der Prinzeninseln im Marmarameer, nahe Istanbul.
+565|Man erreicht sie mit der Fähre. Miete auf der Insel ein Fahrrad oder nimm eine Pferdekutsche.
+566|Pferdekutschen
+567|Die zweitgrößte Insel der Prinzeninseln.
+568|Verbinde sie am selben Tag mit Büyükada.
+569|Ein Naturpark auf der Insel Büyükada.
+570|Nimm Wasser und bequeme Schuhe mit.
+571|Ein Museum auf Büyükada, das der Vergangenheit der Prinzeninseln gewidmet ist.
+572|Ein kurzer Halt auf der Insel.
+573|Eine Insel der Prinzeninseln im Marmarameer mit einem Dorf und einer Küste mit öffentlichem Strand. Standort aus OpenStreetMap; die Preisstufe ist eine Schätzung nach dem Boot zur Insel.
+574|Man erreicht sie mit dem Boot von der Stadt aus; sieh dir die Linien von Şehir Hatları an.
+575|Ein öffentlicher Strand (halk plajı) auf der Insel Kınalıada. Standort und Art aus OpenStreetMap.
+576|Frage vor Ort nach, ob der Bereich etwas kostet; das Boot zur Insel hat seinen eigenen Preis.
+577|Ein Mischwald aus Laubbäumen direkt bei Istanbul, benannt nach dem Nachbardorf, das von 1521 aus Belgrad hergebrachten Serben besiedelt wurde (Wikipedia). Standort aus OpenStreetMap.
+578|Nimm Wasser und bequeme Schuhe mit; frage vor Ort nach, welche Bereiche geöffnet sind.
+579|Kilyos ist ein Badeort am Schwarzen Meer auf der europäischen Seite der Provinz Istanbul, berühmt für seine Strände (Wikipedia). Standort aus OpenStreetMap.
+580|Frage vor Ort nach, ob der Strandbereich etwas kostet; die Fahrt aus dem Zentrum dauert eine Weile.
+581|Schwarzes Meer
+582|Şile ist eine kleine Stadt an der Schwarzmeerküste, etwa 70 km von Istanbul entfernt (Wikipedia); der Leuchtturm ist in OpenStreetMap verzeichnet. Die Preisstufe ist eine Schätzung nach den Kosten eines Tagesausflugs.
+583|Es ist eine lange Fahrt aus dem Zentrum: Informiere dich, wie man hinkommt und wann man am besten zurückfährt.
+584|Ein Dorf im Bezirk Beykoz, das in den 1840er Jahren gegründet wurde, um polnische Flüchtlinge unterzubringen; Adampol ist sein ursprünglicher Name (Wikipedia). Die Preisstufe ist eine Schätzung nach den Kosten eines Tagesausflugs.
+585|Es passt gut zu einem Spaziergang im nahen Wald; prüfe, wie man mit öffentlichen Verkehrsmitteln hinkommt.
+586|Ağva ist ein Badeort im Bezirk Şile an der Schwarzmeerküste (Wikipedia). Die Preisstufe ist eine Schätzung nach den Kosten eines Tagesausflugs.
+587|Es liegt weit vom Zentrum entfernt: Am besten fährst du früh los und prüfst, wie du zurückkommst.
+588|Längere Ausflüge
+589|Ein Süßwassersee zwischen dem Golf von İzmit und der Ebene von Adapazarı; der Ort Sapanca wurde wegen seiner Natur und der Nähe zu Istanbul zum Reiseziel (Wikipedia). Die Preisstufe ist eine Schätzung für einen Ausflug mit Übernachtung.
+590|Plane es als Wochenendausflug; buche die Unterkunft frühzeitig.
+591|Eine Stadt im Nordwesten der Türkei, die viertgrößte des Landes (Wikipedia). Die Preisstufe ist eine Schätzung für einen Ausflug mit Übernachtung.
+592|Es ist eine lange Fahrt von Istanbul: Sieh auf den Websites der Verkehrsbetriebe nach, wie man das Marmarameer überquert.
+593|Osmanisch
+594|Eine Stadt in Ostthrakien, von den 1360er Jahren bis 1453 zweite Hauptstadt des Osmanischen Reichs, nur wenige Kilometer von den Grenzen zu Griechenland und Bulgarien entfernt (Wikipedia). Die Preisstufe ist eine Schätzung für einen Ausflug mit Übernachtung.
+595|Es liegt nahe der Grenze: Nimm deinen Reisepass mit und prüfe, wie man von Istanbul aus hinkommt.
+596|Ein Berg in der Provinz Bursa mit 2543 Metern, der höchste der Marmararegion (Wikipedia). Die Preisstufe ist eine Schätzung für eine Reise mit mehreren Übernachtungen.
+597|Es ist ein Bergziel: Prüfe vor der Fahrt das Wetter und den Zustand der Zufahrtswege.
+598|Berg
+599|Ein Nationalpark im Bezirk Mudurnu in der Provinz Bolu, gegründet am 10. Juni 2022 (Wikipedia). Die Preisstufe ist eine Schätzung für eine Reise mit Übernachtung.
+600|Es ist ein langer Ausflug von Istanbul aus: Plane Transport und Unterkunft rechtzeitig.
+601|Nationalpark
+602|Luxushotel
+603|Ein historisches Luxushotel in Beyoğlu (Pera), eines der berühmtesten der Stadt.
+604|Auch wenn du dort nicht übernachtest, kannst du den Salon für ein Getränk besuchen.
+605|Orient Express
+606|Ein Fünf-Sterne-Hotel der Kette Raffles im Komplex Zorlu Center.
+607|Es liegt im Zorlu Center, nahe Geschäften und einem Theater.
+608|Ein Luxushotel am Bosporus in Beşiktaş.
+609|Bitte um ein Zimmer mit Blick auf die Meerenge.
+610|Ein Fünf-Sterne-Hotel in Beyoğlu mit Blick auf den Bosporus.
+611|Nahe Taksim und dem Bosporus.
+612|Ein Hotel in den alten Tayyare-Gebäuden in der Altstadt.
+613|Es liegt in der Altstadt; das Zentrum erreicht man mit der Straßenbahn.
+614|Ein ehemaliges Holzhaus, früher das Hotel Yeşil Ev, in Sultanahmet, heute ein Boutiquehotel.
+615|Buche rechtzeitig: Es gehört zu den gefragtesten Hotels des Viertels.
+616|Boutiquehotels
+617|Ein Hotel im Zentrum von Istanbul. Standort und Art aus OpenStreetMap; die Preisstufe ist eine Schätzung nach Gegend und Art, bestätige sie also auf der Website.
+618|Sieh dir vor dem Buchen die Bewertungen und die Lage auf der Karte an; buche direkt auf der offiziellen Website.
+619|Hotels
+620|Hostels
+621|Ein Hostel im Zentrum von Istanbul für Reisen mit kleinem Budget. Standort und Art aus OpenStreetMap; die Preisstufe ist eine Schätzung nach Art der Unterkunft.
+622|Einkaufszentren und Einkaufsstraßen
+623|Ein Einkaufszentrum im Geschäftsviertel Levent.
+624|Zum Einkaufen bei Regen oder Hitze.
+625|Einkaufszentrum
+626|Ein Komplex mit einem gehobenen Einkaufszentrum, einem Raffles-Hotel und einem Kino in Beşiktaş.
+627|Es lässt sich gut mit Aufführungen im Zorlu PSM verbinden.
+628|Aufführungen
+629|Ein Einkaufszentrum mit 291 Geschäften im Viertel İstinye.
+630|Es ist groß und liegt weit von der Altstadt entfernt.
+631|Ein modernes Einkaufszentrum in Şişli.
+632|Man erreicht es mit der U-Bahn.
+633|Ein Einkaufszentrum im Viertel Etiler in Beşiktaş.
+634|Es ist ein klassisches Einkaufszentrum der Stadt.
+635|Eine Einkaufsstraße in Istanbul, in der Nähe des Großen Basars.
+636|Es wird gehandelt; vergleiche die Preise mit den Geschäften in der Gegend.
+637|Eine Filiale des Supermarkts BİM, einer türkischen Kette, mit Wasser, Brot, Snacks und dem Nötigsten, um dich in deiner Nähe zu versorgen. Standort aus OpenStreetMap.
+638|Auf Türkisch heißt es "market" oder "süpermarket": Suche es mit der Schaltfläche "in meiner Nähe". Prüfe die Öffnungszeiten am Schild an der Tür.
+639|Eine Filiale des Supermarkts A101, einer türkischen Kette, mit Wasser, Brot, Snacks und dem Nötigsten, um dich in deiner Nähe zu versorgen. Standort aus OpenStreetMap.
+640|Eine Filiale des Supermarkts ŞOK, einer türkischen Kette, mit Wasser, Brot, Snacks und dem Nötigsten, um dich in deiner Nähe zu versorgen. Standort aus OpenStreetMap.
+641|Eine Filiale des Supermarkts Migros Jet, einer türkischen Kette, mit Wasser, Brot, Snacks und dem Nötigsten, um dich in deiner Nähe zu versorgen. Standort aus OpenStreetMap.
+642|Ein Nachbarschaftsladen vom Typ büfe, wie sie zu jeder Tageszeit Wasser, Snacks, Brot und das Nötigste verkaufen. Standort aus OpenStreetMap.
+643|In der Türkei heißt der Tante-Emma-Laden "bakkal" und der Kiosk "büfe": Sie sind beim Wasserkauf billiger als Touristenläden. Suche einen mit der Schaltfläche "in meiner Nähe".
+644|Ein Nachbarschaftsladen vom Typ Lebensmittelgeschäft (gıda), wie sie zu jeder Tageszeit Wasser, Snacks, Brot und das Nötigste verkaufen. Standort aus OpenStreetMap.
+645|Ein Nachbarschaftsladen vom Typ bakkal, wie sie zu jeder Tageszeit Wasser, Snacks, Brot und das Nötigste verkaufen. Standort aus OpenStreetMap.
+646|Ein Nachbarschaftsladen vom Typ bakkal mit Spirituosenverkauf (tekel), wie sie zu jeder Tageszeit Wasser, Snacks, Brot und das Nötigste verkaufen. Standort aus OpenStreetMap.
+647|Ein Büchermarkt in Beyazıt neben dem Großen Basar, mit Ständen für neue, gebrauchte und antiquarische Bücher. Standort und Art aus OpenStreetMap.
+648|Anschauen ist kostenlos; wenn du alte Bücher kaufst, frage genau nach, um welche Ausgabe es sich handelt.
+649|Ein kleiner überdachter Basar mit Kunsthandwerk und Souvenirs direkt neben der Blauen Moschee in Sultanahmet. Standort und Art aus OpenStreetMap.
+650|Der Rundgang kostet nichts; du kannst vor dem Kauf die Preise mit dem Großen Basar vergleichen.
+651|Der Markt und das Einkaufsviertel im Zentrum von Kadıköy auf der asiatischen Seite, mit Essensständen, Gewürzen und lokalen Produkten. Standort und Art aus OpenStreetMap.
+652|Ein guter Ort, um hungrig hinzugehen und unterwegs Verschiedenes zu probieren; Schauen und Bummeln kosten nichts.
+653|Ein Einkaufszentrum in Altunizade auf der asiatischen Seite. Standort und Art aus OpenStreetMap; die Preisstufe ist eine Schätzung nach Art des Ortes.
+654|Sieh auf der Website nach den Geschäften und dem Plan des Zentrums.
+655|Eine lange Straße auf der asiatischen Seite mit Geschäften, Cafés und Läden direkt an der Straße. Standort und Art aus OpenStreetMap; die Preisstufe ist eine Schätzung nach Gegend.
+656|Am besten läuft man sie abschnittsweise; du kannst den Spaziergang mit einer Pause in einem Café verbinden.
+657|Ein Einkaufszentrum im Bezirk Ataşehir auf der asiatischen Seite. Standort und Art aus OpenStreetMap; die Preisstufe ist eine Schätzung nach Art des Ortes.
+658|Sieh auf der Website nach, welche Marken es gibt, bevor du den weiten Weg dorthin machst.
+659|Ein Einkaufszentrum in Nişantaşı, dem Viertel der Markengeschäfte. Standort und Art aus OpenStreetMap; die Preisstufe ist eine Schätzung nach Gegend.
+660|Verbinde es mit einem Spaziergang durch die Straßen von Nişantaşı.
+661|Eine der Straßen von Nişantaşı, dem Viertel der Markengeschäfte und Boutiquen. Standort und Art aus OpenStreetMap; die Preisstufe ist eine Schätzung nach Gegend.
+662|Auch wenn du nichts kaufst, ist es ein schöner Bummel, um Schaufenster und Cafés anzusehen.
+663|Stadien, Eis und Schwimmbäder
+664|Das Fußballstadion von Fenerbahçe in Kadıköy auf der asiatischen Seite.
+665|Sieh dir den Spielplan an und kaufe über offizielle Kanäle.
+666|Fenerbahçe
+667|Das Stadion des Vereins Beşiktaş, im gleichnamigen Bezirk, direkt am Bosporus.
+668|Man erreicht es mit der Fähre oder dem Bus; besorge Tickets über offizielle Kanäle.
+669|Beşiktaş
+670|Ein Mehrzweckstadion, auch Kasımpaşa-Stadion genannt, am Goldenen Horn.
+671|Es ist ein kleineres Stadion: ein guter Ort, um ein lokales Spiel zu sehen.
+672|Meer, Strände und Bootssport
+673|Eine Uferpromenade in Moda an der asiatischen Küste zum Spazieren, Laufen oder um den Sonnenuntergang über dem Marmarameer zu sehen. Standort aus OpenStreetMap, wo sie als Ort zum Beobachten des Sonnenuntergangs verzeichnet ist.
+674|Der Zugang ist frei; bei Sonnenuntergang ist es voll, daher solltest du früh kommen, wenn du einen guten Platz willst.
+675|Ein Stadtstrand mit Uferpromenade an der asiatischen Küste Istanbuls, im Viertel Caddebostan. Standort und Art aus OpenStreetMap.
+676|Die Uferpromenade ist frei zugänglich; frage vor Ort nach, ob der Strandbereich etwas kostet.
+677|Ein öffentlicher Strand (halk plajı, auf Türkisch) an der Marmaraküste in Bostancı. Standort und Art aus OpenStreetMap.
+678|Öffentliche Bereiche sind meist kostenlos, aber frage vor Ort nach, bevor du deinen Plan machst.
+679|öffentlich
+680|Eine Eislaufbahn der Stadt Istanbul, nahe den alten Stadtmauern. Standort und Art aus OpenStreetMap; die Preisstufe ist eine Schätzung, da es eine städtische Einrichtung ist.
+681|Sieh vor dem Besuch auf der Website der Stadt nach den Eislauftagen und Zeiten.
+682|Eine städtische Eisbahn in Zeytinburnu an der Marmaraküste. Standort und Art aus OpenStreetMap; die Preisstufe ist eine Schätzung, da es eine städtische Einrichtung ist.
+683|Sieh auf der Website der Stadt Zeytinburnu nach, wie man einen Termin reserviert.
+684|Ein Schwimmbad der Stadt Istanbul im Viertel Beyoğlu. Standort und Art aus OpenStreetMap; die Preisstufe ist eine Schätzung, da es eine städtische Einrichtung ist.
+685|Informiere dich auf der offiziellen Website über die Nutzungsbedingungen für Besucher.
+686|Ein Golfplatz auf der asiatischen Seite Istanbuls. Standort und Art aus OpenStreetMap; die Preisstufe ist eine Schätzung nach Sportart.
+687|Buche im Voraus auf der Website und frage, ob Ausrüstung vermietet wird.
+688|Ein Yachthafen (Marina) an der asiatischen Marmaraküste für Sportboote. Standort und Art aus OpenStreetMap; die Preisstufe ist eine Schätzung nach Art des Ortes.
+689|Wenn du segeln willst, sieh auf der Website nach den Angeboten für Besucher.
+690|Bootssport
+691|Ein Yachthafen (Marina) am Bosporus im Viertel Tarabya. Standort und Art aus OpenStreetMap; die Preisstufe ist eine Schätzung nach Art des Ortes.
+692|Sieh auf der Website nach, ob Ausflugsfahrten oder Bootsverleih angeboten werden.
+693|Eine der großen Marinas an der asiatischen Küste in der Bucht von Kalamış, mit Liegeplätzen für Yachten und Segelboote. Standort und Art aus OpenStreetMap; die Preisstufe ist eine Schätzung nach Art des Ortes.
+694|Es ist ein Bereich mit Yachten und Restaurants mit Aussicht; sieh auf der Website nach den Angeboten für Besucher.
+695|Ein Yachthafen (Marina) an der Bucht von Fenerbahçe für Yachten und Segelboote. Standort und Art aus OpenStreetMap; die Preisstufe ist eine Schätzung nach Art des Ortes.
+696|Sieh auf der Website nach, ob es Angebote für Leute ohne eigenes Boot gibt.
+697|Ein Yachthafen (Marina) in der Bucht von İstinye am Bosporus. Standort und Art aus OpenStreetMap; die Preisstufe ist eine Schätzung nach Art des Ortes.
+698|Er liegt nahe İstinye Park; sieh auf der Website nach, ob es Angebote für Besucher gibt.
+699|Das größte den darstellenden Künsten gewidmete Theater und Konzerthaus der Türkei, im Zorlu Center.
+700|Sieh dir den Spielplan auf der offiziellen Website an.
+701|Ein Konzerthaus im Viertel Harbiye.
+702|Ein Zentrum mit Konzertsaal und Theater an der Ostseite des Taksim-Platzes.
+703|Sieh dir den Theater- und Opernspielplan auf der Website an.
+704|Ein Kulturzentrum in einem ehemaligen Hammam aus dem 15. Jahrhundert, mit Aufführungen.
+705|Sieh auf der offiziellen Website nach, welche Aufführungen laufen, und buche.
+706|Ein Theater, das 1968 von der Schauspielerfamilie Kenter gegründet wurde.
+707|Die Aufführungen sind auf Türkisch.
+708|Ein bewaldeter Park auf dem Hügel am Bosporus im Viertel Emirgan. Standort und Art aus OpenStreetMap.
+709|Ein Ort für einen ruhigen Spaziergang; bring etwas zu essen mit oder trinke etwas in einem der Cafés.
+710|Ein Stadtpark zwischen Nişantaşı und Beşiktaş, ideal zum Spazieren oder für eine Pause vom Tempo des Zentrums. Standort und Art aus OpenStreetMap.
+711|Der Zugang ist frei, und er liegt günstig zu mehreren zentralen Vierteln.
+712|Ein bewaldeter Park auf dem Hügel über Beşiktaş, neben dem Yıldız-Palast. Standort und Art aus OpenStreetMap.
+713|Verbinde es mit einem Besuch des Palastes und seines Uhrturms.
+714|Kinos und Theater
+715|Ein Kino im Viertel Beyoğlu, mitten im Zentrum. Standort und Art aus OpenStreetMap; die Preisstufe ist eine Schätzung nach Art des Ortes.
+716|Sieh vor dem Ticketkauf auf der Website nach, ob die Filme Untertitel haben.
+717|Film
+718|Ein Kino im Viertel Kadıköy auf der asiatischen Seite. Standort und Art aus OpenStreetMap; die Preisstufe ist eine Schätzung nach Art des Ortes.
+719|Sieh dir vor dem Besuch das Programm und die Sprachen der Filme an.
+720|Ein Kino im Zentrum von Kadıköy. Standort und Art aus OpenStreetMap; die Preisstufe ist eine Schätzung nach Art des Ortes.
+721|Sieh auf der Website nach, welche Filme laufen und in welcher Sprache.
+722|Freizeitparks
+723|Ein Freizeitpark und Unterhaltungszentrum im Westen der Stadt. Standort und Art aus OpenStreetMap; die Preisstufe ist eine Schätzung nach Art des Ortes.
+724|Es liegt weit vom Zentrum entfernt: Sieh auf der Website nach, wie man hinkommt und wann es öffnet.
+725|Themenpark
+726|Ein Aktivitätspark für Kinder auf der asiatischen Seite. Standort und Art aus OpenStreetMap; die Preisstufe ist eine Schätzung nach Art des Ortes.
+727|Sieh auf der Website nach den Altersangaben und dem Ticketkauf.
+728|Ein Theater im Zentrum von Kadıköy an der asiatischen Küste, das in OpenStreetMap als Theater und mit einem Opernnamen verzeichnet ist. Die Preisstufe ist eine Schätzung nach Art der Aufführung.
+729|Sieh dir den Spielplan an, um zu erfahren, was gespielt wird.
+730|Ein Aussichtspunkt mit Blick auf die Stadt im Hochhaus Sapphire in Levent; in OpenStreetMap ist er als Aussichtspunkt verzeichnet. Die Preisstufe ist eine Schätzung nach Art des Ortes.
+731|Sieh auf der Website nach, wie man das Ticket kauft und wann es öffnet.
+732|Levent
+733|Ein Themenpark mit Modellen im Kleinformat am Ufer des Goldenen Horns. Standort und Art aus OpenStreetMap; die Preisstufe ist eine Schätzung nach Art des Ortes.
+734|Sieh auf der Website nach, wie man Tickets kauft und wann es öffnet.
+735|Ein Delfinarium nahe Miniatürk am Goldenen Horn, das in OpenStreetMap als Zoo verzeichnet ist. Die Preisstufe ist eine Schätzung nach Art des Ortes.
+736|Sieh auf der Website nach, welche Shows angeboten werden und wie man Tickets kauft.
+737|Touren und Erlebnisse
+738|Bunte Häuser
+739|Tag 1 · Vormittag
+740|Tag 1 · Mittag
+741|Tag 1 · Nachmittag
+742|Tag 2 · Vormittag
+743|Tag 2 · Mittag
+744|Tag 2 · Nachmittag
+745|Tag 2 · Sonnenuntergang
+746|Tag 3 · Vormittag
+747|Tag 3 · Mittag
+748|Tag 3 · Nachmittag
+749|Tag 3 · Abend
+750|Das Beste, ohne für Eintritte zu zahlen.
+751|Ein Tag für Kinder.
+752|Gelbe Taxis
+753|Entfernungen
+754|Die Straße überqueren
+755|Polizei
+756|Touristenfallen
+757|Gesetze und Bräuche
+758|Gefälschte Websites
+759|Frühling und Herbst
+760|Sommer
+761|Winter
+762|Toiletten
+763|Metro
+764|Offizielle Website des Flughafens
+765|Einer der großen Mobilfunkanbieter
+766|Am einfachsten ist eine Reise-eSIM, die du vor der Abreise kaufst: Damit bist du gleich nach der Landung online.
+767|Zum Fahren reicht eine Zeit lang dein gültiger Führerschein; viele Verleiher verlangen auch den Internationalen Führerschein.
+768|Zum Kommunizieren
+769|Übersetzt Schilder und Speisekarten mit der Kamera.
+770|Sperrungen, Unwetter und Schließungen in den heutigen Nachrichten.
+771|Hallo
+772|Danke
+773|Entschuldigung
+774|Sprechen Sie Spanisch?
+775|Wie viel kostet das?
+776|Kann ich mit Karte zahlen?
+777|Wo ist…?
+778|Wo ist die Toilette?
+779|Ich verstehe nicht
+780|Hilfe!
+781|Hilfe für Touristen
+782|Krankenhäuser
+783|Konsulate
+784|Flughäfen und Bahnhöfe
+785|Generalkonsulat von Argentinien
+786|Generalkonsulat von Brasilien
+787|Generalkonsulat von Spanien
+788|Generalkonsulat von Italien
+789|Generalkonsulat von Mexiko
+790|Such es auf der Karte und prüf die Adresse auf der offiziellen Website.
+791|Apotheken in der Nähe, auf der Karte.
+792|Konsulate auf der Karte finden.
+793|Toilette
+794|Museumsfan
+795|4 Museen
+796|Auf dem Wasser
+797|Eine Boots- oder Fährfahrt
+798|Gültiger Reisepass und eine Kopie auf dem Handy
+799|Eine Reise-eSIM kaufen oder Roaming aktivieren
+800|Diesen Guide vor der Abreise herunterladen
+801|Tagesausflüge
+802|Notfälle
+803|Park
+804|Michelin
+805|Pubs
+806|zu Fuß
+807|Schwimmen
+808|Schau ins Programm auf der Website.
+809|Parks und Aussichtspunkte

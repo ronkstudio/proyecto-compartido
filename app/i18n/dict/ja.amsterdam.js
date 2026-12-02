@@ -546,7 +546,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Cocina de mercado": "季節の市場料理",
 "Cocina de estación con productos holandeses, en un barrio fuera del circuito turístico.": "観光ルートから外れた地区で、オランダ産食材の季節料理。",
 "Probá el menú de varios pasos.": "コース料理を試してみて。",
-"productos locales": "地元食材",
 "Pescados y mariscos frescos, cerca del Museumplein, con mostrador a la vista.": "ミュージアム広場近くで新鮮な魚介類。オープンカウンター。",
 "Pedí la fuente para compartir.": "シェア用の盛り合わせを。",
 "Palta": "アボカド",

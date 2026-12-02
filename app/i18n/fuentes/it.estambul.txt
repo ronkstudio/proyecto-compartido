@@ -1,0 +1,809 @@
+1|Istanbul
+2|Turchia
+3|Tutto quello che ti serve per scoprire la città tra due continenti
+4|Moschee, palazzi, cisterne, musei e quartieri
+5|Kebab, meze, colazioni turche, pesce e dolci
+6|Terrazze, bar, musica dal vivo e vita notturna
+7|Gite sul Bosforo, hammam e punti panoramici
+8|Isole, boschi e paesi per gite in giornata
+9|Ostelli, hotel e palazzi
+10|Bazar, negozi, bakkal e supermercati
+11|Stadi, parchi per correre e giri in bici
+12|Spettacoli, parchi e attività con i bambini
+13|Il cuore storico
+14|Santa Sofia, la Moschea Blu, il Palazzo di Topkapı, la Cisterna Basilica e l'Ippodromo, tutto a pochi passi.
+15|Il più comodo per una prima visita; di notte è tranquillo.
+16|Eminönü e Fatih
+17|Bazar e moschee
+18|Il Gran Bazar, il Bazar delle Spezie, la Moschea di Süleymaniye e il ponte di Galata, con tanta vita locale.
+19|Molto animato di giorno e con buoni prezzi.
+20|Beyoğlu e Taksim
+21|L'Istanbul moderna
+22|Il viale İstiklal con il suo tram d'epoca, piazza Taksim, passaggi con bar e caffè e il quartiere di Cihangir.
+23|Ottimo per uscire di sera; ci sono hotel per tutte le tasche.
+24|Karaköy e Galata
+25|Arte, caffè e panorami
+26|La Torre di Galata, gallerie, caffetterie specializzate e il porto di Karaköy.
+27|Quartiere di tendenza, pieno di posti dove mangiare.
+28|Beşiktaş e Ortaköy
+29|Palazzi sul Bosforo
+30|Il Palazzo di Dolmabahçe, lo stadio, il mercato di Beşiktaş e la moschea di Ortaköy sotto il ponte.
+31|Elegante e vicino all'acqua.
+32|Il lato asiatico più vivace
+33|Il mercato di Kadıköy, strade con bar e librerie e la passeggiata di Moda sul mare.
+34|Economico e molto locale; ci si arriva in traghetto.
+35|Moschee sul mare
+36|La Torre della Fanciulla, le moschee del porto e i caffè con vista sulla città vecchia.
+37|Tranquillo e tradizionale.
+38|Strade ripide di case dipinte, antiquari, chiese e caffè sulle rive del Corno d'Oro.
+39|Pochi hotel; meglio per passeggiare di giorno.
+40|Il Bosforo e dintorni
+41|Paesi sull'acqua
+42|I paesi sulla riva del Bosforo, fortezze e parchi con vista sullo stretto.
+43|Da visitare in giornata.
+44|Isole dei Principi
+45|Senza auto, a un'ora di barca
+46|Büyükada e altre isole del mar di Marmara, con case di legno e giri in bici o in carrozza.
+47|Istanbul in 1 giorno
+48|L'essenziale del centro storico se hai un solo giorno.
+49|Un giorno sul lato asiatico
+50|Attraversa in traghetto ed esplora Kadıköy, Moda e Üsküdar.
+51|Istanbul gratis
+52|Yenikapı – zona ovest della città (due diramazioni)
+53|Yenikapı (cambio con Marmaray e M2) e Aksaray
+54|Yenikapı – Haciosman, passando per Vezneciler, Şişhane, Taksim e Şişli
+55|Vezneciler (Bazar e università), Şişhane (Galata), Taksim e Osmanbey
+56|Kirazlı – Başakşehir e MetroKent
+57|Zona ovest: quasi mai usata per girare
+58|Kadıköy – Sabiha Gökçen (lato asiatico)
+59|Kadıköy, Ayrılık Çeşmesi e l'aeroporto Sabiha Gökçen
+60|Üsküdar – Samandıra (lato asiatico)
+61|Üsküdar, con traghetto e Marmaray
+62|Mecidiyeköy – Mahmutbey
+63|Zona nord, di uso locale
+64|Bağcılar – Kabataş, passando per Sultanahmet, Eminönü e Karaköy
+65|Sultanahmet, Gülhane, Sirkeci, Eminönü, Karaköy e Kabataş: la linea più utile per il centro storico
+66|Halkalı – Gebze, che attraversa il Bosforo sotto l'acqua
+67|Sirkeci, Üsküdar e Ayrılıkçeşmesi: unisce Europa e Asia in pochi minuti
+68|Istanbulkart
+69|È una carta contactless che vale per autobus, metro, tram, Marmaray e traghetti della città. Si compra con un deposito che non viene restituito e si ricarica come un borsellino.
+70|Una carta per più persone
+71|La carta per turisti può essere usata da più persone, fino a cinque, secondo la fonte. Paga ogni corsa appoggiandola sul lettore.
+72|Dove comprarla
+73|Alle macchinette delle stazioni e nei chioschi. Le macchinette accettano contanti e carta; prova con più d'una se una non funziona.
+74|2 dicembre 2026 (Wikipedia: Istanbulkart e Public transport in Istanbul). Per sapere quanto costa oggi, guarda i cartelli della stazione o l'app ufficiale: i prezzi cambiano spesso a causa dell'inflazione.
+75|Metro e tram
+76|Due lati senza collegamento diretto
+77|Le linee del lato europeo e quelle del lato asiatico non si uniscono tra loro: si collegano con il Marmaray, che attraversa lo stretto in galleria.
+78|Tram T1
+79|È la linea più utile per visitare il centro storico: Sultanahmet, Eminönü, Karaköy e Kabataş si trovano lungo il suo percorso.
+80|Tünel e funicolari
+81|Il Tünel, che sale da Karaköy alla zona di İstiklal, aprì nel 1875 ed è una delle metropolitane più antiche del mondo. Ci sono anche funicolari per Taksim.
+82|Tram storico di İstiklal
+83|Il tram rosso che percorre il viale tra Taksim e il Tünel è già di per sé una passeggiata.
+84|Traghetti
+85|Il mezzo di trasporto più bello
+86|I traghetti attraversano tra Europa e Asia (per esempio Eminönü – Kadıköy) e passano per il Bosforo. Si pagano con la stessa carta Istanbulkart.
+87|Partono traghetti da Kabataş e da altri porti verso le isole del mar di Marmara; il viaggio dura circa un'ora.
+88|Gite lunghe
+89|Il traghetto pubblico lungo il Bosforo costa molto meno dei tour e mostra quasi le stesse cose. Controlla i percorsi sul sito di Şehir Hatları.
+90|Istanbul (IST)
+91|Si trova sul lato europeo, ad Arnavutköy, a circa 35 km da Atatürk. È il più grande della Turchia e l'hub di Turkish Airlines. Per arrivare in centro, guarda i cartelli dell'aeroporto o il sito ufficiale: ci sono autobus, metro e taxi.
+92|Sabiha Gökçen (SAW)
+93|Si trova sul lato asiatico, a circa 32 km dal centro. La metro M4 arriva all'aeroporto da Kadıköy; ci sono anche autobus e taxi. È la base di AJet e Pegasus.
+94|Chiedi sempre che usino il tassametro, oppure usa un'app. Evita chi ti offre passaggi nella sala arrivi.
+95|Si fermano con la mano. Devono usare il tassametro: se il tassista rifiuta, scendi.
+96|Funzionano le app di taxi: scaricane una prima di partire. Conviene avere la destinazione scritta in turco.
+97|Dolmuş
+98|Sono minibus condivisi con percorsi fissi. Più economici, ma per usarli bisogna conoscere il percorso.
+99|Colline e scale
+100|Istanbul è molto ripida: le strade di Galata, Balat e Fener salgono e scendono di continuo. Porta scarpe comode.
+101|Sultanahmet, Eminönü e Galata si girano a piedi in un giorno. Per attraversare il Corno d'Oro, usa il ponte di Galata o il tram.
+102|Rispetta il semaforo: auto e moto non sempre si fermano.
+103|Emergenze (polizia, ambulanza, vigili del fuoco)
+104|Una città turistica molto visitata
+105|Le zone turistiche sono di solito affollate e con la presenza della polizia turistica.
+106|Comunque, fai attenzione al cellulare e al portafoglio su tram, traghetti e bazar affollati.
+107|Intorno a Sultanahmet ed Eminönü c'è chi ti avvicina per portarti nel suo negozio o ristorante; se non vuoi, continua a camminare.
+108|Se un taxi non usa il tassametro o ti porta per un'altra strada, chiedi di fermarsi e scendi.
+109|Nei bazar si contratta: non accettare la prima offerta e diffida dei prezzi che non sono esposti.
+110|Clima e terremoti
+111|D'estate fa caldo e c'è molta umidità: bevi acqua e cerca l'ombra a mezzogiorno.
+112|D'inverno può fare freddo e piovere molto: porta un cappotto e un impermeabile.
+113|La Turchia è una zona sismica: controlla dove si esce nel tuo alloggio e segui le indicazioni delle autorità se succede qualcosa.
+114|Nelle moschee bisogna togliersi le scarpe e coprirsi spalle e ginocchia; le donne portano anche un foulard sulla testa. Si possono chiedere in prestito all'ingresso di alcune moschee.
+115|Porta con te il passaporto o una copia: lo chiedono in diverse pratiche.
+116|Non si possono portare fuori dalla Turchia oggetti antichi senza permesso: compra solo riproduzioni con fattura.
+117|Per entrare in Turchia
+118|Visto in base al tuo passaporto
+119|I cittadini di alcuni paesi possono entrare fino a 90 giorni ogni 180 senza visto; altri hanno bisogno di un visto elettronico o del consolato. Controlla il tuo caso sul sito ufficiale del governo turco (evisa.gov.tr) prima di partire.
+120|Passaporto con validità
+121|La Turchia richiede che il passaporto sia valido per almeno 60 giorni oltre il soggiorno massimo.
+122|Ci sono molti siti che fanno pagare di più il visto elettronico: usa solo quello ufficiale, che termina in .gov.tr.
+123|Lira turca (TRY, simbolo ₺).
+124|Si paga con carta nella maggior parte dei negozi; nei bazar e nelle bancarelle conviene avere contanti.
+125|Cambio di denaro
+126|Cambia negli uffici ufficiali o agli sportelli automatici delle banche. Diffida dei cambiavalute di strada.
+127|Nei ristoranti di solito si lascia una mancia; sui taxi si arrotonda. Chiedi prima se il conto include già il servizio.
+128|Contrattare
+129|Nei bazar si contratta; nei negozi a prezzo fisso, no.
+130|Moschee
+131|Sono luoghi di culto in uso: non si visitano durante i momenti di preghiera. Togliti le scarpe, copriti il corpo e parla a bassa voce.
+132|Ospitalità
+133|È comune che ti offrano un tè (çay) nei negozi e negli hotel: è un gesto cortese, non un obbligo di comprare.
+134|Bakkal
+135|I negozietti di quartiere si chiamano bakkal: hanno acqua, snack, pane e un po' di tutto.
+136|Colazione turca, simit (ciambella al sesamo), kebab, meze, pesce in una barca del ponte di Galata, baklava e tè.
+137|Da aprile a giugno e da settembre a novembre è il periodo migliore: temperatura gradevole e meno caldo.
+138|Luglio e agosto sono caldi e umidi, con molti turisti.
+139|Freddo e pioggia, ma con meno gente ai monumenti.
+140|230 V. Prese a due spinotti rotondi, uguali a quelle europee.
+141|Chiedi al tuo alloggio se l'acqua del rubinetto si può bere; molta gente beve acqua in bottiglia.
+142|Si parla turco; nelle zone turistiche molti capiscono l'inglese.
+143|Ci sono bagni pubblici, a volte a pagamento, nei luoghi turistici e nelle moschee.
+144|Fuori da Istanbul
+145|Passaporto di Istanbul
+146|Segna i posti che conosci e guadagna timbri: moschee, hammam, bazar, traghetti…
+147|Istanbul dopo mezzanotte
+148|🌃 Bar, terrazze e musica
+149|Nessuna stazione della metro vicina: meglio in tram, traghetto o taxi
+150|Cosa cerchi? Moschee, hammam, bazar, pesce…
+151|Es.: Santa Sofia, Gran Bazar, Torre di Galata…
+152|Es.: Sultanahmet, Beyoğlu, Kadıköy…
+153|Es.: Turkish Airlines, Pegasus, Aerolíneas Argentinas…
+154|Hammam
+155|Lira turca
+156|lire turche
+157|Importo in lire turche
+158|Fino al centro (Sultanahmet)
+159|Dall'aeroporto di Istanbul (IST)
+160|Dall'aeroporto Sabiha Gökçen (SAW)
+161|Aeroporto di Istanbul (IST)
+162|Aeroporto Sabiha Gökçen (SAW)
+163|Havaist (bus dell'aeroporto)
+164|Autobus da e per gli aeroporti
+165|İETT (autobus urbani)
+166|Linee e percorsi degli autobus della città
+167|Dall'aeroporto di Istanbul parte la linea metro M11 per Gayrettepe e ci sono anche autobus Havaist e autobus della città.
+168|A Sabiha Gökçen, la linea M4 arriva fino all'aeroporto e gli autobus Havaist vanno verso Taksim e Kadıköy.
+169|Prendi il taxi solo alla fila ufficiale davanti ai terminal: non accettare mai chi ti offre un passaggio dentro l'edificio.
+170|Il viaggio in taxi dall'aeroporto di Istanbul al centro dura circa un'ora.
+171|Un altro grande operatore
+172|Il terzo grande operatore
+173|Nei negozi degli operatori vendono SIM prepagate: porta il passaporto.
+174|C'è il wifi in molti caffè e hotel.
+175|Le carte contactless sono accettate nella maggior parte dei posti.
+176|Tieni un po' di contanti per le bancarelle e i bazar.
+177|Se il lettore di carte ti propone di addebitarti nella tua valuta, scegli di pagare in lire.
+178|Metro, tram, traghetti, aeroporti e app
+179|İETT
+180|Linee e percorsi degli autobus, sul sito ufficiale
+181|Şehir Hatları (traghetti)
+182|Percorsi e orari dei traghetti
+183|I traghetti attraversano tra Europa e Asia e si pagano con la stessa Istanbulkart del resto dei trasporti.
+184|Guarda gli schermi di ogni stazione: i prezzi e le linee cambiano nel tempo.
+185|Nei fine settimana il servizio può cambiare: controlla il sito ufficiale.
+186|Metropolitana, tram, traghetti, aeroporti e taxi
+187|Non conviene in città: il traffico è intenso e i mezzi pubblici (metropolitana, tram e traghetti) arrivano quasi ovunque ci siano luoghi turistici. Per uscire da Istanbul, guarda le opzioni di autobus.
+188|Su alcuni ponti e autostrade si paga un pedaggio elettronico: chiedi all'agenzia come viene addebitato.
+189|Come arrivare in metropolitana, autobus, traghetto o a piedi, passo dopo passo.
+190|Percorsi in metropolitana, tram, autobus e a piedi.
+191|İETT: avvisi sul servizio
+192|Lavori e deviazioni degli autobus.
+193|⭐ In evidenza della settimana. Per altre idee, guarda le agende ufficiali: conferma prima di andare.
+194|Biletix: spettacoli a Istanbul
+195|Musei della Turchia: sito ufficiale
+196|Istanbul ha due grandi aeroporti: quello di Istanbul (IST), sul lato europeo e lontano dal centro, e Sabiha Gökçen (SAW), sul lato asiatico. Controlla in quale atterra il tuo volo: cambia il modo in cui raggiungi l'alloggio.
+197|🛬 Come arrivare dall'aeroporto di Istanbul o di Sabiha Gökçen al tuo alloggio
+198|💳 Come pagare i trasporti con la carta Istanbulkart
+199|🛂 Visto: cosa serve per entrare
+200|🎭 Attenzioni nelle zone turistiche
+201|Ufficio informazioni turistiche di Aksaray
+202|Punto informativo presente su OpenStreetMap; conferma sul posto come funziona il servizio.
+203|Commissariato di Beyoğlu
+204|Commissariato del molo di Kadıköy
+205|Ospedale Şişli Hamidiye Etfal
+206|Ospedale pubblico. Chiama il 112 in caso di emergenza.
+207|Aktif International Hospital
+208|Ospedale Florence Nightingale
+209|Ospedale pubblico di Üsküdar
+210|Ospedale cittadino di Göztepe
+211|Ospedale Acıbadem Kadıköy
+212|Consolato onorario del Cile
+213|Consolato onorario: conferma se riceve i viaggiatori.
+214|Consolato onorario della Colombia
+215|Consolato onorario dell'Uruguay
+216|Consolato onorario del Perù
+217|L'aeroporto principale, sul lato europeo, lontano dal centro.
+218|Il secondo aeroporto, sul lato asiatico.
+219|Stazione storica accanto al tram e al molo di Eminönü.
+220|Stazione di Yenikapı
+221|Snodo di metropolitana e Marmaray sul lato europeo.
+222|Traghetti e giri in barca verso Kadıköy e il Bosforo.
+223|Emergenze: 112
+224|Polizia, ambulanza e vigili del fuoco in Turchia.
+225|Consolato del Cile
+226|Consolato della Colombia
+227|Consolato dell'Uruguay
+228|Farmacie (eczane)
+229|Farmacia (eczane)
+230|Alimentari (bakkal)
+231|Cupole e minareti
+232|3 moschee
+233|Moschea
+234|Bagno turco
+235|Un hammam
+236|Tra i bazar
+237|2 bazar o mercati
+238|Bazar e mercati
+239|Giri in barca e crociere
+240|Pesce del Bosforo
+241|Un ristorante di pesce
+242|Pesce e frutti di mare
+243|Colazione turca
+244|2 caffè e posti per la colazione
+245|Caffè e colazione
+246|Un'isola
+247|Isole
+248|Istanbulita onorario
+249|Controllare sul sito ufficiale del governo turco (evisa.gov.tr) se serve il visto in base al tuo passaporto
+250|Installare un traduttore e l'app dei trasporti
+251|Adattatore per la presa (in Turchia si usa la presa europea a due spinotti tondi)
+252|Coprire spalle e ginocchia per entrare nelle moschee e portare qualcosa per i capelli se sei donna
+253|Tenere a portata di mano un po' di contanti per le bancarelle piccole
+254|Guardare le previsioni: in inverno fa freddo e piove
+255|I classici di Istanbul
+256|Hammam
+257|Cucina turca
+258|Bazar e Corno d'Oro
+259|Galata e Beyoğlu
+260|Bosforo
+261|Lato asiatico
+262|Sultanahmet e bazar
+263|Galata, Bosforo e lato asiatico
+264|Cucina turca
+265|çay
+266|5 e 6 maggio
+267|Hıdırellez
+268|Festa popolare turca che inizia la notte del 5 maggio e termina il 6 (Wikipedia).
+269|Festival del Jazz di Istanbul
+270|Un festival che si tiene ogni luglio, con artisti da tutto il mondo (Wikipedia).
+271|28 e 29 ottobre
+272|Festa della Repubblica
+273|Festa nazionale per la proclamazione della Repubblica il 29 ottobre 1923, con festeggiamenti dal pomeriggio del 28 (Wikipedia).
+274|Maratona di Istanbul
+275|L'unica maratona al mondo il cui percorso attraversa due continenti (Wikipedia). Ci saranno strade chiuse.
+276|La data cambia ogni anno
+277|Feste religiose (Bayram)
+278|Le feste del calendario islamico, come la Festa del Sacrificio (Kurban Bayramı), cambiano data ogni anno: la città si riempie di gente e molti negozi chiudono. Consulta il calendario ufficiale prima di partire.
+279|Mangiare a Istanbul
+280|Colazione turca
+281|Una colazione di tanti piattini con formaggio, olive, uova e pane, sempre con tè.
+282|Lokantas
+283|Sono semplici locali dove i piatti del giorno sono in una vetrina: indichi quello che vuoi.
+284|Pesce al porto
+285|Vicino al ponte di Galata e sui moli si vendono panini al pesce e pesce alla griglia.
+286|Nei ristoranti con servizio al tavolo è normale lasciare una mancia; controlla sul conto se il servizio è già incluso.
+287|Chiama il 112 per ambulanza, polizia o vigili del fuoco.
+288|In turco si chiamano eczane: cercale sulla mappa con quel nome.
+289|Viaggia con un'assicurazione che copra le cure mediche all'estero.
+290|La guida include luoghi con fonte: Wikipedia, OpenStreetMap e siti ufficiali. Ogni scheda indica da dove viene l'informazione.
+291|Usiamo livelli ($ - $$$$) invece di importi perché i prezzi cambiano spesso. In molti luoghi il livello è una stima, e viene indicato.
+292|Attraversare dall'Europa all'Asia con il traghetto da Eminönü a Kadıköy, con vista su Sultanahmet
+293|Un giro in barca sul Bosforo con la compagnia municipale
+294|Il mercato di Kadıköy, sulla costa asiatica, per mangiare qualcosa al volo
+295|Nevizade, la via pedonale di Beyoğlu con bar e ristoranti
+296|Via Kadife e dintorni, a Kadıköy: bar e locali
+297|Una delle grandi opere della storia dell'architettura: nacque come cattedrale bizantina, fu moschea e oggi è moschea e sito storico di primo livello nella città vecchia.
+298|È un luogo di culto in uso: vai con spalle e ginocchia coperte e controlla sul sito ufficiale come entrare, perché le regole sono cambiate negli ultimi anni.
+299|La moschea imperiale ottomana più famosa della città, nota per le sue piastrelle blu e i suoi sei minareti, di fronte a Santa Sofia.
+300|È un luogo di preghiera in uso: chiude ai visitatori durante i momenti di preghiera. Togliti le scarpe e copri spalle e ginocchia.
+301|La residenza dei sultani ottomani per secoli, oggi museo e biblioteca, con cortili, padiglioni e viste sul Bosforo.
+302|È enorme: dedicagli mezza giornata e controlla sul sito ufficiale quali settori sono aperti, perché alcuni si prenotano a parte.
+303|La più grande delle antiche cisterne coperte della città, una sala sotterranea con colonne, conosciuta in turco come il "palazzo sommerso".
+304|Porta qualcosa di caldo, perché dentro fa fresco ed è umido. Si riempie in fretta in alta stagione.
+305|sotterraneo
+306|Un palazzo imperiale del XIX secolo sulle rive del Bosforo, che fu la principale sede dell'amministrazione ottomana nella sua ultima fase.
+307|Si visita con un tour guidato. Abbinalo a una passeggiata lungo la costa fino a Ortaköy.
+308|Una torre medievale trasformata in museo e belvedere, nel quartiere di Beyoğlu, con una delle migliori viste sul Corno d'Oro e sulla città vecchia.
+309|Vai con tempo per la fila o prenota online. Il tramonto è il momento più richiesto.
+310|Uno dei mercati coperti più grandi e antichi del mondo, con più di sessanta strade piene di negozi di tappeti, ceramiche, gioielli e pelletteria.
+311|Si contratta. È facile perdersi: tieni un punto di riferimento e non accettare che ti portino in negozi che non hai scelto.
+312|Il bazar egiziano di Istanbul, uno dei più grandi della città, famoso per spezie, dolci, tè e frutta secca.
+313|Assaggia prima di comprare e confronta i prezzi tra più bancarelle. È attaccato al ponte di Galata.
+314|Una moschea imperiale ottomana sul terzo colle della città, opera dell'architetto Sinan, con una delle migliori viste sul Corno d'Oro.
+315|È un luogo di culto in uso. I giardini sul retro hanno vista sul Corno d'Oro e vicino ci sono caffè per sedersi.
+316|Una piccola torre su un isolotto all'ingresso del Bosforo, di fronte a Üsküdar, oggi con caffè e ristorante, e simbolo della città.
+317|Ci si arriva in barca dalla costa. Dalla riva di Üsküdar o Salacak si vede molto bene senza spendere nulla.
+318|Una chiesa bizantina famosa per i suoi mosaici e affreschi, trasformata in moschea, nel quartiere di Edirnekapı.
+319|Oggi funziona come moschea: controlla sul sito ufficiale come visitarla e copri il corpo per entrare.
+320|Una grande moschea imperiale accanto al ponte di Galata, chiamata anche Moschea della Madre del Sultano, di fronte all'acqua a Eminönü.
+321|I piccioni e i venditori intorno fanno parte del paesaggio; la piazza è un buon punto d'incontro.
+322|Una piccola moschea ottomana, nel mercato dei tessitori di stuoie, a Tahtakale, famosa per le sue piastrelle.
+323|Si trova al primo piano sopra i negozi: cerca la scala, è facile passarci davanti senza vederla.
+324|Una moschea imperiale del XVI secolo sul terzo colle della città, fatta costruire in memoria di un principe.
+325|È molto più tranquilla della Moschea Blu: va bene per vedere una grande moschea senza folle.
+326|Una moschea barocca sulle rive del Bosforo, sotto il ponte, molto fotografata con lo stretto sullo sfondo.
+327|Per la foto classica, mettiti sul molo. Compra un kumpir (patata ripiena) alle bancarelle del quartiere.
+328|Una moschea riccamente decorata del quartiere di Tophane, in stile barocco ottomano, a pochi passi dalla costa.
+329|Si trova sul lungomare tra Karaköy e Kabataş: va bene come tappa a piedi.
+330|Una moschea imperiale del XVIII secolo nel distretto di Üsküdar, a pochi passi dal porto.
+331|Serve per aggiungere un po' di Asia alla gita in traghetto a Üsküdar.
+332|Un antico monastero bizantino del Pantocratore trasformato in moschea, su uno dei colli più ricchi di storia.
+333|Controlla quando si può entrare, perché è un luogo di culto.
+334|Una moschea imperiale del XVI secolo in cima al quinto colle, con vista sul Corno d'Oro.
+335|È vicina a Balat: abbinala a una passeggiata nel quartiere.
+336|Una delle chiese bizantine più antiche della città, nel primo cortile del Palazzo di Topkapı.
+337|Rientra nel percorso di Topkapı ma si visita a parte; controlla sul sito ufficiale. A volte ci sono concerti.
+338|Una chiesa bizantina dei santi Sergio e Bacco, oggi moschea, considerata un modello di Santa Sofia e vicina al mar di Marmara.
+339|È tranquilla e quasi senza turisti. È un luogo di culto in uso.
+340|Una delle chiese bizantine più famose della città, con mosaici, conosciuta come la chiesa della Madre di Dio Pammakaristos.
+341|La parte con i mosaici si visita separatamente dalla moschea: chiedi all'ingresso.
+342|La sede del Patriarcato ecumenico di Costantinopoli, la principale chiesa ortodossa, nel quartiere di Fener.
+343|È un luogo di culto: entra in silenzio e con il corpo coperto.
+344|L'antica pista per le corse dei carri della capitale bizantina, oggi piazza Sultanahmet, con obelischi e colonne antiche.
+345|È il punto migliore per orientarti: si trova tra Santa Sofia e la Moschea Blu.
+346|Un obelisco dell'antico Egitto del faraone Tutmosi III, portato all'ippodromo di Costantinopoli in epoca romana.
+347|È in mezzo alla piazza ed è gratis: ideale per una sosta breve.
+348|Un monumento di bronzo di tre serpenti intrecciati, dell'antica Grecia, che si trova nell'ippodromo.
+349|Serve per rendersi conto di quanto sia antico il centro della città: si trova tra Santa Sofia e la Moschea Blu.
+350|Una colonna monumentale che ricorda la dedicazione di Costantinopoli come capitale, chiamata anche Çemberlitaş.
+351|Vicino ci sono un bagno storico e dei caffè sul viale.
+352|Un acquedotto romano dell'epoca dell'imperatore Valente, che attraversa il viale Atatürk nel quartiere di Fatih.
+353|Si vede dall'auto o dal tram; per le foto, scendi sul viale.
+354|Una delle antiche cisterne della città, chiamata anche Şerefiye, sotto le strade del centro storico.
+355|Meno conosciuta e meno affollata della Basilica.
+356|Una fortezza ottomana medievale sul lato europeo del Bosforo, conosciuta anche come quella che taglia lo stretto, in riva all'acqua.
+357|Ci si arriva in autobus lungo la costa; la vista del ponte e dello stretto è tra le migliori.
+358|Una fortezza ottomana medievale sul lato asiatico del Bosforo, di fronte a Rumelihisarı.
+359|Si vede bene dalla barca del Bosforo.
+360|Un palazzo ottomano del XIX secolo sulla costa asiatica del Bosforo, nel distretto di Üsküdar.
+361|Proprio sull'acqua, sotto il ponte. Si visita con una guida.
+362|Un enorme complesso di antichi padiglioni e ville imperiali ottomane a Beşiktaş, costruito tra il XIX e il XX secolo.
+363|È grande e ha un parco: vai con scarpe comode.
+364|Un padiglione imperiale sul Bosforo, sulla costa asiatica, conosciuto come il padiglione delle Piccole Acque.
+365|È piccolo: si vede in poco tempo e si trova in un bel tratto di costa.
+366|Un antico palazzo ottomano sulle rive del Bosforo, oggi hotel a cinque stelle.
+367|Anche se non alloggi lì, si vede bene dal lungomare.
+368|Un complesso di padiglioni imperiali con giardino, a Beşiktaş.
+369|È un posto tranquillo per una pausa lontano dalla folla.
+370|L'antica residenza del gran visir Ibrahim Pasha, oggi museo sulla piazza dell'Ippodromo.
+371|Si abbina bene al giro di Sultanahmet.
+372|Una torre dell'orologio in stile ottomano, fuori dal palazzo di Dolmabahçe, sul Bosforo.
+373|Compare in quasi tutte le foto di Beşiktaş.
+374|Una caserma dell'esercito sulla collina di Üsküdar, sul lato asiatico.
+375|Si vede bene dal mare.
+376|Florence Nightingale
+377|Una fontana a forma di padiglione all'estremità nord dell'antico Ippodromo, dono del Kaiser tedesco.
+378|È una breve tappa dalla piazza di Sultanahmet.
+379|Una fontana ottomana rococò, nella piazza davanti all'ingresso del Palazzo di Topkapı.
+380|Molto fotografata: si trova nella piazza prima dell'ingresso al palazzo.
+381|Il terminal ferroviario storico di Istanbul, oggi con il museo ferroviario e una fermata del tram e del Marmaray.
+382|L'edificio merita una sosta anche se non devi viaggiare.
+383|Un terminal ferroviario storico sulla costa asiatica, che fino al 2012 è stato la stazione principale dei treni per l'Anatolia.
+384|Si vede dal traghetto di Kadıköy.
+385|Il ponte che attraversa il Corno d'Oro tra Eminönü e Karaköy, famoso per i pescatori e i ristoranti di pesce.
+386|Per vedere il tramonto, resta a metà del ponte; i ristoranti sotto spesso sono cari per i turisti.
+387|Una torre dell'orologio accanto al cortile della moschea di Yıldız Hamidiye, a Beşiktaş.
+388|Una breve tappa nella zona di Yıldız.
+389|Una delle sinagoghe più antiche della città, a Balat, l'antico quartiere ebraico.
+390|Guarda sul sito ufficiale come visitarla.
+391|Una delle sinagoghe principali della città, in via Büyük Hendek, accanto al Museo Ebraico.
+392|Porta il passaporto nel caso te lo chiedano all'ingresso.
+393|Un passaggio storico del viale İstiklal, un tempo chiamato Cité de Péra, oggi con ristoranti e bar.
+394|È un buon posto dove sedersi lontano dalla folla del viale.
+395|Una galleria commerciale storica tra le vie Meşrutiyet e Sahne, a Beyoğlu.
+396|Va bene per un giro quando piove.
+397|L'antica via delle banche di Galata, a Karaköy, con edifici del centro finanziario ottomano.
+398|È una strada per passeggiare e guardare l'architettura.
+399|Una scala dipinta con i colori dell'arcobaleno a Beyoğlu, molto fotografata.
+400|Per la foto, vai presto per evitare la fila.
+401|Il cuore della Istanbul moderna: ristoranti, negozi e l'inizio del viale İstiklal.
+402|È il grande punto di interscambio della città: ci si arriva con la metro M2.
+403|Una via pedonale di 1,4 km a Beyoğlu, la più animata della città, con negozi, caffè e un tram antico.
+404|Di notte si riempie. Fai attenzione al portafoglio e al cellulare.
+405|tram
+406|Un quartiere in riva al Bosforo, con la moschea, bar e bancarelle di cibo, famoso per i kumpir.
+407|Nel fine settimana e al tramonto c'è più gente.
+408|Un quartiere del distretto di Fatih con case colorate, antiquari e caffè, accanto al Corno d'Oro.
+409|Le strade sono ripide: porta scarpe comode.
+410|case colorate
+411|Un quartiere a metà del Corno d'Oro, con la sede del Patriarcato Ecumenico e case in stile antico.
+412|Abbinalo a Balat nella stessa passeggiata.
+413|Un quartiere del lato asiatico, a Üsküdar, con chiese, sinagoga e moschee che convivono in pochi isolati.
+414|Molto tranquillo. Un buon posto per i caffè e per passeggiare senza fretta.
+415|Un quartiere della costa asiatica, sul Bosforo, noto per i suoi caffè in riva all'acqua.
+416|È un buon posto per un tè con vista sullo stretto.
+417|Un quartiere del Bosforo, a Beşiktaş, con case di legno sull'acqua.
+418|Ci si arriva in autobus lungo la costa.
+419|case di legno
+420|Un quartiere del Bosforo, a Beşiktaş, con caffè e lungomare.
+421|caffè
+422|Un quartiere del distretto di Sarıyer, sul Bosforo, noto per il suo parco.
+423|Il periodo migliore è la primavera, con i tulipani.
+424|Un distretto storico con santuari e un cimitero con vista sul Corno d'Oro.
+425|È un luogo di pellegrinaggio: vestiti con rispetto.
+426|Un quartiere di Fatih, famoso per i suoi ristoranti di pesce e la sua vivace vita notturna.
+427|I camerieri ti invitano a entrare nella strada: scegli con calma.
+428|Un quartiere di Beyoğlu, residenziale e alla moda, con caffè, artisti e vista sul Bosforo.
+429|È a pochi passi da Taksim: ideale per un caffè a metà pomeriggio.
+430|Un quartiere residenziale e commerciale nel distretto di Şişli, con negozi di moda.
+431|Per le vetrine e i caffè, non per i monumenti.
+432|Un quartiere di Kadıköy, sulla costa, con parco, caffè e passeggiata sul mare.
+433|Per un tramonto tranquillo, lontano dal centro storico.
+434|Un distretto del lato asiatico, uno dei più animati, con mercato, caffè e vita notturna.
+435|Ci si arriva in traghetto da Eminönü, Karaköy o Beşiktaş.
+436|Lo storico quartiere chiamato Galata, alla foce del Corno d'Oro, oggi con caffè, gallerie e ristoranti.
+437|Si può abbinare alla Torre di Galata e al ponte.
+438|Un quartiere di Beyoğlu, noto per i suoi antiquari.
+439|Accanto al Museo dell'Innocenza.
+440|Un quartiere del distretto di Eminönü, vicino alla stazione ferroviaria e al tram.
+441|È una buona base se vuoi stare vicino al centro storico.
+442|Un parco storico di 9,7 ettari adiacente al Palazzo di Topkapı, con giardini, alberi e sentieri.
+443|È un buon posto per riposare tra un monumento e l'altro. In primavera fioriscono i tulipani.
+444|Una torre di telecomunicazioni con belvedere e un ristorante, su una delle colline più alte del lato asiatico.
+445|Nelle giornate limpide si vede tutta la città.
+446|Tre musei di archeologia accanto al parco Gülhane e al Palazzo di Topkapı, con pezzi delle civiltà della regione.
+447|Attaccati a Topkapı: lasciali per un altro giorno per non saturarti.
+448|Un museo sulla piazza di Sultanahmet, in un palazzo, con tappeti, manoscritti e opere d'arte islamica.
+449|Ha una collezione di tappeti notevole.
+450|Un museo accanto al bazar Arasta, che conserva i mosaici dell'antico palazzo imperiale bizantino.
+451|È piccolo: una visita veloce.
+452|Un museo d'arte in via Meşrutiyet, accanto a İstiklal, a Beyoğlu.
+453|È vicino a Taksim: abbinalo a İstiklal.
+454|Un museo in una casa dell'Ottocento, a Çukurcuma, creato dallo scrittore Orhan Pamuk come complemento del suo romanzo.
+455|È meglio se hai letto il romanzo, ma ci si diverte comunque.
+456|Pamuk
+457|Il museo di arte moderna e contemporanea, all'interno del complesso Galataport.
+458|Vicino al porto crociere: abbinalo a una passeggiata per Karaköy.
+459|Un museo dei trasporti, dell'industria e delle comunicazioni sulle rive del Corno d'Oro.
+460|Ideale per andare con i bambini.
+461|Un museo che ricrea la caduta di Costantinopoli nel 1453, aperto dal 2009.
+462|Si visita in poco tempo.
+463|Un museo d'arte privato dedicato alla calligrafia, ai documenti e ai dipinti, sul Bosforo.
+464|È lontano dal centro: fallo se ti interessa l'arte.
+465|Un museo di storia militare a Şişli.
+466|È a pochi passi da Taksim.
+467|Il museo navale nazionale, a Beşiktaş, accanto al Bosforo.
+468|Vicino al Palazzo di Dolmabahçe.
+469|Un museo sulla storia degli ebrei di Turchia, accanto alla sinagoga Neve Shalom.
+470|Un museo in un'antica casa di dervisci, a Beyoğlu.
+471|Guarda sul sito ufficiale quali attività ci sono.
+472|Un museo dei giocattoli nel quartiere di Göztepe, a Kadıköy.
+473|Per andare con i bambini.
+474|Un museo nelle antiche scuderie imperiali all'interno del parco Gülhane.
+475|Attaccato a Topkapı e ai Musei Archeologici.
+476|Un museo nella storica stazione di Sirkeci, a Fatih.
+477|Abbinalo a una visita alla stazione.
+478|Un museo del complesso dei Musei Archeologici, di fronte all'edificio principale.
+479|Fa parte dello stesso percorso.
+480|Un parco nel quartiere di Moda, sulla costa asiatica, per passeggiare lungo il mar di Marmara. Posizione e tipo presi da OpenStreetMap.
+481|Abbinalo a una camminata sul lungomare e a una sosta in un caffè del quartiere.
+482|Un parco vicino alla costa di Fenerbahçe, sul lato asiatico. Posizione e tipo presi da OpenStreetMap.
+483|È vicino ai porticcioli di Kalamış e Fenerbahçe, quindi si può abbinare a una passeggiata lungo la costa.
+484|Un ristorante contemporaneo di Istanbul noto per la sua cucina "nuova anatolica", con vista sulla città.
+485|Per le occasioni speciali: prenota in anticipo sul sito ufficiale.
+486|Un ristorante stellato Michelin all'interno dell'edificio SALT Galata, a Karaköy, che reinterpreta la cucina turca.
+487|Prenota in anticipo e guarda il menu attuale sul sito ufficiale.
+488|Un ristorante di alta cucina di Istanbul, con una proposta d'autore.
+489|È un'esperienza di menu degustazione: chiedi le condizioni sul sito ufficiale e prenota.
+490|Un ristorante tradizionale fondato nel 1950, oggi a Nişantaşı, specializzato in cucina turca casalinga.
+491|Per assaggiare con calma i piatti classici turchi, in un quartiere elegante.
+492|Uno storico ristorante tradizionale specializzato nella cucina della corte ottomana e nella cucina turca.
+493|Un classico per chi vuole assaggiare piatti ottomani.
+494|cucina ottomana
+495|Il soprannome del ristorante Lale, a Sultanahmet, un posto classico del centro storico.
+496|È in pieno circuito turistico: confrontalo con alternative nelle strade laterali.
+497|Un ristorante di pesce e frutti di mare a Istanbul, città portuale. Posizione e tipo presi da OpenStreetMap.
+498|Chiedi il pesce del giorno e come lo preparano; conferma la fascia di prezzo sul sito prima di andare.
+499|Un ristorante di cucina turca (kebab, ocakbaşı e piatti tradizionali). Posizione e tipo presi da OpenStreetMap.
+500|In un ocakbaşı si mangia davanti alla griglia; consulta il sito per il menu attuale.
+501|Pides, döner e lokantas
+502|Un locale di cibo turco veloce e casalingo (döner, pide, köfte o lokanta), di quelli che servono un piatto buono senza spendere molto. Posizione e tipo presi da OpenStreetMap.
+503|Le lokanta mostrano i piatti del giorno in una vetrina: indica quello che vuoi.
+504|cibo turco
+505|Un caffè del centro di Istanbul, di quelli che servono caffè, tè e qualcosa di dolce per una pausa. Posizione e tipo presi da OpenStreetMap.
+506|Per una colazione turca o un çay con calma; guarda sul sito o sulla mappa com'è oggi.
+507|Un ristorante di cucina turca nel centro di Kadıköy. Posizione e tipo presi da OpenStreetMap.
+508|Si possono assaggiare vari piatti regionali; chiedi sul posto.
+509|Bar
+510|Un bar del centro di Istanbul per bere qualcosa di sera. Posizione e tipo presi da OpenStreetMap; la fascia di prezzo è una stima in base alla zona.
+511|Guarda sul sito o sui social quali giorni c'è musica; la zona di Beyoğlu è la più movimentata.
+512|Un pub del centro di Istanbul per bere qualcosa di sera. Posizione e tipo presi da OpenStreetMap; la fascia di prezzo è una stima in base alla zona.
+513|Strade e club
+514|Una via pedonale di Beyoğlu, nel cuore della zona di bar e ristoranti, con locali sulla strada (su OpenStreetMap risulta, per esempio, un ristorante di pesce). Posizione e tipo presi da OpenStreetMap.
+515|Passeggiare non costa nulla; se ti siedi a mangiare o a bere qualcosa, controlla bene il prezzo prima di ordinare.
+516|Una via del centro di Kadıköy, sulla costa asiatica, circondata da bar e locali notturni (OpenStreetMap registra vari bar su di essa e nelle strade vicine). Posizione e tipo presi da OpenStreetMap.
+517|Camminare e guardare non costa nulla; è una zona con un'atmosfera più locale rispetto a Beyoğlu.
+518|Una via del quartiere di Asmalımescit, a Beyoğlu, dove OpenStreetMap registra bar come un club di jazz e blues. Posizione e tipo presi da OpenStreetMap.
+519|È una zona da girare a piedi e scegliere dove fermarsi; guarda sui social di ogni locale se c'è musica dal vivo.
+520|Un locale notturno nella zona costiera di Ortaköy, sul Bosforo. Posizione e tipo presi da OpenStreetMap; la fascia di prezzo è una stima in base alla zona.
+521|I club della costa spesso hanno regole d'ingresso e di abbigliamento: guarda i loro social prima di andare.
+522|Un locale notturno nel quartiere costiero di Kuruçeşme, sul Bosforo. Posizione e tipo presi da OpenStreetMap; la fascia di prezzo è una stima in base alla zona.
+523|Guarda i loro social per sapere i giorni di festa e le condizioni d'ingresso.
+524|Un locale notturno a Kuruçeşme, sulla costa del Bosforo. Posizione e tipo presi da OpenStreetMap; la fascia di prezzo è una stima in base alla zona.
+525|Consulta i loro social per sapere quando aprono e quali regole d'ingresso hanno.
+526|Un hammam storico nel cuore del centro antico di Sultanahmet.
+527|Chiedi prima quali servizi include ogni opzione e diffida di chi ti porta in un altro hammam.
+528|Un hammam storico costruito accanto a Divan Yolu, l'antica via processionale bizantina.
+529|È sull'asse del tram, a pochi passi dalla Colonna di Costantino.
+530|Un hammam storico che fa parte del complesso della moschea di Süleymaniye.
+531|Una buona opzione dopo aver visitato la moschea.
+532|Un hammam storico in via Divanyolu.
+533|Chiedi cosa include ogni servizio prima di pagare.
+534|Un hammam ottomano storico vicino al Gran Bazar.
+535|È a pochi passi dal Gran Bazar.
+536|Un hammam ottomano storico tra il Gran Bazar ed Eminönü, vicino alla moschea di Rüstem Pasha.
+537|Si abbina a una passeggiata tra i bazar.
+538|Un giro in barca sul Bosforo con partenza da Eminönü, con la compagnia municipale Şehir Hatları (OpenStreetMap registra la sua biglietteria del Boğaz turu sul molo). Posizione e tipo presi da OpenStreetMap; la fascia di prezzo è una stima in quanto è la compagnia municipale.
+539|Consulta il sito di Şehir Hatları per gli orari e le partenze attuali del giro.
+540|Una traversata in traghetto del Corno d'Oro verso la costa asiatica, dal molo di Eminönü, con vista su Sultanahmet. Posizione del molo presa da OpenStreetMap; la fascia di prezzo è una stima in quanto è trasporto pubblico.
+541|Guarda sul sito di Şehir Hatları le linee e gli orari attuali.
+542|Un giro in barca sul Bosforo con un operatore privato la cui biglietteria risulta su OpenStreetMap, a Karaköy. Posizione e tipo presi da OpenStreetMap; la fascia di prezzo è una stima.
+543|Confronta con l'offerta della compagnia municipale e conferma cosa include prima di pagare.
+544|Percorsi a piedi
+545|Un percorso a piedi per il centro antico che collega luoghi di questa guida: Santa Sofia, la Moschea Blu, l'Ippodromo di Costantinopoli e il Parco Gülhane. È un percorso fai da te, senza guida.
+546|Fallo con scarpe comode e controlla quali luoghi richiedono un biglietto prima di entrare.
+547|centro antico
+548|Un percorso a piedi per i quartieri di Balat e Fener, sul Corno d'Oro, che passa per luoghi di questa guida come la Chiesa di San Giorgio e la Chiesa di Pammakaristos. È un percorso fai da te, senza guida.
+549|Le strade hanno delle salite: porta scarpe comode.
+550|Corno d'Oro
+551|Un percorso a piedi che sale dalla Torre di Galata verso il viale İstiklal e Piazza Taksim, con luoghi di questa guida lungo il cammino. È un percorso fai da te, senza guida.
+552|Ha delle salite; puoi farlo a tratti e fermarti in un caffè.
+553|Galata
+554|İstiklal
+555|Un viaggio in barca dal molo di Kabataş alle Isole dei Principi, nel mar di Marmara (il molo è presente su OpenStreetMap). Il livello di prezzo è una stima perché si tratta di trasporto pubblico.
+556|Controlla sul sito di Şehir Hatları quali linee e partenze sono in vigore prima di andare.
+557|Marmara
+558|Una crociera con cena sul Bosforo di un operatore privato il cui punto vendita è presente su OpenStreetMap, vicino al molo di Kabataş. Il livello di prezzo è una stima in base al tipo di servizio.
+559|Confronta gli operatori e conferma sul loro sito cosa è incluso prima di pagare.
+560|Un servizio di crociera con cena e noleggio di yacht sul Bosforo, il cui punto vendita è presente su OpenStreetMap, vicino al molo di Kabataş. Il livello di prezzo è una stima in base al tipo di servizio.
+561|È un servizio privato: chiedi un preventivo scritto e verifica cosa è incluso.
+562|Un percorso a piedi sulla costa asiatica che collega il mercato di Kadıköy al quartiere di Moda e alla sua passeggiata sul mare, tutti luoghi di questa guida. È un percorso da fare per conto proprio, senza guida.
+563|Fallo con scarpe comode e fermati a mangiare qualcosa al mercato.
+564|La più grande delle Isole dei Principi, nel mar di Marmara, vicino a Istanbul.
+565|Si arriva in traghetto. Noleggia una bici o prendi una carrozza a cavalli sull'isola.
+566|carrozze a cavalli
+567|La seconda isola più grande delle Isole dei Principi.
+568|Abbinala a Büyükada nello stesso giorno.
+569|Un parco naturale sull'isola di Büyükada.
+570|Porta acqua e scarpe comode.
+571|Un museo a Büyükada dedicato al passato delle Isole dei Principi.
+572|Una breve sosta sull'isola.
+573|Un'isola del gruppo delle Isole dei Principi, nel mar di Marmara, con un villaggio e una costa con spiaggia pubblica. Posizione presa da OpenStreetMap; il livello di prezzo è una stima in base alla barca per l'isola.
+574|Si arriva in barca dalla città; controlla le linee di Şehir Hatları.
+575|Una spiaggia pubblica (halk plajı) sull'isola di Kınalıada. Posizione e tipo presi da OpenStreetMap.
+576|Conferma sul posto se la zona ha un costo; la barca per l'isola ha un costo a parte.
+577|Un bosco misto di latifoglie caduche adiacente a Istanbul, che prende il nome dal villaggio vicino, popolato da serbi portati da Belgrado nel 1521 (Wikipedia). Posizione da OpenStreetMap.
+578|Porta acqua e scarpe comode; conferma sul posto quali zone sono aperte.
+579|Kilyos è un quartiere balneare sul mar Nero, sul lato europeo della provincia di Istanbul, famoso per le sue spiagge (Wikipedia). Posizione da OpenStreetMap.
+580|Conferma sul posto se la zona della spiaggia ha un costo; il viaggio dal centro richiede tempo.
+581|mar Nero
+582|Şile è una piccola città sulla costa del mar Nero, a circa 70 km da Istanbul (Wikipedia); il faro è presente su OpenStreetMap. Il livello di prezzo è una stima in base al costo di una gita di un giorno.
+583|È un viaggio lungo dal centro: informati su come arrivare e su quando conviene tornare.
+584|Un villaggio del distretto di Beykoz fondato negli anni 1840 per ospitare rifugiati polacchi; Adampol è il suo nome originale (Wikipedia). Il livello di prezzo è una stima in base al costo di una gita di un giorno.
+585|Si abbina bene a una camminata nel bosco vicino; conferma come arrivare con i mezzi pubblici.
+586|Ağva è un villaggio balneare del distretto di Şile, sulla costa del mar Nero (Wikipedia). Il livello di prezzo è una stima in base al costo di una gita di un giorno.
+587|È lontano dal centro: conviene partire presto e controllare come tornare.
+588|Gite lunghe
+589|Un lago d'acqua dolce tra il golfo di İzmit e la pianura di Adapazarı; la cittadina di Sapanca è diventata una meta turistica per il suo ambiente naturale e la vicinanza a Istanbul (Wikipedia). Il livello di prezzo è una stima per una gita con pernottamento.
+590|Pensala come una gita di fine settimana; prenota l'alloggio in anticipo.
+591|Una città della Turchia nordoccidentale, la quarta più popolosa del paese (Wikipedia). Il livello di prezzo è una stima per una gita con pernottamento.
+592|È un viaggio lungo da Istanbul: guarda sui siti dei trasporti come si attraversa il mar di Marmara.
+593|Ottomano
+594|Una città della Tracia orientale, seconda capitale dell'Impero ottomano dagli anni 1360 fino al 1453 e a pochi chilometri dai confini con Grecia e Bulgaria (Wikipedia). Il livello di prezzo è una stima per una gita con pernottamento.
+595|È vicino al confine: porta il passaporto e informati su come arrivare da Istanbul.
+596|Una montagna della provincia di Bursa, di 2543 metri, la più alta della regione di Marmara (Wikipedia). Il livello di prezzo è una stima per un viaggio di più notti.
+597|È una meta di montagna: controlla il meteo e lo stato degli accessi prima di andare.
+598|montagna
+599|Un parco nazionale nel distretto di Mudurnu, provincia di Bolu, istituito il 10 giugno 2022 (Wikipedia). Il livello di prezzo è una stima per un viaggio con pernottamento.
+600|È un'uscita lunga da Istanbul: pianifica trasporto e alloggio con anticipo.
+601|parco nazionale
+602|Hotel di lusso
+603|Un hotel di lusso storico a Beyoğlu (Pera), uno dei più famosi della città.
+604|Anche se non alloggi lì, puoi visitare il salone per bere qualcosa.
+605|Orient Express
+606|Un hotel a cinque stelle della catena Raffles, all'interno del complesso Zorlu Center.
+607|Si trova nello Zorlu Center, vicino a negozi e a un teatro.
+608|Un hotel di lusso sul Bosforo, a Beşiktaş.
+609|Chiedi una camera con vista sullo stretto.
+610|Un hotel a cinque stelle a Beyoğlu, con vista sul Bosforo.
+611|Vicino a Taksim e al Bosforo.
+612|Un hotel negli antichi edifici Tayyare, nella città vecchia.
+613|Si trova nella città vecchia; si raggiunge il centro in tram.
+614|Un'antica villa di legno, un tempo Hotel Yeşil Ev, a Sultanahmet, oggi hotel boutique.
+615|Prenota in anticipo: è uno degli hotel più richiesti del quartiere.
+616|Hotel boutique
+617|Un hotel del centro di Istanbul. Posizione e tipo presi da OpenStreetMap; il livello di prezzo è una stima in base alla zona e al tipo, quindi confermalo sul loro sito.
+618|Guarda le recensioni e la posizione sulla mappa prima di prenotare; prenota direttamente sul sito ufficiale.
+619|Hotel
+620|Ostelli
+621|Un ostello del centro di Istanbul per viaggiare con poco budget. Posizione e tipo presi da OpenStreetMap; il livello di prezzo è una stima in base al tipo di alloggio.
+622|Centri e viali dello shopping
+623|Un centro commerciale nel quartiere degli affari di Levent.
+624|Per fare shopping quando piove o fa caldo.
+625|centro commerciale
+626|Un complesso con un centro commerciale di fascia alta, un hotel Raffles e un cinema, a Beşiktaş.
+627|Si abbina agli spettacoli allo Zorlu PSM.
+628|spettacoli
+629|Un centro commerciale con 291 negozi, nel quartiere di İstinye.
+630|È grande e si trova lontano dalla città vecchia.
+631|Un moderno centro commerciale a Şişli.
+632|Si arriva in metropolitana.
+633|Un centro commerciale del quartiere di Etiler, a Beşiktaş.
+634|È un centro commerciale classico della città.
+635|Una via commerciale di Istanbul, vicino al Gran Bazar.
+636|Si contratta; confronta i prezzi con i negozi della zona.
+637|Una filiale del supermercato BİM, una catena turca, con acqua, pane, snack e l'essenziale per rifornirti vicino a dove ti trovi. Posizione da OpenStreetMap.
+638|In turco si dice "market" o "süpermarket": cercalo con il pulsante vicino a me. Controlla gli orari sul cartello della porta.
+639|Una filiale del supermercato A101, una catena turca, con acqua, pane, snack e l'essenziale per rifornirti vicino a dove ti trovi. Posizione da OpenStreetMap.
+640|Una filiale del supermercato ŞOK, una catena turca, con acqua, pane, snack e l'essenziale per rifornirti vicino a dove ti trovi. Posizione da OpenStreetMap.
+641|Una filiale del supermercato Migros Jet, una catena turca, con acqua, pane, snack e l'essenziale per rifornirti vicino a dove ti trovi. Posizione da OpenStreetMap.
+642|Un negozio di quartiere tipo büfe, di quelli che vendono acqua, snack, pane e l'essenziale a qualsiasi ora del giorno. Posizione da OpenStreetMap.
+643|In Turchia il negozio di alimentari di quartiere si chiama "bakkal" e il chiosco "büfe": sono più economici dei negozi turistici per comprare l'acqua. Cercalo con il pulsante vicino a me.
+644|Un negozio di quartiere tipo alimentari (gıda), di quelli che vendono acqua, snack, pane e l'essenziale a qualsiasi ora del giorno. Posizione da OpenStreetMap.
+645|Un negozio di quartiere tipo bakkal, di quelli che vendono acqua, snack, pane e l'essenziale a qualsiasi ora del giorno. Posizione da OpenStreetMap.
+646|Un negozio di quartiere tipo bakkal con rivendita di alcolici (tekel), di quelli che vendono acqua, snack, pane e l'essenziale a qualsiasi ora del giorno. Posizione da OpenStreetMap.
+647|Un mercato di libri a Beyazıt, accanto al Gran Bazar, con bancarelle di libri nuovi, usati e antichi. Posizione e tipo presi da OpenStreetMap.
+648|Guardare è gratis; se compri libri antichi, chiedi bene di quale edizione si tratta.
+649|Un piccolo bazar coperto di artigianato e souvenir accanto alla Moschea Blu, a Sultanahmet. Posizione e tipo presi da OpenStreetMap.
+650|Girarlo non costa nulla; puoi confrontare i prezzi con il Gran Bazar prima di comprare.
+651|Il mercato e quartiere commerciale del centro di Kadıköy, sulla costa asiatica, con bancarelle di cibo, spezie e prodotti locali. Posizione e tipo presi da OpenStreetMap.
+652|È un buon posto dove andare con fame e assaggiare cose al volo; guardare e passeggiare non costa nulla.
+653|Un centro commerciale ad Altunizade, sul lato asiatico. Posizione e tipo presi da OpenStreetMap; il livello di prezzo è una stima in base al tipo di luogo.
+654|Guarda il sito per vedere i negozi e la mappa del centro.
+655|Un lungo viale sul lato asiatico, con negozi, caffè e locali sulla strada. Posizione e tipo presi da OpenStreetMap; il livello di prezzo è una stima in base alla zona.
+656|Si percorre meglio a tratti; puoi abbinare la camminata a una sosta in un caffè.
+657|Un centro commerciale del distretto di Ataşehir, sul lato asiatico. Posizione e tipo presi da OpenStreetMap; il livello di prezzo è una stima in base al tipo di luogo.
+658|Guarda sul sito quali marchi ci sono prima di andare fin laggiù.
+659|Un centro commerciale a Nişantaşı, il quartiere dei negozi di marca. Posizione e tipo presi da OpenStreetMap; il livello di prezzo è una stima in base alla zona.
+660|Abbinalo a una passeggiata per le strade di Nişantaşı.
+661|Uno dei viali di Nişantaşı, il quartiere dei negozi di marca e delle boutique. Posizione e tipo presi da OpenStreetMap; il livello di prezzo è una stima in base alla zona.
+662|Anche se non compri niente, è una bella passeggiata per guardare vetrine e caffè.
+663|Stadi, ghiaccio e piscine
+664|Lo stadio di calcio del Fenerbahçe, a Kadıköy, sul lato asiatico.
+665|Guarda il calendario delle partite e acquista tramite canali ufficiali.
+666|Fenerbahçe
+667|Lo stadio del club Beşiktaş, nel distretto omonimo, accanto al Bosforo.
+668|Si arriva in traghetto o in autobus; richiedi i biglietti tramite canali ufficiali.
+669|Beşiktaş
+670|Uno stadio polivalente, chiamato anche stadio Kasımpaşa, accanto al Corno d'Oro.
+671|È uno stadio più piccolo: un buon posto per vedere una partita locale.
+672|Mare, spiagge e nautica
+673|Una passeggiata sul mare a Moda, sulla costa asiatica, per camminare, correre o guardare il tramonto sul Marmara. Posizione presa da OpenStreetMap, dove figura come luogo per vedere il tramonto.
+674|È di accesso libero; al tramonto si riempie di gente, quindi conviene andare per tempo se vuoi un buon posto.
+675|Una spiaggia urbana con passeggiata sul mare sulla costa asiatica di Istanbul, nel quartiere di Caddebostan. Posizione e tipo presi da OpenStreetMap.
+676|La passeggiata sul mare è libera; conferma sul posto se la zona della spiaggia ha un costo.
+677|Una spiaggia pubblica (halk plajı, in turco) sulla costa del Marmara, a Bostancı. Posizione e tipo presi da OpenStreetMap.
+678|Le zone pubbliche di solito sono libere, ma conferma sul posto prima di fare il programma.
+679|pubblico
+680|Una pista di pattinaggio sul ghiaccio del comune di Istanbul, vicino alle antiche mura. Posizione e tipo presi da OpenStreetMap; il livello di prezzo è una stima perché è una struttura comunale.
+681|Controlla sul sito del comune i giorni e i turni di pattinaggio prima di andare.
+682|Una pista di ghiaccio comunale a Zeytinburnu, sulla costa del Marmara. Posizione e tipo presi da OpenStreetMap; il livello di prezzo è una stima perché è una struttura comunale.
+683|Consulta il sito del comune di Zeytinburnu per sapere come si prenota il turno.
+684|Una piscina del comune di Istanbul nel quartiere di Beyoğlu. Posizione e tipo presi da OpenStreetMap; il livello di prezzo è una stima perché è una struttura comunale.
+685|Informati sul sito ufficiale sulle condizioni d'uso per i visitatori.
+686|Un campo da golf sul lato asiatico di Istanbul. Posizione e tipo presi da OpenStreetMap; il livello di prezzo è una stima in base al tipo di sport.
+687|Prenota in anticipo dal sito e chiedi se noleggiano l'attrezzatura.
+688|Un porto turistico (marina) sulla costa asiatica del Marmara, per imbarcazioni da diporto. Posizione e tipo presi da OpenStreetMap; il livello di prezzo è una stima in base al tipo di luogo.
+689|Se vuoi navigare, cerca sul sito i servizi che offrono ai visitatori.
+690|nautica
+691|Un porto turistico (marina) sul Bosforo, nel quartiere di Tarabya. Posizione e tipo presi da OpenStreetMap; il livello di prezzo è una stima in base al tipo di luogo.
+692|Guarda sul sito se offrono gite o noleggio di imbarcazioni.
+693|Una delle grandi marine turistiche della costa asiatica, nella baia di Kalamış, con ormeggi per yacht e barche a vela. Posizione e tipo presi da OpenStreetMap; il livello di prezzo è una stima in base al tipo di luogo.
+694|È una zona di yacht e ristoranti con vista; consulta il sito per i servizi ai visitatori.
+695|Un porto turistico (marina) accanto alla baia di Fenerbahçe, per yacht e barche a vela. Posizione e tipo presi da OpenStreetMap; il livello di prezzo è una stima in base al tipo di luogo.
+696|Guarda sul sito se offrono servizi per chi non possiede un'imbarcazione.
+697|Un porto turistico (marina) nella baia di İstinye, sul Bosforo. Posizione e tipo presi da OpenStreetMap; il livello di prezzo è una stima in base al tipo di luogo.
+698|È vicino a İstinye Park; controlla sul sito se ci sono servizi per i visitatori.
+699|Il più grande teatro e sala da concerti dedicato alle arti dello spettacolo della Turchia, all'interno dello Zorlu Center.
+700|Guarda il programma sul sito ufficiale.
+701|Una sala da concerti nel quartiere di Harbiye.
+702|Un centro con sala da concerti e teatro, sul lato est di piazza Taksim.
+703|Guarda il programma di teatro e opera sul sito.
+704|Un centro culturale in un antico hammam del XV secolo, con spettacoli.
+705|Guarda sul sito ufficiale quali spettacoli ci sono e prenota.
+706|Un teatro fondato nel 1968 dalla famiglia di attori Kenter.
+707|Gli spettacoli sono in turco.
+708|Un parco alberato sulla collina del Bosforo, nel quartiere di Emirgan. Posizione e tipo presi da OpenStreetMap.
+709|È un posto per passeggiare con calma; porta qualcosa da mangiare o bevi qualcosa in uno dei caffè.
+710|Un parco urbano tra Nişantaşı e Beşiktaş, ideale per passeggiare o fare una pausa dal ritmo del centro. Posizione e tipo presi da OpenStreetMap.
+711|È di accesso libero ed è comodo da vari quartieri centrali.
+712|Un parco alberato sulla collina sopra Beşiktaş, accanto al Palazzo di Yıldız. Posizione e tipo presi da OpenStreetMap.
+713|Abbinalo a una visita al palazzo e alla sua torre dell'orologio.
+714|Cinema e teatri
+715|Un cinema del quartiere di Beyoğlu, in pieno centro. Posizione e tipo presi da OpenStreetMap; il livello di prezzo è una stima in base al tipo di luogo.
+716|Guarda sul sito se i film hanno i sottotitoli prima di comprare i biglietti.
+717|film
+718|Un cinema nel quartiere di Kadıköy, sul lato asiatico. Posizione e tipo presi da OpenStreetMap; il livello di prezzo è una stima in base al tipo di luogo.
+719|Guarda la programmazione e le lingue dei film prima di andare.
+720|Un cinema nel centro di Kadıköy. Posizione e tipo presi da OpenStreetMap; il livello di prezzo è una stima in base al tipo di luogo.
+721|Guarda sul sito quali film sono in programmazione e in che lingua.
+722|Parchi di divertimento
+723|Un parco di divertimenti e centro di intrattenimento nell'ovest della città. Posizione e tipo presi da OpenStreetMap; il livello di prezzo è una stima in base al tipo di luogo.
+724|È lontano dal centro: guarda sul sito come arrivare e quando apre.
+725|parco a tema
+726|Un parco di attività pensato per i bambini, situato sul lato asiatico. Posizione e tipo presi da OpenStreetMap; il livello di prezzo è una stima in base al tipo di luogo.
+727|Guarda il sito per sapere le età e come si comprano i biglietti.
+728|Un teatro nel centro di Kadıköy, sulla costa asiatica, che compare su OpenStreetMap come teatro e con un nome di opera. Il livello di prezzo è una stima in base al tipo di spettacolo.
+729|Guarda la programmazione per sapere cosa c'è in scena.
+730|Un belvedere con vista sulla città nel grattacielo Sapphire, a Levent; su OpenStreetMap compare come punto panoramico. Il livello di prezzo è una stima in base al tipo di luogo.
+731|Controlla sul sito come si compra il biglietto e quando apre.
+732|Levent
+733|Un parco a tema di modellini, sulle rive del Corno d'Oro. Posizione e tipo presi da OpenStreetMap; il livello di prezzo è una stima in base al tipo di luogo.
+734|Guarda sul sito come si comprano i biglietti e quando apre.
+735|Un delfinario vicino a Miniatürk, sul Corno d'Oro, che compare su OpenStreetMap come parco zoologico. Il livello di prezzo è una stima in base al tipo di luogo.
+736|Guarda sul sito quali spettacoli offrono e come si comprano i biglietti.
+737|Tour ed esperienze
+738|Case colorate
+739|Giorno 1 · mattina
+740|Giorno 1 · mezzogiorno
+741|Giorno 1 · pomeriggio
+742|Giorno 2 · mattina
+743|Giorno 2 · mezzogiorno
+744|Giorno 2 · pomeriggio
+745|Giorno 2 · tramonto
+746|Giorno 3 · mattina
+747|Giorno 3 · mezzogiorno
+748|Giorno 3 · pomeriggio
+749|Giorno 3 · sera
+750|Il meglio senza spendere in biglietti.
+751|Una giornata pensata per i bambini.
+752|Taxi gialli
+753|Distanze
+754|Attraversare la strada
+755|Polizia
+756|Truffe ai turisti
+757|Leggi e usanze
+758|Siti falsi
+759|Primavera e autunno
+760|Estate
+761|Inverno
+762|Bagni
+763|Metro
+764|Sito ufficiale dell'aeroporto
+765|Uno dei grandi operatori di telefonia mobile
+766|La cosa più facile è una eSIM da viaggio comprata prima di partire: sei connesso appena atterri.
+767|Per guidare basta la tua patente valida per un periodo; molte agenzie chiedono anche il Permesso Internazionale di Guida.
+768|Per comunicare
+769|Traduce cartelli e menù con la fotocamera.
+770|Interruzioni, temporali e chiusure nelle notizie del giorno.
+771|Ciao
+772|Grazie
+773|Scusi, mi scusi
+774|Parla spagnolo?
+775|Quanto costa?
+776|Posso pagare con la carta?
+777|Dove si trova…?
+778|Dov'è il bagno?
+779|Non capisco
+780|Aiuto!
+781|Aiuto ai turisti
+782|Ospedali
+783|Consolati
+784|Aeroporti e stazioni
+785|Consolato generale d'Argentina
+786|Consolato generale del Brasile
+787|Consolato generale di Spagna
+788|Consolato generale d'Italia
+789|Consolato generale del Messico
+790|Cercalo sulla mappa e verifica l'indirizzo sul sito ufficiale.
+791|Farmacie vicine, sulla mappa.
+792|Trova i consolati sulla mappa.
+793|Bagno
+794|Topo da museo
+795|4 musei
+796|Sull'acqua
+797|Un giro in barca o in traghetto
+798|Passaporto valido e una copia sul telefono
+799|Comprare una eSIM da viaggio o attivare il roaming
+800|Scaricare questa guida prima di partire
+801|Gite di un giorno
+802|Emergenze
+803|Parco
+804|Michelin
+805|Pubs
+806|a piedi
+807|nuoto
+808|Guarda il programma sul sito.
+809|Parchi e belvedere

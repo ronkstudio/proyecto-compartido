@@ -546,7 +546,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Cocina de mercado": "Market-led cooking",
 "Cocina de estación con productos holandeses, en un barrio fuera del circuito turístico.": "Seasonal cooking with Dutch produce, in a neighbourhood off the tourist trail.",
 "Probá el menú de varios pasos.": "Try the tasting menu.",
-"productos locales": "local produce",
 "Pescados y mariscos frescos, cerca del Museumplein, con mostrador a la vista.": "Fresh fish and seafood near Museumplein, with an open counter.",
 "Pedí la fuente para compartir.": "Order the sharing platter.",
 "Palta": "Avocado",

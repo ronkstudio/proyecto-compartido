@@ -476,7 +476,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Queda en el norte lejano.": "It's in the far north.",
 "Un centro comercial grande y tradicional del norte.": "A large, traditional shopping centre in the north.",
 "Calles peatonales en forma de T con tiendas, bares y restaurantes.": "T-shaped pedestrian streets with shops, bars and restaurants.",
-"De noche se llena.": "It gets busy at night.",
 "La tienda oficial de artesanías de todo el país, con piezas de comunidades indígenas.": "The official crafts shop for the whole country, with pieces by indigenous communities.",
 "Lindo para regalos de calidad.": "Lovely for quality gifts.",
 "Réplicas de piezas del Museo del Oro y joyería con diseño precolombino.": "Replicas of pieces from the Gold Museum and jewellery with pre-Columbian designs.",

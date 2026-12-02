@@ -672,7 +672,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Andá y volvé en taxi o app; la zona no es para caminar de noche.": "行き帰りはタクシーかアプリで。夜に歩くエリアではありません。",
 "Una milanesa alcanza para dos.": "ミラネサ1枚で2人分。",
 "Cocina porteña-española de las de antes.": "昔ながらのブエノスアイレス風スペイン料理。",
-"Muy concurrido los fines de semana.": "週末はとても混みます。",
 "Las empanadas de carne picante son las más pedidas.": "辛口の牛肉エンパナーダがいちばん人気。",
 "Para comer al paso.": "さっと軽く食べたいときに。",
 "Para evitar la fila, andá temprano por la mañana. Chocolate con churros.": "行列を避けるなら朝早く。ホットチョコレートとチュロスを。",

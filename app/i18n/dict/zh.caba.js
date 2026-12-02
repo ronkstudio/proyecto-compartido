@@ -672,7 +672,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Andá y volvé en taxi o app; la zona no es para caminar de noche.": "往返乘出租车或打车；这一带晚上不适合步行。",
 "Una milanesa alcanza para dos.": "一份米兰炸肉排够两个人吃。",
 "Cocina porteña-española de las de antes.": "老派的布宜诺斯艾利斯西班牙菜。",
-"Muy concurrido los fines de semana.": "周末人非常多。",
 "Las empanadas de carne picante son las más pedidas.": "辣味牛肉恩潘纳达最受欢迎。",
 "Para comer al paso.": "适合随便吃点。",
 "Para evitar la fila, andá temprano por la mañana. Chocolate con churros.": "想避开排队就一早去。热巧克力配吉事果。",

@@ -1040,7 +1040,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Ideal para desayunar o almorzar tarde. Se llena los fines de semana.": "Ideale per colazione o un pranzo tardi. Nei fine settimana si riempie.",
 "Restaurante turco con mesas al lado del canal Landwehr: mezze, pescados y platos de horno.": "Ristorante turco con tavoli lungo il canale Landwehr: mezze, pesce e piatti al forno.",
 "En verano reservá mesa afuera, junto al canal.": "D'estate prenota un tavolo fuori, lungo il canale.",
-"turco": "turco",
 "Cervecería renana a orillas del Spree, llena de fotos de la política alemana, con cerveza Kölsch y cocina casera.": "Birreria renana sulle rive della Sprea, piena di foto della politica tedesca, con birra Kölsch e cucina casalinga.",
 "Pedí la cerveza Kölsch: la sirven en vasos chicos y te los van reponiendo.": "Ordina la birra Kölsch: la servono in bicchieri piccoli che ti continuano a riempire.",
 "cocina alemana": "cucina tedesca",
