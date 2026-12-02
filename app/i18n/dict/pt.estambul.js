@@ -704,5 +704,11 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un parque temático de maquetas, a orillas del Cuerno de Oro. Ubicación y tipo tomados de OpenStreetMap; el nivel de precio es una estimación por el tipo de lugar.": "Um parque temático de miniaturas, às margens do Chifre de Ouro. Localização e tipo tirados do OpenStreetMap; o nível de preço é uma estimativa pelo tipo de lugar.",
 "Mirá en su web cómo se compran las entradas y cuándo abre.": "Veja no site como se compram os ingressos e quando abre.",
 "Un delfinario cerca de Miniatürk, sobre el Cuerno de Oro, que figura en OpenStreetMap como parque zoológico. El nivel de precio es una estimación por el tipo de lugar.": "Um golfinário perto do Miniatürk, no Chifre de Ouro, que consta no OpenStreetMap como zoológico. O nível de preço é uma estimativa pelo tipo de lugar.",
-"Revisá en su web qué espectáculos ofrecen y cómo se compran las entradas.": "Veja no site quais espetáculos oferecem e como se compram os ingressos."
+"Revisá en su web qué espectáculos ofrecen y cómo se compran las entradas.": "Veja no site quais espetáculos oferecem e como se compram os ingressos.",
+"Kadıköy y Moda": "Kadıköy e Moda",
+"Balat y Fener": "Balat e Fener",
+"Bares, terrazas y música": "Bares, terraços e música",
+"Plaza de Aksaray": "Praça de Aksaray",
+"Lo esencial del casco histórico si tenés una sola jornada. Tocá cada parada para ver el detalle.": "O essencial do centro histórico se você tem só um dia. Toque em cada parada para ver o detalhe.",
+"Cruzar en ferry y recorrer Kadıköy, Moda y Üsküdar. Tocá cada parada para ver el detalle.": "Atravessar de balsa e conhecer Kadıköy, Moda e Üsküdar. Toque em cada parada para ver o detalhe."
 });

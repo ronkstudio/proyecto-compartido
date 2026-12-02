@@ -704,5 +704,11 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un parque temático de maquetas, a orillas del Cuerno de Oro. Ubicación y tipo tomados de OpenStreetMap; el nivel de precio es una estimación por el tipo de lugar.": "A theme park of scale models, on the shores of the Golden Horn. Location and type taken from OpenStreetMap; the price level is an estimate based on the type of place.",
 "Mirá en su web cómo se compran las entradas y cuándo abre.": "Check on its website how tickets are bought and when it opens.",
 "Un delfinario cerca de Miniatürk, sobre el Cuerno de Oro, que figura en OpenStreetMap como parque zoológico. El nivel de precio es una estimación por el tipo de lugar.": "A dolphinarium near Miniatürk, on the Golden Horn, listed in OpenStreetMap as a zoo. The price level is an estimate based on the type of place.",
-"Revisá en su web qué espectáculos ofrecen y cómo se compran las entradas.": "Check on its website which shows they offer and how tickets are bought."
+"Revisá en su web qué espectáculos ofrecen y cómo se compran las entradas.": "Check on its website which shows they offer and how tickets are bought.",
+"Kadıköy y Moda": "Kadıköy and Moda",
+"Balat y Fener": "Balat and Fener",
+"Bares, terrazas y música": "Bars, terraces and music",
+"Plaza de Aksaray": "Aksaray Square",
+"Lo esencial del casco histórico si tenés una sola jornada. Tocá cada parada para ver el detalle.": "The essentials of the old town if you only have one day. Tap each stop to see the details.",
+"Cruzar en ferry y recorrer Kadıköy, Moda y Üsküdar. Tocá cada parada para ver el detalle.": "Cross by ferry and explore Kadıköy, Moda and Üsküdar. Tap each stop to see the details."
 });

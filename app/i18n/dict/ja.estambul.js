@@ -704,5 +704,11 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un parque temático de maquetas, a orillas del Cuerno de Oro. Ubicación y tipo tomados de OpenStreetMap; el nivel de precio es una estimación por el tipo de lugar.": "金角湾のほとりにある、ミニチュア模型のテーマパークです。位置と種類は OpenStreetMap から取っており、価格帯は場所の種類による推定です。",
 "Mirá en su web cómo se compran las entradas y cuándo abre.": "チケットの買い方と開園時間を公式サイトで確認してください。",
 "Un delfinario cerca de Miniatürk, sobre el Cuerno de Oro, que figura en OpenStreetMap como parque zoológico. El nivel de precio es una estimación por el tipo de lugar.": "金角湾沿い、ミニアチュルク（Miniatürk）の近くにあるイルカ水族館で、OpenStreetMap では動物園として載っています。価格帯は場所の種類による推定です。",
-"Revisá en su web qué espectáculos ofrecen y cómo se compran las entradas.": "どんなショーがあるか、チケットの買い方も含めて公式サイトで確認してください。"
+"Revisá en su web qué espectáculos ofrecen y cómo se compran las entradas.": "どんなショーがあるか、チケットの買い方も含めて公式サイトで確認してください。",
+"Kadıköy y Moda": "カドゥキョイとモダ",
+"Balat y Fener": "バラトとフェネル",
+"Bares, terrazas y música": "バー、テラス席、音楽",
+"Plaza de Aksaray": "アクサライ広場",
+"Lo esencial del casco histórico si tenés una sola jornada. Tocá cada parada para ver el detalle.": "1日しかない人向けの旧市街の見どころ。各スポットをタップすると詳細が見られます。",
+"Cruzar en ferry y recorrer Kadıköy, Moda y Üsküdar. Tocá cada parada para ver el detalle.": "フェリーで渡って、カドゥキョイ、モダ、ユスキュダルを歩く。各スポットをタップすると詳細が見られます。"
 });

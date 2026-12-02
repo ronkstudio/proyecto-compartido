@@ -704,5 +704,11 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un parque temático de maquetas, a orillas del Cuerno de Oro. Ubicación y tipo tomados de OpenStreetMap; el nivel de precio es una estimación por el tipo de lugar.": "金角湾畔的一座微缩模型主题公园。位置和类型取自 OpenStreetMap；价格等级根据场所类型估算。",
 "Mirá en su web cómo se compran las entradas y cuándo abre.": "请在其网站上确认如何购票以及开放时间。",
 "Un delfinario cerca de Miniatürk, sobre el Cuerno de Oro, que figura en OpenStreetMap como parque zoológico. El nivel de precio es una estimación por el tipo de lugar.": "位于金角湾、靠近微缩公园（Miniatürk）的一家海豚馆，在 OpenStreetMap 上被标为动物园。价格等级根据场所类型估算。",
-"Revisá en su web qué espectáculos ofrecen y cómo se compran las entradas.": "请在其网站上查看有哪些演出以及如何购票。"
+"Revisá en su web qué espectáculos ofrecen y cómo se compran las entradas.": "请在其网站上查看有哪些演出以及如何购票。",
+"Kadıköy y Moda": "卡德柯伊和莫达",
+"Balat y Fener": "巴拉特和费内尔",
+"Bares, terrazas y música": "酒吧、露台和音乐",
+"Plaza de Aksaray": "阿克萨赖广场",
+"Lo esencial del casco histórico si tenés una sola jornada. Tocá cada parada para ver el detalle.": "如果只有一天，这是老城区的精华。点按每一站查看详情。",
+"Cruzar en ferry y recorrer Kadıköy, Moda y Üsküdar. Tocá cada parada para ver el detalle.": "乘渡轮过海，逛逛卡德柯伊、莫达和于斯屈达尔。点按每一站查看详情。"
 });
