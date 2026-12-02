@@ -168,8 +168,8 @@
         '<circle cx="170" cy="249" r="8" fill="#1a2029"/><circle cx="230" cy="249" r="8" fill="#1a2029"/></g>';
       return s;
     },
-    /* Estambul (tarjeta #274): la luna creciente sobre el Bósforo, la cúpula de Santa Sofía con sus minaretes que suben,
-       la Torre de Gálata, el contorno que se dibuja, el agua y un ferry que cruza. */
+    /* Estambul (tarjeta #274): la luna creciente sobre el BÃ³sforo, la cÃºpula de Santa SofÃ­a con sus minaretes que suben,
+       la Torre de GÃ¡lata, el contorno que se dibuja, el agua y un ferry que cruza. */
     estambul: () => {
       const minarete = (x, h, n) => '<g class="a-sube" style="' + D(.1 + n) + '"><rect x="' + (x - 4) + '" y="' + (240 - h) + '" width="8" height="' + h + '" fill="#e9dccb"/><rect x="' + (x - 7) + '" y="' + (240 - h * .68) + '" width="14" height="4" fill="#cbb89f"/><path d="M' + (x - 4) + " " + (240 - h) + "L" + x + " " + (240 - h - 24) + "L" + (x + 4) + " " + (240 - h) + 'Z" fill="#5fc4d2"/></g>';
       let s = '<path class="a-amanece" style="' + D(0) + '" d="M318 40A30 30 0 1 0 340 92A24 24 0 1 1 318 40Z" fill="#f4e9da" opacity=".92"/>';
@@ -208,7 +208,7 @@
     bangkok: '<g fill="#fff" stroke="#ff9bc6" stroke-width=".8"><ellipse cx="10" cy="5" rx="3.2" ry="5"/><ellipse cx="10" cy="5" rx="3.2" ry="5" transform="rotate(72 10 10)"/><ellipse cx="10" cy="5" rx="3.2" ry="5" transform="rotate(144 10 10)"/><ellipse cx="10" cy="5" rx="3.2" ry="5" transform="rotate(216 10 10)"/><ellipse cx="10" cy="5" rx="3.2" ry="5" transform="rotate(288 10 10)"/></g><circle cx="10" cy="10" r="2.6" fill="#ffb88a"/>',
     /* Nueva York: manzanas rojas que caen, por "la Gran Manzana" */
     nuevayork: '<path d="M10 5.5C6.5 3 1.5 4.5 1.5 10.5 1.5 16 5.5 19.5 8 19 9 18.8 9.5 18.4 10 18.4 10.5 18.4 11 18.8 12 19 14.5 19.5 18.5 16 18.5 10.5 18.5 4.5 13.5 3 10 5.5Z" fill="#d8322a" stroke="#fff" stroke-width=".7"/><path d="M10 5.5Q10 2.5 11.5 1" fill="none" stroke="#5a3a1e" stroke-width="1.4" stroke-linecap="round"/><path d="M11 3.2Q14.5 1 16 3.4 13 5 11 3.2Z" fill="#3f9b4a"/>',
-    /* Estambul: tulipanes, la flor de la ciudad, que caen como pétalos */
+    /* Estambul: tulipanes, la flor de la ciudad, que caen como pÃ©talos */
     estambul: '<path d="M10 19V11" stroke="#3f9b4a" stroke-width="1.6" stroke-linecap="round"/><path d="M4 4C4 10 6 13 10 13 14 13 16 10 16 4 14 6 12 5 10 2 8 5 6 6 4 4Z" fill="#d8322a" stroke="#fff" stroke-width=".7"/>'
   };
   /* CÃ³mo se mueven: "cae" (con gravedad, como monedas tiradas), "sube" (como burbujas) o "explota" (para todos lados). */
