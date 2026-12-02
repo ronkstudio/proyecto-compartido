@@ -717,7 +717,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un show de cabaret con artistas trans, plumas y canciones de todo el mundo, dentro de Asiatique.": "アジアティーク内のキャバレーショー。トランスジェンダーの演者、羽根の衣装、世界の歌。",
 "Hay funciones todas las noches. Comprá la entrada antes.": "毎晩公演あり。チケットは事前に。",
 "El gran teatro de Bangkok, con ballet, orquesta sinfónica y musicales.": "バレエ、交響楽団、ミュージカルが上演されるバンコクの大劇場。",
-"Mirá la cartelera en su web.": "公式サイトで演目を確認。",
 "La Casa del Artista, una casa de madera sobre un canal donde hacen funciones de títeres tradicionales.": "運河沿いの木造家屋「アーティストハウス」で、伝統的な人形劇を上演。",
 "Llegá en barco por los canales. Dejá una colaboración.": "運河を船で訪ねよう。寄付をお忘れなく。",
 "Masajes tailandeses tradicionales dentro del templo de Wat Pho, donde se enseña el masaje desde hace siglos.": "何世紀も前からマッサージが教えられてきたワット・ポーの寺内で受ける伝統的なタイ古式マッサージ。",

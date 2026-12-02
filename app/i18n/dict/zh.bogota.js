@@ -476,7 +476,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Queda en el norte lejano.": "在很远的北部。",
 "Un centro comercial grande y tradicional del norte.": "北部一座大型老牌购物中心。",
 "Calles peatonales en forma de T con tiendas, bares y restaurantes.": "T字形的步行街，有商店、酒吧和餐厅。",
-"De noche se llena.": "晚上人很多。",
 "La tienda oficial de artesanías de todo el país, con piezas de comunidades indígenas.": "全国官方手工艺品店，有原住民社区的作品。",
 "Lindo para regalos de calidad.": "买高品质礼物的好地方。",
 "Réplicas de piezas del Museo del Oro y joyería con diseño precolombino.": "黄金博物馆藏品的复制品和前哥伦布风格珠宝。",

@@ -36,5 +36,7 @@ window.GUIA_CIUDADES = [
   { id: "bangkok", name: "Bangkok", country: "Tailandia", flag: "🇹🇭", letra: "Prompt:wght@600;700",
     files: ["bangkok", "bangkok-coords", "bangkok-extra", "bangkok-zones", "bangkok-lugares", "bangkok-hoy", "bangkok-local"] },
   { id: "nuevayork", name: "Nueva York", country: "Estados Unidos", flag: "🇺🇸", letra: "Oswald:wght@500;600",
-    files: ["nuevayork", "nuevayork-coords", "nuevayork-extra", "nuevayork-zones", "nuevayork-lugares", "nuevayork-hoy", "nuevayork-local"] }
+    files: ["nuevayork", "nuevayork-coords", "nuevayork-extra", "nuevayork-zones", "nuevayork-lugares", "nuevayork-hoy", "nuevayork-local"] },
+  { id: "estambul", name: "Estambul", country: "Turquía", flag: "🇹🇷", letra: "Alegreya:wght@600;700",
+    files: ["estambul", "estambul-coords", "estambul-extra", "estambul-zones", "estambul-lugares", "estambul-hoy", "estambul-local"] }
 ];

@@ -476,7 +476,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Queda en el norte lejano.": "Es liegt ganz im Norden.",
 "Un centro comercial grande y tradicional del norte.": "Ein großes, traditionsreiches Einkaufszentrum im Norden.",
 "Calles peatonales en forma de T con tiendas, bares y restaurantes.": "T-förmige Fußgängerstraßen mit Läden, Bars und Restaurants.",
-"De noche se llena.": "Abends wird es voll.",
 "La tienda oficial de artesanías de todo el país, con piezas de comunidades indígenas.": "Der offizielle Kunsthandwerksladen des ganzen Landes mit Stücken indigener Gemeinschaften.",
 "Lindo para regalos de calidad.": "Schön für hochwertige Geschenke.",
 "Réplicas de piezas del Museo del Oro y joyería con diseño precolombino.": "Repliken von Stücken des Goldmuseums und Schmuck mit präkolumbischem Design.",

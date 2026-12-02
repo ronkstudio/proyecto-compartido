@@ -599,6 +599,46 @@
   }
 }
 
+/* Estambul (tarjeta #274): el Bósforo al atardecer (azul petróleo y turquesa de los azulejos de Iznik), el rojo tulipán de la ciudad
+   y el coral del cielo sobre el Cuerno de Oro. En la portada, el motivo de tulipán de los azulejos. Letra Alegreya, de trazo caligráfico. */
+:root[data-ciudad="estambul"] {
+  --accent: #0b6578;
+  --accent-ink: #ffffff;
+  --bg: #f6f3ee;
+  --brand: #0a2a3a;
+  --hero-bg: linear-gradient(170deg, #0a2a3a 0%, #0f4a5c 46%, #1d7f8c 74%, #c8452f 100%);
+  --hero-glow: radial-gradient(circle, rgba(255, 143, 107, .42), rgba(255, 143, 107, 0) 66%);
+  --hero-motif: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='44' viewBox='0 0 44 44' fill='none' stroke='%23fff' stroke-width='1.2'%3E%3Cpath d='M22 38V24M22 24C14 24 12 14 14 8 18 11 22 13 22 24M22 24C30 24 32 14 30 8 26 11 22 13 22 24M22 24C19 18 22 10 22 6 22 10 25 18 22 24'/%3E%3C/svg%3E");
+  --hero-motif-op: .14;
+  --hero-motif-size: 44px 44px;
+  --hero-shadow: rgba(10, 42, 58, .28);
+  --ink: #1a1d20;
+  --ink-2: #444a50;
+  --ink-3: #626870;
+  --line: #ddd8cf;
+  --radius: 12px;
+  --serif: "Alegreya", Georgia, "Times New Roman", serif;
+  --shadow: 0 1px 0 rgba(10, 42, 58, .08), 0 6px 16px rgba(10, 42, 58, .1);
+  --sun: #ff8f6b;
+  --sun-ink: #3a0f05;
+  --surface: #ffffff;
+  --surface-2: #ebe7df;
+}
+@media (prefers-color-scheme: dark) {
+  :root[data-ciudad="estambul"] {
+    --accent: #5fc4d2;
+    --accent-ink: #04242b;
+    --bg: #0c1519;
+    --brand: #07100f;
+    --ink: #eef2f3;
+    --ink-2: #c7cfd2;
+    --ink-3: #97a1a6;
+    --line: #25333a;
+    --surface: #141f24;
+    --surface-2: #1c2a31;
+  }
+}
+
 /* Detalles propios de algunas ciudades */
 /* Buenos Aires: la letra fileteada viene en un solo grosor; no se inventa negrita. */
 :root[data-ciudad="caba"] { font-synthesis: none; }

@@ -1040,7 +1040,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Ideal para desayunar o almorzar tarde. Se llena los fines de semana.": "适合早餐或晚一点的午餐。周末人很多。",
 "Restaurante turco con mesas al lado del canal Landwehr: mezze, pescados y platos de horno.": "土耳其餐厅，桌子就在兰德维尔运河边：小菜、鱼和烤箱菜。",
 "En verano reservá mesa afuera, junto al canal.": "夏天订一张户外靠运河的桌子。",
-"turco": "土耳其菜",
 "Cervecería renana a orillas del Spree, llena de fotos de la política alemana, con cerveza Kölsch y cocina casera.": "施普雷河畔的莱茵风格啤酒馆，挂满德国政治照片，供应科隆啤酒和家常菜。",
 "Pedí la cerveza Kölsch: la sirven en vasos chicos y te los van reponiendo.": "点一杯科隆啤酒：用小杯装，会一直帮你续上。",
 "cocina alemana": "德国菜",
