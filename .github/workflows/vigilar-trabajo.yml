@@ -1,0 +1,47 @@
+# Vigila que el trabajo automático de la guía no se corte (tarjeta #275).
+# El trabajo lo hace una tarea programada en la computadora de Bautista, que sube cambios seguido a ramas tarea-*.
+# Cada hora, esta acción mira cuándo fue la última subida a una rama tarea-* o a main. Si pasaron más de 2 horas
+# y todavía quedan ciudades sin tildar en #271, comenta en #271 mencionando a Bautista: le llega como notificación
+# de GitHub al celular. Avisa una sola vez por corte (no repite si ya avisó después de la última subida).
+name: Vigilar el trabajo automático
+
+on:
+  schedule:
+    - cron: "23 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  vigilar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Revisar la última subida y avisar si está parado
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -eu
+          # ¿Quedan ciudades sin tildar en el plan de #271?
+          faltan=$(gh api "repos/$REPO/issues/271/comments" --paginate -q '.[].body' | grep -c -- '- \[ \]' || true)
+          estado=$(gh api "repos/$REPO/issues/271" -q .state)
+          if [ "$estado" != "open" ] || [ "$faltan" = "0" ]; then echo "No queda trabajo pendiente en #271."; exit 0; fi
+          # Última subida: la fecha más nueva entre main y las ramas tarea-*.
+          ultima=0
+          for rama in $(gh api "repos/$REPO/branches" --paginate -q '.[].name' | grep -E '^(main|tarea-)'); do
+            f=$(gh api "repos/$REPO/commits/$rama" -q .commit.committer.date)
+            s=$(date -d "$f" +%s)
+            if [ "$s" -gt "$ultima" ]; then ultima=$s; fi
+          done
+          ahora=$(date +%s)
+          horas=$(( (ahora - ultima) / 3600 ))
+          echo "Última subida hace $horas horas."
+          if [ $(( ahora - ultima )) -lt 7200 ]; then exit 0; fi
+          # ¿Ya avisamos después de la última subida?
+          ya=$(gh api "repos/$REPO/issues/271/comments" --paginate -q '.[] | select(.body | startswith("⚠️ El trabajo automático")) | .created_at' | while read -r c; do
+            if [ "$(date -d "$c" +%s)" -gt "$ultima" ]; then echo si; fi; done | head -1)
+          if [ -n "$ya" ]; then echo "Ya se avisó de este corte."; exit 0; fi
+          desde=$(TZ=America/Argentina/Buenos_Aires date -d "@$ultima" "+%d/%m a las %H:%M")
+          gh issue comment 271 --repo "$REPO" --body "⚠️ El trabajo automático de la guía está parado: no sube nada desde el $desde (hora de Buenos Aires), hace $horas horas. @ronkstudio fijate que la computadora esté prendida, enchufada, con internet y con la app de Claude abierta. Si se cortó por el límite de uso, retoma solo cuando se renueve."
