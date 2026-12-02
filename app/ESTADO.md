@@ -8,6 +8,7 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 
 ## Últimos cambios
 
+- 02/12 · #265 · Bangkok suma 11 lugares de todos los días en las zonas turísticas: 6 7-Eleven (Khao San, Maha Rat, Chit Lom, Sukhumvit Soi 4, Talat Noi y Silom) y 5 supermercados (2 Villa Market y 3 Lotus's), y el botón "cerca mío" busca también supermercados.
 - 02/12 · #268 · Parque Chas con fotos (laberinto, fuente y 4 plazas) y la Plaza Jamaica nueva; el laberinto quedó una sola vez (estaba repetido).
 - 01/12 · #264 · Buenos Aires suma el barrio Parque Chas: el laberinto, la fuente, cinco plazas (con los nombres que usan los vecinos), La Vuelta Café, MalaTesta Libros, bares de vinos, la Feria de la Fuente, un club y almacenes, kioscos y supermercados del barrio (tipos nuevos).
 - 01/12 · #262 · Bangkok con más opciones por precio: 9 lugares nuevos (crucero en barcaza, clase de cocina y spa del Mandarin Oriental, 3 shoppings de lujo, Platinum, Elephants World y el Chao Phraya Sky Park) y 9 ferias y mercados pasan a gratis según la regla nueva. Quedan huecos anotados en las fuentes.
@@ -17,7 +18,6 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 - 30/11 · #255 · Pekín: 38 fotos más, revisadas una por una (restaurantes, tiendas, hoteles, templos y parques): de 95 a 133 lugares con foto.
 - 30/11 · #246 · Londres, ciudad 13: 167 lugares ubicados con OpenStreetMap, 13 líneas de metro con 436 estaciones (Wikidata), ayuda, 10 consulados de la lista oficial británica, "Hoy", traducciones a los 7 idiomas, 136 fotos, colores de niebla y colectivo rojo e intro propia (London Eye, Big Ben, colectivo de dos pisos y lluvia). Regla nueva para traducir "Hoy (día) no: suele cerrar…" en todas las ciudades.
 - 28/11 · #249 · Pekín con más para hacer: 57 lugares y actividades nuevos (teatros, ópera, museos para chicos, parques, caminatas, esquí, paseos, bares con música, librerías y comida), de 165 a 222 lugares y de 67 a 95 con foto; acrobacia diaria en "Hoy".
-- 28/11 · #247 · Pekín, ciudad 12: 165 lugares ubicados con su nombre en chino, 15 líneas de metro, ayuda, embajadas, "Hoy", traducciones a los 7 idiomas, 67 fotos, colores rojo y dorado e intro propia (la puerta de Tiananmen y el nombre como sello).
 
 ## Decidido
 
@@ -59,7 +59,7 @@ Todas tienen la misma estructura: lugares en 9 categorías, mapa con puntos de a
 | Tokio | 217 | Agenda fija (torneos de sumo y cerezos) | `docs/fuentes-tokio.md` | Fotos de 53 lugares; ubicación aproximada de la embajada de Uruguay (se mudó en 2023) |
 | Pekín | 222 | Agenda fija (bandera, flores del Día Nacional y acrobacia) | `docs/fuentes-pekin.md` | Fotos de 89 lugares (sobre todo restaurantes, bares y tours); límites de barrios y capas de zonas; revisar la regla de ingreso sin visa (vence el 31/12/2026) |
 | Londres | 167 | Agenda fija (mercados de Columbia Road y Maltby Street) | `docs/fuentes-londres.md` | Confirmar a mano en tfl.gov.uk lo de pagar el transporte (la web bloquea a los robots); fotos de 10 restaurantes y bares (no hay libres); capas de zonas |
-| Bangkok | 194 | Agenda fija (mercado de Chatuchak, Amphawa y muay thai en Rajadamnern) | `docs/fuentes-bangkok.md` | Fotos de 113 lugares (sobre todo restaurantes, bares, hoteles y tours); confirmar a mano cómo se paga el BTS, la tarjeta TDAC y las estadías sin visa de Argentina, Brasil, Chile y Perú; capas de zonas y límites de barrios |
+| Bangkok | 205 | Agenda fija (mercado de Chatuchak, Amphawa y muay thai en Rajadamnern) | `docs/fuentes-bangkok.md` | Fotos de 113 lugares (sobre todo restaurantes, bares, hoteles y tours); confirmar a mano cómo se paga el BTS, la tarjeta TDAC y las estadías sin visa de Argentina, Brasil, Chile y Perú; capas de zonas y límites de barrios |
 
 La cantidad de lugares se contó el 19/11/2026 desde `data/` (lista `places` de cada ciudad). Las agendas automáticas las baja `.github/workflows/publicar-guia.yml` dos veces por día con los scripts de `herramientas/`. Solo Buenos Aires tiene las 6 capas de zonas del mapa.
 

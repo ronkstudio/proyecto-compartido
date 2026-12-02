@@ -87,6 +87,16 @@ La ubicación de cada una sale de OpenStreetMap (office=diplomatic), 1/12/2026.
 - Ubicaciones de OpenStreetMap (Nominatim, 1/12/2026).
 - **Quedan huecos** (menos de 3 opciones): imperdibles $$$, comer $$$, tours $$$, excursiones $$$ y $$$$, deportes $, $$$ y $$$$, entretenimiento gratis, $ y $$$$. No se sumaron Supanniga Cruise (su web no abre), los campos de golf (la web de Panya Indra no abre y no hay tarifa leída), Baiyoke Sky (solo hay precio de un paquete especial), el planetario y los spas del Peninsula y el Shangri-La (sus webs bloquean). El show de agua de ICONSIAM es gratis pero termina el 31/12/2026, por eso no entró.
 
+## Kioscos y supermercados (tarjeta #265, 2/12/2026)
+
+- Candidatos y ubicaciones: OpenStreetMap (Overpass y Nominatim, 2/12/2026): `shop=convenience` y `shop=supermarket` en las zonas turísticas. Cada sucursal es la de la dirección que figura en el mapa.
+- Los 6 almacenes y kioscos son 7-Eleven (Khao San Road, Maha Rat, Chit Lom, Sukhumvit Soi 4, Charoen Krung en Talat Noi y Silom). Nivel de precio $: 7-eleven.co.th (leída el 2/12/2026) lo presenta como la tienda de conveniencia de todos los días.
+- Los 5 supermercados: Villa Market (villa-market.com, leída el 2/12/2026: "Thailand's Original International Supermarket", fundada en 1974 en Bangkok) en Sukhumvit Soi 11 y Lang Suan, y Lotus's (lotuss.com, leída el 2/12/2026) en Rama I, Charoen Nakhon y Yaowarat. Nivel $, igual que el tipo en las otras ciudades.
+- **No entraron** por no poder leer su web oficial (bloquean a los robots o no abre): Tops, Big C, Foodland, Central Food Hall, Lawson 108, FamilyMart, CJ Express y Gourmet Market.
+- "Cerca mío": el botón del almacén busca "7-Eleven เซเว่น convenience store" y se sumó uno de supermercado ("ซูเปอร์มาร์เก็ต supermarket").
+- **Pendiente**: la sucursal exacta de cada cadena se confirmó solo en OpenStreetMap; abren y cierran según el local, por eso la ficha no dice horarios. Los textos viejos "street food", "pad thai" y "boxeo tailandes" de la lista de traducción siguen sin traducir (no son de esta tarjeta).
+
+
 ## Sin fuente leída (a confirmar)
 
 - Horas en que no se vende alcohol y días budistas sin venta: se dice en general, sin horas, y puede haber cambiado.

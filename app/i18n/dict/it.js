@@ -1863,6 +1863,7 @@ window.I18N_FULL = {
 "Chinatown": "Chinatown",
 "Arquitectura": "Architettura",
 "Hotel boutique": "Hotel boutique",
+"7-Eleven": "7-Eleven",
 "carne": "carne",
 "reserva": "su prenotazione",
 "clásico": "classico",
