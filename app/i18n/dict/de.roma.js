@@ -509,7 +509,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "No reserva: andá temprano.": "Keine Reservierungen: Geh früh hin.",
 "Pizzería popular a pasos de Piazza Navona, con pizza finita y precios de barrio.": "Beliebte Pizzeria wenige Schritte von der Piazza Navona, mit dünner Pizza und Nachbarschaftspreisen.",
 "Hay fila, pero las mesas rotan rápido.": "Es gibt eine Schlange, aber die Tische wechseln schnell.",
-"Pizza al corte": "Pizza vom Blech",
 "La pizza al corte más famosa de Roma, de Gabriele Bonci, con combinaciones que cambian todo el tiempo.": "Roms berühmteste Pizza vom Blech, von Gabriele Bonci, mit ständig wechselnden Belägen.",
 "Se come de pie o en la vereda. Queda cerca de la estación Cipro, ideal después del Vaticano.": "Gegessen wird im Stehen oder auf dem Gehweg. Nahe der Station Cipro, ideal nach dem Vatikan.",
 "Panadería histórica con pizza blanca y roja al corte, y pan de primera.": "Historische Bäckerei mit weißer und roter Pizza vom Blech und erstklassigem Brot.",

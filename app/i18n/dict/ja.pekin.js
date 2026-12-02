@@ -240,7 +240,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Diccionario de chino: traduce carteles con la cámara.": "中国語辞書。カメラで看板を翻訳できます。",
 "Gobierno de Pekín: noticias": "北京市政府：ニュース",
 "Cambios en el transporte y en las atracciones.": "交通や観光地の変更。",
-"Cortes, tormentas y cierres en las noticias del día.": "今日のニュースで運休、嵐、閉鎖情報を確認。",
 "⭐ Destacados de la semana. Para más planes, mirá la agenda de Visit Beijing y la del Gran Teatro Nacional: confirmá antes de ir.": "⭐ 今週の注目。ほかの予定はVisit Beijingと国家大劇院のスケジュールで。行く前に確認を。",
 "Visit Beijing: eventos (web oficial de turismo)": "Visit Beijing：イベント（公式観光サイト）",
 "Gran Teatro Nacional: programación": "国家大劇院：公演スケジュール",

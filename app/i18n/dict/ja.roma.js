@@ -509,7 +509,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "No reserva: andá temprano.": "予約不可。早めに行きましょう。",
 "Pizzería popular a pasos de Piazza Navona, con pizza finita y precios de barrio.": "ナヴォーナ広場のすぐそばの大衆ピッツェリア。薄いピッツァと地元価格。",
 "Hay fila, pero las mesas rotan rápido.": "行列ができますが、回転は速いです。",
-"Pizza al corte": "切り売りピッツァ",
 "La pizza al corte más famosa de Roma, de Gabriele Bonci, con combinaciones que cambian todo el tiempo.": "ガブリエーレ・ボンチによる、ローマで一番有名な切り売りピッツァ。トッピングは次々変わります。",
 "Se come de pie o en la vereda. Queda cerca de la estación Cipro, ideal después del Vaticano.": "立ち食いか歩道で。チプロ駅の近くで、ヴァチカンの後にぴったり。",
 "Panadería histórica con pizza blanca y roja al corte, y pan de primera.": "白と赤の切り売りピッツァと極上のパンがある老舗パン屋。",

@@ -509,7 +509,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "No reserva: andá temprano.": "不接受预订：早点去。",
 "Pizzería popular a pasos de Piazza Navona, con pizza finita y precios de barrio.": "纳沃纳广场附近的平价披萨店，薄底披萨，街坊价格。",
 "Hay fila, pero las mesas rotan rápido.": "要排队，但翻台很快。",
-"Pizza al corte": "切片披萨",
 "La pizza al corte más famosa de Roma, de Gabriele Bonci, con combinaciones que cambian todo el tiempo.": "罗马最有名的切片披萨，出自加布里埃莱·邦奇之手，配料不断变化。",
 "Se come de pie o en la vereda. Queda cerca de la estación Cipro, ideal después del Vaticano.": "站着吃或在人行道上吃。靠近Cipro站，参观完梵蒂冈后去正好。",
 "Panadería histórica con pizza blanca y roja al corte, y pan de primera.": "老字号面包店，有白披萨和红披萨切片，面包一流。",

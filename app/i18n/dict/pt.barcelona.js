@@ -328,7 +328,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Mediados de agosto": "Meados de agosto",
 "Festa Major de Gràcia": "Festa Major de Gràcia",
 "Los vecinos decoran sus calles con temas distintos y compiten: hay música, comida y fiesta durante una semana.": "Os moradores decoram suas ruas com temas diferentes e competem: há música, comida e festa durante uma semana.",
-"11 de septiembre": "11 de setembro",
 "Diada de Cataluña": "Diada da Catalunha",
 "La fiesta nacional de Cataluña, con banderas en los balcones y grandes marchas.": "A festa nacional da Catalunha, com bandeiras nas sacadas e grandes passeatas.",
 "Alrededor del 24 de septiembre": "Por volta de 24 de setembro",

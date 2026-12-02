@@ -8,6 +8,7 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 
 ## Últimos cambios
 
+- 02/12 · #272 · Nueva York, ciudad 15: 237 lugares ubicados con OpenStreetMap en 9 zonas de Manhattan y los otros 4 distritos, 10 grupos de líneas de subte con 579 estaciones, ayuda (policía, hospitales, 6 consulados), "Hoy" con agenda fija, traducciones a los 7 idiomas, fotos de 154 lugares revisadas, tema propio (verde de la Estatua de la Libertad) e intro con rascacielos y manzanas. Arreglado de paso: el conversor de monedas fallaba en una ciudad que usa dólares.
 - 02/12 · #265 · Bangkok suma 11 lugares de todos los días en las zonas turísticas: 6 7-Eleven (Khao San, Maha Rat, Chit Lom, Sukhumvit Soi 4, Talat Noi y Silom) y 5 supermercados (2 Villa Market y 3 Lotus's), y el botón "cerca mío" busca también supermercados.
 - 02/12 · #268 · Parque Chas con fotos (laberinto, fuente y 4 plazas) y la Plaza Jamaica nueva; el laberinto quedó una sola vez (estaba repetido).
 - 01/12 · #264 · Buenos Aires suma el barrio Parque Chas: el laberinto, la fuente, cinco plazas (con los nombres que usan los vecinos), La Vuelta Café, MalaTesta Libros, bares de vinos, la Feria de la Fuente, un club y almacenes, kioscos y supermercados del barrio (tipos nuevos).
@@ -17,7 +18,6 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 - 30/11 · #254 · Londres: 21 fotos más revisadas a ojo (The O2, el andén 9¾, pubs, hostels, tours y paseos), de 136 a 157 de 167 lugares.
 - 30/11 · #255 · Pekín: 38 fotos más, revisadas una por una (restaurantes, tiendas, hoteles, templos y parques): de 95 a 133 lugares con foto.
 - 30/11 · #246 · Londres, ciudad 13: 167 lugares ubicados con OpenStreetMap, 13 líneas de metro con 436 estaciones (Wikidata), ayuda, 10 consulados de la lista oficial británica, "Hoy", traducciones a los 7 idiomas, 136 fotos, colores de niebla y colectivo rojo e intro propia (London Eye, Big Ben, colectivo de dos pisos y lluvia). Regla nueva para traducir "Hoy (día) no: suele cerrar…" en todas las ciudades.
-- 28/11 · #249 · Pekín con más para hacer: 57 lugares y actividades nuevos (teatros, ópera, museos para chicos, parques, caminatas, esquí, paseos, bares con música, librerías y comida), de 165 a 222 lugares y de 67 a 95 con foto; acrobacia diaria en "Hoy".
 
 ## Decidido
 
@@ -60,6 +60,7 @@ Todas tienen la misma estructura: lugares en 9 categorías, mapa con puntos de a
 | Pekín | 222 | Agenda fija (bandera, flores del Día Nacional y acrobacia) | `docs/fuentes-pekin.md` | Fotos de 89 lugares (sobre todo restaurantes, bares y tours); límites de barrios y capas de zonas; revisar la regla de ingreso sin visa (vence el 31/12/2026) |
 | Londres | 167 | Agenda fija (mercados de Columbia Road y Maltby Street) | `docs/fuentes-londres.md` | Confirmar a mano en tfl.gov.uk lo de pagar el transporte (la web bloquea a los robots); fotos de 10 restaurantes y bares (no hay libres); capas de zonas |
 | Bangkok | 205 | Agenda fija (mercado de Chatuchak, Amphawa y muay thai en Rajadamnern) | `docs/fuentes-bangkok.md` | Fotos de 113 lugares (sobre todo restaurantes, bares, hoteles y tours); confirmar a mano cómo se paga el BTS, la tarjeta TDAC y las estadías sin visa de Argentina, Brasil, Chile y Perú; capas de zonas y límites de barrios |
+| Nueva York | 237 | Agenda fija (Smorgasburg, TKTS, jazz de los lunes en el Village Vanguard, pistas de patinaje de invierno) | `docs/fuentes-nuevayork.md` | Fotos de 83 lugares (sobre todo tiendas, bodegas, supermercados y tours); confirmar las ubicaciones de Grand Central, Penn Station, Port Authority y Whitehall en el mapa de ayuda; consulados de Chile, Colombia y Uruguay (van como búsqueda) |
 
 La cantidad de lugares se contó el 19/11/2026 desde `data/` (lista `places` de cada ciudad). Las agendas automáticas las baja `.github/workflows/publicar-guia.yml` dos veces por día con los scripts de `herramientas/`. Solo Buenos Aires tiene las 6 capas de zonas del mapa.
 

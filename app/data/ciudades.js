@@ -34,5 +34,7 @@ window.GUIA_CIUDADES = [
   { id: "londres", name: "Londres", country: "Reino Unido", flag: "🇬🇧", letra: "Libre+Caslon+Text:wght@700",
     files: ["londres", "londres-coords", "londres-extra", "londres-zones", "londres-lugares", "londres-hoy", "londres-local"] },
   { id: "bangkok", name: "Bangkok", country: "Tailandia", flag: "🇹🇭", letra: "Prompt:wght@600;700",
-    files: ["bangkok", "bangkok-coords", "bangkok-extra", "bangkok-zones", "bangkok-lugares", "bangkok-hoy", "bangkok-local"] }
+    files: ["bangkok", "bangkok-coords", "bangkok-extra", "bangkok-zones", "bangkok-lugares", "bangkok-hoy", "bangkok-local"] },
+  { id: "nuevayork", name: "Nueva York", country: "Estados Unidos", flag: "🇺🇸", letra: "Oswald:wght@500;600",
+    files: ["nuevayork", "nuevayork-coords", "nuevayork-extra", "nuevayork-zones", "nuevayork-lugares", "nuevayork-hoy", "nuevayork-local"] }
 ];

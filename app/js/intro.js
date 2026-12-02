@@ -147,6 +147,26 @@
         '<path d="M300 212H326L332 236H300Z" fill="#0e2f33" opacity=".75"/><rect x="246" y="220" width="40" height="6" rx="3" fill="#fff" opacity=".85"/>' +
         '<circle cx="252" cy="256" r="11" fill="#0e2f33"/><circle cx="252" cy="256" r="4" fill="#f3e6d8"/><circle cx="330" cy="256" r="11" fill="#0e2f33"/><circle cx="330" cy="256" r="4" fill="#f3e6d8"/></g></g>';
       return s;
+    },
+    /* Nueva York (tarjeta #272): la luna, los rascacielos que suben uno tras otro (el Empire State en el medio, con su antena),
+       el Puente de Brooklyn que se dibuja, el East River y un taxi amarillo que cruza. */
+    nuevayork: () => {
+      const edif = (x, w, h, n, c) => { let p = '<g class="a-sube" style="' + D(.1 + n) + '"><rect x="' + x + '" y="' + (230 - h) + '" width="' + w + '" height="' + h + '" fill="' + c + '"/><g fill="#ffd98a" opacity=".7">';
+        for (let y = 236 - h; y < 222; y += 14) for (let xx = x + 5; xx < x + w - 6; xx += 10) if ((xx * 7 + y * 3) % 5 > 1) p += '<rect x="' + xx + '" y="' + y + '" width="4" height="6"/>';
+        return p + "</g></g>"; };
+      let s = '<circle class="a-amanece" style="' + D(0) + '" cx="318" cy="64" r="26" fill="#e8eef5" opacity=".9"/>';
+      s += edif(24, 42, 110, .1, "#2a3a52") + edif(70, 36, 150, .2, "#33465f") + edif(276, 40, 128, .18, "#2a3a52") + edif(320, 52, 96, .08, "#33465f");
+      s += '<g class="a-sube" style="' + D(.12) + '"><path d="M164 230V112H174V92H184V70H196V40H200V18H202V40H206V70H218V92H228V112H238V230Z" fill="#3e5674"/><g fill="#ffd98a" opacity=".75">';
+      for (let y = 120; y < 222; y += 14) for (let x = 170; x < 232; x += 10) if ((x + y) % 3) s += '<rect x="' + x + '" y="' + y + '" width="4" height="6"/>';
+      s += '</g></g><g class="a-sube" style="' + D(.25) + '"><path d="M114 230V100Q132 70 150 100V230Z" fill="#46617f"/><path d="M118 100Q132 78 146 100M122 88Q132 72 142 88" fill="none" stroke="#dfe6ee" stroke-width="2"/><path d="M132 74V52" stroke="#dfe6ee" stroke-width="2.4"/></g>';
+      s += '<g fill="none" stroke="#dfe6ee" stroke-width="3" stroke-linecap="round"><path class="a-draw" style="' + D(.5) + '" pathLength="1" d="M0 250H400"/>' +
+        '<path class="a-draw" style="' + D(.6) + '" pathLength="1" d="M90 250V206M86 206H94M310 250V206M306 206H314"/>' +
+        '<path class="a-draw" style="' + D(.7) + '" pathLength="1" stroke-width="1.6" d="M0 236Q45 246 90 208Q200 252 310 208Q355 246 400 236"/></g>';
+      s += '<g class="a-agua" style="' + D(.35) + '" fill="none" stroke="#7ec9b8" stroke-width="4" stroke-linecap="round"><path d="M-40 270q20-10 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0"/><path d="M-20 288q20-10 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0" opacity=".6"/></g>';
+      s += '<g class="a-tren" style="' + D(.3) + '"><path d="M150 248V236Q150 230 156 230H170L178 220H214L224 230H244Q250 230 250 236V248Z" fill="#f2b705"/><rect x="190" y="214" width="16" height="6" rx="1" fill="#1a2029"/>' +
+        '<path d="M182 223H196V230H176ZM200 223H213L220 230H200Z" fill="#1a2029" opacity=".8"/><rect x="150" y="238" width="100" height="3" fill="#1a2029" opacity=".5"/>' +
+        '<circle cx="170" cy="249" r="8" fill="#1a2029"/><circle cx="230" cy="249" r="8" fill="#1a2029"/></g>';
+      return s;
     }
   };
 
@@ -170,10 +190,12 @@
     /* Londres: paraguas rojos que se van volando, como el de Mary Poppins */
     londres: '<path d="M1 10A9 9 0 0 1 19 10Q16.8 8.4 14.5 10 12.2 8.4 10 10 7.8 8.4 5.5 10 3.2 8.4 1 10Z" fill="#c8102e" stroke="#fff" stroke-width=".8"/><path d="M10 10V17Q10 19.2 7.8 19.2" fill="none" stroke="#f2efe6" stroke-width="1.6" stroke-linecap="round"/>',
     /* Bangkok: flores de frangipani, las de las guirnaldas de los templos, que salen para todos lados */
-    bangkok: '<g fill="#fff" stroke="#ff9bc6" stroke-width=".8"><ellipse cx="10" cy="5" rx="3.2" ry="5"/><ellipse cx="10" cy="5" rx="3.2" ry="5" transform="rotate(72 10 10)"/><ellipse cx="10" cy="5" rx="3.2" ry="5" transform="rotate(144 10 10)"/><ellipse cx="10" cy="5" rx="3.2" ry="5" transform="rotate(216 10 10)"/><ellipse cx="10" cy="5" rx="3.2" ry="5" transform="rotate(288 10 10)"/></g><circle cx="10" cy="10" r="2.6" fill="#ffb88a"/>'
+    bangkok: '<g fill="#fff" stroke="#ff9bc6" stroke-width=".8"><ellipse cx="10" cy="5" rx="3.2" ry="5"/><ellipse cx="10" cy="5" rx="3.2" ry="5" transform="rotate(72 10 10)"/><ellipse cx="10" cy="5" rx="3.2" ry="5" transform="rotate(144 10 10)"/><ellipse cx="10" cy="5" rx="3.2" ry="5" transform="rotate(216 10 10)"/><ellipse cx="10" cy="5" rx="3.2" ry="5" transform="rotate(288 10 10)"/></g><circle cx="10" cy="10" r="2.6" fill="#ffb88a"/>',
+    /* Nueva York: manzanas rojas que caen, por "la Gran Manzana" */
+    nuevayork: '<path d="M10 5.5C6.5 3 1.5 4.5 1.5 10.5 1.5 16 5.5 19.5 8 19 9 18.8 9.5 18.4 10 18.4 10.5 18.4 11 18.8 12 19 14.5 19.5 18.5 16 18.5 10.5 18.5 4.5 13.5 3 10 5.5Z" fill="#d8322a" stroke="#fff" stroke-width=".7"/><path d="M10 5.5Q10 2.5 11.5 1" fill="none" stroke="#5a3a1e" stroke-width="1.4" stroke-linecap="round"/><path d="M11 3.2Q14.5 1 16 3.4 13 5 11 3.2Z" fill="#3f9b4a"/>'
   };
   /* Cómo se mueven: "cae" (con gravedad, como monedas tiradas), "sube" (como burbujas) o "explota" (para todos lados). */
-  const MOV = { roma: "cae", rio: "sube", amsterdam: "cae", paris: "explota", madrid: "explota", berlin: "explota", caba: "explota", barcelona: "explota", bogota: "explota", lisboa: "cae", tokio: "cae", pekin: "sube", londres: "sube", bangkok: "explota" };
+  const MOV = { roma: "cae", rio: "sube", amsterdam: "cae", paris: "explota", madrid: "explota", berlin: "explota", caba: "explota", barcelona: "explota", bogota: "explota", lisboa: "cae", tokio: "cae", pekin: "sube", londres: "sube", bangkok: "explota", nuevayork: "cae" };
 
   const nombreCiudad = id => {
     const c = (window.GUIA_CIUDADES || []).find(x => x.id === id);
