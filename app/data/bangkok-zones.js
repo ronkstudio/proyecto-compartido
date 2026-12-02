@@ -100,7 +100,7 @@ window.CITY_ZONES.bangkok = {
     { icon: "💊", name: "Farmacias", desc: "Farmacias cerca, en el mapa.", href: "https://www.google.com/maps/search/?api=1&query=pharmacy+Bangkok" },
     { icon: "🛂", name: "Encontrar mi embajada", desc: "Busca embajadas en el mapa.", href: "https://www.google.com/maps/search/?api=1&query=embassy+Bangkok" }
   ],
-  nearby: [["💊", "Farmacia", "ร้านขายยา pharmacy"], ["🏧", "Cajero", "ATM"], ["🏪", "Almacén 24 horas", "7-Eleven"], ["🧺", "Lavandería", "laundry"], ["🚻", "Baño", "ห้องน้ำ toilet"], ["💆", "Masaje", "Thai massage"]],
+  nearby: [["💊", "Farmacia", "ร้านขายยา pharmacy"], ["🏧", "Cajero", "ATM"], ["🏪", "Almacén 24 horas", "7-Eleven เซเว่น convenience store"], ["🛒", "Supermercado", "ซูเปอร์มาร์เก็ต supermarket"], ["🧺", "Lavandería", "laundry"], ["🚻", "Baño", "ห้องน้ำ toilet"], ["💆", "Masaje", "Thai massage"]],
 
   barrios: {}
 };

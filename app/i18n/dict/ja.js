@@ -1863,6 +1863,7 @@ window.I18N_FULL = {
 "Chinatown": "Chinatown",
 "Arquitectura": "建築",
 "Hotel boutique": "ブティックホテル",
+"7-Eleven": "7-Eleven",
 "carne": "肉",
 "reserva": "要予約",
 "clásico": "定番",

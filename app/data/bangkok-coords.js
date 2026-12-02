@@ -192,5 +192,16 @@ window.CITY_COORDS.bangkok = {
   "emporium": [13.73020, 100.56889],
   "platinum-fashion-mall": [13.75001, 100.53939],
   "elephants-world": [14.13828, 99.32327],
-  "the-oriental-spa": [13.72389, 100.51415]
+  "the-oriental-spa": [13.72389, 100.51415],
+  "7-eleven-charoen-krung-talat-noi": [13.73314, 100.51434],
+  "7-eleven-chit-lom": [13.74733, 100.54431],
+  "7-eleven-khao-san-road": [13.75941, 100.49595],
+  "7-eleven-maha-rat": [13.75609, 100.48950],
+  "7-eleven-silom": [13.72345, 100.52043],
+  "7-eleven-sukhumvit-soi-4": [13.73915, 100.55283],
+  "lotus-s-charoen-nakhon": [13.72637, 100.50845],
+  "lotus-s-rama-i": [13.74818, 100.52453],
+  "lotus-s-yaowarat": [13.74176, 100.50843],
+  "villa-market-lang-suan": [13.73883, 100.54256],
+  "villa-market-sukhumvit-soi-11": [13.74524, 100.55628]
 };
