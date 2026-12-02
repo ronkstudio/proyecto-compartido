@@ -1,0 +1,932 @@
+1|New York
+2|Monumenti, musei, parchi e quartieri
+3|Pizza, delis, street food e ristoranti
+4|Bar, jazz, terrazze e musica dal vivo
+5|Battelli, passeggiate e punti panoramici
+6|Gite fuori città in giornata
+7|Ostelli, hotel e lusso
+8|Mercati, librerie, negozi e supermercati
+9|Stadi, parchi per correre e bici
+10|Teatro di Broadway, spettacoli e idee con i bambini
+11|Dove è nata la città
+12|Wall Street, il Memoriale dell'11 settembre, il One World Trade Center, il porto di South Street e i traghetti per la Statua della Libertà.
+13|Hotel moderni e tranquilli di sera; buona metro per ovunque.
+14|SoHo e Chinatown
+15|Negozi, ciottoli e dim sum
+16|Gli edifici in ghisa di SoHo, Little Italy, le strade affollate di Chinatown e Canal Street.
+17|Centrale e vivace; alcuni hotel di design.
+18|East Village e Lower East Side
+19|Il quartiere degli immigrati e del punk
+20|Delis storici, piccoli bar, musica dal vivo, St. Marks Place e il Tenement Museum.
+21|Ideale per uscire la sera; può essere rumoroso.
+22|Greenwich Village e Chelsea
+23|Bohème, jazz e la High Line
+24|Washington Square, i jazz club, il West Village, il Meatpacking, la High Line e il Chelsea Market.
+25|Bello da girare a piedi e con tanta scelta per mangiare.
+26|Grattacieli e Broadway
+27|Times Square, i teatri di Broadway, l'Empire State, il Rockefeller Center, Grand Central, la Quinta Strada e il MoMA.
+28|Il più pratico per una prima visita, anche se affollato.
+29|Il polmone di Manhattan
+30|Laghi, ponti, prati, lo zoo, la giostra e la terrazza di Bethesda.
+31|Gli hotel intorno hanno le viste migliori.
+32|Residenziale e con musei
+33|Il Museo di Storia Naturale, il Lincoln Center, deli classici e il fiume Hudson.
+34|Tranquillo, adatto alle famiglie e vicino a Central Park.
+35|Il Miglio dei Musei
+36|Il Met, il Guggenheim, la Frick, Madison Avenue ed eleganti palazzi.
+37|Elegante e tranquillo; pochi hotel economici.
+38|Harlem e il nord
+39|Gospel, soul food e jazz
+40|L'Apollo Theater, ristoranti di cucina afroamericana, il Miglio dei Musei a El Barrio e The Cloisters.
+41|Più economico, con buona metro per il centro.
+42|Brooklyn
+43|Quartieri con personalità
+44|Il distretto dei ponti, dei parchi e dei quartieri vivaci.
+45|Più tranquillo ed economico di Manhattan, con buona metro.
+46|Queens
+47|Mille paesi in un distretto
+48|Il distretto più vario, con cucina da tutto il mondo.
+49|Economico e vicino agli aeroporti.
+50|Il Bronx
+51|Baseball e giardini
+52|Il distretto dello stadio degli Yankees, dell'Orto Botanico e dello zoo.
+53|Da visitare di giorno.
+54|Staten Island
+55|Dall'altra parte della baia
+56|Ci si arriva con il traghetto gratuito, con vista sulla Statua della Libertà.
+57|New York in 1 giorno
+58|Entra da sud e cammina fino a Bethesda Terrace.
+59|Prenota l'orario del tramonto.
+60|Parti presto: il traghetto passa anche da Ellis Island.
+61|Attraversalo a piedi verso Brooklyn.
+62|Per uno spettacolo di Broadway la sera stessa.
+63|Una giornata a Brooklyn
+64|Ponti, parchi, pizza e quartieri vivaci.
+65|New York gratis
+66|Passa davanti alla Statua della Libertà.
+67|I dinosauri e la balena azzurra.
+68|Bronx – Lower Manhattan e Brooklyn (per la Settima Avenue e Broadway)
+69|Times Square, Penn Station, Christopher St (Village), South Ferry (traghetto per Staten Island) e l'Upper West Side
+70|Bronx – Lower Manhattan e Brooklyn (per Lexington Avenue)
+71|Grand Central, Union Square, Brooklyn Bridge, Wall Street, il Met e l'Upper East Side, Yankee Stadium (4)
+72|Hudson Yards – Flushing
+73|Hudson Yards, Times Square, Grand Central e il Queens (Citi Field, Flushing)
+74|Inwood e Queens – Brooklyn (per l'Ottava Avenue)
+75|Columbus Circle, Penn Station, il World Trade Center, l'aeroporto JFK (A + AirTrain, E + AirTrain)
+76|Bronx e Queens – Brooklyn (per la Sesta Avenue)
+77|Rockefeller Center, Bryant Park, Herald Square, West 4th St (Village) e Coney Island (D e F)
+78|Queens – Brooklyn (per Broadway)
+79|Times Square, Union Square, Canal Street, Coney Island (N e Q) e Astoria
+80|Queens – Lower Manhattan
+81|Lower East Side, Chinatown e Wall Street
+82|Chelsea – Brooklyn (Canarsie)
+83|Chelsea, Union Square, East Village e Williamsburg (Bedford Av)
+84|Queens – Brooklyn
+85|Collega il Queens con Williamsburg e il centro di Brooklyn senza passare da Manhattan
+86|Navette
+87|Times Square – Grand Central, la più usata
+88|OMNY: appoggia la carta o il telefono
+89|In metro e in autobus paghi appoggiando sul lettore una carta di credito o debito contactless, o il telefono con il portafoglio digitale. Non serve comprare niente prima.
+90|Tetto settimanale
+91|Se usi sempre la stessa carta o lo stesso telefono, dopo un certo numero di corse nella settimana il resto è gratis. Per questo conviene non cambiare carta.
+92|Senza carta bancaria
+93|Nelle macchinette delle stazioni e in molte edicole si vende la carta OMNY, ricaricabile in contanti.
+94|MetroCard
+95|La vecchia tessera gialla non si vende più dal 2026.
+96|2 dicembre 2026, con il sito ufficiale della MTA e le notizie sulla fine della MetroCard. Se qualcosa non corrisponde, valgono i cartelli delle stazioni.
+97|Funziona tutta la notte
+98|La metro di New York funziona 24 ore su 24, ma di notte passa meno spesso e alcune linee cambiano percorso.
+99|Locale ed espresso
+100|Molte linee hanno treni locali, che fermano in tutte le stazioni, ed espressi, che ne saltano alcune. Guarda il cartello del treno e la mappa prima di salire.
+101|Uptown e downtown
+102|A Manhattan le banchine indicano Uptown (verso nord) o Downtown (verso sud), e a volte ogni direzione ha un ingresso diverso dalla strada.
+103|Cambi dell'ultimo minuto
+104|Nei fine settimana ci sono molti lavori che cambiano i percorsi: guarda i cartelli in stazione o l'app ufficiale.
+105|Traghetti
+106|Gratuito, attraversa la baia e passa davanti alla Statua della Libertà. Parte da Whitehall, sulla punta di Manhattan.
+107|NYC Ferry
+108|Battelli che collegano Manhattan con Brooklyn, il Queens e il Bronx via acqua, allo stesso prezzo della metro. Bello per vedere la città.
+109|JFK
+110|L'AirTrain collega i terminal con la metro (linee A ed E) e con il treno LIRR a Jamaica. L'AirTrain si paga a parte all'uscita.
+111|LaGuardia (LGA)
+112|Non c'è treno: l'autobus Q70 LaGuardia Link è gratuito e ti porta alla metro a Jackson Heights.
+113|Newark (EWR)
+114|È nel New Jersey. L'AirTrain ti porta alla stazione ferroviaria dell'aeroporto, e da lì NJ Transit o Amtrak arrivano a Penn Station.
+115|Prendi il taxi solo alla fila ufficiale di ogni terminal. Da JFK a Manhattan c'è una tariffa fissa; dagli altri aeroporti va a tassametro.
+116|Si fermano con la mano. La luce sul tetto accesa vuol dire che è libero. Vanno a tassametro e accettano la carta.
+117|Uber e Lyft
+118|Funzionano in tutta la città. Negli aeroporti hanno un punto di ritrovo dedicato.
+119|Citi Bike
+120|Bici pubbliche a Manhattan, Brooklyn e Queens. Si pagano con l'app, a corsa o a giornata.
+121|La griglia
+122|Sopra la 14ª strada, a Manhattan, le avenue vanno da nord a sud e le strade da est a ovest, numerate. Orientarsi è facilissimo.
+123|Distanze
+124|Venti strade sono più o meno un chilometro e mezzo; tra le avenue la distanza è molto maggiore.
+125|Rispetta il semaforo pedonale: le auto girano anche quando hai la precedenza.
+126|Polizia, ambulanza e vigili del fuoco
+127|Informazioni e reclami del comune (non per le emergenze)
+128|Linea di aiuto per crisi di salute mentale
+129|Una città sicura da girare
+130|Le zone turistiche di New York sono sicure di giorno e di notte, e c'è sempre tanta gente in strada.
+131|Comunque, fai attenzione a telefono e portafoglio in metro, a Times Square e nei posti affollati.
+132|Di notte, in metro, sali sul vagone del capotreno o dove c'è più gente.
+133|A Times Square, i personaggi in costume e chi regala CD poi ti chiedono soldi per la foto o il CD.
+134|Compra i biglietti per la Statua della Libertà solo sul sito ufficiale del traghetto: a Battery Park ci sono venditori che offrono giri che non scendono sull'isola.
+135|I biglietti di Broadway comprali al botteghino del teatro, sul sito ufficiale o al TKTS, non dai bagarini per strada.
+136|Clima
+137|In inverno fa molto freddo e può nevicare: porta cappotto, berretto e guanti.
+138|In estate ci sono giornate molto calde e umide: bevi acqua e approfitta dei musei con l'aria condizionata.
+139|In estate e in autunno possono esserci forti temporali: controlla le previsioni.
+140|Leggi e usanze
+141|Per bere alcolici bisogna avere 21 anni: nei bar chiedono un documento.
+142|Non si può bere alcol per strada né nei parchi.
+143|Porta il passaporto o una copia: lo chiedono nei bar e nelle discoteche.
+144|Per entrare negli Stati Uniti
+145|Paesi del Visa Waiver Program
+146|Spagna, Italia, Cile e altri paesi del programma entrano senza visto fino a 90 giorni, per turismo, con un'autorizzazione ESTA da richiedere online prima del viaggio, sul sito ufficiale del governo degli Stati Uniti.
+147|Visto turistico
+148|La maggior parte dei paesi dell'America Latina (tra cui Argentina, Brasile, Colombia, Messico, Perù e Uruguay) ha bisogno del visto turistico, da richiedere su appuntamento all'ambasciata o al consolato degli Stati Uniti. Controlla i requisiti sul loro sito prima di partire.
+149|Siti falsi
+150|Molti siti fanno pagare di più l'ESTA o la compilazione del modulo per il visto: usa solo quelli ufficiali, che finiscono in .gov.
+151|Dollaro statunitense (USD).
+152|Si paga con carta quasi ovunque, anche contactless. Alcuni posti piccoli accettano solo contanti.
+153|Tasse
+154|I prezzi in vetrina e sui menu non includono le tasse: si aggiungono al momento di pagare.
+155|Nei ristoranti e nei bar si lascia la mancia, che fa parte dello stipendio di chi ti serve: di solito tra il 18 e il 20 % del conto. Anche nei taxi e dal parrucchiere.
+156|I bancomat applicano una commissione alle carte estere; meglio quelli delle banche.
+157|Il ritmo
+158|Sul marciapiede si cammina veloci e a destra. Se vuoi fermarti a guardare la mappa o fare una foto, spostati di lato.
+159|I ristoranti famosi si prenotano in anticipo tramite app o siti web.
+160|Bodegas
+161|I negozietti all'angolo, aperti fino a tardi, si chiamano bodegas o deli: hanno caffè, panini e un po' di tutto.
+162|Pizza al trancio, bagel con formaggio cremoso, pastrami, cheesecake, hot dog dei carretti e cucina da tutto il mondo nel Queens.
+163|Da aprile a giugno e da settembre a novembre è il periodo migliore: temperature piacevoli e parchi bellissimi.
+164|Luglio e agosto sono caldi e umidi, con tante attività gratuite all'aperto.
+165|Fa molto freddo, ma dicembre ha le luci, le vetrine e le piste di pattinaggio.
+166|120 V. Le prese hanno due lamelle piatte (e a volte una tonda). Porta un adattatore.
+167|L'acqua del rubinetto di New York è buona e si può bere.
+168|Si parla inglese, e in molti quartieri anche spagnolo.
+169|Ci sono pochi bagni pubblici: usa quelli dei grandi parchi, delle biblioteche, dei musei e dei grandi negozi.
+170|Fuori New York
+171|Passaporto di New York
+172|Segna i posti che hai visitato e guadagna timbri: musei, pizza, jazz, Broadway, punti panoramici…
+173|Nottambuli a New York
+174|🎷 Jazz, bar e Broadway
+175|Nessuna stazione della metro vicina: meglio in autobus, traghetto o taxi
+176|Cosa cerchi? Pizza, musei, Broadway, punti panoramici…
+177|Es.: Central Park, Empire State, Ponte di Brooklyn…
+178|Es.: Midtown, SoHo, Brooklyn…
+179|Es.: Aerolíneas Argentinas, American, Delta…
+180|Broadway
+181|dollari
+182|Importo in dollari
+183|Fino al centro (Times Square)
+184|Dall'aeroporto JFK
+185|Dall'aeroporto LaGuardia
+186|Dall'aeroporto di Newark
+187|Aeroporto JFK
+188|Aeroporto LaGuardia
+189|Aeroporto di Newark
+190|MTA (metro e autobus)
+191|Percorsi, modifiche e come pagare
+192|Da JFK, l'AirTrain ti porta alla metro (linee A ed E) o al treno LIRR a Jamaica, che arriva più in fretta a Penn Station.
+193|Da LaGuardia non c'è treno: l'autobus Q70 LaGuardia Link è gratuito fino alla metro a Jackson Heights.
+194|Da Newark, l'AirTrain ti porta alla stazione dell'aeroporto, e da lì il treno NJ Transit va a Penn Station.
+195|Prendi il taxi solo alla fila ufficiale: non accettare mai chi ti offre un passaggio dentro il terminal.
+196|Uno dei grandi operatori di telefonia mobile
+197|Un altro grande operatore, con piani prepagati
+198|La cosa più facile è una eSIM da viaggio comprata prima di partire: sei connesso appena atterri.
+199|Nei negozi degli operatori e in alcune farmacie vendono SIM prepagate.
+200|C'è wifi gratis in molte stazioni della metro, parchi, biblioteche e caffè.
+201|Quasi tutto si paga con carta contactless, anche la metro.
+202|Tieni un po' di contanti per le mance e le bancarelle.
+203|Se il lettore ti propone di addebitare nella tua valuta, scegli di pagare in dollari.
+204|Metro, traghetti, aeroporti e app
+205|MTA
+206|Percorsi e modifiche del giorno, sul sito ufficiale
+207|Percorsi dei traghetti
+208|Passi il tornello appoggiando la carta contactless o il telefono: usa sempre la stessa per arrivare al tetto settimanale.
+209|La metro funziona tutta la notte, ma nei fine settimana ci sono modifiche per lavori.
+210|Il traghetto per Staten Island è gratuito e passa davanti alla Statua della Libertà.
+211|Metro, traghetti, aeroporti e taxi
+212|Non conviene in città: il traffico è lento, parcheggiare costa carissimo e la metro arriva ovunque. Per uscire da New York, meglio treno o pullman.
+213|Per guidare basta la tua patente valida per un periodo; molte agenzie chiedono anche il Permesso Internazionale di Guida.
+214|Su ponti e tunnel si paga il pedaggio elettronico: chiedi all'agenzia come viene addebitato.
+215|L'app ufficiale di metro e autobus: percorsi, modifiche e quando arriva il prossimo.
+216|Come arrivare in metro, autobus, traghetto o bici, passo dopo passo.
+217|Auto con app in tutta la città.
+218|Un'altra app per chiamare un'auto.
+219|Percorsi in metro, autobus e a piedi.
+220|MTA: modifiche al servizio
+221|Lavori e deviazioni di metro e autobus.
+222|⭐ I consigli della settimana. Per altri programmi, guarda il calendario ufficiale del turismo di New York: verifica prima di andare.
+223|Turismo di New York: cosa fare (sito ufficiale)
+224|Parchi di New York: eventi
+225|New York ha tre grandi aeroporti: JFK, nel Queens, per la maggior parte dei voli internazionali; LaGuardia (LGA), sempre nel Queens, per i voli nazionali; e Newark (EWR), nel New Jersey. Controlla dove arriva il tuo volo: cambia il modo di raggiungere l'hotel.
+226|Uptown / Downtown (verso nord / verso sud, in metro)
+227|Da asporto, per favore
+228|🛬 Come arrivare da JFK, LaGuardia o Newark al tuo alloggio
+229|💳 Come pagare la metro con la carta o il telefono
+230|🛂 Visto o ESTA: cosa ti serve per entrare
+231|David Rubenstein Atrium (Lincoln Center)
+232|Centro visitatori del Lincoln Center, con informazioni e biglietti scontati.
+233|Centro visitatori The Dairy (Central Park)
+234|Mappe e aiuto per girare Central Park.
+235|Chiosco visitatori di Roosevelt Island
+236|Informazioni sull'isola, all'uscita della funivia.
+237|Polizia di Times Square
+238|Posto di polizia in mezzo a Times Square.
+239|Distretto di polizia Midtown North
+240|Distretto di polizia Midtown South
+241|17° distretto di polizia
+242|Distretto di polizia di Central Park
+243|1° distretto di polizia (Lower Manhattan)
+244|6° distretto di polizia (Greenwich Village)
+245|9° distretto di polizia (East Village)
+246|20° distretto di polizia (Upper West Side)
+247|NYC Health + Hospitals/Bellevue
+248|Ospedale pubblico con pronto soccorso.
+249|NYU Langone Health - Tisch Hospital
+250|NewYork-Presbyterian Lower Manhattan Hospital
+251|Mount Sinai West
+252|NewYork-Presbyterian / Weill Cornell
+253|Lenox Hill Hospital
+254|The Mount Sinai Hospital
+255|NYC Health + Hospitals/Harlem
+256|Consolato generale d'Argentina
+257|Consolato generale del Brasile
+258|Consolato generale di Spagna
+259|Consolato generale d'Italia
+260|Consolato generale del Messico
+261|Consolato generale del Perù
+262|Treni Metro-North per la valle dell'Hudson e metro 4, 5, 6, 7 e S.
+263|Penn Station
+264|Treni LIRR, NJ Transit e Amtrak (per Newark, Filadelfia e Long Island).
+265|Terminal degli autobus Port Authority
+266|Autobus a lunga percorrenza e per il New Jersey.
+267|Terminal del traghetto di Staten Island (Whitehall)
+268|Il traghetto gratuito per Staten Island.
+269|Emergenze: 911
+270|Polizia, ambulanza e vigili del fuoco, in inglese e con interpreti in spagnolo.
+271|Città di New York: 311
+272|Informazioni e reclami del comune (non per le emergenze).
+273|Consolato generale del Cile
+274|Cercalo sulla mappa e verifica l'indirizzo sul sito ufficiale.
+275|Consolato generale di Colombia
+276|Consolato generale dell'Uruguay
+277|Bodega o deli
+278|Topo da museo
+279|4 musei
+280|Pizza newyorkese
+281|3 pizzerie
+282|Pastrami e bagel
+283|2 deli classici
+284|Serata jazz
+285|Un jazz club
+286|Luci di Broadway
+287|Sull'acqua
+288|Un giro in barca o in traghetto
+289|2 belvedere o terrazze
+290|Respirando verde
+291|4 parchi
+292|Newyorkese onorario
+293|Capodanno lunare
+294|Parate, draghi e petardi a Chinatown e a Flushing, nel Queens.
+295|17 marzo
+296|Parata di San Patrizio
+297|La parata più antica della città percorre la Quinta Strada, e i pub si riempiono di verde.
+298|Domenica di Pasqua
+299|Parata dei cappelli di Pasqua
+300|La gente passeggia sulla Quinta Strada, davanti a St. Patrick's, con cappelli vistosi.
+301|Una delle marce più grandi del mondo, con eventi per tutto il mese.
+302|Concerti gratuiti nei parchi
+303|Shakespeare in the Park, SummerStage e cinema all'aperto a Bryant Park e in altri parchi.
+304|4 luglio
+305|Giorno dell'Indipendenza
+306|Fuochi d'artificio sul fiume e la famosa gara di hot dog a Coney Island.
+307|Fine agosto e settembre
+308|US Open di tennis
+309|L'ultimo grande torneo dell'anno, a Flushing Meadows, nel Queens.
+310|Parata di Halloween del Village
+311|Migliaia di persone in costume sfilano sulla Sesta Strada; chiunque può unirsi travestito.
+312|Prima domenica di novembre
+313|Maratona di New York
+314|Attraversa i cinque distretti e finisce a Central Park: fare il tifo per strada è una festa.
+315|Quarto giovedì di novembre
+316|Parata del Ringraziamento di Macy's
+317|Palloni giganti tra l'Upper West Side e Midtown. La sera prima si vedono gonfiare accanto al Museo di Storia Naturale.
+318|Natale a New York
+319|L'albero del Rockefeller Center, le vetrine della Quinta Strada, le piste di pattinaggio e i mercatini di Natale.
+320|Capodanno a Times Square
+321|La palla di luci scende a mezzanotte. Per vederla bisogna arrivare molto presto e non si può uscire dal recinto.
+322|Mangiare a New York
+323|Il trancio grande e sottile che si piega a metà è il fast food della città.
+324|Mancia e tasse
+325|Al prezzo del menù si aggiungono tasse e mancia: il conto finale è parecchio più alto.
+326|I ristoranti alla moda si riempiono: prenota sul loro sito o app. In quelli più semplici si fa la fila.
+327|Cucina dal mondo
+328|Queens e Brooklyn hanno cucine di quasi tutti i paesi, spesso più economiche che a Manhattan.
+329|Chiama il 911 per ambulanza, polizia o vigili del fuoco.
+330|Molto cara
+331|L'assistenza medica negli Stati Uniti è carissima: viaggia con un'assicurazione che la copra.
+332|Urgenze minori
+333|Per qualcosa di lieve, i centri di assistenza immediata (urgent care) sono più rapidi ed economici del pronto soccorso di un ospedale.
+334|CVS, Walgreens e Duane Reade sono ovunque e vendono farmaci da banco.
+335|Smorgasburg: il mercato del cibo all'aperto del fine settimana, con decine di bancarelle
+336|Biglietti scontati per Broadway al TKTS di Times Square, per gli spettacoli del giorno stesso
+337|Il lunedì, la Vanguard Jazz Orchestra al Village Vanguard: una tradizione da decenni
+338|Winter Village a Bryant Park: pista di pattinaggio e mercatino di Natale
+339|La pista di pattinaggio del Rockefeller Center, con l'albero di Natale a dicembre
+340|Il simbolo della città e dell'arrivo di milioni di immigrati: una dama di rame su un'isola nel porto, con vista su tutta la punta di Manhattan.
+341|Ci si arriva solo con il traghetto ufficiale da Battery Park (Manhattan) o Liberty State Park (New Jersey). Diffida di chi vende biglietti per strada.
+342|La porta d'ingresso di milioni di immigrati tra il 1892 e il 1954. Oggi è un museo con le sale di ispezione originali.
+343|Si raggiunge con lo stesso traghetto della Statua della Libertà: insieme richiedono quasi un giorno intero.
+344|Il grattacielo art déco più amato della città, con osservatori in quota e vista a 360 gradi.
+345|Compra il biglietto in anticipo sul sito ufficiale e scegli una giornata limpida: con la nebbia non si vede nulla.
+346|L'osservatorio del Rockefeller Center: da qui si vede l'Empire State per intero, cosa impossibile dall'Empire State stesso.
+347|Per vedere la città di giorno e di notte con lo stesso biglietto, arriva poco prima del tramonto.
+348|Un osservatorio moderno con sale di specchi e pavimenti di vetro, in un grattacielo attaccato a Grand Central.
+349|È più un'esperienza che un osservatorio classico: pensalo per chi ama le cose moderne e le foto.
+350|L'osservatorio dell'edificio più alto della città, sulla punta sud di Manhattan, con vista sulla baia e sulla Statua della Libertà.
+351|Abbinalo al Memoriale dell'11 settembre, a pochi passi.
+352|Due enormi vasche con cascate, nel punto esatto delle Torri Gemelle, con i nomi delle vittime incisi sul bordo.
+353|È un luogo di lutto: si va con rispetto e in silenzio. La piazza è libera; il museo sotterraneo si paga a parte.
+354|Il grande parco della città: laghi, ponti, prati, un castello e sentieri per perdersi mezza giornata senza lasciare Manhattan.
+355|È enorme: scegli una parte (il sud, con Bethesda e The Mall, o il nord, più tranquillo) invece di voler vedere tutto.
+356|Il ponte sospeso del 1883 con la sua passerella pedonale sopraelevata, l'attraversamento a piedi più famoso della città.
+357|Attraversalo da Manhattan a Brooklyn: così hai lo skyline davanti. Attenzione alla pista ciclabile, che condivide il percorso.
+358|L'incrocio di luci, schermi giganti e teatri di Broadway che non si spegne mai.
+359|Vacci di sera, quando brilla di più, e non comprare nulla lì: i prezzi sono da turisti. Attento ai personaggi in costume che chiedono la mancia.
+360|La stazione ferroviaria del 1913, con un soffitto di costellazioni dipinte e un atrio principale che sembra un teatro.
+361|Guarda il soffitto dell'atrio principale. Sotto c'è una food court buona ed economica.
+362|Un parco lineare su vecchi binari sopraelevati, con piante, arte e vista sulle strade e sul fiume Hudson.
+363|Inizia da sud (Meatpacking) e finisci a Hudson Yards. D'estate c'è poca ombra: porta dell'acqua.
+364|La cattedrale cattolica neogotica, circondata da grattacieli, proprio di fronte al Rockefeller Center.
+365|È una chiesa attiva: spalle coperte e silenzio durante le messe.
+366|Un complesso art déco con piazza ribassata, sculture dorate e, d'inverno, la pista di pattinaggio e il grande albero di Natale.
+367|Passa a vederlo prima di salire al Top of the Rock. A dicembre è affollatissimo: arriva presto.
+368|La torre art déco con la sua corona in acciaio inossidabile e i doccioni a forma di aquila, la più elegante dello skyline.
+369|Si ammira meglio dalla strada o da un osservatorio vicino.
+370|Uno dei musei più grandi del mondo: dall'Antico Egitto agli impressionisti, con un intero tempio egizio all'interno.
+371|È impossibile vederlo tutto: scegli due o tre sale per visita. La terrazza sul tetto ha una bella vista sul parco.
+372|Dinosauri, la balenottera azzurra a grandezza naturale, meteoriti e diorami di animali, oltre al planetario.
+373|Perfetto con i bambini. Per vederlo bene, prenditi mezza giornata.
+374|bambini
+375|L'edificio a spirale di Frank Lloyd Wright, con arte moderna e contemporanea.
+376|Sali in ascensore all'ultimo piano e scendi lungo la rampa guardando le opere.
+377|Arte americana del Novecento e di oggi, in un edificio con terrazze affacciate sulla High Line e sul fiume.
+378|È attaccato all'estremità sud della High Line: si abbinano bene nello stesso giorno.
+379|Un monastero medievale ricostruito con pezzi portati dall'Europa, con giardini e vista sul fiume Hudson. Fa parte del Met.
+380|È lontano dal centro: aggiungi una passeggiata a Fort Tryon Park.
+381|Il museo d'arte latina e caraibica della città, con opere di artisti dell'America Latina e della diaspora.
+382|Fermati un po' nel quartiere, il cuore latino di Manhattan.
+383|Un caseggiato di immigrati conservato così com'era, visitabile con tour guidati che raccontano storie vere delle famiglie.
+384|Solo con guida e posti limitati: prenota per tempo.
+385|Uno dei musei più antichi del paese, con collezione egizia, arte africana e il Centro di Arte Femminista.
+386|È accanto all'Orto Botanico: si visitano insieme.
+387|Un centro d'arte contemporanea in una vecchia scuola, più sperimentale del MoMA di Manhattan.
+388|È a un paio di fermate di metro dal centro.
+389|arte contemporanea
+390|Il museo-laboratorio dello scultore Isamu Noguchi, con un giardino di pietre e opere in un vecchio edificio industriale.
+391|Tranquillo e piccolo: si visita in un'ora. Si abbina bene al MoMA PS1.
+392|Un museo del cinema, della televisione e dei videogiochi, negli ex studi di Astoria.
+393|Ha oggetti di film e giochi da provare: ottimo con bambini e ragazzi.
+394|La piazza del Village, con il suo arco di marmo, musicisti, scacchisti e studenti dell'università.
+395|È un buon punto di partenza per girare il Village a piedi.
+396|Un parco in pieno Midtown con prato, tavoli per pranzare e una pista di pattinaggio d'inverno.
+397|Ideale per una pausa tra tanti palazzi.
+398|Un lungo parco sul fiume con moli, campi sportivi e la vista migliore sui grattacieli di Manhattan e sul ponte.
+399|Al tramonto è uno dei posti più belli della città.
+400|Un quartiere di vecchie fabbriche in mattoni sotto due ponti, con ciottoli, gallerie e la foto classica del ponte incorniciato tra due edifici.
+401|Per la foto classica vai presto: dopo si riempie di gente.
+402|Il grande parco di Brooklyn, progettato dagli stessi autori di Central Park, con lago, bosco e prati.
+403|Nel fine settimana si riempie di famiglie; durante la settimana è tranquillo.
+404|La casa degli Yankees, la squadra di baseball più famosa del mondo. Ci sono partite in stagione e visite guidate allo stadio.
+405|Per capire il baseball, vai a una partita: è più sociale che sportivo.
+406|spettacolo
+407|La casa dei Mets, l'altra squadra di baseball della città, con ottimo cibo dentro lo stadio.
+408|La metro 7 ti lascia quasi davanti all'ingresso.
+409|Il traghetto gratuito che attraversa la baia tra Manhattan e Staten Island, con vista sulla Statua della Libertà e sullo skyline di Downtown.
+410|È il modo gratuito per vedere la Statua. Fai andata e ritorno, oppure scendi e torna subito.
+411|Il deli più famoso della città, con il suo pastrami su pane di segale, aperto dalla fine dell'Ottocento.
+412|All'ingresso ti danno un biglietto: non perderlo, te lo chiedono all'uscita. Un panino basta per due.
+413|Il trancio newyorkese con pasta sottile e salsa semplice, da mangiare in piedi sul marciapiede.
+414|Ordina un trancio al formaggio: semplice e perfetto.
+415|Una pizzeria storica con forno a carbone, una delle più antiche degli Stati Uniti.
+416|Si ordina la pizza intera e si divide. Di solito c'è fila.
+417|carbone
+418|Una pizzeria di quartiere famosa come una delle migliori di New York, con ingredienti semplici e tanta cura.
+419|È lontana dal centro: ci si va apposta e si aspetta.
+420|Pizza alla brace con vista sul ponte, sempre con la fila davanti.
+421|Non vendono tranci: solo pizza intera. Abbinala a una passeggiata a DUMBO.
+422|Un negozio di pesce affumicato aperto da più di cent'anni, con salmone, aringa e bagel.
+423|Ordina un bagel con salmone affumicato e formaggio spalmabile: il classico della città.
+424|salmone
+425|Bagel grandi, morbidi e appena fatti, con formaggio spalmabile di tutti i gusti.
+426|Prendi un bagel con formaggio spalmabile da asporto, a metà mattina.
+427|Un mercato coperto in una vecchia fabbrica di biscotti, con banchi di aragosta, tacos e dolci.
+428|Abbinalo alla High Line, che passa proprio sopra.
+429|High Line
+430|Noodles fatti a mano con cumino e agnello piccante, della cucina della Cina nord-occidentale, nella Chinatown di Flushing.
+431|I noodles sono la parte migliore: ordinali piccanti solo se hai il coraggio.
+432|Biscotti enormi e morbidi al cioccolato e noci, un classico della città.
+433|Un biscotto basta per due.
+434|Una sala da tè con dim sum, aperta da più di un secolo, in una stradina curva di Chinatown.
+435|Prova vari dim sum da condividere.
+436|dim sum
+437|La steakhouse più famosa di New York, con carne frollata e servizio vecchia scuola.
+438|Prenota con molto anticipo e controlla come si paga prima di andare.
+439|Una sala elegante e sfarzosa in stile russo, famosa per caviale, blini e tè.
+440|Ideale per un'occasione speciale o per il tè del pomeriggio.
+441|Il ristorante di cucina del Sud di Harlem, con pollo fritto, costine e brunch gospel la domenica.
+442|La domenica è un classico: prenota per tempo.
+443|cucina del Sud
+444|Un ristorante di Harlem che unisce cucina del Sud e influenze dal mondo, nel cuore del quartiere.
+445|Nel weekend spesso c'è musica.
+446|Un ristorante francese di pesce e frutti di mare con il massimo delle stelle della Guida Michelin.
+447|Per una cena speciale, con prenotazione.
+448|stelle Michelin
+449|Menù degustazione dello chef Thomas Keller, di fronte a Central Park.
+450|È per un'occasione davvero speciale: prenota con molto anticipo.
+451|Cucina d'autore con menù degustazione in una sala art déco di fronte al parco.
+452|Cucina americana
+453|Un classico della cucina americana moderna, con una sala taverna più informale e una sala più elegante.
+454|Se non trovi posto in sala, prova la taverna, che è più accessibile.
+455|Una brasserie francese dall'atmosfera parigina nel cuore di SoHo, con frutti di mare, steak frites e brunch.
+456|Il brunch del weekend è molto richiesto: prenota.
+457|Un ristorante italo-americano teatrale, con camerieri in giacca e piatti classici serviti in grande stile.
+458|È difficile trovare posto: prenota appena si aprono le prenotazioni.
+459|Un mercato all'aperto di banchi di cibo da tutto il mondo, allestito in diversi parchi di Brooklyn.
+460|Si svolge soprattutto nei weekend di primavera ed estate. Controlla prima dove si tiene quel giorno.
+461|Un enorme mercato italiano con pasta, formaggi, pizze e ristoranti, tutto sotto lo stesso tetto.
+462|Ideale per mangiare senza sederti davanti a un lungo menù.
+463|Una pasticceria italiana aperta da più di un secolo, famosa per i cannoli e le cheesecake.
+464|Ordina un cannolo riempito al momento.
+465|Falafel e shawarma economici da mangiare in piedi, un classico per chi esce la sera.
+466|Ordina un panino con falafel: è veloce ed economico.
+467|Ramen e bao dello chef David Chang, il locale che ha lanciato il suo impero gastronomico.
+468|I tavoli sono in comune e il ricambio è veloce.
+469|Uno dei grandi musei d'arte moderna del mondo, con Van Gogh, Picasso, Warhol e Dalí sotto lo stesso tetto.
+470|Scegli cosa vuoi vedere prima di entrare: è enorme e stanca.
+471|Una collezione di arte europea nell'antica villa di un magnate dell'acciaio, di fronte a Central Park.
+472|È un museo piccolo e tranquillo: ideale a metà mattina.
+473|Una portaerei della Seconda guerra mondiale trasformata in museo, con aerei e perfino uno space shuttle sul ponte.
+474|Perfetto con i bambini e per chi ama gli aerei.
+475|con bambini
+476|Il museo sotterraneo accanto alle vasche del memoriale, con oggetti, foto e testimonianze degli attentati del 2001.
+477|È emozionante e pesante: lascia tempo ed energie per visitarlo senza fretta.
+478|La storia della città raccontata con plastici, foto e oggetti, sul viale dei musei.
+479|È una buona opzione per una giornata di pioggia.
+480|La biblioteca privata di un banchiere, con manoscritti, libri antichi e una sala dai soffitti dipinti.
+481|Chiedi di vedere la biblioteca originale: è la parte migliore.
+482|L'edificio dove si riunisce l'Assemblea generale, con visite guidate delle sale.
+483|Porta il passaporto e prenota le visite in anticipo.
+484|politica
+485|Un parco galleggiante sul fiume, con giardini, sentieri e un anfiteatro, accanto al Meatpacking District.
+486|Ideale per una passeggiata al tramonto, insieme alla High Line.
+487|Una spianata con scalinate e una fontana con un angelo, uno degli angoli più fotografati del parco.
+488|Prosegui lungo il lago fino al Bow Bridge per una bella foto.
+489|Il parco sulla punta dell'isola, con vista sulla Statua della Libertà e partenza dei traghetti.
+490|Se vai alla Statua, passa di qui prima del traghetto.
+491|La statua del toro di bronzo e la via della Borsa di New York, nel cuore finanziario.
+492|C'è la fila per la foto con il toro: vai presto.
+493|Il quartiere bohémien di strade alberate, caffè, jazz e case di mattoni, con una storia di poeti e musicisti.
+494|Giralo senza mappa: il bello è nelle stradine.
+495|Strade di loft con facciate in ghisa, gallerie e negozi di moda.
+496|È bello per passeggiare e guardare le vetrine.
+497|Un quartiere di strade piene di bancarelle, negozi e ristoranti, con una vita propria da oltre un secolo.
+498|Mangia qui: c'è tanta scelta ed è economico.
+499|Ciò che resta dell'antico quartiere italiano, con ristoranti su Mulberry Street e la festa di San Gennaro ogni anno.
+500|È piccolo: si gira in un'ora insieme a Chinatown.
+501|L'edificio a forma di ferro da stiro, del 1902, uno dei più fotografati della città.
+502|Vederlo da Madison Square Park, in diagonale, è la vista migliore.
+503|Un edificio di marmo con leoni all'ingresso e una sala di lettura monumentale, aperta a tutti.
+504|Si può entrare gratis a vedere la sala principale.
+505|La spiaggia, il lungomare di legno e il luna park più famosi della città.
+506|Abbinalo a un hot dog da Nathan's.
+507|Un cimitero-parco dell'Ottocento, con colline, laghi e vista sulla baia.
+508|È un luogo enorme e tranquillo, ideale per camminare.
+509|Il quartiere di caffè, negozi vintage, musica e murales, con vista su Manhattan dalla riva.
+510|Cammina lungo Bedford Avenue e scendi fino al fiume.
+511|Una passeggiata pedonale sul fiume con la vista migliore su Manhattan e sul ponte di Brooklyn.
+512|È perfetto al tramonto, per poi andare a DUMBO.
+513|Un enorme parco con un mappamondo d'acciaio dell'Esposizione universale del 1964, accanto allo stadio del tennis.
+514|È accanto al Citi Field: si possono abbinare.
+515|La spiaggia più surfista della città, a un'ora da Manhattan in metro o traghetto.
+516|Meglio d'estate; il resto dell'anno è una passeggiata al mare.
+517|La casa dove visse il trombettista, così come l'ha lasciata, con registrazioni e oggetti personali.
+518|Si visita con guida: prenota prima.
+519|Un viale di panetterie, salumerie e ristoranti italiani, con un mercato coperto storico.
+520|Vieni affamato: si mangia benissimo e costa meno che a Manhattan.
+521|La spiaggia del Bronx, dentro il parco più grande della città.
+522|È frequentata dai locali: d'estate nel weekend si riempie.
+523|Giardini e case storiche sul fiume Hudson, con vista sulle scogliere del New Jersey.
+524|È tranquillo: ideale per una pausa dal rumore.
+525|Un grande parco con sentieri, un lago e un campo da golf, con residenti che corrono e passeggiano.
+526|È per chi vuole uscire dai percorsi turistici.
+527|Un antico ospizio per marinai trasformato in centro culturale, con giardini e musei.
+528|Ci si arriva in autobus dal traghetto.
+529|Un villaggio storico vivente, con case e laboratori che ricreano la vita coloniale dell'isola.
+530|È una visita tranquilla e non troppo lunga.
+531|La casa di una pioniera della fotografia, con giardino e vista sulla baia.
+532|È vicino al traghetto ed è una visita breve.
+533|Un forte con vista sul ponte di Verrazzano e sull'ingresso del porto, con sentieri lungo l'acqua.
+534|Lo vedono pochi turisti.
+535|Un piccolo museo di arte, scienza e storia naturale dell'isola.
+536|Abbinalo ai giardini di Snug Harbor.
+537|Un classico di Chinatown aperto da decenni, con piatti abbondanti e senza fronzoli.
+538|È nel seminterrato; è per mangiare semplice ed economico.
+539|Vacci piano con la salsa piccante.
+540|Una pasticceria famosa per i cupcake e il budino alla banana.
+541|Ci sono diverse sedi: quella di Bleecker è l'originale.
+542|Un ristorante in stile diner, noto per la sua cheesecake alla newyorkese.
+543|Puoi ordinare solo il dolce.
+544|Una pizzeria di quartiere, con forno a legna e tavoli in un'atmosfera calda.
+545|Di solito c'è lista d'attesa: lascia il nome e aspetta in un bar vicino.
+546|Una pizzeria a pasta sottile accanto al ponte di Brooklyn, della famiglia che ha aperto Grimaldi's.
+547|È una buona opzione dopo una passeggiata a DUMBO.
+548|Un ristorante di Harlem che dà a ogni piatto del Sud il nome di una persona famosa.
+549|Prova il pollo con waffle.
+550|del Sud
+551|Un ristorante italiano dall'atmosfera di campagna, con tante verdure di stagione.
+552|Non accetta prenotazioni per quasi tutti i tavoli: vai presto.
+553|Un ristorante francese di lusso di fronte a Central Park, dello chef Jean-Georges Vongerichten.
+554|A pranzo c'è un menù più corto e più economico.
+555|Un ristorante francese dello chef Daniel Boulud, con menù degustazione e sala classica.
+556|Dress code curato.
+557|Un ristorante messicano del Chiapas con stella Michelin, nel Queens.
+558|Ordina il mole.
+559|Michelin
+560|Una cucina thailandese autentica, tra le più amate della città.
+561|Di solito è pieno e, a quanto dicono, si paga in contanti: porta banconote.
+562|thailandese
+563|Uno dei jazz club più famosi del mondo, con musicisti di prim'ordine.
+564|Prenota per tempo e arriva presto per un tavolo migliore.
+565|Il jazz club in un seminterrato più leggendario di New York, aperto dal 1935.
+566|È piccolo: prenota.
+567|Un piccolo seminterrato con jazz dal vivo, più rilassato ed economico dei grandi club.
+568|Gli spettacoli a tarda sera sono i più informali.
+569|Un bar irlandese famoso per i cocktail e l'atmosfera da taverna.
+570|C'è una sala pub e una sala cocktail: scegli tu.
+571|Un cocktail bar con ingresso nascosto e atmosfera anni '20.
+572|Si mangia fino a tardi.
+573|Un cabaret elegante con artisti di piano e canto, all'hotel Carlyle.
+574|Si richiede un abbigliamento curato.
+575|Una terrazza con vista sull'Empire State, molto popolare tra i turisti.
+576|Si riempie nelle sere d'estate.
+577|Una taverna del 1854, con segatura sul pavimento e solo due tipi di birra.
+578|È piccola e di solito piena.
+579|Un locale di musica dal vivo con tre piccoli palchi e concerti quasi ogni giorno.
+580|Guarda il programma: alcuni spettacoli sono senza biglietto.
+581|Un bowling con palco per concerti e una cucina propria.
+582|Ci sono concerti per quasi tutti i gusti.
+583|Un locale rock e folk attivo da oltre mezzo secolo.
+584|È un posto con una storia: qui ha suonato Bob Dylan.
+585|Una via di bar, negozi strani e ristoranti economici, animata fino a tardi.
+586|È rumorosa e divertente: ideale per un giro serale.
+587|Una via di caffè storici e bar che ha accolto poeti e musicisti dagli anni '50.
+588|Ideale per una passeggiata serale.
+589|Il viale di bar, caffè e musica dal vivo di Williamsburg.
+590|Nel weekend si riempie.
+591|Una via di piccoli bar e musica dal vivo, dall'atmosfera giovane.
+592|È per uscire la sera.
+593|Un enorme ostello vicino a Central Park, con camere condivise e private.
+594|È vicino alla Columbia University e alla metro.
+595|Un ostello in stile jazz, a pochi isolati da Central Park.
+596|Ci sono camere condivise e private.
+597|Un ostello moderno nel Queens, a poche fermate di metro da Manhattan.
+598|È più economico che alloggiare a Manhattan.
+599|Un hotel con camere piccole e ben pensate, in una buona zona.
+600|Ci sono camere con bagno in comune e con bagno privato.
+601|Un hotel moderno con camere piccole e un bar in quota con vista.
+602|È in pieno centro, ideale per il teatro.
+603|Un hotel di design con camere compatte e tecnologiche, in una buona posizione.
+604|Ideale per soggiorni brevi.
+605|Un hotel dall'atmosfera d'epoca e camere minuscole, accanto al fiume Hudson.
+606|Le camere sono piccolissime: consideralo un posto per dormire.
+607|Un hotel di design con una lobby che è un punto d'incontro della città.
+608|La lobby e il bar meritano una visita anche se non ci alloggi.
+609|Un edificio storico dove hanno vissuto artisti e musicisti, oggi hotel rinnovato.
+610|Ha tanta storia: Bob Dylan, Leonard Cohen e altri ci hanno soggiornato.
+611|Un hotel moderno con terrazza e vista su Manhattan.
+612|Ideale per chi cerca un quartiere alla moda.
+613|L'hotel di lusso più famoso della città, accanto a Central Park, tra cinema e storia.
+614|Puoi prendere un tè anche se non ci alloggi.
+615|Un hotel di lusso dei primi del Novecento, con servizio di maggiordomo.
+616|Il King Cole Bar fa parte della storia.
+617|Un hotel di lusso con vista su Central Park, in un edificio alto di Columbus Circle.
+618|Le viste sono la parte migliore.
+619|Il viale dei grandi negozi e delle vetrine di Midtown, fino a Central Park.
+620|Guarda le vetrine di Natale se viaggi d'inverno.
+621|La via delle bancarelle di borse, souvenir ed elettronica, al confine con Chinatown.
+622|Contratta e diffida delle "marche" che non lo sono.
+623|Un mercato coperto con banchi di alimentari e cibo pronto, nel Lower East Side.
+624|Ideale per pranzare.
+625|Una gastronomia leggendaria, con salmone affumicato, formaggi e pane.
+626|Buon posto per fare la spesa per un picnic a Central Park.
+627|Uno dei negozi di formaggi e salumi più antichi della città.
+628|Chiedi consigli in base ai tuoi gusti.
+629|Un'enorme libreria di libri nuovi e usati, famosa per le sue 18 miglia di scaffali.
+630|È un posto in cui perdersi per un po'.
+631|Il grande magazzino più famoso, con la parata del Ringraziamento.
+632|Ci sono offerte per turisti al piano terra.
+633|Un grande magazzino di lusso con vetrine natalizie famose.
+634|Le vetrine di dicembre sono un classico.
+635|Un negozio di lusso con moda delle grandi firme, di fronte a Central Park.
+636|È più per guardare.
+637|Una farmacia-minimarket di catena dove comprare acqua, snack e articoli di uso quotidiano, a mezzo isolato dal teatro. Fa le veci della bodega in zona.
+638|È aperta fino a tardi ed è utile per piccole emergenze.
+639|alimentari
+640|Una farmacia di catena che vende snack, bevande e un po' di tutto, come una bodega moderna.
+641|Utile per comprare acqua o qualcosa da mangiare al volo.
+642|Una catena di supermercati nota per i prodotti a marchio proprio e i prezzi bassi.
+643|È popolare tra i residenti: il pomeriggio c'è la fila.
+644|Un grande supermercato con cibo pronto e tanta varietà.
+645|Ha un banco di cibo da asporto.
+646|cibo pronto
+647|Un piccolo supermercato misto, con frutta, verdura e cibo pronto.
+648|Utile per comprare qualcosa prima di un picnic al parco.
+649|Il percorso di corsa più famoso della città, con vista sul lago.
+650|La mattina è pieno di runner.
+651|Una pista ciclabile e da corsa lungo il fiume, da un capo all'altro dell'isola.
+652|Puoi noleggiare una Citi Bike.
+653|L'arena di basket e concerti di Brooklyn.
+654|Guarda il calendario delle partite.
+655|Lo stadio dove si gioca lo US Open di tennis.
+656|A settembre bisogna prendere i biglietti con molto anticipo.
+657|Un teatro art déco del 1932, famoso per le Rockettes e lo spettacolo di Natale.
+658|A dicembre è tutto esaurito.
+659|Il mitico teatro di Harlem dove hanno iniziato molti artisti della musica nera.
+660|La serata dei dilettanti del mercoledì è un classico.
+661|Un botteghino ufficiale di biglietti scontati per Broadway, per lo stesso giorno dello spettacolo.
+662|Controlla il sito prima di andare per sapere cosa c'è.
+663|Una pista di pattinaggio gratuita e bancarelle natalizie in inverno.
+664|È da visitare in inverno.
+665|Un museo delle cere di celebrità, a Times Square.
+666|È turistico: ideale con i bambini.
+667|turistico
+668|L'acquario della città, con squali, pinguini e vasche tattili.
+669|Si abbina a Coney Island.
+670|Un luna park sul mare, con le storiche montagne russe.
+671|È più adatto in estate.
+672|divertimento
+673|Un piccolo zoo dentro il parco, con pinguini e leoni marini.
+674|È breve: si può fare in un'ora.
+675|Un club di stand-up in uno scantinato, dove si esibiscono comici famosi.
+676|È in inglese: bisogna capirlo bene.
+677|Un'isola con parchi, amache e vista sulla città, raggiungibile con un breve traghetto.
+678|È da visitare in stagione.
+679|Un giro in barca intorno a Manhattan, con vista sulla Statua della Libertà.
+680|Scegli il percorso breve per vedere il principale.
+681|Arte
+682|Un museo d'arte contemporanea in un'ex fabbrica di scatole, a un'ora e mezza dalla città.
+683|Ci si arriva in treno dalla stazione Grand Central.
+684|Un parco di sculture giganti all'aperto in un paesaggio collinare.
+685|Ci si arriva in auto o in escursione.
+686|Un parco con sentieri e vista sul fiume Hudson, a un'ora dalla città.
+687|Ci si arriva in autobus o in auto.
+688|Un piccolo paese sul fiume, con negozi di antiquariato e caffè.
+689|Ci si arriva in treno da Grand Central.
+690|Un'isola con lunghe spiagge e paesi senza auto, raggiungibile in traghetto.
+691|Ci si arriva in treno e traghetto dalla città.
+692|Il faro più antico dello stato di New York, sulla punta di Long Island.
+693|Il viaggio è lungo: dedicaci una giornata.
+694|Un ristorante di sushi omakase con lo chef dietro il bancone, tra i più cari della città.
+695|È un'esperienza da occasione speciale.
+696|Un classico indiano di Jackson Heights, con pranzo a buffet e piatti tipici.
+697|Tutto il quartiere merita una passeggiata: negozi e cibo dell'Asia meridionale.
+698|Il campo da basket all'aperto più famoso del mondo, ad Harlem.
+699|D'estate ci sono partite di strada.
+700|Una pista di pattinaggio all'aperto senza biglietto d'ingresso in inverno, circondata da grattacieli.
+701|Porti o noleggi i pattini.
+702|Una taverna del 1864 con un'atmosfera d'altri tempi.
+703|È un classico per una birra.
+704|Un locale piccolo e rumoroso di rock dal vivo e karaoke con band.
+705|L'ambiente è locale.
+706|Un locale di rock indipendente, con band nuove quasi ogni sera.
+707|Guarda il programma per scegliere.
+708|Un club jazz storico, in pieno Midtown.
+709|Una terrazza alla moda accanto alla High Line, con vista sul fiume Hudson.
+710|Un taxi d'acqua con fermate lungo le rive di Manhattan e Brooklyn.
+711|È un modo economico per vedere la città dall'acqua.
+712|Il porto storico sotto il ponte di Brooklyn, con navi d'epoca e strade acciottolate.
+713|Si abbina bene al ponte.
+714|Una passeggiata guidata o in autonomia nel parco sopraelevato, con arrivo a Hudson Yards.
+715|Si può fare senza guida.
+716|Viste dall'alto
+717|Una cabina sospesa ai cavi che attraversa l'East River, con vista su Midtown e sul ponte di Queensboro, al prezzo di un biglietto dei mezzi pubblici.
+718|È il modo più economico per avere una vista panoramica. Si abbina bene a una passeggiata sull'isola.
+719|L'eliporto da cui partono i voli panoramici sulla Statua della Libertà e sui grattacieli.
+720|È il tour più caro della lista: consideralo uno sfizio da togliersi una volta. Prenota sul sito della compagnia e diffida di chi vende voli per strada.
+721|elicottero
+722|Il birrificio più famoso di Brooklyn, con visite guidate e una sala degustazione in pieno Williamsburg.
+723|Controlla sul loro sito i giorni di visita prima di andare.
+724|Per giocare
+725|Campi da tennis a noleggio dentro Central Park, circondati da alberi.
+726|Si prenota in anticipo. Porta la tua racchetta se ce l'hai.
+727|Lo stadio dove giocano le squadre di football americano di New York e del New Jersey, a pochi minuti da Manhattan.
+728|Le partite sono gli eventi sportivi più cari della zona. Nei giorni di partita ci si arriva in treno da Penn Station.
+729|football americano
+730|Un ippodromo storico a Long Island, sede di una delle corse classiche del paese.
+731|Nei giorni di corsa ci si arriva in treno da Penn Station.
+732|La pista di pattinaggio su ghiaccio più famosa della città, ai piedi dell'albero di Natale.
+733|È un'esperienza da cartolina, ma molto affollata in stagione.
+734|Un lungo molo sul fiume, con campi e giochi per grandi e piccoli.
+735|È al limite di Tribeca: si abbina a una passeggiata sul lungofiume.
+736|Uno degli zoo urbani più grandi del paese.
+737|Porta scarpe comode: si cammina molto.
+738|Un enorme giardino con foresta originaria, serre storiche e collezioni di piante.
+739|Un giardino giapponese, un roseto e ciliegi che lo rendono famoso in primavera.
+740|Si trova accanto al Brooklyn Museum e a Prospect Park.
+741|Cinque chilometri di parco lungo l'Hudson, con moli, piste ciclabili e vista sul tramonto.
+742|Si percorre a piedi o in bici.
+743|Un'ampia spiaggia con storia e architettura anni '30, meno affollata di Coney Island.
+744|Ci si arriva in autobus dalla stazione della metro Rockaway.
+745|Un bar nascosto: si entra da una cabina telefonica dentro un locale di hot dog.
+746|Bisogna prenotare e di solito c'è da aspettare.
+747|Una sala concerti classica dove suonano band di tutto il mondo.
+748|La maison francese di pelletteria e foulard, sul viale delle grandi firme.
+749|Si può guardare senza comprare.
+750|Un grande supermercato con frutta, pane e formaggi, molto frequentato dagli abitanti del quartiere.
+751|Utile per fare la spesa per un picnic a Central Park.
+752|Una bodega o deli di quartiere: un negozietto aperto quasi tutto il giorno con caffè, panini, snack e bevande.
+753|È dove i newyorkesi comprano la colazione. Un panino preparato al momento costa poco.
+754|Una bodega d'angolo di quelle di sempre: panini, caffè, bibite e un po' di tutto.
+755|Utile per prepararti il pranzo prima di camminare sulla High Line.
+756|Una bodega o deli di quartiere vicino a Times Square, per un pasto veloce senza i prezzi della zona.
+757|Ordina il tuo panino preparato al momento.
+758|Un alimentari di quartiere con prodotti freschi, panini e cibo pronto da asporto.
+759|È vicino a Central Park, ideale per un picnic.
+760|Un negozio di pesce affumicato con tavoli per mangiare, un'istituzione storica del quartiere.
+761|È un classico del brunch della domenica; aspetta un po' per un tavolo.
+762|ebraico
+763|Un grande parco di fronte alla Statua della Libertà, sul lato del New Jersey, con sentieri sull'acqua e una delle migliori viste sul sud di Manhattan.
+764|È una buona idea per un pomeriggio tranquillo e per fotografare la statua senza folla. Ci si arriva in treno da Manhattan e poi a piedi o con un mezzo locale.
+765|Un vecchio ponte ferroviario trasformato in parco pedonale che attraversa il fiume Hudson ad alta quota, con ampie viste sulla valle.
+766|Si abbina bene alla visita di una villa della zona. Porta acqua e una giacca: lassù di solito tira vento.
+767|Una lunga spiaggia sull'Atlantico, con passeggiata, zone balneabili e tanto spazio per camminare.
+768|È una delle spiagge più comode per una gita in giornata. In stagione il parcheggio di solito è a pagamento; controlla il sito ufficiale prima di andare.
+769|Case storiche
+770|Una villa della Gilded Age e i suoi giardini sull'Hudson, tutelata come sito storico nazionale.
+771|Puoi abbinarla ad altri siti storici di Hyde Park nello stesso giorno. Controlla sul sito ufficiale come funzionano le visite.
+772|villa
+773|Un sito storico con un mulino e una fattoria dell'epoca coloniale olandese, che racconta come si viveva e lavorava nel Settecento, compresa la storia delle persone ridotte in schiavitù.
+774|Funziona bene come mezza giornata insieme a una passeggiata a Sleepy Hollow. Controlla sul sito i giorni di apertura.
+775|Un museo d'arte contemporanea in un'enorme fabbrica riconvertita, con installazioni di grande scala.
+776|È lontano: è una giornata lunga o una notte in zona. Organizza il viaggio per tempo e guarda quali mostre ci sono.
+777|giornata lunga
+778|Uno dei grandi musei degli Stati Uniti, famoso anche per la scalinata del film Rocky.
+779|Ci si arriva in treno da New York e si può fare in giornata. Prenota il viaggio in anticipo.
+780|giornata intera
+781|La villa più imponente della costa di Newport, costruita dalla famiglia Vanderbilt di fronte al mare.
+782|È un viaggio lungo da New York: consideralo un'escursione di un giorno intero o con una notte. Guarda le visite sul sito dell'associazione che la gestisce.
+783|Un hotel di montagna in stile vittoriano su un lago, circondato da boschi e sentieri.
+784|È una fuga per concedersi un lusso, non per risparmiare. Controlla sul loro sito se offrono visite giornaliere e come prenotare.
+785|Una distilleria nell'ex cantiere navale di Brooklyn, nota per i suoi whisky.
+786|Di solito offre visite con degustazione: guarda i giorni sul loro sito e prenota.
+787|distilleria
+788|Un ex cantiere della marina trasformato in un polo di laboratori, fabbriche e aziende, con un centro visitatori che ne racconta la storia.
+789|Controlla sul loro sito se ci sono visite guidate nelle date del tuo viaggio.
+790|Una visita guidata degli studi televisivi che si trovano dentro il Rockefeller Center.
+791|Prenota sul sito ufficiale ed evita i venditori di strada.
+792|televisione
+793|Un grande magazzino su più piani di abbigliamento, scarpe e accessori, accanto a Columbus Circle.
+794|È una buona alternativa ai negozi della Quinta Strada per vedere marchi di fascia media e alta.
+795|Il flagship store dello stilista, dentro una villa storica sul viale dei negozi di lusso.
+796|Anche se non compri niente, l'edificio merita un giro veloce.
+797|madison avenue
+798|Uno dei negozi di lusso della zona della 57ª strada, accanto ad altri grandi marchi.
+799|Per guardare le vetrine basta camminare lungo la 57ª strada e la Quinta Strada.
+800|La squadra di baseball della lega minore di Brooklyn, che gioca davanti alla spiaggia di Coney Island.
+801|È un modo economico e rilassato per vedere il baseball, ideale da abbinare a Coney Island.
+802|coney island
+803|Un complesso di bowling, giochi e bar nella zona ovest di Midtown.
+804|Funziona bene come serata o piano per i giorni di pioggia con gli amici.
+805|piano per la pioggia
+806|Un teatro immersivo da esplorare per piani e stanze, ispirato a Macbeth, dentro l'edificio del McKittrick Hotel.
+807|Controlla sul loro sito che sia ancora in scena e le regole dello spettacolo prima di comprare.
+808|teatro immersivo
+809|Un teatro di Broadway noto per essere la casa del musical Hamilton.
+810|Guarda il cartellone attuale e compra solo al botteghino o sui siti ufficiali.
+811|Un grande teatro di Broadway, la casa del musical Wicked.
+812|Controlla il cartellone prima di andare e compra tramite canali ufficiali.
+813|Una classica giostra di cavalli di legno in pieno Central Park.
+814|Si abbina allo zoo e alle passeggiate nella parte sud del parco.
+815|central park
+816|Una vecchia ruota panoramica, simbolo di Coney Island, con vista sulla spiaggia e sulle giostre.
+817|Si abbina alla passeggiata sul mare e al Luna Park.
+818|Una delle sale da concerto più famose del mondo, con orchestre, solisti e artisti di ogni genere.
+819|I biglietti dei grandi concerti vanno esauriti: guarda il programma sul sito ufficiale per tempo. Ci sono posti più economici ai piani alti.
+820|Il grande centro culturale della città, dove si esibiscono la Metropolitan Opera, il balletto e la filarmonica.
+821|La piazza centrale è bella per una passeggiata di sera, anche senza biglietto. Per uno spettacolo, guarda date e prezzi sul sito ufficiale.
+822|Una giostra con pesci colorati che girano dentro una conchiglia di vetro, di fronte al porto.
+823|Si abbina bene a un giro nel parco e al traghetto per la Statua della Libertà. Con i bambini è un'uscita breve e simpatica.
+824|Un giro all'interno del teatro art déco più famoso della città, con il suo grande palco e le sue sale.
+825|Prenota prima sul sito ufficiale. Se ti piace lo spettacolo, guarda anche il cartellone del teatro.
+826|art déco
+827|visita guidata
+828|Un eliporto sul fiume Hudson da cui partono voli per vedere Manhattan dall'alto.
+829|È un'escursione cara e soggetta al meteo: prenota con una compagnia autorizzata e conferma le condizioni il giorno prima.
+830|Una villa neogotica sull'Hudson, con giardini e un castello di pietra che sembra uscito da un film.
+831|Ci si arriva in treno da Grand Central e si può abbinare ad altri luoghi di Tarrytown. Controlla sul sito ufficiale come funzionano le visite.
+832|Una cantina negli Hamptons con vigneti, degustazioni e un giardino dove passare il pomeriggio.
+833|Conviene andare in auto e prenotare. Se bevi, decidi prima chi guida.
+834|Hamptons
+835|Un hotel con spa e giardini in un paese della valle dell'Hudson, pensato per una fuga rilassante.
+836|È un piano da weekend lungo. Controlla condizioni e date sul sito ufficiale.
+837|Una dimora signorile trasformata in hotel di lusso, tra boschi e colline del Massachusetts.
+838|È lontano dalla città: meglio pianificare un weekend in auto.
+839|Berkshires
+840|Un campo da golf pubblico, tra i più antichi del paese, dentro un grande parco del Bronx.
+841|È un modo economico per provare il golf in città. Prenota secondo le regole del sito ufficiale.
+842|Bronx
+843|L'arena coperta più famosa della città, con il basket dei Knicks, l'hockey dei Rangers e concerti.
+844|Le partite importanti vanno esaurite: compra tramite canali ufficiali e controlla il calendario per tempo.
+845|Un volo in elicottero a porte aperte, pensato per fotografare Manhattan e la Statua della Libertà dall'alto. Parte dal lato del New Jersey.
+846|Parte da Kearny, nel New Jersey, e non da Manhattan: calcola il trasferimento. Chiedi sul sito cosa è incluso e le condizioni di sicurezza prima di prenotare.
+847|Un campo da golf pubblico famosissimo per i suoi grandi tornei e la sua difficoltà.
+848|Per i visitatori di fuori stato il prezzo sale e i turni si prenotano in anticipo. Guarda le regole sul sito ufficiale.
+849|Long Island
+850|Manhattan
+851|Bar e terrazze
+852|Boutique e lusso
+853|Deli e cibo veloce
+854|Giorno 2 · tramonto
+855|Il carretto di cibo mediorientale più famoso della città, con pollo, riso e salsa bianca in un piatto abbondante.
+856|Grandi magazzini e lusso
+857|Ostelli e hotel semplici
+858|Medio Oriente
+859|Mercati e design
+860|Parchi e giardini
+861|Passeggiate e visite guidate
+862|Borghi, vini e relax
+863|Tutto quello che ti serve per girare la città
+864|Tour ed esperienze
+865|Giorno 1 · mattina
+866|Giorno 1 · mezzogiorno
+867|Giorno 1 · pomeriggio
+868|Giorno 1 · tramonto
+869|Giorno 1 · sera
+870|Giorno 2 · mattina
+871|Giorno 2 · mezzogiorno
+872|Giorno 2 · pomeriggio
+873|Giorno 2 · sera
+874|Giorno 3 · mattina
+875|Giorno 3 · mezzogiorno
+876|Giorno 3 · pomeriggio
+877|Giorno 3 · sera
+878|Dopo
+879|Il meglio senza spendere in biglietti.
+880|Una giornata pensata per i bambini.
+881|Taxi gialli
+882|Attraversare la strada
+883|Truffe ai turisti
+884|Sportelli bancomat
+885|Prenotazioni
+886|Primavera e autunno
+887|Estate
+888|Inverno
+889|Bagni
+890|Pizza
+891|Sito ufficiale dell'aeroporto
+892|Per comunicare
+893|Traduce cartelli e menù con la fotocamera.
+894|Interruzioni, temporali e chiusure nelle notizie del giorno.
+895|Ciao
+896|Grazie
+897|Scusi, mi scusi
+898|Parla spagnolo?
+899|Quanto costa?
+900|Posso pagare con la carta?
+901|Dove si trova…?
+902|Dov'è il bagno?
+903|Non capisco
+904|Aiuto!
+905|Aiuto ai turisti
+906|Polizia
+907|Ospedali con pronto soccorso
+908|Consolati
+909|Aeroporti e stazioni
+910|Farmacie vicine, sulla mappa.
+911|Trova i consolati sulla mappa.
+912|Bagno
+913|Jazz
+914|Uno spettacolo
+915|In barca
+916|In alto
+917|Parchi e belvedere
+918|Gennaio o febbraio
+919|Giugno
+920|Marcia del Pride
+921|31 ottobre
+922|Fine novembre e dicembre
+923|31 dicembre
+924|Pizza al taglio
+925|Emergenze
+926|La guida include solo luoghi con una reputazione solida: riconoscimenti ufficiali, guide autorevoli e buon consenso nelle recensioni pubbliche.
+927|Quartieri e strade
+928|Da vedere e da giocare
+929|Caffè e dolci
+930|Prenota con molto anticipo.
+931|musica dal vivo
+932|Guarda il programma sul suo sito.

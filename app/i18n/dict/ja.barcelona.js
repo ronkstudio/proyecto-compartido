@@ -328,7 +328,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Mediados de agosto": "8月中旬",
 "Festa Major de Gràcia": "Festa Major de Gràcia",
 "Los vecinos decoran sus calles con temas distintos y compiten: hay música, comida y fiesta durante una semana.": "住民がテーマごとに通りを飾って競い合う。1週間、音楽と料理とお祭り騒ぎ。",
-"11 de septiembre": "9月11日",
 "Diada de Cataluña": "カタルーニャの日",
 "La fiesta nacional de Cataluña, con banderas en los balcones y grandes marchas.": "カタルーニャの祝日。バルコニーに旗が掲げられ、大規模な行進がある。",
 "Alrededor del 24 de septiembre": "9月24日ごろ",

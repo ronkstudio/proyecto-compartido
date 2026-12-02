@@ -263,7 +263,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Denuncia en línea": "Plainte en ligne",
 "Delegacia Online: la Policía Civil permite denunciar por internet algunos robos y pérdidas.": "Delegacia Online : la Police civile permet de déclarer en ligne certains vols et pertes.",
 "Riotur": "Riotur",
-"Busca consulados en el mapa.": "Trouvez les consulats sur la carte.",
 "Kiosco de playa": "Kiosque de plage",
 "De playa en playa": "De plage en plage",
 "3 playas": "3 plages",

@@ -558,6 +558,47 @@
   }
 }
 
+/* Nueva York (tarjeta #272): la ciudad de noche (azul acero), el verde cobre de la Estatua de la Libertad y el ladrillo
+   de los edificios de Brooklyn. En la portada, la cuadrícula de calles de Manhattan. Esquinas casi rectas, como los rascacielos.
+   Letra Oswald, alta y angosta como los carteles de Broadway. */
+:root[data-ciudad="nuevayork"] {
+  --accent: #1d6b5f;
+  --accent-ink: #ffffff;
+  --bg: #f3f2ee;
+  --brand: #121a26;
+  --hero-bg: linear-gradient(170deg, #121a26 0%, #1f2c3f 46%, #2b5650 78%, #9a4a35 100%);
+  --hero-glow: radial-gradient(circle, rgba(126, 201, 184, .4), rgba(126, 201, 184, 0) 66%);
+  --hero-motif: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48' viewBox='0 0 48 48' fill='none' stroke='%23fff' stroke-width='1.2'%3E%3Cpath d='M0 8H48M0 40H48M12 0V48M36 0V48'/%3E%3Crect x='19' y='15' width='10' height='18'/%3E%3Cpath d='M24 15V9'/%3E%3C/svg%3E");
+  --hero-motif-op: .14;
+  --hero-motif-size: 48px 48px;
+  --hero-shadow: rgba(18, 26, 38, .28);
+  --ink: #171a1f;
+  --ink-2: #41464f;
+  --ink-3: #5f6570;
+  --line: #dcdad2;
+  --radius: 8px;
+  --serif: "Oswald", "Arial Narrow", "Helvetica Neue", Arial, sans-serif;
+  --shadow: 0 1px 0 rgba(18, 26, 38, .08), 0 6px 16px rgba(18, 26, 38, .1);
+  --sun: #7ec9b8;
+  --sun-ink: #06241e;
+  --surface: #ffffff;
+  --surface-2: #e8e6df;
+}
+@media (prefers-color-scheme: dark) {
+  :root[data-ciudad="nuevayork"] {
+    --accent: #7ec9b8;
+    --accent-ink: #06241e;
+    --bg: #0d1117;
+    --brand: #080b10;
+    --ink: #eef0f2;
+    --ink-2: #c6cad1;
+    --ink-3: #959ba5;
+    --line: #262d38;
+    --surface: #151b24;
+    --surface-2: #1d2430;
+  }
+}
+
 /* Detalles propios de algunas ciudades */
 /* Buenos Aires: la letra fileteada viene en un solo grosor; no se inventa negrita. */
 :root[data-ciudad="caba"] { font-synthesis: none; }

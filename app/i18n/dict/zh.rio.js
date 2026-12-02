@@ -263,7 +263,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Denuncia en línea": "在线报案",
 "Delegacia Online: la Policía Civil permite denunciar por internet algunos robos y pérdidas.": "Delegacia Online：民警允许在网上报告部分盗窃和遗失。",
 "Riotur": "Riotur",
-"Busca consulados en el mapa.": "在地图上查找领事馆。",
 "Kiosco de playa": "海滩小亭",
 "De playa en playa": "一片片海滩",
 "3 playas": "3 片海滩",

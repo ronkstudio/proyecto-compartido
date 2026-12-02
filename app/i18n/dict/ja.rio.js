@@ -263,7 +263,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Denuncia en línea": "オンライン届け出",
 "Delegacia Online: la Policía Civil permite denunciar por internet algunos robos y pérdidas.": "Delegacia Online：文民警察で一部の盗難・紛失をオンラインで届け出できます。",
 "Riotur": "Riotur",
-"Busca consulados en el mapa.": "地図で領事館を探す。",
 "Kiosco de playa": "ビーチのキオスク",
 "De playa en playa": "ビーチめぐり",
 "3 playas": "ビーチ3か所",

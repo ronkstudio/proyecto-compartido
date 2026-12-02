@@ -509,7 +509,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "No reserva: andá temprano.": "Não aceita reservas: vá cedo.",
 "Pizzería popular a pasos de Piazza Navona, con pizza finita y precios de barrio.": "Pizzaria popular a poucos passos da Piazza Navona, com pizza fininha e preços de bairro.",
 "Hay fila, pero las mesas rotan rápido.": "Há fila, mas as mesas giram rápido.",
-"Pizza al corte": "Pizza al taglio",
 "La pizza al corte más famosa de Roma, de Gabriele Bonci, con combinaciones que cambian todo el tiempo.": "A pizza al taglio mais famosa de Roma, de Gabriele Bonci, com combinações que mudam o tempo todo.",
 "Se come de pie o en la vereda. Queda cerca de la estación Cipro, ideal después del Vaticano.": "Come-se em pé ou na calçada. Fica perto da estação Cipro, ideal depois do Vaticano.",
 "Panadería histórica con pizza blanca y roja al corte, y pan de primera.": "Padaria histórica com pizza branca e vermelha al taglio, e pão de primeira.",

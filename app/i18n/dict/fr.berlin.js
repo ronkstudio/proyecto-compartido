@@ -210,7 +210,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Música gratis en plazas, parques y esquinas de toda la ciudad.": "Musique gratuite sur les places, dans les parcs et aux coins de rue de toute la ville.",
 "Marcha del Orgullo (CSD)": "Marche des fiertés (CSD)",
 "Una de las marchas del orgullo más grandes de Europa, con desfile por el centro.": "L'une des plus grandes marches des fiertés d'Europe, avec un défilé dans le centre.",
-"Fines de agosto": "Fin août",
 "Larga Noche de los Museos": "Longue Nuit des musées",
 "Un sábado al año, decenas de museos abren hasta la madrugada con una sola entrada.": "Un samedi par an, des dizaines de musées ouvrent jusque tard dans la nuit avec un seul billet.",
 "Maratón de Berlín": "Marathon de Berlin",
