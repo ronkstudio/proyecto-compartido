@@ -621,6 +621,8 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Uno de los clásicos supermercados de barrio porteños atendidos por familias chinas.": "Um dos clássicos supermercados de bairro portenhos administrados por famílias chinesas.",
 "Suelen abrir todos los días y hasta tarde.": "Costumam abrir todos os dias e até tarde.",
 "Para lo básico sin ir lejos.": "Para o básico sem ir longe.",
+"Una plaza chica y arbolada en el sur del laberinto, con juegos para chicos y aparatos para hacer ejercicio.": "Uma praça pequena e arborizada no sul do labirinto, com brinquedos para crianças e aparelhos de ginástica.",
+"Queda a dos cuadras de la plaza Hamburgo: recorrelas juntas.": "Fica a duas quadras da praça Hamburgo: visite as duas juntas.",
 "Andá de mañana en día de semana para verla con movimiento. La Catedral guarda el mausoleo de San Martín y la entrada es libre.": "Vá de manhã em dia de semana para vê-la com movimento. A Catedral guarda o mausoléu de San Martín e a entrada é gratuita.",
 "De noche Corrientes es peatonal en un tramo: ideal para pizza y teatro.": "À noite a Corrientes vira calçadão em um trecho: ideal para pizza e teatro.",
 "Las visitas guiadas salen varias veces por día. Para funciones, las localidades de pie y las más altas son muy accesibles.": "As visitas guiadas saem várias vezes por dia. Para espetáculos, os lugares em pé e os mais altos são bem acessíveis.",
