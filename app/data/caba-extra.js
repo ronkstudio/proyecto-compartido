@@ -568,7 +568,14 @@ window.CITY_EXTRA.caba = {
     "b:Belgrano": "5/5e/Belgrano_montage.jpg",
     "b:Chacarita": "c/cd/Estacion_federico_lacroze.jpg",
     "b:Retiro": "8/8b/Retiro_montage.jpg",
-    "b:Almagro": "8/81/Almagro_montage.jpg"
+    "b:Almagro": "8/81/Almagro_montage.jpg",
+    /* Parque Chas (tarjeta #268, 2/12/2026): Wikimedia Commons, CC BY-SA 3.0/4.0 y CC BY 2.0. Los locales no tienen fotos libres. */
+    "fuente-de-parque-chas-sopa-de-piedra": "7/7f/Centro_Parque_Chas_02.JPG",
+    "plaza-exodo-jujeno": "9/90/Ceiba_speciosa_Palo_Borracho_01.JPG",
+    "plaza-doctor-alfred-nobel-plaza-hamburgo": "e/e4/Plaza_Alfredo_Nobel.jpg",
+    "plazoleta-andres-chazarreta": "b/b4/Plazoleta_Andres_Chazarreta.jpg",
+    "plaza-jamaica": "0/09/Plaza_Jamaica.jpg",
+    "b:Parque Chas": "7/7e/Centro_Parque_Chas.jpg"
   },
 
   /* Estaciones de subte por línea: [nombre, latitud, longitud]. Fuente: OpenStreetMap. */

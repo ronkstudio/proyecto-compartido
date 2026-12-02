@@ -280,7 +280,7 @@ window.CITY_COORDS.caba = {
   "costanera-norte": [-34.56331, -58.40346],
   "parque-saavedra-y-museo-saavedra": [-34.56831, -58.50779],
   "parque-sarmiento": [-34.5533, -58.49813],
-  "el-laberinto-de-parque-chas": [-34.58298, -58.48116],
+  "el-laberinto-de-parque-chas": [-34.58325, -58.47985],
   "estacion-coghlan": [-34.56545, -58.47527],
   "parque-de-la-facultad-de-agronomia": [-34.59344, -58.48554],
   "la-casa-de-esperando-la-carroza": [-34.62852, -58.51907],
@@ -305,12 +305,12 @@ window.CITY_COORDS.caba = {
   "parque-de-la-costa": [-34.4196, -58.579], // aprox.
   "republica-de-los-ninos": [-34.888, -58.017], // aprox.
   /* Parque Chas (tarjeta #264): OpenStreetMap, 1/12/2026 */
-  "laberinto-de-parque-chas": [-34.58325, -58.47985],
   "fuente-de-parque-chas-sopa-de-piedra": [-34.58247, -58.47925],
   "plaza-exodo-jujeno": [-34.58300, -58.48113],
   "plaza-doctor-alfred-nobel-plaza-hamburgo": [-34.58777, -58.48440],
   "plaza-capitan-domingo-fidel-sarmiento-plaza-gamarra": [-34.58227, -58.47782],
   "plazoleta-andres-chazarreta": [-34.58731, -58.48092],
+  "plaza-jamaica": [-34.58888, -58.48296], // Wikidata Q111685551
   "tanque-con-forma-de-barco": [-34.58630, -58.48199],
   "malatesta-libros": [-34.58423, -58.48233],
   "la-vuelta-cafe": [-34.58425, -58.48239],
