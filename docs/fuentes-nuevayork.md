@@ -79,3 +79,8 @@ astoria-seafood	40.7788277	-73.9226552
 ```
 
 No aparecieron con esa consulta (probar de nuevo con otro nombre): Edge, MoMA, Frick, Intrepid, Biblioteca Pública, Little Island, Flushing Meadows, Snug Harbor, Wall Street, Absolute Bagels, Los Tacos No. 1, Halal Guys, Shake Shack Madison, Joe's Shanghai, Junior's, Ippudo, Jackson Diner, Flatiron y Coney Island (coordenadas erróneas, descartadas).
+
+## Lugares verificados en OpenStreetMap, tanda 2 (Nominatim, 2/12/2026)
+
+Existen y caen en Nueva York o sus alrededores (excursiones). Lo que Nominatim no encontró se dejó afuera por ahora y se reintenta con Overpass: Edge (Hudson Yards), Joe's Shanghai, Nathan's Famous, Shake Shack, Absolute Bagels, Masa, Jackson Diner, Bemelmans Bar, Rainbow Room, The Carlyle, Greenmarket de Union Square, Artists & Fleas, Bloomingdale's, Tiffany, Cartier, Hudson News, bodegas de Chinatown, Loeb Boathouse, Rucker Park, Citi Bike, Metropolitan Opera, Delacorte, SummerStage, Big Apple Greeter, NYC Ferry, Bike and Roll, Liberty Helicopters.
+Las descripciones de la tanda 2 son generales y sin horarios ni precios; pendiente contrastarlas con webs oficiales en la corrida de textos.
