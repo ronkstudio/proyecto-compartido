@@ -6,3 +6,76 @@ Leídas el 2/12/2026:
 - https://www.nyctourism.com/ — los cinco distritos.
 
 No se pudieron leer (pendientes): travel.state.gov (403, ESTA), nycgo.com (certificado vencido), números 911/311 en nyc.gov.
+
+## Lugares verificados en OpenStreetMap (Nominatim, 2/12/2026, tanda 1)
+
+Existen y caen en Nueva York. Falta escribir sus filas en data/nuevayork-lugares.js. id, latitud, longitud:
+
+```
+estatua-de-la-libertad	40.6892532	-74.0445482
+ellis-island	40.6991311	-74.0395482
+empire-state	40.7484421	-73.9856589
+top-of-the-rock	40.7590344	-73.9793952
+summit-one-vanderbilt	40.7528374	-73.9785218
+one-world-observatory	40.7129490	-74.0130438
+memorial-911	40.7113675	-74.0132704
+central-park	40.7827725	-73.9653627
+puente-de-brooklyn	40.7057498	-73.9962765
+times-square	40.7570095	-73.9859724
+grand-central	40.7526944	-73.9772530
+high-line	40.7477038	-74.0048912
+met	40.7794396	-73.9633825
+museo-de-historia-natural	40.7811007	-73.9742362
+guggenheim	40.7829932	-73.9589250
+whitney	40.7396451	-74.0089210
+the-cloisters	40.8648286	-73.9317130
+museo-del-barrio	40.7931208	-73.9513351
+tenement-museum	40.7187837	-73.9900266
+st-patricks	40.7585578	-73.9763641
+rockefeller-center	40.7592576	-73.9799569
+chrysler	40.7516028	-73.9753441
+washington-square	40.7308955	-73.9976000
+bryant-park	40.7537509	-73.9835428
+brooklyn-bridge-park	40.6982888	-73.9999297
+dumbo	40.7035306	-73.9895592
+prospect-park	40.6617743	-73.9710896
+jardin-botanico-brooklyn	40.6676619	-73.9636261
+museo-de-brooklyn	40.6709546	-73.9632948
+jardin-botanico-bronx	40.8622431	-73.8771541
+zoo-del-bronx	40.8493045	-73.8771379
+yankee-stadium	40.8295828	-73.9265212
+moma-ps1	40.7455823	-73.9474668
+noguchi	40.7669901	-73.9376072
+museum-of-the-moving-image	40.7561949	-73.9240069
+citi-field	40.7570308	-73.8457626
+ferry-staten-island	40.7009643	-74.0130554
+katz	40.7223431	-73.9873530
+joes-pizza	40.7305674	-74.0020920
+lombardis	40.7215933	-73.9956147
+di-fara	40.6250470	-73.9614948
+grimaldis	40.7025856	-73.9932350
+russ-daughters	40.7225826	-73.9881925
+ess-a-bagel	40.7486317	-73.9893492
+chelsea-market	40.7420513	-74.0048973
+xi-an-famous-foods	40.7578902	-73.8295372
+levain-bakery	40.7815243	-73.9792638
+nom-wah	40.7144593	-73.9981968
+peter-luger	40.7098661	-73.9625564
+the-russian-tea-room	40.7650339	-73.9793005
+sylvia	40.8086285	-73.9445189
+red-rooster	40.8079659	-73.9449105
+le-bernardin	40.7613945	-73.9816910
+per-se	40.7682549	-73.9828519
+eleven-madison-park	40.7415982	-73.9871904
+gramercy-tavern	40.7383894	-73.9884140
+balthazar	40.7226578	-73.9981644
+carbone	40.7280028	-74.0002252
+smorgasburg	40.6589441	-73.9664547
+eataly	40.7422130	-73.9895802
+veniero	40.7294715	-73.9844822
+mamoun	40.7302366	-74.0004281
+momofuku-noodle	40.7291861	-73.9843786
+astoria-seafood	40.7788277	-73.9226552
+```
+
+No aparecieron con esa consulta (probar de nuevo con otro nombre): Edge, MoMA, Frick, Intrepid, Biblioteca Pública, Little Island, Flushing Meadows, Snug Harbor, Wall Street, Absolute Bagels, Los Tacos No. 1, Halal Guys, Shake Shack Madison, Joe's Shanghai, Junior's, Ippudo, Jackson Diner, Flatiron y Coney Island (coordenadas erróneas, descartadas).
