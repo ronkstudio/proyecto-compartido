@@ -167,6 +167,21 @@
         '<path d="M182 223H196V230H176ZM200 223H213L220 230H200Z" fill="#1a2029" opacity=".8"/><rect x="150" y="238" width="100" height="3" fill="#1a2029" opacity=".5"/>' +
         '<circle cx="170" cy="249" r="8" fill="#1a2029"/><circle cx="230" cy="249" r="8" fill="#1a2029"/></g>';
       return s;
+    },
+    /* Estambul (tarjeta #274): la luna creciente sobre el Bósforo, la cúpula de Santa Sofía con sus minaretes que suben,
+       la Torre de Gálata, el contorno que se dibuja, el agua y un ferry que cruza. */
+    estambul: () => {
+      const minarete = (x, h, n) => '<g class="a-sube" style="' + D(.1 + n) + '"><rect x="' + (x - 4) + '" y="' + (240 - h) + '" width="8" height="' + h + '" fill="#e9dccb"/><rect x="' + (x - 7) + '" y="' + (240 - h * .68) + '" width="14" height="4" fill="#cbb89f"/><path d="M' + (x - 4) + " " + (240 - h) + "L" + x + " " + (240 - h - 24) + "L" + (x + 4) + " " + (240 - h) + 'Z" fill="#5fc4d2"/></g>';
+      let s = '<path class="a-amanece" style="' + D(0) + '" d="M318 40A30 30 0 1 0 340 92A24 24 0 1 1 318 40Z" fill="#f4e9da" opacity=".92"/>';
+      s += minarete(92, 110, .16) + minarete(308, 110, .2) + minarete(130, 86, .24) + minarete(270, 86, .28);
+      s += '<g class="a-sube" style="' + D(.12) + '"><path d="M140 240V176Q140 120 200 120Q260 120 260 176V240Z" fill="#e9dccb"/><path d="M150 176Q150 134 200 134Q250 134 250 176Z" fill="#cbb89f" opacity=".55"/><path d="M200 120V104" stroke="#e9dccb" stroke-width="3"/><circle cx="200" cy="100" r="4" fill="#ff8f6b"/>' +
+        '<g fill="#0a2a3a" opacity=".6"><rect x="158" y="190" width="10" height="22" rx="5"/><rect x="178" y="190" width="10" height="22" rx="5"/><rect x="212" y="190" width="10" height="22" rx="5"/><rect x="232" y="190" width="10" height="22" rx="5"/></g></g>';
+      s += '<g class="a-sube" style="' + D(.3) + '"><path d="M52 240V150H66V240ZM48 150H70L59 128Z" fill="#cbb89f"/></g>';
+      s += '<path class="a-draw" style="' + D(.45) + '" pathLength="1" d="M20 240H380" fill="none" stroke="#f4e9da" stroke-width="4" stroke-linecap="round"/>';
+      s += '<g class="a-agua" style="' + D(.35) + '" fill="none" stroke="#5fc4d2" stroke-width="4" stroke-linecap="round"><path d="M-40 262q20-10 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0"/><path d="M-20 280q20-10 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0" opacity=".6"/></g>';
+      s += '<g class="a-tren" style="' + D(.3) + '"><path d="M150 258L160 242H252L262 258Z" fill="#f4e9da"/><rect x="168" y="232" width="70" height="10" rx="2" fill="#d8322a"/><rect x="196" y="222" width="14" height="10" fill="#d8322a"/><rect x="199" y="212" width="8" height="10" fill="#0a2a3a"/>' +
+        '<g fill="#0a2a3a" opacity=".8"><circle cx="178" cy="250" r="3"/><circle cx="196" cy="250" r="3"/><circle cx="214" cy="250" r="3"/><circle cx="232" cy="250" r="3"/></g></g>';
+      return s;
     }
   };
 
@@ -192,10 +207,12 @@
     /* Bangkok: flores de frangipani, las de las guirnaldas de los templos, que salen para todos lados */
     bangkok: '<g fill="#fff" stroke="#ff9bc6" stroke-width=".8"><ellipse cx="10" cy="5" rx="3.2" ry="5"/><ellipse cx="10" cy="5" rx="3.2" ry="5" transform="rotate(72 10 10)"/><ellipse cx="10" cy="5" rx="3.2" ry="5" transform="rotate(144 10 10)"/><ellipse cx="10" cy="5" rx="3.2" ry="5" transform="rotate(216 10 10)"/><ellipse cx="10" cy="5" rx="3.2" ry="5" transform="rotate(288 10 10)"/></g><circle cx="10" cy="10" r="2.6" fill="#ffb88a"/>',
     /* Nueva York: manzanas rojas que caen, por "la Gran Manzana" */
-    nuevayork: '<path d="M10 5.5C6.5 3 1.5 4.5 1.5 10.5 1.5 16 5.5 19.5 8 19 9 18.8 9.5 18.4 10 18.4 10.5 18.4 11 18.8 12 19 14.5 19.5 18.5 16 18.5 10.5 18.5 4.5 13.5 3 10 5.5Z" fill="#d8322a" stroke="#fff" stroke-width=".7"/><path d="M10 5.5Q10 2.5 11.5 1" fill="none" stroke="#5a3a1e" stroke-width="1.4" stroke-linecap="round"/><path d="M11 3.2Q14.5 1 16 3.4 13 5 11 3.2Z" fill="#3f9b4a"/>'
+    nuevayork: '<path d="M10 5.5C6.5 3 1.5 4.5 1.5 10.5 1.5 16 5.5 19.5 8 19 9 18.8 9.5 18.4 10 18.4 10.5 18.4 11 18.8 12 19 14.5 19.5 18.5 16 18.5 10.5 18.5 4.5 13.5 3 10 5.5Z" fill="#d8322a" stroke="#fff" stroke-width=".7"/><path d="M10 5.5Q10 2.5 11.5 1" fill="none" stroke="#5a3a1e" stroke-width="1.4" stroke-linecap="round"/><path d="M11 3.2Q14.5 1 16 3.4 13 5 11 3.2Z" fill="#3f9b4a"/>',
+    /* Estambul: tulipanes, la flor de la ciudad, que caen como pétalos */
+    estambul: '<path d="M10 19V11" stroke="#3f9b4a" stroke-width="1.6" stroke-linecap="round"/><path d="M4 4C4 10 6 13 10 13 14 13 16 10 16 4 14 6 12 5 10 2 8 5 6 6 4 4Z" fill="#d8322a" stroke="#fff" stroke-width=".7"/>'
   };
   /* CÃ³mo se mueven: "cae" (con gravedad, como monedas tiradas), "sube" (como burbujas) o "explota" (para todos lados). */
-  const MOV = { roma: "cae", rio: "sube", amsterdam: "cae", paris: "explota", madrid: "explota", berlin: "explota", caba: "explota", barcelona: "explota", bogota: "explota", lisboa: "cae", tokio: "cae", pekin: "sube", londres: "sube", bangkok: "explota", nuevayork: "cae" };
+  const MOV = { roma: "cae", rio: "sube", amsterdam: "cae", paris: "explota", madrid: "explota", berlin: "explota", caba: "explota", barcelona: "explota", bogota: "explota", lisboa: "cae", tokio: "cae", pekin: "sube", londres: "sube", bangkok: "explota", nuevayork: "cae", estambul: "cae" };
 
   const nombreCiudad = id => {
     const c = (window.GUIA_CIUDADES || []).find(x => x.id === id);
