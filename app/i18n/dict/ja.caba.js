@@ -621,6 +621,8 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Uno de los clásicos supermercados de barrio porteños atendidos por familias chinas.": "中国系の家族が営む、ブエノスアイレスでおなじみの街のスーパーのひとつ。",
 "Suelen abrir todos los días y hasta tarde.": "たいてい毎日、遅くまで開いています。",
 "Para lo básico sin ir lejos.": "遠くまで行かずに必要なものを。",
+"Una plaza chica y arbolada en el sur del laberinto, con juegos para chicos y aparatos para hacer ejercicio.": "迷路の南にある木の多い小さな広場。子どもの遊具と運動器具がある。",
+"Queda a dos cuadras de la plaza Hamburgo: recorrelas juntas.": "Hamburgo広場から2ブロック。あわせて回ろう。",
 "Andá de mañana en día de semana para verla con movimiento. La Catedral guarda el mausoleo de San Martín y la entrada es libre.": "平日の午前中に行くとにぎわいが見られます。大聖堂にはサン・マルティンの霊廟があり、入場無料。",
 "De noche Corrientes es peatonal en un tramo: ideal para pizza y teatro.": "夜はコリエンテス通りの一部が歩行者天国に：ピザと演劇にぴったり。",
 "Las visitas guiadas salen varias veces por día. Para funciones, las localidades de pie y las más altas son muy accesibles.": "ガイドツアーは1日に数回あります。公演なら立ち見や上階席がとても手頃です。",

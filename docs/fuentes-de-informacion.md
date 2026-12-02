@@ -155,5 +155,7 @@ Pedido de Bautista: sumar su barrio con todo lo que hay.
 - "Plaza Hamburgo" y "plaza Gamarra" son como les dicen los vecinos: en el mapa oficial son la Plaza Doctor Alfred Nobel (Hamburgo, Bucarest, Burela y Turín) y la Plaza Capitán Domingo Fidel Sarmiento (Gándara, Gamarra, Marsella y Berlín). Van con los dos nombres.
 - La fuente: "Sopa de Piedra" según buenosairesconnect; la rotonda de Victorica, Gándara y Ávalos según Wikipedia.
 - Almacenes, kioscos y supermercados: OpenStreetMap (shop=convenience, deli, cheese, greengrocer y supermarket) dentro del barrio. Tipos nuevos "Almacenes y kioscos" y "Supermercados" (tarjeta #265 los suma en las otras ciudades).
+- Fotos (tarjeta #268, 2/12/2026): Wikimedia Commons con licencia libre: laberinto (Estrella Herrera, Flickr, CC BY 2.0), fuente, palo borracho de Bauness y Gándara, plazas Nobel, Chazarreta y Jamaica (CC BY-SA). Los locales no tienen fotos libres.
+- Plaza Jamaica (tarjeta #268): no figura en OpenStreetMap; ubicación y foto de Wikidata (Q111685551), Burela al 1200.
 - Sin horarios: las notas dan horarios de La Vuelta y MalaTesta que no coinciden entre sí; la guía remite a sus redes.
-- Quedaron afuera: la Plaza Jamaica (no figura en OpenStreetMap), Club Saber y Bar El Faro (fuera del límite del barrio), Gamarra (bar), Biblioteca El Resplandor, Masala y Cafeses (sin dirección en las fuentes).
+- Quedaron afuera: Club Saber y Bar El Faro (fuera del límite del barrio), Gamarra (bar), Biblioteca El Resplandor, Masala y Cafeses (sin dirección en las fuentes).

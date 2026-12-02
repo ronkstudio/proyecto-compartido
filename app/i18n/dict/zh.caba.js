@@ -621,6 +621,8 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Uno de los clásicos supermercados de barrio porteños atendidos por familias chinas.": "布宜诺斯艾利斯典型的华人家庭经营的社区超市之一。",
 "Suelen abrir todos los días y hasta tarde.": "通常每天营业，开到很晚。",
 "Para lo básico sin ir lejos.": "不用走远就能买到基本用品。",
+"Una plaza chica y arbolada en el sur del laberinto, con juegos para chicos y aparatos para hacer ejercicio.": "迷宫南边一个绿树成荫的小广场，有儿童游乐设施和健身器材。",
+"Queda a dos cuadras de la plaza Hamburgo: recorrelas juntas.": "离 Hamburgo 广场只有两个街区，可以一起逛。",
 "Andá de mañana en día de semana para verla con movimiento. La Catedral guarda el mausoleo de San Martín y la entrada es libre.": "工作日上午去，能看到热闹的景象。大教堂里有圣马丁的陵墓，免费参观。",
 "De noche Corrientes es peatonal en un tramo: ideal para pizza y teatro.": "晚上科连特斯大道有一段变成步行街：最适合吃披萨和看戏。",
 "Las visitas guiadas salen varias veces por día. Para funciones, las localidades de pie y las más altas son muy accesibles.": "每天有好几场导览。看演出的话，站票和高层座位很便宜。",
