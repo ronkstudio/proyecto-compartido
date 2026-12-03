@@ -21,7 +21,7 @@ window.CITY_ZONES.dubai = {
   },
   help: [
     { id: "i-turismo", type: "info", name: "Dubai Tourism (oficina de turismo)", address: "Deira", ll: [25.25132, 55.34499],
-      note: "Oficina del organismo de turismo de Dubái que figura en OpenStreetMap; confirmá antes de ir si atiende al público." },
+      note: "Oficina del organismo de turismo de Dubái; confirmá antes de ir si atiende al público." },
     { id: "p-muraqqabat", type: "policia", name: "Comisaría de Al Muraqqabat", address: "Deira", ll: [25.26968, 55.32948] },
     { id: "p-naif", type: "policia", name: "Comisaría de Naif", address: "Deira", ll: [25.27243, 55.30539] },
     { id: "p-burdubai", type: "policia", name: "Comisaría de Bur Dubai", address: "Bur Dubai", ll: [25.23144, 55.28969] },

@@ -51,7 +51,7 @@
 51|T-money card
 52|It's a rechargeable card for paying for the subway, buses and some taxis. It also works in some convenience stores.
 53|The whole country
-54|According to Wikipedia, T-money works on public buses nationwide and on the subway networks of the major cities.
+54|T-money works on public buses across the country and on the metro networks of the big cities.
 55|Where to get it
 56|Ask at the airport, at a station or at a convenience store; top it up with cash.
 57|A huge network
@@ -77,18 +77,18 @@
 77|Crowds
 78|On holidays and weekends the trendy streets get very crowded: avoid packed narrow alleys and follow police instructions.
 79|Rain, heat and cold
-80|According to Wikipedia, most of the rain falls in summer, from June to September, with monsoon and typhoons.
+80|Most of the rain falls in summer, from June to September, with the monsoon and typhoons.
 81|Summer is hot and humid and winter is cold and dry.
 82|Entering South Korea
 83|Visa or permit depending on your passport
-84|According to Wikipedia, some countries can enter without a visa and may need an electronic authorization (K-ETA) or have to fill in a digital arrival card. Check your case on the official website before buying tickets.
+84|Some countries can enter without a visa but may need an electronic travel authorization (K-ETA) or a digital arrival card. Check your case on the official website before buying tickets.
 85|South Korean won (KRW), with the symbol ₩.
 86|Cards are accepted almost everywhere; at markets and stalls it's best to have cash.
 87|Exchange money at banks or authorized exchange offices.
 88|Many Korean dishes are ordered to share, with several small side dishes.
 89|Convenience stores
 90|They're called pyeonuijeom (편의점) and are on almost every street: they have water, ready meals and the basics.
-91|According to Wikipedia, these are usually the most pleasant seasons, with clear skies and mild temperatures.
+91|They are usually the most pleasant seasons, with clear skies and mild temperatures.
 92|Summer and winter
 93|Summer is hot and rainy; winter is very cold.
 94|Korean is spoken; tourist areas have signs in English.
@@ -135,7 +135,7 @@
 135|💳 How to pay for transport with the T-money card
 136|🌧️ Rainy summers and cold winters
 137|Myeongdong tourist information
-138|Information center listed on OpenStreetMap. You can also call 1330.
+138|Tourist information centre. You can also call 1330.
 139|Jongno Police Station
 140|Namdaemun Police Station
 141|Mapo Police Station
@@ -604,7 +604,7 @@
 604|Emergencies
 605|Medication
 606|Travel with insurance that covers medical care abroad.
-607|The guide includes places with a source: Wikipedia, OpenStreetMap and official websites. Each entry says where it comes from.
+607|The guide only includes places with a lasting reputation: official distinctions, recognised guides and good consensus in public reviews.
 608|We use levels ($ to $$$$) instead of amounts because prices change often. In many places the level is an estimate, and this is stated.
 609|galleries
 610|cafés

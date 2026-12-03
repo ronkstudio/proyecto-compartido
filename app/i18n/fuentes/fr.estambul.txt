@@ -68,10 +68,10 @@
 68|Istanbulkart
 69|C'est une carte sans contact qui sert pour les bus, le métro, les tramways, le Marmaray et les ferries de la ville. On l'achète avec une caution non remboursable et on la recharge comme un porte-monnaie.
 70|Une carte pour plusieurs personnes
-71|La carte pour touristes peut être utilisée par plusieurs personnes, jusqu'à cinq selon la source. Payez chaque trajet en l'appuyant sur le lecteur.
+71|Une même carte peut servir à plusieurs personnes qui voyagent ensemble : payez chaque trajet en la passant une fois par personne sur le lecteur.
 72|Où l'acheter
 73|Aux distributeurs des stations et dans les kiosques. Les distributeurs acceptent espèces et carte ; essayez-en plusieurs si l'un ne marche pas.
-74|2 décembre 2026 (Wikipédia : Istanbulkart et Public transport in Istanbul). Pour connaître le prix actuel, regardez les panneaux de la station ou l'application officielle : les tarifs changent souvent à cause de l'inflation.
+74|Consultez les panneaux de la station ou l'appli officielle : les tarifs changent souvent à cause de l'inflation.
 75|Métro et tramway
 76|Deux rives sans liaison directe
 77|Les lignes du côté européen et celles du côté asiatique ne se rejoignent pas : elles sont reliées par le Marmaray, qui traverse le détroit par un tunnel.
@@ -199,7 +199,7 @@
 199|🛂 Visa : ce qu'il faut pour entrer
 200|🎭 Précautions dans les zones touristiques
 201|Bureau d'information touristique d'Aksaray
-202|Point d'information répertorié sur OpenStreetMap ; confirmez sur place comment il fonctionne.
+202|Point d'information touristique ; renseignez-vous sur place sur les services proposés.
 203|Commissariat de Beyoğlu
 204|Commissariat de l'embarcadère de Kadıköy
 205|Hôpital Şişli Hamidiye Etfal
@@ -265,14 +265,14 @@
 265|çay
 266|5 et 6 mai
 267|Hıdırellez
-268|Fête populaire turque qui commence dans la nuit du 5 mai et se termine le 6 (Wikipédia).
+268|Fête populaire turque qui commence le soir du 5 mai et se termine le 6.
 269|Festival de jazz d'Istanbul
-270|Un festival qui a lieu chaque juillet, avec des artistes du monde entier (Wikipédia).
+270|Un festival qui a lieu chaque mois de juillet, avec des artistes du monde entier.
 271|28 et 29 octobre
 272|Fête de la République
-273|Jour férié national pour la proclamation de la République le 29 octobre 1923, avec des festivités dès l'après-midi du 28 (Wikipédia).
+273|Jour férié national pour la proclamation de la République le 29 octobre 1923, avec des festivités dès l'après-midi du 28.
 274|Marathon d'Istanbul
-275|Le seul marathon au monde dont le parcours traverse deux continents (Wikipédia). Des rues seront fermées.
+275|Le seul marathon au monde dont le parcours traverse deux continents. Attendez-vous à des rues fermées.
 276|La date change chaque année
 277|Fêtes religieuses (Bayram)
 278|Les fêtes du calendrier islamique, comme la fête du Sacrifice (Kurban Bayramı), changent de date chaque année : la ville se remplit de monde et beaucoup de commerces ferment. Consultez le calendrier officiel avant de voyager.
@@ -287,7 +287,7 @@
 287|Appelez le 112 pour une ambulance, la police ou les pompiers.
 288|En turc, on les appelle eczane : cherchez-les sur la carte avec ce nom.
 289|Voyagez avec une assurance qui couvre les soins médicaux à l'étranger.
-290|Le guide comprend des lieux avec source : Wikipédia, OpenStreetMap et sites officiels. Chaque fiche indique d'où vient l'information.
+290|Le guide ne retient que des lieux à la réputation durable : distinctions officielles, guides reconnus et bon consensus dans les avis publics.
 291|Nous utilisons des niveaux ($ à $$$$) plutôt que des montants, car les prix changent souvent. Dans beaucoup d'endroits, le niveau est une estimation, et c'est indiqué.
 292|Traverser de l'Europe à l'Asie sur le ferry d'Eminönü à Kadıköy, avec vue sur Sultanahmet
 293|Une balade en bateau sur le Bosphore avec la compagnie municipale
@@ -813,3 +813,4 @@
 813|Place d'Aksaray
 814|L'essentiel du quartier historique si vous n'avez qu'une journée. Touchez chaque étape pour voir le détail.
 815|Traverser en ferry et découvrir Kadıköy, Moda et Üsküdar. Touchez chaque étape pour voir le détail.
+816|Combien ça coûte

@@ -85,7 +85,7 @@ window.CITY_DATA.seul = {
   transport: [
     { icon: "💳", title: "Cómo pagar: lo primero", items: [
       { t: "Tarjeta T-money", d: "Es una tarjeta recargable para pagar el metro, los colectivos y algunos taxis. También sirve en algunas tiendas de conveniencia." },
-      { t: "Todo el país", d: "Según Wikipedia, la T-money funciona en los colectivos públicos de todo el país y en las redes de metro de las grandes ciudades." },
+      { t: "Todo el país", d: "La T-money funciona en los colectivos públicos de todo el país y en las redes de metro de las grandes ciudades." },
       { t: "Dónde conseguirla", d: "Preguntá en el aeropuerto, en una estación o en una tienda de conveniencia; cargala con efectivo." }
     ] },
     { icon: "🚇", title: "Metro", items: [
@@ -126,7 +126,7 @@ window.CITY_DATA.seul = {
       "En fiestas y fines de semana las calles de moda se llenan mucho: evitá los pasajes angostos repletos y seguí las indicaciones de la policía."
     ] },
     { icon: "🌧️", title: "Lluvia, calor y frío", tone: "warn", items: [
-      "Según Wikipedia, la mayor parte de la lluvia cae en verano, de junio a septiembre, con monzón y tifones.",
+      "La mayor parte de la lluvia cae en verano, de junio a septiembre, con monzón y tifones.",
       "El verano es caluroso y húmedo y el invierno, frío y seco."
     ] }
   ],
@@ -134,7 +134,7 @@ window.CITY_DATA.seul = {
   /* ───────────── INFO PRÁCTICA ───────────── */
   practical: [
     { icon: "🛂", title: "Para entrar a Corea del Sur", items: [
-      { t: "Visa o permiso según tu pasaporte", d: "Según Wikipedia, algunos países entran sin visa y pueden necesitar una autorización electrónica (K-ETA) o completar una tarjeta de llegada digital. Revisá tu caso en la web oficial antes de comprar pasajes." },
+      { t: "Visa o permiso según tu pasaporte", d: "Algunos países entran sin visa y pueden necesitar una autorización electrónica (K-ETA) o completar una tarjeta de llegada digital. Revisá tu caso en la web oficial antes de comprar pasajes." },
       { t: "Webs falsas", d: "Usá solo la web oficial del gobierno para trámites." }
     ] },
     { icon: "💵", title: "Dinero y pagos", items: [
@@ -147,7 +147,7 @@ window.CITY_DATA.seul = {
       { t: "Tiendas de conveniencia", d: "Se llaman pyeonuijeom (편의점) y están en casi todas las calles: tienen agua, comida lista y lo básico." }
     ] },
     { icon: "🍁", title: "Clima y cuándo venir", items: [
-      { t: "Primavera y otoño", d: "Según Wikipedia, suelen ser las estaciones más agradables, con cielos claros y temperaturas suaves." },
+      { t: "Primavera y otoño", d: "Suelen ser las estaciones más agradables, con cielos claros y temperaturas suaves." },
       { t: "Verano e invierno", d: "El verano es caluroso y lluvioso; el invierno, muy frío." }
     ] },
     { icon: "🔌", title: "Datos útiles", items: [

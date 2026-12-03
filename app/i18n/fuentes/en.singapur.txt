@@ -55,7 +55,7 @@
 55|There is a Singapore Tourist Pass with unlimited travel, launched in 2007; check the transport authority's website to see whether it is still available and what it costs.
 56|Metro (MRT)
 57|Six lines
-58|According to Wikipedia, the network has six operating lines and 146 stations, and reaches almost the whole main island.
+58|The network has six lines and reaches almost all of the main island.
 59|Driverless trains
 60|The North East, Circle, Downtown and Thomson–East Coast lines are automated. The stations are cool and very well signposted.
 61|There are two lines and several extensions under construction: check the official LTA map before you travel.
@@ -67,7 +67,7 @@
 67|There are taxis at the official airport rank, as well as ride-hailing apps. Only use the official queue.
 68|They run on the meter and can be taken at taxi stands or via an app. At night and in the rain they are hard to get.
 69|Heat and rain
-70|According to Wikipedia, temperatures usually range from 25 to 33 °C, with high humidity and frequent rain: carry an umbrella and drink water.
+70|Temperatures usually range from 25 to 33 °C, with high humidity and frequent rain: carry an umbrella and drink water.
 71|Covered walkways
 72|Many shopping malls and stations are linked by covered walkways: use them to escape the sun and rain.
 73|The island is small but not everything is within walking distance; the metro connects almost everything.
@@ -76,17 +76,17 @@
 76|Tourist areas are well kept and busy at all hours.
 77|Singapore has strict rules on drugs, vaping, littering and other behaviour: before travelling, check the official government website (ICA) and your embassy's.
 78|If you are bringing medication, check on the official government website whether it is allowed.
-79|According to Wikipedia, it is hot and humid all year round, with heavy rain especially during the northeast monsoon season (mid-November to early March).
+79|It is hot and humid all year, with heavy rain especially during the northeast monsoon season (mid-November to early March).
 80|Drink water often, use sunscreen and carry an umbrella.
 81|Entering Singapore
-82|According to Wikipedia, most visitors enter visa-free for 30 or 90 days depending on nationality; some countries need an e-Visa. Check your case on the official immigration website (ICA) before buying tickets.
+82|Most visitors enter without a visa for 30 or 90 days depending on nationality; some countries need an e-Visa. Check your case on the official immigration website (ICA) before buying tickets.
 83|Use only the official government website for formalities.
 84|Singapore dollar (SGD), sometimes written S$ to avoid confusion with other dollars.
 85|Cards are accepted almost everywhere; at hawker centres and small stalls it is best to have cash.
 86|Exchange money at authorised money changers or at bank ATMs.
 87|Eating like a local
 88|Hawker centres
-89|According to Wikipedia, they are complexes with many stalls selling a variety of cheap dishes, with shared tables. They are the most economical way to try a bit of everything.
+89|They are complexes with many stalls selling varied, cheap dishes, with shared tables. It is the cheapest way to try a bit of everything.
 90|Minimarts
 91|Neighbourhood grocery shops are called provision shops or minimarts: they have water, snacks and a bit of everything.
 92|The climate is tropical, hot and humid all year, with no distinct seasons.
@@ -139,7 +139,7 @@
 139|🛂 Entry: what you need depending on your passport
 140|🌧️ Heat, humidity and strict rules in Singapore
 141|Singapore Visitor Centre
-142|Visitor centre listed on OpenStreetMap; check that it is open before you go.
+142|Visitor centre; check before you go that it is open.
 143|Cantonment Police Complex
 144|Orchard police centre
 145|Rochor police centre
@@ -648,7 +648,7 @@
 648|Medication
 649|There are strict rules for certain medications: check the official government website and your embassy's before you travel.
 650|Travel with insurance that covers medical care abroad.
-651|The guide includes places with a source: Wikipedia, OpenStreetMap and official websites. Each entry says where it comes from.
+651|The guide only includes places with a lasting reputation: official distinctions, recognised guides and good consensus in public reviews.
 652|We use levels ($ to $$$$) instead of amounts because prices change often. In many places the level is an estimate, and this is stated.
 653|galleries
 654|Ask about the spice level before ordering.

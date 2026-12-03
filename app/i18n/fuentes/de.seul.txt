@@ -51,7 +51,7 @@
 51|T-money-Karte
 52|Eine aufladbare Karte zum Bezahlen von U-Bahn, Bussen und einigen Taxis. Sie funktioniert auch in manchen Convenience Stores.
 53|Das ganze Land
-54|Laut Wikipedia funktioniert T-money in den öffentlichen Bussen im ganzen Land und in den U-Bahn-Netzen der Großstädte.
+54|T-money funktioniert in den öffentlichen Bussen im ganzen Land und in den U-Bahn-Netzen der großen Städte.
 55|Wo man sie bekommt
 56|Fragen Sie am Flughafen, an einer Station oder in einem Convenience Store; aufgeladen wird mit Bargeld.
 57|Riesiges Netz
@@ -77,18 +77,18 @@
 77|Menschenmengen
 78|An Feiertagen und Wochenenden werden die angesagten Straßen sehr voll: Meiden Sie überfüllte enge Gassen und folgen Sie den Anweisungen der Polizei.
 79|Regen, Hitze und Kälte
-80|Laut Wikipedia fällt der meiste Regen im Sommer, von Juni bis September, mit Monsun und Taifunen.
+80|Der meiste Regen fällt im Sommer, von Juni bis September, mit Monsun und Taifunen.
 81|Der Sommer ist heiß und schwül, der Winter kalt und trocken.
 82|Einreise nach Südkorea
 83|Visum oder Genehmigung je nach Reisepass
-84|Laut Wikipedia reisen manche Länder visumfrei ein und benötigen eventuell eine elektronische Genehmigung (K-ETA) oder müssen eine digitale Einreisekarte ausfüllen. Prüfen Sie Ihren Fall vor dem Ticketkauf auf der offiziellen Website.
+84|Einige Länder reisen ohne Visum ein, brauchen aber eventuell eine elektronische Reisegenehmigung (K-ETA) oder eine digitale Einreisekarte. Prüfe deinen Fall auf der offiziellen Website, bevor du Tickets kaufst.
 85|Südkoreanischer Won (KRW) mit dem Symbol ₩.
 86|Fast überall kann man mit Karte zahlen; auf Märkten und an Ständen ist Bargeld ratsam.
 87|Wechseln Sie Geld bei Banken oder zugelassenen Wechselstuben.
 88|Viele koreanische Gerichte bestellt man zum Teilen, dazu gibt es mehrere kleine Beilagen.
 89|Convenience Stores
 90|Sie heißen pyeonuijeom (편의점) und sind in fast jeder Straße zu finden: Es gibt Wasser, Fertiggerichte und das Nötigste.
-91|Laut Wikipedia sind dies meist die angenehmsten Jahreszeiten mit klarem Himmel und milden Temperaturen.
+91|Das sind meist die angenehmsten Jahreszeiten, mit klarem Himmel und milden Temperaturen.
 92|Sommer und Winter
 93|Der Sommer ist heiß und regnerisch, der Winter sehr kalt.
 94|Man spricht Koreanisch; in Touristengegenden gibt es Schilder auf Englisch.
@@ -135,7 +135,7 @@
 135|💳 So bezahlst du den Nahverkehr mit der T-money-Karte
 136|🌧️ Regnerische Sommer und kalte Winter
 137|Touristeninformation Myeongdong
-138|Informationszentrum laut OpenStreetMap. Du kannst auch die 1330 anrufen.
+138|Touristeninformation. Du kannst auch die 1330 anrufen.
 139|Polizeiwache Jongno
 140|Polizeiwache Namdaemun
 141|Polizeiwache Mapo
@@ -604,7 +604,7 @@
 604|Notfälle
 605|Medikamente
 606|Reise mit einer Versicherung, die ärztliche Behandlung im Ausland abdeckt.
-607|Der Führer enthält Orte mit Quellenangabe: Wikipedia, OpenStreetMap und offizielle Websites. Jeder Eintrag sagt, woher er stammt.
+607|Der Reiseführer enthält nur Orte mit dauerhaft gutem Ruf: offizielle Auszeichnungen, anerkannte Führer und gute Übereinstimmung in öffentlichen Bewertungen.
 608|Wir verwenden Stufen ($ bis $$$$) statt Beträge, weil sich die Preise oft ändern. An vielen Orten ist die Stufe eine Schätzung, und das wird angegeben.
 609|Galerien
 610|Cafés

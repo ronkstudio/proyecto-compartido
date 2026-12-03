@@ -51,7 +51,7 @@
 51|Carte T-money
 52|C'est une carte rechargeable pour payer le métro, les bus et certains taxis. Elle est aussi acceptée dans certaines supérettes.
 53|Tout le pays
-54|Selon Wikipédia, la T-money fonctionne dans les bus publics de tout le pays et sur les réseaux de métro des grandes villes.
+54|La T-money fonctionne dans les bus publics de tout le pays et dans les réseaux de métro des grandes villes.
 55|Où se la procurer
 56|Demandez à l'aéroport, dans une station ou dans une supérette ; rechargez-la en espèces.
 57|Un réseau immense
@@ -77,18 +77,18 @@
 77|Foules
 78|Les jours de fête et les week-ends, les rues branchées sont bondées : évitez les passages étroits saturés et suivez les consignes de la police.
 79|Pluie, chaleur et froid
-80|Selon Wikipédia, l'essentiel des pluies tombe en été, de juin à septembre, avec la mousson et les typhons.
+80|La plupart des pluies tombent en été, de juin à septembre, avec la mousson et les typhons.
 81|L'été est chaud et humide et l'hiver froid et sec.
 82|Pour entrer en Corée du Sud
 83|Visa ou autorisation selon votre passeport
-84|Selon Wikipédia, les ressortissants de certains pays entrent sans visa et peuvent avoir besoin d'une autorisation électronique (K-ETA) ou devoir remplir une carte d'arrivée numérique. Vérifiez votre cas sur le site officiel avant d'acheter vos billets.
+84|Certains pays entrent sans visa mais peuvent avoir besoin d'une autorisation électronique (K-ETA) ou d'une carte d'arrivée numérique. Vérifiez votre cas sur le site officiel avant d'acheter vos billets.
 85|Won sud-coréen (KRW), avec le symbole ₩.
 86|La carte est acceptée presque partout ; sur les marchés et les stands, mieux vaut avoir des espèces.
 87|Changez votre argent dans les banques ou les bureaux de change agréés.
 88|De nombreux plats coréens se commandent à partager, avec plusieurs petits accompagnements.
 89|Supérettes
 90|On les appelle pyeonuijeom (편의점) et il y en a dans presque toutes les rues : on y trouve de l'eau, des plats préparés et l'essentiel.
-91|Selon Wikipédia, ce sont généralement les saisons les plus agréables, avec un ciel dégagé et des températures douces.
+91|Ce sont en général les saisons les plus agréables, avec un ciel dégagé et des températures douces.
 92|Été et hiver
 93|L'été est chaud et pluvieux ; l'hiver très froid.
 94|On parle coréen ; dans les zones touristiques, il y a des panneaux en anglais.
@@ -135,7 +135,7 @@
 135|💳 Comment payer les transports avec la carte T-money
 136|🌧️ Étés pluvieux et hivers froids
 137|Information touristique de Myeongdong
-138|Centre d'information répertorié sur OpenStreetMap. Vous pouvez aussi appeler le 1330.
+138|Centre d'information touristique. Vous pouvez aussi appeler le 1330.
 139|Commissariat de Jongno
 140|Commissariat de Namdaemun
 141|Commissariat de Mapo
@@ -604,7 +604,7 @@
 604|Urgences
 605|Médicaments
 606|Voyagez avec une assurance qui couvre les soins médicaux à l'étranger.
-607|Le guide comprend des lieux avec source : Wikipédia, OpenStreetMap et sites officiels. Chaque fiche indique d'où vient l'information.
+607|Le guide ne retient que des lieux à la réputation durable : distinctions officielles, guides reconnus et bon consensus dans les avis publics.
 608|Nous utilisons des niveaux ($ à $$$$) plutôt que des montants, car les prix changent souvent. Dans beaucoup d'endroits, le niveau est une estimation, et c'est indiqué.
 609|galeries
 610|cafés

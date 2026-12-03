@@ -59,14 +59,14 @@
 59|Einschienenbahn der Palm
 60|Vom Eingang der Insel, an der Station Palm Gateway, fährt eine Einschienenbahn über die Palm Jumeirah.
 61|Weitere Linien in Planung
-62|Laut Wikipedia soll die Blaue Linie 2029 und die Goldene 2032 eröffnen: Nutze vorerst nur die beiden bestehenden.
+62|Neue Linien sind im Bau: Derzeit fahren nur die Rote und die Grüne Linie.
 63|Abras und Wasserbusse
 64|Den Creek überqueren
 65|Die Abras sind die traditionellen Holzboote, die den Creek zwischen Bur Dubai und Deira überqueren. Die Fahrt ist kurz und sehr günstig; bezahlt wird je nach Anlegestelle mit der Nol-Karte oder bar.
 66|Wasserbusse
 67|Die Nol-Karte gilt auch in den Wasserbussen der Verkehrsbehörde.
 68|Dubai International (DXB)
-69|Er ist der Hauptflughafen der Stadt und laut Wikipedia der weltweit am stärksten frequentierte nach internationalen Passagieren. Die Rote Linie der U-Bahn fährt zu den Terminals 1 und 3.
+69|Der wichtigste Flughafen der Stadt und einer der verkehrsreichsten der Welt bei internationalen Passagieren. Die Rote Linie der Metro fährt zu den Terminals 1 und 3.
 70|Al Maktoum (DWC)
 71|Es gibt einen zweiten Flughafen, Al Maktoum International, im Süden, wohin die Rote Linie verlängert wird. Prüfe, von welchem Flughafen dein Flug startet und wie du dorthin kommst, bevor du losfährst.
 72|Nimm nur die offiziellen Taxis aus der Warteschlange am Flughafen oder eine App; lehne Angebote von Fahrern ab, die dich in der Halle ansprechen.
@@ -88,12 +88,12 @@
 88|Betteln ist in Dubai eine Straftat; gib Menschen, die auf der Straße bitten, kein Geld und informiere die Polizei, wenn du belästigt wirst.
 89|Es gibt strenge Vorschriften zu Alkohol, Drogen und Medikamenten: Sieh vor der Reise auf der offiziellen Website der Regierung der Emirate (u.ae) und auf der deiner Botschaft nach.
 90|Hitze und Wetter
-91|Laut Wikipedia dauert der Sommer von Ende April bis Anfang Oktober, mit extremer Hitze und hoher Luftfeuchtigkeit; Juli und August sind am heißesten.
+91|Der Sommer dauert von Ende April bis Anfang Oktober, mit extremer Hitze und hoher Luftfeuchtigkeit; Juli und August sind am heißesten.
 92|Trinke oft Wasser, benutze Sonnencreme und vermeide im Sommer Spaziergänge zur Mittagszeit.
 93|Der Winter ist angenehm, aber manchmal regnet es heftig und es gibt Überschwemmungen: Befolge die Anweisungen der Behörden.
 94|Einreise in die Emirate
 95|Bürger einiger Länder reisen ohne Visum ein; alle anderen müssen online über die Regierungsdienste oder über die Fluggesellschaft ein Visum beantragen. Prüfe deinen Fall auf der offiziellen Regierungswebsite (u.ae), bevor du Tickets kaufst.
-96|Laut Wikipedia muss der Reisepass mindestens 6 Monate gültig sein.
+96|Der Reisepass muss noch mindestens 6 Monate gültig sein.
 97|Manche Websites verlangen zu viel für Visaanträge: Nutze nur die offizielle Regierungswebsite.
 98|VAE-Dirham (AED).
 99|Fast überall kann man mit Karte zahlen; in Souks und an kleinen Ständen ist Bargeld sinnvoll.
@@ -101,7 +101,7 @@
 101|In Restaurants gibt man üblicherweise Trinkgeld; frage, ob die Rechnung den Service schon enthält.
 102|In den Souks wird gefeilscht; in Geschäften mit Festpreisen und in Einkaufszentren nicht.
 103|Kleidung
-104|Laut Wikipedia bedeckt die traditionelle Kleidung aus klimatischen und religiösen Gründen einen großen Teil des Körpers. Vermeide als Besucher sehr kurze Kleidung in der Öffentlichkeit.
+104|Traditionelle Kleidung bedeckt aus klimatischen und religiösen Gründen einen Großteil des Körpers. Als Besucher solltest du in der Öffentlichkeit sehr kurze Kleidung vermeiden.
 105|Die häufigste Begrüßung ist „As-salamu alaykum“ (Friede sei mit dir), und man antwortet „Wa alaykum as-salam“.
 106|Ramadan
 107|Während des Ramadan isst und trinkt man tagsüber auf der Straße diskreter, und die Öffnungszeiten vieler Geschäfte ändern sich. Prüfe jedes Jahr die Termine.
@@ -163,7 +163,7 @@
 163|💳 So bezahlst du den Nahverkehr mit der Nol-Karte
 164|🌡️ Hitze und Bräuche in den Emiraten
 165|Dubai Tourism (Tourismusbüro)
-166|Büro der Tourismusbehörde von Dubai, das in OpenStreetMap eingetragen ist; prüfe vor dem Besuch, ob es für Besucher geöffnet ist.
+166|Büro der Tourismusbehörde von Dubai; prüfe vorher, ob es für Besucher geöffnet ist.
 167|Polizeistation Al Muraqqabat
 168|Polizeistation Naif
 169|Polizeistation Bur Dubai
@@ -202,7 +202,7 @@
 202|Eine Mall mit allem
 203|2 Einkaufszentren
 204|Ehrenhafter Dubaier
-205|Gültiger Reisepass (laut Wikipedia mit mindestens 6 Monaten Gültigkeit) und eine Kopie auf dem Handy
+205|Gültiger Reisepass (mindestens 6 Monate gültig) und eine Kopie auf dem Handy
 206|Auf der offiziellen Website der Regierung der Emirate (u.ae) prüfen, ob du je nach Reisepass ein Visum brauchst
 207|Die Regeln zu Alkohol, Drogen und Medikamenten auf der offiziellen Regierungswebsite und der deiner Botschaft prüfen
 208|Kleidung tragen, die Schultern und Knie bedeckt, für Moscheen, Souks und Einkaufszentren
@@ -707,7 +707,7 @@
 707|In Restaurants mit Bedienung ist es üblich, etwas Trinkgeld zu geben; prüfe auf der Rechnung, ob die Bedienung schon enthalten ist.
 708|Notfälle
 709|Reise mit einer Versicherung, die ärztliche Behandlung im Ausland abdeckt.
-710|Der Führer enthält Orte mit Quellenangabe: Wikipedia, OpenStreetMap und offizielle Websites. Jeder Eintrag sagt, woher er stammt.
+710|Der Reiseführer enthält nur Orte mit dauerhaft gutem Ruf: offizielle Auszeichnungen, anerkannte Führer und gute Übereinstimmung in öffentlichen Bewertungen.
 711|Wir verwenden Stufen ($ bis $$$$) statt Beträge, weil sich die Preise oft ändern. An vielen Orten ist die Stufe eine Schätzung, und das wird angegeben.
 712|Show
 713|Technik

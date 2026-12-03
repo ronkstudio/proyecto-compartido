@@ -17,7 +17,7 @@ window.CITY_ZONES.singapur = {
   },
   help: [
     { id: "i-visitor", type: "info", name: "Singapore Visitor Centre", address: "Orchard", ll: [1.30141, 103.83901],
-      note: "Centro para visitantes que figura en OpenStreetMap; confirmá antes de ir si está abierto." },
+      note: "Centro para visitantes; confirmá antes de ir si está abierto." },
     { id: "p-cantonment", type: "policia", name: "Complejo policial de Cantonment", address: "New Bridge Road", ll: [1.27841, 103.83933] },
     { id: "p-orchard", type: "policia", name: "Centro de policía de Orchard", address: "Killiney Road", ll: [1.29897, 103.83985] },
     { id: "p-rochor", type: "policia", name: "Centro de policía de Rochor", address: "Kampong Kapor Road", ll: [1.30766, 103.85427] },

@@ -51,7 +51,7 @@
 51|Carta T-money
 52|È una carta ricaricabile per pagare metro, autobus e alcuni taxi. Si usa anche in alcuni minimarket.
 53|Tutto il paese
-54|Secondo Wikipedia, la T-money funziona sugli autobus pubblici di tutto il paese e sulle reti metropolitane delle grandi città.
+54|La T-money funziona sugli autobus pubblici di tutto il paese e sulle reti di metropolitana delle grandi città.
 55|Dove trovarla
 56|Chiedi in aeroporto, in una stazione o in un minimarket; ricaricala in contanti.
 57|Una rete enorme
@@ -77,18 +77,18 @@
 77|Folle
 78|Nei giorni di festa e nei fine settimana le vie di tendenza si riempiono molto: evita i passaggi stretti e affollati e segui le indicazioni della polizia.
 79|Pioggia, caldo e freddo
-80|Secondo Wikipedia, la maggior parte della pioggia cade in estate, da giugno a settembre, con monsone e tifoni.
+80|La maggior parte della pioggia cade in estate, da giugno a settembre, con monsoni e tifoni.
 81|L'estate è calda e umida e l'inverno freddo e secco.
 82|Per entrare in Corea del Sud
 83|Visto o autorizzazione a seconda del passaporto
-84|Secondo Wikipedia, alcuni paesi entrano senza visto e possono aver bisogno di un'autorizzazione elettronica (K-ETA) o di compilare una carta d'arrivo digitale. Controlla il tuo caso sul sito ufficiale prima di comprare i biglietti.
+84|Alcuni paesi entrano senza visto ma possono aver bisogno di un'autorizzazione elettronica (K-ETA) o di compilare una carta di arrivo digitale. Controlla il tuo caso sul sito ufficiale prima di comprare i biglietti.
 85|Won sudcoreano (KRW), con il simbolo ₩.
 86|Si paga con carta quasi ovunque; nei mercati e alle bancarelle conviene avere contanti.
 87|Cambia i soldi in banca o negli uffici di cambio autorizzati.
 88|Molti piatti coreani si ordinano da condividere, con diversi piattini di contorno.
 89|Minimarket
 90|Si chiamano pyeonuijeom (편의점) e sono in quasi tutte le strade: hanno acqua, cibo pronto e l'essenziale.
-91|Secondo Wikipedia, sono di solito le stagioni più piacevoli, con cieli sereni e temperature miti.
+91|Di solito sono le stagioni più piacevoli, con cieli limpidi e temperature miti.
 92|Estate e inverno
 93|L'estate è calda e piovosa; l'inverno molto freddo.
 94|Si parla coreano; nelle zone turistiche ci sono cartelli in inglese.
@@ -135,7 +135,7 @@
 135|💳 Come pagare i trasporti con la carta T-money
 136|🌧️ Estati piovose e inverni freddi
 137|Informazioni turistiche di Myeongdong
-138|Centro informazioni presente su OpenStreetMap. Puoi anche chiamare il 1330.
+138|Centro di informazioni turistiche. Puoi anche chiamare il 1330.
 139|Commissariato di Jongno
 140|Commissariato di Namdaemun
 141|Commissariato di Mapo
@@ -604,7 +604,7 @@
 604|Emergenze
 605|Medicinali
 606|Viaggia con un'assicurazione che copra le cure mediche all'estero.
-607|La guida include luoghi con fonte: Wikipedia, OpenStreetMap e siti ufficiali. Ogni scheda indica da dove viene l'informazione.
+607|La guida include solo luoghi con una reputazione solida: riconoscimenti ufficiali, guide autorevoli e buon consenso nelle recensioni pubbliche.
 608|Usiamo livelli ($ - $$$$) invece di importi perché i prezzi cambiano spesso. In molti luoghi il livello è una stima, e viene indicato.
 609|gallerie
 610|caffè

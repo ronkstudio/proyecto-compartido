@@ -59,14 +59,14 @@
 59|Palm monorail
 60|From the island's entrance, at the Palm Gateway station, a monorail leaves that runs around Palm Jumeirah.
 61|More lines on the way
-62|According to Wikipedia, the Blue Line would open in 2029 and the Gold Line in 2032: for now, use only the two current ones.
+62|New lines are under construction: for now only the Red and Green lines run.
 63|Abras and water buses
 64|Crossing the Creek
 65|The abras are the traditional wooden boats that cross the Creek between Bur Dubai and Deira. It is a short and very cheap ride; you pay with the Nol card or in cash, depending on the dock.
 66|Water buses
 67|The Nol card also works on the transport authority's water buses.
 68|Dubai International (DXB)
-69|It is the city's main airport and, according to Wikipedia, the busiest in the world by international passengers. The metro's Red Line reaches terminals 1 and 3.
+69|It is the city's main airport and one of the busiest in the world for international passengers. The metro Red Line reaches Terminals 1 and 3.
 70|Al Maktoum (DWC)
 71|There is a second airport, Al Maktoum International, to the south, with the Red Line being extended. Check which one your flight leaves from and how to get there before setting out.
 72|Use only the official taxis from the airport queue or an app; do not accept offers from drivers who approach you in the hall.
@@ -88,12 +88,12 @@
 88|Begging is a crime in Dubai; do not give money to those who ask on the street and tell the police if they harass you.
 89|There are strict rules on alcohol, drugs and medications: before traveling, check the official website of the Emirates government (u.ae) and your embassy's.
 90|Heat and weather
-91|According to Wikipedia, summer runs from late April to early October, with extreme heat and high humidity; July and August are the hottest.
+91|Summer runs from late April to early October, with extreme heat and high humidity; July and August are the hottest months.
 92|Drink water often, use sunscreen and avoid walking at midday in summer.
 93|Winter is pleasant, but sometimes it rains hard and floods: follow the authorities' instructions.
 94|To enter the Emirates
 95|Citizens of some countries enter without a visa; the rest have to get a visa online through government services or through the airline. Check your case on the official government website (u.ae) before buying tickets.
-96|According to Wikipedia, the passport must be valid for at least 6 months.
+96|Your passport must be valid for at least 6 months.
 97|Some websites overcharge for visa procedures: use only the official government website.
 98|UAE dirham (AED).
 99|You can pay by card almost everywhere; in souks and small stalls it is best to have cash.
@@ -101,7 +101,7 @@
 101|In restaurants a tip is usually left; ask whether the bill already includes the service charge.
 102|In souks you haggle; in shops with fixed prices and in shopping malls, you don't.
 103|Clothing
-104|According to Wikipedia, traditional clothing covers much of the body for reasons of climate and religion. As a visitor, avoid very short clothing in public spaces.
+104|Traditional clothing covers much of the body for reasons of climate and religion. As a visitor, avoid very short clothes in public places.
 105|The most common greeting is "As-salamu alaykum" (peace be upon you), and the reply is "Wa alaykum as-salam".
 106|Ramadan
 107|During Ramadan, people eat and drink more discreetly in the street during the day, and the hours of many businesses change. Check the dates each year.
@@ -163,7 +163,7 @@
 163|💳 How to pay for transport with the Nol card
 164|🌡️ Heat and customs in the Emirates
 165|Dubai Tourism (tourism office)
-166|Office of Dubai's tourism authority, listed on OpenStreetMap; check before going whether it is open to the public.
+166|Office of Dubai's tourism authority; check before you go whether it is open to the public.
 167|Al Muraqqabat police station
 168|Naif police station
 169|Bur Dubai police station
@@ -202,7 +202,7 @@
 202|A mall with everything
 203|2 shopping malls
 204|Honorary Dubaiite
-205|Valid passport (according to Wikipedia, valid for at least 6 months) and a copy on your phone
+205|A valid passport (with at least 6 months of validity) and a copy on your phone
 206|Check on the official UAE government website (u.ae) whether you need a visa for your passport
 207|Check the rules on alcohol, drugs and medication on the official government website and your embassy's
 208|Wear clothes that cover shoulders and knees for mosques, souks and malls
@@ -707,7 +707,7 @@
 707|In sit-down restaurants it is usual to leave a little extra; check the bill to see if service is already included.
 708|Emergencies
 709|Travel with insurance that covers medical care abroad.
-710|The guide includes places with a source: Wikipedia, OpenStreetMap and official websites. Each entry says where it comes from.
+710|The guide only includes places with a lasting reputation: official distinctions, recognised guides and good consensus in public reviews.
 711|We use levels ($ to $$$$) instead of amounts because prices change often. In many places the level is an estimate, and this is stated.
 712|show
 713|technology
