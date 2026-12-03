@@ -1,5 +1,5 @@
 {
-  "_leeme": "Avisos de paros, marchas y cortes (tarjeta #120). Los carga una persona; la guía no los detecta sola. Cada aviso: tipo (paro, marcha, corte u otro), titulo, texto, desde y hasta (AAAA-MM-DD, días de la ciudad, inclusive), fuente y link (https). Se ve solo entre desde y hasta; después se puede borrar.",
+  "_leeme": "Avisos de paros, marchas y cortes cargados a mano (tarjeta #120). Los automáticos (clima, alertas oficiales, metro) los arma solo herramientas/armar-avisos.ps1 al publicar, en avisos-auto.json (tarjeta #302). Cada aviso: tipo (paro, marcha, corte u otro), titulo, texto, desde y hasta (AAAA-MM-DD, días de la ciudad, inclusive), fuente y link (https). Se ve solo entre desde y hasta; después se puede borrar.",
   "caba": [],
   "berlin": [],
   "paris": []

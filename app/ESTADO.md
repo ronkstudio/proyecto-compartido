@@ -8,6 +8,7 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 
 ## Últimos cambios
 
+- 03/12 · #302 · Avisos automáticos: al publicar (ahora cada hora) se arman solos avisos de clima fuerte para todas las ciudades (Open-Meteo), alertas oficiales naranja y roja (MeteoAlarm en 8 ciudades de Europa, servicio meteorológico de EE. UU. en Nueva York) y cortes o demoras graves del metro de Londres (TfL) y Nueva York (MTA). Salen como cartel en Inicio e Info, traducidos, y vencen solos. Script: herramientas/armar-avisos.ps1.
 - 03/12 · #296 · Hong Kong, ciudad 21: 221 lugares (imperdibles, comer, noche, hoteles, mercados, kioscos, supermercados, islas, senderos), niveles de precio completos, ayuda y consulados, 124 fotos, diseño e intro propios y los 8 idiomas.
 - 03/12 · #297 · Apps útiles: los traductores (Google Traductor, Papago, Pleco, DeepL) quedan en su propio grupo "Para traducir", separados de WhatsApp y LINE; Google Traductor se suma en Ámsterdam, Lisboa, Londres, París, Río y Roma y explica que sirve para hablar con quien no habla tu idioma.
 - 03/12 · #284 · Ciudad de México, ciudad 20: 236 lugares con ubicación (imperdibles, comer, noche, hoteles, mercados, tiendas de abarrotes, supermercados, excursiones y deportes), 102 fotos revisadas, ayuda, embajadas, Info completa, identidad visual e intro y 8 idiomas.
@@ -17,7 +18,6 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 - 03/12 · #285 · Info revisada en las 19 ciudades: los nombres de línea largos (Seúl, Pekín, Londres, Tokio, Bangkok…) ya no se pisan con el recorrido, el conversor y los botones de Recién llegado entran en celulares chicos, se ven las líneas de metro en Estambul, Dubái y Singapur, y ningún texto de Info nombra la fuente (Wikipedia, OpenStreetMap). zz-revisar avisa si vuelve a pasar y si a una ciudad le falta contenido en Info.
 - 03/12 · #282 · Seúl, ciudad 19: 204 lugares con ubicación (Wikipedia y OpenStreetMap), tiendas de conveniencia y supermercados, 60 fotos, ayuda, identidad visual e intro y 8 idiomas. También salen dos fotos de Singapur que no eran del lugar.
 - 03/12 · #280 · Singapur, ciudad 18: 455 lugares ubicados con OpenStreetMap y Wikipedia (imperdibles, hawker centres, noche, hoteles, parques, islas, excursiones, supermercados y minimarts), niveles de precio completos, 89 fotos revisadas, hospitales, policía y embajadas, agenda, identidad visual e intro y los 8 idiomas.
-- 02/12 · #278 · Dubái, ciudad 17: 433 lugares ubicados con OpenStreetMap y Wikipedia (imperdibles, zocos, centros comerciales, comer, hoteles, parques, excursiones al desierto y a los otros emiratos, bakalas y supermercados), niveles de precio completos, 70 fotos revisadas, ayuda y agenda de Hoy, tema propio con intro de estrella árabe, 8 idiomas. Fuentes en `docs/fuentes-dubai.md`.
 
 ## Decidido
 

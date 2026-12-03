@@ -903,3 +903,39 @@
 903|The map needs a connection
 904|You'll be able to see it once you're online. Meanwhile, the list works offline.
 905|Google Translate
+906|🌦️ Weather
+907|🚇 Transport
+908|Extreme heat today
+909|Extreme heat tomorrow
+910|Extreme cold today
+911|Extreme cold tomorrow
+912|Heavy rain today
+913|Heavy rain tomorrow
+914|Snow today
+915|Snow tomorrow
+916|Strong wind today
+917|Strong wind tomorrow
+918|Severe storms today
+919|Severe storms tomorrow
+920|Official orange alert
+921|Official red alert
+922|Official weather service alert
+923|London Underground: problems on some lines
+924|New York subway: problems on some lines
+925|Intense heat: drink plenty of water and avoid the midday sun.
+926|Very cold: dress warmly and plan more indoor activities.
+927|Heavy rain: streets may flood and public transport may be delayed.
+928|Snow or ice: walk carefully, public transport may be delayed.
+929|Strong wind: avoid parks and areas with trees.
+930|Severe storms: look for indoor plans.
+931|Dense fog: flights and roads may be delayed.
+932|Dangerous sea: stay out of the water and away from the shore.
+933|Wildfire risk: don't light fires and follow official instructions.
+934|Flood risk: avoid low-lying areas and riversides.
+935|Poor air quality: limit outdoor activities.
+936|No service
+937|No service on part of the line
+938|Severe delays
+939|Closed
+940|Closed on part of the line
+941|Closed for works

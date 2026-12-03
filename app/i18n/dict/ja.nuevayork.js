@@ -187,7 +187,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Tené algo de efectivo para las propinas y los puestos chicos.": "チップや小さな屋台用に少し現金を持っておきましょう。",
 "Si el lector de tarjetas te ofrece cobrarte en tu moneda, elegí pagar en dólares.": "カード端末で自国通貨での支払いを提案されたら、ドル払いを選びましょう。",
 "Subte, ferries, aeropuertos y apps": "地下鉄、フェリー、空港、アプリ",
-"MTA": "MTA",
 "Recorridos y cambios del día, en la web oficial": "路線と当日の変更は公式サイトで",
 "Recorridos de los ferries": "フェリーの航路",
 "Pasás el molinete apoyando tu tarjeta sin contacto o el celular: usá siempre la misma para llegar al tope semanal.": "改札はタッチ決済のカードかスマホをかざして通ります。週間上限に達するよう、いつも同じものを使いましょう。",

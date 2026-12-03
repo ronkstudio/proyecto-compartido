@@ -903,3 +903,39 @@
 903|La carte a besoin d'une connexion
 904|Vous pourrez la voir dès que vous aurez internet. En attendant, la liste fonctionne hors ligne.
 905|Google Traduction
+906|🌦️ Météo
+907|🚇 Transports
+908|Chaleur extrême aujourd'hui
+909|Chaleur extrême demain
+910|Froid extrême aujourd'hui
+911|Froid extrême demain
+912|Fortes pluies aujourd'hui
+913|Fortes pluies demain
+914|Neige aujourd'hui
+915|Neige demain
+916|Vent fort aujourd'hui
+917|Vent fort demain
+918|Violents orages aujourd'hui
+919|Violents orages demain
+920|Vigilance officielle orange
+921|Vigilance officielle rouge
+922|Alerte officielle du service météo
+923|Métro de Londres : perturbations sur certaines lignes
+924|Métro de New York : perturbations sur certaines lignes
+925|Forte chaleur : buvez beaucoup d'eau et évitez le soleil de midi.
+926|Très froid : couvrez-vous bien et prévoyez plus d'activités en intérieur.
+927|Fortes pluies : rues inondées et retards dans les transports possibles.
+928|Neige ou verglas : attention en marchant, retards possibles dans les transports.
+929|Vent fort : évitez les parcs et les zones arborées.
+930|Violents orages : privilégiez les activités en intérieur.
+931|Brouillard dense : retards possibles pour les vols et sur les routes.
+932|Mer dangereuse : ne vous baignez pas et éloignez-vous du rivage.
+933|Risque de feux de forêt : n'allumez pas de feu et suivez les consignes officielles.
+934|Risque d'inondations : évitez les zones basses et le bord des rivières.
+935|Mauvaise qualité de l'air : limitez les activités en plein air.
+936|Pas de service
+937|Interrompue sur une partie de la ligne
+938|Retards importants
+939|Fermée
+940|Fermée sur une partie de la ligne
+941|Fermée pour travaux
