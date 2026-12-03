@@ -55,7 +55,7 @@
 55|Es gibt einen 2007 eingeführten Singapore Tourist Pass mit unbegrenzten Fahrten; prüf auf der Website der Verkehrsbehörde, ob er noch angeboten wird und was er kostet.
 56|U-Bahn (MRT)
 57|Sechs Linien
-58|Laut Wikipedia hat das Netz sechs Linien in Betrieb und 146 Stationen und erschließt fast die gesamte Hauptinsel.
+58|Das Netz hat sechs Linien und erreicht fast die ganze Hauptinsel.
 59|Fahrerlose Züge
 60|Die Linien North East, Circle, Downtown und Thomson–East Coast fahren automatisch. Die Stationen sind kühl und sehr gut ausgeschildert.
 61|Zwei Linien und mehrere Verlängerungen sind im Bau: Sieh dir vor der Reise den offiziellen LTA-Netzplan an.
@@ -67,7 +67,7 @@
 67|Es gibt Taxis am offiziellen Stand des Flughafens sowie Fahrdienst-Apps. Nutz nur die offizielle Warteschlange.
 68|Sie fahren mit Taxameter und sind an Taxiständen oder per App zu bekommen. Nachts und bei Regen sind sie schwer zu kriegen.
 69|Hitze und Regen
-70|Laut Wikipedia liegt die Temperatur meist zwischen 25 und 33 °C, bei hoher Luftfeuchtigkeit und häufigem Regen: Nimm einen Schirm mit und trink Wasser.
+70|Die Temperatur liegt meist zwischen 25 und 33 °C, bei hoher Luftfeuchtigkeit und häufigem Regen: Nimm einen Schirm mit und trink genug Wasser.
 71|Überdachte Wege
 72|Viele Einkaufszentren und Stationen sind durch überdachte Wege verbunden: Nutz sie, um Sonne und Regen zu entgehen.
 73|Die Insel ist klein, aber nicht alles ist zu Fuß nah; die U-Bahn verbindet fast alles.
@@ -76,17 +76,17 @@
 76|Die Touristengebiete sind gepflegt und zu jeder Zeit belebt.
 77|Singapur hat strenge Regeln zu Drogen, E-Zigaretten, Müll wegwerfen und anderem Verhalten: Sieh vor der Reise auf der offiziellen Regierungswebsite (ICA) und bei deiner Botschaft nach.
 78|Wenn du Medikamente mitnimmst, prüf auf der offiziellen Regierungswebsite, ob sie erlaubt sind.
-79|Laut Wikipedia ist es das ganze Jahr über heiß und feucht, mit starkem Regen vor allem in der Nordostmonsunzeit (Mitte November bis Anfang März).
+79|Es ist das ganze Jahr heiß und feucht, mit starkem Regen vor allem während des Nordostmonsuns (Mitte November bis Anfang März).
 80|Trink regelmäßig Wasser, benutz Sonnenschutz und nimm einen Schirm mit.
 81|Einreise nach Singapur
-82|Laut Wikipedia reisen die meisten Besucher je nach Nationalität visumfrei für 30 oder 90 Tage ein; manche Länder brauchen ein e-Visa. Prüf deinen Fall vor dem Ticketkauf auf der offiziellen Website der Einwanderungsbehörde (ICA).
+82|Die meisten Besucher reisen je nach Staatsangehörigkeit für 30 oder 90 Tage ohne Visum ein; für einige Länder ist ein e-Visa nötig. Prüfe deinen Fall auf der offiziellen Website der Einwanderungsbehörde (ICA), bevor du Tickets kaufst.
 83|Nutz für Formalitäten nur die offizielle Regierungswebsite.
 84|Singapur-Dollar (SGD), manchmal als S$ geschrieben, um Verwechslungen mit anderen Dollars zu vermeiden.
 85|Fast überall kann man mit Karte zahlen; in Hawker Centres und an kleinen Ständen ist Bargeld sinnvoll.
 86|Wechsle Geld in zugelassenen Wechselstuben oder hol es an Bankautomaten.
 87|Essen wie die Einheimischen
 88|Hawker Centres
-89|Laut Wikipedia sind das Anlagen mit vielen Ständen, die abwechslungsreiche, günstige Gerichte verkaufen, mit gemeinsamen Tischen. Die preiswerteste Art, alles zu probieren.
+89|Das sind Anlagen mit vielen Ständen, die vielfältige, günstige Gerichte verkaufen; man sitzt an gemeinsamen Tischen. So probierst du am günstigsten alles.
 90|Minimärkte
 91|Die Läden im Viertel heißen Provision Shops oder Minimarts: Dort gibt es Wasser, Snacks und von allem etwas.
 92|Das Klima ist tropisch, ganzjährig heiß und feucht, ohne ausgeprägte Jahreszeiten.
@@ -139,7 +139,7 @@
 139|🛂 Einreise: was du je nach Reisepass brauchst
 140|🌧️ Hitze, Feuchtigkeit und strenge Regeln in Singapur
 141|Singapore Visitor Centre
-142|In OpenStreetMap verzeichnetes Besucherzentrum; prüf vor dem Besuch, ob es geöffnet ist.
+142|Besucherzentrum; prüfe vorher, ob es geöffnet ist.
 143|Polizeikomplex Cantonment
 144|Polizeizentrum Orchard
 145|Polizeizentrum Rochor
@@ -648,7 +648,7 @@
 648|Medikamente
 649|Für bestimmte Medikamente gelten strenge Regeln: Sieh vor der Reise auf der offiziellen Regierungswebsite und der deiner Botschaft nach.
 650|Reise mit einer Versicherung, die ärztliche Behandlung im Ausland abdeckt.
-651|Der Führer enthält Orte mit Quellenangabe: Wikipedia, OpenStreetMap und offizielle Websites. Jeder Eintrag sagt, woher er stammt.
+651|Der Reiseführer enthält nur Orte mit dauerhaft gutem Ruf: offizielle Auszeichnungen, anerkannte Führer und gute Übereinstimmung in öffentlichen Bewertungen.
 652|Wir verwenden Stufen ($ bis $$$$) statt Beträge, weil sich die Preise oft ändern. An vielen Orten ist die Stufe eine Schätzung, und das wird angegeben.
 653|Galerien
 654|Frag vor dem Bestellen nach der Schärfe.

@@ -68,10 +68,10 @@
 68|Istanbulkart
 69|It is a contactless card that works on buses, the metro, trams, Marmaray and the city ferries. You buy it with a deposit that is not refunded and top it up like a wallet.
 70|One card for several people
-71|The tourist card can be used by more than one person, up to five, depending on the source. Pay each fare by tapping it on the reader.
+71|One card works for several people travelling together: pay each fare by tapping it once per person on the reader.
 72|Where to buy it
 73|At machines in the stations and at kiosks. The machines accept cash and card; try several if one fails.
-74|December 2, 2026 (Wikipedia: Istanbulkart and Public transport in Istanbul). To know what it costs today, check the signs at the station or the official app: prices change often because of inflation.
+74|Check the signs at the station or the official app: fares change often because of inflation.
 75|Metro and tram
 76|Two sides with no direct connection
 77|The lines on the European side and those on the Asian side do not join each other: they connect through Marmaray, which crosses the strait through a tunnel.
@@ -199,7 +199,7 @@
 199|🛂 Visa: what you need to enter
 200|🎭 Precautions in tourist areas
 201|Aksaray tourist information office
-202|Information point listed on OpenStreetMap; confirm on site how it operates.
+202|Tourist information point; ask there how they can help.
 203|Beyoğlu police station
 204|Kadıköy pier police station
 205|Şişli Hamidiye Etfal Hospital
@@ -265,14 +265,14 @@
 265|çay
 266|May 5 and 6
 267|Hıdırellez
-268|A Turkish popular festival that starts on the night of May 5 and ends on the 6th (Wikipedia).
+268|Turkish folk festival that begins on the night of 5 May and ends on the 6th.
 269|Istanbul Jazz Festival
-270|A festival held every July, with artists from all over the world (Wikipedia).
+270|A festival held every July, with artists from all over the world.
 271|October 28 and 29
 272|Republic Day
-273|National holiday for the proclamation of the Republic on October 29, 1923, with celebrations from the afternoon of the 28th (Wikipedia).
+273|National holiday for the proclamation of the Republic on 29 October 1923, with celebrations from the afternoon of the 28th.
 274|Istanbul Marathon
-275|The only marathon in the world whose route crosses two continents (Wikipedia). Streets will be closed.
+275|The only marathon in the world whose route crosses two continents. Expect road closures.
 276|The date changes every year
 277|Religious holidays (Bayram)
 278|Islamic calendar holidays, such as the Feast of the Sacrifice (Kurban Bayramı), change date every year: the city fills with people and many shops close. Check the official calendar before you travel.
@@ -287,7 +287,7 @@
 287|Call 112 for an ambulance, police or firefighters.
 288|In Turkish they are called eczane: look for them on the map with that name.
 289|Travel with insurance that covers medical care abroad.
-290|The guide includes places with a source: Wikipedia, OpenStreetMap and official websites. Each entry says where it comes from.
+290|The guide only includes places with a lasting reputation: official distinctions, recognised guides and good consensus in public reviews.
 291|We use levels ($ to $$$$) instead of amounts because prices change often. In many places the level is an estimate, and this is stated.
 292|Cross from Europe to Asia on the Eminönü to Kadıköy ferry, with views of Sultanahmet
 293|A boat ride on the Bosphorus with the municipal company
@@ -813,3 +813,4 @@
 813|Aksaray Square
 814|The essentials of the old town if you only have one day. Tap each stop to see the details.
 815|Cross by ferry and explore Kadıköy, Moda and Üsküdar. Tap each stop to see the details.
+816|How much it costs

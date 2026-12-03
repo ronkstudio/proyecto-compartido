@@ -97,10 +97,10 @@ window.CITY_EXTRA.estambul = {
 
   /* Calendario: fechas habituales, a confirmar cada año. m = meses (1-12). */
   events: [
-    { m: [5], when: "5 y 6 de mayo", icon: "🌸", name: "Hıdırellez", desc: "Fiesta popular turca que empieza la noche del 5 de mayo y termina el 6 (Wikipedia)." },
-    { m: [7], when: "Julio", icon: "🎷", name: "Festival de Jazz de Estambul", desc: "Un festival que se hace todos los julios, con artistas de todo el mundo (Wikipedia)." },
-    { m: [10], when: "28 y 29 de octubre", icon: "🇹🇷", name: "Día de la República", desc: "Feriado nacional por la proclamación de la República el 29 de octubre de 1923, con festejos desde la tarde del día 28 (Wikipedia)." },
-    { m: [11], when: "Noviembre", icon: "🏃", name: "Maratón de Estambul", desc: "El único maratón del mundo cuyo recorrido pasa por dos continentes (Wikipedia). Habrá cortes de calles." },
+    { m: [5], when: "5 y 6 de mayo", icon: "🌸", name: "Hıdırellez", desc: "Fiesta popular turca que empieza la noche del 5 de mayo y termina el 6." },
+    { m: [7], when: "Julio", icon: "🎷", name: "Festival de Jazz de Estambul", desc: "Un festival que se hace todos los julios, con artistas de todo el mundo." },
+    { m: [10], when: "28 y 29 de octubre", icon: "🇹🇷", name: "Día de la República", desc: "Feriado nacional por la proclamación de la República el 29 de octubre de 1923, con festejos desde la tarde del día 28." },
+    { m: [11], when: "Noviembre", icon: "🏃", name: "Maratón de Estambul", desc: "El único maratón del mundo cuyo recorrido pasa por dos continentes. Habrá cortes de calles." },
     { m: [3, 4, 5, 6, 7], when: "Fecha cambia cada año", icon: "🌙", name: "Fiestas religiosas (Bayram)", desc: "Las fiestas del calendario islámico, como la Fiesta del Sacrificio (Kurban Bayramı), cambian de fecha cada año: la ciudad se llena de gente y muchos comercios cierran. Consultá el calendario oficial antes de viajar." }
   ],
 
@@ -118,7 +118,7 @@ window.CITY_EXTRA.estambul = {
       { t: "Seguro de viaje", d: "Viajá con un seguro que cubra atención médica en el exterior." }
     ] },
     { icon: "🔍", title: "Cómo elegimos los lugares", items: [
-      { t: "Selección", d: "La guía incluye lugares con fuente: Wikipedia, OpenStreetMap y webs oficiales. Cada ficha dice de dónde sale." },
+      { t: "Selección", d: "La guía incluye solo lugares con reputación sostenida: distinciones oficiales, guías reconocidas y buen consenso en reseñas públicas." },
       { t: "Niveles", d: "'Destacado' son los mejores de su categoría, 'Muy recomendado' es una apuesta segura y 'Buena opción' cumple bien pero no es imprescindible." },
       { t: "Opiniones al día", d: "En cada ficha, el botón 'Opiniones, horarios y fotos' abre el lugar en Google Maps con su puntaje, reseñas, horarios actualizados y fotos." },
       { t: "Precios", d: "Usamos niveles ($ a $$$$) en vez de montos porque los precios cambian seguido. En muchos lugares el nivel es una estimación, y se aclara." }

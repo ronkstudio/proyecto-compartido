@@ -22,7 +22,7 @@ window.CITY_ZONES.estambul = {
   },
   help: [
     { id: "i-aksaray", type: "info", name: "Oficina de información turística de Aksaray", address: "Plaza de Aksaray", ll: [41.01130, 28.94897],
-      note: "Punto de información que figura en OpenStreetMap; confirmá en el lugar cómo atienden." },
+      note: "Punto de información turística; confirmá en el lugar cómo atienden." },
     { id: "p-beyoglu", type: "policia", name: "Comisaría de Beyoğlu", address: "Koca Ağa Sokak, Beyoğlu", ll: [41.03411, 28.98073] },
     { id: "p-kadikoy", type: "policia", name: "Comisaría del muelle de Kadıköy", address: "Rıhtım Caddesi, Kadıköy", ll: [40.99050, 29.01997] },
     { id: "s-sisli", type: "salud", name: "Hospital Şişli Hamidiye Etfal", address: "Şişli", ll: [41.03750, 28.99001],

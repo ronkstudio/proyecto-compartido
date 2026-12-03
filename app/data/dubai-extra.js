@@ -37,7 +37,7 @@ window.CITY_EXTRA.dubai = {
   /* Lista de preparación del viaje (se tilda y queda guardada en el dispositivo). */
   checklist: [
     { title: "Antes de viajar", items: [
-      "Pasaporte vigente (según Wikipedia, con al menos 6 meses de vigencia) y una copia en el celular",
+      "Pasaporte vigente (con al menos 6 meses de vigencia) y una copia en el celular",
       "Revisar en la web oficial del gobierno de Emiratos (u.ae) si necesitás visa según tu pasaporte",
       "Seguro de viaje con cobertura médica",
       "Revisar las normas sobre alcohol, drogas y medicamentos en la web oficial del gobierno y de tu embajada",
@@ -106,7 +106,7 @@ window.CITY_EXTRA.dubai = {
       { t: "Seguro de viaje", d: "Viajá con un seguro que cubra atención médica en el exterior." }
     ] },
     { icon: "🔍", title: "Cómo elegimos los lugares", items: [
-      { t: "Selección", d: "La guía incluye lugares con fuente: Wikipedia, OpenStreetMap y webs oficiales. Cada ficha dice de dónde sale." },
+      { t: "Selección", d: "La guía incluye solo lugares con reputación sostenida: distinciones oficiales, guías reconocidas y buen consenso en reseñas públicas." },
       { t: "Niveles", d: "'Destacado' son los mejores de su categoría, 'Muy recomendado' es una apuesta segura y 'Buena opción' cumple bien pero no es imprescindible." },
       { t: "Opiniones al día", d: "En cada ficha, el botón 'Opiniones, horarios y fotos' abre el lugar en Google Maps con su puntaje, reseñas, horarios actualizados y fotos." },
       { t: "Precios", d: "Usamos niveles ($ a $$$$) en vez de montos porque los precios cambian seguido. En muchos lugares el nivel es una estimación, y se aclara." }

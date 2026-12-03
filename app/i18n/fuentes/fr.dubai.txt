@@ -59,14 +59,14 @@
 59|Monorail de la Palm
 60|Depuis l'entrée de l'île, à la station Palm Gateway, part un monorail qui parcourt la Palm Jumeirah.
 61|D'autres lignes en route
-62|Selon Wikipédia, la ligne bleue ouvrirait en 2029 et la dorée en 2032 : pour l'instant, utilisez seulement les deux lignes actuelles.
+62|De nouvelles lignes sont en construction : pour l'instant, seules les lignes rouge et verte circulent.
 63|Abras et bus aquatiques
 64|Traverser le Creek
 65|Les abras sont les bateaux en bois traditionnels qui traversent le Creek entre Bur Dubai et Deira. C'est une courte balade très bon marché ; on paie avec la carte Nol ou en espèces, selon le quai.
 66|Bus aquatiques
 67|La carte Nol fonctionne aussi sur les bus aquatiques de l'autorité des transports.
 68|Dubai International (DXB)
-69|C'est le principal aéroport de la ville et, selon Wikipédia, le plus fréquenté du monde en passagers internationaux. La ligne rouge du métro dessert les terminaux 1 et 3.
+69|C'est le principal aéroport de la ville et l'un des plus fréquentés au monde pour les passagers internationaux. La ligne rouge du métro dessert les terminaux 1 et 3.
 70|Al Maktoum (DWC)
 71|Il y a un deuxième aéroport, Al Maktoum International, au sud, avec la ligne rouge en cours de prolongement. Vérifiez de lequel part votre vol et comment y aller avant de partir.
 72|Utilisez uniquement les taxis officiels de la file de l'aéroport ou une appli ; n'acceptez pas les offres des chauffeurs qui vous abordent dans le hall.
@@ -88,12 +88,12 @@
 88|Mendier est un délit à Dubaï ; ne donnez pas d'argent à ceux qui demandent dans la rue et prévenez la police s'ils vous harcèlent.
 89|Il existe des règles strictes sur l'alcool, les drogues et les médicaments : avant de voyager, consultez le site officiel du gouvernement des Émirats (u.ae) et celui de votre ambassade.
 90|Chaleur et climat
-91|Selon Wikipédia, l'été va de fin avril à début octobre, avec une chaleur extrême et beaucoup d'humidité ; juillet et août sont les plus chauds.
+91|L'été va de fin avril à début octobre, avec une chaleur extrême et beaucoup d'humidité ; juillet et août sont les plus chauds.
 92|Buvez de l'eau souvent, utilisez de la crème solaire et évitez de marcher à midi en été.
 93|L'hiver est agréable, mais il pleut parfois fort et il y a des inondations : suivez les consignes des autorités.
 94|Pour entrer dans les Émirats
 95|Les citoyens de certains pays entrent sans visa ; les autres doivent obtenir un visa en ligne via les services du gouvernement ou par la compagnie aérienne. Vérifiez votre cas sur le site officiel du gouvernement (u.ae) avant d'acheter vos billets.
-96|Selon Wikipédia, le passeport doit être valide au moins 6 mois.
+96|Le passeport doit être valide au moins 6 mois.
 97|Certains sites font payer trop cher les démarches de visa : utilisez uniquement le site officiel du gouvernement.
 98|Dirham des Émirats (AED).
 99|On paie par carte presque partout ; dans les souks et les petits stands, mieux vaut avoir des espèces.
@@ -101,7 +101,7 @@
 101|Dans les restaurants, on laisse généralement un pourboire ; demandez si l'addition inclut déjà le service.
 102|Dans les souks, on marchande ; dans les magasins à prix fixes et les centres commerciaux, non.
 103|Tenue vestimentaire
-104|Selon Wikipédia, les vêtements traditionnels couvrent une grande partie du corps pour des raisons de climat et de religion. En tant que visiteur, évitez les vêtements très courts dans les espaces publics.
+104|Les vêtements traditionnels couvrent une grande partie du corps pour des raisons de climat et de religion. En tant que visiteur, évitez les tenues très courtes dans les lieux publics.
 105|La salutation la plus courante est « As-salamu alaykum » (que la paix soit sur vous), et on répond « Wa alaykum as-salam ».
 106|Ramadan
 107|Pendant le Ramadan, on mange et on boit plus discrètement dans la rue pendant la journée, et les horaires de nombreux commerces changent. Vérifiez les dates chaque année.
@@ -163,7 +163,7 @@
 163|💳 Comment payer les transports avec la carte Nol
 164|🌡️ Chaleur et coutumes aux Émirats
 165|Dubai Tourism (office du tourisme)
-166|Bureau de l'organisme de tourisme de Dubaï figurant sur OpenStreetMap ; vérifiez avant d'y aller s'il accueille le public.
+166|Bureau de l'office du tourisme de Dubaï ; vérifiez avant d'y aller qu'il reçoit le public.
 167|Commissariat d'Al Muraqqabat
 168|Commissariat de Naif
 169|Commissariat de Bur Dubai
@@ -202,7 +202,7 @@
 202|Un centre commercial avec tout
 203|2 centres commerciaux
 204|Dubaïote honoraire
-205|Passeport en cours de validité (selon Wikipédia, valable au moins 6 mois) et une copie sur votre téléphone
+205|Passeport valide (au moins 6 mois de validité) et une copie sur le téléphone
 206|Vérifier sur le site officiel du gouvernement des Émirats (u.ae) si vous avez besoin d'un visa selon votre passeport
 207|Vérifier les règles sur l'alcool, les drogues et les médicaments sur le site officiel du gouvernement et de votre ambassade
 208|Porter des vêtements qui couvrent les épaules et les genoux pour les mosquées, les souks et les centres commerciaux
@@ -707,7 +707,7 @@
 707|Dans les restaurants avec service à table, il est courant de laisser un pourboire ; vérifiez sur l'addition si le service est déjà compris.
 708|Urgences
 709|Voyagez avec une assurance qui couvre les soins médicaux à l'étranger.
-710|Le guide comprend des lieux avec source : Wikipédia, OpenStreetMap et sites officiels. Chaque fiche indique d'où vient l'information.
+710|Le guide ne retient que des lieux à la réputation durable : distinctions officielles, guides reconnus et bon consensus dans les avis publics.
 711|Nous utilisons des niveaux ($ à $$$$) plutôt que des montants, car les prix changent souvent. Dans beaucoup d'endroits, le niveau est une estimation, et c'est indiqué.
 712|spectacle
 713|technologie

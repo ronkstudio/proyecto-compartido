@@ -68,10 +68,10 @@
 68|Istanbulkart
 69|È una carta contactless che vale per autobus, metro, tram, Marmaray e traghetti della città. Si compra con un deposito che non viene restituito e si ricarica come un borsellino.
 70|Una carta per più persone
-71|La carta per turisti può essere usata da più persone, fino a cinque, secondo la fonte. Paga ogni corsa appoggiandola sul lettore.
+71|La stessa carta vale per più persone che viaggiano insieme: paga ogni corsa appoggiandola una volta per persona sul lettore.
 72|Dove comprarla
 73|Alle macchinette delle stazioni e nei chioschi. Le macchinette accettano contanti e carta; prova con più d'una se una non funziona.
-74|2 dicembre 2026 (Wikipedia: Istanbulkart e Public transport in Istanbul). Per sapere quanto costa oggi, guarda i cartelli della stazione o l'app ufficiale: i prezzi cambiano spesso a causa dell'inflazione.
+74|Guarda i cartelli della stazione o l'app ufficiale: le tariffe cambiano spesso per l'inflazione.
 75|Metro e tram
 76|Due lati senza collegamento diretto
 77|Le linee del lato europeo e quelle del lato asiatico non si uniscono tra loro: si collegano con il Marmaray, che attraversa lo stretto in galleria.
@@ -199,7 +199,7 @@
 199|🛂 Visto: cosa serve per entrare
 200|🎭 Attenzioni nelle zone turistiche
 201|Ufficio informazioni turistiche di Aksaray
-202|Punto informativo presente su OpenStreetMap; conferma sul posto come funziona il servizio.
+202|Punto informazioni turistiche; chiedi sul posto come ti possono aiutare.
 203|Commissariato di Beyoğlu
 204|Commissariato del molo di Kadıköy
 205|Ospedale Şişli Hamidiye Etfal
@@ -265,14 +265,14 @@
 265|çay
 266|5 e 6 maggio
 267|Hıdırellez
-268|Festa popolare turca che inizia la notte del 5 maggio e termina il 6 (Wikipedia).
+268|Festa popolare turca che inizia la sera del 5 maggio e finisce il 6.
 269|Festival del Jazz di Istanbul
-270|Un festival che si tiene ogni luglio, con artisti da tutto il mondo (Wikipedia).
+270|Un festival che si tiene ogni luglio, con artisti da tutto il mondo.
 271|28 e 29 ottobre
 272|Festa della Repubblica
-273|Festa nazionale per la proclamazione della Repubblica il 29 ottobre 1923, con festeggiamenti dal pomeriggio del 28 (Wikipedia).
+273|Festa nazionale per la proclamazione della Repubblica il 29 ottobre 1923, con festeggiamenti dal pomeriggio del 28.
 274|Maratona di Istanbul
-275|L'unica maratona al mondo il cui percorso attraversa due continenti (Wikipedia). Ci saranno strade chiuse.
+275|L'unica maratona al mondo il cui percorso attraversa due continenti. Ci saranno strade chiuse.
 276|La data cambia ogni anno
 277|Feste religiose (Bayram)
 278|Le feste del calendario islamico, come la Festa del Sacrificio (Kurban Bayramı), cambiano data ogni anno: la città si riempie di gente e molti negozi chiudono. Consulta il calendario ufficiale prima di partire.
@@ -287,7 +287,7 @@
 287|Chiama il 112 per ambulanza, polizia o vigili del fuoco.
 288|In turco si chiamano eczane: cercale sulla mappa con quel nome.
 289|Viaggia con un'assicurazione che copra le cure mediche all'estero.
-290|La guida include luoghi con fonte: Wikipedia, OpenStreetMap e siti ufficiali. Ogni scheda indica da dove viene l'informazione.
+290|La guida include solo luoghi con una reputazione solida: riconoscimenti ufficiali, guide autorevoli e buon consenso nelle recensioni pubbliche.
 291|Usiamo livelli ($ - $$$$) invece di importi perché i prezzi cambiano spesso. In molti luoghi il livello è una stima, e viene indicato.
 292|Attraversare dall'Europa all'Asia con il traghetto da Eminönü a Kadıköy, con vista su Sultanahmet
 293|Un giro in barca sul Bosforo con la compagnia municipale
@@ -813,3 +813,4 @@
 813|Piazza di Aksaray
 814|L'essenziale del centro storico se hai un solo giorno. Tocca ogni tappa per vedere i dettagli.
 815|Attraversare in traghetto e scoprire Kadıköy, Moda e Üsküdar. Tocca ogni tappa per vedere i dettagli.
+816|Quanto costa

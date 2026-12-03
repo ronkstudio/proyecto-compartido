@@ -91,7 +91,7 @@ window.CITY_DATA.singapur = {
       { t: "Pase turístico", d: "Existe un Singapore Tourist Pass con viajes ilimitados, lanzado en 2007; revisá en la web de la autoridad de transporte si sigue vigente y cuánto cuesta." }
     ] },
     { icon: "🚇", title: "Metro (MRT)", items: [
-      { t: "Seis líneas", d: "Según Wikipedia, la red tiene seis líneas operativas y 146 estaciones, y llega a casi toda la isla principal." },
+      { t: "Seis líneas", d: "La red tiene seis líneas y llega a casi toda la isla principal." },
       { t: "Trenes sin conductor", d: "Las líneas Noreste, Circular, Downtown y Thomson–Costa Este son automáticas. Las estaciones son frescas y están muy señalizadas." },
       { t: "Más líneas en camino", d: "Hay dos líneas y varias extensiones en construcción: revisá el mapa oficial de la LTA antes de viajar." }
     ] },
@@ -107,7 +107,7 @@ window.CITY_DATA.singapur = {
       { t: "Apps", d: "Funcionan aplicaciones de transporte: bajá una antes de viajar." }
     ] },
     { icon: "🚶", title: "A pie", items: [
-      { t: "Calor y lluvia", d: "Según Wikipedia, la temperatura suele ir de 25 a 33 °C, con mucha humedad y lluvias frecuentes: llevá paraguas y tomá agua." },
+      { t: "Calor y lluvia", d: "La temperatura suele ir de 25 a 33 °C, con mucha humedad y lluvias frecuentes: llevá paraguas y tomá agua." },
       { t: "Pasajes cubiertos", d: "Muchos centros comerciales y estaciones se conectan por pasajes bajo techo: aprovechalos para escapar del sol y la lluvia." },
       { t: "Distancias", d: "La isla es chica pero no todo está cerca a pie; el metro conecta casi todo." }
     ] }
@@ -130,7 +130,7 @@ window.CITY_DATA.singapur = {
       "Si llevás medicamentos, revisá en la web oficial del gobierno si están permitidos."
     ] },
     { icon: "🌧️", title: "Calor y lluvia", tone: "warn", items: [
-      "Según Wikipedia, hace calor y humedad todo el año, con lluvias fuertes sobre todo en la temporada de monzón del noreste (de mediados de noviembre a principios de marzo).",
+      "Hace calor y humedad todo el año, con lluvias fuertes sobre todo en la temporada de monzón del noreste (de mediados de noviembre a principios de marzo).",
       "Tomá agua seguido, usá protector solar y llevá paraguas."
     ] }
   ],
@@ -138,7 +138,7 @@ window.CITY_DATA.singapur = {
   /* ───────────── INFO PRÁCTICA ───────────── */
   practical: [
     { icon: "🛂", title: "Para entrar a Singapur", items: [
-      { t: "Visa según tu pasaporte", d: "Según Wikipedia, la mayoría de los visitantes entra sin visa por 30 o 90 días según la nacionalidad; algunos países necesitan una e-Visa. Revisá tu caso en la web oficial de inmigración (ICA) antes de comprar pasajes." },
+      { t: "Visa según tu pasaporte", d: "La mayoría de los visitantes entra sin visa por 30 o 90 días según la nacionalidad; algunos países necesitan una e-Visa. Revisá tu caso en la web oficial de inmigración (ICA) antes de comprar pasajes." },
       { t: "Webs falsas", d: "Usá solo la web oficial del gobierno para trámites." }
     ] },
     { icon: "💵", title: "Dinero y pagos", items: [
@@ -147,7 +147,7 @@ window.CITY_DATA.singapur = {
       { t: "Cambio de dinero", d: "Cambiá en casas de cambio autorizadas o en cajeros de bancos." }
     ] },
     { icon: "🍜", title: "Comer como local", items: [
-      { t: "Hawker centres", d: "Según Wikipedia, son complejos con muchos puestos que venden platos variados y baratos; hay mesas compartidas. Es la forma más económica de probar de todo." },
+      { t: "Hawker centres", d: "Son complejos con muchos puestos que venden platos variados y baratos; hay mesas compartidas. Es la forma más económica de probar de todo." },
       { t: "Minimarkets", d: "Los almacenes de barrio se llaman provision shops o minimarts: tienen agua, snacks y de todo un poco." }
     ] },
     { icon: "☀️", title: "Clima y cuándo venir", items: [

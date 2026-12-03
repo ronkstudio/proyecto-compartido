@@ -8,6 +8,7 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 
 ## Últimos cambios
 
+- 03/12 · #285 · Info revisada en las 19 ciudades: los nombres de línea largos (Seúl, Pekín, Londres, Tokio, Bangkok…) ya no se pisan con el recorrido, el conversor y los botones de Recién llegado entran en celulares chicos, se ven las líneas de metro en Estambul, Dubái y Singapur, y ningún texto de Info nombra la fuente (Wikipedia, OpenStreetMap). zz-revisar avisa si vuelve a pasar y si a una ciudad le falta contenido en Info.
 - 03/12 · #282 · Seúl, ciudad 19: 204 lugares con ubicación (Wikipedia y OpenStreetMap), tiendas de conveniencia y supermercados, 60 fotos, ayuda, identidad visual e intro y 8 idiomas. También salen dos fotos de Singapur que no eran del lugar.
 - 03/12 · #280 · Singapur, ciudad 18: 455 lugares ubicados con OpenStreetMap y Wikipedia (imperdibles, hawker centres, noche, hoteles, parques, islas, excursiones, supermercados y minimarts), niveles de precio completos, 89 fotos revisadas, hospitales, policía y embajadas, agenda, identidad visual e intro y los 8 idiomas.
 - 02/12 · #278 · Dubái, ciudad 17: 433 lugares ubicados con OpenStreetMap y Wikipedia (imperdibles, zocos, centros comerciales, comer, hoteles, parques, excursiones al desierto y a los otros emiratos, bakalas y supermercados), niveles de precio completos, 70 fotos revisadas, ayuda y agenda de Hoy, tema propio con intro de estrella árabe, 8 idiomas. Fuentes en `docs/fuentes-dubai.md`.
@@ -17,7 +18,6 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 - 02/12 · #268 · Parque Chas con fotos (laberinto, fuente y 4 plazas) y la Plaza Jamaica nueva; el laberinto quedó una sola vez (estaba repetido).
 - 01/12 · #264 · Buenos Aires suma el barrio Parque Chas: el laberinto, la fuente, cinco plazas (con los nombres que usan los vecinos), La Vuelta Café, MalaTesta Libros, bares de vinos, la Feria de la Fuente, un club y almacenes, kioscos y supermercados del barrio (tipos nuevos).
 - 01/12 · #262 · Bangkok con más opciones por precio: 9 lugares nuevos (crucero en barcaza, clase de cocina y spa del Mandarin Oriental, 3 shoppings de lujo, Platinum, Elephants World y el Chao Phraya Sky Park) y 9 ferias y mercados pasan a gratis según la regla nueva. Quedan huecos anotados en las fuentes.
-- 01/12 · #260 · Regla única de qué mide cada nivel de precio (README) y precio para los 113 lugares que no tenían (compras de 8 ciudades, excursiones de Madrid y dos templos), para que aparezcan en el filtro de precio.
 
 ## Decidido
 

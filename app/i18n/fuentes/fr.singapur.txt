@@ -55,7 +55,7 @@
 55|Il existe un Singapore Tourist Pass avec trajets illimités, lancé en 2007 ; vérifiez sur le site de l'autorité des transports s'il est toujours en vigueur et combien il coûte.
 56|Métro (MRT)
 57|Six lignes
-58|Selon Wikipédia, le réseau compte six lignes en service et 146 stations, et dessert presque toute l'île principale.
+58|Le réseau compte six lignes et dessert presque toute l'île principale.
 59|Trains sans conducteur
 60|Les lignes North East, Circle, Downtown et Thomson–East Coast sont automatiques. Les stations sont fraîches et très bien signalées.
 61|Deux lignes et plusieurs prolongements sont en construction : consultez le plan officiel de la LTA avant de partir.
@@ -67,7 +67,7 @@
 67|Il y a des taxis à la station officielle de l'aéroport et des applications de transport. N'utilisez que la file officielle.
 68|Ils roulent au compteur et se prennent aux stations ou via une application. La nuit et sous la pluie, ils sont difficiles à trouver.
 69|Chaleur et pluie
-70|Selon Wikipédia, la température oscille généralement entre 25 et 33 °C, avec une forte humidité et des pluies fréquentes : prenez un parapluie et buvez de l'eau.
+70|La température va en général de 25 à 33 °C, avec beaucoup d'humidité et des pluies fréquentes : prenez un parapluie et buvez de l'eau.
 71|Passages couverts
 72|De nombreux centres commerciaux et stations sont reliés par des passages couverts : profitez-en pour échapper au soleil et à la pluie.
 73|L'île est petite, mais tout n'est pas accessible à pied ; le métro relie presque tout.
@@ -76,17 +76,17 @@
 76|Les zones touristiques sont bien entretenues et fréquentées à toute heure.
 77|Singapour applique des règles strictes sur les drogues, le vapotage, le jet de déchets et d'autres comportements : avant de partir, consultez le site officiel du gouvernement (ICA) et celui de votre ambassade.
 78|Si vous emportez des médicaments, vérifiez sur le site officiel du gouvernement qu'ils sont autorisés.
-79|Selon Wikipédia, il fait chaud et humide toute l'année, avec de fortes pluies surtout pendant la mousson du nord-est (de la mi-novembre au début mars).
+79|Il fait chaud et humide toute l'année, avec de fortes pluies surtout pendant la mousson du nord-est (de mi-novembre à début mars).
 80|Buvez souvent de l'eau, mettez de la crème solaire et prenez un parapluie.
 81|Pour entrer à Singapour
-82|Selon Wikipédia, la plupart des visiteurs entrent sans visa pour 30 ou 90 jours selon la nationalité ; certains pays ont besoin d'un e-Visa. Vérifiez votre cas sur le site officiel de l'immigration (ICA) avant d'acheter vos billets.
+82|La plupart des visiteurs entrent sans visa pour 30 ou 90 jours selon la nationalité ; certains pays ont besoin d'un e-Visa. Vérifiez votre cas sur le site officiel de l'immigration (ICA) avant d'acheter vos billets.
 83|Pour les démarches, utilisez uniquement le site officiel du gouvernement.
 84|Dollar de Singapour (SGD), parfois écrit S$ pour éviter la confusion avec d'autres dollars.
 85|On paie par carte presque partout ; dans les hawker centres et les petits stands, mieux vaut avoir des espèces.
 86|Changez votre argent dans des bureaux de change agréés ou aux distributeurs des banques.
 87|Manger comme les locaux
 88|Hawker centres
-89|Selon Wikipédia, ce sont des complexes regroupant de nombreux stands qui vendent des plats variés et bon marché, avec des tables partagées. C'est la façon la plus économique de goûter à tout.
+89|Ce sont des ensembles de nombreux stands qui vendent des plats variés et bon marché, avec des tables partagées. C'est la façon la plus économique de tout goûter.
 90|Supérettes
 91|Les épiceries de quartier s'appellent provision shops ou minimarts : on y trouve de l'eau, des en-cas et un peu de tout.
 92|Le climat est tropical, chaud et humide toute l'année, sans saisons marquées.
@@ -139,7 +139,7 @@
 139|🛂 Entrée : ce qu'il vous faut selon votre passeport
 140|🌧️ Chaleur, humidité et règles strictes à Singapour
 141|Singapore Visitor Centre
-142|Centre d'accueil des visiteurs répertorié sur OpenStreetMap ; vérifiez qu'il est ouvert avant de vous y rendre.
+142|Centre d'accueil des visiteurs ; vérifiez avant d'y aller qu'il est ouvert.
 143|Complexe de police de Cantonment
 144|Centre de police d'Orchard
 145|Centre de police de Rochor
@@ -648,7 +648,7 @@
 648|Médicaments
 649|Il existe des règles strictes pour certains médicaments : consultez le site officiel du gouvernement et celui de votre ambassade avant de voyager.
 650|Voyagez avec une assurance qui couvre les soins médicaux à l'étranger.
-651|Le guide comprend des lieux avec source : Wikipédia, OpenStreetMap et sites officiels. Chaque fiche indique d'où vient l'information.
+651|Le guide ne retient que des lieux à la réputation durable : distinctions officielles, guides reconnus et bon consensus dans les avis publics.
 652|Nous utilisons des niveaux ($ à $$$$) plutôt que des montants, car les prix changent souvent. Dans beaucoup d'endroits, le niveau est une estimation, et c'est indiqué.
 653|galeries
 654|Renseignez-vous sur le niveau de piment avant de commander.

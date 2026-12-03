@@ -13,6 +13,8 @@ Leé antes `CLAUDE.md`, `app/ESTADO.md` y `app/NUEVA-CIUDAD.md`. Los scripts est
 - Nada de precios ni horarios exactos ("se llena tarde", no "a las 23"). Datos de dieta o salud solo con fuente.
 - Nada de claves, tokens ni datos personales, ni en archivos ni en tarjetas.
 - Cada dato tiene que poder rastrearse: anotá las fuentes en `docs/fuentes-<ciudad>.md` con la fecha.
+- La fuente va solo en `docs/fuentes-<ciudad>.md` y en comentarios: ningún texto que ve el viajero dice "según Wikipedia", "(Wikipedia)" ni "tomado de OpenStreetMap" (Bautista, 3/12/2026, tarjeta #285). El crédito del pie (Wikimedia Commons, © OpenStreetMap) sí va: es obligación de la licencia.
+- Info completa como las ciudades viejas: 6 o más fechas en Calendario, 6 o más apps, 4 o más teléfonos de emergencia, 10 o más frases y aerolíneas, 4 bloques de Seguridad y botones de agencias en Alquiler de auto. `zz-revisar` lo controla ("Info incompleta").
 
 ## Pasos, en orden
 

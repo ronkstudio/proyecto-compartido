@@ -17,7 +17,7 @@ window.CITY_ZONES.seul = {
   },
   help: [
     { id: "i-myeong", type: "info", name: "Información turística de Myeongdong", address: "Myeongdong 9-gil", ll: [37.56509, 126.98499],
-      note: "Centro de información que figura en OpenStreetMap. También podés llamar al 1330." },
+      note: "Centro de información turística. También podés llamar al 1330." },
     { id: "p-jongno", type: "policia", name: "Comisaría de Jongno", address: "Jong-ro 17-gil", ll: [37.57054, 126.98893] },
     { id: "p-namdaemun", type: "policia", name: "Comisaría de Namdaemun", address: "Hangang-daero", ll: [37.55471, 126.97353] },
     { id: "p-mapo", type: "policia", name: "Comisaría de Mapo", address: "Mapo-daero 11-gil", ll: [37.55089, 126.95415] },

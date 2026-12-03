@@ -68,10 +68,10 @@
 68|Istanbulkart
 69|Das ist eine kontaktlose Karte, die in Bussen, U-Bahnen, Straßenbahnen, der Marmaray und den Stadtfähren gilt. Man kauft sie mit einem Pfand, das nicht zurückgezahlt wird, und lädt sie wie eine Geldbörse auf.
 70|Eine Karte für mehrere Personen
-71|Die Touristenkarte kann von mehreren Personen benutzt werden, laut Quelle bis zu fünf. Bezahle jede Fahrt, indem du sie an das Lesegerät hältst.
+71|Eine Karte reicht für mehrere Personen, die zusammen reisen: Bezahle jede Fahrt, indem du sie pro Person einmal an das Lesegerät hältst.
 72|Wo man sie kauft
 73|An Automaten in den Stationen und an Kiosken. Die Automaten nehmen Bargeld und Karte; probiere mehrere aus, falls einer nicht funktioniert.
-74|2. Dezember 2026 (Wikipedia: Istanbulkart und Public transport in Istanbul). Was sie heute kostet, siehst du auf den Schildern im Bahnhof oder in der offiziellen App: Die Preise ändern sich wegen der Inflation oft.
+74|Schau auf die Aushänge in der Station oder in die offizielle App: Die Preise ändern sich wegen der Inflation oft.
 75|U-Bahn und Straßenbahn
 76|Zwei Seiten ohne direkte Verbindung
 77|Die Linien auf der europäischen und der asiatischen Seite sind nicht miteinander verbunden: Sie treffen sich in der Marmaray, die die Meerenge durch einen Tunnel quert.
@@ -199,7 +199,7 @@
 199|🛂 Visum: Was du für die Einreise brauchst
 200|🎭 Vorsicht in den Touristengebieten
 201|Touristeninformation Aksaray
-202|Informationsstelle, die auf OpenStreetMap verzeichnet ist; frag vor Ort nach, wie sie arbeitet.
+202|Touristeninformation; frag vor Ort, wie sie dir helfen können.
 203|Polizeiwache Beyoğlu
 204|Polizeiwache am Anleger Kadıköy
 205|Krankenhaus Şişli Hamidiye Etfal
@@ -265,14 +265,14 @@
 265|çay
 266|5. und 6. Mai
 267|Hıdırellez
-268|Türkisches Volksfest, das in der Nacht zum 5. Mai beginnt und am 6. Mai endet (Wikipedia).
+268|Türkisches Volksfest, das am Abend des 5. Mai beginnt und am 6. endet.
 269|Istanbul Jazz Festival
-270|Ein Festival, das jedes Jahr im Juli stattfindet, mit Künstlern aus aller Welt (Wikipedia).
+270|Ein Festival, das jeden Juli stattfindet, mit Künstlern aus aller Welt.
 271|28. und 29. Oktober
 272|Tag der Republik
-273|Nationalfeiertag zur Ausrufung der Republik am 29. Oktober 1923, mit Feierlichkeiten ab dem Nachmittag des 28. (Wikipedia).
+273|Nationalfeiertag zur Ausrufung der Republik am 29. Oktober 1923, mit Feiern ab dem Nachmittag des 28.
 274|Istanbul-Marathon
-275|Der einzige Marathon der Welt, dessen Strecke über zwei Kontinente führt (Wikipedia). Straßen werden gesperrt sein.
+275|Der einzige Marathon der Welt, dessen Strecke zwei Kontinente verbindet. Es gibt Straßensperrungen.
 276|Das Datum ändert sich jedes Jahr
 277|Religiöse Feiertage (Bayram)
 278|Die Feste des islamischen Kalenders, wie das Opferfest (Kurban Bayramı), wechseln jedes Jahr das Datum: Die Stadt ist voller Menschen, und viele Geschäfte schließen. Schau vor der Reise im offiziellen Kalender nach.
@@ -287,7 +287,7 @@
 287|Ruf die 112 an für Rettungsdienst, Polizei oder Feuerwehr.
 288|Auf Türkisch heißen sie eczane: Such sie auf der Karte unter diesem Namen.
 289|Reise mit einer Versicherung, die ärztliche Behandlung im Ausland abdeckt.
-290|Der Führer enthält Orte mit Quellenangabe: Wikipedia, OpenStreetMap und offizielle Websites. Jeder Eintrag sagt, woher er stammt.
+290|Der Reiseführer enthält nur Orte mit dauerhaft gutem Ruf: offizielle Auszeichnungen, anerkannte Führer und gute Übereinstimmung in öffentlichen Bewertungen.
 291|Wir verwenden Stufen ($ bis $$$$) statt Beträge, weil sich die Preise oft ändern. An vielen Orten ist die Stufe eine Schätzung, und das wird angegeben.
 292|Mit der Fähre von Eminönü nach Kadıköy von Europa nach Asien fahren, mit Blick auf Sultanahmet
 293|Eine Bootsfahrt auf dem Bosporus mit der städtischen Gesellschaft
@@ -813,3 +813,4 @@
 813|Aksaray-Platz
 814|Das Wichtigste der Altstadt, wenn du nur einen Tag hast. Tippe auf jeden Halt, um Details zu sehen.
 815|Mit der Fähre übersetzen und Kadıköy, Moda und Üsküdar erkunden. Tippe auf jeden Halt, um Details zu sehen.
+816|Was es kostet

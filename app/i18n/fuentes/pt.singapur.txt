@@ -55,7 +55,7 @@
 55|Existe um Singapore Tourist Pass com viagens ilimitadas, lançado em 2007; confira no site da autoridade de transportes se ainda está em vigor e quanto custa.
 56|Metrô (MRT)
 57|Seis linhas
-58|Segundo a Wikipedia, a rede tem seis linhas em operação e 146 estações, e chega a quase toda a ilha principal.
+58|A rede tem seis linhas e chega a quase toda a ilha principal.
 59|Trens sem condutor
 60|As linhas Nordeste, Circular, Downtown e Thomson–Costa Leste são automáticas. As estações são frescas e muito bem sinalizadas.
 61|Há duas linhas e várias extensões em construção: confira o mapa oficial da LTA antes de viajar.
@@ -67,7 +67,7 @@
 67|Há táxis no ponto oficial do aeroporto e aplicativos de transporte. Use só a fila oficial.
 68|Usam taxímetro e podem ser pegos em pontos ou por aplicativo. À noite e com chuva é difícil conseguir.
 69|Calor e chuva
-70|Segundo a Wikipedia, a temperatura costuma ficar entre 25 e 33 °C, com muita umidade e chuvas frequentes: leve guarda-chuva e beba água.
+70|A temperatura costuma ir de 25 a 33 °C, com muita umidade e chuvas frequentes: leve guarda-chuva e beba água.
 71|Passagens cobertas
 72|Muitos shoppings e estações são ligados por passagens cobertas: aproveite-as para fugir do sol e da chuva.
 73|A ilha é pequena, mas nem tudo fica perto a pé; o metrô liga quase tudo.
@@ -76,17 +76,17 @@
 76|As áreas turísticas são bem cuidadas e movimentadas a toda hora.
 77|Singapura tem regras rígidas sobre drogas, cigarros eletrônicos, jogar lixo no chão e outras condutas: antes de viajar, veja o site oficial do governo (ICA) e o da sua embaixada.
 78|Se você levar medicamentos, confira no site oficial do governo se são permitidos.
-79|Segundo a Wikipedia, faz calor e há umidade o ano todo, com chuvas fortes principalmente na temporada da monção do nordeste (de meados de novembro ao início de março).
+79|Faz calor e umidade o ano todo, com chuvas fortes sobretudo na temporada de monção do nordeste (de meados de novembro ao início de março).
 80|Beba água com frequência, use protetor solar e leve guarda-chuva.
 81|Para entrar em Singapura
-82|Segundo a Wikipedia, a maioria dos visitantes entra sem visto por 30 ou 90 dias, conforme a nacionalidade; alguns países precisam de um e-Visa. Confira o seu caso no site oficial de imigração (ICA) antes de comprar as passagens.
+82|A maioria dos visitantes entra sem visto por 30 ou 90 dias, conforme a nacionalidade; alguns países precisam de um e-Visa. Confira o seu caso no site oficial de imigração (ICA) antes de comprar as passagens.
 83|Use apenas o site oficial do governo para trâmites.
 84|Dólar de Singapura (SGD), às vezes escrito S$ para não confundir com outros dólares.
 85|Dá para pagar com cartão em quase todo lugar; nos hawker centres e barracas pequenas é melhor ter dinheiro.
 86|Troque dinheiro em casas de câmbio autorizadas ou em caixas eletrônicos de bancos.
 87|Comer como um local
 88|Hawker centres
-89|Segundo a Wikipedia, são complexos com muitas barracas que vendem pratos variados e baratos, com mesas compartilhadas. É a forma mais econômica de provar de tudo.
+89|São complexos com muitas barracas que vendem pratos variados e baratos; há mesas compartilhadas. É a forma mais econômica de provar de tudo.
 90|Minimercados
 91|As mercearias de bairro são chamadas de provision shops ou minimarts: têm água, lanches e um pouco de tudo.
 92|O clima é tropical, quente e úmido o ano todo, sem estações marcadas.
@@ -139,7 +139,7 @@
 139|🛂 Entrada: o que você precisa conforme o seu passaporte
 140|🌧️ Calor, umidade e regras rígidas em Singapura
 141|Singapore Visitor Centre
-142|Centro de visitantes que consta no OpenStreetMap; confirme antes de ir se está aberto.
+142|Centro de visitantes; confirme antes de ir se está aberto.
 143|Complexo policial de Cantonment
 144|Centro de polícia de Orchard
 145|Centro de polícia de Rochor
@@ -648,7 +648,7 @@
 648|Medicamentos
 649|Há regras rígidas para certos medicamentos: consulte o site oficial do governo e da sua embaixada antes de viajar.
 650|Viaje com um seguro que cubra atendimento médico no exterior.
-651|O guia inclui lugares com fonte: Wikipedia, OpenStreetMap e sites oficiais. Cada ficha diz de onde vem a informação.
+651|O guia inclui só lugares com reputação sólida: distinções oficiais, guias reconhecidos e bom consenso em avaliações públicas.
 652|Usamos níveis ($ a $$$$) em vez de valores porque os preços mudam com frequência. Em muitos lugares o nível é uma estimativa, e isso é indicado.
 653|galerias
 654|Pergunte sobre o nível de picância antes de pedir.

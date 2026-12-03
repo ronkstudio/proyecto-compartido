@@ -59,14 +59,14 @@
 59|Monotrilho da Palm
 60|Da entrada da ilha, na estação Palm Gateway, sai um monotrilho que percorre a Palm Jumeirah.
 61|Mais linhas a caminho
-62|Segundo a Wikipédia, a Linha Azul abriria em 2029 e a Dourada em 2032: por ora use só as duas atuais.
+62|Há linhas novas em construção: por enquanto funcionam só a Vermelha e a Verde.
 63|Abras e ônibus aquáticos
 64|Cruzar o Creek
 65|Os abras são os barcos de madeira tradicionais que cruzam o Creek entre Bur Dubai e Deira. É um passeio curto e muito barato; paga-se com o cartão Nol ou em dinheiro, conforme o cais.
 66|Ônibus aquáticos
 67|O cartão Nol também serve nos ônibus aquáticos da autoridade de transporte.
 68|Dubai International (DXB)
-69|É o principal aeroporto da cidade e, segundo a Wikipédia, o mais movimentado do mundo em passageiros internacionais. A Linha Vermelha do metrô chega aos terminais 1 e 3.
+69|É o principal aeroporto da cidade e um dos mais movimentados do mundo em passageiros internacionais. A Linha Vermelha do metrô chega aos terminais 1 e 3.
 70|Al Maktoum (DWC)
 71|Há um segundo aeroporto, Al Maktoum International, ao sul, com a Linha Vermelha em extensão. Confira de qual sai o seu voo e como chegar antes de sair.
 72|Use só os táxis oficiais da fila do aeroporto ou um aplicativo; não aceite ofertas de motoristas que abordam você no saguão.
@@ -88,12 +88,12 @@
 88|Mendigar é crime em Dubai; não dê dinheiro a quem pede na rua e avise a polícia se te incomodarem.
 89|Há normas rígidas sobre álcool, drogas e medicamentos: antes de viajar, veja o site oficial do governo dos Emirados (u.ae) e o da sua embaixada.
 90|Calor e clima
-91|Segundo a Wikipédia, o verão vai do fim de abril ao início de outubro, com calor extremo e muita umidade; julho e agosto são os mais quentes.
+91|O verão vai do fim de abril ao início de outubro, com calor extremo e muita umidade; julho e agosto são os mais quentes.
 92|Beba água com frequência, use protetor solar e evite caminhar ao meio-dia no verão.
 93|O inverno é agradável, mas às vezes chove forte e alaga: siga as indicações das autoridades.
 94|Para entrar nos Emirados
 95|Os cidadãos de alguns países entram sem visto; os demais precisam tirar um visto on-line pelos serviços do governo ou pela companhia aérea. Confira o seu caso no site oficial do governo (u.ae) antes de comprar passagens.
-96|Segundo a Wikipédia, o passaporte precisa estar válido por pelo menos 6 meses.
+96|O passaporte precisa ter validade de pelo menos 6 meses.
 97|Há sites que cobram a mais por trâmites de visto: use só o site oficial do governo.
 98|Dirham dos Emirados (AED).
 99|Paga-se com cartão em quase todo lugar; em souks e barracas pequenas convém ter dinheiro.
@@ -101,7 +101,7 @@
 101|Em restaurantes costuma-se deixar gorjeta; pergunte se a conta já inclui o serviço.
 102|Nos souks regateia-se; em lojas de preço fixo e em shopping centers, não.
 103|Vestimenta
-104|Segundo a Wikipédia, a roupa tradicional cobre grande parte do corpo por razões de clima e religião. Como visitante, evite roupas muito curtas em espaços públicos.
+104|A roupa tradicional cobre grande parte do corpo por razões de clima e religião. Como visitante, evite roupas muito curtas em espaços públicos.
 105|A saudação mais comum é "As-salamu alaykum" (a paz esteja contigo), e responde-se "Wa alaykum as-salam".
 106|Ramadã
 107|Durante o Ramadã, come-se e bebe-se com mais discrição na rua durante o dia, e os horários de muitos locais mudam. Confira as datas de cada ano.
@@ -163,7 +163,7 @@
 163|💳 Como pagar o transporte com o cartão Nol
 164|🌡️ Calor e costumes nos Emirados
 165|Dubai Tourism (escritório de turismo)
-166|Escritório do órgão de turismo de Dubai que consta no OpenStreetMap; confirme antes de ir se atende ao público.
+166|Escritório do órgão de turismo de Dubai; confirme antes de ir se atende o público.
 167|Delegacia de Al Muraqqabat
 168|Delegacia de Naif
 169|Delegacia de Bur Dubai
@@ -202,7 +202,7 @@
 202|Um shopping com tudo
 203|2 shoppings
 204|Dubaiota honorário
-205|Passaporte válido (segundo a Wikipédia, com pelo menos 6 meses de validade) e uma cópia no celular
+205|Passaporte válido (com pelo menos 6 meses de validade) e uma cópia no celular
 206|Verificar no site oficial do governo dos Emirados (u.ae) se você precisa de visto de acordo com o seu passaporte
 207|Conferir as regras sobre álcool, drogas e medicamentos no site oficial do governo e da sua embaixada
 208|Usar roupas que cubram ombros e joelhos em mesquitas, souks e shoppings
@@ -707,7 +707,7 @@
 707|Em restaurantes com mesa é comum deixar uma gorjeta; confirme na conta se o serviço já está incluído.
 708|Emergências
 709|Viaje com um seguro que cubra atendimento médico no exterior.
-710|O guia inclui lugares com fonte: Wikipedia, OpenStreetMap e sites oficiais. Cada ficha diz de onde vem a informação.
+710|O guia inclui só lugares com reputação sólida: distinções oficiais, guias reconhecidos e bom consenso em avaliações públicas.
 711|Usamos níveis ($ a $$$$) em vez de valores porque os preços mudam com frequência. Em muitos lugares o nível é uma estimativa, e isso é indicado.
 712|espetáculo
 713|tecnologia

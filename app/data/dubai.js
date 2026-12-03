@@ -95,14 +95,14 @@ window.CITY_DATA.dubai = {
       { t: "Sin conductor", d: "Los trenes son automáticos, con aire acondicionado y puertas en el andén. Hay vagones para mujeres y niños y un vagón Gold (primera clase)." },
       { t: "Tranvía", d: "Recorre Al Sufouh Road entre Dubai Marina y la entrada a la Palm Jumeirah; tiene clase Gold y Silver y un espacio para mujeres y niÃ±os. Se conecta con el metro en las estaciones DMCC y Sobha Realty." },
       { t: "Monorriel de la Palm", d: "Desde la entrada de la isla, en la estación Palm Gateway, sale un monorriel que recorre la Palm Jumeirah." },
-      { t: "Más líneas en camino", d: "Según Wikipedia, la Línea Azul abriría en 2029 y la Dorada en 2032: por ahora usá solo las dos actuales." }
+      { t: "Más líneas en camino", d: "Hay líneas nuevas en construcción: por ahora funcionan solo la Roja y la Verde." }
     ] },
     { icon: "⛵", title: "Abras y buses acuáticos", items: [
       { t: "Cruzar el Creek", d: "Los abras son los botes de madera tradicionales que cruzan el Creek entre Bur Dubai y Deira. Es un paseo corto y muy barato; se paga con la tarjeta Nol o en efectivo, según el muelle." },
       { t: "Buses acuáticos", d: "La tarjeta Nol también sirve en los buses acuáticos de la autoridad de transporte." }
     ] },
     { icon: "✈️", title: "Aeropuertos", items: [
-      { t: "Dubai International (DXB)", d: "Es el principal aeropuerto de la ciudad y, según Wikipedia, el más transitado del mundo por pasajeros internacionales. La Línea Roja del metro llega a las terminales 1 y 3." },
+      { t: "Dubai International (DXB)", d: "Es el principal aeropuerto de la ciudad y uno de los más transitados del mundo por pasajeros internacionales. La Línea Roja del metro llega a las terminales 1 y 3." },
       { t: "Al Maktoum (DWC)", d: "Hay un segundo aeropuerto, Al Maktoum International, hacia el sur, con la Línea Roja en extensión. Revisá desde cuál sale tu vuelo y cómo llegar antes de salir." },
       { t: "Taxis", d: "Usá solo los taxis oficiales de la fila del aeropuerto o una app; no aceptes ofertas de choferes que te abordan en la sala." }
     ] },
@@ -136,7 +136,7 @@ window.CITY_DATA.dubai = {
       "Hay normas estrictas sobre alcohol, drogas y medicamentos: antes de viajar, mirá la web oficial del gobierno de Emiratos (u.ae) y la de tu embajada."
     ] },
     { icon: "🌡️", title: "Calor y clima", tone: "warn", items: [
-      "Según Wikipedia, el verano va de fines de abril a principios de octubre, con calor extremo y mucha humedad; julio y agosto son los más calurosos.",
+      "El verano va de fines de abril a principios de octubre, con calor extremo y mucha humedad; julio y agosto son los más calurosos.",
       "Tomá agua seguido, usá protector solar y evitá caminar al mediodía en verano.",
       "El invierno es agradable, pero a veces llueve fuerte y se inunda: seguí las indicaciones de las autoridades."
     ] }
@@ -146,7 +146,7 @@ window.CITY_DATA.dubai = {
   practical: [
     { icon: "🛂", title: "Para entrar a Emiratos", items: [
       { t: "Visa según tu pasaporte", d: "Los ciudadanos de algunos países entran sin visa; el resto tiene que sacar una visa en línea por los servicios del gobierno o a través de la aerolínea. Revisá tu caso en la web oficial del gobierno (u.ae) antes de comprar pasajes." },
-      { t: "Pasaporte con tiempo", d: "Según Wikipedia, el pasaporte tiene que estar vigente al menos 6 meses." },
+      { t: "Pasaporte con tiempo", d: "El pasaporte tiene que estar vigente al menos 6 meses." },
       { t: "Webs falsas", d: "Hay webs que cobran de más por trámites de visa: usá solo la web oficial del gobierno." }
     ] },
     { icon: "💵", title: "Dinero y pagos", items: [
@@ -157,7 +157,7 @@ window.CITY_DATA.dubai = {
       { t: "Regatear", d: "En los zocos se regatea; en los comercios con precios fijos y los centros comerciales, no." }
     ] },
     { icon: "🕌", title: "Costumbres", items: [
-      { t: "Vestimenta", d: "Según Wikipedia, la ropa tradicional cubre gran parte del cuerpo por razones de clima y religión. Como visitante, evitá la ropa muy corta en espacios públicos." },
+      { t: "Vestimenta", d: "La ropa tradicional cubre gran parte del cuerpo por razones de clima y religión. Como visitante, evitá la ropa muy corta en espacios públicos." },
       { t: "Saludo", d: "El saludo más común es “As-salamu alaykum” (la paz sea contigo), y se responde “Wa alaykum as-salam”." },
       { t: "Ramadán", d: "Durante el Ramadán se come y se bebe con más discreción en la calle durante el día, y los horarios de muchos locales cambian. Revisá las fechas de cada año." },
       { t: "Bakala", d: "Los almacenes de barrio se llaman bakala: tienen agua, snacks, pan y de todo un poco." },
