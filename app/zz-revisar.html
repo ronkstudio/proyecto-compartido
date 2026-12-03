@@ -30,7 +30,7 @@
   const cargar = src => new Promise(ok => { const s = document.createElement("script"); s.src = src; s.onload = ok; s.onerror = () => { R.global.push("No carga " + src); ok(); }; document.head.appendChild(s); });
   const R = { global: [], ciudades: {} };
   const PAISES = ["Argentina", "Brasil", "Chile", "Colombia", "España", "Italia", "México", "Perú", "Uruguay", "Estados Unidos"];
-  const ANFITRION = { caba: "Argentina", rio: "Brasil", bogota: "Colombia", madrid: "España", barcelona: "España", roma: "Italia", nuevayork: "Estados Unidos", estambul: "Turquía" };
+  const ANFITRION = { caba: "Argentina", rio: "Brasil", bogota: "Colombia", madrid: "España", barcelona: "España", roma: "Italia", nuevayork: "Estados Unidos", estambul: "Turquía", dubai: "Emiratos Árabes Unidos" };
   const HORA = /\d{1,2}( ?h\b|:\d\d| de la)|\blas \d{1,2}\b(?! horas)|\bde \d{1,2} a \d{1,2}\b(?! (días|años|horas|°))/;
   const SALUD = /sin tacc|cel[ií]ac|gluten|\bvegan|\bvegetarian|kosher|halal|alerg|lactosa|remedio|medicament/i;
   const dist = (a, b) => { const r = Math.PI / 180, dl = (b[0] - a[0]) * r, dn = (b[1] - a[1]) * r;

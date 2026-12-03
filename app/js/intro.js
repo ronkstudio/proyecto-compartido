@@ -182,6 +182,21 @@
       s += '<g class="a-tren" style="' + D(.3) + '"><path d="M150 258L160 242H252L262 258Z" fill="#f4e9da"/><rect x="168" y="232" width="70" height="10" rx="2" fill="#d8322a"/><rect x="196" y="222" width="14" height="10" fill="#d8322a"/><rect x="199" y="212" width="8" height="10" fill="#0a2a3a"/>' +
         '<g fill="#0a2a3a" opacity=".8"><circle cx="178" cy="250" r="3"/><circle cx="196" cy="250" r="3"/><circle cx="214" cy="250" r="3"/><circle cx="232" cy="250" r="3"/></g></g>';
       return s;
+    },
+    /* Dubái (tarjeta #278): el sol sobre el Golfo, el Burj Khalifa que sube con su aguja, otras torres, la vela del Burj Al Arab,
+       el contorno que se dibuja, el agua y un dhow (barco de madera) que cruza. */
+    dubai: () => {
+      const torre = (x, w, h, n, c) => '<g class="a-sube" style="' + D(.1 + n) + '"><rect x="' + x + '" y="' + (240 - h) + '" width="' + w + '" height="' + h + '" fill="' + c + '"/></g>';
+      let s = '<circle class="a-amanece" style="' + D(0) + '" cx="318" cy="96" r="40" fill="#ff9a5c" opacity=".85"/>';
+      s += torre(40, 30, 70, .2, "#2f4a63") + torre(76, 26, 100, .16, "#3a5873") + torre(262, 28, 90, .22, "#2f4a63") + torre(300, 34, 60, .26, "#3a5873");
+      s += '<g class="a-sube" style="' + D(.1) + '"><path d="M178 240L184 150L190 122L194 90L198 50L200 14L202 50L206 90L210 122L216 150L222 240Z" fill="#e9eef2"/>' +
+        '<path d="M200 14V50M192 110H208M188 150H212" stroke="#9fb4c4" stroke-width="2" fill="none"/></g>';
+      s += '<g class="a-sube" style="' + D(.3) + '"><path d="M126 240Q112 170 140 110Q150 170 160 240Z" fill="#f4f7f9"/><path d="M126 240H160" stroke="#9fb4c4" stroke-width="3"/></g>';
+      s += '<path class="a-draw" style="' + D(.45) + '" pathLength="1" d="M20 240H380" fill="none" stroke="#f1e6d4" stroke-width="4" stroke-linecap="round"/>';
+      s += '<g class="a-agua" style="' + D(.35) + '" fill="none" stroke="#5fd0c8" stroke-width="4" stroke-linecap="round"><path d="M-40 262q20-10 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0"/><path d="M-20 280q20-10 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0"/></g>';
+      s += '<g class="a-tren" style="' + D(.3) + '"><path d="M150 258Q158 244 176 244H240L262 230L254 258Z" fill="#c4642f"/><rect x="174" y="236" width="60" height="8" rx="2" fill="#f1e6d4"/>' +
+        '<path d="M205 236V196L232 236Z" fill="#f1e6d4" opacity=".9"/></g>';
+      return s;
     }
   };
 
@@ -209,10 +224,12 @@
     /* Nueva York: manzanas rojas que caen, por "la Gran Manzana" */
     nuevayork: '<path d="M10 5.5C6.5 3 1.5 4.5 1.5 10.5 1.5 16 5.5 19.5 8 19 9 18.8 9.5 18.4 10 18.4 10.5 18.4 11 18.8 12 19 14.5 19.5 18.5 16 18.5 10.5 18.5 4.5 13.5 3 10 5.5Z" fill="#d8322a" stroke="#fff" stroke-width=".7"/><path d="M10 5.5Q10 2.5 11.5 1" fill="none" stroke="#5a3a1e" stroke-width="1.4" stroke-linecap="round"/><path d="M11 3.2Q14.5 1 16 3.4 13 5 11 3.2Z" fill="#3f9b4a"/>',
     /* Estambul: tulipanes, la flor de la ciudad, que caen como pÃ©talos */
-    estambul: '<path d="M10 19V11" stroke="#3f9b4a" stroke-width="1.6" stroke-linecap="round"/><path d="M4 4C4 10 6 13 10 13 14 13 16 10 16 4 14 6 12 5 10 2 8 5 6 6 4 4Z" fill="#d8322a" stroke="#fff" stroke-width=".7"/>'
+    estambul: '<path d="M10 19V11" stroke="#3f9b4a" stroke-width="1.6" stroke-linecap="round"/><path d="M4 4C4 10 6 13 10 13 14 13 16 10 16 4 14 6 12 5 10 2 8 5 6 6 4 4Z" fill="#d8322a" stroke="#fff" stroke-width=".7"/>',
+    /* Dubái: estrellas de ocho puntas, las de los patrones geométricos árabes */
+    dubai: '<path d="M10 0L12.2 5.2 17.6 2.4 14.8 7.8 20 10 14.8 12.2 17.6 17.6 12.2 14.8 10 20 7.8 14.8 2.4 17.6 5.2 12.2 0 10 5.2 7.8 2.4 2.4 7.8 5.2Z" fill="#fff3e3" stroke="#ff9a5c" stroke-width="1"/>'
   };
   /* CÃ³mo se mueven: "cae" (con gravedad, como monedas tiradas), "sube" (como burbujas) o "explota" (para todos lados). */
-  const MOV = { roma: "cae", rio: "sube", amsterdam: "cae", paris: "explota", madrid: "explota", berlin: "explota", caba: "explota", barcelona: "explota", bogota: "explota", lisboa: "cae", tokio: "cae", pekin: "sube", londres: "sube", bangkok: "explota", nuevayork: "cae", estambul: "cae" };
+  const MOV = { roma: "cae", rio: "sube", amsterdam: "cae", paris: "explota", madrid: "explota", berlin: "explota", caba: "explota", barcelona: "explota", bogota: "explota", lisboa: "cae", tokio: "cae", pekin: "sube", londres: "sube", bangkok: "explota", nuevayork: "cae", estambul: "cae", dubai: "explota" };
 
   const nombreCiudad = id => {
     const c = (window.GUIA_CIUDADES || []).find(x => x.id === id);
