@@ -1,0 +1,625 @@
+1|Seoul
+2|South Korea
+3|Palaces, markets, mountains and neighborhoods that never sleep
+4|Palaces, temples, traditional neighborhoods and museums
+5|Korean cuisine, barbecue grills, markets and cafés
+6|Bars, music and clubs
+7|Viewpoints, strolls and tours
+8|Fortresses, mountains and day trips
+9|Hostels and hotels
+10|Markets, shops, convenience stores and supermarkets
+11|Stadiums, parks and walks
+12|Amusement parks, aquariums, cinemas and shows
+13|Shopping and food stalls
+14|A neighborhood in Jung District, one of the city's main shopping and tourist areas, home to Myeongdong Cathedral.
+15|Very central, with lots of hotels; it gets very crowded.
+16|Jongno and Insadong
+17|Palaces and traditional houses
+18|The historic center: the palaces, Bukchon Hanok Village and Insadong Street, with galleries and teahouses.
+19|Ideal for seeing the palaces on foot; there are hostels and traditional houses.
+20|Dongdaemun
+21|Fashion, markets and design
+22|The area around Heunginjimun Gate and Dongdaemun Design Plaza, with markets and shops.
+23|Well connected, with a range of prices.
+24|Student life and music
+25|A neighborhood near Hongik University, known for street art, indie music, shops and cafés.
+26|Hostels and nightlife; with a direct train from the airport.
+27|Itaewon and Yongsan
+28|International and nightlife
+29|Itaewon is a shopping district known for its nightlife and its residents from many countries; the large museums of Yongsan are nearby.
+30|Lively at night, with food from all over the world.
+31|Gangnam and Jamsil
+32|Modern and trendy
+33|South of the Han River: Gangnam, with luxury shops and skyscrapers, and Jamsil, with Lotte World.
+34|Modern hotels, many of them expensive.
+35|Mountains, parks and excursions
+36|Other districts and day trips: Yeouido, Bukhansan, Suwon, Yongin or the Demilitarized Zone.
+37|Seoul in 1 day
+38|Free Seoul
+39|Crosses the center and continues to Incheon and Suwon
+40|City Hall, Jonggak, Dongdaemun, Seoul Station, Suwon
+41|A loop around the center and south of the river
+42|Hongik Univ. (Hongdae), Euljiro, Jamsil, Gangnam
+43|From northwest to southeast
+44|Gyeongbokgung, Anguk (Bukchon and Insadong), Sinsa
+45|From northeast to south
+46|Myeongdong, Dongdaemun, Seoul Station, Ichon (National Museum)
+47|Along the north side of the river
+48|Itaewon, World Cup Stadium
+49|Incheon Airport – Gimpo – Seoul Station
+50|Hongik Univ. (Hongdae), Seoul Station
+51|T-money card
+52|It's a rechargeable card for paying for the subway, buses and some taxis. It also works in some convenience stores.
+53|The whole country
+54|According to Wikipedia, T-money works on public buses nationwide and on the subway networks of the major cities.
+55|Where to get it
+56|Ask at the airport, at a station or at a convenience store; top it up with cash.
+57|A huge network
+58|The metropolitan subway combines many lines and reaches the whole Seoul area, Incheon and surroundings.
+59|Colors and numbers
+60|Each line has its own color and number; stations have signs in Latin letters as well as Korean.
+61|You pay with T-money. A map app tells you which number to take.
+62|Incheon Airport
+63|Incheon (ICN)
+64|It's about 48 km west of Seoul. The airport train (AREX) leaves from both terminals and goes to Gimpo and Seoul.
+65|Gimpo (GMP)
+66|The other airport, closer to the center; the AREX stops there too.
+67|Check your terminal
+68|Incheon has two terminals: confirm which one your flight leaves from.
+69|You can catch them at stands, hail them on the street or use an app. Carry the address written in Korean.
+70|Local map and transport apps are widely used in Korea: download one before you travel.
+71|Slopes
+72|Some neighborhoods are steep, such as Bukchon or the area around Namsan: wear comfortable shoes.
+73|Summers are hot and humid and winters are cold: dress for the season.
+74|Tourist information line
+75|A much-visited city
+76|Tourist areas are crowded and well served by transport.
+77|Crowds
+78|On holidays and weekends the trendy streets get very crowded: avoid packed narrow alleys and follow police instructions.
+79|Rain, heat and cold
+80|According to Wikipedia, most of the rain falls in summer, from June to September, with monsoon and typhoons.
+81|Summer is hot and humid and winter is cold and dry.
+82|Entering South Korea
+83|Visa or permit depending on your passport
+84|According to Wikipedia, some countries can enter without a visa and may need an electronic authorization (K-ETA) or have to fill in a digital arrival card. Check your case on the official website before buying tickets.
+85|South Korean won (KRW), with the symbol ₩.
+86|Cards are accepted almost everywhere; at markets and stalls it's best to have cash.
+87|Exchange money at banks or authorized exchange offices.
+88|Many Korean dishes are ordered to share, with several small side dishes.
+89|Convenience stores
+90|They're called pyeonuijeom (편의점) and are on almost every street: they have water, ready meals and the basics.
+91|According to Wikipedia, these are usually the most pleasant seasons, with clear skies and mild temperatures.
+92|Summer and winter
+93|Summer is hot and rainy; winter is very cold.
+94|Korean is spoken; tourist areas have signs in English.
+95|Tourist information
+96|1330 is the Korea Tourism Organization's tourist information line.
+97|There are restrooms in stations, shopping malls and cafés.
+98|Seoul Passport
+99|Mark the places you've visited and earn stamps: palaces, temples, markets, viewpoints…
+100|Late night in Seoul
+101|🌃 Bars, live music and clubs
+102|No subway station nearby: better by bus or taxi
+103|What are you looking for? Palaces, markets, temples, kimchi…
+104|E.g.: Gyeongbokgung Palace, Insadong, Hongdae…
+105|E.g.: Myeongdong, Itaewon, Gangnam…
+106|E.g.: Korean Air, Asiana, Aerolíneas Argentinas…
+107|South Korean won
+108|Amount in won
+109|To the center (City Hall)
+110|From Incheon Airport (ICN)
+111|From Gimpo Airport (GMP)
+112|Incheon Airport (ICN)
+113|AREX (airport train)
+114|Train between the airports and Seoul, on the official website
+115|The airport train (AREX) leaves from both Incheon terminals and runs to Seoul Station.
+116|For the subway and buses, a T-money card is a good idea.
+117|The companies have counters at the airports: bring your passport.
+118|There's Wi-Fi in many cafés, stations and hotels.
+119|Exchange money at banks or authorized exchange offices, never on the street.
+120|If the card reader offers to charge you in your own currency, choose to pay in won.
+121|Subway, buses, airport and apps
+122|Seoul Metro
+123|Lines and stations, on the official website
+124|The T-money card works on the subway and buses: tap it when you get on and also when you get off.
+125|Subway exits are numbered: note down the number of the exit you need.
+126|Subway, buses, airports and taxis
+127|Within the city the subway, buses and taxis are best: traffic is heavy and parking is difficult.
+128|Seoul Metro: service notices
+129|Metro works and service changes.
+130|Sejong Center: what's on
+131|Visit Seoul: official tourism website
+132|Seoul has two airports: Incheon (ICN), about 48 km to the west and the main one for international flights, and Gimpo (GMP), closer to the center.
+133|Excuse me
+134|🛬 How to get from Incheon Airport to your accommodation
+135|💳 How to pay for transport with the T-money card
+136|🌧️ Rainy summers and cold winters
+137|Myeongdong tourist information
+138|Information center listed on OpenStreetMap. You can also call 1330.
+139|Jongno Police Station
+140|Namdaemun Police Station
+141|Mapo Police Station
+142|Yongsan Police Station
+143|Gangnam Police Station
+144|Seoul National University Hospital
+145|In an emergency, call 119.
+146|Severance Hospital
+147|Soon Chun Hyang University Hospital
+148|Seoul St. Mary's Hospital
+149|Samsung Medical Center
+150|Asan Medical Center
+151|British Embassy
+152|Incheon Airport (ICN), Terminal 1
+153|The main airport. Check which terminal your flight leaves from.
+154|Gimpo Airport (GMP)
+155|Seoul Station
+156|Airport train and long-distance trains.
+157|Anguk metro station
+158|Itaewon metro station
+159|Gangnam metro station
+160|Police: 112
+161|Police emergencies in Seoul.
+162|Ambulance and fire: 119
+163|Convenience store (pyeonuijeom)
+164|Palace life
+165|3 palaces
+166|Temples and churches
+167|2 temples, mosques or churches
+168|2 markets
+169|Korean table
+170|3 Korean cuisine spots
+171|Korean cuisine
+172|Honorary Seoulite
+173|Check on the official government website whether you need a visa, K-ETA or arrival card depending on your passport
+174|Pack clothes for the season: hot summers and cold winters
+175|Buy and top up a T-money card
+176|Save your accommodation's address written in Korean
+177|Seoul classics
+178|Myeongdong and Dongdaemun
+179|Historic center and Myeongdong
+180|Itaewon, Hongdae and Gangnam
+181|convenience store
+182|Police 112, fire and ambulance 119, tourist information 1330.
+183|Before traveling with medication, check the official websites of the government and of your embassy.
+184|Former royal palace founded in 1395, the first of the Joseon dynasty and one of the most visited places in the country (Wikipedia).
+185|The National Folk Museum is inside the grounds: leave time for both.
+186|Former royal palace, UNESCO World Heritage Site and one of the best preserved (Wikipedia).
+187|Check on its official website how to visit the garden: it may require a reservation.
+188|Palace built in the mid-15th century by King Sejong for his father, and expanded in 1483 (Wikipedia).
+189|It adjoins Changdeokgung: it's best to see them on the same day.
+190|Former royal palace, the main one of the Korean Empire, mixing traditional and Western architecture (Wikipedia).
+191|It's opposite City Hall: handy from Myeongdong.
+192|One of the five grand palaces of the Joseon dynasty (Wikipedia).
+193|It's next to the Seoul Museum of History: combine them.
+194|Confucian shrine where deceased kings and queens were honored; UNESCO considers it the oldest surviving royal Confucian shrine (Wikipedia).
+195|Check on its official website whether entry is free-roaming or by guided tour.
+196|Historic neighborhoods and streets
+197|Residential neighborhood with many restored traditional Korean houses (hanok) (Wikipedia).
+198|People live here: walk quietly and respect the signs.
+199|Neighborhood whose main street, Insadong-gil, opens onto alleys with modern galleries and teahouses; it was once a large antiques market (Wikipedia).
+200|Head into the side alleys, don't just stick to the main street.
+201|Hilly neighborhood north of Jongno, with many small galleries, shops and restaurants (Wikipedia).
+202|It's next to Gyeongbokgung and Bukchon: useful for linking them on foot.
+203|Small neighborhood in the heart of Jongno, near Samil-daero station (Wikipedia).
+204|The passages are narrow: they're more enjoyable outside the weekend.
+205|One of Seoul's main shopping and tourist areas, in Jung District (Wikipedia).
+206|Watch your belongings when it's crowded.
+207|Neighborhood near Hongik University, known for street art, indie music, shops and cafés (Wikipedia).
+208|It's livelier in the afternoon and at night.
+209|street art
+210|Commercial area in Yongsan District, known for its nightlife and its population from many countries (Wikipedia).
+211|It gets very crowded at night on weekends.
+212|Head temple of the Jogye Order of Korean Buddhism since 1936 (Wikipedia). It is an active temple.
+213|Respect those who are praying and don't take photos where it's forbidden.
+214|Buddhist temple founded in 794, in the middle of Gangnam (Wikipedia). It is an active temple.
+215|It's opposite COEX: good for a quiet break.
+216|National cathedral of the Catholic Church in Korea (Wikipedia). It is an active church.
+217|Mosque opened in 1976 in Itaewon (Wikipedia). It is an active place of worship.
+218|Buddhist temple in Seodaemun District (Wikipedia). It is an active temple.
+219|It's on a hillside: wear comfortable shoes.
+220|The main museum of Korean history and art, established in 1945 (Wikipedia).
+221|It's huge: pick one or two galleries before going in.
+222|Museum within the Gyeongbokgung grounds showing the traditional life of the Korean people (Wikipedia).
+223|Combine it with the palace visit; confirm on its website how to get in.
+224|Museum on Korea's military history, opened in 1994 (Wikipedia).
+225|There's a lot to see outdoors in addition to the galleries.
+226|Art museum in Hannam-dong, run by the Samsung Foundation of Culture, one of the country's great private museums (Wikipedia). The price level is an estimate.
+227|Check on its website whether booking is advisable.
+228|Museum on the history of the city, on Saemunan-ro (Wikipedia).
+229|Helps you understand how Seoul grew before exploring it.
+230|City art museum, in central Seoul (Wikipedia).
+231|It's next to Deoksugung.
+232|Former prison from the Japanese occupation era, opened in 1908 and now a museum (Wikipedia).
+233|It's a tough visit: think twice before going with young children.
+234|Parks and monuments
+235|Large public square in front of Gyeongbokgung (Wikipedia).
+236|It's the natural starting point for the historic route.
+237|A stream almost 11 km long and public space in central Seoul (Wikipedia).
+238|Take the stairs down and walk a stretch of it; it's lovely at night.
+239|The Great South Gate of the old city (Wikipedia).
+240|It's next to Namdaemun Market.
+241|The great east gate of the old city, known as Dongdaemun (Wikipedia).
+242|See it on the way to Dongdaemun Design Plaza.
+243|Large urban landmark with curved forms designed by Zaha Hadid and the Samoo studio (Wikipedia). Strolling around outside is free; some exhibitions charge admission.
+244|At night, with the lights, it looks great.
+245|Art museum on Hangang-daero. Location from OpenStreetMap; the price level is an estimate.
+246|Check on its website which exhibition is on and whether booking is required.
+247|Gallery-museum on Yulgok-ro, near Changdeokgung. Location from OpenStreetMap; the price level is an estimate.
+248|Confirm on its website that it's open.
+249|Food museum devoted to kimchi, in Insadong; it first opened in 1986 (Wikipedia). The price level is an estimate.
+250|There are often workshops: check on its website whether they need booking.
+251|Historic Myeongdong restaurant founded in 1939, specializing in gomtang (beef bone soup), holding the Michelin Guide's Bib Gourmand distinction (Wikipedia).
+252|The soup can run out: don't leave it until the end of the day.
+253|Fine-dining restaurant in Cheongdam-dong opened in 2014, serving contemporary Korean cuisine (Wikipedia).
+254|Book well in advance on its website.
+255|Fine-dining restaurant in Seoul, reopened in the city in 2017 (Wikipedia).
+256|Confirm on its website that it's taking reservations.
+257|Contemporary fine-dining restaurant inside the L'Escape hotel, opened in 2018 (Wikipedia).
+258|Korean fine-dining brand with locations in Seoul and New York (Wikipedia).
+259|Chicken soup (samgyetang) restaurant near Gyeongbokgung. Location from OpenStreetMap; the price level is an estimate.
+260|There may be a line: go outside peak hours.
+261|Restaurant in Myeongdong; kyoja is the name of its steamed dumplings. Location from OpenStreetMap; the price level is an estimate.
+262|Short menu: ordering is quick.
+263|Food stalls inside one of the oldest traditional markets in the country (Wikipedia). The price level is an estimate.
+264|Check the price before ordering and bring cash.
+265|Stalls and restaurants at Tongin Market, opened in 1941 (Wikipedia). The price level is an estimate.
+266|Go at midday and try a little at a time.
+267|Street food at Namdaemun Market, one of the oldest in the city (Wikipedia). The price level is an estimate.
+268|Follow wherever there is a line of locals.
+269|At the large Dongjak fish market (Wikipedia) you can choose and eat on the spot. The price level is an estimate.
+270|Ask how much they charge for preparation before ordering.
+271|A Korean barbecue restaurant in Myeongdong, where meat is grilled at the table. Location and type taken from OpenStreetMap; the price level is an estimate based on the type of place and the area.
+272|It is usually ordered in two portions or more: ask first.
+273|Korean cuisine
+274|A Korean barbecue restaurant in Jongno and Insadong, where meat is grilled at the table. Location and type taken from OpenStreetMap; the price level is an estimate based on the type of place and the area.
+275|A Korean restaurant in Hongdae. Location and type taken from OpenStreetMap; the price level is an estimate based on the type of place and the area.
+276|Many dishes are ordered to share: ask how much you should order.
+277|A Korean restaurant in Gangnam and Jamsil. Location and type taken from OpenStreetMap; the price level is an estimate based on the type of place and the area.
+278|An international restaurant in Itaewon and Yongsan. Location and type taken from OpenStreetMap; the price level is an estimate based on the type of place and the area.
+279|Check its current menu before going.
+280|An international restaurant in Jongno and Insadong. Location and type taken from OpenStreetMap; the price level is an estimate based on the type of place and the area.
+281|A café in Jongno and Insadong for a break with a drink and something sweet or savory. Location and type taken from OpenStreetMap; the price level is an estimate based on the type of place and the area.
+282|Check on the map what they serve and whether there is seating.
+283|A café in Hongdae for a break with a drink and something sweet or savory. Location and type taken from OpenStreetMap; the price level is an estimate based on the type of place and the area.
+284|A café in Itaewon and Yongsan for a break with a drink and something sweet or savory. Location and type taken from OpenStreetMap; the price level is an estimate based on the type of place and the area.
+285|A café in Dongdaemun for a break with a drink and something sweet or savory. Location and type taken from OpenStreetMap; the price level is an estimate based on the type of place and the area.
+286|A café in Myeongdong for a break with a drink and something sweet or savory. Location and type taken from OpenStreetMap; the price level is an estimate based on the type of place and the area.
+287|Clubs and live music
+288|Club in Itaewon (on OpenStreetMap, "Cakeshop Club"). The price level is an estimate.
+289|Check their social media for who is playing and the minimum age.
+290|Club in Itaewon. Location from OpenStreetMap; the price level is an estimate.
+291|Check their social media for the lineup and the minimum age.
+292|Confirm on their social media that there is a show.
+293|Jazz bar in Itaewon. Location from OpenStreetMap; the price level is an estimate.
+294|Check which sets are worth arriving for.
+295|Live music venue in Hongdae. Location from OpenStreetMap; the price level is an estimate.
+296|It is small: arrive early.
+297|Live music bar in Cheongdam. Location from OpenStreetMap; the price level is an estimate.
+298|Book ahead if you want a table near the stage.
+299|Night walks
+300|The Hongdae neighborhood is known for its indie music, clubs and shops (Wikipedia). Strolling costs nothing.
+301|Stay near other people and watch out for the last metro.
+302|The nearly 11 km stream through the center (Wikipedia), for walking when the sun goes down.
+303|Avoid it in heavy rain: the water rises.
+304|The water and color fountain of Banpo Bridge, over the Han River (Wikipedia).
+305|Confirm on the tourism website in which season there are shows.
+306|The building by Zaha Hadid and Samoo (Wikipedia), seen from outside when it lights up.
+307|Combine it with the shops in the area.
+308|Bars and pubs
+309|A bar in Jongno and Insadong for a drink at night. Location and type taken from OpenStreetMap; the price level is an estimate based on the type of place and the area.
+310|Check on the map or their social media which days they open.
+311|A bar in Hongdae for a drink at night. Location and type taken from OpenStreetMap; the price level is an estimate based on the type of place and the area.
+312|A bar in Itaewon and Yongsan for a drink at night. Location and type taken from OpenStreetMap; the price level is an estimate based on the type of place and the area.
+313|A bar in Gangnam and Jamsil for a drink at night. Location and type taken from OpenStreetMap; the price level is an estimate based on the type of place and the area.
+314|A bar in Myeongdong for a drink at night. Location and type taken from OpenStreetMap; the price level is an estimate based on the type of place and the area.
+315|A place in Hongdae with music to listen to at night. Location and type taken from OpenStreetMap; the price level is an estimate based on the type of place and the area.
+316|Confirm on their social media which days there is live music.
+317|236-meter observation and communications tower at the top of Mount Namsan (Wikipedia). The price level is an estimate for going up to the observation deck.
+318|Go up when the sky is clear; there are more people at sunset.
+319|270-meter hill right in the center of Seoul (Wikipedia).
+320|You can walk up on trails from several sides.
+321|The observation deck of Lotte World Tower, a 123-floor, 555-meter skyscraper (Wikipedia). The price level is an estimate.
+322|Check the official website for tickets and visibility.
+323|Skyscraper of about 250 meters on Yeouido Island, facing the Han River (Wikipedia). The price level is an estimate.
+324|Check its official website for what can be visited today.
+325|Recreated village with several traditional Korean houses, at the foot of Namsan (Wikipedia).
+326|It is close to Myeongdong; there are usually activities.
+327|Wall built by the first Joseon king to defend the center of the capital (Wikipedia).
+328|It is walked in sections: choose one and bring water.
+329|125-meter hill in Jongno, with views over the city (Wikipedia).
+330|Lovely at sunset; you reach it by climbing from Daehangno or Dongdaemun.
+331|Neighborhood next to Naksan Park revitalized with paintings and installations (Wikipedia).
+332|People live here: speak quietly and do not enter private property.
+333|Two-level bridge over the Han River, known for the water and color fountain that comes out of its sides (Wikipedia).
+334|Confirm on the tourism website in which season the fountain operates.
+335|338-meter mountain in the center of Seoul (Wikipedia).
+336|Sturdy footwear and water; avoid going up in rain or ice.
+337|Island in the Han River that is home to the main financial district (Wikipedia).
+338|The riverside parks are good for a stroll or a picnic.
+339|Guided tours and outings
+340|The rear garden of Changdeokgung Palace, a World Heritage Site (Wikipedia). The price level is an estimate.
+341|Check on the official website how to book the visit.
+342|Water transport on the Han River linking several piers between Magok and Jamsil (Wikipedia). The price level is an estimate.
+343|Confirm that it is running and which pier it leaves from.
+344|Cable car going up Mount Namsan. Location from OpenStreetMap; the price level is an estimate.
+345|It fills up at sunset.
+346|Sightseeing bus tour with stops in the center. Location from OpenStreetMap; the price level is an estimate.
+347|Choose the route according to what you want to see.
+348|sightseeing bus
+349|History and culture
+350|Fortress surrounding the center of Suwon, built between 1794 and 1796 (Wikipedia). The price is for admission, not including the trip.
+351|You get there by train from Seoul; wear comfortable shoes to walk the wall.
+352|Open-air museum about traditional life, in Yongin, opened in 1974 (Wikipedia). The price level is an estimate.
+353|Give it half a day and check the show times on its website.
+354|living museum
+355|Crescent-shaped river island in Chuncheon (Wikipedia). The price level is an estimate of admission and the crossing.
+356|Leave early: weekends are very crowded.
+357|Strip of land dividing the peninsula near the 38th parallel (Wikipedia). It is visited on an organized tour; the price is an estimate.
+358|Bring your passport and book in advance: visits can be suspended.
+359|The only point in the demilitarized zone where forces of the two Koreas stand face to face, also called Panmunjom (Wikipedia). The price level is an estimate.
+360|Confirm beforehand whether visits are taking place: they are often suspended.
+361|The official Chinatown of the peninsula, formed in 1884, with restaurants and attractions (Wikipedia).
+362|You get there by metro from Seoul.
+363|New city built on an artificial island off Incheon (Wikipedia).
+364|Stroll through its central park.
+365|Historic fortress on Namhansan Mountain, a UNESCO World Heritage Site (Wikipedia).
+366|Bring water and walking shoes.
+367|Arboretum in Gapyeong County, very popular (Wikipedia). The price level is an estimate.
+368|Combine it with Nami Island, in the same region.
+369|Artists' community in Paju, the largest in the country (Wikipedia). Strolling is free; some galleries charge.
+370|Many galleries close one day a week: check beforehand.
+371|National park of almost 80 km² created in 1983, with forests and temples north of the city (Wikipedia).
+372|Wear hiking shoes and head back before dark.
+373|Station on the Gyeongui Line next to the demilitarized zone; the DMZ Peace Train tourist service takes visitors toward the border (Wikipedia). The price is an estimate.
+374|Departures can be suspended: confirm beforehand and bring your passport.
+375|Island right off the coast of Incheon, linked by a road and with a monorail (Wikipedia). The price is an estimate for the rides.
+376|Combine it with Incheon's Chinatown.
+377|Island in the Yellow Sea, in the Han River estuary (Wikipedia). The price is an estimate of admissions and transport within the island.
+378|It is large: plan your route before setting out.
+379|Place where the Korean War armistice was signed in 1953 (Wikipedia). The price is an estimate.
+380|Access depends on authorized tours and may be closed: confirm beforehand.
+381|The largest amusement park in the country, in Yongin (Wikipedia). The price level is an estimate.
+382|Leave Seoul early.
+383|Indoor and outdoor water park opened in 1996, part of Everland but with separate admission (Wikipedia). The price level is an estimate.
+384|Check its website for which areas are open depending on the season.
+385|Hotel of the Lotte chain, opened in 1979 (Wikipedia). The price level is an estimate.
+386|Upscale hotel on Dongho-ro. Location from OpenStreetMap; the price level is an estimate.
+387|Hotel in the Lotte World Tower area. Location from OpenStreetMap; the price level is an estimate.
+388|A hostel or guesthouse in Myeongdong for traveling on a tight budget. Location and type taken from OpenStreetMap; the price level is an estimate based on the type of place and the area.
+389|A hostel or guesthouse in Jongno and Insadong for traveling on a tight budget. Location and type taken from OpenStreetMap; the price level is an estimate based on the type of place and the area.
+390|A hostel or guesthouse in Hongdae for traveling on a tight budget. Location and type taken from OpenStreetMap; the price level is an estimate based on the type of place and the area.
+391|A hostel or guesthouse in Dongdaemun for traveling on a tight budget. Location and type taken from OpenStreetMap; the price level is an estimate based on the type of place and the area.
+392|A hotel in Myeongdong. Location and type taken from OpenStreetMap; the price level is an estimate based on the type of place and the area.
+393|Check the reviews and book on its official website.
+394|A hotel in Dongdaemun. Location and type taken from OpenStreetMap; the price level is an estimate based on the type of place and the area.
+395|A hotel in Jongno and Insadong. Location and type taken from OpenStreetMap; the price level is an estimate based on the type of place and the area.
+396|A hotel in Hongdae. Location and type taken from OpenStreetMap; the price level is an estimate based on the type of place and the area.
+397|A hotel in Itaewon and Yongsan. Location and type taken from OpenStreetMap; the price level is an estimate based on the type of place and the area.
+398|An upscale hotel in Jongno and Insadong. Location and type taken from OpenStreetMap; the price level is an estimate based on the type of place and the area.
+399|Book on its official website and compare conditions.
+400|An upscale hotel in Itaewon and Yongsan. Location and type taken from OpenStreetMap; the price level is an estimate based on the type of place and the area.
+401|An upscale hotel in Dongdaemun. Location and type taken from OpenStreetMap; the price level is an estimate based on the type of place and the area.
+402|One of the oldest and largest traditional markets in the country (Wikipedia). Free to stroll around.
+403|Go hungry and bring some cash.
+404|Large traditional market next to the south gate, open since the Joseon era (Wikipedia). Free to stroll around.
+405|Compare prices before buying.
+406|Large fish market in Dongjak District (Wikipedia). Free to stroll around.
+407|You can pick your fish and eat it on the spot: ask beforehand how much they charge.
+408|Traditional neighborhood market established in 1941, with food stalls and shops (Wikipedia). Free to stroll around.
+409|It is west of Gyeongbokgung.
+410|Tree-lined street in Sinsa-dong with boutiques, galleries, restaurants and cafés (Wikipedia). Free to stroll around.
+411|Explore the parallel streets too.
+412|Shopping malls and department stores
+413|Underground shopping mall in Samseong-dong (Wikipedia).
+414|It is connected to the subway.
+415|indoors
+416|Department store chain founded in 1979, with its head store in Sogong-dong (Wikipedia).
+417|Ask about the tax refund for tourists.
+418|department store
+419|Korean department store chain headquartered in Seoul (Wikipedia).
+420|It carries luxury brands; ask about the tax refund.
+421|Fashion mall next to the DDP. Location from OpenStreetMap; the price level is an estimate.
+422|Ask about the tax refund.
+423|Shopping complex opened in 2014 next to the Lotte World Tower (Wikipedia).
+424|Combine it with a trip up to the observation deck.
+425|One of the largest shopping malls in Seoul (Wikipedia).
+426|It is connected to Yeongdeungpo Station.
+427|Large department store in Yeouido. Location from OpenStreetMap.
+428|There is a lot to explore: allow enough time.
+429|One of the country's three major department store chains (Wikipedia), in Apgujeong. The price level is an estimate.
+430|Cheongdam's main luxury shopping street (Wikipedia). The price level is an estimate.
+431|Strolling costs nothing; the shops carry expensive brands.
+432|A supermarket in Gangnam and Jamsil, with water, snacks and the basics to stock up. Location from OpenStreetMap.
+433|Find it with the "near me" button; check the sign for opening hours.
+434|Some large stores close on certain days each month: check the sign.
+435|A supermarket in Hongdae, with water, snacks and the basics to stock up. Location from OpenStreetMap.
+436|Check the sign for opening hours.
+437|A supermarket near Hongdae and Sinchon. Location from OpenStreetMap.
+438|A neighborhood supermarket near Sinchon. Location from OpenStreetMap.
+439|Luxury-brand department store next to the Lotte World Tower. Location from OpenStreetMap; the price level is an estimate.
+440|A convenience store (pyeonuijeom, 편의점) in Myeongdong, for water, ready meals and whatever you are missing. Location from OpenStreetMap.
+441|Search the map for "convenience store" or 편의점; there are many in every neighborhood.
+442|A convenience store (pyeonuijeom, 편의점) in Jongno and Insadong, for water, ready meals and whatever you are missing. Location from OpenStreetMap.
+443|A convenience store (pyeonuijeom, 편의점) in Hongdae, for water, ready meals and whatever you are missing. Location from OpenStreetMap.
+444|Parks for running and walking
+445|Large park in Seongdong District, open all year with free admission (Wikipedia).
+446|There are bikes and trails: good for going with kids.
+447|Park in Songpa built for the 1986 Asian Games and the 1988 Olympics (Wikipedia).
+448|It has wide paths for running.
+449|Ecological park created in 2002 in Sangam, divided into five parks, including Haneul (Wikipedia).
+450|Go up to Haneul Park to see the river.
+451|ecology
+452|Stadiums and martial arts
+453|Baseball stadium in the Seoul sports complex (Wikipedia). The price level is an estimate for one ticket.
+454|Check the league schedule: the season does not run all year.
+455|Indoor baseball stadium, home of the Kiwoom Heroes club (Wikipedia). The price level is an estimate.
+456|It is roofed: works in rain or cold.
+457|indoor stadium
+458|Football stadium built for the 2002 World Cup (Wikipedia). The price level is an estimate.
+459|Check whether there is a match on your travel dates.
+460|World headquarters of taekwondo and its highest technical authority (Wikipedia). The price level is an estimate.
+461|Check its website for demonstrations or visits.
+462|Snow and mountains
+463|The largest ski and snowboard resort in Korea, with golf in summer (Wikipedia). The price level is an estimate for one day with pass and equipment.
+464|It is far from Seoul: better to sleep there.
+465|Ski resort that was the Olympic venue for freestyle skiing events (Wikipedia). The price level is an estimate.
+466|The season is in winter: check its website.
+467|Ski resort in Jeongseon opened in 2006 (Wikipedia). The price level is an estimate.
+468|Check its website for how to get there by train or bus.
+469|Ski resort in Hoengseong opened in 1995 (Wikipedia). The price level is an estimate.
+470|Check the condition of the slopes on its website.
+471|Ski resort and tourist attraction in Pyeongchang (Wikipedia). The price level is an estimate.
+472|It can be combined with Yongpyong, which is in the same area.
+473|Ice skating rink next to Lotte World. Location from OpenStreetMap; the price level is an estimate.
+474|Bring warm socks and gloves.
+475|Seoul's bike-sharing system, running since 2015 (Wikipedia). The price is an estimate.
+476|Check the official website for how tourists can pay.
+477|Amusement parks and aquariums
+478|Amusement park opened in 1989, with a large indoor area and an outdoor one (Wikipedia). The price level is an estimate.
+479|Buy your ticket on the official website and go on a weekday.
+480|Amusement park opened in 1988 in Gwacheon, with around 40 rides (Wikipedia). The price level is an estimate.
+481|It is inside the Seoul Grand Park complex.
+482|amusement park
+483|The Seoul zoo is part of the Seoul Grand Park complex in Gwacheon (Wikipedia). The price level is an estimate.
+484|The grounds are large: comfortable shoes and water.
+485|Aquarium inside the Starfield COEX mall, opened in 2000 (Wikipedia). The price level is an estimate.
+486|A good plan for a rainy day.
+487|The largest arts and culture complex in South Korea, on Sejong Avenue (Wikipedia). The price level is an estimate.
+488|Arts complex with an opera house, concert hall and exhibition halls (Wikipedia). The price level is an estimate.
+489|Check the program and book on its website.
+490|The main institution for traditional Korean music (gugak), founded in 1951 (Wikipedia). The price level is an estimate.
+491|Check its website for concerts open to the public.
+492|traditional music
+493|Venue of the Nanta show in Hongdae. Location from OpenStreetMap; the price level is an estimate.
+494|Get tickets on its official website.
+495|Parks and museums for kids
+496|Science museum opened in 2008 in Gwacheon (Wikipedia). The price level is an estimate.
+497|Combine it with Seoul Grand Park, which is nearby.
+498|The country's first public natural history museum, founded in 2003 (Wikipedia). The price level is an estimate.
+499|Good for a rainy day.
+500|One of the twelve parks along the banks of the Han River (Wikipedia).
+501|Bring something to sit on and eat outdoors.
+502|There is room to run and ride a bike.
+503|It is handy from Hongdae.
+504|A cinema in Myeongdong. Location and type taken from OpenStreetMap; the price level is an estimate based on the type of place and the area.
+505|Check the listings to see whether the screening has English subtitles.
+506|A cinema in Dongdaemun. Location and type taken from OpenStreetMap; the price level is an estimate based on the type of place and the area.
+507|A cinema in Hongdae. Location and type taken from OpenStreetMap; the price level is an estimate based on the type of place and the area.
+508|A cinema in Jongno and Insadong. Location and type taken from OpenStreetMap; the price level is an estimate based on the type of place and the area.
+509|Tours and experiences
+510|Outside the centre
+511|Good for a day visit.
+512|The essentials if you only have one day.
+513|Day 1 · morning
+514|Day 1 · midday
+515|Day 1 · afternoon
+516|Day 1 · evening
+517|Day 2 · morning
+518|Day 2 · afternoon
+519|Day 2 · evening
+520|Day 3 · morning
+521|Day 3 · afternoon
+522|Day 3 · evening
+523|The best without paying for tickets.
+524|A day designed for kids.
+525|Metro
+526|Lots of routes
+527|Weather
+528|Police
+529|Fire brigade and ambulance
+530|Still, take care of your phone and wallet as in any big city.
+531|Fake websites
+532|Use only the official government website for formalities.
+533|Money exchange
+534|Eating like a local
+535|For sharing
+536|Spring and autumn
+537|Toilets
+538|Palaces
+539|Markets
+540|Official airport website
+541|Only take a taxi at the official rank or via an app: don't accept offers of a ride inside the terminal.
+542|One of the country's mobile operators
+543|Another of the mobile operators
+544|The easiest option is a travel eSIM bought before you leave: it keeps you connected as soon as you land.
+545|Always check the official website: lines and fares change over time.
+546|If you want to drive, check on the official government website which licence visitors are required to have.
+547|Ask the agency how tolls are charged.
+548|How to get there by metro, bus or on foot, step by step.
+549|Routes by metro, bus and on foot.
+550|To communicate
+551|Translates signs and menus with the camera.
+552|Closures, heavy rain and shutdowns in the day's news.
+553|⭐ Highlights of the week. For more plans, check the official event calendars: confirm before you go.
+554|Hello
+555|Thank you
+556|Please
+557|How much does this cost?
+558|Where is the toilet?
+559|I don't understand
+560|Help!
+561|🛂 Entry: what you need depending on your passport
+562|Tourist help
+563|Hospitals
+564|Consulates
+565|Airports and stations
+566|Embassy of Argentina
+567|Embassy of Brazil
+568|Embassy of Chile
+569|Embassy of Peru
+570|Embassy of Colombia
+571|Embassy of Mexico
+572|Embassy of Uruguay
+573|Embassy of Spain
+574|Embassy of Italy
+575|Embassy of Portugal
+576|Embassy of the United States
+577|Embassy of China
+578|Embassy of Japan
+579|Medical and fire emergencies.
+580|Pharmacies nearby, on the map.
+581|Finds embassies on the map.
+582|Toilet
+583|Museum buff
+584|Museums and art
+585|From market to market
+586|Markets and streets
+587|Close to the sky
+588|2 viewpoints
+589|Tours and viewpoints
+590|Valid passport and a copy on your phone
+591|Buy a travel eSIM or activate roaming
+592|Download this guide before leaving
+593|Day trips
+594|shopping mall
+595|Emergencies
+596|Medication
+597|Travel with insurance that covers medical care abroad.
+598|The guide includes places with a source: Wikipedia, OpenStreetMap and official websites. Each entry says where it comes from.
+599|We use levels ($ to $$$$) instead of amounts because prices change often. In many places the level is an estimate, and this is stated.
+600|galleries
+601|cafés
+602|Respect the masses.
+603|Wear clothes that cover shoulders and knees.
+604|contemporary art
+605|Book ahead.
+606|Book on their official website.
+607|Food markets
+608|street food
+609|international cuisine
+610|Cafés and breakfast
+611|live music
+612|mountain
+613|guided tour
+614|cable car
+615|theme park
+616|full day
+617|water park
+618|Luxury hotels
+619|Hostels and budget hotels
+620|Check the reviews and the location on the map before booking.
+621|Hotels
+622|ski
+623|Cinemas and shows
+624|Check the program on its website.
+625|show

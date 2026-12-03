@@ -295,7 +295,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "La línea de ayuda de la ciudad, en 8 idiomas, entre ellos inglés y español. No es para emergencias.": "英語やスペイン語を含む8言語に対応した市のヘルプライン。緊急用ではありません。",
 "Guía oficial para visitantes": "公式旅行者ガイド",
 "La web en inglés del gobierno de Pekín, con pagos, transporte y trámites.": "北京市政府の英語サイト。支払い、交通、手続きの情報があります。",
-"Comida al paso": "軽食・屋台",
 "Templos y culto": "寺院と礼拝所",
 "2 casas de pato laqueado": "北京ダックの店2軒",
 "Paladar pekinés": "北京の味通",

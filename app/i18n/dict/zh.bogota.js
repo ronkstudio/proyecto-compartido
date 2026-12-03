@@ -8,7 +8,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Mercados, artesanías y centros comerciales": "市场、手工艺品和购物中心",
 "Fútbol, ciclovía y montaña": "足球、自行车道日和山",
 "Teatro, conciertos y planes con chicos": "戏剧、音乐会和亲子活动",
-"El centro histórico": "历史城区",
 "Calles empedradas, casas coloniales de colores, la Plaza de Bolívar, el Museo Botero, el Chorro de Quevedo y grafitis por todos lados.": "石板路、彩色殖民时期房屋、玻利瓦尔广场、博特罗博物馆、克维多泉广场，到处都是涂鸦。",
 "Lindo y lleno de hostels; de noche las calles quedan vacías: moverse en app.": "很美，青旅很多；晚上街道冷清：用叫车软件出行。",
 "Museos y vida de ciudad": "博物馆和城市生活",

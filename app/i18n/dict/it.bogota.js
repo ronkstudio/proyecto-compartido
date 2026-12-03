@@ -8,7 +8,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Mercados, artesanías y centros comerciales": "Mercati, artigianato e centri commerciali",
 "Fútbol, ciclovía y montaña": "Calcio, Ciclovía e montagna",
 "Teatro, conciertos y planes con chicos": "Teatro, concerti e programmi con bambini",
-"El centro histórico": "Il centro storico",
 "Calles empedradas, casas coloniales de colores, la Plaza de Bolívar, el Museo Botero, el Chorro de Quevedo y grafitis por todos lados.": "Strade acciottolate, case coloniali colorate, la Plaza de Bolívar, il Museo Botero, il Chorro de Quevedo e graffiti ovunque.",
 "Lindo y lleno de hostels; de noche las calles quedan vacías: moverse en app.": "Bello e pieno di ostelli; di notte le strade si svuotano: muoviti con un'app.",
 "Museos y vida de ciudad": "Musei e vita cittadina",

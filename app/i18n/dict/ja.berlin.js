@@ -40,7 +40,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Ej.: Puerta de Brandeburgo, East Side Gallery": "例：ブランデンブルク門、イーストサイド・ギャラリー",
 "Ej.: Lufthansa, Ryanair, Iberia": "例：ルフトハンザ、ライアンエアー、イベリア",
 "Muro de Berlín": "ベルリンの壁",
-"Clubes": "クラブ",
 "Desde el aeropuerto BER": "BER空港から",
 "Hasta el centro (Alexanderplatz)": "中心部（アレクサンダー広場）まで",
 "Tren al centro": "中心部への電車",

@@ -295,7 +295,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "La línea de ayuda de la ciudad, en 8 idiomas, entre ellos inglés y español. No es para emergencias.": "Die Hilfe-Hotline der Stadt in 8 Sprachen, darunter Englisch und Spanisch. Nicht für Notfälle.",
 "Guía oficial para visitantes": "Offizieller Besucherleitfaden",
 "La web en inglés del gobierno de Pekín, con pagos, transporte y trámites.": "Die englische Website der Pekinger Stadtregierung zu Zahlungen, Verkehr und Formalitäten.",
-"Comida al paso": "Streetfood",
 "Templos y culto": "Tempel und Gotteshäuser",
 "2 casas de pato laqueado": "2 Pekingenten-Restaurants",
 "Paladar pekinés": "Pekinger Gaumen",
