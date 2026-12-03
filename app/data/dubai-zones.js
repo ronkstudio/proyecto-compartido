@@ -1,0 +1,46 @@
+/* Zonas de Dubái para el mapa (tarjeta #278): puntos de ayuda, canales a distancia y búsquedas "cerca mío".
+
+   HOSPITALES: ubicación tomada de Wikipedia (2/12/2026). Antes de ir, llamá al 998 (ambulancia) o consultá por teléfono si atienden urgencias.
+   TRANSPORTE: coordenadas de Wikipedia (2/12/2026).
+   CONSULADOS Y OFICINAS DE TURISMO: pendientes de cargar con fuente (OpenStreetMap); por ahora, el botón del mapa busca consulados.
+
+   LÍMITES DE BARRIOS Y CAPAS: todavía no están (son opcionales). */
+window.CITY_ZONES = window.CITY_ZONES || {};
+window.CITY_ZONES.dubai = {
+  guide: {
+  },
+  layers: [],
+
+  helpTypes: {
+    info: { name: "Ayuda al turista", icon: "ℹ️", color: "#1a73c8" },
+    policia: { name: "Policía", icon: "👮", color: "#364fc7" },
+    salud: { name: "Hospitales", icon: "🏥", color: "#e03131" },
+    consul: { name: "Consulados", icon: "🛂", color: "#0b7285" },
+    transporte: { name: "Aeropuertos y estaciones", icon: "🚉", color: "#5f3dc4" }
+  },
+  help: [
+    { id: "s-rashid", type: "salud", name: "Hospital Rashid", address: "Dubái", ll: [25.25000, 55.31667],
+      note: "Hospital público. Llamá al 998 para una urgencia." },
+    { id: "s-dubai", type: "salud", name: "Hospital de Dubái", address: "Dubái", ll: [25.28417, 55.32167] },
+    { id: "s-latifa", type: "salud", name: "Hospital Latifa", address: "Dubái", ll: [25.21667, 55.31667] },
+    { id: "t-dxb", type: "transporte", name: "Aeropuerto Internacional de Dubái (DXB)", address: "Dubái", ll: [25.25278, 55.36444],
+      note: "El aeropuerto principal, con estaciones de metro en las terminales 1 y 3." },
+    { id: "t-gold", type: "transporte", name: "Estación de metro Gold Souq", address: "Deira", ll: [25.27610, 55.30170],
+      note: "Línea Verde, junto a los zocos de Deira." },
+    { id: "t-burj", type: "transporte", name: "Estación Burj Khalifa/Dubai Mall", address: "Downtown Dubai", ll: [25.20139, 55.26944],
+      note: "Línea Roja, para el Burj Khalifa y el Dubai Mall." },
+    { id: "t-ghubaiba", type: "transporte", name: "Estación de metro Al Ghubaiba", address: "Bur Dubai", ll: [25.26500, 55.28890],
+      note: "Línea Verde, en el lado de Bur Dubai." }
+  ],
+  /* Canales a distancia y búsquedas rápidas "cerca mío" (abren el mapa). */
+  channels: [
+    { icon: "📞", name: "Policía: 999", desc: "Emergencias de policía en los Emiratos.", href: "tel:999" },
+    { icon: "🚑", name: "Ambulancia: 998", desc: "Ambulancia en los Emiratos.", href: "tel:998" },
+    { icon: "💊", name: "Farmacias", desc: "Farmacias cerca, en el mapa.", href: "https://www.google.com/maps/search/?api=1&query=pharmacy+Dubai" },
+    { icon: "🛂", name: "Encontrar mi consulado", desc: "Busca consulados en el mapa.", href: "https://www.google.com/maps/search/?api=1&query=consulate+Dubai" }
+  ],
+  nearby: [["💊", "Farmacia", "pharmacy"], ["🏧", "Cajero", "ATM"], ["🏪", "Almacén (bakala)", "bakala"], ["🛒", "Supermercado", "supermarket"], ["🧺", "Lavandería", "laundry"], ["🚻", "Baño", "public toilet"]],
+
+  barrios: {
+  }
+};
