@@ -939,3 +939,5 @@
 939|Geschlossen
 940|Auf einem Abschnitt geschlossen
 941|Wegen Bauarbeiten geschlossen
+942|Paraden und Läufe mit Straßensperrungen heute
+943|Straßen gesperrt

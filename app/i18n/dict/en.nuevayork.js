@@ -817,5 +817,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Puentes, parques, pizza y barrios con vida. Tocá cada parada para ver el detalle.": "Bridges, parks, pizza and lively neighborhoods. Tap each stop to see the details.",
 "Centro de toxicología: intoxicaciones y envenenamientos": "Poison Control Center: poisonings",
 "En Estados Unidos se maneja por la derecha.": "In the United States you drive on the right.",
-"Para pedir y pagar los taxis amarillos desde el celular.": "To hail and pay for yellow cabs from your phone."
+"Para pedir y pagar los taxis amarillos desde el celular.": "To hail and pay for yellow cabs from your phone.",
+"⭐ Destacados de la semana. 📅 Eventos públicos de los parques de la Ciudad. Confirmá en su página antes de ir.": "⭐ This week's highlights. 📅 Public events in the City's parks. Check their page before you go."
 });

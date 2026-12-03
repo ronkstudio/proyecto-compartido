@@ -158,3 +158,7 @@ No aparecieron en el mapa y quedaron afuera: Metropolitan Opera (se ubicó el Li
 - Uruguay: https://embassyofuruguay.us/newyork (enlazada por la cancillería uruguaya).
 - Colombia: 10 East 46th Street, según un aviso de noviembre de 2022 del sitio nuevayork.consulado.gov.co, leído con el buscador (la web rechaza programas). **Confirmar a mano.**
 - Ubicaciones: OpenStreetMap (Nominatim).
+
+## Agenda de "Hoy" y desfiles (#304, 3/12/2026)
+- Eventos públicos de los parques: NYC Parks Public Events – Upcoming 14 Days, datos abiertos de la Ciudad (https://data.cityofnewyork.us/d/w3wp-dpdi). Lo baja herramientas/armar-hoy-nuevayork.ps1 cada hora.
+- Desfiles y carreras con calles cortadas: NYC Permitted Event Information (https://data.cityofnewyork.us/d/tvpp-9vvx). Lo usa herramientas/armar-avisos.ps1.

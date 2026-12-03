@@ -817,5 +817,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Puentes, parques, pizza y barrios con vida. Tocá cada parada para ver el detalle.": "橋、公園、ピザ、にぎやかな街。各スポットをタップすると詳細が見られます。",
 "Centro de toxicología: intoxicaciones y envenenamientos": "中毒センター：中毒・誤飲の相談",
 "En Estados Unidos se maneja por la derecha.": "アメリカは右側通行です。",
-"Para pedir y pagar los taxis amarillos desde el celular.": "スマホでイエローキャブを呼んで支払いができます。"
+"Para pedir y pagar los taxis amarillos desde el celular.": "スマホでイエローキャブを呼んで支払いができます。",
+"⭐ Destacados de la semana. 📅 Eventos públicos de los parques de la Ciudad. Confirmá en su página antes de ir.": "⭐ 今週のおすすめ。📅 市の公園で行われる公共イベント。行く前に公式ページで確認を。"
 });

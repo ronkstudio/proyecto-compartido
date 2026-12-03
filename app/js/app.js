@@ -64,7 +64,8 @@
       "tormenta-hoy": "Tormentas fuertes hoy", "tormenta-manana": "Tormentas fuertes mañana",
       "oficial-naranja": "Alerta oficial naranja", "oficial-roja": "Alerta oficial roja",
       "oficial-eeuu": "Alerta oficial del servicio meteorológico",
-      "metro-londres": "Metro de Londres: problemas en algunas líneas", "metro-nuevayork": "Metro de Nueva York: problemas en algunas líneas"
+      "metro-londres": "Metro de Londres: problemas en algunas líneas", "metro-nuevayork": "Metro de Nueva York: problemas en algunas líneas",
+      "desfiles-nuevayork": "Desfiles y carreras con calles cortadas hoy"
     },
     x: {
       calor: "Calor fuerte: tomá mucha agua y evitá el sol del mediodía.",
@@ -80,7 +81,7 @@
       aire: "Aire de mala calidad: limitá las actividades al aire libre."
     },
     f: { cortada: "Sin servicio", "cortada-tramo": "Sin servicio en un tramo", demoras: "Demoras importantes", cerrada: "Cerrada",
-      "cerrada-tramo": "Cerrada en un tramo", "cerrada-obras": "Cerrada por obras" }
+      "cerrada-tramo": "Cerrada en un tramo", "cerrada-obras": "Cerrada por obras", "calles-cortadas": "Calles cortadas" }
   };
   const avisoAuto = a => {
     const titulo = AV_AUTO.t[a.t];

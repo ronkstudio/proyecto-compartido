@@ -939,3 +939,5 @@
 939|Fermée
 940|Fermée sur une partie de la ligne
 941|Fermée pour travaux
+942|Défilés et courses avec rues fermées aujourd'hui
+943|Rues fermées
