@@ -1,0 +1,193 @@
+/* Datos complementarios de Dubái (tarjeta #278): sellos del pasaporte, niveles de recomendación, colecciones,
+   zonas para armar viajes, calendario, fotos y estaciones.
+   Las claves son los ids de los lugares (nombre en minúsculas, sin acentos, con guiones). */
+window.CITY_EXTRA = window.CITY_EXTRA || {};
+window.CITY_EXTRA.dubai = {
+  tz: "Asia/Dubai",
+
+  /* Pasaporte de Dubái: sellos que se ganan marcando "Ya fui" en los lugares. Mismo formato que data/caba-extra.js. */
+  stamps: [
+    { id: "primer-paso", icon: "👣", name: "Primer paso", desc: "Visitá tu primer lugar", n: 1 },
+    { id: "imperdibles", icon: "🏙️", name: "Lo esencial", desc: "5 imperdibles destacados", n: 5, cat: "ver", q: 3 },
+    { id: "museos", icon: "🖼️", name: "Rata de museo", desc: "3 museos", n: 3, sub: "Museos y arte" },
+    { id: "zocos", icon: "🛍️", name: "Entre zocos", desc: "3 zocos o barrios históricos", n: 3, sub: "Zocos y barrio histórico" },
+    { id: "mezquitas", icon: "🕌", name: "Cúpulas y minaretes", desc: "Una mezquita", n: 1, sub: "Mezquitas y templos" },
+    { id: "rascacielos", icon: "🏙️", name: "Cerca del cielo", desc: "2 rascacielos o miradores", n: 2, sub: "Rascacielos y miradores" },
+    { id: "playas", icon: "🏖️", name: "Pies en la arena", desc: "Una playa o paseo de la costa", n: 1, sub: "Playas y costa" },
+    { id: "abra", icon: "⛵", name: "En abra", desc: "Un paseo en abra por el Creek", n: 1, sub: "Barcos, abras y buses acuáticos" },
+    { id: "centros", icon: "🛒", name: "Mall con todo", desc: "2 centros comerciales", n: 2, sub: "Centros comerciales" },
+    { id: "barrios", icon: "🏘️", name: "Explorador de barrios", desc: "Lugares en 5 barrios distintos", n: 5, barrios: true },
+    { id: "honorario", icon: "🇦🇪", name: "Dubaiota honorario", desc: "20 lugares visitados", n: 20 }
+  ],
+
+  /* Nivel de recomendación: 3 = Destacado, 2 = Muy recomendado, 1 = Buena opción.
+     Los marcados como destacados en data/dubai-lugares.js ya son 3; el resto es 2 salvo lo que se lista acá. */
+  quality: {
+    3: ["burj-khalifa", "fuente-de-dubai", "barrio-historico-de-al-fahidi", "zoco-del-oro", "zoco-de-las-especias"],
+    1: []
+  },
+  awards: {
+  },
+
+  /* Dietas: sin datos con fuente todavía (no se cargan de memoria). */
+  diet: {
+  },
+  dietFull: [],
+
+  /* Lista de preparación del viaje (se tilda y queda guardada en el dispositivo). */
+  checklist: [
+    { title: "Antes de viajar", items: [
+      "Pasaporte vigente (según Wikipedia, con al menos 6 meses de vigencia) y una copia en el celular",
+      "Revisar en la web oficial del gobierno de Emiratos (u.ae) si necesitás visa según tu pasaporte",
+      "Seguro de viaje con cobertura médica",
+      "Revisar las normas sobre alcohol, drogas y medicamentos en la web oficial del gobierno y de tu embajada",
+      "Comprar una eSIM de viaje o activar el roaming",
+      "Avisar al banco que vas a usar la tarjeta en el exterior",
+      "Descargar esta guía antes de salir"
+    ] },
+    { title: "Al llegar", items: [
+      "Llevar ropa que cubra hombros y rodillas para mezquitas, zocos y centros comerciales",
+      "Comprar la tarjeta Nol para el metro y el tranvía",
+      "Tomar agua seguido y usar protector solar"
+    ] }
+  ],
+
+  /* Colecciones del inicio: cada una es un filtro de Explorar. */
+  collections: [
+    { name: "Clásicos de Dubái", icon: "🏙️", filter: { q: "imperdible" }, cover: "burj-khalifa" },
+    { name: "Museos", icon: "🖼️", filter: { cat: "ver", sub: "Museos y arte" }, cover: "museo-de-dubai" },
+    { name: "Zocos y barrios históricos", icon: "🛍️", filter: { cat: "ver", sub: "Zocos y barrio histórico" }, cover: "zoco-del-oro" },
+    { name: "Rascacielos y miradores", icon: "🌆", filter: { cat: "ver", sub: "Rascacielos y miradores" }, cover: "burj-khalifa" },
+    { name: "Playas y costa", icon: "🏖️", filter: { cat: "ver", sub: "Playas y costa" }, cover: "playa-de-jumeirah" },
+    { name: "Dubái gratis", icon: "💸", filter: { prices: [0] }, cover: "barrio-historico-de-al-fahidi" },
+    { name: "Con chicos", icon: "🧒", filter: { cat: "ocio" }, cover: "acuario-de-dubai" },
+    { name: "Centros comerciales", icon: "🛒", filter: { cat: "compras", sub: "Centros comerciales" }, cover: "dubai-mall" },
+    { name: "Excursiones de un día", icon: "🏜️", filter: { cat: "escapadas" } }
+  ],
+
+  /* Zonas para el armado automático de viajes, en orden de prioridad (las dos primeras forman el viaje de un día). */
+  zones: [
+    { name: "Dubái antiguo: Bur Dubai y Deira", barrios: ["Bur Dubai y Al Fahidi", "Deira"] },
+    { name: "Downtown y Business Bay", barrios: ["Downtown Dubai", "Business Bay y el Canal"] },
+    { name: "Jumeirah", barrios: ["Jumeirah"] },
+    { name: "Marina y Palm", barrios: ["Dubai Marina y JBR", "Palm Jumeirah"] },
+    { name: "Fuera de Dubái", barrios: ["Fuera de Dubái"] }
+  ],
+  zonasDosDias: [["Dubái antiguo y Downtown", [0, 1]], ["Jumeirah, Marina y Palm", [2, 3]]],
+  zonaChicos: 1,
+
+  /* Palabras que la gente escribe → cómo figura en la guía. */
+  synonyms: {
+    desayuno: "café", brunch: "café", merienda: "café", cafeteria: "café",
+    hotel: "hospedaje", hoteles: "hospedaje", dormir: "hospedaje", alojamiento: "hospedaje", hostal: "hostel",
+    ninos: "chicos", nenes: "chicos", familia: "chicos", familias: "chicos", barato: "económico", baratos: "económico", gratuito: "gratis",
+    tragos: "bares", cocktail: "bares", cocktails: "bares", terraza: "mirador", vista: "mirador", vistas: "mirador",
+    excursion: "excursiones", escapada: "excursiones", shopping: "compras", souvenirs: "recuerdos",
+    mall: "centro comercial", malls: "centro comercial", souk: "zoco", souq: "zoco", zocos: "zoco",
+    abra: "barco", barco: "barco", crucero: "barco", playa: "playa", mezquita: "mezquita", mezquitas: "mezquita", museo: "museo", museos: "museo",
+    kiosco: "bakala", almacen: "bakala", supermercado: "supermercado", shawarma: "cocina árabe", desierto: "excursiones"
+  },
+
+  /* Calendario: fechas habituales, a confirmar cada año. m = meses (1-12). */
+  events: [
+    { m: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], when: "Fecha cambia cada año", icon: "🌙", name: "Ramadán", desc: "Durante el Ramadán se come y se bebe con más discreción en la calle durante el día y cambian los horarios de muchos locales. Las fechas varían cada año: confirmalas antes de viajar." }
+  ],
+
+  /* Bloques extra para Info práctica. */
+  practicalMore: [
+    { icon: "🥙", title: "Comer en Dubái", items: [
+      { t: "Cocina árabe", d: "Shawarma, platos de carne y arroz, harees (un guiso de trigo y carne) y dátiles son típicos de la región." },
+      { t: "Cocinas del mundo", d: "Por la cantidad de residentes de todo el mundo, hay restaurantes de casi todas las cocinas." },
+      { t: "Propina", d: "En restaurantes sentados es habitual dejar algo; confirmá en la cuenta si el servicio ya está incluido." }
+    ] },
+    { icon: "🏥", title: "Salud y farmacias", items: [
+      { t: "Emergencias", d: "Policía 999, ambulancia 998 y bomberos 997." },
+      { t: "Medicamentos", d: "Hay reglas estrictas para ciertos medicamentos: consultá la web oficial del gobierno y de tu embajada antes de viajar." },
+      { t: "Seguro de viaje", d: "Viajá con un seguro que cubra atención médica en el exterior." }
+    ] },
+    { icon: "🔍", title: "Cómo elegimos los lugares", items: [
+      { t: "Selección", d: "La guía incluye lugares con fuente: Wikipedia, OpenStreetMap y webs oficiales. Cada ficha dice de dónde sale." },
+      { t: "Niveles", d: "'Destacado' son los mejores de su categoría, 'Muy recomendado' es una apuesta segura y 'Buena opción' cumple bien pero no es imprescindible." },
+      { t: "Opiniones al día", d: "En cada ficha, el botón 'Opiniones, horarios y fotos' abre el lugar en Google Maps con su puntaje, reseñas, horarios actualizados y fotos." },
+      { t: "Precios", d: "Usamos niveles ($ a $$$$) en vez de montos porque los precios cambian seguido. En muchos lugares el nivel es una estimación, y se aclara." }
+    ] }
+  ],
+
+  /* Fotos de Wikimedia Commons con licencia libre (Wikidata P18). */
+  photos: {
+    "burj-khalifa": "4/43/Dubai_skyline_2015_(crop).jpg",
+    "museo-del-futuro": "c/cf/Museum_of_the_Future.jpg",
+    "burj-al-arab": "e/eb/Burj_Al-Arab_(13996844503).jpg",
+    "mezquita-de-jumeirah": "f/f0/Jumeirah_Mosque.jpg",
+    "gran-mezquita-de-dubai": "3/34/Grand_Mosque_of_Bur_Dubai.jpg",
+    "museo-de-dubai": "d/d3/Al_Fahidi_Fort.jpg",
+    "torre-del-reloj-de-deira": "5/55/Deira_Clocktower.jpg",
+    "madinat-jumeirah": "d/d0/Madinat_Jumeirah-Dubai3303.JPG",
+    "souk-al-bahar": "c/c0/Souk_Al_Bahar_@_Downtown_Dubai_(15691824350).jpg",
+    "palm-jumeirah": "3/30/Artificial_Archipelagos,_Dubai,_United_Arab_Emirates_ISS022-E-024940_lrg_(cropped).jpg",
+    "ain-dubai": "e/e7/Ferris_Wheel_Ain_Dubai_in_Dubai_02.jpg",
+    "bluewaters-island": "7/72/The_Ain_Dubai.jpg",
+    "dubai-marina": "e/e5/UAE_Dubai_Marina_img1_asv2018-01.jpg",
+    "jbr-y-the-walk": "4/47/The_Walk_at_JBR,_Dubai_Marina,_Dubai_(9710295611).jpg",
+    "alserkal-avenue": "8/88/Alserkal-avenue-oma-uae_dezeen_sq_(32090643942).jpg",
+    "museo-del-cafe-de-dubai": "2/28/Dubai_Coffee_Museum1.jpg",
+    "casa-del-jeque-saeed-al-maktoum": "5/58/Saeed_Al_Maktoum_House.jpg",
+    "iglesia-de-santa-maria": "8/86/Ground_view_of_St._Mary's_Catholic_Church.jpg",
+    "puente-flotante-de-dubai": "d/d1/Al_Maktoum_Bridge_and_Floating_Bridge_on_8_May_2008.jpg",
+    "creek-de-dubai": "b/b1/Cityscape_of_Dubai_Creek.jpg",
+    "al-shindagha": "8/84/UAE_Dubai_Shindagha_village_img1_asv2018-01.jpg",
+    "museo-al-shindagha": "1/17/Shindagha_Museum-_Dubai.jpg",
+    "at-mosphere": "0/01/At.mosphere_at_the_Burj_Khalifa_(6934714069).jpg",
+    "the-green-planet-cafe": "5/5a/Green_Planet_Dubai.jpg",
+    "coca-cola-arena": "3/35/Coca-Cola_Arena_-_15_Nov_2019_.jpg",
+    "hatta": "4/4c/Hatta_Heritage_Village.jpg",
+    "jebel-jais": "5/57/Jabel_Jais_-_Summit_--.jpg",
+    "gran-mezquita-sheikh-zayed": "0/01/Sheikh_Zayed_Mosque_Silhouette.jpg",
+    "ajman": "7/71/Ajman_Museum,_2007_(03).jpg",
+    "museo-de-arte-de-sharjah": "2/21/Sharjah_Art_Museum.jpg",
+    "al-ain": "b/ba/Qasr_Al_Muwaiji_1.jpg",
+    "fujairah": "a/ad/Ciudad_de_Fuyaira,_protegida_por_el_relieve_montañoso_de_la_cordillera_Hajar_(cropped).jpg",
+    "louvre-abu-dabi": "a/aa/LouvreAD_tree.jpg",
+    "ferrari-world-abu-dabi": "4/45/Il_museo_Ferrari_-_Abu_Dhabi_-_panoramio.jpg",
+    "qasr-al-watan": "0/0d/Qasr_Al_Watan_13.jpg",
+    "yas-waterworld": "1/15/Yas_Waterworld_Abu_Dhabi_3.jpg",
+    "atlantis-the-royal": "5/56/Atlantis_The_Royal,_Dubai_1.jpg",
+    "waldorf-astoria-dubai-palm-jumeirah": "7/7a/Waldorf_Astoria_Dubai_Palm_Jumeirah_(16200920908).jpg",
+    "grand-hyatt-dubai": "d/d7/Grand_Hyatt_Dubai.jpg",
+    "jumeirah-zabeel-saray": "0/03/Jumeirah_Zabeel_Saray_-_panoramio.jpg",
+    "dusit-thani-dubai": "c/c3/Dusit_Thani_Dubai_-_panoramio.jpg",
+    "intercontinental-dubai-festival-city": "4/41/Dubai_Festival_City_entrance.jpg",
+    "jumeirah-emirates-towers": "1/10/Dub-emtow.jpg",
+    "emirates-palace": "b/b2/Emirates_palace_from_top_view.jpg",
+    "zoco-del-oro": "4/43/Dubai_Gold_Souk_on_31_May_2007_Pict_1.jpg",
+    "zoco-de-las-especias": "9/9a/UAE_Dubai_Spice_Souq_img1_asv2018-01.jpg",
+    "city-walk": "0/04/City_Walk_Dubai.jpg",
+    "mall-of-the-emirates": "3/30/Mall_of_the_Emirates_(3679338750).jpg",
+    "dubai-marina-mall": "6/61/Dubai_Marina_Mall_interior_view,_Dubai.jpg",
+    "city-centre-deira": "5/50/Deira_City_Centre_on_6_June_2007_Pict_1.jpg",
+    "wafi-mall": "8/8a/Wafi_Mall_Dubai_courtyard.JPG",
+    "dubai-festival-city-mall": "5/5c/Dubai_Festival_City_Mall_from_the_marina,_Dubai.jpg",
+    "dubai-hills-mall": "c/c5/Dubai_Hills_Mall_Arcade.jpg",
+    "emirates-golf-club": "0/02/EGC2001.jpg",
+    "hipodromo-de-meydan": "0/04/Jaguar_Style_Stakes_-_Dubai_World_Cup_2013_(8609387342).jpg",
+    "autodromo-de-dubai": "4/4e/Finish_line_Dubai_Autodrome.jpg",
+    "dubai-miracle-garden": "6/6a/Path_of_Umbrellas.jpg",
+    "jardin-de-mariposas-de-dubai": "7/73/VAE-dubai-butterfl-01.jpg",
+    "parque-zabeel": "f/fc/Zabeel_Park.jpg",
+    "wild-wadi-water-park": "e/ee/Wild-wadi.jpg",
+    "dolphinarium-de-dubai": "c/c1/Dubai_Children's_City,_Dolphinarium_-_panoramio.jpg",
+    "the-green-planet": "5/5a/Green_Planet_Dubai.jpg",
+    "global-village": "c/cb/Inside_the_Global_Village_in_Dubai_February_2019.jpg",
+    "dubai-parks-and-resorts": "3/34/Dubai_Parks_and_Resort.jpg",
+    "motiongate-dubai": "3/38/Chinese_New_Year_at_MOTIONGATE_Dubai.jpg",
+    "legoland-dubai": "c/c7/Legoland_Dubai_1.jpg",
+    "safari-park-de-dubai": "c/ca/Dubai_Safari_Park_-_Giraffes_at_the_feeding_platform.jpg",
+    "ski-dubai": "e/ef/SkiDubai.JPG",
+    "dubai-garden-glow": "1/19/Glow_Garden,_Dubai.jpg",
+    "parque-mushrif": "3/33/Beautiful_Flowers_of_Dubai.jpg"
+  },
+
+  /* Estaciones: todavía no están (son opcionales). */
+  stations: {
+  }
+};

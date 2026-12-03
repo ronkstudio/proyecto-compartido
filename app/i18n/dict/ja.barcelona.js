@@ -278,7 +278,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Modernista": "モデルニスモ通",
 "2 joyas del modernismo": "モデルニスモの名作2つ",
 "Modernismo": "モデルニスモ",
-"Pies en la arena": "足もとに砂",
 "La hora del vermut": "ベルモットの時間",
 "Una vermutería": "ベルモットバー1軒",
 "Barcelonés honorario": "名誉バルセロナ市民",

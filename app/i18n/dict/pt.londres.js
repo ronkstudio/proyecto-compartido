@@ -332,7 +332,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Kensington y Notting Hill": "Kensington e Notting Hill",
 "Bloomsbury, Camden y el norte": "Bloomsbury, Camden e o norte",
 "Richmond y Kew": "Richmond e Kew",
-"1 de enero": "1º de janeiro",
 "Desfile de Año Nuevo": "Desfile de Ano-Novo",
 "Un gran desfile con bandas, carrozas y grupos de todo el mundo por el centro de Londres.": "Um grande desfile com bandas, carros alegóricos e grupos do mundo todo pelo centro de Londres.",
 "Desfile y festejos en el barrio chino, el Soho y Trafalgar Square, de los más grandes fuera de Asia.": "Desfile e festas em Chinatown, no Soho e na Trafalgar Square, das maiores fora da Ásia.",

@@ -278,7 +278,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Modernista": "现代主义迷",
 "2 joyas del modernismo": "2 处现代主义杰作",
 "Modernismo": "现代主义建筑",
-"Pies en la arena": "脚踩沙滩",
 "La hora del vermut": "苦艾酒时间",
 "Una vermutería": "一家苦艾酒馆",
 "Barcelonés honorario": "巴塞罗那荣誉市民",

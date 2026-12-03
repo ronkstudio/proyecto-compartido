@@ -38,5 +38,7 @@ window.GUIA_CIUDADES = [
   { id: "nuevayork", name: "Nueva York", country: "Estados Unidos", flag: "🇺🇸", letra: "Oswald:wght@500;600",
     files: ["nuevayork", "nuevayork-coords", "nuevayork-extra", "nuevayork-zones", "nuevayork-lugares", "nuevayork-hoy", "nuevayork-local"] },
   { id: "estambul", name: "Estambul", country: "Turquía", flag: "🇹🇷", letra: "Alegreya:wght@600;700",
-    files: ["estambul", "estambul-coords", "estambul-extra", "estambul-zones", "estambul-lugares", "estambul-hoy", "estambul-local"] }
+    files: ["estambul", "estambul-coords", "estambul-extra", "estambul-zones", "estambul-lugares", "estambul-hoy", "estambul-local"] },
+  { id: "dubai", name: "Dubái", country: "Emiratos Árabes Unidos", flag: "🇦🇪", letra: "Almarai:wght@700;800",
+    files: ["dubai", "dubai-coords", "dubai-extra", "dubai-zones", "dubai-lugares", "dubai-hoy", "dubai-local"] }
 ];

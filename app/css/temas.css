@@ -639,6 +639,46 @@
   }
 }
 
+/* Dubái (tarjeta #278): el Golfo Pérsico al atardecer (azul noche y turquesa), la arena del desierto y el cobre del sol sobre las torres.
+   En la portada, la estrella de ocho puntas de los patrones geométricos árabes. Letra Almarai. */
+:root[data-ciudad="dubai"] {
+  --accent: #0a6c73;
+  --accent-ink: #ffffff;
+  --bg: #f7f3ec;
+  --brand: #0d2438;
+  --hero-bg: linear-gradient(170deg, #0d2438 0%, #123f55 46%, #17727a 74%, #a8501f 100%);
+  --hero-glow: radial-gradient(circle, rgba(255, 150, 90, .42), rgba(255, 150, 90, 0) 66%);
+  --hero-motif: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48' viewBox='0 0 48 48' fill='none' stroke='%23fff' stroke-width='1.2'%3E%3Cpath d='M24 4L29 13 38 10 35 19 44 24 35 29 38 38 29 35 24 44 19 35 10 38 13 29 4 24 13 19 10 10 19 13Z'/%3E%3C/svg%3E");
+  --hero-motif-op: .14;
+  --hero-motif-size: 48px 48px;
+  --hero-shadow: rgba(13, 36, 56, .28);
+  --ink: #1b1d1f;
+  --ink-2: #454a4f;
+  --ink-3: #62686e;
+  --line: #ded7ca;
+  --radius: 12px;
+  --serif: "Almarai", Georgia, "Times New Roman", serif;
+  --shadow: 0 1px 0 rgba(13, 36, 56, .08), 0 6px 16px rgba(13, 36, 56, .1);
+  --sun: #ff9a5c;
+  --sun-ink: #3a1405;
+  --surface: #ffffff;
+  --surface-2: #ece6da;
+}
+@media (prefers-color-scheme: dark) {
+  :root[data-ciudad="dubai"] {
+    --accent: #5fd0c8;
+    --accent-ink: #04262a;
+    --bg: #0b1520;
+    --brand: #060d14;
+    --ink: #eef2f4;
+    --ink-2: #c7cfd4;
+    --ink-3: #97a2a9;
+    --line: #243443;
+    --surface: #131f2b;
+    --surface-2: #1b2b3a;
+  }
+}
+
 /* Detalles propios de algunas ciudades */
 /* Buenos Aires: la letra fileteada viene en un solo grosor; no se inventa negrita. */
 :root[data-ciudad="caba"] { font-synthesis: none; }
