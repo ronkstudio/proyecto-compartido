@@ -345,7 +345,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Enero, mayo y septiembre": "Gennaio, maggio e settembre",
 "Torneos de sumo": "Tornei di sumo",
 "Los tres torneos de sumo de Tokio, de unas dos semanas cada uno, en el Ryogoku Kokugikan.": "I tre tornei di sumo di Tokyo, di circa due settimane ciascuno, al Ryogoku Kokugikan.",
-"Febrero y marzo": "Febbraio e marzo",
 "Flores de ciruelo": "Fiori di susino",
 "Los ciruelos florecen antes que los cerezos, en jardines como el Koishikawa Korakuen.": "I susini fioriscono prima dei ciliegi, in giardini come il Koishikawa Korakuen.",
 "Maratón de Tokio": "Maratona di Tokyo",

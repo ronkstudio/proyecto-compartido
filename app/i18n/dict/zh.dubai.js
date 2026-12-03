@@ -597,7 +597,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Fecha cambia cada año (en 2027, febrero y marzo)": "日期每年不同（2027年为2月和3月）",
 "Eid al-Fitr y Eid al-Adha": "开斋节和宰牲节",
 "Las dos grandes fiestas musulmanas, con feriados, luces y fuegos artificiales. Muchos comercios cambian sus horarios.": "两大穆斯林节日，有公共假期、灯饰和烟花。许多商店会调整营业时间。",
-"Fines de marzo o principios de abril": "3月底或4月初",
 "Dubai World Cup": "迪拜世界杯赛马",
 "Una de las carreras de caballos más importantes del mundo, en el hipódromo de Meydan.": "世界最重要的赛马之一，在梅丹赛马场举行。",
 "De fines de octubre a fines de noviembre": "10月底至11月底",

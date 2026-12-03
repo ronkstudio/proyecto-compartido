@@ -131,7 +131,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "En bicicleta y a pie": "De bicicleta e a pé",
 "La ciudad de las bicis": "A cidade das bicicletas",
 "Hay más bicis que personas y bicisendas en todos lados. Alquilar una es la forma más linda de recorrer, si ya andás con confianza.": "Há mais bicicletas que pessoas e ciclovias por toda parte. Alugar uma é a forma mais bonita de passear, se você já pedala com confiança.",
-"Reglas": "Regras",
 "Andá por la bicisenda, por la derecha, con luz de noche y sin el celular en la mano. Marcá con el brazo antes de doblar. Cuidado con las vías del tranvía: la rueda se traba.": "Ande pela ciclovia, pela direita, com luz à noite e sem o celular na mão. Sinalize com o braço antes de virar. Cuidado com os trilhos do bonde: a roda trava.",
 "Candado siempre": "Cadeado sempre",
 "Roban muchísimas bicis: atala siempre con el candado a algo fijo.": "Roubam muitíssimas bicicletas: prenda sempre com o cadeado a algo fixo.",

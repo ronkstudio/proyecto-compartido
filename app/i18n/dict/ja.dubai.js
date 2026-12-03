@@ -597,7 +597,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Fecha cambia cada año (en 2027, febrero y marzo)": "日付は毎年変わります（2027年は2月と3月）",
 "Eid al-Fitr y Eid al-Adha": "イード・アル＝フィトルとイード・アル＝アドハー",
 "Las dos grandes fiestas musulmanas, con feriados, luces y fuegos artificiales. Muchos comercios cambian sus horarios.": "イスラム教の二大祭り。祝日になり、イルミネーションや花火があります。営業時間を変える店も多いです。",
-"Fines de marzo o principios de abril": "3月下旬か4月上旬",
 "Dubai World Cup": "ドバイワールドカップ",
 "Una de las carreras de caballos más importantes del mundo, en el hipódromo de Meydan.": "世界でも有数の重要な競馬レース。メイダン競馬場で行われます。",
 "De fines de octubre a fines de noviembre": "10月下旬から11月下旬",

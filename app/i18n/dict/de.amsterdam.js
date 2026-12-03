@@ -131,7 +131,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "En bicicleta y a pie": "Mit dem Rad und zu Fuß",
 "La ciudad de las bicis": "Die Fahrradstadt",
 "Hay más bicis que personas y bicisendas en todos lados. Alquilar una es la forma más linda de recorrer, si ya andás con confianza.": "Es gibt mehr Fahrräder als Menschen und überall Radwege. Ein Rad zu mieten ist die schönste Art, die Stadt zu erkunden, wenn Sie sicher fahren.",
-"Reglas": "Regeln",
 "Andá por la bicisenda, por la derecha, con luz de noche y sin el celular en la mano. Marcá con el brazo antes de doblar. Cuidado con las vías del tranvía: la rueda se traba.": "Fahren Sie auf dem Radweg, rechts, nachts mit Licht und ohne Handy in der Hand. Zeigen Sie vor dem Abbiegen mit dem Arm. Vorsicht bei Straßenbahnschienen: Das Rad bleibt hängen.",
 "Candado siempre": "Immer abschließen",
 "Roban muchísimas bicis: atala siempre con el candado a algo fijo.": "Es werden sehr viele Räder gestohlen: Schließen Sie es immer an etwas Festem an.",

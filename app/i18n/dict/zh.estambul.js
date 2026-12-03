@@ -205,8 +205,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Nudo de metro y Marmaray en el lado europeo.": "欧洲一侧的地铁和马尔马拉伊线换乘枢纽。",
 "Ferries y paseos en barco hacia Kadıköy y el Bósforo.": "前往卡德柯伊和博斯普鲁斯海峡的渡轮和乘船游览。",
 "Policía, ambulancia y bomberos en Turquía.": "土耳其的警察、救护车和消防。",
-"Consulado de Chile": "智利领事馆",
-"Consulado de Colombia": "哥伦比亚领事馆",
 "Consulado de Uruguay": "乌拉圭领事馆",
 "Farmacias (eczane)": "药店（eczane）",
 "Farmacia (eczane)": "药店（eczane）",

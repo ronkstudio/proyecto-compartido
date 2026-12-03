@@ -1,0 +1,240 @@
+/* Datos complementarios de Hong Kong (tarjeta #296): sellos del pasaporte, colecciones, zonas para armar viajes,
+   calendario, fotos y estaciones. Las claves son los ids de los lugares (nombre en minúsculas, sin acentos, con guiones). */
+window.CITY_EXTRA = window.CITY_EXTRA || {};
+window.CITY_EXTRA.hongkong = {
+  tz: "Asia/Hong_Kong",
+
+  stamps: [
+    { id: "primer-paso", icon: "👣", name: "Primer paso", desc: "Visitá tu primer lugar", n: 1 },
+    { id: "imperdibles", icon: "🏙️", name: "Lo esencial", desc: "5 imperdibles destacados", n: 5, cat: "ver", q: 3 },
+    { id: "templos", icon: "🛕", name: "Entre templos", desc: "3 templos o monasterios", n: 3, sub: "Templos y monasterios" },
+    { id: "museos", icon: "🖼️", name: "Rata de museo", desc: "3 museos", n: 3, sub: "Museos" },
+    { id: "dimsum", icon: "🥟", name: "Hora del dim sum", desc: "2 casas de dim sum", n: 2, sub: "Dim sum" },
+    { id: "senderos", icon: "🥾", name: "A caminar", desc: "2 senderos", n: 2, sub: "Senderos" },
+    { id: "barrios", icon: "🗺️", name: "Explorador de barrios", desc: "Lugares en 5 barrios distintos", n: 5, barrios: true },
+    { id: "honorario", icon: "🇭🇰", name: "Hongkonés honorario", desc: "20 lugares visitados", n: 20 }
+  ],
+
+  quality: {
+    3: [],
+    1: []
+  },
+  awards: {
+  },
+
+  /* Dietas: sin datos con fuente todavía (no se cargan de memoria). */
+  diet: {
+  },
+  dietFull: [],
+
+  checklist: [
+    { title: "Antes de viajar", items: [
+      "Pasaporte vigente y una copia en el celular",
+      "Revisar en la web oficial de Inmigración si necesitás visa según tu pasaporte",
+      "Seguro de viaje con cobertura médica",
+      "Comprar una eSIM de viaje o activar el roaming",
+      "Avisar al banco que vas a usar la tarjeta en el exterior",
+      "Llevar adaptador para enchufes tipo G",
+      "Descargar esta guía antes de salir"
+    ] },
+    { title: "Al llegar", items: [
+      "Comprar y cargar la tarjeta Octopus",
+      "Anotar la dirección del alojamiento en chino",
+      "Mirar el pronóstico y los avisos de tifón o lluvia"
+    ] }
+  ],
+
+  collections: [
+    { name: "Clásicos de la ciudad", icon: "🏙️", filter: { q: "imperdible" }, cover: "victoria-peak" },
+    { name: "Miradores y puerto", icon: "🌉", filter: { cat: "ver", sub: "Miradores y puerto" }, cover: "victoria-harbour" },
+    { name: "Templos", icon: "🛕", filter: { cat: "ver", sub: "Templos y monasterios" }, cover: "wong-tai-sin-temple" },
+    { name: "Museos", icon: "🖼️", filter: { cat: "ver", sub: "Museos" }, cover: "hong-kong-museum-of-art" },
+    { name: "Dim sum", icon: "🥟", filter: { cat: "comer", sub: "Dim sum" } },
+    { name: "Mercados", icon: "🧺", filter: { cat: "compras", sub: "Mercados y calles" }, cover: "temple-street-night-market" },
+    { name: "Hong Kong gratis", icon: "💸", filter: { prices: [0] }, cover: "hong-kong-park" },
+    { name: "Con chicos", icon: "🧒", filter: { cat: "ocio" }, cover: "ocean-park" },
+    { name: "Excursiones de un día", icon: "⛰️", filter: { cat: "escapadas" } }
+  ],
+
+  zones: [
+    { name: "Central y Sheung Wan", barrios: ["Central y Sheung Wan"] },
+    { name: "Tsim Sha Tsui", barrios: ["Tsim Sha Tsui"] },
+    { name: "Wan Chai y Causeway Bay", barrios: ["Wan Chai y Causeway Bay"] },
+    { name: "Mong Kok y Yau Ma Tei", barrios: ["Mong Kok y Yau Ma Tei"] },
+    { name: "Kowloon", barrios: ["Kowloon"] },
+    { name: "Lantau y las islas", barrios: ["Lantau y las islas"] },
+    { name: "Sur de la isla", barrios: ["Sur de la isla"] },
+    { name: "Nuevos Territorios", barrios: ["Nuevos Territorios"] }
+  ],
+  zonasDosDias: [["Central y Tsim Sha Tsui", [0, 1]], ["Wan Chai, Mong Kok y Kowloon", [2, 3, 4]]],
+  zonaChicos: 6,
+
+  synonyms: {
+    desayuno: "café", brunch: "café", merienda: "café", cafeteria: "café",
+    hotel: "hospedaje", hoteles: "hospedaje", dormir: "hospedaje", alojamiento: "hospedaje", hostal: "hostel",
+    ninos: "chicos", nenes: "chicos", familia: "chicos", familias: "chicos", barato: "económico", baratos: "económico", gratuito: "gratis",
+    tragos: "bares", cocktail: "bares", cocktails: "bares", terraza: "mirador", vista: "mirador", vistas: "mirador",
+    excursion: "excursiones", escapada: "excursiones", shopping: "compras", souvenirs: "recuerdos",
+    mall: "centro comercial", malls: "centro comercial", dimsum: "dim sum",
+    kiosco: "tienda de conveniencia", almacen: "tienda de conveniencia", supermercado: "supermercado", museo: "museo", museos: "museo", barco: "junco", ferry: "ferris"
+  },
+
+  /* Calendario: fechas en docs/fuentes-hongkong.md. */
+  events: [
+    { m: [2], when: "Febrero", icon: "🧧", name: "Año Nuevo Chino", desc: "La fiesta más importante: desfiles, leones y fuegos artificiales. Muchos negocios cierran unos días." },
+    { m: [2, 3], when: "Febrero y marzo", icon: "🎭", name: "Festival de Artes de Hong Kong", desc: "Un mes de música, danza y teatro de varios países." },
+    { m: [4], when: "Principios de abril", icon: "🏉", name: "Hong Kong Sevens", desc: "El gran torneo de rugby de siete. Las entradas vuelan: comprá con mucho tiempo." },
+    { m: [3, 4], when: "Marzo y abril", icon: "🎬", name: "Festival Internacional de Cine", desc: "Tres semanas de funciones en distintos cines." },
+    { m: [4], when: "Abril o mayo", icon: "🏮", name: "Fiesta de Tin Hau", desc: "Celebración de la diosa del mar en los templos de Tin Hau." },
+    { m: [5], when: "Mayo", icon: "🥮", name: "Festival de los bollos de Cheung Chau", desc: "Competencias para trepar torres de bollos en la isla de Cheung Chau." },
+    { m: [6], when: "Junio", icon: "🐉", name: "Fiesta de los botes dragón", desc: "Carreras de botes dragón y paquetitos de arroz glutinoso." },
+    { m: [9], when: "Septiembre", icon: "🌕", name: "Fiesta de Medio Otoño", desc: "Faroles en calles y parques, y los pasteles de luna." },
+    { m: [10], when: "1 de octubre", icon: "🎆", name: "Día Nacional de China", desc: "Feriado, a veces con fuegos artificiales sobre el puerto." },
+    { m: [10], when: "Octubre", icon: "⛰️", name: "Chung Yeung", desc: "Feriado en que muchas familias suben a los cementerios y a las alturas." },
+    { m: [12], when: "31 de diciembre", icon: "🎉", name: "Noche de Año Nuevo", desc: "Muchísima gente junto al puerto y transporte toda la noche." }
+  ],
+
+  practicalMore: [
+    { icon: "🏥", title: "Salud y farmacias", items: [
+      { t: "Emergencias", d: "El 999 atiende policía, bomberos y ambulancia." },
+      { t: "Medicamentos", d: "Antes de viajar con medicamentos, consultá la web oficial del gobierno y de tu consulado." },
+      { t: "Seguro de viaje", d: "Viajá con un seguro que cubra atención médica en el exterior." }
+    ] },
+    { icon: "🔍", title: "Cómo elegimos los lugares", items: [
+      { t: "Selección", d: "La guía incluye lugares verificados, cada uno ubicado en el mapa." },
+      { t: "Niveles", d: "'Destacado' son los mejores de su categoría, 'Muy recomendado' es una apuesta segura y 'Buena opción' cumple bien pero no es imprescindible." },
+      { t: "Opiniones al día", d: "En cada ficha, el botón 'Opiniones, horarios y fotos' abre el lugar en Google Maps con su puntaje, reseñas, horarios actualizados y fotos." },
+      { t: "Precios", d: "Usamos niveles ($ a $$$$) en vez de montos porque los precios cambian seguido. En muchos lugares el nivel es una estimación, y se aclara." }
+    ] }
+  ],
+
+  photos: {
+    "victoria-peak": "7/7d/High_West_and_Victoria_Peak_from_Victoria_Gap_(crop1).jpg",
+    "peak-tram": "1/17/Peak_Tram(Green_light)_10-09-2022(2).jpg",
+    "victoria-harbour": "8/84/HK_YTM_西九龍文化區_West_Kowloon_Cultural_District_M+_Plus_Museum_天台花園_roof_garden_view_Victoria_Harbour_July_2022_Px3_13.jpg",
+    "golden-bauhinia-square": "e/e1/Golden_Bauhinia_Square_20080830.JPG",
+    "sky100": "9/9c/International_Commerce_Centre_Sky_100_View1.jpg",
+    "man-mo-temple": "5/5b/Man_Mo_Temple_Compound.jpg",
+    "wong-tai-sin-temple": "2/2e/HK_WongTaiSinTemple.JPG",
+    "chi-lin-nunnery": "e/ef/Hong_Kong_-_Chi_Lin_Nunnery_main_building.jpg",
+    "po-lin-monastery": "d/d5/Polintemple.JPG",
+    "tian-tan-buddha": "1/13/Tian_Tan_Buddha_by_Beria.jpg",
+    "ten-thousand-buddhas-monastery": "c/cc/10_Thousands_Buddhas_Monastery_萬佛寺_06.jpg",
+    "hong-kong-space-museum": "c/c2/Hksm.jpg",
+    "hong-kong-science-museum": "f/ff/HKScienceMuseumview.jpg",
+    "hong-kong-museum-of-history": "6/67/HongKongMuseumOfHistory.png",
+    "m": "1/1e/WKCD_M+,_2021.11.jpg",
+    "hong-kong-palace-museum": "3/31/Hong_Kong_Palace_Museum_2022.jpg",
+    "hong-kong-heritage-museum": "5/5f/Hong_Kong_Heritage_Museum_201305.jpg",
+    "hong-kong-maritime-museum": "9/92/HK_Maritime_Museum.JPG",
+    "hong-kong-museum-of-medical-sciences": "9/9d/HK_Med_Mus.jpg",
+    "dr-sun-yat-sen-museum": "9/93/HK_Castle_Road_Kom_Tong_Hall_Dec_2006.JPG",
+    "hong-kong-park": "e/ea/Hong_Kong_Park_3.JPG",
+    "kowloon-park": "9/98/Kowloon_Park_201008.jpg",
+    "kowloon-walled-city-park": "b/b0/Kowloon_Walled_City_Park_九龍寨城_02.jpg",
+    "nan-lian-garden": "f/fa/Nan_Lian_Garden_004.jpg",
+    "victoria-park": "0/04/Victoria_Park_0606.JPG",
+    "tai-kwun": "1/13/Tai_Kwun_Parade_Ground_201806.jpg",
+    "pmq": "f/f8/PMQ_Overview_201510.jpg",
+    "court-of-final-appeal-building": "9/97/Hong_Kong_Legislative_Council_Building.jpg",
+    "st-john-s-cathedral": "f/f5/Hongkongskhsjc.jpg",
+    "avenue-of-stars": "1/12/Avenue_of_Stars_Hong_Kong_Bruce_Lee_Statue.jpg",
+    "tai-o": "7/74/1_tai_o_hong_kong_2013.jpg",
+    "lei-yue-mun": "5/5a/Lei_Yue_Mun_1.jpg",
+    "blue-house": "a/a6/Blue_House,_Hong_Kong.jpg",
+    "monster-building": "d/d2/Yick_Cheong_Building_and_Yick_Fat_Building._Aug._2015.A.JPG",
+    "murray-house": "1/18/Murray_House_Stanley_Hong_Kong.jpg",
+    "tung-chung-fort": "c/c3/HK_TungChungFort_MainEntrance.JPG",
+    "kat-hing-wai": "7/76/HK_KamTin_KatHingWai_2014_(brighter_version).jpg",
+    "madame-tussauds-hong-kong": "a/a2/Madame_Tussauds_HK.jpg",
+    "statue-square": "2/22/HK_Statue_Square_Plaza_Overview.jpg",
+    "yung-kee": "6/6b/Yung_Kee_Restaurant.jpg",
+    "australia-dairy-company": "3/39/Australia_Dairy_Company_outlook.JPG",
+    "lan-fong-yuen": "3/34/Lan_Fong_Yuen_at_Gage_St_(20190308150832).jpg",
+    "amber": "8/8c/Amber_Restaurant_2.JPG",
+    "caprice": "2/23/Caprice_Restaurant.JPG",
+    "joy-hing-s-roasted-meat": "e/e4/Joy_Hing_Roasted_Meat_Restaurant.JPG",
+    "mido-cafe": "2/2e/Mido_Cafe_202011.jpg",
+    "lan-kwai-fong": "2/24/HK_Central_Lan_Kwai_Fong_Bar_nite_a.jpg",
+    "soho": "a/a3/HK_Central_Soho_night_Elgin_Street_restaurant_Nico's_Spuntino_Bar_+_Restaurant_Apr-2013.JPG",
+    "knutsford-terrace": "3/32/Knutsford_Terrace.jpg",
+    "hong-kong-observation-wheel": "9/97/Central_Ferris_Wheel_in_Sep_2014.JPG",
+    "aberdeen-harbour": "c/c8/Aberdeen_harbour_hk.jpg",
+    "legislative-council-complex": "2/25/Hong_Kong_Legislative_Council_Complex.jpg",
+    "cheung-chau": "2/21/Blick_über_Cheung_Chau.JPG",
+    "peng-chau": "f/fe/Peng_chau.jpg",
+    "stanley": "e/e3/Stanley_Peninsula.jpg",
+    "hong-kong-wetland-park": "d/d9/Hong_Kong_Wetland_Park_overview1_201612.jpg",
+    "mai-po-marshes": "3/39/Mai_Po_Nature_Reserve_01.jpg",
+    "macau": "5/52/Veduta_del_Museo_di_Macao,_Macao_(Museu_de_Macau).jpg",
+    "ping-shan-heritage-trail": "e/ec/Ping_Shan_Tang_Clan_Gallery_12.JPG",
+    "tai-long-wan": "b/b7/Tai_Long_Wan_-_Sai_Kung_(Hong_Kong).jpg",
+    "cheung-po-tsai-cave": "0/00/Cheung_Po_Tsai_Cave_1.jpg",
+    "tap-mun": "3/36/Above_Grass_Island_Hong_Kong.jpg",
+    "po-toi-island": "8/8c/Po_Toi_Lighthouse1.JPG",
+    "guangzhou": "d/d6/Canton_Tower_20220626_(cropped).jpg",
+    "zhuhai": "f/fe/Zhuhai_Overview_201306.jpg",
+    "venetian-macao": "8/8d/Venetian_Macau.jpg",
+    "macau-tower": "0/03/20250816_Torre_de_Macau.jpg",
+    "kau-sai-chau": "9/93/Kau_Sai_Chau.JPG",
+    "the-peninsula-hong-kong": "1/12/The_Peninsula.jpg",
+    "mandarin-oriental": "8/8c/HK_Edinburgh_Place_文華東方酒店_Mandarin_Oriental_Hotel_Connaught_Road_C.JPG",
+    "rosewood-hong-kong": "0/05/Victoria_Dockside_night_view_201908.jpg",
+    "four-seasons-hotel-hong-kong": "9/90/HK_Four_Seasons_Hotel_2008.jpg",
+    "the-ritz-carlton": "f/fd/The_Ritz-Carlton_Hong_Kong_Level_9_Lobby.jpg",
+    "chungking-mansions": "b/bf/Chung_king_mansions_2012.jpg",
+    "island-shangri-la-hong-kong": "7/7f/Island_Shangri-La,_Hong-Kong_-_Tower.jpg",
+    "jw-marriott-hotel-hong-kong": "8/8e/JW_Marriott_Hotel_Hong_Kong_2014.jpg",
+    "dorsett-wanchai-hong-kong-hotel": "6/64/Cosmopolitan_Hotel.JPG",
+    "hotel-indigo-hong-kong-island": "f/f4/Hotel_Indigo_Hong_Hong.jpg",
+    "the-kowloon-hotel": "6/65/KowloonHotel_20070509.jpg",
+    "the-royal-garden": "9/9f/Royal_Garden_Hotel_2011.jpg",
+    "the-mira-hong-kong": "0/02/The_Mira.jpg",
+    "royal-plaza-hotel": "7/79/Royal_Plaza_Hotel,_Hong_Kong.JPG",
+    "eaton-hong-kong": "4/4a/HK_油麻地_Yau_Ma_Tei_彌敦道_Nathan_Road_香港逸東酒店_Eaton_Hotel_facade_am_加士居道_Gascoigne_Road_Jan-2014.JPG",
+    "flower-market": "9/9c/Flower_Market_Path_01.jpg",
+    "yuen-po-street-bird-garden": "b/b7/Yuen_Po_Street_Bird_Garden_Entrance_2012.jpg",
+    "apliu-street": "f/fe/Apliu_Street_201506.jpg",
+    "stanley-market": "c/c7/Stanley_Market_View2_201007.jpg",
+    "western-market": "a/a2/Western_Market_Overview_201008.jpg",
+    "harbour-city": "9/9f/Harbour_City_Overview_2011.jpg",
+    "k11-musea": "1/1c/K11_Mall_Exterior.jpg",
+    "ifc-mall": "0/0b/Ifc_mall_Outside_View_2007.jpg",
+    "times-square": "7/74/HK_Times_Square_Overview_201312.jpg",
+    "pacific-place": "0/0a/HK_Pacific_Place_201207.jpg",
+    "langham-place": "0/05/Langham_Place.jpg",
+    "wanchai-market": "4/4d/Wan_Chai_Market_Outside_View_2008.jpg",
+    "haiphong-road-temporary-market": "4/40/Hai_Phong_Road_Temporary_Market_201811.jpg",
+    "festival-walk": "6/65/HK_Festival_Walk_2009.jpg",
+    "cityplaza": "a/a0/Cityplaza_Phase_1_Atrium_201401.jpg",
+    "new-town-plaza": "c/cf/New_Town_Plaza_Void_201301.jpg",
+    "dragon-s-back": "7/7a/Dragon's_Back,_Hong_Kong_02.jpg",
+    "lion-rock": "6/61/Lionrock.jpg",
+    "victoria-park-swimming-pool": "9/94/Victoria_Park_Swimming_Pool_Exterior_view_2018.jpg",
+    "kowloon-park-swimming-pool": "5/58/Kowloon_Park_Swimming_Pool_Overview_201404.jpg",
+    "deep-water-bay-beach": "c/cb/Deep_Water_Beach,_Hong_Kong.jpg",
+    "clearwater-bay-golf-and-country-club": "5/5a/The_Clearwater_Bay_Golf_&_Country_Club_201407-1.jpg",
+    "tai-mo-shan": "3/38/Tai_Mo_Shan_3.jpg",
+    "wilson-trail": "a/a3/Wilson_Trail_stage_3.JPG",
+    "royal-hong-kong-yacht-club": "3/3b/HK_RoyalHongKongYachtClub_ClubBldg.JPG",
+    "ocean-park": "1/19/Main_Entrance_of_Ocean_Park.jpg",
+    "hong-kong-disneyland": "c/cd/20201019_Castle_of_Magical_Dreams.jpg",
+    "happy-valley-racecourse": "e/e4/Happy_Valley_Racecourse_1.jpg",
+    "sha-tin-racecourse": "8/84/Sha_Tin_Racecourse_Overview_2009.jpg",
+    "hong-kong-stadium": "7/77/Hong_Kong_Stadion.jpg",
+    "kai-tak-sports-park": "d/db/2024年10月-啟德體育園.jpg",
+    "hong-kong-cultural-centre": "d/df/HK_Cultral_Centre_2010.jpg",
+    "xiqu-centre": "7/77/Xiqu_Centre_(20181001175513).jpg",
+    "broadway-cinematheque": "3/37/HK_油麻地_Yamatei_near_駿發花園_Prosperous_Garden_百老匯電影中心_Broadway_Cinematheque_entrance.jpg",
+    "noah-s-ark": "5/57/Noahspark.JPG",
+    "noonday-gun": "5/5e/HK_TheJardineNoondayGun_Fired.JPG",
+    "fringe-club": "8/8a/HK_TheFringeClub.jpg",
+    "stanley-ho-space-theatre": "9/9b/HK_TST_Space_Museum_Stanley_Ho_Space_Theatre_1.JPG",
+    "hong-kong-coliseum": "e/eb/Hong_Kong_Coliseum_2008.jpg",
+    "asiaworld-expo": "4/4d/HK_AsiaWorld-Expo_2007.jpg",
+    "izamiento-de-bandera-en-golden-bauhinia": "e/e1/Golden_Bauhinia_Square_20080830.JPG"
+  },
+
+  stations: {
+  }
+};

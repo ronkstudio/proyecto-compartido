@@ -236,7 +236,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Para pedir autos y taxis, en inglés.": "叫车和打出租车，有英文版。",
 "Mapas y recorridos en transporte que funcionan bien en China.": "在中国好用的地图和公交导航。",
 "Pasajes de tren, hoteles y entradas, en inglés.": "火车票、酒店和门票，有英文版。",
-"Diccionario de chino: traduce carteles con la cámara.": "中文词典：用相机翻译标牌。",
 "Gobierno de Pekín: noticias": "北京市政府：新闻",
 "Cambios en el transporte y en las atracciones.": "交通和景点的变动。",
 "⭐ Destacados de la semana. Para más planes, mirá la agenda de Visit Beijing y la del Gran Teatro Nacional: confirmá antes de ir.": "⭐ 本周推荐。更多活动请看北京旅游网和国家大剧院的日程，出发前请确认。",

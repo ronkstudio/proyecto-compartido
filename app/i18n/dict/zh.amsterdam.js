@@ -131,7 +131,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "En bicicleta y a pie": "骑车和步行",
 "La ciudad de las bicis": "自行车之城",
 "Hay más bicis que personas y bicisendas en todos lados. Alquilar una es la forma más linda de recorrer, si ya andás con confianza.": "自行车比人还多，到处都是自行车道。如果你骑车有把握，租一辆是游览的最佳方式。",
-"Reglas": "规则",
 "Andá por la bicisenda, por la derecha, con luz de noche y sin el celular en la mano. Marcá con el brazo antes de doblar. Cuidado con las vías del tranvía: la rueda se traba.": "走自行车道，靠右，夜里开灯，手里别拿手机。转弯前用手臂示意。小心有轨电车轨道：车轮会卡住。",
 "Candado siempre": "一定要上锁",
 "Roban muchísimas bicis: atala siempre con el candado a algo fijo.": "自行车被偷的非常多：一定要锁在固定物上。",

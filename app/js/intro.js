@@ -241,6 +241,17 @@
       s += '<g class="a-agua" style="' + D(.35) + '" fill="none" stroke="#6fd3c4" stroke-width="4" stroke-linecap="round"><path d="M-40 266q20-10 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0"/><path d="M-20 284q20-10 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0"/></g>';
       s += '<g class="a-tren" style="' + D(.3) + '"><path d="M150 250H252L240 264H162Z" fill="#2fb3a3"/><path d="M172 250V232M230 250V232" stroke="#f4eef8" stroke-width="3"/><path d="M164 234Q201 212 238 234Z" fill="#e5398a"/></g>';
       return s;
+    },
+    /* Hong Kong (tarjeta #296): el Pico, las torres encendidas, un junco de velas rojas y las olas del puerto. */
+    hongkong: () => {
+      let s = '<circle class="a-amanece" style="' + D(0) + '" cx="322" cy="62" r="22" fill="#ffd9d2" opacity=".95"/>';
+      s += '<path class="a-sube" style="' + D(.08) + '" d="M0 200Q80 74 150 108T262 132Q330 92 400 128V220H0Z" fill="#12645a"/>';
+      const torre = (x, y, w, c, n) => '<g class="a-sube" style="' + D(n) + '"><rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + (222 - y) + '" fill="' + c + '"/><path d="M' + (x + 5) + ' ' + (y + 12) + 'V214M' + (x + w - 5) + ' ' + (y + 12) + 'V214" stroke="#ffe9e4" stroke-width="2" stroke-dasharray="4 7"/></g>';
+      s += torre(40, 140, 26, "#2c7f8c", .16) + torre(72, 112, 24, "#1f5b78", .22) + torre(104, 150, 30, "#3a93a0", .28) + torre(262, 88, 26, "#1f5b78", .34) + torre(296, 146, 28, "#2c7f8c", .4) + torre(332, 124, 22, "#3a93a0", .46);
+      s += '<path class="a-draw" style="' + D(.45) + '" pathLength="1" d="M20 224H380" fill="none" stroke="#e9f4f1" stroke-width="4" stroke-linecap="round"/>';
+      s += '<g class="a-tren" style="' + D(.3) + '"><path d="M150 248H256L240 266H168Z" fill="#6b3a24"/><path d="M178 246V158M222 246V180" stroke="#f4e6da" stroke-width="3"/><path d="M178 160Q222 178 224 232H178Z" fill="#d12f3a"/><path d="M222 182Q250 196 250 236H222Z" fill="#d12f3a"/><path d="M178 182H212M178 202H220M178 220H223M222 204H243M222 220H249" stroke="#7d141d" stroke-width="1.5"/></g>';
+      s += '<g class="a-agua" style="' + D(.35) + '" fill="none" stroke="#6fd3c4" stroke-width="4" stroke-linecap="round"><path d="M-40 272q20-10 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0"/><path d="M-20 290q20-10 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0"/></g>';
+      return s;
     }
   };
 
@@ -276,10 +287,12 @@
     /* Seúl: faroles de seda rojos y azules */
     seul: '<path d="M10 1V4" stroke="#fff" stroke-width="1"/><rect x="5" y="4" width="10" height="6" fill="#c4505a" stroke="#fff" stroke-width=".6"/><rect x="5" y="10" width="10" height="6" fill="#2f5fa8" stroke="#fff" stroke-width=".6"/><path d="M7 16V19M10 16V19M13 16V19" stroke="#fff" stroke-width=".8"/>',
     /* Ciudad de México: flores de cempasúchil, las de las ofrendas */
-    cdmx: '<g fill="#ff7a1f" stroke="#fff" stroke-width=".6"><circle cx="10" cy="4.5" r="3.4"/><circle cx="15.2" cy="8.3" r="3.4"/><circle cx="13.2" cy="14.4" r="3.4"/><circle cx="6.8" cy="14.4" r="3.4"/><circle cx="4.8" cy="8.3" r="3.4"/></g><circle cx="10" cy="10" r="4.2" fill="#e2561a"/>'
+    cdmx: '<g fill="#ff7a1f" stroke="#fff" stroke-width=".6"><circle cx="10" cy="4.5" r="3.4"/><circle cx="15.2" cy="8.3" r="3.4"/><circle cx="13.2" cy="14.4" r="3.4"/><circle cx="6.8" cy="14.4" r="3.4"/><circle cx="4.8" cy="8.3" r="3.4"/></g><circle cx="10" cy="10" r="4.2" fill="#e2561a"/>',
+    /* Hong Kong: flores de bauhinia, el símbolo de la ciudad */
+    hongkong: '<g fill="#e0559a" stroke="#fff" stroke-width=".7">' + [0, 72, 144, 216, 288].map(a => '<ellipse cx="10" cy="5" rx="2.8" ry="5" transform="rotate(' + a + ' 10 10)"/>').join("") + '</g><circle cx="10" cy="10" r="1.8" fill="#fff"/>'
   };
   /* Cómo se mueven: "cae" (con gravedad, como monedas tiradas), "sube" (como burbujas) o "explota" (para todos lados). */
-  const MOV = { roma: "cae", rio: "sube", amsterdam: "cae", paris: "explota", madrid: "explota", berlin: "explota", caba: "explota", barcelona: "explota", bogota: "explota", lisboa: "cae", tokio: "cae", pekin: "sube", londres: "sube", bangkok: "explota", nuevayork: "cae", estambul: "cae", dubai: "explota", singapur: "explota", seul: "sube", cdmx: "cae" };
+  const MOV = { roma: "cae", rio: "sube", amsterdam: "cae", paris: "explota", madrid: "explota", berlin: "explota", caba: "explota", barcelona: "explota", bogota: "explota", lisboa: "cae", tokio: "cae", pekin: "sube", londres: "sube", bangkok: "explota", nuevayork: "cae", estambul: "cae", dubai: "explota", singapur: "explota", seul: "sube", cdmx: "cae", hongkong: "cae" };
 
   const nombreCiudad = id => {
     const c = (window.GUIA_CIUDADES || []).find(x => x.id === id);

@@ -131,7 +131,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "En bicicleta y a pie": "自転車と徒歩",
 "La ciudad de las bicis": "自転車の街",
 "Hay más bicis que personas y bicisendas en todos lados. Alquilar una es la forma más linda de recorrer, si ya andás con confianza.": "人より自転車が多く、自転車道がどこにでもある。乗り慣れているならレンタルが一番楽しい回り方。",
-"Reglas": "ルール",
 "Andá por la bicisenda, por la derecha, con luz de noche y sin el celular en la mano. Marcá con el brazo antes de doblar. Cuidado con las vías del tranvía: la rueda se traba.": "自転車道の右側を走り、夜はライトをつけ、スマホは持たない。曲がる前は腕で合図。トラムの線路に注意：車輪がはまる。",
 "Candado siempre": "鍵は必ず",
 "Roban muchísimas bicis: atala siempre con el candado a algo fijo.": "自転車の盗難が非常に多い。必ず固定物に鍵でつなぐこと。",
