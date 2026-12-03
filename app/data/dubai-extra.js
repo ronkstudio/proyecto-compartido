@@ -9,12 +9,12 @@ window.CITY_EXTRA.dubai = {
   stamps: [
     { id: "primer-paso", icon: "👣", name: "Primer paso", desc: "Visitá tu primer lugar", n: 1 },
     { id: "imperdibles", icon: "🏙️", name: "Lo esencial", desc: "5 imperdibles destacados", n: 5, cat: "ver", q: 3 },
-    { id: "museos", icon: "🖼️", name: "Rata de museo", desc: "3 museos", n: 3, sub: "Museos" },
+    { id: "museos", icon: "🖼️", name: "Rata de museo", desc: "3 museos", n: 3, sub: "Museos y arte" },
     { id: "zocos", icon: "🛍️", name: "Entre zocos", desc: "3 zocos o barrios históricos", n: 3, sub: "Zocos y barrio histórico" },
     { id: "mezquitas", icon: "🕌", name: "Cúpulas y minaretes", desc: "Una mezquita", n: 1, sub: "Mezquitas y templos" },
     { id: "rascacielos", icon: "🏙️", name: "Cerca del cielo", desc: "2 rascacielos o miradores", n: 2, sub: "Rascacielos y miradores" },
     { id: "playas", icon: "🏖️", name: "Pies en la arena", desc: "Una playa o paseo de la costa", n: 1, sub: "Playas y costa" },
-    { id: "abra", icon: "⛵", name: "En abra", desc: "Un paseo en abra por el Creek", n: 1, sub: "Paseos en barco" },
+    { id: "abra", icon: "⛵", name: "En abra", desc: "Un paseo en abra por el Creek", n: 1, sub: "Barcos, abras y buses acuáticos" },
     { id: "centros", icon: "🛒", name: "Mall con todo", desc: "2 centros comerciales", n: 2, sub: "Centros comerciales" },
     { id: "barrios", icon: "🏘️", name: "Explorador de barrios", desc: "Lugares en 5 barrios distintos", n: 5, barrios: true },
     { id: "honorario", icon: "🇦🇪", name: "Dubaiota honorario", desc: "20 lugares visitados", n: 20 }
@@ -55,7 +55,7 @@ window.CITY_EXTRA.dubai = {
   /* Colecciones del inicio: cada una es un filtro de Explorar. */
   collections: [
     { name: "Clásicos de Dubái", icon: "🏙️", filter: { q: "imperdible" }, cover: "burj-khalifa" },
-    { name: "Museos", icon: "🖼️", filter: { cat: "ver", sub: "Museos" }, cover: "museo-de-dubai" },
+    { name: "Museos", icon: "🖼️", filter: { cat: "ver", sub: "Museos y arte" }, cover: "museo-de-dubai" },
     { name: "Zocos y barrios históricos", icon: "🛍️", filter: { cat: "ver", sub: "Zocos y barrio histórico" }, cover: "zoco-del-oro" },
     { name: "Rascacielos y miradores", icon: "🌆", filter: { cat: "ver", sub: "Rascacielos y miradores" }, cover: "burj-khalifa" },
     { name: "Playas y costa", icon: "🏖️", filter: { cat: "ver", sub: "Playas y costa" }, cover: "playa-de-jumeirah" },
