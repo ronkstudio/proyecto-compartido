@@ -44,5 +44,7 @@ window.GUIA_CIUDADES = [
   { id: "singapur", name: "Singapur", country: "Singapur", flag: "🇸🇬", letra: "Sora:wght@600;700",
     files: ["singapur", "singapur-coords", "singapur-extra", "singapur-zones", "singapur-lugares", "singapur-hoy", "singapur-local"] },
   { id: "seul", name: "Seúl", country: "Corea del Sur", flag: "🇰🇷", letra: "Gowun Batang:wght@700",
-    files: ["seul", "seul-coords", "seul-extra", "seul-zones", "seul-lugares", "seul-hoy", "seul-local"] }
+    files: ["seul", "seul-coords", "seul-extra", "seul-zones", "seul-lugares", "seul-hoy", "seul-local"] },
+  { id: "cdmx", name: "Ciudad de México", country: "México", flag: "🇲🇽", letra: "Bree Serif",
+    files: ["cdmx", "cdmx-coords", "cdmx-extra", "cdmx-zones", "cdmx-lugares", "cdmx-hoy", "cdmx-local"] }
 ];

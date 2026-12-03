@@ -20,7 +20,7 @@
   "use strict";
 
   /* Ubicación de cada ciudad: [longitud, latitud]. */
-  const GEO = { caba: [-58.38, -34.60], berlin: [13.40, 52.52], paris: [2.35, 48.86], madrid: [-3.70, 40.42], roma: [12.50, 41.90], barcelona: [2.17, 41.39], amsterdam: [4.90, 52.37], rio: [-43.20, -22.91], bogota: [-74.07, 4.71], lisboa: [-9.14, 38.72], tokio: [139.69, 35.69], pekin: [116.40, 39.90], londres: [-0.13, 51.51], bangkok: [100.50, 13.75], nuevayork: [-74.01, 40.71], estambul: [28.98, 41.01], dubai: [55.27, 25.20], singapur: [103.85, 1.29], seul: [126.98, 37.57] };
+  const GEO = { caba: [-58.38, -34.60], berlin: [13.40, 52.52], paris: [2.35, 48.86], madrid: [-3.70, 40.42], roma: [12.50, 41.90], barcelona: [2.17, 41.39], amsterdam: [4.90, 52.37], rio: [-43.20, -22.91], bogota: [-74.07, 4.71], lisboa: [-9.14, 38.72], tokio: [139.69, 35.69], pekin: [116.40, 39.90], londres: [-0.13, 51.51], bangkok: [100.50, 13.75], nuevayork: [-74.01, 40.71], estambul: [28.98, 41.01], dubai: [55.27, 25.20], singapur: [103.85, 1.29], seul: [126.98, 37.57], cdmx: [-99.13, 19.43] };
   /* Ciudades que vienen: se ven en el globo con un círculo vacío y "pronto". Madrid se sumó en la tarjeta #100: ya no hay ninguna. */
   const PRONTO = [];
 
@@ -34,7 +34,6 @@
     { name: "San Pablo", p: [-46.63, -23.55], tz: ["America/Sao_Paulo"] },
     { name: "Lima", p: [-77.04, -12.05], tz: ["America/Lima"] },
     { name: "Bogotá", p: [-74.07, 4.71], tz: ["America/Bogota"] },
-    { name: "Ciudad de México", p: [-99.13, 19.43], tz: ["America/Mexico_City"] },
     { name: "Nueva York", p: [-74.01, 40.71], tz: ["America/New_York", "America/Toronto"] },
     { name: "Los Ángeles", p: [-118.24, 34.05], tz: ["America/Los_Angeles"] },
     { name: "Madrid", id: "madrid", p: [-3.70, 40.42], tz: ["Europe/Madrid"] },
@@ -50,6 +49,7 @@
     { name: "Dubái", id: "dubai", p: [55.27, 25.20], tz: ["Asia/Dubai"] },
     { name: "Singapur", id: "singapur", p: [103.85, 1.29], tz: ["Asia/Singapore"] },
     { name: "Seúl", id: "seul", p: [126.98, 37.57], tz: ["Asia/Seoul"] },
+    { name: "Ciudad de México", id: "cdmx", p: [-99.13, 19.43], tz: ["America/Mexico_City"] },
     { name: "Sídney", p: [151.21, -33.87], tz: ["Australia/Sydney"] }
   ];
 
