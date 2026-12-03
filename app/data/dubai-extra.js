@@ -37,7 +37,7 @@ window.CITY_EXTRA.dubai = {
   /* Lista de preparación del viaje (se tilda y queda guardada en el dispositivo). */
   checklist: [
     { title: "Antes de viajar", items: [
-      "Pasaporte vigente (según Wikipedia, con al menos 6 meses de vigencia) y una copia en el celular",
+      "Pasaporte vigente (con al menos 6 meses de vigencia) y una copia en el celular",
       "Revisar en la web oficial del gobierno de Emiratos (u.ae) si necesitás visa según tu pasaporte",
       "Seguro de viaje con cobertura médica",
       "Revisar las normas sobre alcohol, drogas y medicamentos en la web oficial del gobierno y de tu embajada",
@@ -90,7 +90,12 @@ window.CITY_EXTRA.dubai = {
 
   /* Calendario: fechas habituales, a confirmar cada año. m = meses (1-12). */
   events: [
-    { m: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], when: "Fecha cambia cada año", icon: "🌙", name: "Ramadán", desc: "Durante el Ramadán se come y se bebe con más discreción en la calle durante el día y cambian los horarios de muchos locales. Las fechas varían cada año: confirmalas antes de viajar." }
+    { m: [1, 12], when: "De mediados de diciembre a fines de enero", icon: "🛍️", name: "Dubai Shopping Festival", desc: "Más de un mes de descuentos en tiendas y centros comerciales, con fuegos artificiales, recitales y sorteos." },
+    { m: [2, 3], when: "Fecha cambia cada año (en 2027, febrero y marzo)", icon: "🌙", name: "Ramadán", desc: "Durante el Ramadán se come y se bebe con más discreción en la calle durante el día y cambian los horarios de muchos locales. Las fechas varían cada año: confirmalas antes de viajar." },
+    { m: [3, 5], when: "Fecha cambia cada año (en 2027, marzo y mayo)", icon: "🕌", name: "Eid al-Fitr y Eid al-Adha", desc: "Las dos grandes fiestas musulmanas, con feriados, luces y fuegos artificiales. Muchos comercios cambian sus horarios." },
+    { m: [3, 4], when: "Fines de marzo o principios de abril", icon: "🏇", name: "Dubai World Cup", desc: "Una de las carreras de caballos más importantes del mundo, en el hipódromo de Meydan." },
+    { m: [10, 11], when: "De fines de octubre a fines de noviembre", icon: "🏃", name: "Dubai Fitness Challenge", desc: "Un mes de actividades deportivas gratis en toda la ciudad, con días en que se corre o se pedalea por la autopista Sheikh Zayed Road." },
+    { m: [12], when: "2 de diciembre", icon: "🇦🇪", name: "Día Nacional", desc: "El aniversario de la unión de los Emiratos, con feriado, banderas, desfiles y fuegos artificiales." }
   ],
 
   /* Bloques extra para Info práctica. */
@@ -106,7 +111,7 @@ window.CITY_EXTRA.dubai = {
       { t: "Seguro de viaje", d: "Viajá con un seguro que cubra atención médica en el exterior." }
     ] },
     { icon: "🔍", title: "Cómo elegimos los lugares", items: [
-      { t: "Selección", d: "La guía incluye lugares con fuente: Wikipedia, OpenStreetMap y webs oficiales. Cada ficha dice de dónde sale." },
+      { t: "Selección", d: "La guía incluye solo lugares con reputación sostenida: distinciones oficiales, guías reconocidas y buen consenso en reseñas públicas." },
       { t: "Niveles", d: "'Destacado' son los mejores de su categoría, 'Muy recomendado' es una apuesta segura y 'Buena opción' cumple bien pero no es imprescindible." },
       { t: "Opiniones al día", d: "En cada ficha, el botón 'Opiniones, horarios y fotos' abre el lugar en Google Maps con su puntaje, reseñas, horarios actualizados y fotos." },
       { t: "Precios", d: "Usamos niveles ($ a $$$$) en vez de montos porque los precios cambian seguido. En muchos lugares el nivel es una estimación, y se aclara." }

@@ -51,7 +51,7 @@
 51|T-money-Karte
 52|Eine aufladbare Karte zum Bezahlen von U-Bahn, Bussen und einigen Taxis. Sie funktioniert auch in manchen Convenience Stores.
 53|Das ganze Land
-54|Laut Wikipedia funktioniert T-money in den öffentlichen Bussen im ganzen Land und in den U-Bahn-Netzen der Großstädte.
+54|T-money funktioniert in den öffentlichen Bussen im ganzen Land und in den U-Bahn-Netzen der großen Städte.
 55|Wo man sie bekommt
 56|Fragen Sie am Flughafen, an einer Station oder in einem Convenience Store; aufgeladen wird mit Bargeld.
 57|Riesiges Netz
@@ -77,18 +77,18 @@
 77|Menschenmengen
 78|An Feiertagen und Wochenenden werden die angesagten Straßen sehr voll: Meiden Sie überfüllte enge Gassen und folgen Sie den Anweisungen der Polizei.
 79|Regen, Hitze und Kälte
-80|Laut Wikipedia fällt der meiste Regen im Sommer, von Juni bis September, mit Monsun und Taifunen.
+80|Der meiste Regen fällt im Sommer, von Juni bis September, mit Monsun und Taifunen.
 81|Der Sommer ist heiß und schwül, der Winter kalt und trocken.
 82|Einreise nach Südkorea
 83|Visum oder Genehmigung je nach Reisepass
-84|Laut Wikipedia reisen manche Länder visumfrei ein und benötigen eventuell eine elektronische Genehmigung (K-ETA) oder müssen eine digitale Einreisekarte ausfüllen. Prüfen Sie Ihren Fall vor dem Ticketkauf auf der offiziellen Website.
+84|Einige Länder reisen ohne Visum ein, brauchen aber eventuell eine elektronische Reisegenehmigung (K-ETA) oder eine digitale Einreisekarte. Prüfe deinen Fall auf der offiziellen Website, bevor du Tickets kaufst.
 85|Südkoreanischer Won (KRW) mit dem Symbol ₩.
 86|Fast überall kann man mit Karte zahlen; auf Märkten und an Ständen ist Bargeld ratsam.
 87|Wechseln Sie Geld bei Banken oder zugelassenen Wechselstuben.
 88|Viele koreanische Gerichte bestellt man zum Teilen, dazu gibt es mehrere kleine Beilagen.
 89|Convenience Stores
 90|Sie heißen pyeonuijeom (편의점) und sind in fast jeder Straße zu finden: Es gibt Wasser, Fertiggerichte und das Nötigste.
-91|Laut Wikipedia sind dies meist die angenehmsten Jahreszeiten mit klarem Himmel und milden Temperaturen.
+91|Das sind meist die angenehmsten Jahreszeiten, mit klarem Himmel und milden Temperaturen.
 92|Sommer und Winter
 93|Der Sommer ist heiß und regnerisch, der Winter sehr kalt.
 94|Man spricht Koreanisch; in Touristengegenden gibt es Schilder auf Englisch.
@@ -135,7 +135,7 @@
 135|💳 So bezahlst du den Nahverkehr mit der T-money-Karte
 136|🌧️ Regnerische Sommer und kalte Winter
 137|Touristeninformation Myeongdong
-138|Informationszentrum laut OpenStreetMap. Du kannst auch die 1330 anrufen.
+138|Touristeninformation. Du kannst auch die 1330 anrufen.
 139|Polizeiwache Jongno
 140|Polizeiwache Namdaemun
 141|Polizeiwache Mapo
@@ -181,339 +181,339 @@
 181|Convenience Store
 182|Polizei 112, Feuerwehr und Rettungsdienst 119, Touristeninformation 1330.
 183|Bevor du mit Medikamenten reist, informiere dich auf der offiziellen Website der Regierung und deiner Botschaft.
-184|Ehemaliger Königspalast, 1395 gegründet, der erste der Joseon-Dynastie und einer der meistbesuchten Orte des Landes (Wikipedia).
+184|Ehemaliger Königspalast, 1395 gegründet, der erste der Joseon-Dynastie und einer der meistbesuchten Orte des Landes.
 185|Auf dem Gelände liegt das Nationale Volkskundemuseum: Plane Zeit für beides ein.
-186|Ehemaliger Königspalast, UNESCO-Welterbe und einer der am besten erhaltenen (Wikipedia).
+186|Ehemaliger Königspalast, UNESCO-Welterbe und einer der am besten erhaltenen.
 187|Schau auf der offiziellen Website nach, wie der Garten besichtigt wird: Eventuell ist eine Reservierung nötig.
-188|Palast, Mitte des 15. Jahrhunderts von König Sejong für seinen Vater erbaut und 1483 erweitert (Wikipedia).
+188|Palast, Mitte des 15. Jahrhunderts von König Sejong für seinen Vater erbaut und 1483 erweitert.
 189|Er grenzt direkt an Changdeokgung: Am besten besichtigst du beide am selben Tag.
-190|Ehemaliger Königspalast, Hauptpalast des Koreanischen Kaiserreichs, der traditionelle und westliche Architektur verbindet (Wikipedia).
+190|Ehemaliger Königspalast, Hauptpalast des Koreanischen Kaiserreichs, der traditionelle und westliche Architektur verbindet.
 191|Er liegt gegenüber der City Hall: von Myeongdong aus gut erreichbar.
-192|Einer der fünf großen Paläste der Joseon-Dynastie (Wikipedia).
+192|Einer der fünf großen Paläste der Joseon-Dynastie.
 193|Er liegt neben dem Seoul Museum of History: Kombiniere beides.
-194|Konfuzianischer Schrein zu Ehren verstorbener Könige und Königinnen; die UNESCO betrachtet ihn als den ältesten erhaltenen königlichen konfuzianischen Schrein (Wikipedia).
+194|Konfuzianischer Schrein zu Ehren verstorbener Könige und Königinnen; die UNESCO betrachtet ihn als den ältesten erhaltenen königlichen konfuzianischen Schrein.
 195|Schau auf der offiziellen Website nach, ob man frei oder nur mit Führung hineinkommt.
 196|Historische Viertel und Straßen
-197|Wohnviertel mit vielen restaurierten traditionellen koreanischen Häusern (Hanok) (Wikipedia).
+197|Wohnviertel mit vielen restaurierten traditionellen koreanischen Häusern (Hanok).
 198|Hier wohnen Menschen: Geh leise und beachte die Schilder.
-199|Viertel, dessen Hauptstraße Insadong-gil in Gassen mit modernen Galerien und Teehäusern führt; früher ein großer Antiquitätenmarkt (Wikipedia).
+199|Viertel, dessen Hauptstraße Insadong-gil in Gassen mit modernen Galerien und Teehäusern führt; früher ein großer Antiquitätenmarkt.
 200|Geh in die Seitengassen und bleib nicht nur auf der Hauptstraße.
-201|Hügeliges Viertel nördlich von Jongno mit vielen kleinen Galerien, Läden und Restaurants (Wikipedia).
+201|Hügeliges Viertel nördlich von Jongno mit vielen kleinen Galerien, Läden und Restaurants.
 202|Liegt neben Gyeongbokgung und Bukchon: praktisch, um beide zu Fuß zu verbinden.
-203|Kleines Viertel im Zentrum von Jongno, nahe der Station Samil-daero (Wikipedia).
+203|Kleines Viertel im Zentrum von Jongno, nahe der Station Samil-daero.
 204|Die Gassen sind eng: Außerhalb des Wochenendes genießt man sie mehr.
-205|Eines der wichtigsten Einkaufs- und Touristenviertel Seouls, im Bezirk Jung (Wikipedia).
+205|Eines der wichtigsten Einkaufs- und Touristenviertel Seouls, im Bezirk Jung.
 206|Pass bei großem Andrang auf deine Sachen auf.
-207|Viertel nahe der Hongik-Universität, bekannt für Street Art, Independent-Musik, Läden und Cafés (Wikipedia).
+207|Viertel nahe der Hongik-Universität, bekannt für Street Art, Independent-Musik, Läden und Cafés.
 208|Nachmittags und abends ist mehr los.
 209|Street Art
-210|Geschäftsviertel im Bezirk Yongsan, bekannt für sein Nachtleben und seine Bewohner aus vielen Ländern (Wikipedia).
+210|Geschäftsviertel im Bezirk Yongsan, bekannt für sein Nachtleben und seine Bewohner aus vielen Ländern.
 211|Am Wochenende wird es abends sehr voll.
-212|Seit 1936 Haupttempel des Jogye-Ordens des koreanischen Buddhismus (Wikipedia). Der Tempel ist in Gebrauch.
+212|Seit 1936 Haupttempel des Jogye-Ordens des koreanischen Buddhismus. Der Tempel ist in Gebrauch.
 213|Respektiere die Betenden und fotografiere nicht, wo es verboten ist.
-214|Buddhistischer Tempel, 794 gegründet, mitten in Gangnam (Wikipedia). Der Tempel ist in Gebrauch.
+214|Buddhistischer Tempel, 794 gegründet, mitten in Gangnam. Der Tempel ist in Gebrauch.
 215|Liegt gegenüber dem COEX: gut für eine ruhige Pause.
-216|Nationalkathedrale der katholischen Kirche in Korea (Wikipedia). Die Kirche ist in Gebrauch.
-217|1976 eröffnete Moschee in Itaewon (Wikipedia). Das Gotteshaus ist in Gebrauch.
-218|Buddhistischer Tempel im Bezirk Seodaemun (Wikipedia). Der Tempel ist in Gebrauch.
+216|Nationalkathedrale der katholischen Kirche in Korea. Die Kirche ist in Gebrauch.
+217|1976 eröffnete Moschee in Itaewon. Das Gotteshaus ist in Gebrauch.
+218|Buddhistischer Tempel im Bezirk Seodaemun. Der Tempel ist in Gebrauch.
 219|Er liegt an einem Berghang: Trag bequeme Schuhe.
-220|Das wichtigste Museum für koreanische Geschichte und Kunst, 1945 gegründet (Wikipedia).
+220|Das wichtigste Museum für koreanische Geschichte und Kunst, 1945 gegründet.
 221|Es ist riesig: Wähl vor dem Eintreten ein oder zwei Säle aus.
-222|Museum auf dem Gelände von Gyeongbokgung über das traditionelle Leben des koreanischen Volkes (Wikipedia).
+222|Museum auf dem Gelände von Gyeongbokgung über das traditionelle Leben des koreanischen Volkes.
 223|Verbinde es mit dem Palastbesuch; prüf auf der Website, wie man hineinkommt.
-224|1994 eröffnetes Museum zur Militärgeschichte Koreas (Wikipedia).
+224|1994 eröffnetes Museum zur Militärgeschichte Koreas.
 225|Neben den Sälen gibt es auch draußen viel zu sehen.
-226|Kunstmuseum in Hannam-dong der Samsung-Kulturstiftung, eines der großen Privatmuseen des Landes (Wikipedia). Das Preisniveau ist eine Schätzung.
+226|Kunstmuseum in Hannam-dong der Samsung-Kulturstiftung, eines der großen Privatmuseen des Landes. Das Preisniveau ist eine Schätzung.
 227|Schau auf der Website nach, ob eine Reservierung sinnvoll ist.
-228|Museum zur Stadtgeschichte an der Saemunan-ro (Wikipedia).
+228|Museum zur Stadtgeschichte an der Saemunan-ro.
 229|Hilft zu verstehen, wie Seoul gewachsen ist, bevor du die Stadt erkundest.
-230|Städtisches Kunstmuseum im Zentrum von Seoul (Wikipedia).
+230|Städtisches Kunstmuseum im Zentrum von Seoul.
 231|Liegt neben Deoksugung.
-232|Ehemaliges Gefängnis aus der Zeit der japanischen Besatzung, 1908 eröffnet und heute Museum (Wikipedia).
+232|Ehemaliges Gefängnis aus der Zeit der japanischen Besatzung, 1908 eröffnet und heute Museum.
 233|Der Besuch ist bedrückend: Überleg es dir, bevor du mit kleinen Kindern hingehst.
 234|Parks und Denkmäler
-235|Großer öffentlicher Platz vor Gyeongbokgung (Wikipedia).
+235|Großer öffentlicher Platz vor Gyeongbokgung.
 236|Der natürliche Ausgangspunkt für den historischen Rundgang.
-237|Fast 11 km langer Bach und öffentlicher Raum im Zentrum von Seoul (Wikipedia).
+237|Fast 11 km langer Bach und öffentlicher Raum im Zentrum von Seoul.
 238|Geh die Treppen hinunter und lauf ein Stück daran entlang; abends ist es schön.
-239|Das Große Südtor der alten Stadt (Wikipedia).
+239|Das Große Südtor der alten Stadt.
 240|Liegt neben dem Namdaemun-Markt.
-241|Das große Osttor der alten Stadt, bekannt als Dongdaemun (Wikipedia).
+241|Das große Osttor der alten Stadt, bekannt als Dongdaemun.
 242|Schau es dir auf dem Weg zum Dongdaemun Design Plaza an.
-243|Großes Stadtbauwerk mit geschwungenen Formen, entworfen von Zaha Hadid und dem Büro Samoo (Wikipedia). Außen spazieren ist frei; manche Ausstellungen kosten Eintritt.
+243|Großes Stadtbauwerk mit geschwungenen Formen, entworfen von Zaha Hadid und dem Büro Samoo. Außen spazieren ist frei; manche Ausstellungen kosten Eintritt.
 244|Abends mit Beleuchtung sieht es toll aus.
-245|Kunstmuseum an der Hangang-daero. Standort laut OpenStreetMap; das Preisniveau ist eine Schätzung.
+245|Kunstmuseum an der Hangang-daero.
 246|Schau auf der Website nach, welche Ausstellung läuft und ob eine Reservierung nötig ist.
-247|Galeriemuseum an der Yulgok-ro, nahe Changdeokgung. Standort laut OpenStreetMap; das Preisniveau ist eine Schätzung.
+247|Galeriemuseum an der Yulgok-ro, nahe Changdeokgung.
 248|Prüf auf der Website, ob geöffnet ist.
-249|Food-Museum rund um Kimchi in Insadong; erstmals 1986 eröffnet (Wikipedia). Das Preisniveau ist eine Schätzung.
+249|Food-Museum rund um Kimchi in Insadong; erstmals 1986 eröffnet. Das Preisniveau ist eine Schätzung.
 250|Oft gibt es Workshops: Schau auf der Website nach, ob man sie reservieren muss.
-251|Traditionsrestaurant in Myeongdong, 1939 gegründet, spezialisiert auf Gomtang (Rinderknochensuppe), mit der Auszeichnung Bib Gourmand des Guide Michelin (Wikipedia).
+251|Traditionsrestaurant in Myeongdong, 1939 gegründet, spezialisiert auf Gomtang (Rinderknochensuppe), mit der Auszeichnung Bib Gourmand des Guide Michelin.
 252|Die Suppe kann ausgehen: Heb dir den Besuch nicht für das Ende des Tages auf.
-253|2014 eröffnetes Gourmetrestaurant in Cheongdam-dong mit zeitgenössischer koreanischer Küche (Wikipedia).
+253|2014 eröffnetes Gourmetrestaurant in Cheongdam-dong mit zeitgenössischer koreanischer Küche.
 254|Reserviere lange im Voraus auf der Website.
-255|Gourmetrestaurant in Seoul, 2017 in der Stadt wiedereröffnet (Wikipedia).
+255|Gourmetrestaurant in Seoul, 2017 in der Stadt wiedereröffnet.
 256|Prüf auf der Website, ob Reservierungen angenommen werden.
-257|Zeitgenössisches Gourmetrestaurant im Hotel L'Escape, 2018 eröffnet (Wikipedia).
-258|Marke für gehobene koreanische Küche mit Lokalen in Seoul und New York (Wikipedia).
-259|Restaurant für Hühnersuppe (Samgyetang) nahe Gyeongbokgung. Standort von OpenStreetMap; das Preisniveau ist eine Schätzung.
+257|Zeitgenössisches Gourmetrestaurant im Hotel L'Escape, 2018 eröffnet.
+258|Marke für gehobene koreanische Küche mit Lokalen in Seoul und New York.
+259|Restaurant für Hühnersuppe (Samgyetang) nahe Gyeongbokgung.
 260|Es kann eine Schlange geben: Geh außerhalb der Stoßzeiten.
-261|Restaurant in Myeongdong; Kyoja ist der Name seiner gedämpften Teigtaschen. Standort von OpenStreetMap; das Preisniveau ist eine Schätzung.
+261|Restaurant in Myeongdong; Kyoja ist der Name seiner gedämpften Teigtaschen.
 262|Kurze Karte: Man bestellt schnell.
-263|Essensstände in einem der ältesten traditionellen Märkte des Landes (Wikipedia). Das Preisniveau ist eine Schätzung.
+263|Essensstände in einem der ältesten traditionellen Märkte des Landes. Das Preisniveau ist eine Schätzung.
 264|Prüfe den Preis vor dem Bestellen und nimm Bargeld mit.
-265|Stände und Restaurants des Tongin-Markts, 1941 eröffnet (Wikipedia). Das Preisniveau ist eine Schätzung.
+265|Stände und Restaurants des Tongin-Markts, 1941 eröffnet. Das Preisniveau ist eine Schätzung.
 266|Geh mittags hin und probiere in kleinen Portionen.
-267|Essen auf die Hand am Namdaemun-Markt, einem der ältesten der Stadt (Wikipedia). Das Preisniveau ist eine Schätzung.
+267|Essen auf die Hand am Namdaemun-Markt, einem der ältesten der Stadt. Das Preisniveau ist eine Schätzung.
 268|Geh dorthin, wo Einheimische Schlange stehen.
-269|Auf dem großen Fischmarkt in Dongjak (Wikipedia) kann man auswählen und vor Ort essen. Das Preisniveau ist eine Schätzung.
+269|Auf dem großen Fischmarkt in Dongjak kann man auswählen und vor Ort essen. Das Preisniveau ist eine Schätzung.
 270|Frag vor dem Bestellen, was die Zubereitung kostet.
-271|Ein koreanisches Grillrestaurant in Myeongdong, wo das Fleisch am Tisch gegrillt wird. Standort und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Lokals und Gegend.
+271|Ein koreanisches Grillrestaurant in Myeongdong, wo das Fleisch am Tisch gegrillt wird.
 272|Oft bestellt man mindestens zwei Portionen: Frag vorher.
 273|koreanische Küche
-274|Ein koreanisches Grillrestaurant in Jongno und Insadong, wo das Fleisch am Tisch gegrillt wird. Standort und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Lokals und Gegend.
-275|Ein Restaurant mit koreanischer Küche in Hongdae. Standort und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Lokals und Gegend.
+274|Ein koreanisches Grillrestaurant in Jongno und Insadong, wo das Fleisch am Tisch gegrillt wird.
+275|Ein Restaurant mit koreanischer Küche in Hongdae.
 276|Viele Gerichte werden zum Teilen bestellt: Frag, wie viel du bestellen solltest.
-277|Ein Restaurant mit koreanischer Küche in Gangnam und Jamsil. Standort und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Lokals und Gegend.
-278|Ein Restaurant mit internationaler Küche in Itaewon und Yongsan. Standort und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Lokals und Gegend.
+277|Ein Restaurant mit koreanischer Küche in Gangnam und Jamsil.
+278|Ein Restaurant mit internationaler Küche in Itaewon und Yongsan.
 279|Sieh dir vor dem Besuch die aktuelle Karte an.
-280|Ein Restaurant mit internationaler Küche in Jongno und Insadong. Standort und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Lokals und Gegend.
-281|Ein Café in Jongno und Insadong für eine Pause mit einem Getränk und etwas Süßem oder Herzhaftem. Standort und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Lokals und Gegend.
+280|Ein Restaurant mit internationaler Küche in Jongno und Insadong.
+281|Ein Café in Jongno und Insadong für eine Pause mit einem Getränk und etwas Süßem oder Herzhaftem.
 282|Sieh auf der Karte nach, was es gibt und ob man sitzen kann.
-283|Ein Café in Hongdae für eine Pause mit einem Getränk und etwas Süßem oder Herzhaftem. Standort und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Lokals und Gegend.
-284|Ein Café in Itaewon und Yongsan für eine Pause mit einem Getränk und etwas Süßem oder Herzhaftem. Standort und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Lokals und Gegend.
-285|Ein Café in Dongdaemun für eine Pause mit einem Getränk und etwas Süßem oder Herzhaftem. Standort und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Lokals und Gegend.
-286|Ein Café in Myeongdong für eine Pause mit einem Getränk und etwas Süßem oder Herzhaftem. Standort und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Lokals und Gegend.
+283|Ein Café in Hongdae für eine Pause mit einem Getränk und etwas Süßem oder Herzhaftem.
+284|Ein Café in Itaewon und Yongsan für eine Pause mit einem Getränk und etwas Süßem oder Herzhaftem.
+285|Ein Café in Dongdaemun für eine Pause mit einem Getränk und etwas Süßem oder Herzhaftem.
+286|Ein Café in Myeongdong für eine Pause mit einem Getränk und etwas Süßem oder Herzhaftem.
 287|Clubs und Livemusik
-288|Club in Itaewon (bei OpenStreetMap "Cakeshop Club"). Das Preisniveau ist eine Schätzung.
+288|Club in Itaewon. Das Preisniveau ist eine Schätzung.
 289|Sieh in den sozialen Medien nach, wer auftritt und ab welchem Alter Einlass ist.
-290|Club in Itaewon. Standort von OpenStreetMap; das Preisniveau ist eine Schätzung.
+290|Club in Itaewon.
 291|Sieh in den sozialen Medien nach Programm und Mindestalter.
 292|Prüfe in den sozialen Medien, ob eine Vorstellung stattfindet.
-293|Jazzbar in Itaewon. Standort von OpenStreetMap; das Preisniveau ist eine Schätzung.
+293|Jazzbar in Itaewon.
 294|Schau, zu welchen Sets sich das Kommen lohnt.
-295|Livemusik-Lokal in Hongdae. Standort von OpenStreetMap; das Preisniveau ist eine Schätzung.
+295|Livemusik-Lokal in Hongdae.
 296|Es ist klein: Komm früh.
-297|Bar mit Livemusik in Cheongdam. Standort von OpenStreetMap; das Preisniveau ist eine Schätzung.
+297|Bar mit Livemusik in Cheongdam.
 298|Reserviere vorab, wenn du einen Tisch nahe der Bühne willst.
 299|Abendspaziergänge
-300|Das Viertel Hongdae ist für Indie-Musik, Clubs und Läden bekannt (Wikipedia). Spazieren kostet nichts.
+300|Das Viertel Hongdae ist für Indie-Musik, Clubs und Läden bekannt. Spazieren kostet nichts.
 301|Bleib in der Nähe anderer Leute und achte auf die letzte U-Bahn.
-302|Der fast 11 km lange Bach im Zentrum (Wikipedia), zum Spazieren, wenn die Sonne sinkt.
+302|Der fast 11 km lange Bach im Zentrum, zum Spazieren, wenn die Sonne sinkt.
 303|Meide ihn bei starkem Regen: Das Wasser steigt.
-304|Die Wasser- und Farbfontäne der Banpo-Brücke über den Han-Fluss (Wikipedia).
+304|Die Wasser- und Farbfontäne der Banpo-Brücke über den Han-Fluss.
 305|Prüfe auf der Tourismus-Website, in welcher Saison es Vorführungen gibt.
-306|Das Gebäude von Zaha Hadid und Samoo (Wikipedia), von außen betrachtet, wenn es beleuchtet ist.
+306|Das Gebäude von Zaha Hadid und Samoo, von außen betrachtet, wenn es beleuchtet ist.
 307|Verbinde es mit den Läden der Gegend.
 308|Bars und Pubs
-309|Eine Bar in Jongno und Insadong für einen Drink am Abend. Standort und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Lokals und Gegend.
+309|Eine Bar in Jongno und Insadong für einen Drink am Abend.
 310|Sieh auf der Karte oder in den sozialen Medien nach, an welchen Tagen geöffnet ist.
-311|Eine Bar in Hongdae für einen Drink am Abend. Standort und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Lokals und Gegend.
-312|Eine Bar in Itaewon und Yongsan für einen Drink am Abend. Standort und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Lokals und Gegend.
-313|Eine Bar in Gangnam und Jamsil für einen Drink am Abend. Standort und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Lokals und Gegend.
-314|Eine Bar in Myeongdong für einen Drink am Abend. Standort und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Lokals und Gegend.
-315|Ein Ort in Hongdae, an dem man abends Musik hören kann. Standort und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Lokals und Gegend.
+311|Eine Bar in Hongdae für einen Drink am Abend.
+312|Eine Bar in Itaewon und Yongsan für einen Drink am Abend.
+313|Eine Bar in Gangnam und Jamsil für einen Drink am Abend.
+314|Eine Bar in Myeongdong für einen Drink am Abend.
+315|Ein Ort in Hongdae, an dem man abends Musik hören kann.
 316|Prüfe in den sozialen Medien, an welchen Tagen gespielt wird.
-317|236 Meter hoher Aussichts- und Fernmeldeturm auf dem Gipfel des Namsan (Wikipedia). Das Preisniveau ist eine Schätzung für die Fahrt zur Aussichtsplattform.
+317|236 Meter hoher Aussichts- und Fernmeldeturm auf dem Gipfel des Namsan. Das Preisniveau ist eine Schätzung für die Fahrt zur Aussichtsplattform.
 318|Fahr bei klarem Himmel hinauf; bei Sonnenuntergang ist mehr los.
-319|270 Meter hoher Berg mitten im Zentrum von Seoul (Wikipedia).
+319|270 Meter hoher Berg mitten im Zentrum von Seoul.
 320|Man kann von mehreren Seiten auf Wegen hinaufwandern.
-321|Die Aussichtsplattform des Lotte World Tower, eines Wolkenkratzers mit 123 Stockwerken und 555 Metern (Wikipedia). Das Preisniveau ist eine Schätzung.
+321|Die Aussichtsplattform des Lotte World Tower, eines Wolkenkratzers mit 123 Stockwerken und 555 Metern. Das Preisniveau ist eine Schätzung.
 322|Sieh auf der offiziellen Website nach Tickets und Sichtweite.
-323|Rund 250 Meter hoher Wolkenkratzer auf der Insel Yeouido am Han-Fluss (Wikipedia). Das Preisniveau ist eine Schätzung.
+323|Rund 250 Meter hoher Wolkenkratzer auf der Insel Yeouido am Han-Fluss. Das Preisniveau ist eine Schätzung.
 324|Sieh auf der offiziellen Website nach, was heute besichtigt werden kann.
-325|Nachgebildetes Dorf mit mehreren traditionellen koreanischen Häusern am Fuß des Namsan (Wikipedia).
+325|Nachgebildetes Dorf mit mehreren traditionellen koreanischen Häusern am Fuß des Namsan.
 326|Liegt nahe Myeongdong; meist gibt es Aktivitäten.
-327|Mauer, die der erste Joseon-König zum Schutz des Zentrums der Hauptstadt errichten ließ (Wikipedia).
+327|Mauer, die der erste Joseon-König zum Schutz des Zentrums der Hauptstadt errichten ließ.
 328|Man geht sie abschnittsweise: Such dir einen aus und nimm Wasser mit.
-329|125 Meter hoher Hügel in Jongno mit Blick über die Stadt (Wikipedia).
+329|125 Meter hoher Hügel in Jongno mit Blick über die Stadt.
 330|Schön bei Sonnenuntergang; man steigt von Daehangno oder Dongdaemun hinauf.
-331|Viertel neben dem Naksan-Park, mit Malereien und Installationen neu belebt (Wikipedia).
+331|Viertel neben dem Naksan-Park, mit Malereien und Installationen neu belebt.
 332|Hier wohnen Menschen: Sprich leise und betritt keine Grundstücke.
-333|Zweistöckige Brücke über den Han-Fluss, bekannt für die farbige Wasserfontäne an ihren Seiten (Wikipedia).
+333|Zweistöckige Brücke über den Han-Fluss, bekannt für die farbige Wasserfontäne an ihren Seiten.
 334|Prüfe auf der Tourismus-Website, in welcher Saison die Fontäne läuft.
-335|338 Meter hoher Berg im Zentrum von Seoul (Wikipedia).
+335|338 Meter hoher Berg im Zentrum von Seoul.
 336|Festes Schuhwerk und Wasser; nicht bei Regen oder Eis aufsteigen.
-337|Insel im Han-Fluss mit dem wichtigsten Finanzviertel (Wikipedia).
+337|Insel im Han-Fluss mit dem wichtigsten Finanzviertel.
 338|Die Parks am Fluss eignen sich zum Spazieren oder Picknicken.
 339|Führungen und Ausflüge
-340|Der hintere Garten des Changdeokgung-Palasts, Welterbe (Wikipedia). Das Preisniveau ist eine Schätzung.
+340|Der hintere Garten des Changdeokgung-Palasts, Welterbe. Das Preisniveau ist eine Schätzung.
 341|Sieh auf der offiziellen Website nach, wie man die Besichtigung bucht.
-342|Wasserverkehr auf dem Han-Fluss, der mehrere Anleger zwischen Magok und Jamsil verbindet (Wikipedia). Das Preisniveau ist eine Schätzung.
+342|Wasserverkehr auf dem Han-Fluss, der mehrere Anleger zwischen Magok und Jamsil verbindet. Das Preisniveau ist eine Schätzung.
 343|Prüfe, ob der Betrieb läuft und von welchem Anleger es losgeht.
-344|Seilbahn auf den Namsan. Standort von OpenStreetMap; das Preisniveau ist eine Schätzung.
+344|Seilbahn auf den Namsan.
 345|Bei Sonnenuntergang wird es voll.
-346|Stadtrundfahrt mit dem Bus mit Haltestellen im Zentrum. Standort von OpenStreetMap; das Preisniveau ist eine Schätzung.
+346|Stadtrundfahrt mit dem Bus mit Haltestellen im Zentrum.
 347|Wähle die Route danach, was du sehen willst.
 348|Sightseeingbus
 349|Geschichte und Kultur
-350|Festung um das Zentrum von Suwon, zwischen 1794 und 1796 erbaut (Wikipedia). Der Preis gilt für den Eintritt, ohne Anreise.
+350|Festung um das Zentrum von Suwon, zwischen 1794 und 1796 erbaut. Der Preis gilt für den Eintritt, ohne Anreise.
 351|Man fährt mit dem Zug ab Seoul; trag bequeme Schuhe für die Mauer.
-352|Freilichtmuseum zum traditionellen Leben in Yongin, 1974 eröffnet (Wikipedia). Das Preisniveau ist eine Schätzung.
+352|Freilichtmuseum zum traditionellen Leben in Yongin, 1974 eröffnet. Das Preisniveau ist eine Schätzung.
 353|Plane einen halben Tag ein und sieh auf der Website nach den Vorführungszeiten.
 354|lebendiges Museum
-355|Halbmondförmige Flussinsel in Chuncheon (Wikipedia). Das Preisniveau ist eine Schätzung für Eintritt und Überfahrt.
+355|Halbmondförmige Flussinsel in Chuncheon. Das Preisniveau ist eine Schätzung für Eintritt und Überfahrt.
 356|Brich früh auf: Am Wochenende ist es sehr voll.
-357|Landstreifen, der die Halbinsel nahe dem 38. Breitengrad teilt (Wikipedia). Besuch nur mit organisiertem Ausflug; der Preis ist eine Schätzung.
+357|Landstreifen, der die Halbinsel nahe dem 38. Breitengrad teilt. Besuch nur mit organisiertem Ausflug; der Preis ist eine Schätzung.
 358|Nimm den Reisepass mit und buche frühzeitig: Besuche können ausgesetzt werden.
-359|Einziger Punkt der entmilitarisierten Zone, an dem sich Streitkräfte beider Koreas direkt gegenüberstehen, auch Panmunjom genannt (Wikipedia). Das Preisniveau ist eine Schätzung.
+359|Einziger Punkt der entmilitarisierten Zone, an dem sich Streitkräfte beider Koreas direkt gegenüberstehen, auch Panmunjom genannt. Das Preisniveau ist eine Schätzung.
 360|Prüfe vorher, ob Besuche stattfinden: Sie werden oft ausgesetzt.
-361|Das offizielle Chinatown der Halbinsel, 1884 entstanden, mit Restaurants und Attraktionen (Wikipedia).
+361|Das offizielle Chinatown der Halbinsel, 1884 entstanden, mit Restaurants und Attraktionen.
 362|Man erreicht es mit der U-Bahn ab Seoul.
-363|Neue Stadt auf einer künstlichen Insel vor Incheon (Wikipedia).
+363|Neue Stadt auf einer künstlichen Insel vor Incheon.
 364|Spaziere durch den zentralen Park.
-365|Historische Festung auf dem Berg Namhansan, UNESCO-Welterbe (Wikipedia).
+365|Historische Festung auf dem Berg Namhansan, UNESCO-Welterbe.
 366|Nimm Wasser und Wanderschuhe mit.
-367|Viel besuchtes Arboretum im Landkreis Gapyeong (Wikipedia). Das Preisniveau ist eine Schätzung.
+367|Viel besuchtes Arboretum im Landkreis Gapyeong. Das Preisniveau ist eine Schätzung.
 368|Verbinde es mit der Insel Nami in derselben Region.
-369|Künstlerkolonie in Paju, die größte des Landes (Wikipedia). Der Spaziergang ist frei; manche Räume kosten Eintritt.
+369|Künstlerkolonie in Paju, die größte des Landes. Der Spaziergang ist frei; manche Räume kosten Eintritt.
 370|Viele Galerien haben einen Ruhetag pro Woche: Prüfe vorher.
-371|Fast 80 km² großer, 1983 gegründeter Nationalpark mit Wäldern und Tempeln im Norden der Stadt (Wikipedia).
+371|Fast 80 km² großer, 1983 gegründeter Nationalpark mit Wäldern und Tempeln im Norden der Stadt.
 372|Trag Bergschuhe und kehr vor der Dunkelheit zurück.
-373|Bahnhof der Gyeongui-Linie an der entmilitarisierten Zone; der Touristenzug DMZ Peace Train bringt Besucher Richtung Grenze (Wikipedia). Der Preis ist eine Schätzung.
+373|Bahnhof der Gyeongui-Linie an der entmilitarisierten Zone; der Touristenzug DMZ Peace Train bringt Besucher Richtung Grenze. Der Preis ist eine Schätzung.
 374|Abfahrten können ausfallen: Prüfe vorher und nimm den Reisepass mit.
-375|Insel direkt vor der Küste von Incheon, per Straße verbunden und mit einer Einschienenbahn (Wikipedia). Der Preis ist eine Schätzung für die Fahrten.
+375|Insel direkt vor der Küste von Incheon, per Straße verbunden und mit einer Einschienenbahn. Der Preis ist eine Schätzung für die Fahrten.
 376|Verbinde sie mit dem Chinatown von Incheon.
-377|Insel im Gelben Meer in der Mündung des Han-Flusses (Wikipedia). Der Preis ist eine Schätzung für Eintritte und Fahrten auf der Insel.
+377|Insel im Gelben Meer in der Mündung des Han-Flusses. Der Preis ist eine Schätzung für Eintritte und Fahrten auf der Insel.
 378|Sie ist groß: Plane die Route vor der Abfahrt.
-379|Ort, an dem 1953 das Waffenstillstandsabkommen des Koreakriegs unterzeichnet wurde (Wikipedia). Der Preis ist eine Schätzung.
+379|Ort, an dem 1953 das Waffenstillstandsabkommen des Koreakriegs unterzeichnet wurde. Der Preis ist eine Schätzung.
 380|Der Zugang ist nur mit zugelassenen Touren möglich und kann gesperrt sein: Prüfe vorher.
-381|Der größte Freizeitpark des Landes, in Yongin (Wikipedia). Das Preisniveau ist eine Schätzung.
+381|Der größte Freizeitpark des Landes, in Yongin. Das Preisniveau ist eine Schätzung.
 382|Brich früh in Seoul auf.
-383|1996 eröffneter Wasserpark mit Innen- und Außenbereich, Teil von Everland, aber mit separatem Eintritt (Wikipedia). Das Preisniveau ist eine Schätzung.
+383|1996 eröffneter Wasserpark mit Innen- und Außenbereich, Teil von Everland, aber mit separatem Eintritt. Das Preisniveau ist eine Schätzung.
 384|Sieh auf der Website nach, welche Bereiche je nach Jahreszeit geöffnet sind.
-385|Hotel der Lotte-Kette, 1979 eröffnet (Wikipedia). Das Preisniveau ist eine Schätzung.
-386|Gehobenes Hotel an der Dongho-ro. Standort aus OpenStreetMap; das Preisniveau ist eine Schätzung.
-387|Hotel in der Gegend des Lotte World Tower. Standort aus OpenStreetMap; das Preisniveau ist eine Schätzung.
-388|Ein Hostel oder Gästehaus in Myeongdong für Reisen mit kleinem Budget. Standort und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art der Unterkunft und Gegend.
-389|Ein Hostel oder Gästehaus in Jongno und Insadong für Reisen mit kleinem Budget. Standort und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art der Unterkunft und Gegend.
-390|Ein Hostel oder Gästehaus in Hongdae für Reisen mit kleinem Budget. Standort und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art der Unterkunft und Gegend.
-391|Ein Hostel oder Gästehaus in Dongdaemun für Reisen mit kleinem Budget. Standort und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art der Unterkunft und Gegend.
-392|Ein Hotel in Myeongdong. Standort und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art der Unterkunft und Gegend.
+385|Hotel der Lotte-Kette, 1979 eröffnet. Das Preisniveau ist eine Schätzung.
+386|Gehobenes Hotel an der Dongho-ro.
+387|Hotel in der Gegend des Lotte World Tower.
+388|Ein Hostel oder Gästehaus in Myeongdong für Reisen mit kleinem Budget.
+389|Ein Hostel oder Gästehaus in Jongno und Insadong für Reisen mit kleinem Budget.
+390|Ein Hostel oder Gästehaus in Hongdae für Reisen mit kleinem Budget.
+391|Ein Hostel oder Gästehaus in Dongdaemun für Reisen mit kleinem Budget.
+392|Ein Hotel in Myeongdong.
 393|Sieh dir die Bewertungen an und buche auf der offiziellen Website.
-394|Ein Hotel in Dongdaemun. Standort und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art der Unterkunft und Gegend.
-395|Ein Hotel in Jongno und Insadong. Standort und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art der Unterkunft und Gegend.
-396|Ein Hotel in Hongdae. Standort und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art der Unterkunft und Gegend.
-397|Ein Hotel in Itaewon und Yongsan. Standort und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art der Unterkunft und Gegend.
-398|Ein gehobenes Hotel in Jongno und Insadong. Standort und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art der Unterkunft und Gegend.
+394|Ein Hotel in Dongdaemun.
+395|Ein Hotel in Jongno und Insadong.
+396|Ein Hotel in Hongdae.
+397|Ein Hotel in Itaewon und Yongsan.
+398|Ein gehobenes Hotel in Jongno und Insadong.
 399|Buche auf der offiziellen Website und vergleiche die Bedingungen.
-400|Ein gehobenes Hotel in Itaewon und Yongsan. Standort und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art der Unterkunft und Gegend.
-401|Ein gehobenes Hotel in Dongdaemun. Standort und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art der Unterkunft und Gegend.
-402|Einer der ältesten und größten traditionellen Märkte des Landes (Wikipedia). Das Bummeln ist frei.
+400|Ein gehobenes Hotel in Itaewon und Yongsan.
+401|Ein gehobenes Hotel in Dongdaemun.
+402|Einer der ältesten und größten traditionellen Märkte des Landes. Das Bummeln ist frei.
 403|Geh hungrig hin und nimm etwas Bargeld mit.
-404|Großer traditioneller Markt neben dem Südtor, seit der Joseon-Zeit in Betrieb (Wikipedia). Das Bummeln ist frei.
+404|Großer traditioneller Markt neben dem Südtor, seit der Joseon-Zeit in Betrieb. Das Bummeln ist frei.
 405|Vergleiche vor dem Kauf die Preise.
-406|Großer Fischmarkt im Bezirk Dongjak (Wikipedia). Das Bummeln ist frei.
+406|Großer Fischmarkt im Bezirk Dongjak. Das Bummeln ist frei.
 407|Man kann den Fisch aussuchen und gleich vor Ort essen: Frag vorher, wie viel das kostet.
-408|Traditioneller Stadtteilmarkt, 1941 gegründet, mit Essensständen und Läden (Wikipedia). Das Bummeln ist frei.
+408|Traditioneller Stadtteilmarkt, 1941 gegründet, mit Essensständen und Läden. Das Bummeln ist frei.
 409|Er liegt westlich von Gyeongbokgung.
-410|Baumgesäumte Straße in Sinsa-dong mit Boutiquen, Galerien, Restaurants und Cafés (Wikipedia). Das Bummeln ist frei.
+410|Baumgesäumte Straße in Sinsa-dong mit Boutiquen, Galerien, Restaurants und Cafés. Das Bummeln ist frei.
 411|Erkunde auch die Parallelstraßen.
 412|Einkaufszentren und Kaufhäuser
-413|Unterirdisches Einkaufszentrum in Samseong-dong (Wikipedia).
+413|Unterirdisches Einkaufszentrum in Samseong-dong.
 414|Es ist mit der U-Bahn verbunden.
 415|drinnen
-416|1979 gegründete Kaufhauskette mit Stammhaus in Sogong-dong (Wikipedia).
+416|1979 gegründete Kaufhauskette mit Stammhaus in Sogong-dong.
 417|Frag nach der Steuerrückerstattung für Touristen.
 418|Kaufhaus
-419|Koreanische Kaufhauskette mit Sitz in Seoul (Wikipedia).
+419|Koreanische Kaufhauskette mit Sitz in Seoul.
 420|Es gibt Luxusmarken; frag nach der Steuerrückerstattung.
-421|Modekaufhaus neben dem DDP. Standort aus OpenStreetMap; das Preisniveau ist eine Schätzung.
+421|Modekaufhaus neben dem DDP.
 422|Frag nach der Steuerrückerstattung.
-423|2014 eröffneter Einkaufskomplex neben dem Lotte World Tower (Wikipedia).
+423|2014 eröffneter Einkaufskomplex neben dem Lotte World Tower.
 424|Verbinde es mit der Fahrt zur Aussichtsplattform.
-425|Eines der größten Einkaufszentren Seouls (Wikipedia).
+425|Eines der größten Einkaufszentren Seouls.
 426|Es ist mit dem Bahnhof Yeongdeungpo verbunden.
-427|Großes Kaufhaus in Yeouido. Standort aus OpenStreetMap.
+427|Großes Kaufhaus in Yeouido.
 428|Es gibt viel zu sehen: Plane Zeit ein.
-429|Eine der drei großen Kaufhausketten des Landes (Wikipedia), in Apgujeong. Das Preisniveau ist eine Schätzung.
-430|Die wichtigste Luxus-Einkaufsstraße von Cheongdam (Wikipedia). Das Preisniveau ist eine Schätzung.
+429|Eine der drei großen Kaufhausketten des Landes, in Apgujeong. Das Preisniveau ist eine Schätzung.
+430|Die wichtigste Luxus-Einkaufsstraße von Cheongdam. Das Preisniveau ist eine Schätzung.
 431|Bummeln kostet nichts; die Läden führen teure Marken.
-432|Ein Supermarkt in Gangnam und Jamsil mit Wasser, Snacks und dem Nötigsten zum Eindecken. Standort aus OpenStreetMap.
+432|Ein Supermarkt in Gangnam und Jamsil mit Wasser, Snacks und dem Nötigsten zum Eindecken.
 433|Such ihn mit der Taste „in meiner Nähe“; schau auf dem Schild nach, wann er öffnet.
 434|Manche große Märkte haben monatliche Ruhetage: Achte auf das Schild.
-435|Ein Supermarkt in Hongdae mit Wasser, Snacks und dem Nötigsten zum Eindecken. Standort aus OpenStreetMap.
+435|Ein Supermarkt in Hongdae mit Wasser, Snacks und dem Nötigsten zum Eindecken.
 436|Schau auf dem Schild nach, wann er öffnet.
-437|Ein Supermarkt in der Nähe von Hongdae und Sinchon. Standort aus OpenStreetMap.
-438|Ein Nachbarschaftssupermarkt in der Nähe von Sinchon. Standort aus OpenStreetMap.
-439|Kaufhaus für Luxusmarken neben dem Lotte World Tower. Standort aus OpenStreetMap; das Preisniveau ist eine Schätzung.
-440|Ein Convenience Store (pyeonuijeom, 편의점) in Myeongdong für Wasser, Fertiggerichte und alles, was dir fehlt. Standort aus OpenStreetMap.
+437|Ein Supermarkt in der Nähe von Hongdae und Sinchon.
+438|Ein Nachbarschaftssupermarkt in der Nähe von Sinchon.
+439|Kaufhaus für Luxusmarken neben dem Lotte World Tower.
+440|Ein Convenience Store (pyeonuijeom, 편의점) in Myeongdong für Wasser, Fertiggerichte und alles, was dir fehlt.
 441|Such auf der Karte nach "convenience store" oder 편의점; in jedem Viertel gibt es viele.
-442|Ein Convenience Store (pyeonuijeom, 편의점) in Jongno und Insadong für Wasser, Fertiggerichte und alles, was dir fehlt. Standort aus OpenStreetMap.
-443|Ein Convenience Store (pyeonuijeom, 편의점) in Hongdae für Wasser, Fertiggerichte und alles, was dir fehlt. Standort aus OpenStreetMap.
+442|Ein Convenience Store (pyeonuijeom, 편의점) in Jongno und Insadong für Wasser, Fertiggerichte und alles, was dir fehlt.
+443|Ein Convenience Store (pyeonuijeom, 편의점) in Hongdae für Wasser, Fertiggerichte und alles, was dir fehlt.
 444|Parks zum Laufen und Spazieren
-445|Großer Park im Bezirk Seongdong, ganzjährig geöffnet und mit freiem Eintritt (Wikipedia).
+445|Großer Park im Bezirk Seongdong, ganzjährig geöffnet und mit freiem Eintritt.
 446|Es gibt Fahrräder und Wege: gut für einen Ausflug mit Kindern.
-447|Park in Songpa, für die Asienspiele 1986 und die Olympischen Spiele 1988 angelegt (Wikipedia).
+447|Park in Songpa, für die Asienspiele 1986 und die Olympischen Spiele 1988 angelegt.
 448|Er hat breite Wege zum Laufen.
-449|2002 in Sangam angelegter Ökopark, unterteilt in fünf Parks, darunter Haneul (Wikipedia).
+449|2002 in Sangam angelegter Ökopark, unterteilt in fünf Parks, darunter Haneul.
 450|Steig zum Haneul-Park hinauf, um den Fluss zu sehen.
 451|Ökologie
 452|Stadien und Kampfkunst
-453|Baseballstadion des Seouler Sportkomplexes (Wikipedia). Das Preisniveau ist eine Schätzung für eine Eintrittskarte.
+453|Baseballstadion des Seouler Sportkomplexes. Das Preisniveau ist eine Schätzung für eine Eintrittskarte.
 454|Schau in den Spielplan der Liga: Die Saison läuft nicht das ganze Jahr.
-455|Überdachtes Baseballstadion, Heimat des Klubs Kiwoom Heroes (Wikipedia). Das Preisniveau ist eine Schätzung.
+455|Überdachtes Baseballstadion, Heimat des Klubs Kiwoom Heroes. Das Preisniveau ist eine Schätzung.
 456|Es ist überdacht: gut bei Regen oder Kälte.
 457|überdachtes Stadion
-458|Für die WM 2002 gebautes Fußballstadion (Wikipedia). Das Preisniveau ist eine Schätzung.
+458|Für die WM 2002 gebautes Fußballstadion. Das Preisniveau ist eine Schätzung.
 459|Prüfe, ob in deinem Reisezeitraum ein Spiel stattfindet.
-460|Weltzentrale des Taekwondo und dessen höchste technische Instanz (Wikipedia). Das Preisniveau ist eine Schätzung.
+460|Weltzentrale des Taekwondo und dessen höchste technische Instanz. Das Preisniveau ist eine Schätzung.
 461|Sieh auf der Website nach, ob es Vorführungen oder Besichtigungen gibt.
 462|Schnee und Berge
-463|Das größte Ski- und Snowboardresort Koreas, im Sommer mit Golf (Wikipedia). Das Preisniveau ist eine Schätzung für einen Tag mit Skipass und Ausrüstung.
+463|Das größte Ski- und Snowboardresort Koreas, im Sommer mit Golf. Das Preisniveau ist eine Schätzung für einen Tag mit Skipass und Ausrüstung.
 464|Es ist weit von Seoul entfernt: besser dort übernachten.
-465|Skigebiet, das olympischer Austragungsort für Freestyle-Skiwettbewerbe war (Wikipedia). Das Preisniveau ist eine Schätzung.
+465|Skigebiet, das olympischer Austragungsort für Freestyle-Skiwettbewerbe war. Das Preisniveau ist eine Schätzung.
 466|Die Saison ist im Winter: Sieh auf der Website nach.
-467|2006 eröffnetes Skigebiet in Jeongseon (Wikipedia). Das Preisniveau ist eine Schätzung.
+467|2006 eröffnetes Skigebiet in Jeongseon. Das Preisniveau ist eine Schätzung.
 468|Sieh auf der Website nach, wie man mit Zug oder Bus hinkommt.
-469|1995 eröffnetes Skigebiet in Hoengseong (Wikipedia). Das Preisniveau ist eine Schätzung.
+469|1995 eröffnetes Skigebiet in Hoengseong. Das Preisniveau ist eine Schätzung.
 470|Prüfe den Pistenzustand auf der Website.
-471|Skigebiet und Touristenattraktion in Pyeongchang (Wikipedia). Das Preisniveau ist eine Schätzung.
+471|Skigebiet und Touristenattraktion in Pyeongchang. Das Preisniveau ist eine Schätzung.
 472|Lässt sich mit Yongpyong kombinieren, das in derselben Gegend liegt.
-473|Eislaufbahn neben Lotte World. Standort aus OpenStreetMap; das Preisniveau ist eine Schätzung.
+473|Eislaufbahn neben Lotte World.
 474|Nimm warme Socken und Handschuhe mit.
-475|Seouls Leihfahrradsystem, seit 2015 in Betrieb (Wikipedia). Der Preis ist eine Schätzung.
+475|Seouls Leihfahrradsystem, seit 2015 in Betrieb. Der Preis ist eine Schätzung.
 476|Sieh auf der offiziellen Website nach, wie man als Tourist bezahlt.
 477|Freizeitparks und Aquarien
-478|1989 eröffneter Freizeitpark mit großem Innenbereich und einem Außenbereich (Wikipedia). Das Preisniveau ist eine Schätzung.
+478|1989 eröffneter Freizeitpark mit großem Innenbereich und einem Außenbereich. Das Preisniveau ist eine Schätzung.
 479|Kauf die Karte auf der offiziellen Website und geh unter der Woche hin.
-480|1988 in Gwacheon eröffneter Freizeitpark mit rund 40 Fahrgeschäften (Wikipedia). Das Preisniveau ist eine Schätzung.
+480|1988 in Gwacheon eröffneter Freizeitpark mit rund 40 Fahrgeschäften. Das Preisniveau ist eine Schätzung.
 481|Er liegt im Komplex des Seoul Grand Park.
 482|Freizeitpark
-483|Der Zoo von Seoul gehört zum Komplex Seoul Grand Park in Gwacheon (Wikipedia). Das Preisniveau ist eine Schätzung.
+483|Der Zoo von Seoul gehört zum Komplex Seoul Grand Park in Gwacheon. Das Preisniveau ist eine Schätzung.
 484|Das Gelände ist groß: bequeme Schuhe und Wasser.
-485|Aquarium im Einkaufszentrum Starfield COEX, 2000 eröffnet (Wikipedia). Das Preisniveau ist eine Schätzung.
+485|Aquarium im Einkaufszentrum Starfield COEX, 2000 eröffnet. Das Preisniveau ist eine Schätzung.
 486|Ein guter Plan für einen Regentag.
-487|Der größte Kunst- und Kulturkomplex Südkoreas, an der Sejong-Allee (Wikipedia). Das Preisniveau ist eine Schätzung.
-488|Kunstkomplex mit Opernhaus, Konzertsaal und Ausstellungsräumen (Wikipedia). Das Preisniveau ist eine Schätzung.
+487|Der größte Kunst- und Kulturkomplex Südkoreas, an der Sejong-Allee. Das Preisniveau ist eine Schätzung.
+488|Kunstkomplex mit Opernhaus, Konzertsaal und Ausstellungsräumen. Das Preisniveau ist eine Schätzung.
 489|Sieh dir das Programm an und buche auf der Website.
-490|Wichtigste Institution für traditionelle koreanische Musik (gugak), 1951 gegründet (Wikipedia). Das Preisniveau ist eine Schätzung.
+490|Wichtigste Institution für traditionelle koreanische Musik (gugak), 1951 gegründet. Das Preisniveau ist eine Schätzung.
 491|Sieh auf der Website nach öffentlichen Konzerten.
 492|traditionelle Musik
-493|Spielstätte der Nanta-Show in Hongdae. Standort aus OpenStreetMap; das Preisniveau ist eine Schätzung.
+493|Spielstätte der Nanta-Show in Hongdae.
 494|Hol dir die Tickets auf der offiziellen Website.
 495|Parks und Museen für Kinder
-496|2008 in Gwacheon eröffnetes Wissenschaftsmuseum (Wikipedia). Das Preisniveau ist eine Schätzung.
+496|2008 in Gwacheon eröffnetes Wissenschaftsmuseum. Das Preisniveau ist eine Schätzung.
 497|Kombiniere es mit dem nahe gelegenen Seoul Grand Park.
-498|Das erste öffentliche Naturkundemuseum des Landes, 2003 gegründet (Wikipedia). Das Preisniveau ist eine Schätzung.
+498|Das erste öffentliche Naturkundemuseum des Landes, 2003 gegründet. Das Preisniveau ist eine Schätzung.
 499|Gut für einen Regentag.
-500|Einer der zwölf Parks am Ufer des Han-Flusses (Wikipedia).
+500|Einer der zwölf Parks am Ufer des Han-Flusses.
 501|Nimm etwas zum Sitzen mit und iss im Freien.
 502|Es gibt Platz zum Laufen und Radfahren.
 503|Von Hongdae aus gut erreichbar.
-504|Ein Kino in Myeongdong. Standort und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Ortes und Gegend.
+504|Ein Kino in Myeongdong.
 505|Prüfe im Programm, ob die Vorstellung englische Untertitel hat.
-506|Ein Kino in Dongdaemun. Standort und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Ortes und Gegend.
-507|Ein Kino in Hongdae. Standort und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Ortes und Gegend.
-508|Ein Kino in Jongno und Insadong. Standort und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Ortes und Gegend.
+506|Ein Kino in Dongdaemun.
+507|Ein Kino in Hongdae.
+508|Ein Kino in Jongno und Insadong.
 509|Bars, Livemusik und Clubs
-510|Kleines Viertel im Zentrum von Jongno, nahe der Station Jongno 3-ga (Wikipedia).
-511|Sehr bekanntes Restaurant in Myeongdong. Standort von OpenStreetMap; die Preisstufe ist eine Schätzung.
+510|Kleines Viertel im Zentrum von Jongno, nahe der Station Jongno 3-ga.
+511|Sehr bekanntes Restaurant in Myeongdong.
 512|Rundfahrten auf dem Han-Fluss ab Yeouido, laut der offiziellen Website des Anbieters.
 513|Sieh auf der offiziellen Website nach, welche Abfahrt passt, und prüfe, ob sie an dem Tag stattfindet.
-514|Künstliche Höhle am südwestlichen Stadtrand von Seoul, seit 2011 für Besucher geöffnet, mit Attraktionen im Inneren (Wikipedia). Die Preisstufe ist eine Schätzung.
+514|Künstliche Höhle am südwestlichen Stadtrand von Seoul, seit 2011 für Besucher geöffnet, mit Attraktionen im Inneren. Die Preisstufe ist eine Schätzung.
 515|Drinnen ist es kühl: Nimm eine Jacke mit.
-516|Golfplatz östlich von Seoul. Standort von OpenStreetMap; die Preisstufe ist eine Schätzung.
+516|Golfplatz östlich von Seoul.
 517|Frag vorher, ob Gäste zugelassen sind und wie man bucht.
 518|Touren und Erlebnisse
 519|Außerhalb des Zentrums
@@ -604,7 +604,7 @@
 604|Notfälle
 605|Medikamente
 606|Reise mit einer Versicherung, die ärztliche Behandlung im Ausland abdeckt.
-607|Der Führer enthält Orte mit Quellenangabe: Wikipedia, OpenStreetMap und offizielle Websites. Jeder Eintrag sagt, woher er stammt.
+607|Der Reiseführer enthält nur Orte mit dauerhaft gutem Ruf: offizielle Auszeichnungen, anerkannte Führer und gute Übereinstimmung in öffentlichen Bewertungen.
 608|Wir verwenden Stufen ($ bis $$$$) statt Beträge, weil sich die Preise oft ändern. An vielen Orten ist die Stufe eine Schätzung, und das wird angegeben.
 609|Galerien
 610|Cafés
@@ -632,3 +632,35 @@
 632|Kinos und Shows
 633|Schau ins Programm auf der Website.
 634|Show
+635|Einwanderungszentrum: Fragen von Ausländern
+636|Hotline der Stadt Seoul
+637|Vorsicht bei diesen Dingen
+638|Nimm Taxis an offiziellen Ständen oder bestelle sie per App: So siehst du Strecke und Preis.
+639|Wenn dich jemand auf der Straße in eine Bar oder ein Lokal einlädt, sei misstrauisch: Das kann mit einer sehr teuren Rechnung enden.
+640|Für Visa- oder Einreiseformalitäten nutze nur die offiziellen Websites der Regierung.
+641|Lotte Rent-a-car
+642|SK Rent-a-car
+643|Sixt Korea
+644|In Südkorea fährt man rechts.
+645|Die meistgenutzte Karte in Korea: Routen mit U-Bahn, Bus und zu Fuß, auch auf Englisch.
+646|Eine weitere sehr vollständige koreanische Karte für den öffentlichen Nahverkehr.
+647|Die meistgenutzte Taxi-App in Korea.
+648|Hilft beim öffentlichen Nahverkehr, zeigt in Korea aber keine Fuß- oder Autorouten.
+649|Viel genutzter koreanischer Übersetzer: übersetzt Text, Sprache und Schilder mit der Kamera.
+650|Januar oder Februar (ändert sich jedes Jahr)
+651|Seollal (Mondneujahr)
+652|Drei Feiertage, an denen viele Familien in ihre Heimatorte reisen: Manche Geschäfte schließen und Züge und Fernbusse sind voll. Die Paläste bieten oft traditionelle Aktivitäten an.
+653|Anfang April
+654|Kirschblüte in Yeouido
+655|Die Straßen am Parlament auf der Insel Yeouido füllen sich mit Kirschblüten und Spaziergängern.
+656|April oder Mai, vor Buddhas Geburtstag
+657|Lotuslaternenfest
+658|Eine große nächtliche Laternenparade durch das Zentrum und der Jogyesa-Tempel, geschmückt mit tausenden bunten Laternen.
+659|15. August
+660|Tag der Befreiung
+661|Nationalfeiertag zum Ende der japanischen Besatzung 1945, mit Feiern im Stadtzentrum.
+662|September oder Oktober (ändert sich jedes Jahr)
+663|Chuseok
+664|Das Erntedankfest: drei Feiertage, an denen viele reisen und manche Geschäfte schließen. Paläste und Museen bieten oft besondere Aktivitäten.
+665|Feuerwerksfestival von Seoul
+666|Feuerwerk über dem Han-Fluss im Yeouido-Park. Es ist sehr voll: Komm früh und fahr mit der U-Bahn zurück.

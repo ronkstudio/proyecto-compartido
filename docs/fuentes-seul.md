@@ -13,3 +13,10 @@ Todas leídas el 3/12/2026.
 - Imperdibles $$$ (ninguno encontrado).
 - Tours $$$ (1) y $$$$ (ninguno).
 - La web oficial de E-Land (elandcruise.com) para el crucero por el río Han.
+
+## Info completa (tarjeta #288, 3/12/2026)
+
+- Apps: número del App Store (iTunes Search API) y página de Google Play revisados uno por uno.
+- Teléfonos 1345 (inmigración) y 02-120 (ciudad de Seúl): web oficial en inglés del gobierno de Seúl (english.seoul.go.kr).
+- Agencias de alquiler: webs oficiales (Lotte, SK, Sixt Corea), revisadas que abren.
+- Calendario: fiestas y festivales conocidos de la ciudad, sin fecha exacta salvo los feriados fijos (15 de agosto). Para confirmar cada año: english.visitseoul.net.

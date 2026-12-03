@@ -4,7 +4,7 @@
    POLICÍA: comisarías (precincts) de las zonas más visitadas, de OpenStreetMap (amenity=police, 2/12/2026). Para emergencias, siempre el 911.
    HOSPITALES: hospitales con guardia (emergency=yes) de OpenStreetMap del 2/12/2026.
    CONSULADOS: consulados generales con su dirección y ubicación de OpenStreetMap (office=diplomatic, 2/12/2026). Chile, Colombia y
-   Uruguay no figuran en el mapa: van como búsqueda en "Canales". Confirmá la dirección en la web oficial de tu consulado antes de ir.
+   Uruguay: dirección de sus webs oficiales (3/12/2026). Confirmá la dirección en la web oficial de tu consulado antes de ir.
 
    LÍMITES DE BARRIOS Y CAPAS: todavía no están (son opcionales). */
 window.CITY_ZONES = window.CITY_ZONES || {};
@@ -53,6 +53,9 @@ window.CITY_ZONES.nuevayork = {
     { id: "c-italia", type: "consul", name: "Consulado General de Italia", address: "690 Park Avenue", ll: [40.76912, -73.96559] },
     { id: "c-mexico", type: "consul", name: "Consulado General de México", address: "27 East 39th Street", ll: [40.75077, -73.97989] },
     { id: "c-peru", type: "consul", name: "Consulado General del Perú", address: "241 East 49th Street", ll: [40.75472, -73.96958] },
+    { id: "c-chile", type: "consul", name: "Consulado General de Chile", address: "600 Third Avenue, oficina 2808", ll: [40.74932, -73.97589] },
+    { id: "c-colombia", type: "consul", name: "Consulado General de Colombia", address: "10 East 46th Street", ll: [40.75552, -73.97831] },
+    { id: "c-uruguay", type: "consul", name: "Consulado General de Uruguay", address: "633 Third Avenue, oficina 13G", ll: [40.74961, -73.97465] },
     { id: "t-grand-central", type: "transporte", name: "Grand Central Terminal", address: "89 East 42nd Street", ll: [40.75273, -73.97723],
       note: "Trenes de Metro-North hacia el valle del Hudson y subte 4, 5, 6, 7 y S." },
     { id: "t-penn", type: "transporte", name: "Penn Station", address: "Octava Avenida y calle 33", ll: [40.75058, -73.99358],
@@ -66,9 +69,6 @@ window.CITY_ZONES.nuevayork = {
   channels: [
     { icon: "📞", name: "Emergencias: 911", desc: "Policía, ambulancia y bomberos, en inglés y con intérpretes en castellano.", href: "tel:911" },
     { icon: "🏙️", name: "Ciudad de Nueva York: 311", desc: "Información y reclamos de la ciudad (no es para emergencias).", href: "tel:311" },
-    { icon: "🇨🇱", name: "Consulado General de Chile", desc: "Buscalo en el mapa y confirmá la dirección en su web oficial.", href: "https://www.google.com/maps/search/?api=1&query=Consulate+General+of+Chile+New+York" },
-    { icon: "🇨🇴", name: "Consulado General de Colombia", desc: "Buscalo en el mapa y confirmá la dirección en su web oficial.", href: "https://www.google.com/maps/search/?api=1&query=Consulate+General+of+Colombia+New+York" },
-    { icon: "🇺🇾", name: "Consulado General de Uruguay", desc: "Buscalo en el mapa y confirmá la dirección en su web oficial.", href: "https://www.google.com/maps/search/?api=1&query=Consulate+General+of+Uruguay+New+York" },
     { icon: "💊", name: "Farmacias", desc: "Farmacias cerca, en el mapa.", href: "https://www.google.com/maps/search/?api=1&query=pharmacy+New+York" },
     { icon: "🛂", name: "Encontrar mi consulado", desc: "Busca consulados en el mapa.", href: "https://www.google.com/maps/search/?api=1&query=consulate+New+York" }
   ],

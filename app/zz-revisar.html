@@ -31,6 +31,7 @@
   const R = { global: [], ciudades: {} };
   const PAISES = ["Argentina", "Brasil", "Chile", "Colombia", "España", "Italia", "México", "Perú", "Uruguay", "Estados Unidos"];
   const ANFITRION = { caba: "Argentina", rio: "Brasil", bogota: "Colombia", madrid: "España", barcelona: "España", roma: "Italia", nuevayork: "Estados Unidos", estambul: "Turquía", dubai: "Emiratos Árabes Unidos", singapur: "Singapur", seul: "Corea del Sur", cdmx: "México" };
+  const FUENTE = /wikipedia|wikivoyage|wikidata|openstreetmap|según la fuente/i;
   const HORA = /\d{1,2}( ?h\b|:\d\d| de la)|\blas \d{1,2}\b(?! horas)|\bde \d{1,2} a \d{1,2}\b(?! (días|años|horas|°))/;
   const SALUD = /sin tacc|cel[ií]ac|gluten|\bvegan|\bvegetarian|kosher|halal|alerg|lactosa|remedio|medicament/i;
   const dist = (a, b) => { const r = Math.PI / 180, dl = (b[0] - a[0]) * r, dn = (b[1] - a[1]) * r;
@@ -121,9 +122,10 @@
     r.datos.porCategoria = city.categories.map(k => k.name + " " + P.filter(p => p.cat === k.id).length).join(" · ");
 
     /* Consulados */
-    const cons = (Z.help || []).filter(h => h.type === "consul");
+    /* Sin sede cargada, vale un canal "Embajada/Consulado de …" que diga cuál atiende o cómo buscarla. */
+    const cons = (Z.help || []).filter(h => h.type === "consul").concat((Z.channels || []).filter(c => /embajada|consulado/i.test(c.name)));
     PAISES.forEach(pais => { if (ANFITRION[id] === pais) return;
-      if (!cons.some(h => norm(h.name).indexOf(norm(pais)) === 0 || norm(h.name).indexOf(norm(pais) + " ") > -1)) mal("Consulados que faltan", pais); });
+      if (!cons.some(h => norm(h.name).indexOf(norm(pais)) === 0 || norm(h.name).indexOf(norm(pais) + " ") > -1 || norm(h.name).indexOf(" de " + norm(pais)) > -1 || norm(h.name).indexOf(" del " + norm(pais)) > -1)) mal("Consulados que faltan", pais); });
     ["info", "policia", "salud"].forEach(t => { const n = (Z.help || []).filter(h => h.type === t).length; if (n < 1) mal("Ayuda: falta un tipo de punto", t); });
     (Z.help || []).forEach(h => {
       if (!h.ll) mal("Puntos de ayuda sin ubicación", h.name);
@@ -136,6 +138,8 @@
     const visto = new Set();
     const mirar = (t, camino) => {
       if (HORA.test(t)) { const m = t.match(new RegExp(".{0,30}" + HORA.source + ".{0,20}")); const k = camino.replace(/\.\d+/g, "[]") + " | " + (m ? m[0] : t.slice(0, 60)); if (!visto.has(k)) { visto.add(k); ojo("Posibles horarios exactos (mirar a mano)", k); } }
+      /* Fuentes a la vista (tarjeta #285): la fuente va en docs/fuentes-<id>.md, nunca en un texto que ve el viajero. */
+      if (FUENTE.test(t) && !/fuente|link|href|url|img|foto/i.test(camino)) mal("Textos que nombran la fuente (va en docs/fuentes, no en la app)", camino + " | " + t.slice(0, 90));
       if (/(^|[^&])#\s?\d/.test(t) && /tel|llam|marc/i.test(t)) ojo("Textos con # cerca de un teléfono", camino + " | " + t.slice(0, 80));
     };
     P.forEach(p => {
@@ -148,6 +152,17 @@
     const Xs = Object.assign({}, X); delete Xs.photos; delete Xs.stations;
     textos(Xs, id + "-extra", mirar);
     textos(Z, id + "-zones", mirar);
+
+    /* Info completa (tarjeta #285): lo mínimo de cada pestaña, para que ninguna ciudad quede a medias. */
+    const minimo = (n, min, que) => { if (n < min) mal("Info incompleta", que + ": " + n + " (mínimo " + min + ")"); };
+    minimo((X.events || []).length, 6, "Calendario: fechas");
+    minimo((LOC.apps || []).reduce((s, g) => s + g[2].length, 0), 6, "Apps útiles");
+    minimo((city.emergencies || []).length, 4, "Teléfonos de emergencia");
+    minimo((LOC.frases || []).length, 10, "Frases");
+    minimo((LOC.aerolineas || []).length, 10, "Aerolíneas para el check-in");
+    minimo((city.safety || []).length, 4, "Seguridad: bloques");
+    if (LOC.autos && !(LOC.autos.acts || []).length) mal("Info incompleta", "Alquiler de auto sin botones de agencias");
+    if ((city.subte || []).length && !(city.transport || []).some(b => b.title === (LOC.metro || "Subte") || b.icon === "🚇")) mal("Transporte", "Las líneas no se ven: ningún bloque de Moverse se llama como LOC.metro ni tiene 🚇");
 
     /* Transporte */
     if (!(city.subte || []).length) ojo("Transporte", "No hay líneas en city.subte");

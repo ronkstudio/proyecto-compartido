@@ -62,18 +62,29 @@
     /* Alquiler de auto: no conviene dentro de la ciudad. */
     autos: {
       intro: "Dentro de la ciudad conviene el metro, los colectivos y los taxis: el tránsito es pesado y estacionar es complicado.",
-      acts: [],
-      tips: ["Para manejar, consultá en la web oficial del gobierno qué licencia piden a los visitantes.",
-        "Preguntá en la agencia cómo se cobran los peajes."]
+      acts: [
+        ["🚗", "Lotte Rent-a-car", "https://www.lotterentacar.net/", "Web oficial para alquilar"],
+        ["🚗", "SK Rent-a-car", "https://www.skcarrental.com/", "Web oficial para alquilar"],
+        ["🚗", "Sixt Corea", "https://www.sixt.co.kr/", "Web oficial para alquilar"]
+      ],
+      tips: ["En Corea del Sur se maneja por la derecha.",
+        "Para manejar, consultá en la web oficial del gobierno qué licencia piden a los visitantes.",
+        "Preguntá en la agencia cómo se cobran los peajes.",
+        "Antes de salir, revisá el auto y sacale fotos: si tiene algún golpe, que quede anotado en el contrato."]
     },
-    /* Apps útiles: número del App Store y nombre en Google Play, los mismos que usan las otras ciudades. */
+    /* Apps útiles: número del App Store y nombre en Google Play revisados uno por uno el 3/12/2026. */
     apps: [
       ["🚕", "Para moverse", [
+        ["Naver Map", "El mapa más usado en Corea: recorridos en metro, colectivo y a pie, con opción en inglés.", 311867728, "com.nhn.android.nmap"],
+        ["KakaoMap", "Otro mapa coreano muy completo para moverte en transporte público.", 304608425, "net.daum.android.map"],
+        ["Kakao T", "La app de taxis más usada en Corea.", 981110422, "com.kakao.taxi"],
         ["Citymapper", "Cómo llegar en metro, colectivo o a pie, paso a paso.", 469463298, "com.citymapper.app.release"],
-        ["Google Maps", "Recorridos en metro, colectivo y a pie.", 585027354, "com.google.android.apps.maps"]
+        ["Google Maps", "Sirve para el transporte público, pero en Corea no da recorridos a pie ni en auto.", 585027354, "com.google.android.apps.maps"]
       ]],
       ["💬", "Para comunicarse", [
-        ["Google Traductor", "Traduce carteles y menús con la cámara.", 414706506, "com.google.android.apps.translate"]
+        ["Papago", "Traductor coreano muy usado: traduce texto, voz y carteles con la cámara.", 1147874819, "com.naver.labs.translator"],
+        ["Google Traductor", "Traduce carteles y menús con la cámara.", 414706506, "com.google.android.apps.translate"],
+        ["WhatsApp", "Para hablar con tu alojamiento y con quien viajás.", 310633997, "com.whatsapp"]
       ]]
     ],
     /* Paros y cortes: dónde fijarse antes de salir. */
@@ -96,7 +107,12 @@
     ["Qatar Airways", "https://www.qatarairways.com/"],
     ["Emirates", "https://www.emirates.com/"],
     ["Turkish Airlines", "https://www.turkishairlines.com/"],
-    ["Lufthansa", "https://www.lufthansa.com/"]
+    ["Lufthansa", "https://www.lufthansa.com/"],
+    ["Air France", "https://wwws.airfrance.fr/check-in"],
+    ["KLM", "https://www.klm.com/check-in"],
+    ["Delta", "https://www.delta.com/us/en/check-in-security/overview"],
+    ["United", "https://www.united.com/en/us/checkin"],
+    ["Singapore Airlines", "https://www.singaporeair.com/en_UK/us/travel-info/check-in/"]
     ],
     vueloAeropuertos: "Seúl tiene dos aeropuertos: Incheon (ICN), a unos 48 km al oeste y principal para vuelos internacionales, y Gimpo (GMP), más cerca del centro.",
     /* Frases útiles (Wikivoyage, Korean phrasebook). */
@@ -109,7 +125,9 @@
     ["Igeoseun eolmaimnikka?", "¿Cuánto cuesta esto?"],
     ["Hwajangsiri eodie itseumnikka?", "¿Dónde está el baño?"],
     ["Ihaega an gamnida", "No entiendo"],
-    ["Dowajuseyo!", "¡Ayuda!"]
+    ["Dowajuseyo!", "¡Ayuda!"],
+    ["Ne", "Sí"],
+    ["Aniyo", "No"]
     ],
     /* Aviso de bienvenida: qué hay en Info */
     aviso: ["🛬 Cómo llegar desde el aeropuerto de Incheon a tu alojamiento", "💳 Cómo pagar el transporte con la tarjeta T-money", "🛂 Entrada: qué necesitás según tu pasaporte",

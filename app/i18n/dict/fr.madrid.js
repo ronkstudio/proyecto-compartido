@@ -115,7 +115,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "También hay bicis y monopatines eléctricos de empresas privadas, por app. Andá por los carriles bici y con cuidado.": "Il y a aussi des vélos et trottinettes électriques de sociétés privées, par appli. Roulez sur les pistes cyclables et prudemment.",
 "Policía Municipal": "Police municipale",
 "Guardia Civil": "Guardia Civil (gendarmerie)",
-"Turismo de Madrid: ayuda al turista si te roban o perdés documentos": "Tourisme de Madrid : aide aux touristes en cas de vol ou de perte de papiers",
+"Turismo de Madrid: información turística (para emergencias de turistas, llamá al 010)": "Office du tourisme de Madrid : informations touristiques (pour les urgences des touristes, appelez le 010)",
 "Información de la ciudad (desde fuera de Madrid, +34 91 480 00 10)": "Informations municipales (hors de Madrid, +34 91 480 00 10)",
 "Pasa sobre todo en el metro (en las líneas 1, 2 y 3 y en la estación Sol), en la Puerta del Sol, la Gran Vía, la Plaza Mayor y el Rastro.": "Cela arrive surtout dans le métro (lignes 1, 2 et 3 et station Sol), à la Puerta del Sol, sur la Gran Vía, la Plaza Mayor et au Rastro.",
 "Llevá la mochila adelante y los bolsillos cerrados, sobre todo al subir y bajar del metro y en las escaleras mecánicas.": "Portez le sac à dos devant et les poches fermées, surtout en montant et descendant du métro et dans les escalators.",

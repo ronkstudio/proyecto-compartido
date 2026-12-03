@@ -151,7 +151,8 @@ window.CITY_DATA.nuevayork = {
   emergencies: [
     { n: "911", t: "Policía, ambulancia y bomberos" },
     { n: "311", t: "Información y reclamos de la ciudad (no es para emergencias)" },
-    { n: "988", t: "Línea de ayuda en crisis de salud mental" }
+    { n: "988", t: "Línea de ayuda en crisis de salud mental" },
+    { n: "1-800-222-1222", t: "Centro de toxicología: intoxicaciones y envenenamientos" }
   ],
   safety: [
     { icon: "✅", title: "Una ciudad segura para recorrer", tone: "ok", items: [

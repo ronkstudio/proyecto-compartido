@@ -262,7 +262,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Respirando verde": "呼吸绿意",
 "4 parques": "4座公园",
 "Neoyorquino honorario": "荣誉纽约客",
-"Año Nuevo lunar": "农历新年",
 "Desfiles, dragones y petardos en Chinatown y en Flushing, Queens.": "唐人街和皇后区法拉盛的游行、舞龙和鞭炮。",
 "17 de marzo": "3月17日",
 "Desfile de San Patricio": "圣帕特里克节游行",
@@ -816,5 +815,8 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Central Park, a la altura de la calle 65": "中央公园，65街附近",
 "Octava Avenida y calle 33": "第八大道与33街",
 "Jazz, bares y Broadway": "爵士、酒吧和百老汇",
-"Puentes, parques, pizza y barrios con vida. Tocá cada parada para ver el detalle.": "桥梁、公园、披萨和热闹的街区。点击每一站查看详情。"
+"Puentes, parques, pizza y barrios con vida. Tocá cada parada para ver el detalle.": "桥梁、公园、披萨和热闹的街区。点击每一站查看详情。",
+"Centro de toxicología: intoxicaciones y envenenamientos": "毒物控制中心：中毒求助",
+"En Estados Unidos se maneja por la derecha.": "美国靠右行驶。",
+"Para pedir y pagar los taxis amarillos desde el celular.": "用手机叫黄色出租车并付款。"
 });

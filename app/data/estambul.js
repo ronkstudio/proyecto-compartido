@@ -103,9 +103,9 @@ window.CITY_DATA.estambul = {
   transport: [
     { icon: "💳", title: "Cómo pagar: lo primero", items: [
       { t: "Istanbulkart", d: "Es una tarjeta sin contacto que sirve para buses, metro, tranvías, Marmaray y ferris de la ciudad. Se compra con un depósito que no se devuelve y se recarga como un monedero." },
-      { t: "Una tarjeta para varios", d: "La tarjeta para turistas puede usarla más de una persona, hasta cinco, según la fuente. Pagá cada pasaje apoyándola en el lector." },
+      { t: "Una tarjeta para varios", d: "Una misma tarjeta sirve para varias personas que viajan juntas: pagá cada pasaje apoyándola una vez por persona en el lector." },
       { t: "Dónde comprarla", d: "En máquinas de las estaciones y en kioscos. Las máquinas aceptan efectivo y tarjeta; probá varias si una falla." },
-      { t: "Última revisión", d: "2 de diciembre de 2026 (Wikipedia: Istanbulkart y Public transport in Istanbul). Para saber cuánto cuesta hoy, mirá los carteles de la estación o la app oficial: los valores cambian seguido por la inflación." }
+      { t: "Cuánto cuesta", d: "Mirá los carteles de la estación o la app oficial: los valores cambian seguido por la inflación." }
     ] },
     { icon: "🚇", title: "Metro y tranvía", items: [
       { t: "Dos lados sin conexión directa", d: "Las líneas del lado europeo y las del asiático no se unen entre sí: se conectan con el Marmaray, que cruza el estrecho por un túnel." },
@@ -137,9 +137,10 @@ window.CITY_DATA.estambul = {
 
   /* ───────────── SEGURIDAD ───────────── */
   emergencies: [
-    { n: "112", t: "Emergencias (policía, ambulancia, bomberos)" },
-    { n: "155", t: "Policía" },
-    { n: "110", t: "Bomberos" }
+    { n: "112", t: "Número único de emergencias (policía, ambulancia, bomberos)" },
+    { n: "155", t: "Policía: también te pasa al 112" },
+    { n: "110", t: "Bomberos: también te pasa al 112" },
+    { n: "157", t: "Línea de atención a extranjeros (YİMER)" }
   ],
   safety: [
     { icon: "✅", title: "Una ciudad turística muy visitada", tone: "ok", items: [

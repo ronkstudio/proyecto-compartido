@@ -259,7 +259,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "25 de abril": "4月25日",
 "Día de la Libertad": "自由日",
 "El aniversario de la Revolución de los Claveles, con un desfile popular por la Avenida da Liberdade y claveles rojos por todos lados.": "康乃馨革命纪念日，自由大道上有民众游行，到处是红色康乃馨。",
-"Abril o mayo": "4月或5月",
 "IndieLisboa": "IndieLisboa",
 "El festival de cine independiente de la ciudad.": "城市独立电影节。",
 "Todo junio": "整个六月",

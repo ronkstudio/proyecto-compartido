@@ -491,5 +491,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un cine en Reforma y Juárez. Ubicación y tipo tomados de OpenStreetMap; el nivel de precio es una estimación por el tipo de lugar y la zona.": "Reforma 和 Juárez 区的一家电影院。位置和类型取自 OpenStreetMap；价位是根据场所类型和所在区域估计的。",
 "Un cine en Roma y Condesa. Ubicación y tipo tomados de OpenStreetMap; el nivel de precio es una estimación por el tipo de lugar y la zona.": "Roma 和 Condesa 区的一家电影院。位置和类型取自 OpenStreetMap；价位是根据场所类型和所在区域估计的。",
 "Un cine en Polanco y Chapultepec. Ubicación y tipo tomados de OpenStreetMap; el nivel de precio es una estimación por el tipo de lugar y la zona.": "Polanco 和 Chapultepec 区的一家电影院。位置和类型取自 OpenStreetMap；价位是根据场所类型和所在区域估计的。",
-"Un cine en Coyoacán y San Ángel. Ubicación y tipo tomados de OpenStreetMap; el nivel de precio es una estimación por el tipo de lugar y la zona.": "Coyoacán 和 San Ángel 区的一家电影院。位置和类型取自 OpenStreetMap；价位是根据场所类型和所在区域估计的。"
+"Un cine en Coyoacán y San Ángel. Ubicación y tipo tomados de OpenStreetMap; el nivel de precio es una estimación por el tipo de lugar y la zona.": "Coyoacán 和 San Ángel 区的一家电影院。位置和类型取自 OpenStreetMap；价位是根据场所类型和所在区域估计的。",
+"La guía incluye lugares con fuente: Wikipedia, OpenStreetMap y webs oficiales. Cada ficha dice de dónde sale.": "本指南收录的地点都有来源：维基百科、OpenStreetMap 和官方网站。每个条目都注明了出处。"
 });

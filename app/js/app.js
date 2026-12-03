@@ -874,10 +874,15 @@
     if (tab === "apps") {
       body = appsHtml();
     } else if (tab === "moverse") {
-      const lines = '<div class="lines">' + (city.subte || []).map(l => '<div class="line"><span class="line-dot" style="--c:' + l.color + '">' + l.line + "</span><span><b>" + esc(l.route) + "</b><span>" + esc(l.useful) + "</span></span></div>").join("") + "</div>";
+      const subte = city.subte || [];
+      /* Si algún nombre de línea es largo ("Línea 1", "Bakerloo"), el nombre va en una etiqueta arriba del recorrido y no en el círculo (tarjeta #285). */
+      const largos = subte.some(l => String(l.line).length > 3);
+      const lines = '<div class="lines' + (largos ? " largos" : "") + '">' + subte.map(l => '<div class="line"><span class="line-dot" style="--c:' + l.color + '">' + l.line + "</span><span><b>" + esc(l.route) + "</b><span>" + esc(l.useful) + "</span></span></div>").join("") + "</div>";
+      /* Las líneas van en el bloque que se llama como el metro de la ciudad; si ninguno se llama así, en el primero con 🚇 (tarjeta #285). */
+      const bloqueLineas = city.transport.find(b => b.title === METRO) || city.transport.find(b => b.icon === "🚇");
       body = '<form class="route" id="route-form"><label for="route-to">¿A dónde querés ir?</label><div class="search"><input id="route-to" name="to" required placeholder="' + esc(LOC.rutaEj2 || LOC.rutaEj || "Ej.: Teatro Colón, Caminito, Aeroparque…") + '" autocomplete="off"><button>Cómo llegar</button></div><p class="hint">Abre Google Maps con el recorrido en transporte público desde donde estás.</p></form>' +
         /* Las líneas (city.subte) se dibujan dentro del bloque de transporte que lleva el nombre del metro de la ciudad (LOC.metro; en Buenos Aires, "Subte"). */
-        '<div class="blocks">' + city.transport.map((b, i) => blockHtml({ icon: b.icon, title: b.title, items: b.items, extra: b.title === METRO ? lines : "" }, i < 2)).join("") + "</div>" +
+        '<div class="blocks">' + city.transport.map((b, i) => blockHtml({ icon: b.icon, title: b.title, items: b.items, extra: b === bloqueLineas ? lines : "" }, i < 2)).join("") + "</div>" +
         /* Alquiler de auto (tarjeta #185): un botón por agencia que abre su web oficial, y consejos de la ciudad. Datos en data/<ciudad>-local.js (LOC.autos). */
         (LOC.autos ? '<section class="section autos">' + head("🚙 Alquiler de auto") + '<p class="hint">' + esc(LOC.autos.intro || "") + "</p>" +
           '<div class="acts">' + LOC.autos.acts.map(a => act(a[0], a[1], a[2], a[3])).join("") + "</div>" + tips(LOC.autos.tips || []) + "</section>" : "");
@@ -1255,7 +1260,7 @@
         '<dl class="facts">' +
           "<div><dt>" + (p.inCity ? "Dirección" : "Distancia") + "</dt><dd>" + esc(p.address) + "</dd></div>" +
           (p.price != null ? "<div><dt>Precio</dt><dd>" + (p.price ? "$$$$".slice(0, p.price) + " · " : "") + PRICE_WORD[p.price] + (p.cat === "dormir" ? " (por noche)" : "") + "</dd></div>" : "") +
-          (ns ? "<div><dt>" + esc(METRO) + "</dt><dd>" + (ns.d <= 1.2 ? '<span class="line-dot sm" style="--c:' + (lineColor[ns.s.line] || "#888") + '">' + ns.s.line + "</span> " + esc(ns.s.name) + " · a " + fmtKm(ns.d) : esc(LOC.sinEstacion || "Sin estación cerca: mejor colectivo, taxi o app")) + "</dd></div>" : "") +
+          (ns ? "<div><dt>" + esc(METRO) + "</dt><dd>" + (ns.d <= 1.2 ? '<span class="line-dot sm' + (String(ns.s.line).length > 3 ? " largo" : "") + '" style="--c:' + (lineColor[ns.s.line] || "#888") + '">' + ns.s.line + "</span> " + esc(ns.s.name) + " · a " + fmtKm(ns.d) : esc(LOC.sinEstacion || "Sin estación cerca: mejor colectivo, taxi o app")) + "</dd></div>" : "") +
           (d ? "<div><dt>Desde vos</dt><dd>a " + d + " en línea recta</dd></div>" : "") +
         "</dl>" +
         (p.tags && p.tags.length ? '<div class="tags">' + p.tags.map(t => '<button data-go="' + attr({ q: t }) + '">' + esc(t) + "</button>").join("") + "</div>" : "") +

@@ -59,14 +59,14 @@
 59|Monotrilho da Palm
 60|Da entrada da ilha, na estação Palm Gateway, sai um monotrilho que percorre a Palm Jumeirah.
 61|Mais linhas a caminho
-62|Segundo a Wikipédia, a Linha Azul abriria em 2029 e a Dourada em 2032: por ora use só as duas atuais.
+62|Há linhas novas em construção: por enquanto funcionam só a Vermelha e a Verde.
 63|Abras e ônibus aquáticos
 64|Cruzar o Creek
 65|Os abras são os barcos de madeira tradicionais que cruzam o Creek entre Bur Dubai e Deira. É um passeio curto e muito barato; paga-se com o cartão Nol ou em dinheiro, conforme o cais.
 66|Ônibus aquáticos
 67|O cartão Nol também serve nos ônibus aquáticos da autoridade de transporte.
 68|Dubai International (DXB)
-69|É o principal aeroporto da cidade e, segundo a Wikipédia, o mais movimentado do mundo em passageiros internacionais. A Linha Vermelha do metrô chega aos terminais 1 e 3.
+69|É o principal aeroporto da cidade e um dos mais movimentados do mundo em passageiros internacionais. A Linha Vermelha do metrô chega aos terminais 1 e 3.
 70|Al Maktoum (DWC)
 71|Há um segundo aeroporto, Al Maktoum International, ao sul, com a Linha Vermelha em extensão. Confira de qual sai o seu voo e como chegar antes de sair.
 72|Use só os táxis oficiais da fila do aeroporto ou um aplicativo; não aceite ofertas de motoristas que abordam você no saguão.
@@ -88,12 +88,12 @@
 88|Mendigar é crime em Dubai; não dê dinheiro a quem pede na rua e avise a polícia se te incomodarem.
 89|Há normas rígidas sobre álcool, drogas e medicamentos: antes de viajar, veja o site oficial do governo dos Emirados (u.ae) e o da sua embaixada.
 90|Calor e clima
-91|Segundo a Wikipédia, o verão vai do fim de abril ao início de outubro, com calor extremo e muita umidade; julho e agosto são os mais quentes.
+91|O verão vai do fim de abril ao início de outubro, com calor extremo e muita umidade; julho e agosto são os mais quentes.
 92|Beba água com frequência, use protetor solar e evite caminhar ao meio-dia no verão.
 93|O inverno é agradável, mas às vezes chove forte e alaga: siga as indicações das autoridades.
 94|Para entrar nos Emirados
 95|Os cidadãos de alguns países entram sem visto; os demais precisam tirar um visto on-line pelos serviços do governo ou pela companhia aérea. Confira o seu caso no site oficial do governo (u.ae) antes de comprar passagens.
-96|Segundo a Wikipédia, o passaporte precisa estar válido por pelo menos 6 meses.
+96|O passaporte precisa ter validade de pelo menos 6 meses.
 97|Há sites que cobram a mais por trâmites de visto: use só o site oficial do governo.
 98|Dirham dos Emirados (AED).
 99|Paga-se com cartão em quase todo lugar; em souks e barracas pequenas convém ter dinheiro.
@@ -101,7 +101,7 @@
 101|Em restaurantes costuma-se deixar gorjeta; pergunte se a conta já inclui o serviço.
 102|Nos souks regateia-se; em lojas de preço fixo e em shopping centers, não.
 103|Vestimenta
-104|Segundo a Wikipédia, a roupa tradicional cobre grande parte do corpo por razões de clima e religião. Como visitante, evite roupas muito curtas em espaços públicos.
+104|A roupa tradicional cobre grande parte do corpo por razões de clima e religião. Como visitante, evite roupas muito curtas em espaços públicos.
 105|A saudação mais comum é "As-salamu alaykum" (a paz esteja contigo), e responde-se "Wa alaykum as-salam".
 106|Ramadã
 107|Durante o Ramadã, come-se e bebe-se com mais discrição na rua durante o dia, e os horários de muitos locais mudam. Confira as datas de cada ano.
@@ -163,7 +163,7 @@
 163|💳 Como pagar o transporte com o cartão Nol
 164|🌡️ Calor e costumes nos Emirados
 165|Dubai Tourism (escritório de turismo)
-166|Escritório do órgão de turismo de Dubai que consta no OpenStreetMap; confirme antes de ir se atende ao público.
+166|Escritório do órgão de turismo de Dubai; confirme antes de ir se atende o público.
 167|Delegacia de Al Muraqqabat
 168|Delegacia de Naif
 169|Delegacia de Bur Dubai
@@ -202,7 +202,7 @@
 202|Um shopping com tudo
 203|2 shoppings
 204|Dubaiota honorário
-205|Passaporte válido (segundo a Wikipédia, com pelo menos 6 meses de validade) e uma cópia no celular
+205|Passaporte válido (com pelo menos 6 meses de validade) e uma cópia no celular
 206|Verificar no site oficial do governo dos Emirados (u.ae) se você precisa de visto de acordo com o seu passaporte
 207|Conferir as regras sobre álcool, drogas e medicamentos no site oficial do governo e da sua embaixada
 208|Usar roupas que cubram ombros e joelhos em mesquitas, souks e shoppings
@@ -228,417 +228,417 @@
 228|Caminhar pelo bairro histórico de Al Fahidi, em Bur Dubai
 229|A fonte coreografada do lago Burj Khalifa, em Downtown Dubai
 230|Caminhar pelo calçadão junto ao canal de Dubai Marina
-231|Arranha-céu de cerca de 830 m, a estrutura mais alta do mundo segundo a Wikipédia, projetado por Skidmore, Owings & Merrill. Há um mirante no edifício. O nível de preço é uma estimativa com base no ingresso do mirante.
+231|Arranha-céu de cerca de 830 m, a estrutura mais alta do mundo, projetado por Skidmore, Owings & Merrill. Há um mirante no edifício. O nível de preço é uma estimativa pela entrada no mirante.
 232|Veja no site oficial como reservar o mirante com antecedência e qual é o melhor horário para ir.
-233|Um sistema de fontes coreografadas sobre o lago artificial Burj Khalifa, no centro de Downtown Dubai, projetado pela WET Design (Wikipédia). O nível de preço é uma estimativa: é visto do lado de fora.
+233|Um sistema de fontes coreografadas sobre o lago artificial Burj Khalifa, no centro de Downtown Dubai, projetado pela WET Design. O nível de preço é uma estimativa: é visto do lado de fora.
 234|Veja no site do Dubai Mall os horários das apresentações; fica ótimo visto do calçadão junto ao lago.
-235|Observatório, museu e monumento no Parque Zabeel, com a maior moldura do mundo segundo a Wikipédia: cerca de 150 m de altura e 95 m de largura. O nível de preço é uma estimativa com base no ingresso.
+235|Observatório, museu e monumento no Parque Zabeel, em forma de moldura gigante: cerca de 150 m de altura e 95 m de largura. O nível de preço é uma estimativa pela entrada.
 236|Confirme no site oficial como comprar o ingresso.
-237|Museu de sete andares no Distrito Financeiro sobre ciência, tecnologia e inovação, em um edifício em forma de toro e com janelas que trazem um poema em árabe (Wikipédia). O nível de preço é uma estimativa com base no ingresso.
+237|Museu de sete andares no Distrito Financeiro sobre ciência, tecnologia e inovação, em um edifício em forma de toro e com janelas que trazem um poema em árabe. O nível de preço é uma estimativa com base no ingresso.
 238|Compre o ingresso com antecedência no site oficial.
-239|Teatro de cerca de 2.000 lugares no Distrito da Ópera, em Downtown Dubai, para teatro, ópera, balé e shows (Wikipédia). O nível de preço é uma estimativa com base em um ingresso de espetáculo.
+239|Teatro de cerca de 2.000 lugares no Distrito da Ópera, em Downtown Dubai, para teatro, ópera, balé e shows. O nível de preço é uma estimativa com base em um ingresso de espetáculo.
 240|Veja a programação no site oficial e reserve com antecedência.
-241|Hotel de luxo da Jumeirah, um dos mais altos do mundo segundo a Wikipédia e símbolo da cidade. Vê-se muito bem da praia pública vizinha. Como lugar para visitar por dentro, é um nível de preço estimado.
+241|Hotel de luxo de Jumeirah, um dos mais altos do mundo e símbolo da cidade. Fica muito bonito visto da praia pública vizinha. Para visitar por dentro, o nível de preço é estimado.
 242|Tire as fotos da praia de Jumeirah: entrar no hotel é só para hóspedes e reservas.
 243|ícone
-244|Mesquita construída entre 1975 e 1979 que combina estilos islâmicos históricos como o fatímida (Wikipédia). O nível de preço é uma estimativa.
+244|Mesquita construída entre 1975 e 1979 que combina estilos islâmicos históricos como o fatímida. O nível de preço é uma estimativa.
 245|Cubra ombros e joelhos, e confirme no site oficial como funcionam as visitas guiadas.
-246|Mesquita em Bur Dubai, entre o souk têxtil e o Museu de Dubai, construída originalmente em 1900 e reconstruída depois (Wikipédia). O nível de preço é uma estimativa: vê-se do lado de fora.
+246|Mesquita em Bur Dubai, entre o souk têxtil e o Museu de Dubai, construída originalmente em 1900 e reconstruída depois. O nível de preço é uma estimativa: vê-se do lado de fora.
 247|Respeite os horários de oração e vista-se com respeito.
 248|histórico
-249|O bairro histórico de Al Fahidi, também chamado de Al Bastakiya, é um distrito histórico de Dubai (Wikipédia). Caminhar por ele não custa nada.
+249|O bairro histórico de Al Fahidi, também chamado de Al Bastakiya, é um distrito histórico de Dubai. Caminhar por ele não custa nada.
 250|Combine com o Museu de Dubai e o museu do café, que ficam na mesma região.
 251|bairro histórico
-252|O museu principal da cidade, dentro do forte Al Fahidi, construído em 1787 e o edifício mais antigo que se conserva em Dubai (Wikipédia). O nível de preço é uma estimativa.
+252|O museu principal da cidade, dentro do forte Al Fahidi, construído em 1787 e o edifício mais antigo que se conserva em Dubai. O nível de preço é uma estimativa.
 253|Confirme no site oficial se está aberto e como entrar antes de ir.
-254|Museu na antiga Casa da União que reúne e preserva a história da fundação dos Emirados (Wikipédia). O nível de preço é uma estimativa com base no ingresso.
+254|Museu na antiga Casa da União que reúne e preserva a história da fundação dos Emirados. O nível de preço é uma estimativa com base no ingresso.
 255|Veja no site oficial como comprar o ingresso.
 256|fundação do país
-257|Uma rotatória em Deira com uma torre do relógio, que um jornal britânico incluiu entre os monumentos mais bonitos do mundo segundo a Wikipédia. Pode ser vista de graça.
+257|Uma rotatória em Deira com uma torre do relógio, que um jornal britânico incluiu entre os monumentos mais bonitos do mundo. Dá para ver de graça.
 258|Combine com os souks de Deira, que ficam por perto.
-259|O maior resort de Dubai, com mais de 40 hectares de jardins e design de cidade árabe tradicional, com três hotéis boutique (Wikipédia). O nível de preço é uma estimativa: passear pelo souk não se paga.
+259|O maior resort de Dubai, com mais de 40 hectares de jardins e design de cidade árabe tradicional, com três hotéis boutique. O nível de preço é uma estimativa: passear pelo souk não se paga.
 260|Veja no mapa como chegar.
-261|Souk em Downtown Dubai, bem em frente ao Burj Khalifa, construído em 2008 (Wikipédia). Caminhar por ele não custa nada.
+261|Souk em Downtown Dubai, bem em frente ao Burj Khalifa, construído em 2008. Caminhar por ele não custa nada.
 262|Bom lugar para ver a fonte de um terraço.
 263|Downtown
-264|Arquipélago de ilhas artificiais no Golfo Pérsico, em Jumeirah (Wikipédia). O nível de preço é uma estimativa: passear pela ilha não custa nada.
+264|Arquipélago de ilhas artificiais no Golfo Pérsico, em Jumeirah. O nível de preço é uma estimativa: passear pela ilha não custa nada.
 265|Suba no monotrilho em Palm Gateway para percorrê-la.
 266|ilha artificial
-267|Roda-gigante em Bluewaters Island, a mais alta do mundo segundo a Wikipédia, com 250 m de altura desde outubro de 2021. O nível de preço é uma estimativa com base no passeio.
+267|Roda-gigante em Bluewaters Island, a mais alta do mundo, com 250 m de altura. Confira no site se está funcionando antes de ir. O nível de preço é uma estimativa pelo passeio.
 268|Confirme no site oficial se está funcionando antes de ir.
 269|Bluewaters
-270|Ilha artificial a 400 m da costa de JBR, perto de Dubai Marina, com a roda-gigante Ain Dubai (Wikipédia). O nível de preço é uma estimativa: passear não custa nada.
+270|Ilha artificial a 400 m da costa de JBR, perto de Dubai Marina, com a roda-gigante Ain Dubai. O nível de preço é uma estimativa: passear não custa nada.
 271|Veja no mapa como chegar a partir de JBR.
-272|Distrito construído em torno de um canal artificial de 3 km na costa do Golfo Pérsico (Wikipédia). O nível de preço é uma estimativa: caminhar por ele não custa nada.
+272|Distrito construído em torno de um canal artificial de 3 km na costa do Golfo Pérsico. O nível de preço é uma estimativa: caminhar por ele não custa nada.
 273|Caminhe do pôr do sol até a noite, com calor mais baixo.
-274|Calçadão junto ao canal de Dubai Marina, que consta no OpenStreetMap como Marina Walk. O nível de preço é uma estimativa: caminhar não custa nada.
+274|Calçadão junto ao canal de Dubai Marina, conhecido como Marina Walk. O nível de preço é uma estimativa: caminhar não custa nada.
 275|Escolha o horário do pôr do sol para evitar o calor.
-276|Praia de areia branca na costa do Golfo Pérsico, que se estende ao sul do centro histórico até o cruzamento com Palm Jumeirah (Wikipédia). Nível de preço estimado: confirme se o setor tem acesso livre.
+276|Praia de areia branca na costa do Golfo Pérsico, que se estende ao sul do centro histórico até o cruzamento com Palm Jumeirah. Nível de preço estimado: confirme se o setor tem acesso livre.
 277|Leve protetor solar e água; vista-se com respeito fora da areia.
 278|areia branca
-279|Faixa de pedestres de 1,7 km no nível térreo do complexo Jumeirah Beach Residence, junto à praia (Wikipédia). Nível de preço estimado: caminhar não custa nada.
+279|Faixa de pedestres de 1,7 km no nível térreo do complexo Jumeirah Beach Residence, junto à praia. Nível de preço estimado: caminhar não custa nada.
 280|Combine com a praia pública de JBR.
-281|Distrito de arte e cultura em galpões da zona industrial de Al Quoz, com galerias e espaços culturais (Wikipédia). Nível de preço estimado: entrar nas galerias costuma ser grátis.
+281|Distrito de arte e cultura em galpões da zona industrial de Al Quoz, com galerias e espaços culturais. Nível de preço estimado: entrar nas galerias costuma ser grátis.
 282|Veja no site quais exposições estão em cartaz e como chegar de táxi.
 283|galerias
-284|Museu dedicado às espécies de camelos e à história tradicional do mundo árabe (Wikipédia). O nível de preço é uma estimativa.
+284|Museu dedicado às espécies de camelos e à história tradicional do mundo árabe. O nível de preço é uma estimativa.
 285|Confirme no local ou no site se está aberto.
-286|Museu sobre a história e a cultura do café, no bairro histórico de Al Fahidi (Wikipédia). O nível de preço é uma estimativa.
+286|Museu sobre a história e a cultura do café, no bairro histórico de Al Fahidi. O nível de preço é uma estimativa.
 287|Combine com o passeio por Al Fahidi.
-288|Museu dedicado inteiramente às moedas, em Al Bastakiya, Bur Dubai (Wikipédia). O nível de preço é uma estimativa.
+288|Museu dedicado inteiramente às moedas, em Al Bastakiya, Bur Dubai. O nível de preço é uma estimativa.
 289|Fica dentro da zona de Al Fahidi.
-290|Museu com uma mostra permanente sobre a pré-história do cinema (Wikipédia). O nível de preço é uma estimativa.
+290|Museu com uma mostra permanente sobre a pré-história do cinema. O nível de preço é uma estimativa.
 291|Confirme no site se está aberto.
-292|Museu dedicado ao poeta Al Oqaili, em sua antiga casa construída em 1923 na beira do Souk das Especiarias (Wikipédia). O nível de preço é uma estimativa.
+292|Museu dedicado ao poeta Al Oqaili, em sua antiga casa construída em 1923 na beira do Souk das Especiarias. O nível de preço é uma estimativa.
 293|Combina bem com o Souk das Especiarias.
-294|Edifício histórico às margens do Creek, em Al Shindagha, que foi residência do xeque Saeed bin Maktoum, antigo governante de Dubai (Wikipédia). O nível de preço é uma estimativa.
+294|Edifício histórico às margens do Creek, em Al Shindagha, que foi residência do xeque Saeed bin Maktoum, antigo governante de Dubai. O nível de preço é uma estimativa.
 295|casa histórica
-296|Local de culto da comunidade hindu de Dubai, em Jebel Ali (Wikipédia). O nível de preço é uma estimativa: visita-se sem ingresso.
+296|Local de culto da comunidade hindu de Dubai, em Jebel Ali. O nível de preço é uma estimativa: visita-se sem ingresso.
 297|Vista-se com respeito e confirme no local as regras de visita.
 298|hindu
-299|Paróquia católica do Vicariato Apostólico da Arábia do Sul, uma das duas igrejas católicas de Dubai (Wikipédia). O nível de preço é uma estimativa.
+299|Paróquia católica do Vicariato Apostólico da Arábia do Sul, uma das duas igrejas católicas de Dubai. O nível de preço é uma estimativa.
 300|Vista-se com respeito.
 301|católica
-302|Mesquita em Dubai que leva o nome de Umar ibn al-Khattab (Wikipédia). O nível de preço é uma estimativa: vê-se do lado de fora.
+302|Mesquita em Dubai que leva o nome de Umar ibn al-Khattab. O nível de preço é uma estimativa: vê-se do lado de fora.
 303|Vista-se com respeito e respeite os horários de oração.
-304|Ponte de pontões sobre o Creek, a primeira do tipo na região (Wikipédia). Atravessá-la não custa nada.
+304|Ponte de pontões sobre o Creek, a primeira do tipo na região. Atravessá-la não custa nada.
 305|Confirme no mapa por onde chegar a pé.
-306|Travessia viária e de pedestres do Creek, de Al Shindagha (Bur Dubai) a Al Ras (Deira) (Wikipédia). Atravessá-la não custa nada.
+306|Travessia viária e de pedestres do Creek, de Al Shindagha (Bur Dubai) a Al Ras (Deira). Atravessá-la não custa nada.
 307|Veja no mapa os acessos para pedestres.
-308|Entrada natural de água salgada do Golfo Pérsico, de cerca de 14 km terra adentro, que forma um porto natural (Wikipédia). Passear pela margem não custa nada.
+308|Entrada natural de água salgada do Golfo Pérsico, de cerca de 14 km terra adentro, que forma um porto natural. Passear pela margem não custa nada.
 309|Atravessa-se de abra entre Bur Dubai e Deira.
-310|Bairro do centro tradicional da cidade de Dubai, que foi renovado (Wikipédia). Caminhar por ele não custa nada.
+310|Bairro do centro tradicional da cidade de Dubai, que foi renovado. Caminhar por ele não custa nada.
 311|Combine com a casa do xeque Saeed.
-312|Sítio arqueológico da época abássida, do século X, no distrito de Jumeirah (Wikipédia). Nível de preço estimado.
+312|Sítio arqueológico da época abássida, do século X, no distrito de Jumeirah. Nível de preço estimado.
 313|Confirme se o sítio está aberto a visitas.
 314|arqueologia
 315|Abássida
-316|Museu no bairro histórico de Al Shindagha, às margens do Creek, um bairro que segundo a Wikipédia foi restaurado e onde viveu o governante de Dubai entre 1912 e 1958. Localização do OpenStreetMap; o nível de preço é uma estimativa.
+316|Museu no bairro histórico de Al Shindagha, às margens do Creek, um bairro restaurado onde viveu o governante de Dubai entre 1912 e 1958. O nível de preço é uma estimativa.
 317|Combine com a Casa do xeque Saeed Al Maktoum e um passeio pelo Creek, que ficam a poucos passos.
 318|Restaurantes com estrela Michelin e alta gastronomia
-319|Restaurante no 122º andar do Burj Khalifa, a 441,3 m de altura, entre os mais altos do mundo (Wikipédia). O nível de preço é uma estimativa com base no tipo de restaurante.
+319|Restaurante no 122º andar do Burj Khalifa, a 441,3 m de altura, entre os mais altos do mundo. O nível de preço é uma estimativa com base no tipo de restaurante.
 320|Reserve com antecedência no site oficial.
 321|122º andar
-322|Restaurante italiano com estrela Michelin, na área do Burj Khalifa (Wikipédia). O nível de preço é uma estimativa com base no tipo de restaurante.
+322|Restaurante italiano com estrela Michelin, na área do Burj Khalifa. O nível de preço é uma estimativa com base no tipo de restaurante.
 323|cozinha italiana
-324|Restaurante indiano com estrela Michelin em Dubai (Wikipedia). O nível de preço é uma estimativa pelo tipo de restaurante.
+324|Restaurante indiano com estrela Michelin em Dubai. O nível de preço é uma estimativa pelo tipo de restaurante.
 325|cozinha indiana
-326|Restaurante japonês com estrela Michelin em Dubai (Wikipedia). O nível de preço é uma estimativa pelo tipo de restaurante.
+326|Restaurante japonês com estrela Michelin em Dubai. O nível de preço é uma estimativa pelo tipo de restaurante.
 327|cozinha japonesa
-328|Restaurante com estrela Michelin em Dubai, do chef e fundador Solemann Haddad (Wikipedia). O nível de preço é uma estimativa pelo tipo de restaurante.
-329|Restaurante em Dubai do chef e dono Akmal Anuar, com uma estrela Michelin (Wikipedia). O nível de preço é uma estimativa pelo tipo de restaurante.
+328|Restaurante com estrela Michelin em Dubai, do chef e fundador Solemann Haddad. O nível de preço é uma estimativa pelo tipo de restaurante.
+329|Restaurante em Dubai do chef e dono Akmal Anuar, com uma estrela Michelin. O nível de preço é uma estimativa pelo tipo de restaurante.
 330|cozinha na lenha
-331|Um dhow (barco de madeira) real para 400 passageiros, com 51 m, que tem o recorde mundial de maior restaurante flutuante (Wikipedia). O nível de preço é uma estimativa pelo tipo de restaurante.
+331|Um dhow (barco de madeira) real para 400 passageiros, com 51 m, que tem o recorde mundial de maior restaurante flutuante. O nível de preço é uma estimativa pelo tipo de restaurante.
 332|Confira no site oficial como reservar.
-333|Um restaurante de cozinha internacional em Bur Dubai e Al Fahidi. Localização e tipo obtidos do OpenStreetMap; o nível de preço é uma estimativa pelo tipo de lugar e pela zona.
+333|Um restaurante de cozinha internacional em Bur Dubai e Al Fahidi.
 334|Veja o site deles para ver o cardápio atual e reservar.
 335|cozinha internacional
-336|Um restaurante de cozinha internacional em Deira. Localização e tipo obtidos do OpenStreetMap; o nível de preço é uma estimativa pelo tipo de lugar e pela zona.
+336|Um restaurante de cozinha internacional em Deira.
 337|Cozinha árabe e libanesa
-338|Um restaurante de cozinha árabe, libanesa ou do Oriente Médio em Deira. Localização e tipo obtidos do OpenStreetMap; o nível de preço é uma estimativa pelo tipo de lugar e pela zona.
+338|Um restaurante de cozinha árabe, libanesa ou do Oriente Médio em Deira.
 339|Peça pratos para compartilhar e pergunte o que a casa recomenda.
 340|pratos para compartilhar
-341|Um restaurante de cozinha internacional em Downtown Dubai. Localização e tipo obtidos do OpenStreetMap; o nível de preço é uma estimativa pelo tipo de lugar e pela zona.
-342|Um restaurante de cozinha árabe, libanesa ou do Oriente Médio em Downtown Dubai. Localização e tipo obtidos do OpenStreetMap; o nível de preço é uma estimativa pelo tipo de lugar e pela zona.
-343|Um restaurante de cozinha internacional em Business Bay e no Canal. Localização e tipo obtidos do OpenStreetMap; o nível de preço é uma estimativa pelo tipo de lugar e pela zona.
-344|Um restaurante de cozinha árabe, libanesa ou do Oriente Médio em Business Bay e no Canal. Localização e tipo obtidos do OpenStreetMap; o nível de preço é uma estimativa pelo tipo de lugar e pela zona.
-345|Um restaurante de cozinha árabe, libanesa ou do Oriente Médio em Jumeirah. Localização e tipo obtidos do OpenStreetMap; o nível de preço é uma estimativa pelo tipo de lugar e pela zona.
-346|Um restaurante de cozinha internacional em Jumeirah. Localização e tipo obtidos do OpenStreetMap; o nível de preço é uma estimativa pelo tipo de lugar e pela zona.
-347|Um restaurante de cozinha internacional em Dubai Marina e JBR. Localização e tipo obtidos do OpenStreetMap; o nível de preço é uma estimativa pelo tipo de lugar e pela zona.
-348|Um restaurante de cozinha árabe, libanesa ou do Oriente Médio em Dubai Marina e JBR. Localização e tipo obtidos do OpenStreetMap; o nível de preço é uma estimativa pelo tipo de lugar e pela zona.
-349|Um restaurante de cozinha internacional em Palm Jumeirah. Localização e tipo obtidos do OpenStreetMap; o nível de preço é uma estimativa pelo tipo de lugar e pela zona.
+341|Um restaurante de cozinha internacional em Downtown Dubai.
+342|Um restaurante de cozinha árabe, libanesa ou do Oriente Médio em Downtown Dubai.
+343|Um restaurante de cozinha internacional em Business Bay e no Canal.
+344|Um restaurante de cozinha árabe, libanesa ou do Oriente Médio em Business Bay e no Canal.
+345|Um restaurante de cozinha árabe, libanesa ou do Oriente Médio em Jumeirah.
+346|Um restaurante de cozinha internacional em Jumeirah.
+347|Um restaurante de cozinha internacional em Dubai Marina e JBR.
+348|Um restaurante de cozinha árabe, libanesa ou do Oriente Médio em Dubai Marina e JBR.
+349|Um restaurante de cozinha internacional em Palm Jumeirah.
 350|Cozinha indiana e paquistanesa
-351|Um restaurante de cozinha indiana ou paquistanesa em Palm Jumeirah. Localização e tipo obtidos do OpenStreetMap; o nível de preço é uma estimativa pelo tipo de lugar e pela zona.
+351|Um restaurante de cozinha indiana ou paquistanesa em Palm Jumeirah.
 352|Pergunte sobre o nível de picância antes de pedir.
-353|Um restaurante de cozinha indiana ou paquistanesa em Bur Dubai e Al Fahidi. Localização e tipo obtidos do OpenStreetMap; o nível de preço é uma estimativa pelo tipo de lugar e pela zona.
-354|Um restaurante de cozinha indiana ou paquistanesa em Deira. Localização e tipo obtidos do OpenStreetMap; o nível de preço é uma estimativa pelo tipo de lugar e pela zona.
-355|Um local de shawarma e comida árabe rápida em Bur Dubai e Al Fahidi. Localização e tipo obtidos do OpenStreetMap; o nível de preço é uma estimativa pelo tipo de lugar e pela zona.
+353|Um restaurante de cozinha indiana ou paquistanesa em Bur Dubai e Al Fahidi.
+354|Um restaurante de cozinha indiana ou paquistanesa em Deira.
+355|Um local de shawarma e comida árabe rápida em Bur Dubai e Al Fahidi.
 356|O shawarma se pede no balcão e se come em pé ou para viagem.
 357|comida árabe
-358|Um restaurante de cozinha árabe, libanesa ou do Oriente Médio em Bur Dubai e Al Fahidi. Localização e tipo obtidos do OpenStreetMap; o nível de preço é uma estimativa pelo tipo de lugar e pela zona.
-359|Um café em Bur Dubai e Al Fahidi para fazer uma pausa com café, chá e algo doce ou salgado. Localização e tipo obtidos do OpenStreetMap; o nível de preço é uma estimativa pelo tipo de lugar e pela zona.
+358|Um restaurante de cozinha árabe, libanesa ou do Oriente Médio em Bur Dubai e Al Fahidi.
+359|Um café em Bur Dubai e Al Fahidi para fazer uma pausa com café, chá e algo doce ou salgado.
 360|Veja no mapa ou no site deles o que servem hoje.
-361|Um café em Deira para fazer uma pausa com café, chá e algo doce ou salgado. Localização e tipo obtidos do OpenStreetMap; o nível de preço é uma estimativa pelo tipo de lugar e pela zona.
-362|Um café em Downtown Dubai para fazer uma pausa com café, chá e algo doce ou salgado. Localização e tipo obtidos do OpenStreetMap; o nível de preço é uma estimativa pelo tipo de lugar e pela zona.
-363|Um café em Business Bay e no Canal para fazer uma pausa com café, chá e algo doce ou salgado. Localização e tipo obtidos do OpenStreetMap; o nível de preço é uma estimativa pelo tipo de lugar e pela zona.
-364|Um café em Jumeirah para fazer uma pausa com café, chá e algo doce ou salgado. Localização e tipo obtidos do OpenStreetMap; o nível de preço é uma estimativa pelo tipo de lugar e pela zona.
-365|Um café em Dubai Marina e JBR para fazer uma pausa com café, chá e algo doce ou salgado. Localização e tipo obtidos do OpenStreetMap; o nível de preço é uma estimativa pelo tipo de lugar e pela zona.
-366|Um café em Palm Jumeirah para fazer uma pausa com café, chá e algo doce ou salgado. Localização e tipo obtidos do OpenStreetMap; o nível de preço é uma estimativa pelo tipo de lugar e pela zona.
+361|Um café em Deira para fazer uma pausa com café, chá e algo doce ou salgado.
+362|Um café em Downtown Dubai para fazer uma pausa com café, chá e algo doce ou salgado.
+363|Um café em Business Bay e no Canal para fazer uma pausa com café, chá e algo doce ou salgado.
+364|Um café em Jumeirah para fazer uma pausa com café, chá e algo doce ou salgado.
+365|Um café em Dubai Marina e JBR para fazer uma pausa com café, chá e algo doce ou salgado.
+366|Um café em Palm Jumeirah para fazer uma pausa com café, chá e algo doce ou salgado.
 367|Mais programas à noite
-368|Arena multiuso em City Walk, inaugurada em 6 de junho de 2019, com capacidade para 17.000 pessoas (Wikipedia). O nível de preço é uma estimativa por um ingresso.
-369|Um café com shisha (narguilé), desses que ficam abertos até tarde. Localização e tipo obtidos do OpenStreetMap; o nível de preço é uma estimativa pelo tipo de lugar e pela zona.
+368|Arena multiuso em City Walk, inaugurada em 6 de junho de 2019, com capacidade para 17.000 pessoas. O nível de preço é uma estimativa por um ingresso.
+369|Um café com shisha (narguilé), desses que ficam abertos até tarde.
 370|Se quiser experimentar, pergunte como funciona; confirme no site deles ou no mapa como está hoje.
 371|Bares de hotel e terraços
-372|Um bar em Bur Dubai e Al Fahidi para tomar algo à noite. Localização e tipo obtidos do OpenStreetMap; o nível de preço é uma estimativa pelo tipo de lugar e pela zona.
+372|Um bar em Bur Dubai e Al Fahidi para tomar algo à noite.
 373|Veja no site ou nas redes sociais deles em quais dias tem música; confira as regras de vestimenta e de idade.
-374|Um bar em Deira para tomar algo à noite. Localização e tipo obtidos do OpenStreetMap; o nível de preço é uma estimativa pelo tipo de lugar e pela zona.
-375|Um bar em Downtown Dubai para tomar algo à noite. Localização e tipo obtidos do OpenStreetMap; o nível de preço é uma estimativa pelo tipo de lugar e pela zona.
-376|Um bar em Business Bay e no Canal para tomar algo à noite. Localização e tipo obtidos do OpenStreetMap; o nível de preço é uma estimativa pelo tipo de lugar e pela zona.
-377|Um bar em Jumeirah para tomar algo à noite. Localização e tipo obtidos do OpenStreetMap; o nível de preço é uma estimativa pelo tipo de lugar e pela zona.
-378|Um bar em Dubai Marina e JBR para tomar algo à noite. Localização e tipo obtidos do OpenStreetMap; o nível de preço é uma estimativa pelo tipo de lugar e pela zona.
-379|Um bar em Palm Jumeirah para tomar algo à noite. Localização e tipo obtidos do OpenStreetMap; o nível de preço é uma estimativa pelo tipo de lugar e pela zona.
-380|A marina de Dubai foi construída em torno de um canal artificial ao longo de 3 km de costa (Wikipedia). Caminhar à beira da água à noite não custa nada.
+374|Um bar em Deira para tomar algo à noite.
+375|Um bar em Downtown Dubai para tomar algo à noite.
+376|Um bar em Business Bay e no Canal para tomar algo à noite.
+377|Um bar em Jumeirah para tomar algo à noite.
+378|Um bar em Dubai Marina e JBR para tomar algo à noite.
+379|Um bar em Palm Jumeirah para tomar algo à noite.
+380|A marina de Dubai foi construída em torno de um canal artificial ao longo de 3 km de costa. Caminhar à beira da água à noite não custa nada.
 381|Escolha um banco com vista para os barcos e fique um tempo; na região há muitos cafés e restaurantes para sentar.
-382|O passeio de Al Seef às margens do Creek, com vista para a água e para os barcos tradicionais. Caminhar por ele à noite não custa nada. Localização do OpenStreetMap (estação de transporte marítimo de Al Seef).
+382|O passeio de Al Seef às margens do Creek, com vista para a água e para os barcos tradicionais. Caminhar por ele à noite não custa nada.
 383|Combine com um jantar na região e volte de abra ou a pé.
-384|O Canal de Dubai tem trilhas para pedestres e ciclovias ao longo de 3,2 km e centenas de restaurantes em suas margens (Wikipedia). Passear à noite é grátis.
+384|O Canal de Dubai tem trilhas para pedestres e ciclovias ao longo de 3,2 km e centenas de restaurantes em suas margens. Passear à noite é grátis.
 385|Veja no mapa onde fica a parada de ônibus aquático mais próxima para voltar.
-386|Um clube de sinuca (bilhar) na região de Deira e Bur Dubai, para passar a tarde jogando com amigos. Localização do OpenStreetMap; o nível de preço é uma estimativa.
+386|Um clube de sinuca (bilhar) na região de Deira e Bur Dubai, para passar a tarde jogando com amigos.
 387|Ligue ou veja as redes sociais deles antes de ir para confirmar como funciona hoje e se há regras de vestimenta.
-388|Uma boliche em Jumeirah, um programa para jogar em grupo. Localização do OpenStreetMap; o nível de preço é uma estimativa.
+388|Uma boliche em Jumeirah, um programa para jogar em grupo.
 389|Veja no mapa ou nas redes sociais deles como funciona hoje antes de ir.
 390|Passeios e experiências
-391|O Creek é uma entrada natural de água salgada que se estende cerca de 14 km terra adentro e foi o porto histórico da cidade (Wikipedia). Caminhar pela sua margem, entre Bur Dubai e Deira, não custa nada.
+391|O Creek é uma entrada natural de água salgada que se estende cerca de 14 km terra adentro e foi o porto histórico da cidade. Caminhar pela sua margem, entre Bur Dubai e Deira, não custa nada.
 392|Comece junto à estação de abras de Bur Dubai e siga pela costa olhando os barcos.
-393|O Canal de Dubai tem trilhas para pedestres e ciclovias ao longo de 3,2 km, de Business Bay até o mar (Wikipedia). Caminhar por ele não custa nada.
+393|O Canal de Dubai tem trilhas para pedestres e ciclovias ao longo de 3,2 km, de Business Bay até o mar. Caminhar por ele não custa nada.
 394|Leve água e escolha uma parada de ônibus aquático para voltar sem caminhar tudo de volta.
-395|Jumeirah Beach Residence (JBR) é uma comunidade de 1,7 km na costa do Golfo Pérsico, com 40 torres (Wikipedia). Passear pela costa não custa nada.
+395|Jumeirah Beach Residence (JBR) é uma comunidade de 1,7 km na costa do Golfo Pérsico, com 40 torres. Passear pela costa não custa nada.
 396|Combine com um mergulho na praia e a marina, que ficam ao lado.
 397|JBR
-398|Em Deira, no Creek, fica o cais onde se veem os dhows, os barcos tradicionais de madeira usados para transportar mercadorias pela costa (Wikipedia). Observá-los não custa nada. Localização do OpenStreetMap.
+398|Em Deira, no Creek, fica o cais onde se veem os dhows, os barcos tradicionais de madeira usados para transportar mercadorias pela costa. Observá-los não custa nada.
 399|Combine com os souks de Deira, que ficam a poucos passos.
-400|Um abra é um barco tradicional de madeira que cruza o Creek entre a estação de Shindagha/Al Ghubaiba, em Bur Dubai, e a de Al Sabkha, em Deira (Wikipedia). O nível de preço é uma estimativa: é uma travessia curta e barata.
+400|Um abra é um barco tradicional de madeira que cruza o Creek entre a estação de Shindagha/Al Ghubaiba, em Bur Dubai, e a de Al Sabkha, em Deira. O nível de preço é uma estimativa: é uma travessia curta e barata.
 401|Veja na estação como se paga e embarque quando o barco estiver cheio; sente-se do lado da água.
-402|Uma estação de transporte marítimo no passeio de Al Seef, no Creek, onde para o ônibus aquático. Localização do OpenStreetMap; o nível de preço é uma estimativa.
+402|Uma estação de transporte marítimo no passeio de Al Seef, no Creek, onde para o ônibus aquático.
 403|Confira no site oficial de transporte de Dubai quais rotas há hoje e como se paga.
 404|ônibus aquático
-405|Um terminal de ônibus aquático na rua Baniyas, no Creek. Localização do OpenStreetMap; o nível de preço é uma estimativa.
-406|Uma parada do ônibus aquático junto ao Marina Walk, em Dubai Marina; serve para ver as torres da água. Localização do OpenStreetMap; o nível de preço é uma estimativa.
+405|Um terminal de ônibus aquático na rua Baniyas, no Creek.
+406|Uma parada do ônibus aquático junto ao Marina Walk, em Dubai Marina; serve para ver as torres da água.
 407|Confira no site oficial de transporte de Dubai quais rotas e paradas há hoje.
-408|A estação de transporte marítimo de Jumeirah, junto à Ponte Retorcida do Canal de Dubai. Localização do OpenStreetMap; o nível de preço é uma estimativa.
-409|Uma estação de transporte marítimo em Bluewaters, a ilha artificial a 400 m da costa de JBR onde ficam Ain Dubai e Madame Tussauds (Wikipedia). Localização do OpenStreetMap; o nível de preço é uma estimativa.
+408|A estação de transporte marítimo de Jumeirah, junto à Ponte Retorcida do Canal de Dubai.
+409|Uma estação de transporte marítimo em Bluewaters, a ilha artificial a 400 m da costa de JBR onde ficam Ain Dubai e Madame Tussauds.
 410|Confira no site oficial de transporte de Dubai quais rotas há hoje.
-411|Uma agência de safáris no deserto e passeios de buggy, com escritório em Dubai Marina. Localização do OpenStreetMap; o nível de preço é uma estimativa.
+411|Uma agência de safáris no deserto e passeios de buggy, com escritório em Dubai Marina.
 412|Compare agências, leia avaliações recentes e confirme o que está incluído e de onde buscam você.
-413|Uma agência de safáris no deserto com escritório em Deira. Localização do OpenStreetMap; o nível de preço é uma estimativa.
-414|Um porto de lazer em Al Seef, no Creek, com iates e embarcações de recreio. Localização do OpenStreetMap; o nível de preço é uma estimativa.
+413|Uma agência de safáris no deserto com escritório em Deira.
+414|Um porto de lazer em Al Seef, no Creek, com iates e embarcações de recreio.
 415|Se quiser sair na água, pergunte no local quais embarcações há para contratar.
 416|porto de lazer
-417|Um aluguel de iates em Dubai Marina, para sair ao mar com o seu próprio grupo. Localização do OpenStreetMap; o nível de preço é uma estimativa.
+417|Um aluguel de iates em Dubai Marina, para sair ao mar com o seu próprio grupo.
 418|Peça orçamento em vários lugares e confirme o que está incluído antes de pagar.
-419|Um aluguel de barcos em Bur Dubai, perto do Creek. Localização do OpenStreetMap; o nível de preço é uma estimativa.
-420|Uma piscina em altura (skypool) em Palm Jumeirah, segundo o OpenStreetMap. O nível de preço é uma estimativa.
+419|Um aluguel de barcos em Bur Dubai, perto do Creek.
+420|Uma piscina nas alturas (skypool) em Palm Jumeirah. O nível de preço é uma estimativa.
 421|Veja o site oficial deles para saber como se acessa e se é preciso reservar.
 422|Palm
 423|Deserto e natureza
-424|A primeira reserva natural sem cercas dos Emirados, na zona desértica do emirado (Wikipedia). O nível de preço é uma estimativa para um dia de passeio.
+424|A primeira reserva natural sem cercas dos Emirados, na zona desértica do emirado. O nível de preço é uma estimativa para um dia de passeio.
 425|Leve água, protetor solar e confirme no site oficial como chegar; não há sombra.
-426|Reserva natural de 225 km² no emirado de Dubai, criada por decreto em 9 de janeiro de 2002 (Wikipedia). O nível de preço é uma estimativa para um passeio organizado.
+426|Reserva natural de 225 km² no emirado de Dubai, criada por decreto em 9 de janeiro de 2002. O nível de preço é uma estimativa para um passeio organizado.
 427|Para entrar, geralmente se vai com um passeio organizado: confirme no site oficial.
-428|Hatta é um exclave do emirado de Dubai no interior do país (Wikipedia). O nível de preço é uma estimativa para um dia de passeio.
+428|Hatta é um exclave do emirado de Dubai no interior do país. O nível de preço é uma estimativa para um dia de passeio.
 429|Fica longe da cidade: convém sair cedo e ver como voltar.
-430|Montanha na região de Tawam, perto de Al Ain (Wikipedia). O nível de preço é uma estimativa para um dia de passeio.
+430|Montanha na região de Tawam, perto de Al Ain. O nível de preço é uma estimativa para um dia de passeio.
 431|É uma viagem longa desde Dubai: confirme como chegar.
-432|Montanha do noroeste da cordilheira Hajar, entre Omã e Ras Al Khaimah (Wikipedia). O nível de preço é uma estimativa para um dia de passeio.
+432|Montanha do noroeste da cordilheira Hajar, entre Omã e Ras Al Khaimah. O nível de preço é uma estimativa para um dia de passeio.
 433|É uma viagem longa: confirme como chegar e leve um agasalho por causa da altitude.
-434|Mesquita em Abu Dhabi, a capital dos Emirados (Wikipedia). O nível de preço é uma estimativa para um dia de passeio.
+434|Mesquita em Abu Dhabi, a capital dos Emirados. O nível de preço é uma estimativa para um dia de passeio.
 435|Cubra-se bem ao visitá-la e confirme no site oficial como se entra.
 436|Abu Dhabi
-437|Ajman é a quinta cidade mais populosa dos Emirados e capital do emirado de mesmo nome (Wikipedia). O nível de preço é uma estimativa para um dia de passeio.
+437|Ajman é a quinta cidade mais populosa dos Emirados e capital do emirado de mesmo nome. O nível de preço é uma estimativa para um dia de passeio.
 438|Fica ao norte de Sharjah: confirme como chegar.
-439|Museu de arte da cidade de Sharjah, uma das principais instituições artísticas do Golfo Pérsico segundo a Wikipedia. O nível de preço é uma estimativa.
+439|Museu de arte da cidade de Sharjah, uma das principais instituições artísticas do Golfo Pérsico. O nível de preço é uma estimativa.
 440|Confirme no site oficial se está aberto antes de ir.
-441|Sharjah é uma cidade portuária importante e a terceira mais populosa dos Emirados, depois de Dubai e Abu Dhabi (Wikipedia). O nível de preço é uma estimativa para um dia de passeio.
+441|Sharjah é uma cidade portuária importante e a terceira mais populosa dos Emirados, depois de Dubai e Abu Dhabi. O nível de preço é uma estimativa para um dia de passeio.
 442|Fica ao lado de Dubai: confirme como chegar.
-443|Abu Dhabi é a capital dos Emirados Árabes Unidos e a segunda cidade mais populosa depois de Dubai (Wikipedia). O nível de preço é uma estimativa para um dia de passeio.
+443|Abu Dhabi é a capital dos Emirados Árabes Unidos e a segunda cidade mais populosa depois de Dubai. O nível de preço é uma estimativa para um dia de passeio.
 444|É uma viagem longa: confirme como chegar.
-445|Al Ain, "a fonte", é uma cidade do emirado de Abu Dhabi (Wikipedia). O nível de preço é uma estimativa para um dia de passeio.
-446|Fujairah é a capital do emirado de mesmo nome, no golfo de Omã, no oceano Índico (Wikipedia). O nível de preço é uma estimativa para um dia de passeio.
+445|Al Ain, "a fonte", é uma cidade do emirado de Abu Dhabi. O nível de preço é uma estimativa para um dia de passeio.
+446|Fujairah é a capital do emirado de mesmo nome, no golfo de Omã, no oceano Índico. O nível de preço é uma estimativa para um dia de passeio.
 447|Golfo de Omã
-448|Ras Al Khaimah é uma cidade portuária e industrial, a maior do emirado de mesmo nome (Wikipedia). O nível de preço é uma estimativa para um dia de passeio.
-449|Museu de arte na ilha Saadiyat, em Abu Dhabi (Wikipedia). O nível de preço é uma estimativa para um dia de passeio com ingresso.
+448|Ras Al Khaimah é uma cidade portuária e industrial, a maior do emirado de mesmo nome. O nível de preço é uma estimativa para um dia de passeio.
+449|Museu de arte na ilha Saadiyat, em Abu Dhabi. O nível de preço é uma estimativa para um dia de passeio com ingresso.
 450|Compre o ingresso no site oficial.
 451|Parques de Abu Dhabi
-452|Parque temático em grande parte coberto na ilha Yas, o primeiro do mundo com temática Ferrari (Wikipedia). O nível de preço é uma estimativa para um dia de passeio com ingresso.
+452|Parque temático em grande parte coberto na ilha Yas, o primeiro do mundo com temática Ferrari. O nível de preço é uma estimativa para um dia de passeio com ingresso.
 453|Veja no site oficial como comprar o ingresso.
 454|Ferrari
-455|O segundo maior parque temático coberto do mundo, em Abu Dhabi, com personagens da Warner Bros. (Wikipedia). O nível de preço é uma estimativa.
+455|O segundo maior parque temático coberto do mundo, em Abu Dhabi, com personagens da Warner Bros.. O nível de preço é uma estimativa.
 456|Warner
-457|Circuito de automobilismo de 5,281 km na ilha Yas, em Abu Dhabi, projetado por Hermann Tilke (Wikipedia). O nível de preço é uma estimativa.
+457|Circuito de automobilismo de 5,281 km na ilha Yas, em Abu Dhabi, projetado por Hermann Tilke. O nível de preço é uma estimativa.
 458|Veja o calendário de eventos no site oficial.
-459|Qasr Al Watan é o palácio presidencial dos Emirados Árabes Unidos, em Abu Dhabi, que também recebe visitantes (Wikipedia). O nível de preço é uma estimativa.
+459|Qasr Al Watan é o palácio presidencial dos Emirados Árabes Unidos, em Abu Dhabi, que também recebe visitantes. O nível de preço é uma estimativa.
 460|Veja o site oficial deles para saber como comprar ingressos e como chegar desde Dubai.
-461|Parque aquático com temática emiradense na ilha de Yas, em Abu Dhabi, com 45 toboáguas e atrações (Wikipedia). O nível de preço é uma estimativa.
+461|Parque aquático com temática emiradense na ilha de Yas, em Abu Dhabi, com 45 toboáguas e atrações. O nível de preço é uma estimativa.
 462|Fica a minutos da Ferrari World e da Warner Bros. World: dá para combinar numa mesma viagem.
 463|parque aquático
 464|Yas
 465|Hotéis de luxo
-466|Resort de 760 quartos e 16 restaurantes, com o maior aquário de águas-vivas do mundo segundo a Wikipedia. O nível de preço é uma estimativa pela sua categoria de luxo.
+466|Resort de 760 quartos e 16 restaurantes, com um dos maiores aquários de águas-vivas do mundo. O nível de preço é uma estimativa pela categoria de luxo.
 467|Reserve sempre no site oficial.
-468|Hotel de luxo cinco estrelas na corniche de Deira, o primeiro Hyatt dos Emirados, com 421 quartos (Wikipedia). O nível de preço é uma estimativa pela categoria.
+468|Hotel de luxo cinco estrelas na corniche de Deira, o primeiro Hyatt dos Emirados, com 421 quartos. O nível de preço é uma estimativa pela categoria.
 469|Reserve no site oficial.
-470|Hotel de luxo aberto em 1997, com 598 quartos e suítes, da marca Jumeirah (Wikipedia). O nível de preço é uma estimativa pela categoria.
-471|Complexo de torres gêmeas de 72 andares e 355 m, o terceiro hotel mais alto do mundo segundo a Wikipedia. O nível de preço é uma estimativa pela categoria.
-472|Hotel e resort em Culture Village, na costa do Creek (Wikipedia). O nível de preço é uma estimativa pela categoria.
+470|Hotel de luxo aberto em 1997, com 598 quartos e suítes, da marca Jumeirah. O nível de preço é uma estimativa pela categoria.
+471|Complexo de torres gêmeas de 72 andares e 355 m, um dos hotéis mais altos do mundo. O nível de preço é uma estimativa pela categoria.
+472|Hotel e resort em Culture Village, na costa do Creek. O nível de preço é uma estimativa pela categoria.
 473|Confirme no site oficial como funciona hoje.
-474|Hotel cinco estrelas no tronco da Palm Jumeirah, a maior ilha artificial do mundo (Wikipedia). O nível de preço é uma estimativa pela categoria.
-475|Hotel de luxo cinco estrelas inaugurado em 12 de março de 2014 (Wikipedia). O nível de preço é uma estimativa pela categoria.
-476|Hotel de luxo cinco estrelas em Bur Dubai, perto do Creek (Wikipedia). O nível de preço é uma estimativa pela categoria.
-477|Torre hoteleira de 43 andares concluída em julho de 2003 (Wikipedia). O nível de preço é uma estimativa pela categoria.
-478|Resort na meia-lua oeste da Palm, com 405 quartos e suítes (Wikipedia). O nível de preço é uma estimativa pela categoria.
-479|Hotel de luxo no centro, perto do DIFC e da zona de negócios (Wikipedia). O nível de preço é uma estimativa pela categoria.
-480|Arranha-céu de 60 andares concluído em 2010, com um hotel Radisson (Wikipedia). O nível de preço é uma estimativa pela categoria.
-481|Arranha-céu de 63 andares e 302 m com hotel e residências em Downtown Dubai (Wikipedia). O nível de preço é uma estimativa pela categoria.
-482|Hotel de 43 andares de aço e vidro, antes chamado Golden Sands Tower (Wikipedia). O nível de preço é uma estimativa pela categoria.
-483|Hotel de luxo cinco estrelas no Creek, junto ao Festival City Mall (Wikipedia). O nível de preço é uma estimativa pela categoria.
-484|Torre de 59 andares e 256 m em Dubai Marina, com hotel e residências (Wikipedia). O nível de preço é uma estimativa pela categoria.
+474|Hotel cinco estrelas no tronco da Palm Jumeirah, a maior ilha artificial do mundo. O nível de preço é uma estimativa pela categoria.
+475|Hotel de luxo cinco estrelas inaugurado em 12 de março de 2014. O nível de preço é uma estimativa pela categoria.
+476|Hotel de luxo cinco estrelas em Bur Dubai, perto do Creek. O nível de preço é uma estimativa pela categoria.
+477|Torre hoteleira de 43 andares concluída em julho de 2003. O nível de preço é uma estimativa pela categoria.
+478|Resort na meia-lua oeste da Palm, com 405 quartos e suítes. O nível de preço é uma estimativa pela categoria.
+479|Hotel de luxo no centro, perto do DIFC e da zona de negócios. O nível de preço é uma estimativa pela categoria.
+480|Arranha-céu de 60 andares concluído em 2010, com um hotel Radisson. O nível de preço é uma estimativa pela categoria.
+481|Arranha-céu de 63 andares e 302 m com hotel e residências em Downtown Dubai. O nível de preço é uma estimativa pela categoria.
+482|Hotel de 43 andares de aço e vidro, antes chamado Golden Sands Tower. O nível de preço é uma estimativa pela categoria.
+483|Hotel de luxo cinco estrelas no Creek, junto ao Festival City Mall. O nível de preço é uma estimativa pela categoria.
+484|Torre de 59 andares e 256 m em Dubai Marina, com hotel e residências. O nível de preço é uma estimativa pela categoria.
 485|Marina
-486|Hotel de 72 andares e 333 m na Sheikh Zayed Road, o quinto mais alto do mundo segundo a Wikipedia. O nível de preço é uma estimativa pela categoria.
-487|Hotel de 73 andares e 370 m em Downtown Dubai, com 198 quartos cinco estrelas (Wikipedia). O nível de preço é uma estimativa pela categoria.
-488|Hotel de 67 andares da marca Jumeirah, parte das Emirates Towers (Wikipedia). O nível de preço é uma estimativa pela categoria.
-489|Hotel de luxo cinco estrelas em Abu Dhabi, operado pela Mandarin Oriental desde 1º de janeiro de 2020 (Wikipedia). O nível de preço é uma estimativa pela categoria.
-490|Um hotel em Bur Dubai e Al Fahidi. Localização e tipo retirados do OpenStreetMap; o nível de preço é uma estimativa pelo tipo de lugar e pela região.
+486|Hotel de 72 andares e 333 m na Sheikh Zayed Road, um dos mais altos do mundo. O nível de preço é uma estimativa pela categoria.
+487|Hotel de 73 andares e 370 m em Downtown Dubai, com 198 quartos cinco estrelas. O nível de preço é uma estimativa pela categoria.
+488|Hotel de 67 andares da marca Jumeirah, parte das Emirates Towers. O nível de preço é uma estimativa pela categoria.
+489|Hotel de luxo cinco estrelas em Abu Dhabi, operado pela Mandarin Oriental desde 1º de janeiro de 2020. O nível de preço é uma estimativa pela categoria.
+490|Um hotel em Bur Dubai e Al Fahidi.
 491|Veja as avaliações e a localização no mapa antes de reservar; reserve no site oficial.
-492|Um hotel em Deira. Localização e tipo retirados do OpenStreetMap; o nível de preço é uma estimativa pelo tipo de lugar e pela região.
-493|Um hotel em Downtown Dubai. Localização e tipo retirados do OpenStreetMap; o nível de preço é uma estimativa pelo tipo de lugar e pela região.
-494|Um hotel em Business Bay e no Canal. Localização e tipo retirados do OpenStreetMap; o nível de preço é uma estimativa pelo tipo de lugar e pela região.
-495|Um hotel em Jumeirah. Localização e tipo retirados do OpenStreetMap; o nível de preço é uma estimativa pelo tipo de lugar e pela região.
-496|Um hotel em Dubai Marina e JBR. Localização e tipo retirados do OpenStreetMap; o nível de preço é uma estimativa pelo tipo de lugar e pela região.
-497|Um hotel em Palm Jumeirah. Localização e tipo retirados do OpenStreetMap; o nível de preço é uma estimativa pelo tipo de lugar e pela região.
+492|Um hotel em Deira.
+493|Um hotel em Downtown Dubai.
+494|Um hotel em Business Bay e no Canal.
+495|Um hotel em Jumeirah.
+496|Um hotel em Dubai Marina e JBR.
+497|Um hotel em Palm Jumeirah.
 498|Hostels e hotéis econômicos
-499|Um hostel ou hospedagem econômica em Bur Dubai e Al Fahidi para viajar com pouco orçamento. Localização e tipo retirados do OpenStreetMap; o nível de preço é uma estimativa pelo tipo de lugar e pela região.
+499|Um hostel ou hospedagem econômica em Bur Dubai e Al Fahidi para viajar com pouco orçamento.
 500|Veja as avaliações e a localização no mapa antes de reservar.
-501|Um hostel ou hospedagem econômica em Deira para viajar com pouco orçamento. Localização e tipo retirados do OpenStreetMap; o nível de preço é uma estimativa pelo tipo de lugar e pela região.
-502|Um hostel ou hospedagem econômica em Downtown Dubai para viajar com pouco orçamento. Localização e tipo retirados do OpenStreetMap; o nível de preço é uma estimativa pelo tipo de lugar e pela região.
-503|Um hostel ou hospedagem econômica em Dubai Marina e JBR para viajar com pouco orçamento. Localização e tipo retirados do OpenStreetMap; o nível de preço é uma estimativa pelo tipo de lugar e pela região.
-504|O maior shopping center de Dubai, ao lado do Burj Khalifa, com mais de 1.200 lojas (Wikipedia).
+501|Um hostel ou hospedagem econômica em Deira para viajar com pouco orçamento.
+502|Um hostel ou hospedagem econômica em Downtown Dubai para viajar com pouco orçamento.
+503|Um hostel ou hospedagem econômica em Dubai Marina e JBR para viajar com pouco orçamento.
+504|O maior shopping center de Dubai, ao lado do Burj Khalifa, com mais de 1.200 lojas.
 505|É enorme: veja o mapa na entrada e escolha qual setor quer conhecer.
 506|Souks e mercados
-507|Souk tradicional no distrito comercial de Deira (Al Ras), com mais de 380 lojas, a maioria de joias (Wikipedia). Passear por ali não custa nada.
+507|Souk tradicional no distrito comercial de Deira (Al Ras), com mais de 380 lojas, a maioria de joias. Passear por ali não custa nada.
 508|Pechinche com calma e compare os preços em várias barracas antes de comprar.
-509|Souk tradicional de Deira, colado ao Souk do Ouro (Wikipedia). Passear por ali não custa nada.
+509|Souk tradicional de Deira, colado ao Souk do Ouro. Passear por ali não custa nada.
 510|Peça para provar ou cheirar antes de comprar e pechinche com calma.
-511|Souk tradicional de tecidos no histórico Bur Dubai, ao longo do Creek (Wikipedia). Passear por ali não custa nada.
+511|Souk tradicional de tecidos no histórico Bur Dubai, ao longo do Creek. Passear por ali não custa nada.
 512|Fica junto à estação de abras de Bur Dubai: dá para combinar com a travessia até Deira.
-513|Bairro parcialmente de pedestres para compras e lazer em Al Wasl, inaugurado em fevereiro de 2016 (Wikipedia). O nível de preço é uma estimativa.
+513|Bairro parcialmente de pedestres para compras e lazer em Al Wasl, inaugurado em fevereiro de 2016. O nível de preço é uma estimativa.
 514|Veja no site deles quais lojas e espetáculos há hoje.
-515|Shopping center inaugurado em novembro de 2005, junto ao interchange 4 da Sheikh Zayed Road (Wikipedia). O nível de preço é uma estimativa.
+515|Shopping center inaugurado em novembro de 2005, junto ao interchange 4 da Sheikh Zayed Road. O nível de preço é uma estimativa.
 516|Fica junto a uma estação de metrô.
-517|Shopping center fechado de quatro andares e 140 lojas junto a Dubai Marina, com 21 lugares para comer e área de brincadeiras para crianças (Wikipedia). O nível de preço é uma estimativa.
+517|Shopping center fechado de quatro andares e 140 lojas junto a Dubai Marina, com 21 lugares para comer e área de brincadeiras para crianças. O nível de preço é uma estimativa.
 518|Fica no calçadão do canal.
-519|Um dos shopping centers mais antigos de Dubai, em Bur Dubai (Wikipedia). O nível de preço é uma estimativa.
+519|Um dos shopping centers mais antigos de Dubai, em Bur Dubai. O nível de preço é uma estimativa.
 520|Tem uma estação de metrô com o mesmo nome.
-521|Shopping center em Port Saeed inaugurado em novembro de 1995, o primeiro da empresa Majid Al Futtaim (Wikipedia). O nível de preço é uma estimativa.
-522|Shopping center em Deira, aberto em 1981, o primeiro shopping moderno da região segundo a Wikipedia. O nível de preço é uma estimativa.
+521|Shopping center em Port Saeed inaugurado em novembro de 1995, o primeiro da empresa Majid Al Futtaim. O nível de preço é uma estimativa.
+522|Shopping de Deira, inaugurado em 1981, o primeiro shopping moderno da região. O nível de preço é uma estimativa.
 523|Fica perto da área dos souks.
-524|Um dos shopping centers mais antigos de Dubai, dentro do complexo Wafi City, com hotéis e restaurantes (Wikipedia). O nível de preço é uma estimativa.
+524|Um dos shopping centers mais antigos de Dubai, dentro do complexo Wafi City, com hotéis e restaurantes. O nível de preço é uma estimativa.
 525|Veja as lojas no site deles antes de ir.
 526|Wafi
-527|Shopping e centro de entretenimento de cerca de 232.000 m² com mais de 400 lojas, restaurantes e opções de lazer (Wikipedia). O nível de preço é uma estimativa.
+527|Shopping e centro de entretenimento de cerca de 232.000 m² com mais de 400 lojas, restaurantes e opções de lazer. O nível de preço é uma estimativa.
 528|Fica junto ao Creek: combine com um passeio.
-529|Complexo de compras e entretenimento em Dubai Hills Estate (Wikipedia). O nível de preço é uma estimativa.
+529|Complexo de compras e entretenimento em Dubai Hills Estate. O nível de preço é uma estimativa.
 530|Fica longe do centro: o melhor é ir de táxi.
 531|Dubai Hills
-532|Shopping center no centro da Palm Jumeirah, conectado a atrações como The View at The Palm (Wikipedia). O nível de preço é uma estimativa.
+532|Shopping center no centro da Palm Jumeirah, conectado a atrações como The View at The Palm. O nível de preço é uma estimativa.
 533|Chega-se de monotrilho ou de táxi.
-534|Mercado de peixe, carne, frutas e verduras em Deira, em funcionamento desde 2017 (Wikipedia). É um mercado para passear sem comprar.
+534|Mercado de peixe, carne, frutas e verduras em Deira, em funcionamento desde 2017. É um mercado para passear sem comprar.
 535|Para provar coisas na região.
-536|Um supermercado em Bur Dubai e Al Fahidi, com água, pão, lanches e o básico para se abastecer; nos bairros populares as mercearias de bairro se chamam bakala. Localização do OpenStreetMap.
+536|Um supermercado em Bur Dubai e Al Fahidi, com água, pão, lanches e o básico para se abastecer; nos bairros populares as mercearias de bairro se chamam bakala.
 537|Procure com o botão de perto de mim; confirme o horário na placa da porta.
-538|Um supermercado em Deira, com água, pão, lanches e o básico para se abastecer; nos bairros populares as mercearias de bairro se chamam bakala. Localização do OpenStreetMap.
-539|Um supermercado em Downtown Dubai, com água, pão, lanches e o básico para se abastecer; nos bairros populares as mercearias de bairro se chamam bakala. Localização do OpenStreetMap.
-540|Um supermercado em Business Bay e no Canal, com água, pão, lanches e o básico para se abastecer; nos bairros populares as mercearias de bairro se chamam bakala. Localização do OpenStreetMap.
-541|Um supermercado em Jumeirah, com água, pão, lanches e o básico para se abastecer; nos bairros populares as mercearias de bairro se chamam bakala. Localização do OpenStreetMap.
-542|Um supermercado em Dubai Marina e JBR, com água, pão, lanches e o básico para se abastecer; nos bairros populares as mercearias de bairro se chamam bakala. Localização do OpenStreetMap.
-543|Um supermercado em Palm Jumeirah, com água, pão, lanches e o básico para se abastecer; nos bairros populares as mercearias de bairro se chamam bakala. Localização do OpenStreetMap.
-544|Uma mercearia de bairro (bakala, em árabe do Golfo) em Bur Dubai e Al Fahidi, para água, lanches e o que faltar. Localização do OpenStreetMap.
+538|Um supermercado em Deira, com água, pão, lanches e o básico para se abastecer; nos bairros populares as mercearias de bairro se chamam bakala.
+539|Um supermercado em Downtown Dubai, com água, pão, lanches e o básico para se abastecer; nos bairros populares as mercearias de bairro se chamam bakala.
+540|Um supermercado em Business Bay e no Canal, com água, pão, lanches e o básico para se abastecer; nos bairros populares as mercearias de bairro se chamam bakala.
+541|Um supermercado em Jumeirah, com água, pão, lanches e o básico para se abastecer; nos bairros populares as mercearias de bairro se chamam bakala.
+542|Um supermercado em Dubai Marina e JBR, com água, pão, lanches e o básico para se abastecer; nos bairros populares as mercearias de bairro se chamam bakala.
+543|Um supermercado em Palm Jumeirah, com água, pão, lanches e o básico para se abastecer; nos bairros populares as mercearias de bairro se chamam bakala.
+544|Uma mercearia de bairro (bakala, em árabe do Golfo) em Bur Dubai e Al Fahidi, para água, lanches e o que faltar.
 545|No mapa, procure como "bakala"; confirme o horário na placa.
-546|Uma mercearia de bairro (bakala, em árabe do Golfo) em Deira, para água, lanches e o que faltar. Localização do OpenStreetMap.
-547|Uma mercearia de bairro (bakala, em árabe do Golfo) em Downtown Dubai, para água, lanches e o que faltar. Localização do OpenStreetMap.
-548|Uma mercearia de bairro (bakala, em árabe do Golfo) em Business Bay e no Canal, para água, lanches e o que faltar. Localização do OpenStreetMap.
-549|Uma mercearia de bairro (bakala, em árabe do Golfo) em Jumeirah, para água, lanches e o que faltar. Localização do OpenStreetMap.
-550|Uma mercearia de bairro (bakala, em árabe do Golfo) em Dubai Marina e JBR, para água, lanches e o que faltar. Localização do OpenStreetMap.
-551|Clube de golfe e iate inaugurado em 1993, com campo de 18 buracos par 71 e uma sede em forma de vela (Wikipedia). O nível de preço é uma estimativa.
+546|Uma mercearia de bairro (bakala, em árabe do Golfo) em Deira, para água, lanches e o que faltar.
+547|Uma mercearia de bairro (bakala, em árabe do Golfo) em Downtown Dubai, para água, lanches e o que faltar.
+548|Uma mercearia de bairro (bakala, em árabe do Golfo) em Business Bay e no Canal, para água, lanches e o que faltar.
+549|Uma mercearia de bairro (bakala, em árabe do Golfo) em Jumeirah, para água, lanches e o que faltar.
+550|Uma mercearia de bairro (bakala, em árabe do Golfo) em Dubai Marina e JBR, para água, lanches e o que faltar.
+551|Clube de golfe e iate inaugurado em 1993, com campo de 18 buracos par 71 e uma sede em forma de vela. O nível de preço é uma estimativa.
 552|Consulte no site deles como reservar.
-553|Clube de golfe de 36 buracos construído em 1988, o primeiro com grama natural da região segundo a Wikipedia. O nível de preço é uma estimativa.
+553|Clube de golfe de 36 buracos construído em 1988, o primeiro com grama da região. O nível de preço é uma estimativa.
 554|36 buracos
 555|Eventos esportivos
-556|Hipódromo inaugurado em 27 de março de 2010, com arquibancada de meia milha e capacidade para mais de 60.000 espectadores (Wikipedia). O nível de preço é uma estimativa.
+556|Hipódromo inaugurado em 27 de março de 2010, com arquibancada de meia milha e capacidade para mais de 60.000 espectadores. O nível de preço é uma estimativa.
 557|Veja o calendário de corridas no site deles.
 558|hipódromo
-559|Complexo de tênis sede do Dubai Tennis Championships, torneio ATP 500 e WTA 1000 (Wikipedia). O nível de preço é uma estimativa por um ingresso.
+559|Complexo de tênis sede do Dubai Tennis Championships, torneio ATP 500 e WTA 1000. O nível de preço é uma estimativa por um ingresso.
 560|Veja as datas do torneio no site deles.
 561|Água e ar livre
-562|Piscina de mergulho com 60 m de profundidade e 14 milhões de litros de água doce, a mais profunda do mundo segundo a Wikipedia. O nível de preço é uma estimativa.
+562|Piscina de mergulho de 60 m de profundidade e 14 milhões de litros de água doce, uma das mais profundas do mundo. O nível de preço é uma estimativa.
 563|Confirme no site deles as condições para mergulhar.
-564|Circuito de automobilismo de 5,39 km em Dubailand, homologado pela FIA (Wikipedia). O nível de preço é uma estimativa.
+564|Circuito de automobilismo de 5,39 km em Dubailand, homologado pela FIA. O nível de preço é uma estimativa.
 565|Veja o calendário no site oficial.
-566|Estádio multiuso usado principalmente para críquete, um dos três principais estádios de críquete do país (Wikipedia). O nível de preço é uma estimativa.
+566|Estádio multiuso usado principalmente para críquete, um dos três principais estádios de críquete do país. O nível de preço é uma estimativa.
 567|Veja as partidas no site deles.
-568|Praia que aparece no OpenStreetMap como Kite Beach, em Umm Suqeim, na costa de Jumeirah. Nível de preço estimado: confirme se o acesso é livre.
+568|Praia conhecida como Kite Beach, em Umm Suqeim, na costa de Jumeirah. Nível de preço estimado: confirme se o acesso é livre.
 569|Leve protetor solar e água.
 570|esportes aquáticos
-571|Uma praia em Jumeirah, no Golfo Pérsico. Localização do OpenStreetMap; o nível de preço é uma estimativa: o acesso à praia costuma ser gratuito, mas algumas áreas têm serviços pagos.
+571|Uma praia em Jumeirah, no Golfo Pérsico.
 572|Preste atenção à sinalização da praia e respeite as normas de vestimenta.
-573|Jumeirah Beach Residence tem 1,7 km de orla (Wikipedia), um lugar para caminhar ou correr à beira-mar. Não custa nada.
+573|Jumeirah Beach Residence tem 1,7 km de orla, um lugar para caminhar ou correr à beira-mar. Não custa nada.
 574|Saia cedo ou quando o calor diminuir, e leve água.
-575|O Canal de Dubai tem trilhas para pedestres e ciclovias ao longo de 3,2 km (Wikipedia). Usá-las não custa nada.
+575|O Canal de Dubai tem trilhas para pedestres e ciclovias ao longo de 3,2 km. Usá-las não custa nada.
 576|Leve água e escolha o trecho conforme o calor.
 577|Centros esportivos
-578|Um centro esportivo em Jumeirah. Localização do OpenStreetMap; o nível de preço é uma estimativa.
+578|Um centro esportivo em Jumeirah.
 579|Veja no mapa ou nas redes deles quais atividades oferecem hoje.
 580|centro esportivo
-581|Uma academia esportiva na região de Bur Dubai. Localização do OpenStreetMap; o nível de preço é uma estimativa.
+581|Uma academia esportiva na região de Bur Dubai.
 582|Pergunte sobre aulas ou aluguel de quadras.
-583|Uma academia de ginástica em Jumeirah. Localização do OpenStreetMap; o nível de preço é uma estimativa.
+583|Uma academia de ginástica em Jumeirah.
 584|Pergunte se há passe de um dia antes de se inscrever.
-585|Um centro de fitness em Jumeirah. Localização do OpenStreetMap; o nível de preço é uma estimativa.
-586|Um campo de golfe perto de Deira e Bur Dubai, chamado Hyatt Golf Park. Localização do OpenStreetMap; o nível de preço é uma estimativa por ser um campo curto.
+585|Um centro de fitness em Jumeirah.
+586|Um campo de golfe perto de Deira e Bur Dubai, chamado Hyatt Golf Park.
 587|Pergunte no local quais opções de prática há para iniciantes.
 588|prática
-589|Um campo par 3 com área de prática de golfe, na região de Dubai Marina. Localização do OpenStreetMap; o nível de preço é uma estimativa.
+589|Um campo par 3 com área de prática de golfe, na região de Dubai Marina.
 590|Pergunte quais opções de prática há para iniciantes.
 591|par 3
-592|Um complexo esportivo com várias sedes, além de áreas residenciais e comerciais, no bairro de Al Hebiah (Wikipedia). O nível de preço é uma estimativa.
+592|Um complexo esportivo com várias sedes, além de áreas residenciais e comerciais, no bairro de Al Hebiah. O nível de preço é uma estimativa.
 593|Veja qual evento há no calendário do local antes de ir.
 594|Parques e passeios
-595|Jardim de flores de mais de 72.000 m², inaugurado no Dia dos Namorados de 2013 em Dubailand (Wikipedia). O nível de preço é uma estimativa pelo ingresso.
+595|Jardim de flores de mais de 72.000 m², inaugurado no Dia dos Namorados de 2013 em Dubailand. O nível de preço é uma estimativa pelo ingresso.
 596|Confira no site oficial em quais meses abre.
-597|O maior jardim de borboletas coberto do mundo e o primeiro da região, em Dubailand (Wikipedia). O nível de preço é uma estimativa pelo ingresso.
+597|O maior jardim de borboletas coberto do mundo e o primeiro da região, em Dubailand. O nível de preço é uma estimativa pelo ingresso.
 598|Veja como chegar de táxi desde o centro.
 599|Aquários e zoológicos
-600|Aquário público dentro do Dubai Mall, o maior de Dubai e um dos maiores do mundo (Wikipedia). O nível de preço é uma estimativa pelo ingresso.
+600|Aquário público dentro do Dubai Mall, o maior de Dubai e um dos maiores do mundo. O nível de preço é uma estimativa pelo ingresso.
 601|Dá para ir a pé de dentro do Dubai Mall.
-602|Parque urbano no distrito de Zabeel, delimitado pela Sheikh Rashid Road e pela Sheikh Zayed Road (Wikipedia). O nível de preço é uma estimativa pelo ingresso.
+602|Parque urbano no distrito de Zabeel, delimitado pela Sheikh Rashid Road e pela Sheikh Zayed Road. O nível de preço é uma estimativa pelo ingresso.
 603|Veja no site deles como entrar; o Dubai Frame fica no parque.
-604|Parque urbano de 64 hectares na Sheikh Zayed Road, a cerca de 10 km a sudoeste do centro tradicional (Wikipedia). O nível de preço é uma estimativa pelo ingresso.
+604|Parque urbano de 64 hectares na Sheikh Zayed Road, a cerca de 10 km a sudoeste do centro tradicional. O nível de preço é uma estimativa pelo ingresso.
 605|Confirme no site deles como é a entrada.
 606|Parques aquáticos e temáticos
-607|Parque aquático ao ar livre em Jumeirah, junto ao Burj Al Arab e ao Jumeirah Beach Hotel (Wikipedia). O nível de preço é uma estimativa pelo ingresso.
+607|Parque aquático ao ar livre em Jumeirah, junto ao Burj Al Arab e ao Jumeirah Beach Hotel. O nível de preço é uma estimativa pelo ingresso.
 608|Leve protetor solar e confirme no site deles os dias de funcionamento.
-609|Golfinário coberto com golfinhos e focas, com apresentações ao vivo e sessões de fotos (Wikipedia). O nível de preço é uma estimativa pelo ingresso.
+609|Golfinário coberto com golfinhos e focas, com apresentações ao vivo e sessões de fotos. O nível de preço é uma estimativa pelo ingresso.
 610|Confirme as apresentações no site deles; há opiniões diversas sobre esse tipo de espetáculo.
-611|Zoológico e jardim cobertos em City Walk, com mais de 3.000 plantas e animais em um biodomo de floresta tropical artificial (Wikipedia). O nível de preço é uma estimativa pelo ingresso.
+611|Zoológico e jardim cobertos em City Walk, com mais de 3.000 plantas e animais em um biodomo de floresta tropical artificial. O nível de preço é uma estimativa pelo ingresso.
 612|Confirme no site deles como comprar o ingresso.
-613|Parque urbano em uma ilha artificial no lago Burj, que cerca o Burj Khalifa (Wikipedia). O nível de preço é uma estimativa: passear não custa nada.
+613|Parque urbano em uma ilha artificial no lago Burj, que cerca o Burj Khalifa. O nível de preço é uma estimativa: passear não custa nada.
 614|Bom ponto para ver o Burj Khalifa de perto.
-615|Destino cultural com pavilhões que mostram a cultura e as tradições de diferentes países, além de um carnaval festivo (Wikipedia). Localização do OpenStreetMap. O nível de preço é uma estimativa.
+615|Destino cultural com pavilhões que mostram a cultura e as tradições de diferentes países, além de um carnaval festivo. O nível de preço é uma estimativa.
 616|Confirme no site oficial em quais meses abre.
-617|Complexo de lazer com vários parques temáticos em Dubai, de cerca de 25 milhões de pés quadrados (Wikipedia). O nível de preço é uma estimativa.
+617|Complexo de lazer com vários parques temáticos em Dubai, de cerca de 25 milhões de pés quadrados. O nível de preço é uma estimativa.
 618|Confira no site oficial quais parques estão abertos.
 619|parques temáticos
-620|Parque temático de inspiração hollywoodiana dentro do Dubai Parks and Resorts, com quatro áreas temáticas (Wikipedia). O nível de preço é uma estimativa.
-621|Parque temático inaugurado em 31 de outubro de 2016, a primeira Legoland do Oriente Médio (Wikipedia). O nível de preço é uma estimativa.
+620|Parque temático de inspiração hollywoodiana dentro do Dubai Parks and Resorts, com quatro áreas temáticas. O nível de preço é uma estimativa.
+621|Parque temático inaugurado em 31 de outubro de 2016, a primeira Legoland do Oriente Médio. O nível de preço é uma estimativa.
 622|Lego
-623|Parque temático dentro do Dubai Parks and Resorts, que abriu em novembro de 2016 como Bollywood Parks Dubai (Wikipedia). O nível de preço é uma estimativa.
+623|Parque temático dentro do Dubai Parks and Resorts, que abriu em novembro de 2016 como Bollywood Parks Dubai. O nível de preço é uma estimativa.
 624|Confira no site oficial quais atrações há hoje.
-625|Parque safári ecológico em Dubai, que usa energia solar como principal fonte (Wikipedia). O nível de preço é uma estimativa.
+625|Parque safári ecológico em Dubai, que usa energia solar como principal fonte. O nível de preço é uma estimativa.
 626|Confirme no site oficial quando abre.
-627|Complexo de esqui coberto com 22.500 m² de pistas, mantido entre -1 e 2 °C o ano todo, parte do Mall of the Emirates (Wikipedia). Localização aproximada: Mall of the Emirates. O nível de preço é uma estimativa.
+627|Complexo de esqui coberto com 22.500 m² de pistas, mantido entre -1 e 2 °C o ano todo, parte do Mall of the Emirates. Localização aproximada: Mall of the Emirates. O nível de preço é uma estimativa.
 628|Fica dentro do Mall of the Emirates.
 629|esqui
-630|Parque com instalações iluminadas que aparece no OpenStreetMap como parque temático, perto de Zabeel. O nível de preço é uma estimativa.
-631|Passeio de 1,8 km às margens do Creek, no bairro de Al Fahidi (Wikipedia). Passear não custa nada.
+630|Parque temático com instalações iluminadas, perto de Zabeel. O nível de preço é uma estimativa.
+631|Passeio de 1,8 km às margens do Creek, no bairro de Al Fahidi. Passear não custa nada.
 632|Combine com o bairro histórico de Al Fahidi.
-633|Canal artificial inaugurado em 9 de novembro de 2016, com calçadões, hotéis e restaurantes em suas margens (Wikipedia). Passear não custa nada.
+633|Canal artificial inaugurado em 9 de novembro de 2016, com calçadões, hotéis e restaurantes em suas margens. Passear não custa nada.
 634|Veja como chegar de táxi ou com o bonde mais próximo.
 635|Cinemas e espetáculos
-636|Um cinema em Bur Dubai e Al Fahidi. Localização e tipo retirados do OpenStreetMap; o nível de preço é uma estimativa pelo tipo de lugar e pela região.
-637|Um cinema em Downtown Dubai. Localização e tipo retirados do OpenStreetMap; o nível de preço é uma estimativa pelo tipo de lugar e pela região.
-638|Um cinema em Jumeirah. Localização e tipo retirados do OpenStreetMap; o nível de preço é uma estimativa pelo tipo de lugar e pela região.
-639|Um cinema em Dubai Marina e JBR. Localização e tipo retirados do OpenStreetMap; o nível de preço é uma estimativa pelo tipo de lugar e pela região.
-640|Um cinema em Palm Jumeirah. Localização e tipo retirados do OpenStreetMap; o nível de preço é uma estimativa pelo tipo de lugar e pela região.
-641|Um parque familiar no leste da cidade, a cerca de 16 km do centro tradicional, criado em 1982 pela Prefeitura de Dubai (Wikipedia). O nível de preço é uma estimativa.
+636|Um cinema em Bur Dubai e Al Fahidi.
+637|Um cinema em Downtown Dubai.
+638|Um cinema em Jumeirah.
+639|Um cinema em Dubai Marina e JBR.
+640|Um cinema em Palm Jumeirah.
+641|Um parque familiar no leste da cidade, a cerca de 16 km do centro tradicional, criado em 1982 pela Prefeitura de Dubai. O nível de preço é uma estimativa.
 642|Leve água e confirme no site da prefeitura como está o parque hoje.
 643|Passeios e experiências
 644|Para visitar em um dia.
@@ -707,7 +707,7 @@
 707|Em restaurantes com mesa é comum deixar uma gorjeta; confirme na conta se o serviço já está incluído.
 708|Emergências
 709|Viaje com um seguro que cubra atendimento médico no exterior.
-710|O guia inclui lugares com fonte: Wikipedia, OpenStreetMap e sites oficiais. Cada ficha diz de onde vem a informação.
+710|O guia inclui só lugares com reputação sólida: distinções oficiais, guias reconhecidos e bom consenso em avaliações públicas.
 711|Usamos níveis ($ a $$$$) em vez de valores porque os preços mudam com frequência. Em muitos lugares o nível é uma estimativa, e isso é indicado.
 712|espetáculo
 713|tecnologia
@@ -726,3 +726,31 @@
 726|Business Bay e o Canal ·
 727|Terraços, bares de hotel e passeios noturnos
 728|O essencial se você tiver só um dia. Toque em cada parada para ver o detalhe.
+729|Polícia: dúvidas sem emergência
+730|Cuidado com estas coisas
+731|Reserve passeios no deserto e de barco com empresas conhecidas ou pela sua hospedagem, não com vendedores na rua.
+732|Desconfie de mensagens que se passam pela polícia, por um banco ou por uma transportadora e pedem dados ou pagamentos.
+733|Pegue táxis oficiais ou peça por aplicativo.
+734|Sixt Emirados
+735|Hertz Emirados
+736|Nos Emirados se dirige pela direita.
+737|As rodovias de Dubai têm pedágios automáticos (Salik): pergunte na locadora como são cobrados.
+738|Há muitos radares e as multas são altas: respeite sempre o limite de velocidade.
+739|Carros com motorista, táxis e entrega de comida, muito usado em Dubai.
+740|O aplicativo oficial do transporte: trajetos, horários e saldo do cartão Nol.
+741|De meados de dezembro ao fim de janeiro
+742|Dubai Shopping Festival
+743|Mais de um mês de descontos em lojas e shoppings, com fogos de artifício, shows e sorteios.
+744|A data muda todo ano (em 2027, fevereiro e março)
+745|A data muda todo ano (em 2027, março e maio)
+746|Eid al-Fitr e Eid al-Adha
+747|As duas grandes festas muçulmanas, com feriados, luzes e fogos de artifício. Muitos comércios mudam seus horários.
+748|Fim de março ou início de abril
+749|Dubai World Cup
+750|Uma das corridas de cavalos mais importantes do mundo, no hipódromo de Meydan.
+751|Do fim de outubro ao fim de novembro
+752|Dubai Fitness Challenge
+753|Um mês de atividades esportivas gratuitas em toda a cidade, com dias em que se corre ou pedala pela rodovia Sheikh Zayed Road.
+754|2 de dezembro
+755|Dia Nacional
+756|O aniversário da união dos Emirados, com feriado, bandeiras, desfiles e fogos de artifício.

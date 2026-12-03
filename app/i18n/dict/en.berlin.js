@@ -805,7 +805,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Pedí varias tapas al centro. Los fines de semana hay espera.": "Order several tapas to share. At weekends there's a wait.",
 "Andá temprano: lo más pedido se termina.": "Go early: the most popular items run out.",
 "Llevate pan para el viaje: se conserva bien un par de días.": "Take some bread for the trip: it keeps well for a couple of days.",
-"Los días de cierre varían según la fuente: fijate antes de ir.": "Closing days vary depending on the source: check before you go.",
+"Los días de cierre pueden cambiar: fijate antes de ir.": "Closing days can change: check before you go.",
 "Queda al lado del Viktoriapark. Confirmá los días de apertura antes de ir.": "It's next to the Viktoriapark. Check the opening days before you go.",
 "Tocá el timbre y esperá. Conviene reservar; adentro se pide no usar el celular.": "Ring the bell and wait. Booking is advisable; inside, they ask you not to use your phone.",
 "Llegá temprano: es chico y se llena. De ahí podés seguir de bar en bar por la misma calle.": "Arrive early: it's small and fills up. From there you can bar-hop along the same street.",

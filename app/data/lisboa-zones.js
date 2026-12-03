@@ -72,6 +72,8 @@ window.CITY_ZONES.lisboa = {
       note: "Trámites y ayuda consular." },
     { id: "cons-us", type: "consul", name: "Estados Unidos · Embajada", address: "Avenida das Forças Armadas 133C, Sete Rios", ll: [38.74365, -9.16237],
       note: "Atención a ciudadanos con turno." },
+    { id: "cons-uy", type: "consul", name: "Uruguay · Embajada (sección consular)", address: "Rua Marquês de Fronteira 111, 4.º", ll: [38.72800, -9.16100], aprox: true,
+      note: "Trámites y ayuda consular." },
     { id: "t-lis", type: "transporte", name: "Aeropuerto Humberto Delgado (LIS)", address: "Alameda das Comunidades Portuguesas", ll: [38.77420, -9.13410], far: true,
       note: "El aeropuerto de la ciudad; la terminal 1 tiene metro." },
     { id: "t-oriente", type: "transporte", name: "Estación de Oriente", address: "Avenida Dom João II", ll: [38.76790, -9.09880],

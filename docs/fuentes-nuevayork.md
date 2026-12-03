@@ -146,3 +146,15 @@ No aparecieron en el mapa y quedaron afuera: Metropolitan Opera (se ubicó el Li
 - https://www.nyc.gov/site/911reporting/index.page — el 911 lo operan en conjunto la policía (NYPD) y los bomberos (FDNY); la misma página enlaza al 311.
 - https://esta.cbp.dhs.gov/ — sitio oficial del ESTA (Aduanas y Protección de Fronteras de EE. UU.); el contenido necesita JavaScript, así que las condiciones del trámite se confirman en esa web y no se detallan en la guía.
 - Ubicaciones de los 247 lugares: OpenStreetMap (Nominatim) con geociudad.pl, 2/12/2026.
+
+## Info completa (tarjeta #288, 3/12/2026)
+
+- Curb: número del App Store (iTunes Search API) y página de Google Play revisados.
+- 1-800-222-1222 (centro de toxicología): poison.org.
+
+## Consulados (tarjeta #291, 3/12/2026)
+
+- Chile: https://www.chile.gob.cl/nueva-york/sobre-el-consulado/donde-estamos/donde-estamos
+- Uruguay: https://embassyofuruguay.us/newyork (enlazada por la cancillería uruguaya).
+- Colombia: 10 East 46th Street, según un aviso de noviembre de 2022 del sitio nuevayork.consulado.gov.co, leído con el buscador (la web rechaza programas). **Confirmar a mano.**
+- Ubicaciones: OpenStreetMap (Nominatim).

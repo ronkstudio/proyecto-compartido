@@ -17,7 +17,7 @@ window.CITY_ZONES.singapur = {
   },
   help: [
     { id: "i-visitor", type: "info", name: "Singapore Visitor Centre", address: "Orchard", ll: [1.30141, 103.83901],
-      note: "Centro para visitantes que figura en OpenStreetMap; confirmá antes de ir si está abierto." },
+      note: "Centro para visitantes; confirmá antes de ir si está abierto." },
     { id: "p-cantonment", type: "policia", name: "Complejo policial de Cantonment", address: "New Bridge Road", ll: [1.27841, 103.83933] },
     { id: "p-orchard", type: "policia", name: "Centro de policía de Orchard", address: "Killiney Road", ll: [1.29897, 103.83985] },
     { id: "p-rochor", type: "policia", name: "Centro de policía de Rochor", address: "Kampong Kapor Road", ll: [1.30766, 103.85427] },
@@ -46,6 +46,7 @@ window.CITY_ZONES.singapur = {
     { id: "c-gb", type: "consul", name: "Alta Comisión del Reino Unido", address: "Tanglin Road", ll: [1.30474, 103.82136] },
     { id: "c-cn", type: "consul", name: "Embajada de China", address: "Tanglin Road", ll: [1.30348, 103.82095] },
     { id: "c-jp", type: "consul", name: "Embajada de Japón", address: "Nassim Road", ll: [1.30894, 103.82354] },
+    { id: "c-mx", type: "consul", name: "Embajada de México", address: "152 Beach Road, The Gateway East", ll: [1.29883, 103.85936] },
     { id: "t-changi", type: "transporte", name: "Aeropuerto de Changi (SIN)", address: "Changi", ll: [1.35917, 103.98944],
       note: "El aeropuerto principal." },
     { id: "t-airport", type: "transporte", name: "Estación de metro Changi Airport", address: "Changi Airport", ll: [1.35750, 103.98833] },
@@ -64,6 +65,7 @@ window.CITY_ZONES.singapur = {
     { icon: "📞", name: "Policía: 999", desc: "Emergencias de policía en Singapur.", href: "tel:999" },
     { icon: "🚑", name: "Ambulancia y bomberos: 995", desc: "Emergencias médicas y de incendio.", href: "tel:995" },
     { icon: "💊", name: "Farmacias", desc: "Farmacias cerca, en el mapa.", href: "https://www.google.com/maps/search/?api=1&query=pharmacy+Singapore" },
+    { icon: "🇺🇾", name: "Embajada de Uruguay", desc: "No hay una sede de Uruguay cargada en Singapur: consultá con tu cancillería cuál atiende.", href: "https://www.google.com/maps/search/?api=1&query=Embassy+of+Uruguay+Singapore" },
     { icon: "🛂", name: "Encontrar mi consulado", desc: "Busca embajadas en el mapa.", href: "https://www.google.com/maps/search/?api=1&query=embassy+Singapore" }
   ],
   nearby: [["💊", "Farmacia", "pharmacy"], ["🏧", "Cajero", "ATM"], ["🏪", "Minimarket (provision shop)", "minimart"], ["🛒", "Supermercado", "supermarket"], ["🧺", "Lavandería", "laundry"], ["🚻", "Baño", "public toilet"]],

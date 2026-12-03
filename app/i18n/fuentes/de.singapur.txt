@@ -55,7 +55,7 @@
 55|Es gibt einen 2007 eingeführten Singapore Tourist Pass mit unbegrenzten Fahrten; prüf auf der Website der Verkehrsbehörde, ob er noch angeboten wird und was er kostet.
 56|U-Bahn (MRT)
 57|Sechs Linien
-58|Laut Wikipedia hat das Netz sechs Linien in Betrieb und 146 Stationen und erschließt fast die gesamte Hauptinsel.
+58|Das Netz hat sechs Linien und erreicht fast die ganze Hauptinsel.
 59|Fahrerlose Züge
 60|Die Linien North East, Circle, Downtown und Thomson–East Coast fahren automatisch. Die Stationen sind kühl und sehr gut ausgeschildert.
 61|Zwei Linien und mehrere Verlängerungen sind im Bau: Sieh dir vor der Reise den offiziellen LTA-Netzplan an.
@@ -67,7 +67,7 @@
 67|Es gibt Taxis am offiziellen Stand des Flughafens sowie Fahrdienst-Apps. Nutz nur die offizielle Warteschlange.
 68|Sie fahren mit Taxameter und sind an Taxiständen oder per App zu bekommen. Nachts und bei Regen sind sie schwer zu kriegen.
 69|Hitze und Regen
-70|Laut Wikipedia liegt die Temperatur meist zwischen 25 und 33 °C, bei hoher Luftfeuchtigkeit und häufigem Regen: Nimm einen Schirm mit und trink Wasser.
+70|Die Temperatur liegt meist zwischen 25 und 33 °C, bei hoher Luftfeuchtigkeit und häufigem Regen: Nimm einen Schirm mit und trink genug Wasser.
 71|Überdachte Wege
 72|Viele Einkaufszentren und Stationen sind durch überdachte Wege verbunden: Nutz sie, um Sonne und Regen zu entgehen.
 73|Die Insel ist klein, aber nicht alles ist zu Fuß nah; die U-Bahn verbindet fast alles.
@@ -76,17 +76,17 @@
 76|Die Touristengebiete sind gepflegt und zu jeder Zeit belebt.
 77|Singapur hat strenge Regeln zu Drogen, E-Zigaretten, Müll wegwerfen und anderem Verhalten: Sieh vor der Reise auf der offiziellen Regierungswebsite (ICA) und bei deiner Botschaft nach.
 78|Wenn du Medikamente mitnimmst, prüf auf der offiziellen Regierungswebsite, ob sie erlaubt sind.
-79|Laut Wikipedia ist es das ganze Jahr über heiß und feucht, mit starkem Regen vor allem in der Nordostmonsunzeit (Mitte November bis Anfang März).
+79|Es ist das ganze Jahr heiß und feucht, mit starkem Regen vor allem während des Nordostmonsuns (Mitte November bis Anfang März).
 80|Trink regelmäßig Wasser, benutz Sonnenschutz und nimm einen Schirm mit.
 81|Einreise nach Singapur
-82|Laut Wikipedia reisen die meisten Besucher je nach Nationalität visumfrei für 30 oder 90 Tage ein; manche Länder brauchen ein e-Visa. Prüf deinen Fall vor dem Ticketkauf auf der offiziellen Website der Einwanderungsbehörde (ICA).
+82|Die meisten Besucher reisen je nach Staatsangehörigkeit für 30 oder 90 Tage ohne Visum ein; für einige Länder ist ein e-Visa nötig. Prüfe deinen Fall auf der offiziellen Website der Einwanderungsbehörde (ICA), bevor du Tickets kaufst.
 83|Nutz für Formalitäten nur die offizielle Regierungswebsite.
 84|Singapur-Dollar (SGD), manchmal als S$ geschrieben, um Verwechslungen mit anderen Dollars zu vermeiden.
 85|Fast überall kann man mit Karte zahlen; in Hawker Centres und an kleinen Ständen ist Bargeld sinnvoll.
 86|Wechsle Geld in zugelassenen Wechselstuben oder hol es an Bankautomaten.
 87|Essen wie die Einheimischen
 88|Hawker Centres
-89|Laut Wikipedia sind das Anlagen mit vielen Ständen, die abwechslungsreiche, günstige Gerichte verkaufen, mit gemeinsamen Tischen. Die preiswerteste Art, alles zu probieren.
+89|Das sind Anlagen mit vielen Ständen, die vielfältige, günstige Gerichte verkaufen; man sitzt an gemeinsamen Tischen. So probierst du am günstigsten alles.
 90|Minimärkte
 91|Die Läden im Viertel heißen Provision Shops oder Minimarts: Dort gibt es Wasser, Snacks und von allem etwas.
 92|Das Klima ist tropisch, ganzjährig heiß und feucht, ohne ausgeprägte Jahreszeiten.
@@ -139,7 +139,7 @@
 139|🛂 Einreise: was du je nach Reisepass brauchst
 140|🌧️ Hitze, Feuchtigkeit und strenge Regeln in Singapur
 141|Singapore Visitor Centre
-142|In OpenStreetMap verzeichnetes Besucherzentrum; prüf vor dem Besuch, ob es geöffnet ist.
+142|Besucherzentrum; prüfe vorher, ob es geöffnet ist.
 143|Polizeikomplex Cantonment
 144|Polizeizentrum Orchard
 145|Polizeizentrum Rochor
@@ -195,376 +195,376 @@
 195|Hawker Centres
 196|Polizei 999, Feuerwehr und Rettungswagen im Notfall 995, Krankentransport ohne Notfall 1777.
 197|Historische Viertel
-198|Ethnisches Viertel im Bezirk Outram mit fünf Gebieten, darunter Kreta Ayer, Ann Siang/Club Street und Telok Ayer (Wikipedia). Man kann es kostenlos zu Fuß erkunden.
+198|Ethnisches Viertel im Bezirk Outram mit fünf Gebieten, darunter Kreta Ayer, Ann Siang/Club Street und Telok Ayer. Man kann es kostenlos zu Fuß erkunden.
 199|Verbinde es mit den nahen Tempeln Thian Hock Keng und Sri Mariamman.
-200|Viertel östlich des Singapore River, gegenüber von Chinatown und nördlich von Kampong Glam; viele nennen es Tekka (Wikipedia). Man erkundet es zu Fuß.
+200|Viertel östlich des Singapore River, gegenüber von Chinatown und nördlich von Kampong Glam; viele nennen es Tekka. Man erkundet es zu Fuß.
 201|Die Märkte und Tempel der Gegend sieht man am besten tagsüber.
-202|Viertel und ethnische Enklave nördlich des Zentrums, in dem die Sultan-Moschee steht (Wikipedia). Man erkundet es zu Fuß.
+202|Viertel und ethnische Enklave nördlich des Zentrums, in dem die Sultan-Moschee steht. Man erkundet es zu Fuß.
 203|Nimm noch die Haji Lane und die Arab Street direkt daneben mit.
-204|Historische Moschee in Kampong Glam, 1826 erbaut und 1932 in ihrer heutigen Form neu errichtet (Wikipedia). Sie wird aktiv für den Gottesdienst genutzt.
+204|Historische Moschee in Kampong Glam, 1826 erbaut und 1932 in ihrer heutigen Form neu errichtet. Sie wird aktiv für den Gottesdienst genutzt.
 205|Es ist eine Gebetsstätte: Trage Kleidung, die Schultern und Knie bedeckt, und sieh dir die Besuchsregeln auf der offiziellen Website an.
-206|Historische Moschee in Little India, auch Abdul Gaffoor geschrieben (Wikipedia). Sie wird aktiv für den Gottesdienst genutzt.
+206|Historische Moschee in Little India, auch Abdul Gaffoor geschrieben. Sie wird aktiv für den Gottesdienst genutzt.
 207|Respektiere die Gebetsstätte: Kleidung, die Schultern und Knie bedeckt.
-208|Tempel in Outram, der Mazu, der chinesischen Meeresgöttin, geweiht ist (Wikipedia). Er wird aktiv genutzt.
+208|Tempel in Outram, der Mazu, der chinesischen Meeresgöttin, geweiht ist. Er wird aktiv genutzt.
 209|Er liegt im Gebiet Telok Ayer nahe Chinatown: am besten auf demselben Spaziergang ansehen.
-210|Er ist der erste und älteste Hindutempel Singapurs im dravidischen Stil (Wikipedia). Er wird aktiv genutzt.
+210|Er ist der erste und älteste Hindutempel Singapurs im dravidischen Stil. Er wird aktiv genutzt.
 211|Man besucht ihn barfuß; sieh dir die Kleiderregeln auf der offiziellen Website an.
 212|Hindutempel
-213|Buddhistische Tempel- und Museumsanlage in Chinatown (Wikipedia). Der Tempel wird aktiv genutzt.
+213|Buddhistische Tempel- und Museumsanlage in Chinatown. Der Tempel wird aktiv genutzt.
 214|Trage Kleidung, die Schultern und Knie bedeckt.
 215|buddhistischer Tempel
-216|Hindutempel im Zentrum von Little India (Wikipedia). Er wird aktiv genutzt.
+216|Hindutempel im Zentrum von Little India. Er wird aktiv genutzt.
 217|Respektiere die Gebetsstätte; man tritt barfuß ein.
-218|Einer der ältesten Tempel Singapurs (Wikipedia). Er wird aktiv genutzt.
+218|Einer der ältesten Tempel Singapurs. Er wird aktiv genutzt.
 219|Man tritt barfuß ein; respektiere den Gottesdienst.
-220|Buddhistisches Kloster, auch als Bright Hill Temple bekannt (Wikipedia). Es wird aktiv genutzt.
+220|Buddhistisches Kloster, auch als Bright Hill Temple bekannt. Es wird aktiv genutzt.
 221|Es liegt außerhalb des Zentrums: Schau nach, wie du mit öffentlichen Verkehrsmitteln hinkommst.
-222|Anglikanische Kathedrale nahe City Hall im Geschäftsviertel (Wikipedia). Die Kirche wird aktiv genutzt.
+222|Anglikanische Kathedrale nahe City Hall im Geschäftsviertel. Die Kirche wird aktiv genutzt.
 223|Respektiere die Gottesdienste und die auf der Website genannten Besuchszeiten.
-224|Sie ist die älteste erhaltene christliche Kirche Singapurs, in der Hill Street (Wikipedia). Sie wird aktiv genutzt.
+224|Sie ist die älteste erhaltene christliche Kirche Singapurs, in der Hill Street. Sie wird aktiv genutzt.
 225|Sie liegt nahe Fort Canning und dem Fluss: am besten unterwegs ansehen.
-226|Katholische Kirche in der Queen Street im Gebiet Bras Basah und Bugis (Wikipedia). Sie wird aktiv genutzt.
+226|Katholische Kirche in der Queen Street im Gebiet Bras Basah und Bugis. Sie wird aktiv genutzt.
 227|Respektiere die Messen.
-228|Tropischer Garten am Rand der Orchard Road, einer der wenigen botanischen Gärten mit UNESCO-Welterbestatus (Wikipedia).
+228|Tropischer Garten am Rand der Orchard Road, einer der wenigen botanischen Gärten mit UNESCO-Welterbestatus.
 229|Prüfe auf der offiziellen Website, welche Bereiche Eintritt kosten und welche frei sind.
-230|Stadtpark am Marina-Reservoir mit drei Gärten am Wasser: Bay South, Bay East und Bay Central (Wikipedia). Das Preisniveau ist eine Schätzung: Ein Teil des Parks ist frei, ein Teil kostet Eintritt.
+230|Stadtpark am Marina-Reservoir mit drei Gärten am Wasser: Bay South, Bay East und Bay Central. Das Preisniveau ist eine Schätzung: Ein Teil des Parks ist frei, ein Teil kostet Eintritt.
 231|Sieh auf der offiziellen Website nach, welche Bereiche kostenpflichtig sind.
-232|Etwa 48 m hoher Hügel im Südosten der Insel, im Stadtzentrum (Wikipedia).
+232|Etwa 48 m hoher Hügel im Südosten der Insel, im Stadtzentrum.
 233|Eine schöne grüne Pause zwischen Museen und Fluss.
-234|Drei verbundene Gärten rund um den Jurong-See im Westen: der chinesische, der japanische und der Ufergarten (Wikipedia).
+234|Drei verbundene Gärten rund um den Jurong-See im Westen: der chinesische, der japanische und der Ufergarten.
 235|Es liegt weit vom Zentrum: Schau nach, wie du mit der U-Bahn hinkommst.
-236|Rund 10 km lange Wege, die drei Parks auf dem südlichen Höhenrücken Singapurs verbinden (Wikipedia).
+236|Rund 10 km lange Wege, die drei Parks auf dem südlichen Höhenrücken Singapurs verbinden.
 237|Nimm Wasser mit; es ist eine lange Wanderung.
-238|Fußgängerbrücke über die Henderson Road, Teil der Southern Ridges (Wikipedia).
+238|Fußgängerbrücke über die Henderson Road, Teil der Southern Ridges.
 239|Am besten mit der Wanderung über die Southern Ridges verbinden.
-240|Schutzgebiet im Süden der Hauptinsel, auch als Labrador Park bekannt (Wikipedia).
+240|Schutzgebiet im Süden der Hauptinsel, auch als Labrador Park bekannt.
 241|Nimm Wasser mit.
-242|Gezeitensperrwerk im Süden Singapurs am Zusammenfluss von fünf Flüssen, zwischen Marina East und Marina South (Wikipedia).
+242|Gezeitensperrwerk im Süden Singapurs am Zusammenfluss von fünf Flüssen, zwischen Marina East und Marina South.
 243|Achte aufs Wetter: Es gibt nicht viel Schatten.
-244|Ehemalige Küstenbatterie auf Sentosa, eine von denen, die zu Beginn des Zweiten Weltkriegs die „Festung Singapur“ bildeten; heute ein Militärmuseum (Wikipedia). Der Preis ist eine Schätzung.
+244|Ehemalige Küstenbatterie auf Sentosa, eine von denen, die zu Beginn des Zweiten Weltkriegs die „Festung Singapur“ bildeten; heute ein Militärmuseum. Der Preis ist eine Schätzung.
 245|Die Öffnungszeiten findest du auf der Website von Sentosa.
-246|Berühmter Touristenpunkt am One Fullerton neben dem Geschäftsviertel; der Merlion ist ein Fabelwesen mit Löwenkopf und Fischschwanz (Wikipedia).
+246|Berühmter Touristenpunkt am One Fullerton neben dem Geschäftsviertel; der Merlion ist ein Fabelwesen mit Löwenkopf und Fischschwanz.
 247|Hier ist viel los; Fotos gelingen früh am Tag besser.
-248|Integriertes Resort an der Marina Bay, seit der Eröffnung 2010 ein Wahrzeichen der Stadt (Wikipedia). Der Preis ist eine Schätzung für Aussichtsplattform und Angebote.
+248|Integriertes Resort an der Marina Bay, seit der Eröffnung 2010 ein Wahrzeichen der Stadt. Der Preis ist eine Schätzung für Aussichtsplattform und Angebote.
 249|Informiere dich auf der offiziellen Website, was man auch ohne Hotelaufenthalt sehen kann.
-250|Aussichtsrad im Zentrum Singapurs, 2008 eröffnet, mit klimatisierten Kapseln (Wikipedia). Der Preis ist eine Schätzung.
+250|Aussichtsrad im Zentrum Singapurs, 2008 eröffnet, mit klimatisierten Kapseln. Der Preis ist eine Schätzung.
 251|Auf der Website steht, wie man Tickets kauft.
-252|Fußgängerbrücke zwischen Marina Centre und Marina South, 2010 eröffnet (Wikipedia).
+252|Fußgängerbrücke zwischen Marina Centre und Marina South, 2010 eröffnet.
 253|Nachts sieht sie besonders schön aus.
-254|Fußgängerbrücke über den Singapore River; die älteste Brücke der Stadt, die in ihrer ursprünglichen Form erhalten ist (Wikipedia).
+254|Fußgängerbrücke über den Singapore River; die älteste Brücke der Stadt, die in ihrer ursprünglichen Form erhalten ist.
 255|Überquere sie bei einem Spaziergang am Fluss.
-256|Fluss, der parallel zur Alexandra Road verläuft und im Süden Singapurs ins Marina-Reservoir mündet (Wikipedia). Man kann am Ufer entlanggehen.
+256|Fluss, der parallel zur Alexandra Road verläuft und im Süden Singapurs ins Marina-Reservoir mündet. Man kann am Ufer entlanggehen.
 257|Spaziere von Boat Quay bis Clarke Quay.
-258|Zentrum des Finanzviertels südlich der Flussmündung (Wikipedia).
+258|Zentrum des Finanzviertels südlich der Flussmündung.
 259|Ein Büroviertel: am Wochenende ruhiger.
-260|Öffentliches Kunstmuseum im Civic District mit einer Sammlung von Kunst aus Singapur und Südostasien (Wikipedia). Der Preis ist eine Schätzung.
+260|Öffentliches Kunstmuseum im Civic District mit einer Sammlung von Kunst aus Singapur und Südostasien. Der Preis ist eine Schätzung.
 261|Die Ausstellungen findest du auf der offiziellen Website.
-262|Museum im Resort Marina Bay Sands, 2011 eröffnet (Wikipedia). Der Preis ist eine Schätzung.
+262|Museum im Resort Marina Bay Sands, 2011 eröffnet. Der Preis ist eine Schätzung.
 263|Sieh auf der offiziellen Website nach, welche Ausstellungen laufen.
-264|Öffentliches Museum für Kunst, Kultur und Geschichte Singapurs; das älteste Museum des Landes (Wikipedia). Der Preis ist eine Schätzung.
+264|Öffentliches Museum für Kunst, Kultur und Geschichte Singapurs; das älteste Museum des Landes. Der Preis ist eine Schätzung.
 265|Die Ausstellungen findest du auf der offiziellen Website.
-266|Museum für asiatische Kulturen, eines der vier Nationalmuseen Singapurs (Wikipedia). Der Preis ist eine Schätzung.
+266|Museum für asiatische Kulturen, eines der vier Nationalmuseen Singapurs. Der Preis ist eine Schätzung.
 267|Informationen zu den Ausstellungen auf der offiziellen Website.
-268|Museum für die Peranakan-Kultur, Schwestermuseum des Asian Civilisations Museum (Wikipedia). Der Preis ist eine Schätzung.
+268|Museum für die Peranakan-Kultur, Schwestermuseum des Asian Civilisations Museum. Der Preis ist eine Schätzung.
 269|Prüfe auf der offiziellen Website, ob es geöffnet ist.
-270|Museum für zeitgenössische Kunst mit mehreren Standorten in der Stadt (Wikipedia). Der Preis ist eine Schätzung.
+270|Museum für zeitgenössische Kunst mit mehreren Standorten in der Stadt. Der Preis ist eine Schätzung.
 271|Auf der offiziellen Website erfährst du, welchen Standort du besuchen kannst.
-272|Besucherzentrum im URA-Gebäude, das Singapurs städtebaulichen Wandel und Zukunftspläne zeigt (Wikipedia). Der Preis ist eine Schätzung.
+272|Besucherzentrum im URA-Gebäude, das Singapurs städtebaulichen Wandel und Zukunftspläne zeigt. Der Preis ist eine Schätzung.
 273|Sieh auf der offiziellen Website nach.
-274|Themenpark mit mehr als tausend Statuen entlang der Pasir Panjang Road (Wikipedia).
+274|Themenpark mit mehr als tausend Statuen entlang der Pasir Panjang Road.
 275|Er liegt außerhalb des Zentrums: Schau nach, wie du mit der U-Bahn hinkommst.
-276|Historisches Gebäude, eine ehemalige Polizeiwache in der Hill Street (Wikipedia).
+276|Historisches Gebäude, eine ehemalige Polizeiwache in der Hill Street.
 277|Von außen zu besichtigen.
 278|historisches Gebäude
-279|Zentrum für zeitgenössische Kunst mit internationalen Galerien in ehemaligen Kolonialkasernen (Wikipedia).
+279|Zentrum für zeitgenössische Kunst mit internationalen Galerien in ehemaligen Kolonialkasernen.
 280|Prüfe auf der Website jeder Galerie, ob sie geöffnet ist.
-281|Chinesischer Friedhof in Novena (Wikipedia). Ein Ort des Gedenkens: Behandle ihn mit Respekt.
+281|Chinesischer Friedhof in Novena. Ein Ort des Gedenkens: Behandle ihn mit Respekt.
 282|Besuche ihn respektvoll.
-283|Singapurs wichtigster internationaler Flughafen, einer der bedeutendsten im Asien-Pazifik-Raum (Wikipedia).
+283|Singapurs wichtigster internationaler Flughafen, einer der bedeutendsten im Asien-Pazifik-Raum.
 284|Die U-Bahn fährt bis zum Terminal: siehe Verkehrsführer.
-285|Komplex mit Natur, Unterhaltung und Einkaufen, umgeben vom Flughafen Changi (Wikipedia).
+285|Komplex mit Natur, Unterhaltung und Einkaufen, umgeben vom Flughafen Changi.
 286|Schau auf der offiziellen Website nach, was man besichtigen kann.
-287|Wohnviertel, das in den 1920er-Jahren vom Singapore Improvement Trust erbaut wurde (Wikipedia).
+287|Wohnviertel, das in den 1920er-Jahren vom Singapore Improvement Trust erbaut wurde.
 288|Man erkundet es zu Fuß.
-289|Wohnviertel im Osten Singapurs, zwischen dem Gebiet um die Fort Road und Joo Chiat (Wikipedia).
-290|Museum in einem traditionellen Peranakan-Haus an der Neil Road, verbunden mit der Universität NUS (Wikipedia). Das Preisniveau ist eine Schätzung.
+289|Wohnviertel im Osten Singapurs, zwischen dem Gebiet um die Fort Road und Joo Chiat.
+290|Museum in einem traditionellen Peranakan-Haus an der Neil Road, verbunden mit der Universität NUS. Das Preisniveau ist eine Schätzung.
 291|Prüfe auf der offiziellen Website, wie man den Besuch reserviert.
-292|Kolonialvilla in Balestier, heute ein Museum über Sun Yat Sen (Wikipedia). Das Preisniveau ist eine Schätzung.
+292|Kolonialvilla in Balestier, heute ein Museum über Sun Yat Sen. Das Preisniveau ist eine Schätzung.
 293|Prüfe die Besuchstage auf der offiziellen Website.
-294|Hawker Centre in Tanjong Pagar an der Ecke Maxwell Road und South Bridge Road; eines der beliebtesten in Singapur (Wikipedia).
+294|Hawker Centre in Tanjong Pagar an der Ecke Maxwell Road und South Bridge Road; eines der beliebtesten in Singapur.
 295|Bestell an mehreren Ständen und teilt euch die Gerichte.
 296|lokales Essen
-297|Auch Telok-Ayer-Markt („alter Markt“) genannt (Wikipedia). Es ist ein Hawker Centre.
+297|Auch Telok-Ayer-Markt („alter Markt“) genannt. Es ist ein Hawker Centre.
 298|Achte darauf, welche Stände am meisten Zulauf haben.
-299|Komplex mit Markt, Hawker Centre und Läden neben der Station Little India (Wikipedia).
+299|Komplex mit Markt, Hawker Centre und Läden neben der Station Little India.
 300|indisches Essen
-301|Hawker Centre an der Kreuzung Newton Circus und Clemenceau Avenue North, vom offiziellen Tourismusamt beworben, um die Küche Singapurs zu probieren (Wikipedia).
+301|Hawker Centre an der Kreuzung Newton Circus und Clemenceau Avenue North, vom offiziellen Tourismusamt beworben, um die Küche Singapurs zu probieren.
 302|Achte vor dem Bestellen auf die Preise.
-303|Eines der größten und berühmtesten Hawker Centres Singapurs (Wikipedia).
+303|Eines der größten und berühmtesten Hawker Centres Singapurs.
 304|Such die Stände mit den längsten Schlangen.
-305|Zweistöckiges Hawker Centre an der Kreuzung Telok Ayer Street und Amoy Street (Wikipedia).
+305|Zweistöckiges Hawker Centre an der Kreuzung Telok Ayer Street und Amoy Street.
 306|Mittags kommen viele Büroangestellte.
-307|Ein Hawker Centre in Marina Bay mit Ständen für lokales Essen zum Aussuchen und Teilen. Lage und Art aus OpenStreetMap.
+307|Ein Hawker Centre in Marina Bay mit Ständen für lokales Essen zum Aussuchen und Teilen.
 308|Achte darauf, welche Stände am meisten Zulauf haben, und bestell an mehreren.
-309|Ein Food Court in Marina Bay mit Ständen für lokales Essen zum Aussuchen und Teilen. Lage und Art aus OpenStreetMap.
-310|Ein Food Court in Chinatown mit Ständen für lokales Essen zum Aussuchen und Teilen. Lage und Art aus OpenStreetMap.
-311|Ein Food Court in Little India mit Ständen für lokales Essen zum Aussuchen und Teilen. Lage und Art aus OpenStreetMap.
-312|Ein Food Court in Kampong Glam mit Ständen für lokales Essen zum Aussuchen und Teilen. Lage und Art aus OpenStreetMap.
-313|Ein Food Court auf Sentosa mit Ständen für lokales Essen zum Aussuchen und Teilen. Lage und Art aus OpenStreetMap.
+309|Ein Food Court in Marina Bay mit Ständen für lokales Essen zum Aussuchen und Teilen.
+310|Ein Food Court in Chinatown mit Ständen für lokales Essen zum Aussuchen und Teilen.
+311|Ein Food Court in Little India mit Ständen für lokales Essen zum Aussuchen und Teilen.
+312|Ein Food Court in Kampong Glam mit Ständen für lokales Essen zum Aussuchen und Teilen.
+313|Ein Food Court auf Sentosa mit Ständen für lokales Essen zum Aussuchen und Teilen.
 314|Indische Küche
-315|Ein indisches Restaurant in Marina Bay. Lage und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Lokals und Gegend.
-316|Ein indisches Restaurant in Chinatown. Lage und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Lokals und Gegend.
-317|Ein indisches Restaurant in Little India. Lage und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Lokals und Gegend.
-318|Ein indisches Restaurant an der Orchard Road. Lage und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Lokals und Gegend.
-319|Ein indisches Restaurant auf Sentosa. Lage und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Lokals und Gegend.
+315|Ein indisches Restaurant in Marina Bay.
+316|Ein indisches Restaurant in Chinatown.
+317|Ein indisches Restaurant in Little India.
+318|Ein indisches Restaurant an der Orchard Road.
+319|Ein indisches Restaurant auf Sentosa.
 320|Chinesische Küche
-321|Ein chinesisches Restaurant in Marina Bay. Lage und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Lokals und Gegend.
+321|Ein chinesisches Restaurant in Marina Bay.
 322|Bestell mehrere Gerichte zum Teilen.
 323|chinesische Küche
-324|Ein chinesisches Restaurant in Chinatown. Lage und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Lokals und Gegend.
-325|Ein chinesisches Restaurant in Little India. Lage und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Lokals und Gegend.
-326|Ein chinesisches Restaurant in Kampong Glam. Lage und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Lokals und Gegend.
-327|Ein chinesisches Restaurant auf Sentosa. Lage und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Lokals und Gegend.
-328|Ein Restaurant mit internationaler Küche in Marina Bay. Lage und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Lokals und Gegend.
-329|Ein Restaurant mit internationaler Küche in Chinatown. Lage und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Lokals und Gegend.
-330|Ein Restaurant mit internationaler Küche in Little India. Lage und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Lokals und Gegend.
-331|Ein Restaurant mit internationaler Küche in Kampong Glam. Lage und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Lokals und Gegend.
-332|Ein Restaurant mit internationaler Küche am Clarke Quay und Fluss. Lage und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Lokals und Gegend.
-333|Ein Restaurant mit internationaler Küche an der Orchard Road. Lage und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Lokals und Gegend.
-334|Ein Restaurant mit internationaler Küche auf Sentosa. Lage und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Lokals und Gegend.
+324|Ein chinesisches Restaurant in Chinatown.
+325|Ein chinesisches Restaurant in Little India.
+326|Ein chinesisches Restaurant in Kampong Glam.
+327|Ein chinesisches Restaurant auf Sentosa.
+328|Ein Restaurant mit internationaler Küche in Marina Bay.
+329|Ein Restaurant mit internationaler Küche in Chinatown.
+330|Ein Restaurant mit internationaler Küche in Little India.
+331|Ein Restaurant mit internationaler Küche in Kampong Glam.
+332|Ein Restaurant mit internationaler Küche am Clarke Quay und Fluss.
+333|Ein Restaurant mit internationaler Küche an der Orchard Road.
+334|Ein Restaurant mit internationaler Küche auf Sentosa.
 335|Fast Food
-336|Ein Fast-Food-Lokal in Marina Bay. Lage und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Lokals und Gegend.
+336|Ein Fast-Food-Lokal in Marina Bay.
 337|Schau dir die Karte an der Theke an.
 338|Fast Food
-339|Ein Fast-Food-Lokal in Chinatown. Lage und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Lokals und Gegend.
-340|Ein Fast-Food-Lokal in Little India. Lage und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Lokals und Gegend.
-341|Ein Fast-Food-Lokal in Kampong Glam. Lage und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Lokals und Gegend.
-342|Ein Fast-Food-Lokal am Clarke Quay und Fluss. Lage und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Lokals und Gegend.
-343|Ein Fast-Food-Lokal an der Orchard Road. Lage und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Lokals und Gegend.
-344|Ein Fast-Food-Lokal auf Sentosa. Lage und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Lokals und Gegend.
-345|Ein Café in Marina Bay für eine Pause mit Kaffee, Tee und etwas Süßem oder Herzhaftem. Lage und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Lokals und Gegend.
-346|Ein Café in Chinatown für eine Pause mit Kaffee, Tee und etwas Süßem oder Herzhaftem. Lage und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Lokals und Gegend.
-347|Ein Café in Little India für eine Pause mit Kaffee, Tee und etwas Süßem oder Herzhaftem. Lage und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Lokals und Gegend.
-348|Ein Café in Kampong Glam für eine Pause mit Kaffee, Tee und etwas Süßem oder Herzhaftem. Lage und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Lokals und Gegend.
-349|Ein Café am Clarke Quay und Fluss für eine Pause mit Kaffee, Tee und etwas Süßem oder Herzhaftem. Lage und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Lokals und Gegend.
-350|Ein Café an der Orchard Road für eine Pause mit Kaffee, Tee und etwas Süßem oder Herzhaftem. Lage und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Lokals und Gegend.
-351|Ein Café auf Sentosa für eine Pause mit Kaffee, Tee und etwas Süßem oder Herzhaftem. Lage und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Lokals und Gegend.
-352|Zentrum für darstellende Künste an der Mündung des Singapore River mit zwei abgerundeten Bauten (Wikipedia). Der Preis ist eine Schätzung je nach Aufführung.
+339|Ein Fast-Food-Lokal in Chinatown.
+340|Ein Fast-Food-Lokal in Little India.
+341|Ein Fast-Food-Lokal in Kampong Glam.
+342|Ein Fast-Food-Lokal am Clarke Quay und Fluss.
+343|Ein Fast-Food-Lokal an der Orchard Road.
+344|Ein Fast-Food-Lokal auf Sentosa.
+345|Ein Café in Marina Bay für eine Pause mit Kaffee, Tee und etwas Süßem oder Herzhaftem.
+346|Ein Café in Chinatown für eine Pause mit Kaffee, Tee und etwas Süßem oder Herzhaftem.
+347|Ein Café in Little India für eine Pause mit Kaffee, Tee und etwas Süßem oder Herzhaftem.
+348|Ein Café in Kampong Glam für eine Pause mit Kaffee, Tee und etwas Süßem oder Herzhaftem.
+349|Ein Café am Clarke Quay und Fluss für eine Pause mit Kaffee, Tee und etwas Süßem oder Herzhaftem.
+350|Ein Café an der Orchard Road für eine Pause mit Kaffee, Tee und etwas Süßem oder Herzhaftem.
+351|Ein Café auf Sentosa für eine Pause mit Kaffee, Tee und etwas Süßem oder Herzhaftem.
+352|Zentrum für darstellende Künste an der Mündung des Singapore River mit zwei abgerundeten Bauten. Der Preis ist eine Schätzung je nach Aufführung.
 353|Schau dir das Programm auf der offiziellen Website an.
-354|Zentrum für darstellende Künste im Zentrum Singapurs am Empress Place (Wikipedia). Der Preis ist eine Schätzung je nach Aufführung.
-355|Historischer Kai am Singapore River, flussaufwärts von der Mündung und vom Boat Quay (Wikipedia).
+354|Zentrum für darstellende Künste im Zentrum Singapurs am Empress Place. Der Preis ist eine Schätzung je nach Aufführung.
+355|Historischer Kai am Singapore River, flussaufwärts von der Mündung und vom Boat Quay.
 356|Abends wird es voll; schau dich um, bevor du dich irgendwo hinsetzt.
-357|Historischer Kai am Südufer des Singapore River, von den Häusern nahe dem UOB Plaza bis zur Elgin Bridge (Wikipedia).
+357|Historischer Kai am Südufer des Singapore River, von den Häusern nahe dem UOB Plaza bis zur Elgin Bridge.
 358|Man kann das Flussufer von einem Ende zum anderen entlanggehen.
-359|Eine Bar in Marina Bay für einen Drink am Abend. Lage und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Lokals und Gegend.
+359|Eine Bar in Marina Bay für einen Drink am Abend.
 360|Schau auf der Website oder in den sozialen Medien nach, an welchen Tagen es Musik gibt.
-361|Eine Bar in Chinatown für einen Drink am Abend. Lage und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Lokals und Gegend.
-362|Eine Bar in Little India für einen Drink am Abend. Lage und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Lokals und Gegend.
-363|Eine Bar in Kampong Glam für einen Drink am Abend. Lage und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Lokals und Gegend.
-364|Eine Bar am Clarke Quay und Fluss für einen Drink am Abend. Lage und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Lokals und Gegend.
-365|Eine Bar an der Orchard Road für einen Drink am Abend. Lage und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Lokals und Gegend.
-366|Eine Bar auf Sentosa für einen Drink am Abend. Lage und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Lokals und Gegend.
-367|Ein Pub in Marina Bay für einen Drink am Abend. Lage und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Lokals und Gegend.
-368|Ein Pub in Chinatown für einen Drink am Abend. Lage und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Lokals und Gegend.
-369|Ein Pub in Little India für einen Drink am Abend. Lage und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Lokals und Gegend.
-370|Ein Pub in Kampong Glam für einen Drink am Abend. Lage und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Lokals und Gegend.
-371|Ein Pub am Clarke Quay und Fluss für einen Drink am Abend. Lage und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Lokals und Gegend.
-372|Ein Pub an der Orchard Road für einen Drink am Abend. Lage und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Lokals und Gegend.
-373|Ein Pub auf Sentosa für einen Drink am Abend. Lage und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Lokals und Gegend.
-374|Ein Nachtclub in Little India. Lage und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Lokals und Gegend.
+361|Eine Bar in Chinatown für einen Drink am Abend.
+362|Eine Bar in Little India für einen Drink am Abend.
+363|Eine Bar in Kampong Glam für einen Drink am Abend.
+364|Eine Bar am Clarke Quay und Fluss für einen Drink am Abend.
+365|Eine Bar an der Orchard Road für einen Drink am Abend.
+366|Eine Bar auf Sentosa für einen Drink am Abend.
+367|Ein Pub in Marina Bay für einen Drink am Abend.
+368|Ein Pub in Chinatown für einen Drink am Abend.
+369|Ein Pub in Little India für einen Drink am Abend.
+370|Ein Pub in Kampong Glam für einen Drink am Abend.
+371|Ein Pub am Clarke Quay und Fluss für einen Drink am Abend.
+372|Ein Pub an der Orchard Road für einen Drink am Abend.
+373|Ein Pub auf Sentosa für einen Drink am Abend.
+374|Ein Nachtclub in Little India.
 375|Prüfe auf der Website die Regeln zu Kleidung und Alter.
 376|Kostenlose Abendspaziergänge
-377|Der Merlion Park liegt am Ufer der Marina Bay (Wikipedia). Abends ist es ein Spaziergang mit Blick auf die Lichter der Bucht, der nichts kostet.
+377|Der Merlion Park liegt am Ufer der Marina Bay. Abends ist es ein Spaziergang mit Blick auf die Lichter der Bucht, der nichts kostet.
 378|Nimm dir Zeit und spazier am Wasser weiter.
 379|Bucht
-380|Boat Quay ist ein historischer Kai am Singapore River (Wikipedia). Ein Abendspaziergang am Fluss ist kostenlos; Bars und Restaurants bezahlt man extra.
+380|Boat Quay ist ein historischer Kai am Singapore River. Ein Abendspaziergang am Fluss ist kostenlos; Bars und Restaurants bezahlt man extra.
 381|Wirf vor dem Hinsetzen einen Blick in die Karte.
-382|Die Helix Bridge ist eine Fußgängerbrücke in der Marina Bay (Wikipedia). Sie abends zu überqueren kostet nichts.
+382|Die Helix Bridge ist eine Fußgängerbrücke in der Marina Bay. Sie abends zu überqueren kostet nichts.
 383|Verbinde es mit dem Spaziergang an der Bucht bis zum Merlion Park.
-384|Die Marina Barrage ist ein Damm an der Mündung der Bucht (Wikipedia). Der Spaziergang im Freien kostet nichts.
+384|Die Marina Barrage ist ein Damm an der Mündung der Bucht. Der Spaziergang im Freien kostet nichts.
 385|Prüfe auf der offiziellen Website, wie lange man bleiben darf und wie man zurückkommt.
-386|Ein Karaoke-Lokal mit eigenen Räumen, ideal für Gruppen. Lage aus OpenStreetMap; das Preisniveau ist eine Schätzung.
+386|Ein Karaoke-Lokal mit eigenen Räumen, ideal für Gruppen.
 387|Frag vor Ort, wie man einen Raum reserviert.
-388|Eine Karaoke-Bar in Pasir Ris im Osten der Insel. Lage aus OpenStreetMap; das Preisniveau ist eine Schätzung.
-389|Eine Bowlingbahn in der Gegend der Orchard Road, ein Spaß für Gruppen. Lage aus OpenStreetMap; das Preisniveau ist eine Schätzung.
+388|Eine Karaoke-Bar in Pasir Ris im Osten der Insel.
+389|Eine Bowlingbahn in der Gegend der Orchard Road, ein Spaß für Gruppen.
 390|Schau vor dem Besuch in den sozialen Medien nach, wie der Betrieb derzeit läuft.
-391|Eine Bar in der Gegend Bayfront in der Marina Bay. Lage aus OpenStreetMap; das Preisniveau ist eine Schätzung.
+391|Eine Bar in der Gegend Bayfront in der Marina Bay.
 392|Prüfe auf der offiziellen Website die Kleiderregeln und ob eine Reservierung ratsam ist.
-393|Eine Bar in einem Gebäude am Marina Boulevard mit Blick zur Bucht. Lage aus OpenStreetMap; das Preisniveau ist eine Schätzung.
+393|Eine Bar in einem Gebäude am Marina Boulevard mit Blick zur Bucht.
 394|Prüfe auf der offiziellen Website, ob eine Reservierung ratsam ist.
-395|Eine Bar an der North Bridge Road nahe Kampong Glam. Lage aus OpenStreetMap; das Preisniveau ist eine Schätzung.
+395|Eine Bar an der North Bridge Road nahe Kampong Glam.
 396|Prüfe die Kleiderregeln auf der offiziellen Website.
 397|Ausflüge und Aussichtspunkte
-398|Seilbahn, die Mount Faber über den Keppel Harbour mit Sentosa verbindet; eröffnet 1974 (Wikipedia). Der Preis ist eine Schätzung.
+398|Seilbahn, die Mount Faber über den Keppel Harbour mit Sentosa verbindet; eröffnet 1974. Der Preis ist eine Schätzung.
 399|Seilbahn
-400|Spaziergang auf eigene Faust entlang des Singapore River, der ins Marina Reservoir mündet (Wikipedia). Er kostet nichts.
+400|Spaziergang auf eigene Faust entlang des Singapore River, der ins Marina Reservoir mündet. Er kostet nichts.
 401|Geh vom Clarke Quay über den Boat Quay zum Merlion Park.
-402|Rundgang auf eigene Faust durch Chinatown, zu dem Viertel wie Kreta Ayer und Telok Ayer gehören (Wikipedia). Er kostet nichts.
+402|Rundgang auf eigene Faust durch Chinatown, zu dem Viertel wie Kreta Ayer und Telok Ayer gehören. Er kostet nichts.
 403|Nimm die Tempel Sri Mariamman und Thian Hock Keng mit.
-404|Rundgang auf eigene Faust um die Marina Bay ab dem Merlion Park (Wikipedia). Er kostet nichts.
+404|Rundgang auf eigene Faust um die Marina Bay ab dem Merlion Park. Er kostet nichts.
 405|Meide wegen der Hitze die Mittagszeit und nimm Wasser mit.
 406|Boote und Fähren
-407|Vom Terminal Changi Point fahren Boote nach Pulau Ubin (Wikipedia). Das Preisniveau ist eine Schätzung.
+407|Vom Terminal Changi Point fahren Boote nach Pulau Ubin. Das Preisniveau ist eine Schätzung.
 408|Nimm Bargeld mit und frag am Anleger, wie man bezahlt.
-409|Vom Marina South Pier fahren regelmäßig Fähren zu den Inseln Kusu und Saint John (Wikipedia). Das Preisniveau ist eine Schätzung.
+409|Vom Marina South Pier fahren regelmäßig Fähren zu den Inseln Kusu und Saint John. Das Preisniveau ist eine Schätzung.
 410|Klär vorher die Abfahrtstage und die Rückfahrt.
-411|Einschienenbahn, die die Gegend HarbourFront mit der Insel Sentosa verbindet (Wikipedia). Das Preisniveau ist eine Schätzung.
+411|Einschienenbahn, die die Gegend HarbourFront mit der Insel Sentosa verbindet. Das Preisniveau ist eine Schätzung.
 412|Setz dich ans Fenster, um den Hafen zu sehen.
-413|Bootsfahrt auf dem Fluss und in der Bucht. Lage aus OpenStreetMap; das Preisniveau ist eine Schätzung.
+413|Bootsfahrt auf dem Fluss und in der Bucht.
 414|Frag am Anleger vor dem Bezahlen nach der gesamten Route.
-415|Besucherzentrum eines Bunkers auf dem Fort-Canning-Hügel. Lage aus OpenStreetMap; das Preisniveau ist eine Schätzung.
+415|Besucherzentrum eines Bunkers auf dem Fort-Canning-Hügel.
 416|Bunker
-417|Das Marina Bay Cruise Centre ist ein Kreuzfahrtterminal, das seit 2012 Schiffe empfängt (Wikipedia). Das Preisniveau ist eine Schätzung.
+417|Das Marina Bay Cruise Centre ist ein Kreuzfahrtterminal, das seit 2012 Schiffe empfängt. Das Preisniveau ist eine Schätzung.
 418|Vergleiche Kurzreisen und kläre, welche Dokumente verlangt werden.
-419|Das Singapore Cruise Centre in HarbourFront ist ein Schiffsterminal. Lage aus OpenStreetMap; das Preisniveau ist eine Schätzung.
+419|Das Singapore Cruise Centre in HarbourFront ist ein Schiffsterminal.
 420|Frag, welche Abfahrten es gibt und welche Dokumente verlangt werden.
-421|Ein Jachthafen im Westen der Insel. Lage aus OpenStreetMap; das Preisniveau ist eine Schätzung.
+421|Ein Jachthafen im Westen der Insel.
 422|Frag vor Ort, welche Ausfahrten man buchen kann.
-423|Ein Jachthafen in Sentosa Cove. Lage aus OpenStreetMap; das Preisniveau ist eine Schätzung.
+423|Ein Jachthafen in Sentosa Cove.
 424|Frag vor Ort, welche Jachtausfahrten man buchen kann.
-425|Ein Jachthafen in Keppel Bay. Lage aus OpenStreetMap; das Preisniveau ist eine Schätzung.
-426|Ein Jachtclub an der West Coast. Lage aus OpenStreetMap; das Preisniveau ist eine Schätzung.
+425|Ein Jachthafen in Keppel Bay.
+426|Ein Jachtclub an der West Coast.
 427|Frag, ob Besucher willkommen sind und welche Ausfahrten angeboten werden.
 428|Segelclub
-429|Naturschutzgebiet nahe dem geografischen Zentrum der Insel, am Hang des Bukit Timah Hill, der höchsten natürlichen Erhebung des Landes (Wikipedia).
+429|Naturschutzgebiet nahe dem geografischen Zentrum der Insel, am Hang des Bukit Timah Hill, der höchsten natürlichen Erhebung des Landes.
 430|Nimm Wasser, Mückenschutz und geschlossene Schuhe mit: Es ist heiß und schwül.
 431|Naturschutzgebiet
-432|Reservat im Nordwesten der Insel, das erste ausgewiesene Feuchtgebietsreservat des Landes; Rastplatz für Zugvögel (Wikipedia).
+432|Reservat im Nordwesten der Insel, das erste ausgewiesene Feuchtgebietsreservat des Landes; Rastplatz für Zugvögel.
 433|Nimm Wasser, Mückenschutz und Sonnencreme mit.
-434|Singapurs ältestes Wasserreservoir, mit Wanderwegen in der Umgebung (Wikipedia).
-435|Insel nordöstlich von Singapur, auf der seit der Zeit der Granitsteinbrüche nur noch einige Dutzend Menschen leben (Wikipedia). Der Preis ist eine Schätzung für die Bootsfahrt.
+434|Singapurs ältestes Wasserreservoir, mit Wanderwegen in der Umgebung.
+435|Insel nordöstlich von Singapur, auf der seit der Zeit der Granitsteinbrüche nur noch einige Dutzend Menschen leben. Der Preis ist eine Schätzung für die Bootsfahrt.
 436|Erkundige dich am Anleger in Changi, wie man übersetzt.
-437|Eine der südlichen Inseln, etwa 5,6 km von der Hauptinsel entfernt; Kusu bedeutet auf Hokkien „Schildkröteninsel“ (Wikipedia). Der Preis ist eine Schätzung für die Überfahrt.
+437|Eine der südlichen Inseln, etwa 5,6 km von der Hauptinsel entfernt; Kusu bedeutet auf Hokkien „Schildkröteninsel“. Der Preis ist eine Schätzung für die Überfahrt.
 438|Prüfe auf der offiziellen Website, wie man mit der Fähre hinkommt.
-439|Insel südlich von Singapur, durch einen Damm mit Saint John's Island verbunden (Wikipedia). Der Preis ist eine Schätzung für die Überfahrt.
+439|Insel südlich von Singapur, durch einen Damm mit Saint John's Island verbunden. Der Preis ist eine Schätzung für die Überfahrt.
 440|Prüfe auf der offiziellen Website die Anreise.
-441|Insel südlich der Hauptinsel, durch den Kanal des Keppel Harbour getrennt (Wikipedia). Sie hat Strände, Parks und Hotels. Der Preis ist eine Schätzung.
+441|Insel südlich der Hauptinsel, durch den Kanal des Keppel Harbour getrennt. Sie hat Strände, Parks und Hotels. Der Preis ist eine Schätzung.
 442|Ein Tagesausflug ist möglich: Schau auf der offiziellen Website, wie man hinüberkommt.
 443|Ausflüge nach Malaysia und Indonesien
-444|Hauptstadt des Bundesstaats Johor in Malaysia, direkt nördlich von Singapur (Wikipedia). Das Preisniveau ist eine Schätzung.
+444|Hauptstadt des Bundesstaats Johor in Malaysia, direkt nördlich von Singapur. Das Preisniveau ist eine Schätzung.
 445|Nimm deinen Reisepass mit und prüfe vor der Abfahrt die Einreisebestimmungen.
 446|Malaysia
-447|Stadt in der indonesischen Provinz Riau-Inseln, per Boot erreichbar (Wikipedia). Das Preisniveau ist eine Schätzung.
-448|Themenpark in Iskandar Puteri, Johor, mit über 40 Fahrgeschäften und Shows; eröffnet 2012 (Wikipedia). Das Preisniveau ist eine Schätzung.
-449|Ein Hello-Kitty-Park in Puteri Harbour in Johor. Standort laut OpenStreetMap; das Preisniveau ist eine Schätzung.
-450|Insel der Riau-Inseln in Indonesien, nahe Singapur (Wikipedia). Das Preisniveau ist eine Schätzung für einen Resortaufenthalt.
-451|Strandgebiet mit Resort und Wasserpark in Johor am Südchinesischen Meer (Wikipedia). Das Preisniveau ist eine Schätzung.
-452|Insel vor Malaysias Ostküste mit dichtem Wald und Korallenriffen ringsum (Wikipedia). Das Preisniveau ist eine Schätzung. Es lohnt sich, länger als einen Tag zu bleiben.
-453|Zwei Inseln südlich von Singapur, die man per Boot erreicht (Wikipedia). Das Preisniveau ist eine Schätzung.
+447|Stadt in der indonesischen Provinz Riau-Inseln, per Boot erreichbar. Das Preisniveau ist eine Schätzung.
+448|Themenpark in Iskandar Puteri, Johor, mit über 40 Fahrgeschäften und Shows; eröffnet 2012. Das Preisniveau ist eine Schätzung.
+449|Ein Hello-Kitty-Park in Puteri Harbour in Johor.
+450|Insel der Riau-Inseln in Indonesien, nahe Singapur. Das Preisniveau ist eine Schätzung für einen Resortaufenthalt.
+451|Strandgebiet mit Resort und Wasserpark in Johor am Südchinesischen Meer. Das Preisniveau ist eine Schätzung.
+452|Insel vor Malaysias Ostküste mit dichtem Wald und Korallenriffen ringsum. Das Preisniveau ist eine Schätzung. Es lohnt sich, länger als einen Tag zu bleiben.
+453|Zwei Inseln südlich von Singapur, die man per Boot erreicht. Das Preisniveau ist eine Schätzung.
 454|Kläre vorher, ob man an Land gehen darf und wie man hinkommt.
-455|Historisches Luxushotel in der 1 Beach Road, 1887 von den armenischen Brüdern Sarkies gegründet (Wikipedia). Das Preisniveau ist eine Schätzung.
+455|Historisches Luxushotel in der 1 Beach Road, 1887 von den armenischen Brüdern Sarkies gegründet. Das Preisniveau ist eine Schätzung.
 456|Sieh auf der offiziellen Website nach Reservierungen und Besuchsregeln für Nicht-Hotelgäste.
-457|Fünf-Sterne-Hotel nahe der Mündung des Singapore River, früher als Fullerton Building bekannt (Wikipedia). Das Preisniveau ist eine Schätzung.
-458|Ein Hotel in Marina Bay. Standort und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Ortes und Gegend.
+457|Fünf-Sterne-Hotel nahe der Mündung des Singapore River, früher als Fullerton Building bekannt. Das Preisniveau ist eine Schätzung.
+458|Ein Hotel in Marina Bay.
 459|Sieh dir die Bewertungen und die Lage auf der Karte an; buche auf der offiziellen Website.
-460|Ein Hotel in Chinatown. Standort und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Ortes und Gegend.
-461|Ein Hotel in Little India. Standort und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Ortes und Gegend.
-462|Ein Hotel in Kampong Glam. Standort und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Ortes und Gegend.
-463|Ein Hotel am Clarke Quay und Fluss. Standort und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Ortes und Gegend.
-464|Ein Hotel an der Orchard Road. Standort und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Ortes und Gegend.
-465|Ein Hotel auf Sentosa. Standort und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Ortes und Gegend.
-466|Ein Hostel oder günstige Unterkunft in Chinatown für Reisen mit kleinem Budget. Standort und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Ortes und Gegend.
-467|Ein Hostel oder günstige Unterkunft in Little India für Reisen mit kleinem Budget. Standort und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Ortes und Gegend.
+460|Ein Hotel in Chinatown.
+461|Ein Hotel in Little India.
+462|Ein Hotel in Kampong Glam.
+463|Ein Hotel am Clarke Quay und Fluss.
+464|Ein Hotel an der Orchard Road.
+465|Ein Hotel auf Sentosa.
+466|Ein Hostel oder günstige Unterkunft in Chinatown für Reisen mit kleinem Budget.
+467|Ein Hostel oder günstige Unterkunft in Little India für Reisen mit kleinem Budget.
 468|Märkte und Straßen
-469|Rund 2,5 km lange Straße, Touristenattraktion, bekannt für Läden, Einkaufszentren und Restaurants (Wikipedia). Der Preis ist eine Schätzung.
+469|Rund 2,5 km lange Straße, Touristenattraktion, bekannt für Läden, Einkaufszentren und Restaurants. Der Preis ist eine Schätzung.
 470|Viele schlendern abends hier entlang.
-471|Einkaufszentrum neben der Station Orchard (Wikipedia).
+471|Einkaufszentrum neben der Station Orchard.
 472|Es ist riesig: Schau dir den Lageplan an.
-473|Einkaufs- und Geschäftszentrum an der Orchard Road, eröffnet 1993 (Wikipedia).
-474|Singapurs größtes Einkaufszentrum, im Gebiet HarbourFront (Wikipedia).
+473|Einkaufs- und Geschäftszentrum an der Orchard Road, eröffnet 1993.
+474|Singapurs größtes Einkaufszentrum, im Gebiet HarbourFront.
 475|Es liegt nahe dem Anleger nach Sentosa.
-476|Komplex im Marina Centre mit Einkaufszentrum, Büros und Kongresszentrum (Wikipedia).
-477|Einkaufszentrum im Resort Marina Bay Sands (Wikipedia).
-478|Komplex mit Einkaufszentrum und Büroturm an Victoria Street, Middle Road und North Bridge Road (Wikipedia).
+476|Komplex im Marina Centre mit Einkaufszentrum, Büros und Kongresszentrum.
+477|Einkaufszentrum im Resort Marina Bay Sands.
+478|Komplex mit Einkaufszentrum und Büroturm an Victoria Street, Middle Road und North Bridge Road.
 479|Es liegt in der Nähe von Kampong Glam.
-480|Straße, die heute im Einkaufszentrum Bugis Junction liegt; seit den 1950er-Jahren war sie international berühmt (Wikipedia).
+480|Straße, die heute im Einkaufszentrum Bugis Junction liegt; seit den 1950er-Jahren war sie international berühmt.
 481|Schau nach Preisen und vergleiche.
 482|günstige Läden
-483|Einkaufszentrum an der Syed Alwi Road in Little India (Wikipedia).
-484|Geschäfts- und Wohngebäude an der Park Road, neben der Station Chinatown (Wikipedia).
+483|Einkaufszentrum an der Syed Alwi Road in Little India.
+484|Geschäfts- und Wohngebäude an der Park Road, neben der Station Chinatown.
 485|Achte auf die Preise.
-486|Straße in Kampong Glam, die viele junge Leute wegen der unabhängigen Läden und Cafés besuchen (Wikipedia).
+486|Straße in Kampong Glam, die viele junge Leute wegen der unabhängigen Läden und Cafés besuchen.
 487|Am besten zu Fuß erkunden.
 488|unabhängige Läden
-489|Straße und Gegend im Viertel Kampong Glam (Wikipedia).
-490|Ein Supermarkt in Marina Bay mit Wasser, Brot, Snacks und dem Nötigsten zum Eindecken. Standort laut OpenStreetMap.
+489|Straße und Gegend im Viertel Kampong Glam.
+490|Ein Supermarkt in Marina Bay mit Wasser, Brot, Snacks und dem Nötigsten zum Eindecken.
 491|Finde ihn mit der Schaltfläche In meiner Nähe; prüfe die Öffnungszeiten auf dem Schild.
-492|Ein Supermarkt in Chinatown mit Wasser, Brot, Snacks und dem Nötigsten zum Eindecken. Standort laut OpenStreetMap.
-493|Ein Supermarkt in Little India mit Wasser, Brot, Snacks und dem Nötigsten zum Eindecken. Standort laut OpenStreetMap.
-494|Ein Supermarkt in Kampong Glam mit Wasser, Brot, Snacks und dem Nötigsten zum Eindecken. Standort laut OpenStreetMap.
-495|Ein Supermarkt am Clarke Quay und Fluss mit Wasser, Brot, Snacks und dem Nötigsten zum Eindecken. Standort laut OpenStreetMap.
-496|Ein Supermarkt an der Orchard Road mit Wasser, Brot, Snacks und dem Nötigsten zum Eindecken. Standort laut OpenStreetMap.
-497|Ein Supermarkt auf Sentosa mit Wasser, Brot, Snacks und dem Nötigsten zum Eindecken. Standort laut OpenStreetMap.
-498|Ein Minimart (in Singapur gibt es auch "provision shops") in Marina Bay für Wasser, Snacks und was dir fehlt. Standort laut OpenStreetMap; der Begriff stammt aus Wikipedia (Convenience store).
+492|Ein Supermarkt in Chinatown mit Wasser, Brot, Snacks und dem Nötigsten zum Eindecken.
+493|Ein Supermarkt in Little India mit Wasser, Brot, Snacks und dem Nötigsten zum Eindecken.
+494|Ein Supermarkt in Kampong Glam mit Wasser, Brot, Snacks und dem Nötigsten zum Eindecken.
+495|Ein Supermarkt am Clarke Quay und Fluss mit Wasser, Brot, Snacks und dem Nötigsten zum Eindecken.
+496|Ein Supermarkt an der Orchard Road mit Wasser, Brot, Snacks und dem Nötigsten zum Eindecken.
+497|Ein Supermarkt auf Sentosa mit Wasser, Brot, Snacks und dem Nötigsten zum Eindecken.
+498|Ein Minimart (in Singapur gibt es auch "provision shops") in Marina Bay für Wasser, Snacks und was dir fehlt.
 499|Suche auf der Karte nach "minimart" oder "provision shop"; prüfe die Öffnungszeiten auf dem Schild.
-500|Ein Minimart (in Singapur gibt es auch "provision shops") in Chinatown für Wasser, Snacks und was dir fehlt. Standort laut OpenStreetMap; der Begriff stammt aus Wikipedia (Convenience store).
-501|Ein Minimart (in Singapur gibt es auch "provision shops") in Little India für Wasser, Snacks und was dir fehlt. Standort laut OpenStreetMap; der Begriff stammt aus Wikipedia (Convenience store).
-502|Ein Minimart (in Singapur gibt es auch "provision shops") in Kampong Glam für Wasser, Snacks und was dir fehlt. Standort laut OpenStreetMap; der Begriff stammt aus Wikipedia (Convenience store).
-503|Ein Minimart (in Singapur gibt es auch "provision shops") am Clarke Quay und Fluss für Wasser, Snacks und was dir fehlt. Standort laut OpenStreetMap; der Begriff stammt aus Wikipedia (Convenience store).
-504|Ein Minimart (in Singapur gibt es auch "provision shops") an der Orchard Road für Wasser, Snacks und was dir fehlt. Standort laut OpenStreetMap; der Begriff stammt aus Wikipedia (Convenience store).
-505|Ein Minimart (in Singapur gibt es auch "provision shops") auf Sentosa für Wasser, Snacks und was dir fehlt. Standort laut OpenStreetMap; der Begriff stammt aus Wikipedia (Convenience store).
+500|Ein Minimart (in Singapur gibt es auch "provision shops") in Chinatown für Wasser, Snacks und was dir fehlt.
+501|Ein Minimart (in Singapur gibt es auch "provision shops") in Little India für Wasser, Snacks und was dir fehlt.
+502|Ein Minimart (in Singapur gibt es auch "provision shops") in Kampong Glam für Wasser, Snacks und was dir fehlt.
+503|Ein Minimart (in Singapur gibt es auch "provision shops") am Clarke Quay und Fluss für Wasser, Snacks und was dir fehlt.
+504|Ein Minimart (in Singapur gibt es auch "provision shops") an der Orchard Road für Wasser, Snacks und was dir fehlt.
+505|Ein Minimart (in Singapur gibt es auch "provision shops") auf Sentosa für Wasser, Snacks und was dir fehlt.
 506|Natur und Strände
-507|Strand auf Sentosa, Teil der Ferieninsel im Süden (Wikipedia).
+507|Strand auf Sentosa, Teil der Ferieninsel im Süden.
 508|Nimm Sonnencreme mit.
-509|Mehrzweckstadion in Kallang, eröffnet 2014 (Wikipedia). Der Preis ist eine Schätzung je nach Veranstaltung.
+509|Mehrzweckstadion in Kallang, eröffnet 2014. Der Preis ist eine Schätzung je nach Veranstaltung.
 510|Schau ins Programm.
-511|Strand und Park an Singapurs Südostküste, in den 1970er-Jahren eröffnet (Wikipedia).
+511|Strand und Park an Singapurs Südostküste, in den 1970er-Jahren eröffnet.
 512|Sieh auf der offiziellen Website des Parks nach, welche Angebote es gibt.
-513|Etwa 70 Hektar großer Küstenpark im Osten der Insel (Wikipedia). Gut zum Spazieren oder Joggen und kostenlos.
+513|Etwa 70 Hektar großer Küstenpark im Osten der Insel. Gut zum Spazieren oder Joggen und kostenlos.
 514|Nimm Wasser und Mückenschutz mit.
-515|Strandpark an der Nordostspitze der Insel, einer der ältesten Küstenparks des Landes (Wikipedia). Der Eintritt ist frei.
+515|Strandpark an der Nordostspitze der Insel, einer der ältesten Küstenparks des Landes. Der Eintritt ist frei.
 516|Kombiniere es mit der Bootsüberfahrt von Changi nach Pulau Ubin.
-517|133 Hektar große Insel vor Punggol, auch Pulau Serangoon genannt (Wikipedia). Ideal zum Wandern; kostenlos.
+517|133 Hektar große Insel vor Punggol, auch Pulau Serangoon genannt. Ideal zum Wandern; kostenlos.
 518|Nimm Wasser mit und prüfe vorher den Zugang.
-519|Ein Sportzentrum zum Trainieren abseits der Touristenpfade. Standort laut OpenStreetMap; das Preisniveau ist eine Schätzung.
+519|Ein Sportzentrum zum Trainieren abseits der Touristenpfade.
 520|Sieh auf der offiziellen Website, was Nicht-Einwohner nutzen dürfen.
-521|Eine Kletterhalle, ein aktives Indoor-Programm für Regentage. Standort laut OpenStreetMap; das Preisniveau ist eine Schätzung.
+521|Eine Kletterhalle, ein aktives Indoor-Programm für Regentage.
 522|Frag nach Tageskarte und Ausrüstungsverleih.
-523|Eine Eisbahn in der Gegend von Kallang. Standort laut OpenStreetMap; das Preisniveau ist eine Schätzung.
+523|Eine Eisbahn in der Gegend von Kallang.
 524|Nimm Socken und etwas Warmes mit.
-525|Ein Golfplatz in der Gegend von Mandai im Norden der Insel. Standort laut OpenStreetMap; das Preisniveau ist eine Schätzung.
+525|Ein Golfplatz in der Gegend von Mandai im Norden der Insel.
 526|Reserviere vorab und erkundige dich nach der Kleiderordnung.
-527|Golfclub auf Sentosa, Austragungsort internationaler Turniere (Wikipedia). Das Preisniveau ist eine Schätzung.
+527|Golfclub auf Sentosa, Austragungsort internationaler Turniere. Das Preisniveau ist eine Schätzung.
 528|Prüfe auf der offiziellen Website, ob Gäste spielen dürfen.
-529|Ein Golfclub im Osten der Insel. Standort laut OpenStreetMap; das Preisniveau ist eine Schätzung.
-530|Ein Golfclub nahe Changi im Osten der Insel. Standort laut OpenStreetMap; das Preisniveau ist eine Schätzung.
+529|Ein Golfclub im Osten der Insel.
+530|Ein Golfclub nahe Changi im Osten der Insel.
 531|Museen und Wissenschaft
-532|Wissenschaftsattraktion in Jurong East (Wikipedia). Der Preis ist eine Schätzung.
-533|„Edutainment“-Attraktion des Verteidigungsministeriums in Jurong West (Wikipedia). Der Preis ist eine Schätzung.
+532|Wissenschaftsattraktion in Jurong East. Der Preis ist eine Schätzung.
+533|„Edutainment“-Attraktion des Verteidigungsministeriums in Jurong West. Der Preis ist eine Schätzung.
 534|Zoos und Parks
-535|Zoo am Rand des Upper Seletar Reservoir im zentralen Grüngebiet der Insel (Wikipedia). Der Preis ist eine Schätzung für den Eintritt.
+535|Zoo am Rand des Upper Seletar Reservoir im zentralen Grüngebiet der Insel. Der Preis ist eine Schätzung für den Eintritt.
 536|Nimm Wasser und Mückenschutz mit; sieh auf der offiziellen Website nach.
-537|Zoo und Aquarium zum Thema Flüsse in Mandai (Wikipedia). Der Preis ist eine Schätzung für den Eintritt.
-538|Vogelpark in Mandai, eröffnet im Mai 2023 als Nachfolger des Jurong Bird Park (Wikipedia). Der Preis ist eine Schätzung.
-539|Natur- und Tierwelt-Ziel in Mandai mit Zoo, Night Safari, Bird Paradise und River Wonders (Wikipedia). Der Preis ist eine Schätzung.
+537|Zoo und Aquarium zum Thema Flüsse in Mandai. Der Preis ist eine Schätzung für den Eintritt.
+538|Vogelpark in Mandai, eröffnet im Mai 2023 als Nachfolger des Jurong Bird Park. Der Preis ist eine Schätzung.
+539|Natur- und Tierwelt-Ziel in Mandai mit Zoo, Night Safari, Bird Paradise und River Wonders. Der Preis ist eine Schätzung.
 540|Themenparks und Aquarien
-541|Themenpark im Resorts World Sentosa mit Attraktionen und Shows in sieben Zonen (Wikipedia). Der Preis ist eine Schätzung.
-542|Ozeanarium auf Sentosa, früher S.E.A. Aquarium, Teil des Marine Life Park (Wikipedia). Der Preis ist eine Schätzung.
-543|Wasserpark im Marine Life Park im Resorts World Sentosa (Wikipedia). Der Preis ist eine Schätzung.
-544|Nachtsafari-Park in Mandai, zusammen mit Zoo, Bird Paradise und River Wonders Teil der Mandai Wildlife Reserve (Wikipedia). Der Preis ist eine Schätzung.
-545|Ein Kino in Marina Bay. Standort und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Ortes und Gegend.
-546|Ein Kino in Little India. Standort und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Ortes und Gegend.
-547|Ein Kino in Kampong Glam. Standort und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Ortes und Gegend.
-548|Ein Kino an der Orchard Road. Standort und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Ortes und Gegend.
-549|Ein Kino auf Sentosa. Standort und Art aus OpenStreetMap; das Preisniveau ist eine Schätzung nach Art des Ortes und Gegend.
-550|Großer Regionalpark von etwa 50 Hektar im Westen, als Spielzentrum angelegt (Wikipedia). Der Eintritt ist frei.
+541|Themenpark im Resorts World Sentosa mit Attraktionen und Shows in sieben Zonen. Der Preis ist eine Schätzung.
+542|Ozeanarium auf Sentosa, früher S.E.A. Aquarium, Teil des Marine Life Park. Der Preis ist eine Schätzung.
+543|Wasserpark im Marine Life Park im Resorts World Sentosa. Der Preis ist eine Schätzung.
+544|Nachtsafari-Park in Mandai, zusammen mit Zoo, Bird Paradise und River Wonders Teil der Mandai Wildlife Reserve. Der Preis ist eine Schätzung.
+545|Ein Kino in Marina Bay.
+546|Ein Kino in Little India.
+547|Ein Kino in Kampong Glam.
+548|Ein Kino an der Orchard Road.
+549|Ein Kino auf Sentosa.
+550|Großer Regionalpark von etwa 50 Hektar im Westen, als Spielzentrum angelegt. Der Eintritt ist frei.
 551|Nimm Wasser und Wechselkleidung für die Kinder mit.
-552|Park an einem Kanal in Punggol mit vier Themenbereichen (Wikipedia). Der Eintritt ist frei.
+552|Park an einem Kanal in Punggol mit vier Themenbereichen. Der Eintritt ist frei.
 553|Kombiniere es mit dem nahen Coney Island.
-554|Ein Stadtteilpark in Tampines im Osten. Standort laut OpenStreetMap; das Preisniveau ist eine Schätzung.
+554|Ein Stadtteilpark in Tampines im Osten.
 555|Gut für etwas Zeit im Freien abseits des Zentrums.
-556|Museum über Singapurs Geschichte im Zweiten Weltkrieg und die Gefangenen von Changi (Wikipedia). Das Preisniveau ist eine Schätzung.
+556|Museum über Singapurs Geschichte im Zweiten Weltkrieg und die Gefangenen von Changi. Das Preisniveau ist eine Schätzung.
 557|Kombiniere es mit Changi Village.
-558|Ein Wasserpark im Sportgebiet von Kallang. Standort laut OpenStreetMap; das Preisniveau ist eine Schätzung.
+558|Ein Wasserpark im Sportgebiet von Kallang.
 559|Nimm Badesachen und Handtuch mit.
-560|Ein Kinderspielplatz am Raffles Boulevard. Standort laut OpenStreetMap; das Preisniveau ist eine Schätzung.
+560|Ein Kinderspielplatz am Raffles Boulevard.
 561|Prüfe vor dem Besuch, ob er noch geöffnet ist.
-562|Formel-1-Rennen auf dem Stadtkurs von Marina Bay; es war das erste Nachtrennen (Wikipedia). Das Preisniveau ist eine Schätzung.
+562|Formel-1-Rennen auf dem Stadtkurs von Marina Bay; es war das erste Nachtrennen. Das Preisniveau ist eine Schätzung.
 563|Es findet einmal im Jahr statt: Prüfe vor der Reiseplanung den Termin auf der offiziellen Website.
 564|Formel 1
-565|Wachsfigurenkabinett am Imbiah Lookout auf Sentosa; eröffnet 2014 (Wikipedia). Das Preisniveau ist eine Schätzung.
+565|Wachsfigurenkabinett am Imbiah Lookout auf Sentosa; eröffnet 2014. Das Preisniveau ist eine Schätzung.
 566|Kombiniere es am selben Tag mit anderen Aktivitäten auf Sentosa.
-567|Gedenkstätte im Norden der Insel für die im Zweiten Weltkrieg bei der Verteidigung Singapurs Gefallenen (Wikipedia).
+567|Gedenkstätte im Norden der Insel für die im Zweiten Weltkrieg bei der Verteidigung Singapurs Gefallenen.
 568|Es ist ein Ort des Gedenkens: Besuche ihn leise und respektvoll.
 569|Touren und Erlebnisse
 570|Hostels, Hotels und Resorts
@@ -648,7 +648,7 @@
 648|Medikamente
 649|Für bestimmte Medikamente gelten strenge Regeln: Sieh vor der Reise auf der offiziellen Regierungswebsite und der deiner Botschaft nach.
 650|Reise mit einer Versicherung, die ärztliche Behandlung im Ausland abdeckt.
-651|Der Führer enthält Orte mit Quellenangabe: Wikipedia, OpenStreetMap und offizielle Websites. Jeder Eintrag sagt, woher er stammt.
+651|Der Reiseführer enthält nur Orte mit dauerhaft gutem Ruf: offizielle Auszeichnungen, anerkannte Führer und gute Übereinstimmung in öffentlichen Bewertungen.
 652|Wir verwenden Stufen ($ bis $$$$) statt Beträge, weil sich die Preise oft ändern. An vielen Orten ist die Stufe eine Schätzung, und das wird angegeben.
 653|Galerien
 654|Frag vor dem Bestellen nach der Schärfe.
@@ -680,3 +680,36 @@
 680|Schau ins Programm auf der Website.
 681|Terrassen, Bars am Fluss und Abendspaziergänge
 682|Das Wichtigste, wenn du nur einen Tag hast. Tippe auf jede Station für Details.
+683|Polizei: Nummer für Anfragen und Anzeigen ohne Notfall
+684|Vorsicht bei diesen Dingen
+685|In manchen Elektronikläden für Touristen gab es überhöhte Preise und Kaufdruck: Vergleiche vorher und verlange immer einen Beleg.
+686|Sei vorsichtig bei Nachrichten oder Anrufen, die sich als Polizei oder Bank ausgeben und Daten oder Zahlungen verlangen.
+687|Nimm Taxis an offiziellen Ständen oder per App.
+688|Hertz Singapur
+689|Avis Singapur
+690|In Singapur fährt man links.
+691|Manche Straßen und Schnellstraßen kosten je nach Uhrzeit eine automatische Maut (ERP): Frag beim Vermieter, wie sie bezahlt wird.
+692|Fahrdienste, Taxis und Essenslieferung: die meistgenutzte App in Südostasien.
+693|Eine weitere Fahrdienst-App. Du siehst den Preis vor der Buchung.
+694|Um Fahrten und Kartenguthaben für U-Bahn und Busse zu prüfen.
+695|Januar oder Februar (ändert sich jedes Jahr)
+696|Das größte Fest des Jahres: Chinatown füllt sich mit Lichtern, Ständen und Schmuck, und an den Feiertagen schließen manche Geschäfte.
+697|Während des chinesischen Neujahrs
+698|Chingay
+699|Eine nächtliche Parade mit Festwagen, Musik und Tänzen aller Gemeinschaften Singapurs.
+700|Mai oder Juni (ändert sich jedes Jahr)
+701|Vesak
+702|Buddhas Tag: Die buddhistischen Tempel füllen sich mit Gläubigen, Laternen und Opfergaben. Es ist ein Feiertag.
+703|Hari Raya Puasa
+704|Das Ende des Ramadan: Das Viertel Geylang Serai füllt sich mit Lichtern und einem großen Markt. Es ist ein Feiertag.
+705|9. August
+706|Nationalfeiertag
+707|Der Unabhängigkeitstag mit großer Parade, Flugzeugen und Feuerwerk über Marina Bay.
+708|Formel-1-Grand-Prix
+709|Ein Nachtrennen durch die Straßen von Marina Bay: Manche Straßen werden gesperrt und die Hotels sind voll.
+710|September oder Oktober (ändert sich jedes Jahr)
+711|Mittherbstfest
+712|Laternen in Chinatown und in den Gärten und die klassischen Mondkuchen.
+713|Oktober oder November (ändert sich jedes Jahr)
+714|Deepavali
+715|Das hinduistische Lichterfest: Little India füllt sich mit Lichtern, Ständen und Blumen. Es ist ein Feiertag.

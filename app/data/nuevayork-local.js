@@ -67,9 +67,15 @@
     /* Alquiler de auto: no conviene en la ciudad. */
     autos: {
       intro: "No conviene dentro de la ciudad: el tránsito es lento, estacionar es carísimo y el subte llega a todos lados. Para salir de Nueva York, mejor tren o micro.",
-      acts: [],
-      tips: ["Para manejar alcanza con tu licencia vigente por un tiempo; muchas agencias piden también el Permiso Internacional de Conducir.",
-        "En los puentes y túneles se paga peaje electrónico: preguntá a la agencia cómo se cobra."]
+      acts: [
+        ["🚗", "Hertz", "https://www.hertz.com/", "Web oficial para alquilar"],
+        ["🚗", "Avis", "https://www.avis.com/", "Web oficial para alquilar"],
+        ["🚗", "Sixt", "https://www.sixt.com/", "Web oficial para alquilar"]
+      ],
+      tips: ["En Estados Unidos se maneja por la derecha.",
+        "Para manejar alcanza con tu licencia vigente por un tiempo; muchas agencias piden también el Permiso Internacional de Conducir.",
+        "En los puentes y túneles se paga peaje electrónico: preguntá a la agencia cómo se cobra.",
+        "Antes de salir, revisá el auto y sacale fotos: si tiene algún golpe, que quede anotado en el contrato."]
     },
     /* Apps útiles. Número del App Store y nombre en Google Play revisados uno por uno el 2/12/2026. */
     apps: [
@@ -78,10 +84,12 @@
         ["Citymapper", "Cómo llegar en subte, colectivo, ferry o bici, paso a paso.", 469463298, "com.citymapper.app.release"],
         ["Uber", "Autos por app en toda la ciudad.", 368677368, "com.ubercab"],
         ["Lyft", "Otra app para pedir autos.", 529379082, "me.lyft.android"],
+        ["Curb", "Para pedir y pagar los taxis amarillos desde el celular.", 299226386, "com.ridecharge.android.taximagic"],
         ["Google Maps", "Recorridos en subte, colectivo y a pie.", 585027354, "com.google.android.apps.maps"]
       ]],
       ["💬", "Para comunicarse", [
-        ["Google Traductor", "Traduce carteles y menús con la cámara.", 414706506, "com.google.android.apps.translate"]
+        ["Google Traductor", "Traduce carteles y menús con la cámara.", 414706506, "com.google.android.apps.translate"],
+        ["WhatsApp", "Para hablar con tu alojamiento y con quien viajás.", 310633997, "com.whatsapp"]
       ]]
     ],
     /* Paros y cortes: dónde fijarse antes de salir. */

@@ -176,7 +176,7 @@ window.CITY_DATA.madrid = {
     { n: "092", t: "Policía Municipal" },
     { n: "062", t: "Guardia Civil" },
     { n: "016", t: "Violencia contra mujeres" },
-    { n: "+34 91 578 78 10", t: "Turismo de Madrid: ayuda al turista si te roban o perdés documentos" },
+    { n: "+34 91 578 78 10", t: "Turismo de Madrid: información turística (para emergencias de turistas, llamá al 010)" },
     { n: "010", t: "Información de la ciudad (desde fuera de Madrid, +34 91 480 00 10)" }
   ],
   safety: [

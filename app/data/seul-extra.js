@@ -86,8 +86,14 @@ window.CITY_EXTRA.seul = {
     kiosco: "tienda de conveniencia", almacen: "tienda de conveniencia", pyeonuijeom: "tienda de conveniencia", supermercado: "supermercado", museo: "museo", museos: "museo", jardin: "jardines", jardines: "jardines"
   },
 
-  /* Calendario: sin fechas con fuente todavía. */
+  /* Calendario: fechas en docs/fuentes-seul.md. Las fiestas del calendario lunar cambian cada año. */
   events: [
+    { m: [1, 2], when: "Enero o febrero (cambia cada año)", icon: "🧧", name: "Seollal (Año Nuevo lunar)", desc: "Tres días de feriado en que muchas familias viajan a sus pueblos: algunos comercios cierran y los trenes y micros se llenan. Los palacios suelen organizar actividades tradicionales." },
+    { m: [4], when: "Principios de abril", icon: "🌸", name: "Cerezos en flor de Yeouido", desc: "Las calles junto al parlamento, en la isla de Yeouido, se llenan de cerezos en flor y de gente que sale a pasear." },
+    { m: [4, 5], when: "Abril o mayo, antes del cumpleaños de Buda", icon: "🏮", name: "Festival de los Faroles de Loto", desc: "Un gran desfile nocturno de faroles por el centro y el templo Jogyesa decorado con miles de faroles de colores." },
+    { m: [8], when: "15 de agosto", icon: "🇰🇷", name: "Día de la Liberación", desc: "Feriado nacional que recuerda el fin de la ocupación japonesa en 1945, con actos en el centro de la ciudad." },
+    { m: [9, 10], when: "Septiembre u octubre (cambia cada año)", icon: "🌕", name: "Chuseok", desc: "La fiesta de la cosecha: tres días de feriado en que muchos viajan y algunos comercios cierran. Los palacios y museos suelen tener actividades especiales." },
+    { m: [9, 10], when: "Septiembre u octubre", icon: "🎆", name: "Festival de Fuegos Artificiales de Seúl", desc: "Fuegos artificiales sobre el río Han, en el parque de Yeouido. Hay muchísima gente: llegá temprano y volvé en metro." }
   ],
 
   /* Bloques extra para Info práctica. */
@@ -98,7 +104,7 @@ window.CITY_EXTRA.seul = {
       { t: "Seguro de viaje", d: "Viajá con un seguro que cubra atención médica en el exterior." }
     ] },
     { icon: "🔍", title: "Cómo elegimos los lugares", items: [
-      { t: "Selección", d: "La guía incluye lugares con fuente: Wikipedia, OpenStreetMap y webs oficiales. Cada ficha dice de dónde sale." },
+      { t: "Selección", d: "La guía incluye solo lugares con reputación sostenida: distinciones oficiales, guías reconocidas y buen consenso en reseñas públicas." },
       { t: "Niveles", d: "'Destacado' son los mejores de su categoría, 'Muy recomendado' es una apuesta segura y 'Buena opción' cumple bien pero no es imprescindible." },
       { t: "Opiniones al día", d: "En cada ficha, el botón 'Opiniones, horarios y fotos' abre el lugar en Google Maps con su puntaje, reseñas, horarios actualizados y fotos." },
       { t: "Precios", d: "Usamos niveles ($ a $$$$) en vez de montos porque los precios cambian seguido. En muchos lugares el nivel es una estimación, y se aclara." }

@@ -115,7 +115,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "También hay bicis y monopatines eléctricos de empresas privadas, por app. Andá por los carriles bici y con cuidado.": "民間の電動自転車や電動キックボードもアプリで使えます。自転車レーンを走り、気をつけて。",
 "Policía Municipal": "市警察",
 "Guardia Civil": "治安警備隊（グアルディア・シビル）",
-"Turismo de Madrid: ayuda al turista si te roban o perdés documentos": "マドリード観光局：盗難や書類紛失時の観光客サポート",
+"Turismo de Madrid: información turística (para emergencias de turistas, llamá al 010)": "マドリード観光局：観光案内（旅行者の緊急時は010へ）",
 "Información de la ciudad (desde fuera de Madrid, +34 91 480 00 10)": "市の案内（マドリード外からは +34 91 480 00 10）",
 "Pasa sobre todo en el metro (en las líneas 1, 2 y 3 y en la estación Sol), en la Puerta del Sol, la Gran Vía, la Plaza Mayor y el Rastro.": "主に地下鉄（1・2・3号線とソル駅）、プエルタ・デル・ソル、グラン・ビア、マヨール広場、ラストロで起きます。",
 "Llevá la mochila adelante y los bolsillos cerrados, sobre todo al subir y bajar del metro y en las escaleras mecánicas.": "リュックは前に抱え、ポケットは閉じて。特に地下鉄の乗り降りとエスカレーターで。",

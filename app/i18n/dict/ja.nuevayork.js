@@ -262,7 +262,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Respirando verde": "緑の中でひと息",
 "4 parques": "4つの公園",
 "Neoyorquino honorario": "名誉ニューヨーカー",
-"Año Nuevo lunar": "旧正月",
 "Desfiles, dragones y petardos en Chinatown y en Flushing, Queens.": "チャイナタウンとクイーンズのフラッシングで、パレードや龍の舞、爆竹があります。",
 "17 de marzo": "3月17日",
 "Desfile de San Patricio": "聖パトリックス・デー・パレード",
@@ -816,5 +815,8 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Central Park, a la altura de la calle 65": "セントラルパーク、65丁目あたり",
 "Octava Avenida y calle 33": "8番街と33丁目",
 "Jazz, bares y Broadway": "ジャズ、バー、ブロードウェイ",
-"Puentes, parques, pizza y barrios con vida. Tocá cada parada para ver el detalle.": "橋、公園、ピザ、にぎやかな街。各スポットをタップすると詳細が見られます。"
+"Puentes, parques, pizza y barrios con vida. Tocá cada parada para ver el detalle.": "橋、公園、ピザ、にぎやかな街。各スポットをタップすると詳細が見られます。",
+"Centro de toxicología: intoxicaciones y envenenamientos": "中毒センター：中毒・誤飲の相談",
+"En Estados Unidos se maneja por la derecha.": "アメリカは右側通行です。",
+"Para pedir y pagar los taxis amarillos desde el celular.": "スマホでイエローキャブを呼んで支払いができます。"
 });

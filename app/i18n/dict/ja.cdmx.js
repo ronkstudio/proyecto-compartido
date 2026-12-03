@@ -491,5 +491,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un cine en Reforma y Juárez. Ubicación y tipo tomados de OpenStreetMap; el nivel de precio es una estimación por el tipo de lugar y la zona.": "ReformaとJuárezエリアの映画館。所在地と種類はOpenStreetMapによるもので、価格帯は施設の種類とエリアからの推定です。",
 "Un cine en Roma y Condesa. Ubicación y tipo tomados de OpenStreetMap; el nivel de precio es una estimación por el tipo de lugar y la zona.": "RomaとCondesaエリアの映画館。所在地と種類はOpenStreetMapによるもので、価格帯は施設の種類とエリアからの推定です。",
 "Un cine en Polanco y Chapultepec. Ubicación y tipo tomados de OpenStreetMap; el nivel de precio es una estimación por el tipo de lugar y la zona.": "PolancoとChapultepecエリアの映画館。所在地と種類はOpenStreetMapによるもので、価格帯は施設の種類とエリアからの推定です。",
-"Un cine en Coyoacán y San Ángel. Ubicación y tipo tomados de OpenStreetMap; el nivel de precio es una estimación por el tipo de lugar y la zona.": "CoyoacánとSan Ángelエリアの映画館。所在地と種類はOpenStreetMapによるもので、価格帯は施設の種類とエリアからの推定です。"
+"Un cine en Coyoacán y San Ángel. Ubicación y tipo tomados de OpenStreetMap; el nivel de precio es una estimación por el tipo de lugar y la zona.": "CoyoacánとSan Ángelエリアの映画館。所在地と種類はOpenStreetMapによるもので、価格帯は施設の種類とエリアからの推定です。",
+"La guía incluye lugares con fuente: Wikipedia, OpenStreetMap y webs oficiales. Cada ficha dice de dónde sale.": "このガイドには出典のある場所を載せています。Wikipedia、OpenStreetMap、公式サイトです。各項目に出典が書いてあります。"
 });
