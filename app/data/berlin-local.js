@@ -97,7 +97,7 @@
         ["Lieferando", "La otra app grande de comida a domicilio en Alemania.", 419724490, "com.yopeso.lieferando"],
         ["Too Good To Go", "Bolsas sorpresa con lo que sobró del día en panaderías y restaurantes, a precio bajo.", 1060683933, "com.app.tgtg"]
       ]],
-      ["🗣️", "Para entender el alemán", [
+      ["🗣️", "Para traducir", [
         ["Google Traductor", "Traduce carteles y menús con la cámara, también sin internet si bajás el alemán.", 414706506, "com.google.android.apps.translate"],
         ["DeepL", "Traducciones muy naturales de textos y conversaciones.", 1552407475, "com.deepl.mobiletranslator"]
       ]],

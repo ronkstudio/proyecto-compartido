@@ -863,7 +863,7 @@
   const appsHtml = () => '<p class="hint" style="margin-top:0">Tocá el botón para bajar la app. Si ya la tenés, la tienda te muestra «Abrir».</p>' +
     (LOC.apps || []).map(g => '<section class="section">' + head(g[0] + " " + g[1]) + '<div class="apps">' + g[2].map(a => {
       const ios = "https://apps.apple.com/app/id" + a[2], and = "https://play.google.com/store/apps/details?id=" + a[3];
-      return '<div class="app-row"><span class="app-ico" aria-hidden="true">' + esc(a[0].charAt(0)) + '</span><span class="app-txt"><b data-notr>' + esc(a[0]) + "</b><span>" + esc(a[1]) + '</span></span><span class="app-btns">' +
+      return '<div class="app-row"><span class="app-ico" aria-hidden="true">' + esc(a[0].charAt(0)) + '</span><span class="app-txt"><b' + (a[0] === "Google Traductor" ? "" : " data-notr") + '>' + esc(a[0]) + "</b><span>" + esc(a[1]) + '</span></span><span class="app-btns">' +
         (PLAT === "ios" ? appBtn(ios, "Abrir o descargar", true) : PLAT === "android" ? appBtn(and, "Abrir o descargar", true) : appBtn(ios, "App Store") + appBtn(and, "▶ Google Play")) + "</span></div>";
     }).join("") + "</div></section>").join("");
   const INFO_TABS = [["llegada", "🛬 Recién llegado"], ["moverse", "🚇 Moverse"], ["apps", "📱 Apps útiles"], ["seguridad", "⚠️ Seguridad"], ["ayuda", "🆘 Ayuda"], ["practica", "💵 Práctica"], ["calendario", "📅 Calendario"], ["vuelo", "✈️ Tu vuelo"]];

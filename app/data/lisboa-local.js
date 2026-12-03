@@ -95,6 +95,9 @@
       ]],
       ["💬", "Para comunicarte", [
         ["WhatsApp", "En Portugal se usa para reservas, consultas y pedidos.", 310633997, "com.whatsapp"]
+      ]],
+      ["🗣️", "Para traducir", [
+        ["Google Traductor", "Para hablar con quien no habla tu idioma: traduce lo que decís, textos y carteles con la cámara.", 414706506, "com.google.android.apps.translate"]
       ]]
     ],
     /* Paros y cortes: dónde fijarse antes de salir. Revisadas el 19/11/2026. */
