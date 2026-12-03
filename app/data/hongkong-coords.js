@@ -120,7 +120,7 @@ window.CITY_COORDS.hongkong = {
   "duk-ling": [22.28183, 114.15828],
   "big-bus-tours": [22.28704, 114.16119],
   "legislative-council-complex": [22.28124, 114.16618],
-  "wan-chai-heritage-trail": [22.27787, 114.17831],
+  "wan-chai-heritage-trail": [22.27750, 114.17700],
   "cheung-chau": [22.21056, 114.02889],
   "lamma-island": [22.22633, 114.10880],
   "peng-chau": [22.28528, 114.03861],
