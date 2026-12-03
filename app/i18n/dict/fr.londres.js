@@ -247,7 +247,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Comida que sobró en panaderías y restaurantes, a precio rebajado.": "Les invendus des boulangeries et restaurants, à prix réduit.",
 "La app oficial del gobierno británico para sacar la autorización de viaje (ETA).": "L'appli officielle du gouvernement britannique pour obtenir l'autorisation de voyage (ETA).",
 "uk.gov.HomeOffice.ho3": "uk.gov.HomeOffice.ho3",
-"Para hablar con tu alojamiento y con quien viajás.": "Pour parler avec votre hébergement et vos compagnons de voyage.",
 "TfL: estado de las líneas": "TfL : état des lignes",
 "Metro, colectivos y trenes de la ciudad, hoy.": "Métro, bus et trains de la ville, aujourd'hui.",
 "National Rail: problemas en los trenes": "National Rail : perturbations",

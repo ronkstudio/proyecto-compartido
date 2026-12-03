@@ -115,7 +115,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "También hay bicis y monopatines eléctricos de empresas privadas, por app. Andá por los carriles bici y con cuidado.": "也有私营公司的电动自行车和电动滑板车，用应用租。走自行车道，注意安全。",
 "Policía Municipal": "市政警察",
 "Guardia Civil": "国民警卫队",
-"Turismo de Madrid: ayuda al turista si te roban o perdés documentos": "马德里旅游局：游客被偷或丢失证件时提供帮助",
+"Turismo de Madrid: información turística (para emergencias de turistas, llamá al 010)": "马德里旅游局：旅游咨询（游客紧急情况请拨打010）",
 "Información de la ciudad (desde fuera de Madrid, +34 91 480 00 10)": "城市信息（马德里以外拨打 +34 91 480 00 10）",
 "Pasa sobre todo en el metro (en las líneas 1, 2 y 3 y en la estación Sol), en la Puerta del Sol, la Gran Vía, la Plaza Mayor y el Rastro.": "主要发生在地铁（1、2、3号线和太阳门站）、太阳门广场、格兰大道、马约尔广场和跳蚤市场。",
 "Llevá la mochila adelante y los bolsillos cerrados, sobre todo al subir y bajar del metro y en las escaleras mecánicas.": "背包背在胸前，口袋拉好，尤其是上下地铁和乘扶梯时。",

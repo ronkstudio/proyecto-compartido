@@ -247,7 +247,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Comida que sobró en panaderías y restaurantes, a precio rebajado.": "パン屋やレストランの売れ残りを割引価格で。",
 "La app oficial del gobierno británico para sacar la autorización de viaje (ETA).": "英国政府の公式アプリで、渡航認証（ETA）を申請できる。",
 "uk.gov.HomeOffice.ho3": "uk.gov.HomeOffice.ho3",
-"Para hablar con tu alojamiento y con quien viajás.": "宿泊先や旅の仲間との連絡に。",
 "TfL: estado de las líneas": "TfL：運行状況",
 "Metro, colectivos y trenes de la ciudad, hoy.": "今日の市内の地下鉄、バス、電車。",
 "National Rail: problemas en los trenes": "National Rail：列車の運行障害",

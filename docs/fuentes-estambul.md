@@ -11,3 +11,10 @@ Leídas el 2/12/2026 (API de Wikipedia en inglés, texto de introducción):
 - Public transport in Istanbul — ferris, Bósforo, historia del transporte.
 
 Pendiente: webs oficiales (istanbul.goturkiye.com, IBB, Metro Istanbul, evisa.gov.tr) para confirmar precios y horarios, que no van en la guía.
+
+## Info completa (tarjeta #288, 3/12/2026)
+
+- Apps: número del App Store (iTunes Search API) y página de Google Play revisados uno por uno.
+- 112 como número único de emergencias en las 81 provincias: 112.gov.tr (Hakkımızda).
+- 157 (YİMER, atención a extranjeros): web oficial de migraciones (goc.gov.tr).
+- Festival de los Tulipanes (abril) y Bayram (meses de 2027 aproximados, a confirmar).

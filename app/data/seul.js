@@ -115,7 +115,9 @@ window.CITY_DATA.seul = {
   emergencies: [
     { n: "112", t: "Policía" },
     { n: "119", t: "Bomberos y ambulancia" },
-    { n: "1330", t: "Línea de información turística" }
+    { n: "1330", t: "Línea de información turística" },
+    { n: "1345", t: "Centro de inmigración: consultas de extranjeros" },
+    { n: "02-120", t: "Línea de atención de la ciudad de Seúl" }
   ],
   safety: [
     { icon: "✅", title: "Una ciudad muy visitada", tone: "ok", items: [
@@ -128,6 +130,11 @@ window.CITY_DATA.seul = {
     { icon: "🌧️", title: "Lluvia, calor y frío", tone: "warn", items: [
       "La mayor parte de la lluvia cae en verano, de junio a septiembre, con monzón y tifones.",
       "El verano es caluroso y húmedo y el invierno, frío y seco."
+    ] },
+    { icon: "🧾", title: "Cuidado con estas cosas", tone: "warn", items: [
+      "Tomá taxis en las paradas oficiales o pedilos con una app: así ves el recorrido y el precio.",
+      "Si alguien en la calle te invita a un bar o a un local, desconfiá: puede terminar en una cuenta muy cara.",
+      "Para trámites de visa o de entrada, usá solo las webs oficiales del gobierno."
     ] }
   ],
 

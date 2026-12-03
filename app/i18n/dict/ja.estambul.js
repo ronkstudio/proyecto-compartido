@@ -688,5 +688,18 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Bares, terrazas y música": "バー、テラス席、音楽",
 "Plaza de Aksaray": "アクサライ広場",
 "Lo esencial del casco histórico si tenés una sola jornada. Tocá cada parada para ver el detalle.": "1日しかない人向けの旧市街の見どころ。各スポットをタップすると詳細が見られます。",
-"Cruzar en ferry y recorrer Kadıköy, Moda y Üsküdar. Tocá cada parada para ver el detalle.": "フェリーで渡って、カドゥキョイ、モダ、ユスキュダルを歩く。各スポットをタップすると詳細が見られます。"
+"Cruzar en ferry y recorrer Kadıköy, Moda y Üsküdar. Tocá cada parada para ver el detalle.": "フェリーで渡って、カドゥキョイ、モダ、ユスキュダルを歩く。各スポットをタップすると詳細が見られます。",
+"Número único de emergencias (policía, ambulancia, bomberos)": "統一緊急番号（警察・救急・消防）",
+"Policía: también te pasa al 112": "警察：112にもつながります",
+"Bomberos: también te pasa al 112": "消防：112にもつながります",
+"Línea de atención a extranjeros (YİMER)": "外国人向け相談窓口（YİMER）",
+"Europcar Turquía": "Europcar トルコ",
+"Sixt Turquía": "Sixt トルコ",
+"En Turquía se maneja por la derecha.": "トルコは右側通行です。",
+"Los puentes del Bósforo y muchas autopistas cobran peaje electrónico (HGS): preguntá a la agencia si el auto tiene el adhesivo y cómo te lo cobran.": "ボスポラス海峡の橋や多くの高速道路は電子料金（HGS）です。車にステッカーがあるか、請求方法をレンタカー会社に確認しましょう。",
+"Para pedir un taxi amarillo con la app y ver el recorrido.": "アプリで黄色いタクシーを呼び、ルートを確認できます。",
+"La app oficial de la tarjeta de transporte: cargás saldo y ves tus viajes.": "交通カードの公式アプリ。チャージや乗車履歴の確認ができます。",
+"Horarios y recorridos de colectivos, metro, tranvía y ferris.": "バス、地下鉄、路面電車、フェリーの時刻表とルート。",
+"Festival de los Tulipanes": "チューリップ・フェスティバル",
+"Millones de tulipanes florecen en los parques de la ciudad, como Emirgan, junto al Bósforo.": "ボスポラス海峡沿いのエミルガン公園など、街の公園で何百万本ものチューリップが咲きます。"
 });

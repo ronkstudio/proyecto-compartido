@@ -259,7 +259,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "25 de abril": "25 avril",
 "Día de la Libertad": "Jour de la Liberté",
 "El aniversario de la Revolución de los Claveles, con un desfile popular por la Avenida da Liberdade y claveles rojos por todos lados.": "L'anniversaire de la révolution des Œillets, avec un défilé populaire sur l'Avenida da Liberdade et des œillets rouges partout.",
-"Abril o mayo": "Avril ou mai",
 "IndieLisboa": "IndieLisboa",
 "El festival de cine independiente de la ciudad.": "Le festival de cinéma indépendant de la ville.",
 "Todo junio": "Tout le mois de juin",

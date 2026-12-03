@@ -124,7 +124,7 @@
     /* Consulados */
     const cons = (Z.help || []).filter(h => h.type === "consul");
     PAISES.forEach(pais => { if (ANFITRION[id] === pais) return;
-      if (!cons.some(h => norm(h.name).indexOf(norm(pais)) === 0 || norm(h.name).indexOf(norm(pais) + " ") > -1)) mal("Consulados que faltan", pais); });
+      if (!cons.some(h => norm(h.name).indexOf(norm(pais)) === 0 || norm(h.name).indexOf(norm(pais) + " ") > -1 || norm(h.name).indexOf(" de " + norm(pais)) > -1)) mal("Consulados que faltan", pais); });
     ["info", "policia", "salud"].forEach(t => { const n = (Z.help || []).filter(h => h.type === t).length; if (n < 1) mal("Ayuda: falta un tipo de punto", t); });
     (Z.help || []).forEach(h => {
       if (!h.ll) mal("Puntos de ayuda sin ubicación", h.name);

@@ -62,18 +62,32 @@
     /* Alquiler de auto: no conviene dentro de la ciudad. */
     autos: {
       intro: "Dentro de la ciudad conviene el metro y los taxis: las avenidas son anchas y muy rápidas, y el calor hace que no se camine entre zonas. Para salir al desierto o a otros emiratos, mirá las excursiones con guía.",
-      acts: [],
-      tips: ["Para manejar, consultá en la web oficial del gobierno (u.ae) qué licencia piden a los visitantes.",
-        "Preguntá en la agencia cómo se cobran los peajes."]
+      acts: [
+        ["🚗", "Sixt Emiratos", "https://www.sixt.ae/", "Web oficial para alquilar"],
+        ["🚗", "Hertz Emiratos", "https://www.hertz.ae/en", "Web oficial para alquilar"],
+        ["🚗", "Europcar", "https://www.europcar.com/", "Web oficial para alquilar"]
+      ],
+      tips: ["En los Emiratos se maneja por la derecha.",
+        "Para manejar, consultá en la web oficial del gobierno (u.ae) qué licencia piden a los visitantes.",
+        "Las autopistas de Dubái tienen peajes automáticos (Salik): preguntá en la agencia cómo te los cobran.",
+        "Hay muchos radares y las multas son altas: respetá siempre la velocidad marcada.",
+        "Antes de salir, revisá el auto y sacale fotos: si tiene algún golpe, que quede anotado en el contrato."]
     },
-    /* Apps útiles: número del App Store y nombre en Google Play, los mismos que usan las otras ciudades. */
+    /* Apps útiles: número del App Store y nombre en Google Play revisados uno por uno el 3/12/2026. */
     apps: [
       ["🚕", "Para moverse", [
+        ["Careem", "Autos con chofer, taxis y comida a domicilio, muy usada en Dubái.", 592978487, "com.careem.acma"],
+        ["Uber", "Autos con chofer. Ves el precio antes de pedir.", 368677368, "com.ubercab"],
+        ["RTA Dubai", "La app oficial del transporte: recorridos, horarios y saldo de la tarjeta Nol.", 426109507, "com.rta.rtadubai"],
         ["Citymapper", "Cómo llegar en metro, colectivo o a pie, paso a paso.", 469463298, "com.citymapper.app.release"],
         ["Google Maps", "Recorridos en metro, tranvía, colectivo y a pie.", 585027354, "com.google.android.apps.maps"]
       ]],
+      ["🍽️", "Para comer", [
+        ["talabat", "Comida a domicilio.", 451001072, "com.talabat"]
+      ]],
       ["💬", "Para comunicarse", [
-        ["Google Traductor", "Traduce carteles y menús con la cámara.", 414706506, "com.google.android.apps.translate"]
+        ["Google Traductor", "Traduce carteles y menús con la cámara.", 414706506, "com.google.android.apps.translate"],
+        ["WhatsApp", "Para hablar con tu alojamiento y con quien viajás.", 310633997, "com.whatsapp"]
       ]]
     ],
     /* Paros y cortes: dónde fijarse antes de salir. */
@@ -96,7 +110,12 @@
     ["Iberia", "https://www.iberia.com/"],
     ["Lufthansa", "https://www.lufthansa.com/"],
     ["Air France", "https://www.airfrance.com/"],
-    ["Turkish Airlines", "https://www.turkishairlines.com/"]
+    ["Turkish Airlines", "https://www.turkishairlines.com/"],
+    ["Qatar Airways", "https://www.qatarairways.com/"],
+    ["Etihad", "https://www.etihad.com/en/manage/check-in"],
+    ["KLM", "https://www.klm.com/check-in"],
+    ["British Airways", "https://www.britishairways.com/travel/olcilandingpageauthreq/public/en_gb"],
+    ["Singapore Airlines", "https://www.singaporeair.com/en_UK/us/travel-info/check-in/"]
     ],
     vueloAeropuertos: "Dubái tiene dos aeropuertos: Dubai International (DXB), el principal, con metro, y Al Maktoum (DWC), hacia el sur. Fijate a cuál llega tu vuelo: cambia cómo vas al alojamiento.",
     /* Frases útiles en árabe: la frase va como se escribe y abajo se explica. */
@@ -109,7 +128,9 @@
     ["Hal tatakallam al-ingliziya?", "¿Habla inglés?"],
     ["Ayna al-hammam?", "¿Dónde está el baño?"],
     ["La afham", "No entiendo"],
-    ["Musa'ada!", "¡Ayuda!"]
+    ["Musa'ada!", "¡Ayuda!"],
+    ["Na'am", "Sí"],
+    ["La", "No"]
     ],
     /* Aviso de bienvenida: qué hay en Info */
     aviso: ["🛬 Cómo llegar desde el aeropuerto de Dubái a tu alojamiento", "💳 Cómo pagar el transporte con la tarjeta Nol", "🛂 Visa: qué necesitás para entrar",

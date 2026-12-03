@@ -688,5 +688,18 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Bares, terrazas y música": "Bars, terraces and music",
 "Plaza de Aksaray": "Aksaray Square",
 "Lo esencial del casco histórico si tenés una sola jornada. Tocá cada parada para ver el detalle.": "The essentials of the old town if you only have one day. Tap each stop to see the details.",
-"Cruzar en ferry y recorrer Kadıköy, Moda y Üsküdar. Tocá cada parada para ver el detalle.": "Cross by ferry and explore Kadıköy, Moda and Üsküdar. Tap each stop to see the details."
+"Cruzar en ferry y recorrer Kadıköy, Moda y Üsküdar. Tocá cada parada para ver el detalle.": "Cross by ferry and explore Kadıköy, Moda and Üsküdar. Tap each stop to see the details.",
+"Número único de emergencias (policía, ambulancia, bomberos)": "Single emergency number (police, ambulance, fire)",
+"Policía: también te pasa al 112": "Police: also connects you to 112",
+"Bomberos: también te pasa al 112": "Fire brigade: also connects you to 112",
+"Línea de atención a extranjeros (YİMER)": "Help line for foreigners (YİMER)",
+"Europcar Turquía": "Europcar Turkey",
+"Sixt Turquía": "Sixt Turkey",
+"En Turquía se maneja por la derecha.": "In Turkey you drive on the right.",
+"Los puentes del Bósforo y muchas autopistas cobran peaje electrónico (HGS): preguntá a la agencia si el auto tiene el adhesivo y cómo te lo cobran.": "The Bosphorus bridges and many highways have electronic tolls (HGS): ask the agency whether the car has the sticker and how you are charged.",
+"Para pedir un taxi amarillo con la app y ver el recorrido.": "To call a yellow taxi with the app and see the route.",
+"La app oficial de la tarjeta de transporte: cargás saldo y ves tus viajes.": "The official transport card app: top up your balance and see your trips.",
+"Horarios y recorridos de colectivos, metro, tranvía y ferris.": "Timetables and routes for buses, metro, tram and ferries.",
+"Festival de los Tulipanes": "Tulip Festival",
+"Millones de tulipanes florecen en los parques de la ciudad, como Emirgan, junto al Bósforo.": "Millions of tulips bloom in the city's parks, such as Emirgan, by the Bosphorus."
 });

@@ -61,18 +61,28 @@
     /* Alquiler de auto: no conviene dentro de la ciudad. */
     autos: {
       intro: "Dentro de la ciudad conviene el metro, los buses y los taxis: la red de transporte llega a casi todos lados y estacionar es complicado.",
-      acts: [],
-      tips: ["Para manejar, consultá en la web oficial del gobierno qué licencia piden a los visitantes.",
-        "Preguntá en la agencia cómo se cobran los peajes."]
+      acts: [
+        ["🚗", "Hertz Singapur", "https://www.hertz.com.sg/", "Web oficial para alquilar"],
+        ["🚗", "Avis Singapur", "https://www.avis.com.sg/", "Web oficial para alquilar"],
+        ["🚗", "Sixt", "https://www.sixt.com/", "Web oficial para alquilar"]
+      ],
+      tips: ["En Singapur se maneja por la izquierda.",
+        "Para manejar, consultá en la web oficial del gobierno qué licencia piden a los visitantes.",
+        "Algunas calles y autopistas cobran un peaje automático (ERP) según la hora: preguntá en la agencia cómo se paga.",
+        "Antes de salir, revisá el auto y sacale fotos: si tiene algún golpe, que quede anotado en el contrato."]
     },
-    /* Apps útiles: número del App Store y nombre en Google Play, los mismos que usan las otras ciudades. */
+    /* Apps útiles: número del App Store y nombre en Google Play revisados uno por uno el 3/12/2026. */
     apps: [
       ["🚕", "Para moverse", [
+        ["Grab", "Autos con chofer, taxis y comida a domicilio, la app más usada en el sudeste asiático.", 647268330, "com.grabtaxi.passenger"],
+        ["Gojek", "Otra app de autos con chofer. Ves el precio antes de pedir.", 944875099, "com.gojek.app"],
+        ["SimplyGo", "Para revisar los viajes y el saldo de tu tarjeta en el metro y los buses.", 667933103, "sg.com.transitlink"],
         ["Citymapper", "Cómo llegar en metro, colectivo o a pie, paso a paso.", 469463298, "com.citymapper.app.release"],
         ["Google Maps", "Recorridos en metro, colectivo y a pie.", 585027354, "com.google.android.apps.maps"]
       ]],
       ["💬", "Para comunicarse", [
-        ["Google Traductor", "Traduce carteles y menús con la cámara.", 414706506, "com.google.android.apps.translate"]
+        ["Google Traductor", "Traduce carteles y menús con la cámara.", 414706506, "com.google.android.apps.translate"],
+        ["WhatsApp", "Para hablar con tu alojamiento y con quien viajás.", 310633997, "com.whatsapp"]
       ]]
     ],
     /* Paros y cortes: dónde fijarse antes de salir. */
@@ -95,7 +105,12 @@
     ["Qatar Airways", "https://www.qatarairways.com/"],
     ["Emirates", "https://www.emirates.com/"],
     ["Turkish Airlines", "https://www.turkishairlines.com/"],
-    ["Lufthansa", "https://www.lufthansa.com/"]
+    ["Lufthansa", "https://www.lufthansa.com/"],
+    ["Air France", "https://wwws.airfrance.fr/check-in"],
+    ["KLM", "https://www.klm.com/check-in"],
+    ["British Airways", "https://www.britishairways.com/travel/olcilandingpageauthreq/public/en_gb"],
+    ["Thai Airways", "https://www.thaiairways.com/en/manage/check-in.page"],
+    ["AirAsia", "https://www.airasia.com/check-in/en/gb"]
     ],
     vueloAeropuertos: "Singapur tiene un aeropuerto principal, Changi (SIN), a unos 24 km al este del centro. La Línea Este–Oeste del metro llega hasta ahí.",
     /* Frases útiles: en Singapur se usa inglés en todos lados; frases en mandarín. */
@@ -108,7 +123,9 @@
     ["Nǐ huì shuō yīngyǔ ma?", "¿Habla inglés?"],
     ["Cèsuǒ zài nǎlǐ?", "¿Dónde está el baño?"],
     ["Wǒ tīng bù dǒng", "No entiendo"],
-    ["Jiùmìng!", "¡Ayuda!"]
+    ["Jiùmìng!", "¡Ayuda!"],
+    ["Shì", "Sí"],
+    ["Bù shì", "No"]
     ],
     /* Aviso de bienvenida: qué hay en Info */
     aviso: ["🛬 Cómo llegar desde el aeropuerto de Changi a tu alojamiento", "💳 Cómo pagar el transporte con tarjeta sin contacto", "🛂 Entrada: qué necesitás según tu pasaporte",

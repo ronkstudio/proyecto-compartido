@@ -87,8 +87,16 @@ window.CITY_EXTRA.singapur = {
     kiosco: "minimarket", almacen: "minimarket", supermercado: "supermercado", museo: "museo", museos: "museo", jardin: "jardines", jardines: "jardines"
   },
 
-  /* Calendario: sin fechas con fuente todavía. */
+  /* Calendario: fechas en docs/fuentes-singapur.md. Las fiestas de calendario lunar o religioso cambian cada año. */
   events: [
+    { m: [1, 2], when: "Enero o febrero (cambia cada año)", icon: "🧧", name: "Año Nuevo chino", desc: "La fiesta más grande del año: Chinatown se llena de luces, puestos y adornos, y en los días de feriado algunos comercios cierran." },
+    { m: [1, 2], when: "Durante el Año Nuevo chino", icon: "🎉", name: "Chingay", desc: "Un desfile nocturno de carrozas, música y bailes de todas las comunidades de Singapur." },
+    { m: [5, 6], when: "Mayo o junio (cambia cada año)", icon: "🪷", name: "Vesak", desc: "El día de Buda: los templos budistas se llenan de fieles, faroles y ofrendas. Es feriado." },
+    { m: [3, 4], when: "Fecha cambia cada año", icon: "🌙", name: "Hari Raya Puasa", desc: "El fin del Ramadán: el barrio de Geylang Serai se llena de luces y de un gran mercado. Es feriado." },
+    { m: [8], when: "9 de agosto", icon: "🇸🇬", name: "Día Nacional", desc: "El aniversario de la independencia, con un gran desfile, aviones y fuegos artificiales sobre Marina Bay." },
+    { m: [9, 10], when: "Septiembre u octubre", icon: "🏎️", name: "Gran Premio de Fórmula 1", desc: "Una carrera nocturna por las calles de Marina Bay: algunas calles se cierran y los hoteles se llenan." },
+    { m: [9, 10], when: "Septiembre u octubre (cambia cada año)", icon: "🏮", name: "Fiesta de Medio Otoño", desc: "Faroles en Chinatown y en los jardines, y los clásicos pasteles de luna." },
+    { m: [10, 11], when: "Octubre o noviembre (cambia cada año)", icon: "🪔", name: "Deepavali", desc: "La fiesta hindú de las luces: Little India se llena de luces, puestos y flores. Es feriado." }
   ],
 
   /* Bloques extra para Info práctica. */

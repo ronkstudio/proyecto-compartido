@@ -688,5 +688,18 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Bares, terrazas y música": "Bars, terrasses et musique",
 "Plaza de Aksaray": "Place d'Aksaray",
 "Lo esencial del casco histórico si tenés una sola jornada. Tocá cada parada para ver el detalle.": "L'essentiel du quartier historique si vous n'avez qu'une journée. Touchez chaque étape pour voir le détail.",
-"Cruzar en ferry y recorrer Kadıköy, Moda y Üsküdar. Tocá cada parada para ver el detalle.": "Traverser en ferry et découvrir Kadıköy, Moda et Üsküdar. Touchez chaque étape pour voir le détail."
+"Cruzar en ferry y recorrer Kadıköy, Moda y Üsküdar. Tocá cada parada para ver el detalle.": "Traverser en ferry et découvrir Kadıköy, Moda et Üsküdar. Touchez chaque étape pour voir le détail.",
+"Número único de emergencias (policía, ambulancia, bomberos)": "Numéro d'urgence unique (police, ambulance, pompiers)",
+"Policía: también te pasa al 112": "Police : vous redirige aussi vers le 112",
+"Bomberos: también te pasa al 112": "Pompiers : vous redirige aussi vers le 112",
+"Línea de atención a extranjeros (YİMER)": "Ligne d'assistance aux étrangers (YİMER)",
+"Europcar Turquía": "Europcar Turquie",
+"Sixt Turquía": "Sixt Turquie",
+"En Turquía se maneja por la derecha.": "En Turquie, on roule à droite.",
+"Los puentes del Bósforo y muchas autopistas cobran peaje electrónico (HGS): preguntá a la agencia si el auto tiene el adhesivo y cómo te lo cobran.": "Les ponts du Bosphore et de nombreuses autoroutes ont un péage électronique (HGS) : demandez à l'agence si la voiture a l'autocollant et comment il est facturé.",
+"Para pedir un taxi amarillo con la app y ver el recorrido.": "Pour commander un taxi jaune avec l'appli et voir le trajet.",
+"La app oficial de la tarjeta de transporte: cargás saldo y ves tus viajes.": "L'appli officielle de la carte de transport : rechargez votre solde et consultez vos trajets.",
+"Horarios y recorridos de colectivos, metro, tranvía y ferris.": "Horaires et itinéraires des bus, métro, tramway et ferries.",
+"Festival de los Tulipanes": "Festival des tulipes",
+"Millones de tulipanes florecen en los parques de la ciudad, como Emirgan, junto al Bósforo.": "Des millions de tulipes fleurissent dans les parcs de la ville, comme Emirgan, au bord du Bosphore."
 });
