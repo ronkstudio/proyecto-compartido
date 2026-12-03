@@ -72,10 +72,10 @@ window.CITY_DATA.cdmx = {
   /* ───────────── TRANSPORTE ───────────── */
   /* Wikipedia: Metro de la Ciudad de México, Tarjeta de Movilidad Integrada, Metrobús, aeropuertos (leídos el 3/12/2026). Las estaciones salen de OpenStreetMap. */
   subte: [
-    { line: "Línea 1", color: "#e8487c", route: "De poniente a oriente por el centro", useful: "Chapultepec, Insurgentes (Zona Rosa), Pino Suárez, Pantitlán" },
-    { line: "Línea 2", color: "#0060a8", route: "Del poniente al centro y al sur", useful: "Zócalo, Bellas Artes, Hidalgo, Tasqueña" },
-    { line: "Línea 3", color: "#9a9a24", route: "De norte a sur", useful: "Hidalgo, Juárez, Coyoacán, Universidad" },
-    { line: "Línea 7", color: "#e87818", route: "Por el poniente, de norte a sur", useful: "Auditorio, Polanco, Tacubaya" }
+    { line: "Línea 1", color: "#e8487c", route: "De poniente a oriente por el centro", useful: "Observatorio, Chapultepec, Pantitlán" },
+    { line: "Línea 2", color: "#0060a8", route: "Del poniente al centro y al sur", useful: "Cuatro Caminos, Zócalo, Tasqueña" },
+    { line: "Línea 3", color: "#9a9a24", route: "De norte a sur de la ciudad", useful: "Coyoacán, Viveros, Universidad" },
+    { line: "Línea 7", color: "#e87818", route: "Por el poniente, de norte a sur", useful: "El Rosario, Auditorio, Barranca del Muerto" }
   ],
   transport: [
     { icon: "💳", title: "Cómo pagar: lo primero", items: [
@@ -104,7 +104,7 @@ window.CITY_DATA.cdmx = {
   ],
 
   /* ───────────── SEGURIDAD ───────────── */
-  /* Wikivoyage: Mexico City. Número 911: Wikipedia (9-1-1). Leídos el 3/12/2026. */
+  /* Wikivoyage: Mexico City. Número 911: Wikipedia en inglés (9-1-1). Leídos el 3/12/2026. */
   emergencies: [
     { n: "911", t: "Emergencias: policía, bomberos y ambulancia" }
   ],

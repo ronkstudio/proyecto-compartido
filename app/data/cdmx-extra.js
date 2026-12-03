@@ -12,7 +12,7 @@ window.CITY_EXTRA.cdmx = {
     { id: "museos", icon: "🖼️", name: "Rata de museo", desc: "3 museos", n: 3, sub: "Museos y arte" },
     { id: "barrios-historicos", icon: "🏘️", name: "De barrio en barrio", desc: "3 barrios o calles", n: 3, sub: "Barrios y calles" },
     { id: "mercados", icon: "🧺", name: "De mercado en mercado", desc: "2 mercados", n: 2, sub: "Mercados y ferias" },
-    { id: "taquero", icon: "🌮", name: "Taco a taco", desc: "3 taquerías", n: 3, sub: "Taquerías" },
+    { id: "taquero", icon: "🌮", name: "Taco a taco", desc: "3 taquerías", n: 3, sub: "Taquerías y antojitos" },
     { id: "barrios", icon: "🗺️", name: "Explorador de barrios", desc: "Lugares en 5 barrios distintos", n: 5, barrios: true },
     { id: "honorario", icon: "🇲🇽", name: "Chilango honorario", desc: "20 lugares visitados", n: 20 }
   ],
@@ -55,7 +55,7 @@ window.CITY_EXTRA.cdmx = {
     { name: "Barrios para caminar", icon: "🏘️", filter: { cat: "ver", sub: "Barrios y calles" }, cover: "centro-de-coyoacan" },
     { name: "Zonas arqueológicas", icon: "🗿", filter: { q: "arqueología" }, cover: "teotihuacan" },
     { name: "Mercados", icon: "🧺", filter: { cat: "compras", sub: "Mercados y ferias" }, cover: "mercado-de-jamaica" },
-    { name: "Taquerías", icon: "🌮", filter: { cat: "comer", sub: "Taquerías" } },
+    { name: "Taquerías", icon: "🌮", filter: { cat: "comer", sub: "Taquerías y antojitos" } },
     { name: "Ciudad de México gratis", icon: "💸", filter: { prices: [0] }, cover: "angel-de-la-independencia" },
     { name: "Con chicos", icon: "🧒", filter: { cat: "ocio" }, cover: "zoologico-de-chapultepec" },
     { name: "Excursiones de un día", icon: "⛰️", filter: { cat: "escapadas" } }
