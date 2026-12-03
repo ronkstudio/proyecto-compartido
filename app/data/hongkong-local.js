@@ -81,6 +81,10 @@
       ]],
       ["💬", "Para comunicarse", [
         ["WhatsApp", "La más usada para escribir y llamar.", 310633997, "com.whatsapp"]
+      ]],
+      ["🗣️", "Para traducir", [
+        ["Google Traductor", "Para hablar con quien no habla tu idioma: traduce lo que decís, textos y carteles con la cámara.", 414706506, "com.google.android.apps.translate"],
+        ["Pleco", "Diccionario de chino: traduce carteles con la cámara.", 341922306, "com.pleco.chinesesystem"]
       ]]
     ],
     avisosLinks: [

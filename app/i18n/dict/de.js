@@ -1850,6 +1850,7 @@ window.I18N_FULL = {
 "Autos y taxis por app": "Autos und Taxis per App",
 "eHi": "eHi",
 "La calidad del aire, para saber si conviene usar barbijo.": "Die Luftqualität, um zu wissen, ob eine Maske sinnvoll ist.",
+"Diccionario de chino: traduce carteles con la cámara.": "Chinesisch-Wörterbuch: übersetzt Schilder mit der Kamera.",
 "Cortes, tormentas y cierres en las noticias del día.": "Sperrungen, Unwetter und Schließungen in den heutigen Nachrichten.",
 "Gracias": "Danke",
 "Quiero esto (señalando)": "Ich möchte das (zeigend)",

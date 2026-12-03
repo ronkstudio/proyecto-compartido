@@ -236,7 +236,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Para pedir autos y taxis, en inglés.": "Per chiamare auto e taxi, in inglese.",
 "Mapas y recorridos en transporte que funcionan bien en China.": "Mappe e percorsi con i mezzi che funzionano bene in Cina.",
 "Pasajes de tren, hoteles y entradas, en inglés.": "Biglietti del treno, hotel e ingressi, in inglese.",
-"Diccionario de chino: traduce carteles con la cámara.": "Dizionario di cinese: traduce i cartelli con la fotocamera.",
 "Gobierno de Pekín: noticias": "Governo di Pechino: notizie",
 "Cambios en el transporte y en las atracciones.": "Cambiamenti nei trasporti e nelle attrazioni.",
 "⭐ Destacados de la semana. Para más planes, mirá la agenda de Visit Beijing y la del Gran Teatro Nacional: confirmá antes de ir.": "⭐ In evidenza questa settimana. Per altri programmi, guarda l'agenda di Visit Beijing e quella del Grande Teatro Nazionale: conferma prima di andare.",

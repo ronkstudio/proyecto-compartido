@@ -1850,6 +1850,7 @@ window.I18N_FULL = {
 "Autos y taxis por app": "アプリで配車・タクシー",
 "eHi": "eHi",
 "La calidad del aire, para saber si conviene usar barbijo.": "大気の状態をチェックして、マスクが必要か判断できます。",
+"Diccionario de chino: traduce carteles con la cámara.": "中国語辞書。カメラで看板を翻訳できます。",
 "Cortes, tormentas y cierres en las noticias del día.": "今日のニュースで運休、嵐、閉鎖情報を確認。",
 "Gracias": "ありがとう",
 "Quiero esto (señalando)": "これをください（指さして）",
