@@ -509,7 +509,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Estadio multiuso usado sobre todo para cricket, uno de los tres estadios de cricket principales del país (Wikipedia). El nivel de precio es una estimación.": "主要用于板球的多功能体育场，是该国三大板球场之一（维基百科）。价格水平是估算的。",
 "Mirá en su web los partidos.": "请在他们的网站上查看比赛安排。",
 "Playa que figura en OpenStreetMap como Kite Beach, en Umm Suqeim, sobre la costa de Jumeirah. Nivel de precio estimado: confirmá si el acceso es libre.": "OpenStreetMap中标注为Kite Beach的海滩，位于Umm Suqeim，在朱美拉海岸。价格水平为估算：请确认是否可以免费进入。",
-"Llevá protector solar y agua.": "请带上防晒霜和水。",
 "Una playa en Jumeirah, sobre el Golfo Pérsico. Ubicación de OpenStreetMap; el nivel de precio es una estimación: el acceso a la playa suele ser gratis, pero algunas zonas tienen servicios pagos.": "位于朱美拉、面朝波斯湾的一片海滩。位置来自OpenStreetMap；价格水平是估算的：海滩通常免费进入，但有些区域的服务需要付费。",
 "Fijate en la señalización de la playa y respetá las normas de vestimenta.": "请留意海滩上的标识，并遵守着装规定。",
 "Jumeirah Beach Residence tiene 1,7 km de frente costero (Wikipedia), un lugar para caminar o correr junto al mar. No cuesta nada.": "Jumeirah Beach Residence有1.7公里长的海滨（维基百科），是在海边散步或跑步的好地方。不用花钱。",

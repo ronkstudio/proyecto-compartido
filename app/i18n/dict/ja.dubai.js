@@ -509,7 +509,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Estadio multiuso usado sobre todo para cricket, uno de los tres estadios de cricket principales del país (Wikipedia). El nivel de precio es una estimación.": "主にクリケットに使われる多目的スタジアムで、国内3大クリケット場のひとつです（Wikipedia）。価格帯は推定です。",
 "Mirá en su web los partidos.": "試合の予定は公式サイトで確認しましょう。",
 "Playa que figura en OpenStreetMap como Kite Beach, en Umm Suqeim, sobre la costa de Jumeirah. Nivel de precio estimado: confirmá si el acceso es libre.": "OpenStreetMapにKite Beachとして載っているビーチで、ジュメイラの海岸沿いのウム・スケイムにあります。価格帯は推定です。入場が無料かどうか確認しましょう。",
-"Llevá protector solar y agua.": "日焼け止めと水を持っていきましょう。",
 "Una playa en Jumeirah, sobre el Golfo Pérsico. Ubicación de OpenStreetMap; el nivel de precio es una estimación: el acceso a la playa suele ser gratis, pero algunas zonas tienen servicios pagos.": "ペルシャ湾に面したジュメイラのビーチです。場所はOpenStreetMap由来で、価格帯は推定です。ビーチへの入場は通常無料ですが、一部のエリアは有料サービスがあります。",
 "Fijate en la señalización de la playa y respetá las normas de vestimenta.": "ビーチの標識に注意し、服装のルールを守りましょう。",
 "Jumeirah Beach Residence tiene 1,7 km de frente costero (Wikipedia), un lugar para caminar o correr junto al mar. No cuesta nada.": "ジュメイラ・ビーチ・レジデンスには1.7kmの海沿いの道があり（Wikipedia）、海を眺めながら歩いたり走ったりできます。無料です。",

@@ -509,7 +509,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Estadio multiuso usado sobre todo para cricket, uno de los tres estadios de cricket principales del país (Wikipedia). El nivel de precio es una estimación.": "Multipurpose stadium used mainly for cricket, one of the country's three main cricket stadiums (Wikipedia). The price level is an estimate.",
 "Mirá en su web los partidos.": "Check the matches on their website.",
 "Playa que figura en OpenStreetMap como Kite Beach, en Umm Suqeim, sobre la costa de Jumeirah. Nivel de precio estimado: confirmá si el acceso es libre.": "Beach listed in OpenStreetMap as Kite Beach, in Umm Suqeim, on the Jumeirah coast. Estimated price level: check whether access is free.",
-"Llevá protector solar y agua.": "Bring sunscreen and water.",
 "Una playa en Jumeirah, sobre el Golfo Pérsico. Ubicación de OpenStreetMap; el nivel de precio es una estimación: el acceso a la playa suele ser gratis, pero algunas zonas tienen servicios pagos.": "A beach in Jumeirah, on the Persian Gulf. Location from OpenStreetMap; the price level is an estimate: beach access is usually free, but some areas have paid services.",
 "Fijate en la señalización de la playa y respetá las normas de vestimenta.": "Pay attention to the beach signs and respect the dress rules.",
 "Jumeirah Beach Residence tiene 1,7 km de frente costero (Wikipedia), un lugar para caminar o correr junto al mar. No cuesta nada.": "Jumeirah Beach Residence has 1.7 km of waterfront (Wikipedia), a place to walk or run by the sea. It costs nothing.",

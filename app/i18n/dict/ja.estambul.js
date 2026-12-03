@@ -159,7 +159,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Tomá taxi solo en la fila oficial frente a las terminales: nunca aceptes a quien te ofrece viaje dentro del edificio.": "タクシーはターミナル前の公式の乗り場だけで乗りましょう。建物の中で声をかけてくる人には決してついて行かないでください。",
 "El viaje en taxi desde el aeropuerto de Estambul hasta el centro lleva aproximadamente una hora.": "イスタンブール空港から中心部までは、タクシーでおよそ1時間かかります。",
 "La tercera gran compañía": "3つ目の大手事業者",
-"Hay wifi en muchos cafés y hoteles.": "多くのカフェやホテルでWi-Fiが使えます。",
 "Las tarjetas sin contacto se aceptan en la mayoría de los lugares.": "ほとんどの場所で非接触型カードが使えます。",
 "Tené algo de efectivo para puestos chicos y bazares.": "小さな屋台やバザール用に、少し現金を持っておきましょう。",
 "Si el lector de tarjetas te ofrece cobrarte en tu moneda, elegí pagar en liras.": "カード端末が自国の通貨での決済を提案してきたら、リラで支払うほうを選びましょう。",

@@ -159,7 +159,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Tomá taxi solo en la fila oficial frente a las terminales: nunca aceptes a quien te ofrece viaje dentro del edificio.": "Prendi il taxi solo alla fila ufficiale davanti ai terminal: non accettare mai chi ti offre un passaggio dentro l'edificio.",
 "El viaje en taxi desde el aeropuerto de Estambul hasta el centro lleva aproximadamente una hora.": "Il viaggio in taxi dall'aeroporto di Istanbul al centro dura circa un'ora.",
 "La tercera gran compañía": "Il terzo grande operatore",
-"Hay wifi en muchos cafés y hoteles.": "C'è il wifi in molti caffè e hotel.",
 "Las tarjetas sin contacto se aceptan en la mayoría de los lugares.": "Le carte contactless sono accettate nella maggior parte dei posti.",
 "Tené algo de efectivo para puestos chicos y bazares.": "Tieni un po' di contanti per le bancarelle e i bazar.",
 "Si el lector de tarjetas te ofrece cobrarte en tu moneda, elegí pagar en liras.": "Se il lettore di carte ti propone di addebitarti nella tua valuta, scegli di pagare in lire.",

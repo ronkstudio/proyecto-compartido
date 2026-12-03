@@ -51,3 +51,4 @@
 ^Hoy \((.+)\) no: suele cerrar los (.+)\.$
 ^1 ([A-Z]{3}) ≈ ([\d.,]+) dólares de Singapur$
 ^1 ([A-Z]{3}) ≈ ([\d.,]+) wones$
+^1 ([A-Z]{3}) ≈ ([\d.,]+) pesos mexicanos$
