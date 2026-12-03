@@ -21,3 +21,4 @@ Todo leído el 3/12/2026. Sin precios ni horarios exactos; el nivel de precio es
 - Hospitales, comisarías y oficinas de turismo: OpenStreetMap.
 - Apps: búsqueda de iTunes (tienda de Hong Kong) y Google Play (paquete confirmado).
 - Aerolíneas, aeropuerto, metro, operadoras y agencias de auto: webs oficiales.
+- hksevens.com (Sevens: abril de 2027), Wiktionary 士多 (si-do, tienda chica), Wikipedia "Module:Adjacent_stations/MTR" (colores de las líneas).

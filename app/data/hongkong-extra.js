@@ -83,7 +83,7 @@ window.CITY_EXTRA.hongkong = {
   events: [
     { m: [2], when: "Febrero", icon: "🧧", name: "Año Nuevo Chino", desc: "La fiesta más importante: desfiles, leones y fuegos artificiales. Muchos negocios cierran unos días." },
     { m: [2, 3], when: "Febrero y marzo", icon: "🎭", name: "Festival de Artes de Hong Kong", desc: "Un mes de música, danza y teatro de varios países." },
-    { m: [3, 4], when: "Fines de marzo o principios de abril", icon: "🏉", name: "Hong Kong Sevens", desc: "El gran torneo de rugby de siete. Las entradas vuelan: comprá con mucho tiempo." },
+    { m: [4], when: "Principios de abril", icon: "🏉", name: "Hong Kong Sevens", desc: "El gran torneo de rugby de siete. Las entradas vuelan: comprá con mucho tiempo." },
     { m: [3, 4], when: "Marzo y abril", icon: "🎬", name: "Festival Internacional de Cine", desc: "Tres semanas de funciones en distintos cines." },
     { m: [4], when: "Abril o mayo", icon: "🏮", name: "Fiesta de Tin Hau", desc: "Celebración de la diosa del mar en los templos de Tin Hau." },
     { m: [5], when: "Mayo", icon: "🥮", name: "Festival de los bollos de Cheung Chau", desc: "Competencias para trepar torres de bollos en la isla de Cheung Chau." },
@@ -170,7 +170,6 @@ window.CITY_EXTRA.hongkong = {
     "ping-shan-heritage-trail": "e/ec/Ping_Shan_Tang_Clan_Gallery_12.JPG",
     "tai-long-wan": "b/b7/Tai_Long_Wan_-_Sai_Kung_(Hong_Kong).jpg",
     "cheung-po-tsai-cave": "0/00/Cheung_Po_Tsai_Cave_1.jpg",
-    "tung-ping-chau": "9/92/Tung_Ping_Chau_NE_Tip.jpg",
     "tap-mun": "3/36/Above_Grass_Island_Hong_Kong.jpg",
     "po-toi-island": "8/8c/Po_Toi_Lighthouse1.JPG",
     "guangzhou": "d/d6/Canton_Tower_20220626_(cropped).jpg",
