@@ -83,7 +83,7 @@ window.CITY_DATA.cdmx = {
       { t: "Dónde conseguirla", d: "Preguntá en las estaciones de metro o de Metrobús y cargala con efectivo." }
     ] },
     { icon: "🚇", title: "Metro", items: [
-      { t: "12 líneas", d: "Cada línea tiene su número o letra y su color. Según Wikipedia, la red tiene 195 estaciones." },
+      { t: "12 líneas", d: "Cada línea tiene su número o letra y su color. La red tiene 195 estaciones." },
       { t: "Hora pico", d: "Se llena mucho: llevá la mochila adelante y cuidá el celular." }
     ] },
     { icon: "🚌", title: "Metrobús", items: [
@@ -126,7 +126,7 @@ window.CITY_DATA.cdmx = {
   /* ───────────── INFO PRÁCTICA ───────────── */
   practical: [
     { icon: "🛂", title: "Para entrar a México", items: [
-      { t: "Visa o permiso según tu pasaporte", d: "Según Wikipedia, algunos países entran sin visa, otros pueden usar una autorización electrónica y el resto necesita visa. Revisá tu caso en la web oficial antes de comprar pasajes." },
+      { t: "Visa o permiso según tu pasaporte", d: "Algunos países entran sin visa, otros pueden usar una autorización electrónica y el resto necesita visa. Revisá tu caso en la web oficial antes de comprar pasajes." },
       { t: "Webs falsas", d: "Usá solo la web oficial del gobierno para trámites." }
     ] },
     { icon: "💵", title: "Dinero y pagos", items: [
