@@ -757,6 +757,45 @@
   }
 }
 
+/* Ciudad de México (tarjeta #284): el rosa mexicano, el violeta de las jacarandas y el tezontle rojizo. Letra Bree Serif. */
+:root[data-ciudad="cdmx"] {
+  --accent: #a3165a;
+  --accent-ink: #ffffff;
+  --bg: #fbf5f7;
+  --brand: #35204f;
+  --hero-bg: linear-gradient(160deg, #35204f 0%, #5b2f7c 40%, #9c1a5e 72%, #8e3a24 100%);
+  --hero-glow: radial-gradient(circle, rgba(255, 150, 110, .4), rgba(255, 150, 110, 0) 66%);
+  --hero-motif: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='24' viewBox='0 0 28 24' fill='none' stroke='%23fff' stroke-width='1.4'%3E%3Cpath d='M0 20H4V16H8V12H12V8H20V16H16V13M28 20H24'/%3E%3C/svg%3E");
+  --hero-motif-op: .13;
+  --hero-motif-size: 28px 24px;
+  --hero-shadow: rgba(53, 32, 79, .3);
+  --ink: #241a26;
+  --ink-2: #4d414f;
+  --ink-3: #6a5d6c;
+  --line: #e6d8df;
+  --radius: 14px;
+  --serif: "Bree Serif", Georgia, serif;
+  --shadow: 0 6px 18px rgba(91, 47, 124, .12);
+  --sun: #ff8f6b;
+  --sun-ink: #3a1005;
+  --surface: #ffffff;
+  --surface-2: #f3e7ee;
+}
+@media (prefers-color-scheme: dark) {
+  :root[data-ciudad="cdmx"] {
+    --accent: #ff8fc2;
+    --accent-ink: #3d0521;
+    --bg: #16101a;
+    --brand: #100a16;
+    --ink: #f5edf3;
+    --ink-2: #d3c6d1;
+    --ink-3: #a696a5;
+    --line: #3b2d42;
+    --surface: #20182a;
+    --surface-2: #2b2136;
+  }
+}
+
 /* Detalles propios de algunas ciudades */
 /* Buenos Aires: la letra fileteada viene en un solo grosor; no se inventa negrita. */
 :root[data-ciudad="caba"] { font-synthesis: none; }
@@ -780,3 +819,5 @@
 :root[data-ciudad="rio"] h1, :root[data-ciudad="rio"] h2, :root[data-ciudad="rio"] .page-title { letter-spacing: -.02em; }
 /* Tokio: la letra mincho pide un poco más de aire entre letras. */
 :root[data-ciudad="tokio"] .hero h1 { letter-spacing: .03em; }
+/* Ciudad de México: Bree Serif viene en un solo grosor; no se inventa negrita. */
+:root[data-ciudad="cdmx"] { font-synthesis: none; }

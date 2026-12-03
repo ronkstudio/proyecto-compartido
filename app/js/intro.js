@@ -227,6 +227,20 @@
       s += '<path class="a-draw" style="' + D(.45) + '" pathLength="1" d="M20 240H380" fill="none" stroke="#e8eef0" stroke-width="4" stroke-linecap="round"/>';
       s += '<g class="a-agua" style="' + D(.35) + '" fill="none" stroke="#6fb7c4" stroke-width="4" stroke-linecap="round"><path d="M-40 264q20-10 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0"/></g>';
       return s;
+    },
+    /* Ciudad de México (tarjeta #284): el sol, un volcán nevado, la pirámide escalonada, la columna del Ángel,
+       una tira de papel picado y una trajinera que cruza el canal. */
+    cdmx: () => {
+      let s = '<circle class="a-amanece" style="' + D(0) + '" cx="76" cy="92" r="30" fill="#ffb38a" opacity=".95"/>';
+      s += '<g class="a-sube" style="' + D(.1) + '"><path d="M150 240L270 118L292 130L306 120L400 240Z" fill="#5a4a7e"/><path d="M248 140L270 118L292 130L306 120L326 146L308 140L292 152L276 138Z" fill="#f4eef8"/></g>';
+      s += '<g class="a-sube" style="' + D(.24) + '" fill="#c8693f"><path d="M30 240V220H44V200H58V180H72V164H128V180H142V200H156V220H170V240Z"/><path d="M88 240V164H112V240Z" fill="#e08a5c"/><rect x="86" y="150" width="28" height="14"/></g>';
+      s += '<g class="a-sube" style="' + D(.34) + '"><rect x="328" y="120" width="10" height="120" fill="#f4eef8"/><rect x="320" y="226" width="26" height="14" fill="#d9cfe4"/><path d="M333 120L318 96Q330 102 331 108L333 88L335 108Q336 102 348 96Z" fill="#ffd9c2"/></g>';
+      s += '<g class="a-amanece" style="' + D(.45) + '"><path d="M10 40Q200 66 390 40" fill="none" stroke="#f4eef8" stroke-width="1.5"/>' +
+        [[30, 43, "#e5398a"], [86, 49, "#2fb3a3"], [142, 52, "#ff7a3d"], [198, 53, "#8e5bd0"], [254, 52, "#e5398a"], [310, 49, "#2fb3a3"]].map(p => '<path d="M' + p[0] + ' ' + p[1] + 'h30v24l-5 6-5-6-5 6-5-6-5 6-5-6Z" fill="' + p[2] + '"/>').join("") + '</g>';
+      s += '<path class="a-draw" style="' + D(.45) + '" pathLength="1" d="M20 240H380" fill="none" stroke="#f4eef8" stroke-width="4" stroke-linecap="round"/>';
+      s += '<g class="a-agua" style="' + D(.35) + '" fill="none" stroke="#6fd3c4" stroke-width="4" stroke-linecap="round"><path d="M-40 266q20-10 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0"/><path d="M-20 284q20-10 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0"/></g>';
+      s += '<g class="a-tren" style="' + D(.3) + '"><path d="M150 250H252L240 264H162Z" fill="#2fb3a3"/><path d="M172 250V232M230 250V232" stroke="#f4eef8" stroke-width="3"/><path d="M164 234Q201 212 238 234Z" fill="#e5398a"/></g>';
+      return s;
     }
   };
 
@@ -260,10 +274,12 @@
     /* Singapur: orquídeas, la flor nacional, que salen para todos lados */
     singapur: '<g fill="#e58bd0" stroke="#fff" stroke-width=".7"><ellipse cx="10" cy="5" rx="3" ry="4.6"/><ellipse cx="5" cy="9" rx="4.6" ry="3" transform="rotate(15 5 9)"/><ellipse cx="15" cy="9" rx="4.6" ry="3" transform="rotate(-15 15 9)"/><ellipse cx="7" cy="14.5" rx="2.8" ry="4" transform="rotate(30 7 14.5)"/><ellipse cx="13" cy="14.5" rx="2.8" ry="4" transform="rotate(-30 13 14.5)"/></g><circle cx="10" cy="10.5" r="2.4" fill="#7b1f6a"/>',
     /* Seúl: faroles de seda rojos y azules */
-    seul: '<path d="M10 1V4" stroke="#fff" stroke-width="1"/><rect x="5" y="4" width="10" height="6" fill="#c4505a" stroke="#fff" stroke-width=".6"/><rect x="5" y="10" width="10" height="6" fill="#2f5fa8" stroke="#fff" stroke-width=".6"/><path d="M7 16V19M10 16V19M13 16V19" stroke="#fff" stroke-width=".8"/>'
+    seul: '<path d="M10 1V4" stroke="#fff" stroke-width="1"/><rect x="5" y="4" width="10" height="6" fill="#c4505a" stroke="#fff" stroke-width=".6"/><rect x="5" y="10" width="10" height="6" fill="#2f5fa8" stroke="#fff" stroke-width=".6"/><path d="M7 16V19M10 16V19M13 16V19" stroke="#fff" stroke-width=".8"/>',
+    /* Ciudad de México: flores de cempasúchil, las de las ofrendas */
+    cdmx: '<g fill="#ff7a1f" stroke="#fff" stroke-width=".6"><circle cx="10" cy="4.5" r="3.4"/><circle cx="15.2" cy="8.3" r="3.4"/><circle cx="13.2" cy="14.4" r="3.4"/><circle cx="6.8" cy="14.4" r="3.4"/><circle cx="4.8" cy="8.3" r="3.4"/></g><circle cx="10" cy="10" r="4.2" fill="#e2561a"/>'
   };
   /* Cómo se mueven: "cae" (con gravedad, como monedas tiradas), "sube" (como burbujas) o "explota" (para todos lados). */
-  const MOV = { roma: "cae", rio: "sube", amsterdam: "cae", paris: "explota", madrid: "explota", berlin: "explota", caba: "explota", barcelona: "explota", bogota: "explota", lisboa: "cae", tokio: "cae", pekin: "sube", londres: "sube", bangkok: "explota", nuevayork: "cae", estambul: "cae", dubai: "explota", singapur: "explota", seul: "sube" };
+  const MOV = { roma: "cae", rio: "sube", amsterdam: "cae", paris: "explota", madrid: "explota", berlin: "explota", caba: "explota", barcelona: "explota", bogota: "explota", lisboa: "cae", tokio: "cae", pekin: "sube", londres: "sube", bangkok: "explota", nuevayork: "cae", estambul: "cae", dubai: "explota", singapur: "explota", seul: "sube", cdmx: "cae" };
 
   const nombreCiudad = id => {
     const c = (window.GUIA_CIUDADES || []).find(x => x.id === id);
