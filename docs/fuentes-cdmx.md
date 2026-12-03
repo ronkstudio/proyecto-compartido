@@ -15,13 +15,15 @@ Todas leídas el 3/12/2026.
 - Sin estaciones de metro cargadas (bloque opcional).
 
 ## Niveles de precio con menos de 3 lugares (#260), por falta de fuente
-- Imperdibles $$ (1) y $$$ (ninguno).
-- Noche $$$$ (1).
-- Tours $$ (2), $$$ (1) y $$$$ (ninguno).
-- Excursiones gratis (2), $$$ (1) y $$$$ (ninguno).
-- Deportes $ (2), $$$ (2) y $$$$ (1).
-- Entretenimiento gratis (1).
-- Compras $$$$ puede quedar en 3 según la ficha.
+- Tours $$ (2) y $$$$ (ninguno). Los vuelos turísticos en helicóptero no entran: mexicohelicopter.com avisa que están suspendidos sobre la ciudad (leído el 3/12/2026).
+- El resto de los niveles quedó completo el 3/12/2026.
+
+## Lugares sumados el 3/12/2026 para completar niveles
+- Ubicaciones: OpenStreetMap (buscador Photon). El paracaidismo es la zona de salto de Skydive Cuautla; el globo usa la Pirámide del Sol como referencia.
+- Fuentes: mide.org.mx, museodecera.com.mx, casaluisbarragan.org, mexicocity.cdmx.gob.mx (Casa Gilardi, Club de Golf México), handshake.bar, fiftymils.com, skyballoons.com.mx, skydivecuautla.com, eatmexico.com, turibus.com.mx/cdmx.
+- Paseos Históricos: excelsior.com.mx (enero 2026). Bellas Artes: chilango.com (julio 2026). Muévete en Bici: infobae.com (mayo 2026).
+- Vistos solo en el buscador (revendedores o listados, conviene confirmar): Casa Pedregal, Club Campestre de la Ciudad de México.
+- El nivel de precio de estos lugares es una estimación.
 
 ## Info (agregado el 3/12/2026)
 

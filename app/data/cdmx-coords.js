@@ -220,5 +220,22 @@ window.CITY_COORDS.cdmx = {
   "instituto-frances-de-america-latina-ifal": [19.43268, -99.16690],
   "cinemex-cuauhtemoc": [19.41145, -99.15596],
   "cinemex-antara": [19.43927, -99.20376],
-  "cinemania": [19.33959, -99.19248]
+  "cinemania": [19.33959, -99.19248],
+  "museo-interactivo-de-economia": [19.43527, -99.13837],
+  "museo-de-cera": [19.42846, -99.15705],
+  "casa-luis-barragan": [19.41112, -99.19244],
+  "casa-gilardi": [19.41407, -99.18629],
+  "handshake-speakeasy": [19.42432, -99.16480],
+  "fifty-mils": [19.42293, -99.17421],
+  "vuelo-en-globo-en-teotihuacan": [19.69237, -98.84361],
+  "paracaidismo-en-cuautla": [18.69958, -98.88939],
+  "recorrido-gastronomico-en-puebla": [19.04372, -98.19797],
+  "paseos-historicos": [19.43278, -99.13333],
+  "eat-mexico": [19.41500, -99.16200],
+  "turiluchas": [19.43360, -99.13320],
+  "club-de-golf-mexico": [19.27847, -99.15844],
+  "club-campestre-de-la-ciudad-de-mexico": [19.35096, -99.13886],
+  "casa-pedregal": [19.32814, -99.20476],
+  "visita-guiada-a-bellas-artes-por-dentro": [19.43540, -99.14120],
+  "paseo-dominical-muevete-en-bici": [19.42700, -99.16770]
 };
