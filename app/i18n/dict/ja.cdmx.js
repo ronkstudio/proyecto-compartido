@@ -572,5 +572,11 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Club con campo de golf en Coyoacán.": "コヨアカンにあるゴルフ場付きのクラブ。",
 "Es un club privado: confirmá antes las condiciones para visitantes.": "プライベートクラブです。ビジターの条件を事前に確認しましょう。",
 "Reforma y Juárez": "レフォルマとフアレス",
-"Cantinas, mariachis y clubes": "カンティーナ、マリアッチ、クラブ"
+"Cantinas, mariachis y clubes": "カンティーナ、マリアッチ、クラブ",
+"Puente de Piedra, Tlalpan": "Puente de Piedra, Tlalpan",
+"Paseo de las Palmas": "Paseo de las Palmas",
+"Lope Díaz de Armendáriz": "Lope Díaz de Armendáriz",
+"Paseo de la Reforma, Juárez": "Paseo de la Reforma, Juárez",
+"Paseo de la Reforma": "Paseo de la Reforma",
+"Paseo de la Reforma 412, Juárez": "Paseo de la Reforma 412, Juárez"
 });

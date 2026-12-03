@@ -229,13 +229,13 @@ window.CITY_COORDS.cdmx = {
   "fifty-mils": [19.42293, -99.17421],
   "vuelo-en-globo-en-teotihuacan": [19.69237, -98.84361],
   "paracaidismo-en-cuautla": [18.69958, -98.88939],
-  "recorrido-gastronomico-en-puebla": [19.04372, -98.19797],
+  "recorrido-gastronomico-en-puebla": [19.05139, -98.21778],
   "paseos-historicos": [19.43278, -99.13333],
   "eat-mexico": [19.41500, -99.16200],
-  "turiluchas": [19.43360, -99.13320],
+  "turiluchas": [19.42472, -99.15194],
   "club-de-golf-mexico": [19.27847, -99.15844],
   "club-campestre-de-la-ciudad-de-mexico": [19.35096, -99.13886],
   "casa-pedregal": [19.32814, -99.20476],
-  "visita-guiada-a-bellas-artes-por-dentro": [19.43540, -99.14120],
-  "paseo-dominical-muevete-en-bici": [19.42700, -99.16770]
+  "visita-guiada-a-bellas-artes-por-dentro": [19.43528, -99.14139],
+  "paseo-dominical-muevete-en-bici": [19.43444, -99.15194]
 };

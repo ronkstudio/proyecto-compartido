@@ -572,5 +572,11 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Club con campo de golf en Coyoacán.": "A club with a golf course in Coyoacán.",
 "Es un club privado: confirmá antes las condiciones para visitantes.": "It is a private club: check the conditions for visitors first.",
 "Reforma y Juárez": "Reforma and Juárez",
-"Cantinas, mariachis y clubes": "Cantinas, mariachis and clubs"
+"Cantinas, mariachis y clubes": "Cantinas, mariachis and clubs",
+"Puente de Piedra, Tlalpan": "Puente de Piedra, Tlalpan",
+"Paseo de las Palmas": "Paseo de las Palmas",
+"Lope Díaz de Armendáriz": "Lope Díaz de Armendáriz",
+"Paseo de la Reforma, Juárez": "Paseo de la Reforma, Juárez",
+"Paseo de la Reforma": "Paseo de la Reforma",
+"Paseo de la Reforma 412, Juárez": "Paseo de la Reforma 412, Juárez"
 });

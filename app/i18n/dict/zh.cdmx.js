@@ -572,5 +572,11 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Club con campo de golf en Coyoacán.": "位于科约阿坎、设有高尔夫球场的俱乐部。",
 "Es un club privado: confirmá antes las condiciones para visitantes.": "这是私人俱乐部，请先确认访客条件。",
 "Reforma y Juárez": "改革大道与华雷斯区",
-"Cantinas, mariachis y clubes": "小酒馆、玛利亚奇乐队和夜店"
+"Cantinas, mariachis y clubes": "小酒馆、玛利亚奇乐队和夜店",
+"Puente de Piedra, Tlalpan": "Puente de Piedra, Tlalpan",
+"Paseo de las Palmas": "Paseo de las Palmas",
+"Lope Díaz de Armendáriz": "Lope Díaz de Armendáriz",
+"Paseo de la Reforma, Juárez": "Paseo de la Reforma, Juárez",
+"Paseo de la Reforma": "Paseo de la Reforma",
+"Paseo de la Reforma 412, Juárez": "Paseo de la Reforma 412, Juárez"
 });
