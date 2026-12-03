@@ -507,120 +507,128 @@
 507|A cinema in Hongdae. Location and type taken from OpenStreetMap; the price level is an estimate based on the type of place and the area.
 508|A cinema in Jongno and Insadong. Location and type taken from OpenStreetMap; the price level is an estimate based on the type of place and the area.
 509|Bars, live music and clubs
-510|Tours and experiences
-511|Outside the centre
-512|Good for a day visit.
-513|The essentials if you only have one day.
-514|Day 1 · morning
-515|Day 1 · midday
-516|Day 1 · afternoon
-517|Day 1 · evening
-518|Day 2 · morning
-519|Day 2 · afternoon
-520|Day 2 · evening
-521|Day 3 · morning
-522|Day 3 · afternoon
-523|Day 3 · evening
-524|The best without paying for tickets.
-525|A day designed for kids.
-526|Metro
-527|Lots of routes
-528|Weather
-529|Police
-530|Fire brigade and ambulance
-531|Still, take care of your phone and wallet as in any big city.
-532|Fake websites
-533|Use only the official government website for formalities.
-534|Money exchange
-535|Eating like a local
-536|For sharing
-537|Spring and autumn
-538|Toilets
-539|Palaces
-540|Markets
-541|Official airport website
-542|Only take a taxi at the official rank or via an app: don't accept offers of a ride inside the terminal.
-543|One of the country's mobile operators
-544|Another of the mobile operators
-545|The easiest option is a travel eSIM bought before you leave: it keeps you connected as soon as you land.
-546|Always check the official website: lines and fares change over time.
-547|If you want to drive, check on the official government website which licence visitors are required to have.
-548|Ask the agency how tolls are charged.
-549|How to get there by metro, bus or on foot, step by step.
-550|Routes by metro, bus and on foot.
-551|To communicate
-552|Translates signs and menus with the camera.
-553|Closures, heavy rain and shutdowns in the day's news.
-554|⭐ Highlights of the week. For more plans, check the official event calendars: confirm before you go.
-555|Hello
-556|Thank you
-557|Please
-558|How much does this cost?
-559|Where is the toilet?
-560|I don't understand
-561|Help!
-562|🛂 Entry: what you need depending on your passport
-563|Tourist help
-564|Hospitals
-565|Consulates
-566|Airports and stations
-567|Embassy of Argentina
-568|Embassy of Brazil
-569|Embassy of Chile
-570|Embassy of Peru
-571|Embassy of Colombia
-572|Embassy of Mexico
-573|Embassy of Uruguay
-574|Embassy of Spain
-575|Embassy of Italy
-576|Embassy of Portugal
-577|Embassy of the United States
-578|Embassy of China
-579|Embassy of Japan
-580|Medical and fire emergencies.
-581|Pharmacies nearby, on the map.
-582|Finds embassies on the map.
-583|Toilet
-584|Museum buff
-585|Museums and art
-586|From market to market
-587|Markets and streets
-588|Close to the sky
-589|2 viewpoints
-590|Tours and viewpoints
-591|Valid passport and a copy on your phone
-592|Buy a travel eSIM or activate roaming
-593|Download this guide before leaving
-594|Day trips
-595|shopping mall
-596|Emergencies
-597|Medication
-598|Travel with insurance that covers medical care abroad.
-599|The guide includes places with a source: Wikipedia, OpenStreetMap and official websites. Each entry says where it comes from.
-600|We use levels ($ to $$$$) instead of amounts because prices change often. In many places the level is an estimate, and this is stated.
-601|galleries
-602|cafés
-603|Respect the masses.
-604|Wear clothes that cover shoulders and knees.
-605|contemporary art
-606|Book ahead.
-607|Book on their official website.
-608|Food markets
-609|street food
-610|international cuisine
-611|Cafés and breakfast
-612|live music
-613|mountain
-614|guided tour
-615|cable car
-616|theme park
-617|full day
-618|water park
-619|Luxury hotels
-620|Hostels and budget hotels
-621|Check the reviews and the location on the map before booking.
-622|Hotels
-623|ski
-624|Cinemas and shows
-625|Check the program on its website.
-626|show
+510|A small neighbourhood in central Jongno, near Jongno 3-ga station (Wikipedia).
+511|A very well-known restaurant in Myeongdong. Location from OpenStreetMap; the price level is an estimate.
+512|Sightseeing cruises on the Han River from Yeouido, according to the company's official website.
+513|Check the official website for the sailing that suits you and confirm it runs that day.
+514|A man-made cave on the south-western outskirts of Seoul, open to visitors since 2011, with attractions inside (Wikipedia). The price level is an estimate.
+515|It's cool inside: bring a layer.
+516|A golf course east of Seoul. Location from OpenStreetMap; the price level is an estimate.
+517|Ask beforehand whether they accept visitors and how to book.
+518|Tours and experiences
+519|Outside the centre
+520|Good for a day visit.
+521|The essentials if you only have one day.
+522|Day 1 · morning
+523|Day 1 · midday
+524|Day 1 · afternoon
+525|Day 1 · evening
+526|Day 2 · morning
+527|Day 2 · afternoon
+528|Day 2 · evening
+529|Day 3 · morning
+530|Day 3 · afternoon
+531|Day 3 · evening
+532|The best without paying for tickets.
+533|A day designed for kids.
+534|Metro
+535|Lots of routes
+536|Weather
+537|Police
+538|Fire brigade and ambulance
+539|Still, take care of your phone and wallet as in any big city.
+540|Fake websites
+541|Use only the official government website for formalities.
+542|Money exchange
+543|Eating like a local
+544|For sharing
+545|Spring and autumn
+546|Toilets
+547|Palaces
+548|Markets
+549|Official airport website
+550|Only take a taxi at the official rank or via an app: don't accept offers of a ride inside the terminal.
+551|One of the country's mobile operators
+552|Another of the mobile operators
+553|The easiest option is a travel eSIM bought before you leave: it keeps you connected as soon as you land.
+554|Always check the official website: lines and fares change over time.
+555|If you want to drive, check on the official government website which licence visitors are required to have.
+556|Ask the agency how tolls are charged.
+557|How to get there by metro, bus or on foot, step by step.
+558|Routes by metro, bus and on foot.
+559|To communicate
+560|Translates signs and menus with the camera.
+561|Closures, heavy rain and shutdowns in the day's news.
+562|⭐ Highlights of the week. For more plans, check the official event calendars: confirm before you go.
+563|Hello
+564|Thank you
+565|Please
+566|How much does this cost?
+567|Where is the toilet?
+568|I don't understand
+569|Help!
+570|🛂 Entry: what you need depending on your passport
+571|Tourist help
+572|Hospitals
+573|Consulates
+574|Airports and stations
+575|Embassy of Argentina
+576|Embassy of Brazil
+577|Embassy of Chile
+578|Embassy of Peru
+579|Embassy of Colombia
+580|Embassy of Mexico
+581|Embassy of Uruguay
+582|Embassy of Spain
+583|Embassy of Italy
+584|Embassy of Portugal
+585|Embassy of the United States
+586|Embassy of China
+587|Embassy of Japan
+588|Medical and fire emergencies.
+589|Pharmacies nearby, on the map.
+590|Finds embassies on the map.
+591|Toilet
+592|Museum buff
+593|Museums and art
+594|From market to market
+595|Markets and streets
+596|Close to the sky
+597|2 viewpoints
+598|Tours and viewpoints
+599|Valid passport and a copy on your phone
+600|Buy a travel eSIM or activate roaming
+601|Download this guide before leaving
+602|Day trips
+603|shopping mall
+604|Emergencies
+605|Medication
+606|Travel with insurance that covers medical care abroad.
+607|The guide includes places with a source: Wikipedia, OpenStreetMap and official websites. Each entry says where it comes from.
+608|We use levels ($ to $$$$) instead of amounts because prices change often. In many places the level is an estimate, and this is stated.
+609|galleries
+610|cafés
+611|Respect the masses.
+612|Wear clothes that cover shoulders and knees.
+613|contemporary art
+614|Book ahead.
+615|Book on their official website.
+616|Food markets
+617|street food
+618|international cuisine
+619|Cafés and breakfast
+620|live music
+621|mountain
+622|guided tour
+623|cable car
+624|theme park
+625|full day
+626|water park
+627|Luxury hotels
+628|Hostels and budget hotels
+629|Check the reviews and the location on the map before booking.
+630|Hotels
+631|ski
+632|Cinemas and shows
+633|Check the program on its website.
+634|show

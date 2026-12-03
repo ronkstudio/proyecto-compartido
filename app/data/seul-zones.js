@@ -43,7 +43,7 @@ window.CITY_ZONES.seul = {
     { id: "c-us", type: "consul", name: "Embajada de Estados Unidos", address: "Sejong-daero", ll: [37.57320, 126.97784] },
     { id: "c-gb", type: "consul", name: "Embajada del Reino Unido", address: "Sejong-daero 19-gil", ll: [37.56732, 126.97470] },
     { id: "c-cn", type: "consul", name: "Embajada de China", address: "Myeongdong 2-gil", ll: [37.56297, 126.98302] },
-    { id: "c-jp", type: "consul", name: "Embajada de Japón", address: "Yulgok-ro", ll: [37.57517, 126.98012] },
+    { id: "c-jp", type: "consul", name: "Embajada de Japón", address: "Yulgok-ro", ll: [37.57548, 126.97992] },
     { id: "t-icn", type: "transporte", name: "Aeropuerto de Incheon (ICN), Terminal 1", address: "Incheon", ll: [37.44957, 126.45212],
       note: "El aeropuerto principal. Fijate de qué terminal sale tu vuelo." },
     { id: "t-gmp", type: "transporte", name: "Aeropuerto de Gimpo (GMP)", address: "Haneul-gil", ll: [37.55901, 126.79424] },

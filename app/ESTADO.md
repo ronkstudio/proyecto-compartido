@@ -8,7 +8,7 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 
 ## Últimos cambios
 
-- 03/12 · #282 · Seúl, ciudad 19: 202 lugares con ubicación (Wikipedia y OpenStreetMap), tiendas de conveniencia y supermercados, 61 fotos, ayuda, identidad visual e intro y 8 idiomas. También salen dos fotos de Singapur que no eran del lugar.
+- 03/12 · #282 · Seúl, ciudad 19: 204 lugares con ubicación (Wikipedia y OpenStreetMap), tiendas de conveniencia y supermercados, 60 fotos, ayuda, identidad visual e intro y 8 idiomas. También salen dos fotos de Singapur que no eran del lugar.
 - 03/12 · #280 · Singapur, ciudad 18: 455 lugares ubicados con OpenStreetMap y Wikipedia (imperdibles, hawker centres, noche, hoteles, parques, islas, excursiones, supermercados y minimarts), niveles de precio completos, 89 fotos revisadas, hospitales, policía y embajadas, agenda, identidad visual e intro y los 8 idiomas.
 - 02/12 · #278 · Dubái, ciudad 17: 433 lugares ubicados con OpenStreetMap y Wikipedia (imperdibles, zocos, centros comerciales, comer, hoteles, parques, excursiones al desierto y a los otros emiratos, bakalas y supermercados), niveles de precio completos, 70 fotos revisadas, ayuda y agenda de Hoy, tema propio con intro de estrella árabe, 8 idiomas. Fuentes en `docs/fuentes-dubai.md`.
 - 02/12 · #274 · Estambul, ciudad 16: 315 lugares ubicados con OpenStreetMap y Wikipedia (imperdibles, comer, hammams, islas, supermercados y almacenes), niveles de precio completos, 96 fotos revisadas, ayuda y agenda de Hoy, tema propio con intro de Santa Sofía y tulipanes, 8 idiomas. Fuentes en `docs/fuentes-estambul.md`.
@@ -64,7 +64,7 @@ Todas tienen la misma estructura: lugares en 9 categorías, mapa con puntos de a
 | Dubái | 433 | Agenda fija (Burj Khalifa, Fuente de Dubái, zocos y paseos por el Creek) | `docs/fuentes-dubai.md` | Fotos de 70 de 433 lugares; estaciones del metro y tranvía (X.stations); visa sin lista de países (no se pudo leer la tabla oficial); consulados (van como búsqueda); celular real, "cerca mío" con permiso real, compartir e impresión real |
 | Estambul | 315 | Agenda fija (ferrys del Bósforo, Kadıköy, Gran Bazar) | `docs/fuentes-estambul.md` | Fotos de 96 de 315 lugares; estaciones de metro y tranvía (X.stations); consulados (van como búsqueda); celular real, "cerca mío" con permiso real, compartir e impresión real |
 | Singapur | 455 | Agenda fija | `docs/fuentes-singapur.md` | Fotos de 366 lugares; estaciones de metro (X.stations); niveles de precio de comida, noche y hoteles puestos por tipo de local, sin confirmar; celular real |
-| Seúl | 202 | Sin agenda cargada | `docs/fuentes-seul.md` | Pocos lugares en imperdibles $$$, tours $$$ y $$$$ y deportes $$$$; fotos de 141 lugares; estaciones de metro; embajadas de Francia y Alemania; celular real |
+| Seúl | 204 | Sin agenda cargada | `docs/fuentes-seul.md` | Pocos lugares en imperdibles $$$ y tours $$$ y $$$$; fotos de 144 lugares; estaciones de metro; embajadas de Francia y Alemania; celular real |
 
 La cantidad de lugares se contó el 19/11/2026 desde `data/` (lista `places` de cada ciudad). Las agendas automáticas las baja `.github/workflows/publicar-guia.yml` dos veces por día con los scripts de `herramientas/`. Solo Buenos Aires tiene las 6 capas de zonas del mapa.
 

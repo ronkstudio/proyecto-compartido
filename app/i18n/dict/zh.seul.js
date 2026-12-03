@@ -496,5 +496,13 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un cine en Dongdaemun. Ubicación y tipo tomados de OpenStreetMap; el nivel de precio es una estimación por el tipo de lugar y la zona.": "东大门的一家电影院。位置和类型取自OpenStreetMap；价格水平是根据场所类型和区域估计的。",
 "Un cine en Hongdae. Ubicación y tipo tomados de OpenStreetMap; el nivel de precio es una estimación por el tipo de lugar y la zona.": "弘大的一家电影院。位置和类型取自OpenStreetMap；价格水平是根据场所类型和区域估计的。",
 "Un cine en Jongno e Insadong. Ubicación y tipo tomados de OpenStreetMap; el nivel de precio es una estimación por el tipo de lugar y la zona.": "钟路和仁寺洞的一家电影院。位置和类型取自OpenStreetMap；价格水平是根据场所类型和区域估计的。",
-"Bares, música en vivo y clubes": "酒吧、现场音乐和夜店"
+"Bares, música en vivo y clubes": "酒吧、现场音乐和夜店",
+"Pequeño barrio en el centro de Jongno, cerca de la estación Jongno 3-ga (Wikipedia).": "钟路中心的小街区，靠近钟路3街站（维基百科）。",
+"Restaurante muy conocido de Myeongdong. Ubicación de OpenStreetMap; el nivel de precio es una estimación.": "明洞很有名的餐厅。位置来自 OpenStreetMap；价格等级为估计值。",
+"Cruceros turísticos por el río Han desde Yeouido, según la web oficial de la empresa.": "据公司官网，从汝矣岛出发的汉江观光游船。",
+"Mirá en la web oficial qué salida te conviene y confirmá que opere ese día.": "请在官网查看适合的班次，并确认当天是否开航。",
+"Cueva artificial en las afueras del sudoeste de Seúl, abierta al turismo desde 2011, con atracciones adentro (Wikipedia). El nivel de precio es una estimación.": "位于首尔西南郊的人工洞穴，2011年起对游客开放，内有多种游玩项目（维基百科）。价格等级为估计值。",
+"Adentro hace fresco: llevá un abrigo.": "洞内较凉，请带件外套。",
+"Cancha de golf al este de Seúl. Ubicación de OpenStreetMap; el nivel de precio es una estimación.": "首尔东部的高尔夫球场。位置来自 OpenStreetMap；价格等级为估计值。",
+"Consultá antes si aceptan visitantes y cómo se reserva.": "请事先询问是否接待访客以及如何预订。"
 });

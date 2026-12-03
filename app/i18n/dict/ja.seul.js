@@ -496,5 +496,13 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un cine en Dongdaemun. Ubicación y tipo tomados de OpenStreetMap; el nivel de precio es una estimación por el tipo de lugar y la zona.": "東大門にある映画館。位置と種類はOpenStreetMapより。価格帯は施設の種類とエリアからの推定です。",
 "Un cine en Hongdae. Ubicación y tipo tomados de OpenStreetMap; el nivel de precio es una estimación por el tipo de lugar y la zona.": "弘大にある映画館。位置と種類はOpenStreetMapより。価格帯は施設の種類とエリアからの推定です。",
 "Un cine en Jongno e Insadong. Ubicación y tipo tomados de OpenStreetMap; el nivel de precio es una estimación por el tipo de lugar y la zona.": "鍾路・仁寺洞にある映画館。位置と種類はOpenStreetMapより。価格帯は施設の種類とエリアからの推定です。",
-"Bares, música en vivo y clubes": "バー、ライブ音楽、クラブ"
+"Bares, música en vivo y clubes": "バー、ライブ音楽、クラブ",
+"Pequeño barrio en el centro de Jongno, cerca de la estación Jongno 3-ga (Wikipedia).": "鍾路の中心にある小さな街で、鍾路3街駅の近くです（ウィキペディア）。",
+"Restaurante muy conocido de Myeongdong. Ubicación de OpenStreetMap; el nivel de precio es una estimación.": "明洞でよく知られたレストラン。位置は OpenStreetMap より。価格帯は推定です。",
+"Cruceros turísticos por el río Han desde Yeouido, según la web oficial de la empresa.": "公式サイトによると、汝矣島発の漢江観光クルーズです。",
+"Mirá en la web oficial qué salida te conviene y confirmá que opere ese día.": "公式サイトで都合のよい便を確認し、当日運航するかも確かめましょう。",
+"Cueva artificial en las afueras del sudoeste de Seúl, abierta al turismo desde 2011, con atracciones adentro (Wikipedia). El nivel de precio es una estimación.": "ソウル南西の郊外にある人工の洞窟で、2011年から公開され、内部に見どころがあります（ウィキペディア）。価格帯は推定です。",
+"Adentro hace fresco: llevá un abrigo.": "中は涼しいので、上着を持っていきましょう。",
+"Cancha de golf al este de Seúl. Ubicación de OpenStreetMap; el nivel de precio es una estimación.": "ソウル東部のゴルフ場。位置は OpenStreetMap より。価格帯は推定です。",
+"Consultá antes si aceptan visitantes y cómo se reserva.": "ビジター利用の可否と予約方法を事前に確認しましょう。"
 });

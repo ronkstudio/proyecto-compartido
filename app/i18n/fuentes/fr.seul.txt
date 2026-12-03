@@ -507,120 +507,128 @@
 507|Un cinéma à Hongdae. Emplacement et type tirés d'OpenStreetMap ; le niveau de prix est une estimation selon le type de lieu et le quartier.
 508|Un cinéma à Jongno et Insadong. Emplacement et type tirés d'OpenStreetMap ; le niveau de prix est une estimation selon le type de lieu et le quartier.
 509|Bars, concerts et clubs
-510|Visites et expériences
-511|Hors du centre
-512|À visiter dans la journée.
-513|L'essentiel si vous n'avez qu'une journée.
-514|Jour 1 · matin
-515|Jour 1 · midi
-516|Jour 1 · après-midi
-517|Jour 1 · soir
-518|Jour 2 · matin
-519|Jour 2 · après-midi
-520|Jour 2 · soir
-521|Jour 3 · matin
-522|Jour 3 · après-midi
-523|Jour 3 · soir
-524|Le meilleur sans payer d'entrées.
-525|Une journée pensée pour les enfants.
-526|Métro
-527|De nombreuses lignes
-528|Climat
-529|Police
-530|Pompiers et ambulance
-531|Quand même, faites attention à votre téléphone et à votre portefeuille comme dans n'importe quelle grande ville.
-532|Faux sites
-533|Pour les démarches, utilisez uniquement le site officiel du gouvernement.
-534|Change d'argent
-535|Manger comme les locaux
-536|À partager
-537|Printemps et automne
-538|Toilettes
-539|Palais
-540|Marchés
-541|Site officiel de l'aéroport
-542|Ne prenez un taxi qu'à la station officielle ou via une application : n'acceptez pas les offres de course dans le terminal.
-543|L'un des opérateurs mobiles du pays
-544|Un autre des opérateurs mobiles
-545|Le plus simple, c'est une eSIM de voyage achetée avant de partir : tu es connecté dès l'atterrissage.
-546|Consultez toujours le site officiel : les lignes et les tarifs changent avec le temps.
-547|Pour conduire, vérifiez sur le site officiel du gouvernement quel permis est exigé des visiteurs.
-548|Demandez à l'agence comment les péages sont facturés.
-549|Comment s'y rendre en métro, en bus ou à pied, étape par étape.
-550|Itinéraires en métro, en bus et à pied.
-551|Pour communiquer
-552|Traduit panneaux et menus avec l'appareil photo.
-553|Coupures, fortes pluies et fermetures dans les nouvelles du jour.
-554|⭐ À ne pas manquer cette semaine. Pour d'autres idées, consultez les agendas officiels : confirmez avant d'y aller.
-555|Bonjour
-556|Merci
-557|S'il vous plaît
-558|Combien ça coûte ?
-559|Où sont les toilettes ?
-560|Je ne comprends pas
-561|Au secours !
-562|🛂 Entrée : ce qu'il vous faut selon votre passeport
-563|Aide aux touristes
-564|Hôpitaux
-565|Consulats
-566|Aéroports et gares
-567|Ambassade d'Argentine
-568|Ambassade du Brésil
-569|Ambassade du Chili
-570|Ambassade du Pérou
-571|Ambassade de Colombie
-572|Ambassade du Mexique
-573|Ambassade d'Uruguay
-574|Ambassade d'Espagne
-575|Ambassade d'Italie
-576|Ambassade du Portugal
-577|Ambassade des États-Unis
-578|Ambassade de Chine
-579|Ambassade du Japon
-580|Urgences médicales et incendies.
-581|Pharmacies à proximité, sur la carte.
-582|Cherche les ambassades sur la carte.
-583|Toilettes
-584|Rat de musée
-585|Musées et art
-586|De marché en marché
-587|Marchés et rues
-588|Près du ciel
-589|2 points de vue
-590|Balades et points de vue
-591|Passeport valide et une copie sur le téléphone
-592|Acheter une eSIM de voyage ou activer l'itinérance
-593|Télécharger ce guide avant de partir
-594|Excursions d'une journée
-595|centre commercial
-596|Urgences
-597|Médicaments
-598|Voyagez avec une assurance qui couvre les soins médicaux à l'étranger.
-599|Le guide comprend des lieux avec source : Wikipédia, OpenStreetMap et sites officiels. Chaque fiche indique d'où vient l'information.
-600|Nous utilisons des niveaux ($ à $$$$) plutôt que des montants, car les prix changent souvent. Dans beaucoup d'endroits, le niveau est une estimation, et c'est indiqué.
-601|galeries
-602|cafés
-603|Respectez les messes.
-604|Portez des vêtements couvrant les épaules et les genoux.
-605|art contemporain
-606|Réservez à l'avance.
-607|Réservez sur leur site officiel.
-608|Marchés gourmands
-609|cuisine de rue
-610|cuisine internationale
-611|Cafés et petit-déjeuner
-612|musique live
-613|montagne
-614|visite guidée
-615|téléphérique
-616|parc à thème
-617|journée complète
-618|parc aquatique
-619|Hôtels de luxe
-620|Auberges de jeunesse et hôtels économiques
-621|Consultez les avis et l'emplacement sur la carte avant de réserver.
-622|Hôtels
-623|ski
-624|Cinémas et spectacles
-625|Consultez le programme sur son site.
-626|spectacle
+510|Petit quartier au cœur de Jongno, près de la station Jongno 3-ga (Wikipedia).
+511|Restaurant très connu de Myeongdong. Emplacement d'OpenStreetMap ; le niveau de prix est une estimation.
+512|Croisières touristiques sur le fleuve Han au départ de Yeouido, selon le site officiel de la compagnie.
+513|Consultez le site officiel pour choisir votre départ et vérifiez qu'il a lieu ce jour-là.
+514|Grotte artificielle à la périphérie sud-ouest de Séoul, ouverte au public depuis 2011, avec des attractions à l'intérieur (Wikipedia). Le niveau de prix est une estimation.
+515|Il fait frais à l'intérieur : prenez un vêtement chaud.
+516|Terrain de golf à l'est de Séoul. Emplacement d'OpenStreetMap ; le niveau de prix est une estimation.
+517|Renseignez-vous à l'avance : accueil des visiteurs et réservation.
+518|Visites et expériences
+519|Hors du centre
+520|À visiter dans la journée.
+521|L'essentiel si vous n'avez qu'une journée.
+522|Jour 1 · matin
+523|Jour 1 · midi
+524|Jour 1 · après-midi
+525|Jour 1 · soir
+526|Jour 2 · matin
+527|Jour 2 · après-midi
+528|Jour 2 · soir
+529|Jour 3 · matin
+530|Jour 3 · après-midi
+531|Jour 3 · soir
+532|Le meilleur sans payer d'entrées.
+533|Une journée pensée pour les enfants.
+534|Métro
+535|De nombreuses lignes
+536|Climat
+537|Police
+538|Pompiers et ambulance
+539|Quand même, faites attention à votre téléphone et à votre portefeuille comme dans n'importe quelle grande ville.
+540|Faux sites
+541|Pour les démarches, utilisez uniquement le site officiel du gouvernement.
+542|Change d'argent
+543|Manger comme les locaux
+544|À partager
+545|Printemps et automne
+546|Toilettes
+547|Palais
+548|Marchés
+549|Site officiel de l'aéroport
+550|Ne prenez un taxi qu'à la station officielle ou via une application : n'acceptez pas les offres de course dans le terminal.
+551|L'un des opérateurs mobiles du pays
+552|Un autre des opérateurs mobiles
+553|Le plus simple, c'est une eSIM de voyage achetée avant de partir : tu es connecté dès l'atterrissage.
+554|Consultez toujours le site officiel : les lignes et les tarifs changent avec le temps.
+555|Pour conduire, vérifiez sur le site officiel du gouvernement quel permis est exigé des visiteurs.
+556|Demandez à l'agence comment les péages sont facturés.
+557|Comment s'y rendre en métro, en bus ou à pied, étape par étape.
+558|Itinéraires en métro, en bus et à pied.
+559|Pour communiquer
+560|Traduit panneaux et menus avec l'appareil photo.
+561|Coupures, fortes pluies et fermetures dans les nouvelles du jour.
+562|⭐ À ne pas manquer cette semaine. Pour d'autres idées, consultez les agendas officiels : confirmez avant d'y aller.
+563|Bonjour
+564|Merci
+565|S'il vous plaît
+566|Combien ça coûte ?
+567|Où sont les toilettes ?
+568|Je ne comprends pas
+569|Au secours !
+570|🛂 Entrée : ce qu'il vous faut selon votre passeport
+571|Aide aux touristes
+572|Hôpitaux
+573|Consulats
+574|Aéroports et gares
+575|Ambassade d'Argentine
+576|Ambassade du Brésil
+577|Ambassade du Chili
+578|Ambassade du Pérou
+579|Ambassade de Colombie
+580|Ambassade du Mexique
+581|Ambassade d'Uruguay
+582|Ambassade d'Espagne
+583|Ambassade d'Italie
+584|Ambassade du Portugal
+585|Ambassade des États-Unis
+586|Ambassade de Chine
+587|Ambassade du Japon
+588|Urgences médicales et incendies.
+589|Pharmacies à proximité, sur la carte.
+590|Cherche les ambassades sur la carte.
+591|Toilettes
+592|Rat de musée
+593|Musées et art
+594|De marché en marché
+595|Marchés et rues
+596|Près du ciel
+597|2 points de vue
+598|Balades et points de vue
+599|Passeport valide et une copie sur le téléphone
+600|Acheter une eSIM de voyage ou activer l'itinérance
+601|Télécharger ce guide avant de partir
+602|Excursions d'une journée
+603|centre commercial
+604|Urgences
+605|Médicaments
+606|Voyagez avec une assurance qui couvre les soins médicaux à l'étranger.
+607|Le guide comprend des lieux avec source : Wikipédia, OpenStreetMap et sites officiels. Chaque fiche indique d'où vient l'information.
+608|Nous utilisons des niveaux ($ à $$$$) plutôt que des montants, car les prix changent souvent. Dans beaucoup d'endroits, le niveau est une estimation, et c'est indiqué.
+609|galeries
+610|cafés
+611|Respectez les messes.
+612|Portez des vêtements couvrant les épaules et les genoux.
+613|art contemporain
+614|Réservez à l'avance.
+615|Réservez sur leur site officiel.
+616|Marchés gourmands
+617|cuisine de rue
+618|cuisine internationale
+619|Cafés et petit-déjeuner
+620|musique live
+621|montagne
+622|visite guidée
+623|téléphérique
+624|parc à thème
+625|journée complète
+626|parc aquatique
+627|Hôtels de luxe
+628|Auberges de jeunesse et hôtels économiques
+629|Consultez les avis et l'emplacement sur la carte avant de réserver.
+630|Hôtels
+631|ski
+632|Cinémas et spectacles
+633|Consultez le programme sur son site.
+634|spectacle

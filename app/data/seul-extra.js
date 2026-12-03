@@ -58,7 +58,7 @@ window.CITY_EXTRA.seul = {
     { name: "Templos e iglesias", icon: "🛕", filter: { cat: "ver", sub: "Templos e iglesias" }, cover: "templo-jogyesa" },
     { name: "Mercados", icon: "🧺", filter: { cat: "compras", sub: "Mercados y calles" }, cover: "mercado-gwangjang" },
     { name: "Cocina coreana", icon: "🍲", filter: { cat: "comer", sub: "Cocina coreana" } },
-    { name: "Seúl gratis", icon: "💸", filter: { prices: [0] }, cover: "arroyo-cheonggyecheon" },
+    { name: "Seúl gratis", icon: "💸", filter: { prices: [0] }, cover: "cheonggyecheon-de-noche" },
     { name: "Con chicos", icon: "🧒", filter: { cat: "ocio" }, cover: "lotte-world" },
     { name: "Excursiones de un día", icon: "⛰️", filter: { cat: "escapadas" } }
   ],
@@ -150,7 +150,6 @@ window.CITY_EXTRA.seul = {
     "estacion-dorasan-y-tren-de-la-paz": "e/e6/Dorasan_station.JPG",
     "isla-ganghwa": "0/07/Ganghwa1.jpg",
     "everland-excursion": "b/b7/Korea-Yongin-Everland-04.jpg",
-    "lotte-hotel-seoul": "c/c9/Night_view_of_Euljiro_1-ga_intersection_and_the_Sogong-dong_Lotte_town.jpg",
     "grand-hyatt-seoul": "b/b8/Grand_Hyatt_Seoul.jpg",
     "mercado-gwangjang": "9/94/Gwangjang_Market,_Seoul_01.jpg",
     "mercado-de-pescado-de-noryangjin": "7/7c/Korea-Seoul-Noryangjin_Fish_Market-03.jpg",

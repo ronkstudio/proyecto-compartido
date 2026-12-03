@@ -496,5 +496,13 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un cine en Dongdaemun. Ubicación y tipo tomados de OpenStreetMap; el nivel de precio es una estimación por el tipo de lugar y la zona.": "Un cinema a Dongdaemun. Posizione e tipo presi da OpenStreetMap; il livello di prezzo è una stima in base al tipo di struttura e alla zona.",
 "Un cine en Hongdae. Ubicación y tipo tomados de OpenStreetMap; el nivel de precio es una estimación por el tipo de lugar y la zona.": "Un cinema a Hongdae. Posizione e tipo presi da OpenStreetMap; il livello di prezzo è una stima in base al tipo di struttura e alla zona.",
 "Un cine en Jongno e Insadong. Ubicación y tipo tomados de OpenStreetMap; el nivel de precio es una estimación por el tipo de lugar y la zona.": "Un cinema a Jongno e Insadong. Posizione e tipo presi da OpenStreetMap; il livello di prezzo è una stima in base al tipo di struttura e alla zona.",
-"Bares, música en vivo y clubes": "Bar, musica dal vivo e locali"
+"Bares, música en vivo y clubes": "Bar, musica dal vivo e locali",
+"Pequeño barrio en el centro de Jongno, cerca de la estación Jongno 3-ga (Wikipedia).": "Piccolo quartiere nel centro di Jongno, vicino alla stazione Jongno 3-ga (Wikipedia).",
+"Restaurante muy conocido de Myeongdong. Ubicación de OpenStreetMap; el nivel de precio es una estimación.": "Ristorante molto noto di Myeongdong. Posizione da OpenStreetMap; il livello di prezzo è una stima.",
+"Cruceros turísticos por el río Han desde Yeouido, según la web oficial de la empresa.": "Crociere turistiche sul fiume Han da Yeouido, secondo il sito ufficiale della compagnia.",
+"Mirá en la web oficial qué salida te conviene y confirmá que opere ese día.": "Controlla sul sito ufficiale la partenza più comoda e conferma che si effettui quel giorno.",
+"Cueva artificial en las afueras del sudoeste de Seúl, abierta al turismo desde 2011, con atracciones adentro (Wikipedia). El nivel de precio es una estimación.": "Grotta artificiale alla periferia sud-occidentale di Seul, aperta al turismo dal 2011, con attrazioni all'interno (Wikipedia). Il livello di prezzo è una stima.",
+"Adentro hace fresco: llevá un abrigo.": "Dentro fa fresco: porta qualcosa di caldo.",
+"Cancha de golf al este de Seúl. Ubicación de OpenStreetMap; el nivel de precio es una estimación.": "Campo da golf a est di Seul. Posizione da OpenStreetMap; il livello di prezzo è una stima.",
+"Consultá antes si aceptan visitantes y cómo se reserva.": "Chiedi prima se accettano visitatori e come si prenota."
 });

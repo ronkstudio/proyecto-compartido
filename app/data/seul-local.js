@@ -22,7 +22,7 @@
     rutaEj2: "Ej.: Myeongdong, Itaewon, Gangnam…",
     aerolineasEj: "Ej.: Korean Air, Asiana, Aerolíneas Argentinas…",
     atajos: [["Palacios", { q: "palacio" }], ["Mercados", { q: "mercado" }]],
-    moneda: { codigo: "KRW", nombre: "Won surcoreano", plural: "wones", aria: "Monto en wones", formato: "en-US" },
+    moneda: { codigo: "KRW", nombre: "Won surcoreano", plural: "wones", aria: "Monto en wones", formato: "en-GB" },
     centro: { q: "Seoul City Hall", label: "Hasta el centro (City Hall)" },
     /* Recién llegado */
     aeropuertos: [
@@ -32,7 +32,7 @@
     uber: false,
     traslados: [   // [ícono, nombre, web, aclaración]
       ["✈️", "Aeropuerto de Incheon (ICN)", "https://www.airport.kr/", "Sitio oficial del aeropuerto"],
-      ["🚆", "AREX (tren del aeropuerto)", "https://www.arex.or.kr/", "Tren entre los aeropuertos y Seúl, en la web oficial"]
+      ["🚆", "AREX (tren del aeropuerto)", "https://www.airportrailroad.com/", "Tren entre los aeropuertos y Seúl, en la web oficial"]
     ],
     aeropuertoTips: ["El tren del aeropuerto (AREX) sale de las dos terminales de Incheon y llega hasta Seoul Station.",
       "Tomá taxi solo en la parada oficial o con una app: no aceptes a quien te ofrece viaje dentro de la terminal.",

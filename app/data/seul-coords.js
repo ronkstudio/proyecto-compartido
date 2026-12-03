@@ -2,6 +2,9 @@
    Sale de Wikipedia (coordenadas de cada artículo) y OpenStreetMap, 3/12/2026. */
 window.CITY_COORDS = window.CITY_COORDS || {};
 window.CITY_COORDS.seul = {
+  "cueva-de-gwangmyeong": [37.43000, 126.86000],
+  "deokso-golf-club": [37.58758, 127.20622],
+  "crucero-por-el-rio-han-e-land": [37.52548, 126.93804],
   "palacio-gyeongbokgung": [37.57988, 126.97680],
   "palacio-changdeokgung": [37.57944, 126.99278],
   "palacio-changgyeonggung": [37.57843, 126.99598],
@@ -118,7 +121,6 @@ window.CITY_COORDS.seul = {
   "estacion-dorasan-y-tren-de-la-paz": [37.89872, 126.71008],
   "isla-wolmido": [37.47230, 126.60230],
   "isla-ganghwa": [37.71000, 126.44000],
-  "panmunjom-pueblo-de-la-tregua": [37.96000, 126.66500],
   "everland-excursion": [37.29389, 127.20278],
   "caribbean-bay": [37.29694, 127.20056],
   "lotte-hotel-seoul": [37.56523, 126.98063],
