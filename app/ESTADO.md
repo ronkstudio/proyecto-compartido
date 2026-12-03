@@ -8,6 +8,7 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 
 ## Últimos cambios
 
+- 03/12 · #291 · Consulados que faltaban en Info > Ayuda: Dubái (embajadas en Abu Dabi y consulado de Italia), Nueva York, Singapur y Lisboa. Donde no se pudo verificar la dirección queda una búsqueda en el mapa.
 - 03/12 · #288 · Info completa en Seúl, Singapur, Dubái, Estambul y Nueva York: apps locales (Naver Map, Kakao T, Grab, Careem, BiTaksi, Curb…), agencias de alquiler y consejos para manejar, más aerolíneas y frases, teléfonos de emergencia revisados en webs oficiales (Estambul: el 112 es el número único), consejos contra estafas y calendario con 6 a 8 fiestas por ciudad. Todo en los 8 idiomas.
 - 03/12 · #287 · Las fichas de lugares ya no nombran la fuente: se sacó "Ubicación tomada de OpenStreetMap" y "(Wikipedia)" de 689 textos de Estambul, Dubái, Singapur, Seúl, Roma y Berlín, también en las traducciones. Los 27 que decían algo más se reescribieron a mano.
 - 03/12 · #285 · Info revisada en las 19 ciudades: los nombres de línea largos (Seúl, Pekín, Londres, Tokio, Bangkok…) ya no se pisan con el recorrido, el conversor y los botones de Recién llegado entran en celulares chicos, se ven las líneas de metro en Estambul, Dubái y Singapur, y ningún texto de Info nombra la fuente (Wikipedia, OpenStreetMap). zz-revisar avisa si vuelve a pasar y si a una ciudad le falta contenido en Info.
@@ -17,7 +18,6 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 - 02/12 · #274 · Estambul, ciudad 16: 315 lugares ubicados con OpenStreetMap y Wikipedia (imperdibles, comer, hammams, islas, supermercados y almacenes), niveles de precio completos, 96 fotos revisadas, ayuda y agenda de Hoy, tema propio con intro de Santa Sofía y tulipanes, 8 idiomas. Fuentes en `docs/fuentes-estambul.md`.
 - 02/12 · #272 · Nueva York, ciudad 15: 237 lugares ubicados con OpenStreetMap en 9 zonas de Manhattan y los otros 4 distritos, 10 grupos de líneas de subte con 579 estaciones, ayuda (policía, hospitales, 6 consulados), "Hoy" con agenda fija, traducciones a los 7 idiomas, fotos de 154 lugares revisadas, tema propio (verde de la Estatua de la Libertad) e intro con rascacielos y manzanas. Arreglado de paso: el conversor de monedas fallaba en una ciudad que usa dólares.
 - 02/12 · #265 · Bangkok suma 11 lugares de todos los días en las zonas turísticas: 6 7-Eleven (Khao San, Maha Rat, Chit Lom, Sukhumvit Soi 4, Talat Noi y Silom) y 5 supermercados (2 Villa Market y 3 Lotus's), y el botón "cerca mío" busca también supermercados.
-- 02/12 · #268 · Parque Chas con fotos (laberinto, fuente y 4 plazas) y la Plaza Jamaica nueva; el laberinto quedó una sola vez (estaba repetido).
 
 ## Decidido
 

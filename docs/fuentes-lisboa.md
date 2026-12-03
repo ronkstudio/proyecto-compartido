@@ -59,3 +59,8 @@ De dónde sale cada dato de Lisboa en la guía. Revisado el 19/11/2026.
 - **Estados Unidos**: Avenida das Forças Armadas, 1600-081 Lisboa, en su web oficial (el número 133C sale de OpenStreetMap). [fuente](https://pt.usembassy.gov/contact/)
 - **Uruguay**: no se cargó. El directorio oficial de Uruguay (busquedaconsulados.mrree.gub.uy) estaba en mantenimiento y la consulta del cuerpo diplomático de Portugal (gov.pt) no abrió. Los directorios privados dan dos direcciones distintas.
 Ubicación: OpenStreetMap (office=diplomatic o la dirección en Nominatim).
+
+## Consulados (tarjeta #291, 3/12/2026)
+
+- Uruguay: R. Marquês de Fronteira 111, 4.º Esq., según la lista del cuerpo diplomático de Portugal de octubre de 2026 (https://portaldiplomatico.mne.gov.pt/politica-externa/protocolo-do-estado-e-corpo-diplomatico-acreditado-em-portugal). Ubicación aproximada: la calle en OpenStreetMap.
+- Esto reemplaza lo anotado antes sobre que Uruguay no se había cargado.

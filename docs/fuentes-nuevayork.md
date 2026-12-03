@@ -151,3 +151,10 @@ No aparecieron en el mapa y quedaron afuera: Metropolitan Opera (se ubicó el Li
 
 - Curb: número del App Store (iTunes Search API) y página de Google Play revisados.
 - 1-800-222-1222 (centro de toxicología): poison.org.
+
+## Consulados (tarjeta #291, 3/12/2026)
+
+- Chile: https://www.chile.gob.cl/nueva-york/sobre-el-consulado/donde-estamos/donde-estamos
+- Uruguay: https://embassyofuruguay.us/newyork (enlazada por la cancillería uruguaya).
+- Colombia: 10 East 46th Street, según un aviso de noviembre de 2022 del sitio nuevayork.consulado.gov.co, leído con el buscador (la web rechaza programas). **Confirmar a mano.**
+- Ubicaciones: OpenStreetMap (Nominatim).

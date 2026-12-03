@@ -18,3 +18,8 @@ Pendiente: webs oficiales (istanbul.goturkiye.com, IBB, Metro Istanbul, evisa.go
 - 112 como número único de emergencias en las 81 provincias: 112.gov.tr (Hakkımızda).
 - 157 (YİMER, atención a extranjeros): web oficial de migraciones (goc.gov.tr).
 - Festival de los Tulipanes (abril) y Bayram (meses de 2027 aproximados, a confirmar).
+
+## Consulados (tarjeta #291, 3/12/2026)
+
+- Estados Unidos: no se pudo verificar la dirección (tr.usembassy.gov rechaza programas y las búsquedas dan dos direcciones distintas). Va como búsqueda en Canales.
+- Perú ya estaba como consulado honorario; el control no lo reconocía.

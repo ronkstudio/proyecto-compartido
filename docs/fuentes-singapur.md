@@ -12,3 +12,8 @@ Todas leídas el 3/12/2026.
 - Policía sin emergencia (1800 255 0000): web oficial de la policía (police.gov.sg).
 - Feriados (Año Nuevo chino, Hari Raya Puasa, Vesak, Día Nacional, Deepavali): página oficial de feriados del Ministerio de Trabajo (mom.gov.sg/employment-practices/public-holidays).
 - Chingay, Fórmula 1 y Medio Otoño: festivales conocidos, sin fecha exacta; confirmar en visitsingapore.com.
+
+## Consulados (tarjeta #291, 3/12/2026)
+
+- México: 152 Beach Road, The Gateway East, según la guía de viaje de la cancillería mexicana (portales.sre.gob.mx), leída con el buscador. **Confirmar a mano.** Ubicación: OpenStreetMap.
+- Uruguay: no se encontró ninguna sede en Singapur ni cuál la cubre. Va como búsqueda en Canales.

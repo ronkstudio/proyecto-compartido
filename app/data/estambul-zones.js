@@ -63,6 +63,7 @@ window.CITY_ZONES.estambul = {
     { icon: "🇨🇴", name: "Consulado de Colombia", desc: "Buscalo en el mapa y confirmá la dirección en su web oficial.", href: "https://www.google.com/maps/search/?api=1&query=Consulate+of+Colombia+Istanbul" },
     { icon: "🇺🇾", name: "Consulado de Uruguay", desc: "Buscalo en el mapa y confirmá la dirección en su web oficial.", href: "https://www.google.com/maps/search/?api=1&query=Consulate+of+Uruguay+Istanbul" },
     { icon: "💊", name: "Farmacias (eczane)", desc: "Farmacias cerca, en el mapa.", href: "https://www.google.com/maps/search/?api=1&query=eczane+Istanbul" },
+    { icon: "🇺🇸", name: "Consulado de Estados Unidos", desc: "Buscalo en el mapa y confirmá la dirección en su web oficial.", href: "https://www.google.com/maps/search/?api=1&query=US+Consulate+General+Istanbul" },
     { icon: "🛂", name: "Encontrar mi consulado", desc: "Busca consulados en el mapa.", href: "https://www.google.com/maps/search/?api=1&query=consulate+Istanbul" }
   ],
   nearby: [["💊", "Farmacia (eczane)", "eczane"], ["🏧", "Cajero", "ATM"], ["🏪", "Almacén (bakkal)", "bakkal"], ["🛒", "Supermercado", "market"], ["🧺", "Lavandería", "çamaşırhane"], ["🚻", "Baño", "public toilet"]],
