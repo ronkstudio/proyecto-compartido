@@ -131,7 +131,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Tokio es enorme pero muy caminable dentro de cada barrio. Llevá calzado cómodo: se camina mucho dentro de las estaciones.": "東京は広いが、エリア内は歩きやすい。駅の中でもよく歩くので、楽な靴で。",
 "En Tokio la gente se para a la izquierda y deja libre la derecha.": "東京では左側に立ち、右側を空ける。",
 "Hay bicis de alquiler por app en toda la ciudad. Se maneja por la izquierda, como los autos.": "アプリで借りられるシェアサイクルが街中にある。車と同じく左側通行。",
-"Ambulancia y bomberos": "救急・消防",
 "Japan Visitor Hotline: ayuda para turistas en inglés, chino y coreano, todo el día": "Japan Visitor Hotline：英語・中国語・韓国語の観光客向け窓口、24時間",
 "Consulta de emergencias médicas de Tokio: si no sabés si ir al hospital (en japonés)": "東京消防庁の救急相談：病院に行くべきか迷ったとき（日本語）",
 "Policía: información general en inglés y otros idiomas": "警察：英語など多言語の総合案内",

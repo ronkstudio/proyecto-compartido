@@ -4,7 +4,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Bares, clubes, música en vivo y teatro": "酒吧、夜店、现场音乐和剧院",
 "Mercados, tiendas y zonas comerciales": "市集、商店和商业区",
 "Boletos, U-Bahn, taxis": "车票、U-Bahn、出租车",
-"Bomberos y ambulancia": "消防和救护车",
 "Médico de guardia (no urgente)": "值班医生（非紧急）",
 "Información turística (visitBerlin)": "旅游咨询（visitBerlin）",
 "Los boletos de transporte y cómo validarlos": "交通车票及如何验票",

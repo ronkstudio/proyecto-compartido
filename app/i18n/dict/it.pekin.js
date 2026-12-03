@@ -111,7 +111,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "A la mañana temprano y a la salida del trabajo los trenes van llenísimos, sobre todo en las líneas 1, 4, 5 y 10.": "La mattina presto e all'uscita dal lavoro i treni sono pienissimi, soprattutto sulle linee 1, 4, 5 e 10.",
 "El metro no anda toda la noche. Si salís tarde, volvé en taxi o con DiDi.": "La metro non va tutta la notte. Se esci tardi, torna in taxi o con DiDi.",
 "Pekín Sur sale a Tianjin y Shanghái; Pekín Oeste, a Xi'an; Pekín Chaoyang, a Chengde; y Qinghe, a la Gran Muralla de Badaling.": "Pechino Sud va a Tianjin e Shanghai; Pechino Ovest a Xi'an; Pechino Chaoyang a Chengde; e Qinghe alla Grande Muraglia di Badaling.",
-"Pasajes": "Biglietti",
 "Se compran con el pasaporte, en la web y la app oficial 12306 (en inglés) o en agencias como Trip.com. El día del viaje entrás pasando el pasaporte.": "Si comprano con il passaporto, sul sito e sull'app ufficiale 12306 (in inglese) o in agenzie come Trip.com. Il giorno del viaggio entri passando il passaporto.",
 "Las estaciones son enormes y hay control de seguridad y de pasaporte: llegá con tiempo.": "Le stazioni sono enormi e ci sono controlli di sicurezza e del passaporto: arriva con calma.",
 "Capital (PEK)": "Capital (PEK)",

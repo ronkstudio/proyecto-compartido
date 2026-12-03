@@ -170,7 +170,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "De noviembre a febrero es la mejor época: menos calor, menos lluvia y cielo despejado. También es cuando hay más turistas.": "11月から2月がベストシーズン。暑さも雨も少なく晴れの日が多い。観光客も一番多い時期です。",
 "Estación caliente": "暑季",
 "De marzo a mayo hace muchísimo calor. En abril es el Songkran, el año nuevo tailandés.": "3月から5月は猛暑。4月にはタイの正月ソンクラーンがあります。",
-"Lluvias": "雨季",
 "De junio a octubre llueve casi todos los días, pero en chaparrones cortos. Hay menos gente y los hoteles son más baratos.": "6月から10月はほぼ毎日雨ですが、短いスコールです。人が少なく、ホテルも安め。",
 "220 V. Los enchufes aceptan dos patas planas o redondas, y muchos también tres patas. Llevá un adaptador universal.": "220V。コンセントは平型・丸型の2ピンに対応し、3ピン対応も多い。マルチ変換プラグを持っていこう。",
 "El agua de la canilla no se toma: comprá agua embotellada. El hielo de los bares y restaurantes es de fábrica y en general es seguro.": "水道水は飲めないのでボトルの水を買おう。バーやレストランの氷は工場製で、たいてい安全です。",
