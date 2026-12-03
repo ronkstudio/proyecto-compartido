@@ -805,7 +805,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Pedí varias tapas al centro. Los fines de semana hay espera.": "タパスを何品か頼んでシェアを。週末は待ちがあります。",
 "Andá temprano: lo más pedido se termina.": "早めに行きましょう。人気の品から売り切れます。",
 "Llevate pan para el viaje: se conserva bien un par de días.": "旅のお供にパンを。2〜3日はおいしく保ちます。",
-"Los días de cierre varían según la fuente: fijate antes de ir.": "定休日は情報源によって異なるので、行く前に確認を。",
+"Los días de cierre pueden cambiar: fijate antes de ir.": "定休日は変わることがあります。行く前に確認してください。",
 "Queda al lado del Viktoriapark. Confirmá los días de apertura antes de ir.": "クロイツベルク公園のすぐ隣。行く前に営業日を確認して。",
 "Tocá el timbre y esperá. Conviene reservar; adentro se pide no usar el celular.": "呼び鈴を鳴らして待ちましょう。予約がおすすめ。店内では携帯を使わないよう頼まれます。",
 "Llegá temprano: es chico y se llena. De ahí podés seguir de bar en bar por la misma calle.": "狭くてすぐ満席になるので早めに。同じ通りでバーのはしごもできます。",
