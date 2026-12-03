@@ -570,5 +570,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Campo de golf arbolado al sur de la ciudad, en un club exclusivo.": "市南部の会員制高級クラブにある、緑豊かなゴルフ場。",
 "Es un club de socios: preguntá antes si pueden entrar visitantes.": "会員制のため、ビジターが利用できるか事前に確認しましょう。",
 "Club con campo de golf en Coyoacán.": "コヨアカンにあるゴルフ場付きのクラブ。",
-"Es un club privado: confirmá antes las condiciones para visitantes.": "プライベートクラブです。ビジターの条件を事前に確認しましょう。"
+"Es un club privado: confirmá antes las condiciones para visitantes.": "プライベートクラブです。ビジターの条件を事前に確認しましょう。",
+"Reforma y Juárez": "レフォルマとフアレス",
+"Cantinas, mariachis y clubes": "カンティーナ、マリアッチ、クラブ"
 });

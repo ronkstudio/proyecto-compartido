@@ -570,5 +570,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Campo de golf arbolado al sur de la ciudad, en un club exclusivo.": "Campo da golf alberato nel sud della città, in un club esclusivo.",
 "Es un club de socios: preguntá antes si pueden entrar visitantes.": "È un club per soci: chiedi prima se sono ammessi i visitatori.",
 "Club con campo de golf en Coyoacán.": "Club con campo da golf a Coyoacán.",
-"Es un club privado: confirmá antes las condiciones para visitantes.": "È un club privato: verifica prima le condizioni per i visitatori."
+"Es un club privado: confirmá antes las condiciones para visitantes.": "È un club privato: verifica prima le condizioni per i visitatori.",
+"Reforma y Juárez": "Reforma e Juárez",
+"Cantinas, mariachis y clubes": "Cantine, mariachi e locali"
 });

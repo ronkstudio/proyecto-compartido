@@ -570,5 +570,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Campo de golf arbolado al sur de la ciudad, en un club exclusivo.": "城南一家高级俱乐部内绿树成荫的高尔夫球场。",
 "Es un club de socios: preguntá antes si pueden entrar visitantes.": "这是会员制俱乐部，请先询问访客能否入场。",
 "Club con campo de golf en Coyoacán.": "位于科约阿坎、设有高尔夫球场的俱乐部。",
-"Es un club privado: confirmá antes las condiciones para visitantes.": "这是私人俱乐部，请先确认访客条件。"
+"Es un club privado: confirmá antes las condiciones para visitantes.": "这是私人俱乐部，请先确认访客条件。",
+"Reforma y Juárez": "改革大道与华雷斯区",
+"Cantinas, mariachis y clubes": "小酒馆、玛利亚奇乐队和夜店"
 });
