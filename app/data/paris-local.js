@@ -99,6 +99,9 @@
       ]],
       ["💬", "Para comunicarte", [
         ["WhatsApp", "La más usada para escribir y llamar.", 310633997, "com.whatsapp"]
+      ]],
+      ["🗣️", "Para traducir", [
+        ["Google Traductor", "Para hablar con quien no habla tu idioma: traduce lo que decís, textos y carteles con la cámara.", 414706506, "com.google.android.apps.translate"]
       ]]
     ],
     /* Paros, marchas y cortes (tarjeta #120): dónde fijarse antes de salir. Revisadas el 13/11/2026. Avisos puntuales: data/avisos.json. */

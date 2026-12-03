@@ -902,3 +902,4 @@
 902|Offline: non siamo riusciti a ottenere il cambio.
 903|La mappa ha bisogno di connessione
 904|Potrai vederla quando avrai internet. Nel frattempo, l'elenco funziona offline.
+905|Google Traduttore

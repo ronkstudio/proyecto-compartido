@@ -81,10 +81,12 @@
         ["Citymapper", "Cómo llegar en metro, colectivo o a pie, paso a paso.", 469463298, "com.citymapper.app.release"],
         ["Google Maps", "Sirve para el transporte público, pero en Corea no da recorridos a pie ni en auto.", 585027354, "com.google.android.apps.maps"]
       ]],
-      ["💬", "Para comunicarse", [
-        ["Papago", "Traductor coreano muy usado: traduce texto, voz y carteles con la cámara.", 1147874819, "com.naver.labs.translator"],
-        ["Google Traductor", "Traduce carteles y menús con la cámara.", 414706506, "com.google.android.apps.translate"],
+      ["💬", "Para comunicarte", [
         ["WhatsApp", "Para hablar con tu alojamiento y con quien viajás.", 310633997, "com.whatsapp"]
+      ]],
+      ["🗣️", "Para traducir", [
+        ["Papago", "Traductor coreano muy usado: traduce texto, voz y carteles con la cámara.", 1147874819, "com.naver.labs.translator"],
+        ["Google Traductor", "Para hablar con quien no habla tu idioma: traduce lo que decís, textos y carteles con la cámara.", 414706506, "com.google.android.apps.translate"]
       ]]
     ],
     /* Paros y cortes: dónde fijarse antes de salir. */
