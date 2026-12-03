@@ -2214,6 +2214,7 @@ window.I18N_FULL = {
 "olímpico": "オリンピック",
 "zoológico": "動物園",
 "Posadas": "ポサダ",
+"coctelería": "カクテルバー",
 "carne": "肉",
 "reserva": "要予約",
 "clásico": "定番",

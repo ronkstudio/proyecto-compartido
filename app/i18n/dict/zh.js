@@ -2214,6 +2214,7 @@ window.I18N_FULL = {
 "olímpico": "奥林匹克",
 "zoológico": "动物园",
 "Posadas": "波萨达斯节",
+"coctelería": "鸡尾酒吧",
 "carne": "肉",
 "reserva": "需预订",
 "clásico": "经典",

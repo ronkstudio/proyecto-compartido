@@ -2214,6 +2214,7 @@ window.I18N_FULL = {
 "olímpico": "olimpico",
 "zoológico": "zoo",
 "Posadas": "Posadas",
+"coctelería": "cocktail bar",
 "carne": "carne",
 "reserva": "su prenotazione",
 "clásico": "classico",

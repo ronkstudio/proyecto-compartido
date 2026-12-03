@@ -2221,6 +2221,7 @@ window.I18N_FULL = {
 "olímpico": "olímpico",
 "zoológico": "zoológico",
 "Posadas": "Posadas",
+"coctelería": "coquetelaria",
 "carne": "carne",
 "reserva": "reserva",
 "clásico": "clássico",
