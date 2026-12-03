@@ -611,5 +611,12 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un cine en Dubai Marina y JBR. Ubicación y tipo tomados de OpenStreetMap; el nivel de precio es una estimación por el tipo de lugar y la zona.": "Un cinema a Dubai Marina e JBR. Posizione e tipo presi da OpenStreetMap; il livello di prezzo è una stima in base al tipo di luogo e alla zona.",
 "Un cine en Palm Jumeirah. Ubicación y tipo tomados de OpenStreetMap; el nivel de precio es una estimación por el tipo de lugar y la zona.": "Un cinema a Palm Jumeirah. Posizione e tipo presi da OpenStreetMap; il livello di prezzo è una stima in base al tipo di luogo e alla zona.",
 "Un parque familiar en el este de la ciudad, a unos 16 km del centro tradicional, creado en 1982 por la Municipalidad de Dubái (Wikipedia). El nivel de precio es una estimación.": "Un parco per famiglie a est della città, a circa 16 km dal centro tradizionale, creato nel 1982 dal Comune di Dubai (Wikipedia). Il livello di prezzo è una stima.",
-"Llevá agua y confirmá en la web de la municipalidad cómo está hoy el parque.": "Porta dell'acqua e controlla sul sito del Comune com'è il parco oggi."
+"Llevá agua y confirmá en la web de la municipalidad cómo está hoy el parque.": "Porta dell'acqua e controlla sul sito del Comune com'è il parco oggi.",
+"· Dubai Marina y JBR": "· Dubai Marina e JBR",
+"· Bur Dubai y Al Fahidi": "· Bur Dubai e Al Fahidi",
+"Bur Dubai y Al Fahidi ·": "Bur Dubai e Al Fahidi ·",
+"Dubai Marina y JBR ·": "Dubai Marina e JBR ·",
+"Business Bay y el Canal ·": "Business Bay e il Canale ·",
+"Terrazas, bares de hotel y paseos nocturnos": "Terrazze, bar d'albergo e passeggiate notturne",
+"Lo esencial si tenés una sola jornada. Tocá cada parada para ver el detalle.": "L'essenziale se hai una sola giornata. Tocca ogni tappa per vedere i dettagli."
 });

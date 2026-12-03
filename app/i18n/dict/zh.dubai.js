@@ -611,5 +611,12 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un cine en Dubai Marina y JBR. Ubicación y tipo tomados de OpenStreetMap; el nivel de precio es una estimación por el tipo de lugar y la zona.": "位于迪拜码头和JBR的一家电影院。位置和类型来自OpenStreetMap；价格水平是根据场所类型和区域估算的。",
 "Un cine en Palm Jumeirah. Ubicación y tipo tomados de OpenStreetMap; el nivel de precio es una estimación por el tipo de lugar y la zona.": "位于朱美拉棕榈岛的一家电影院。位置和类型来自OpenStreetMap；价格水平是根据场所类型和区域估算的。",
 "Un parque familiar en el este de la ciudad, a unos 16 km del centro tradicional, creado en 1982 por la Municipalidad de Dubái (Wikipedia). El nivel de precio es una estimación.": "位于城市东部的家庭公园，距传统市中心约16公里，由迪拜市政府于1982年建成（维基百科）。价格水平是估算的。",
-"Llevá agua y confirmá en la web de la municipalidad cómo está hoy el parque.": "请带上水，并在市政府网站上确认公园今天的情况。"
+"Llevá agua y confirmá en la web de la municipalidad cómo está hoy el parque.": "请带上水，并在市政府网站上确认公园今天的情况。",
+"· Dubai Marina y JBR": "· 迪拜码头和JBR",
+"· Bur Dubai y Al Fahidi": "· 布尔迪拜和法希迪",
+"Bur Dubai y Al Fahidi ·": "布尔迪拜和法希迪 ·",
+"Dubai Marina y JBR ·": "迪拜码头和JBR ·",
+"Business Bay y el Canal ·": "商业湾和运河 ·",
+"Terrazas, bares de hotel y paseos nocturnos": "露台、酒店酒吧和夜间散步",
+"Lo esencial si tenés una sola jornada. Tocá cada parada para ver el detalle.": "只有一天时的精华行程。点击每一站查看详情。"
 });

@@ -611,5 +611,12 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un cine en Dubai Marina y JBR. Ubicación y tipo tomados de OpenStreetMap; el nivel de precio es una estimación por el tipo de lugar y la zona.": "ドバイ・マリーナとJBRにある映画館です。場所と種類はOpenStreetMap由来で、価格帯は場所の種類とエリアからの推定です。",
 "Un cine en Palm Jumeirah. Ubicación y tipo tomados de OpenStreetMap; el nivel de precio es una estimación por el tipo de lugar y la zona.": "パーム・ジュメイラにある映画館です。場所と種類はOpenStreetMap由来で、価格帯は場所の種類とエリアからの推定です。",
 "Un parque familiar en el este de la ciudad, a unos 16 km del centro tradicional, creado en 1982 por la Municipalidad de Dubái (Wikipedia). El nivel de precio es una estimación.": "市の東部にあるファミリー向けの公園で、昔ながらの中心部から約16km離れており、1982年にドバイ市当局が造りました（Wikipedia）。価格帯は推定です。",
-"Llevá agua y confirmá en la web de la municipalidad cómo está hoy el parque.": "水を持っていき、公園の今日の様子は市当局のサイトで確認しましょう。"
+"Llevá agua y confirmá en la web de la municipalidad cómo está hoy el parque.": "水を持っていき、公園の今日の様子は市当局のサイトで確認しましょう。",
+"· Dubai Marina y JBR": "・ドバイ・マリーナとJBR",
+"· Bur Dubai y Al Fahidi": "・バール・ドバイとアル・ファヒディ",
+"Bur Dubai y Al Fahidi ·": "バール・ドバイとアル・ファヒディ ・",
+"Dubai Marina y JBR ·": "ドバイ・マリーナとJBR ・",
+"Business Bay y el Canal ·": "ビジネス・ベイと運河 ・",
+"Terrazas, bares de hotel y paseos nocturnos": "テラス、ホテルのバー、夜の散歩",
+"Lo esencial si tenés una sola jornada. Tocá cada parada para ver el detalle.": "1日しかない人のための必見ルート。各スポットをタップすると詳細が見られます。"
 });
