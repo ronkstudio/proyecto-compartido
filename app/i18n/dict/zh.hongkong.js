@@ -643,5 +643,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Centro de recitales grandes junto al aeropuerto.": "机场旁的大型演唱会场馆。",
 "Se llega con el tren del aeropuerto.": "可乘机场快线前往。",
 "La ceremonia diaria de izamiento de la bandera, a cargo de la policía.": "每日由警队执行的升旗仪式。",
-"Es a la mañana temprano: confirmá el horario antes.": "仪式在清晨举行：请事先确认时间。"
+"Es a la mañana temprano: confirmá el horario antes.": "仪式在清晨举行：请事先确认时间。",
+"Línea de la isla": "港岛线"
 });

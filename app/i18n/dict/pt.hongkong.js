@@ -643,5 +643,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Centro de recitales grandes junto al aeropuerto.": "Centro de grandes shows ao lado do aeroporto.",
 "Se llega con el tren del aeropuerto.": "Chega-se com o trem do aeroporto.",
 "La ceremonia diaria de izamiento de la bandera, a cargo de la policía.": "A cerimônia diária de hasteamento da bandeira, realizada pela polícia.",
-"Es a la mañana temprano: confirmá el horario antes.": "É de manhã cedo: confirme o horário antes."
+"Es a la mañana temprano: confirmá el horario antes.": "É de manhã cedo: confirme o horário antes.",
+"Línea de la isla": "Linha da ilha"
 });

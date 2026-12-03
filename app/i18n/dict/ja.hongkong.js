@@ -643,5 +643,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Centro de recitales grandes junto al aeropuerto.": "空港の隣にある大型コンサート会場です。",
 "Se llega con el tren del aeropuerto.": "エアポート・エクスプレスで行けます。",
 "La ceremonia diaria de izamiento de la bandera, a cargo de la policía.": "警察が行う毎日の国旗掲揚式です。",
-"Es a la mañana temprano: confirmá el horario antes.": "早朝に行われるので、事前に時刻を確認しましょう。"
+"Es a la mañana temprano: confirmá el horario antes.": "早朝に行われるので、事前に時刻を確認しましょう。",
+"Línea de la isla": "港島線（アイランド線）"
 });
