@@ -48,5 +48,7 @@ window.GUIA_CIUDADES = [
   { id: "cdmx", name: "Ciudad de México", country: "México", flag: "🇲🇽", letra: "Bree Serif",
     files: ["cdmx", "cdmx-coords", "cdmx-extra", "cdmx-zones", "cdmx-lugares", "cdmx-hoy", "cdmx-local"] },
   { id: "hongkong", name: "Hong Kong", country: "China", flag: "🇭🇰", letra: "Zilla+Slab:wght@600;700",
-    files: ["hongkong", "hongkong-coords", "hongkong-extra", "hongkong-zones", "hongkong-lugares", "hongkong-hoy", "hongkong-local"] }
+    files: ["hongkong", "hongkong-coords", "hongkong-extra", "hongkong-zones", "hongkong-lugares", "hongkong-hoy", "hongkong-local"] },
+  { id: "milan", name: "Milán", country: "Italia", flag: "🇮🇹", letra: "Josefin+Sans:wght@600;700",
+    files: ["milan", "milan-coords", "milan-extra", "milan-zones", "milan-lugares", "milan-hoy", "milan-local"] }
 ];
