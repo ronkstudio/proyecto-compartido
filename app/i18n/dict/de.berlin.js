@@ -4,7 +4,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Bares, clubes, música en vivo y teatro": "Bars, Clubs, Livemusik und Theater",
 "Mercados, tiendas y zonas comerciales": "Märkte, Läden und Einkaufsgegenden",
 "Boletos, U-Bahn, taxis": "Tickets, U-Bahn, Taxis",
-"Bomberos y ambulancia": "Feuerwehr und Rettungsdienst",
 "Médico de guardia (no urgente)": "Ärztlicher Bereitschaftsdienst (nicht dringend)",
 "Información turística (visitBerlin)": "Touristeninformation (visitBerlin)",
 "Los boletos de transporte y cómo validarlos": "Fahrkarten und wie man sie entwertet",

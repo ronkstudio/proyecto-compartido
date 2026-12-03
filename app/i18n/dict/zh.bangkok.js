@@ -170,7 +170,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "De noviembre a febrero es la mejor época: menos calor, menos lluvia y cielo despejado. También es cuando hay más turistas.": "11月到2月是最佳季节：不那么热、少雨、天气晴朗。也是游客最多的时候。",
 "Estación caliente": "热季",
 "De marzo a mayo hace muchísimo calor. En abril es el Songkran, el año nuevo tailandés.": "3月到5月非常炎热。4月是泼水节，泰国新年。",
-"Lluvias": "雨季",
 "De junio a octubre llueve casi todos los días, pero en chaparrones cortos. Hay menos gente y los hoteles son más baratos.": "6月到10月几乎每天下雨，但都是短时阵雨。游客较少，酒店也便宜。",
 "220 V. Los enchufes aceptan dos patas planas o redondas, y muchos también tres patas. Llevá un adaptador universal.": "220伏。插座可用两脚扁插或圆插，很多也能用三脚插。带一个万能转换插头。",
 "El agua de la canilla no se toma: comprá agua embotellada. El hielo de los bares y restaurantes es de fábrica y en general es seguro.": "自来水不能直接喝：买瓶装水。酒吧和餐厅的冰块是工厂生产的，一般是安全的。",

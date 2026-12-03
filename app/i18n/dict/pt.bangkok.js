@@ -170,7 +170,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "De noviembre a febrero es la mejor época: menos calor, menos lluvia y cielo despejado. También es cuando hay más turistas.": "De novembro a fevereiro é a melhor época: menos calor, menos chuva e céu limpo. É também quando há mais turistas.",
 "Estación caliente": "Estação quente",
 "De marzo a mayo hace muchísimo calor. En abril es el Songkran, el año nuevo tailandés.": "De março a maio faz muitíssimo calor. Em abril é o Songkran, o ano-novo tailandês.",
-"Lluvias": "Chuvas",
 "De junio a octubre llueve casi todos los días, pero en chaparrones cortos. Hay menos gente y los hoteles son más baratos.": "De junho a outubro chove quase todos os dias, mas em pancadas curtas. Há menos gente e os hotéis são mais baratos.",
 "220 V. Los enchufes aceptan dos patas planas o redondas, y muchos también tres patas. Llevá un adaptador universal.": "220 V. As tomadas aceitam dois pinos chatos ou redondos, e muitas também três pinos. Leve um adaptador universal.",
 "El agua de la canilla no se toma: comprá agua embotellada. El hielo de los bares y restaurantes es de fábrica y en general es seguro.": "A água da torneira não é potável: compre água engarrafada. O gelo dos bares e restaurantes é de fábrica e em geral é seguro.",

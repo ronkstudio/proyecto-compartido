@@ -111,7 +111,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "A la mañana temprano y a la salida del trabajo los trenes van llenísimos, sobre todo en las líneas 1, 4, 5 y 10.": "早高峰和晚高峰车厢非常拥挤，尤其是1、4、5和10号线。",
 "El metro no anda toda la noche. Si salís tarde, volvé en taxi o con DiDi.": "地铁不是通宵运营。晚归的话坐出租车或用滴滴。",
 "Pekín Sur sale a Tianjin y Shanghái; Pekín Oeste, a Xi'an; Pekín Chaoyang, a Chengde; y Qinghe, a la Gran Muralla de Badaling.": "北京南站开往天津和上海，北京西站开往西安，北京朝阳站开往承德，清河站开往八达岭长城。",
-"Pasajes": "车票",
 "Se compran con el pasaporte, en la web y la app oficial 12306 (en inglés) o en agencias como Trip.com. El día del viaje entrás pasando el pasaporte.": "凭护照在官方网站和12306应用（有英文）或携程等平台购买。乘车当天刷护照进站。",
 "Las estaciones son enormes y hay control de seguridad y de pasaporte: llegá con tiempo.": "车站很大，要过安检和查验护照，早点到。",
 "Capital (PEK)": "首都机场（PEK）",
