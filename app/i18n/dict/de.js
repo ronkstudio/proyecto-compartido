@@ -2065,6 +2065,7 @@ window.I18N_FULL = {
 "Más planes de noche": "Mehr Pläne für den Abend",
 "puerto deportivo": "Yachthafen",
 "Palm": "Palm",
+"Ferrari": "Ferrari",
 "Warner": "Warner",
 "parque acuático": "Wasserpark",
 "Yas": "Yas",
@@ -2080,6 +2081,7 @@ window.I18N_FULL = {
 "Lego": "Lego",
 "esquí": "Skifahren",
 "Cines y espectáculos": "Kinos und Shows",
+"Lo esencial si tenés una sola jornada. Tocá cada parada para ver el detalle.": "Das Wichtigste, wenn du nur einen Tag hast. Tippe auf jeden Halt für die Details.",
 "Seis líneas": "Sechs Linien",
 "Trenes sin conductor": "Fahrerlose Züge",
 "Buses": "Busse",
@@ -2414,6 +2416,7 @@ window.I18N_FULL = {
 ["^Guía de (.+)$", "{1} Reiseführer"],
 ["^1 ([A-Z]{3}) ≈ ([\\d.,]+) euros$", "1 $1 ≈ $2 Euro"],
 ["^Desde el (\\d{1,2}/\\d{1,2})$", "Ab $1"],
-["^Hoy \\((.+)\\) no: suele cerrar los (.+)\\.$", "Heute nicht: meist geschlossen {2}."]
+["^Hoy \\((.+)\\) no: suele cerrar los (.+)\\.$", "Heute nicht: meist geschlossen {2}."],
+["^1 ([A-Z]{3}) ≈ ([\\d.,]+) dólares de Singapur$", "1 $1 ≈ $2 Singapur-Dollar"]
 ]
 };

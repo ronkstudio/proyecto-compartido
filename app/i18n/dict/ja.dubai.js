@@ -405,7 +405,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Parques de Abu Dabi": "アブダビのパーク",
 "Parque temático mayormente cubierto en la isla Yas, el primero del mundo con temática Ferrari (Wikipedia). El nivel de precio es una estimación para un día de excursión con entrada.": "ヤス島にある大部分が屋内のテーマパークで、世界初のフェラーリをテーマにしたパークです(Wikipedia)。価格帯は入場券付きの日帰り旅行の目安です。",
 "Mirá en su web oficial cómo comprar la entrada.": "チケットの買い方は公式サイトで確認してください。",
-"Ferrari": "フェラーリ",
 "El segundo parque temático cubierto más grande del mundo, en Abu Dabi, con personajes de Warner Bros. (Wikipedia). El nivel de precio es una estimación.": "アブダビにある世界で2番目に大きい屋内テーマパークで、ワーナー・ブラザースのキャラクターが登場します(Wikipedia)。価格帯は目安です。",
 "Circuito de automovilismo de 5,281 km en la isla Yas, en Abu Dabi, diseñado por Hermann Tilke (Wikipedia). El nivel de precio es una estimación.": "アブダビのヤス島にある全長5.281 kmのサーキットで、Hermann Tilkeが設計しました(Wikipedia)。価格帯は目安です。",
 "Mirá en su web oficial el calendario de eventos.": "イベントのカレンダーは公式サイトで確認してください。",
@@ -584,6 +583,5 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Bur Dubai y Al Fahidi ·": "バール・ドバイとアル・ファヒディ ・",
 "Dubai Marina y JBR ·": "ドバイ・マリーナとJBR ・",
 "Business Bay y el Canal ·": "ビジネス・ベイと運河 ・",
-"Terrazas, bares de hotel y paseos nocturnos": "テラス、ホテルのバー、夜の散歩",
-"Lo esencial si tenés una sola jornada. Tocá cada parada para ver el detalle.": "1日しかない人のための必見ルート。各スポットをタップすると詳細が見られます。"
+"Terrazas, bares de hotel y paseos nocturnos": "テラス、ホテルのバー、夜の散歩"
 });

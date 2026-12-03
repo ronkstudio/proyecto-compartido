@@ -405,7 +405,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Parques de Abu Dabi": "Parks in Abu Dhabi",
 "Parque temático mayormente cubierto en la isla Yas, el primero del mundo con temática Ferrari (Wikipedia). El nivel de precio es una estimación para un día de excursión con entrada.": "Ein größtenteils überdachter Themenpark auf der Insel Yas, der erste der Welt mit Ferrari-Thema (Wikipedia). Die Preisstufe ist eine Schätzung für einen Tagesausflug mit Eintrittskarte.",
 "Mirá en su web oficial cómo comprar la entrada.": "Schau auf der offiziellen Website nach, wie man das Ticket kauft.",
-"Ferrari": "Ferrari",
 "El segundo parque temático cubierto más grande del mundo, en Abu Dabi, con personajes de Warner Bros. (Wikipedia). El nivel de precio es una estimación.": "Der zweitgrößte überdachte Themenpark der Welt, in Abu Dhabi, mit Figuren von Warner Bros. (Wikipedia). Die Preisstufe ist eine Schätzung.",
 "Circuito de automovilismo de 5,281 km en la isla Yas, en Abu Dabi, diseñado por Hermann Tilke (Wikipedia). El nivel de precio es una estimación.": "Eine 5,281 km lange Rennstrecke auf der Insel Yas in Abu Dhabi, entworfen von Hermann Tilke (Wikipedia). Die Preisstufe ist eine Schätzung.",
 "Mirá en su web oficial el calendario de eventos.": "Schau auf der offiziellen Website in den Veranstaltungskalender.",
@@ -584,6 +583,5 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Bur Dubai y Al Fahidi ·": "Bur Dubai und Al Fahidi ·",
 "Dubai Marina y JBR ·": "Dubai Marina und JBR ·",
 "Business Bay y el Canal ·": "Business Bay und der Kanal ·",
-"Terrazas, bares de hotel y paseos nocturnos": "Terrassen, Hotelbars und nächtliche Spaziergänge",
-"Lo esencial si tenés una sola jornada. Tocá cada parada para ver el detalle.": "Das Wichtigste, wenn du nur einen Tag hast. Tippe auf jeden Halt für die Details."
+"Terrazas, bares de hotel y paseos nocturnos": "Terrassen, Hotelbars und nächtliche Spaziergänge"
 });

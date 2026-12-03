@@ -2065,6 +2065,7 @@ window.I18N_FULL = {
 "Más planes de noche": "夜のおすすめプラン",
 "puerto deportivo": "マリーナ",
 "Palm": "Palm",
+"Ferrari": "フェラーリ",
 "Warner": "ワーナー",
 "parque acuático": "ウォーターパーク",
 "Yas": "ヤス",
@@ -2080,6 +2081,7 @@ window.I18N_FULL = {
 "Lego": "レゴ",
 "esquí": "スキー",
 "Cines y espectáculos": "映画館とショー",
+"Lo esencial si tenés una sola jornada. Tocá cada parada para ver el detalle.": "1日しかない人のための必見ルート。各スポットをタップすると詳細が見られます。",
 "Seis líneas": "6路線",
 "Trenes sin conductor": "無人運転の列車",
 "Buses": "バス",
@@ -2414,6 +2416,7 @@ window.I18N_FULL = {
 ["^Guía de (.+)$", "{1}ガイド"],
 ["^1 ([A-Z]{3}) ≈ ([\\d.,]+) euros$", "1 $1 ≈ $2 ユーロ"],
 ["^Desde el (\\d{1,2}/\\d{1,2})$", "$1から"],
-["^Hoy \\((.+)\\) no: suele cerrar los (.+)\\.$", "今日は休み：定休日は{2}。"]
+["^Hoy \\((.+)\\) no: suele cerrar los (.+)\\.$", "今日は休み：定休日は{2}。"],
+["^1 ([A-Z]{3}) ≈ ([\\d.,]+) dólares de Singapur$", "1 $1 ≈ $2 シンガポールドル"]
 ]
 };

@@ -405,7 +405,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Parques de Abu Dabi": "阿布扎比的主题乐园",
 "Parque temático mayormente cubierto en la isla Yas, el primero del mundo con temática Ferrari (Wikipedia). El nivel de precio es una estimación para un día de excursión con entrada.": "位于亚斯岛的大部分为室内的主题乐园,是世界上第一个以法拉利为主题的乐园(Wikipedia)。价格水平是按含门票的一日游估算的。",
 "Mirá en su web oficial cómo comprar la entrada.": "请在其官方网站查看如何购票。",
-"Ferrari": "法拉利",
 "El segundo parque temático cubierto más grande del mundo, en Abu Dabi, con personajes de Warner Bros. (Wikipedia). El nivel de precio es una estimación.": "位于阿布扎比的世界第二大室内主题乐园,有华纳兄弟的角色(Wikipedia)。价格水平是估算的。",
 "Circuito de automovilismo de 5,281 km en la isla Yas, en Abu Dabi, diseñado por Hermann Tilke (Wikipedia). El nivel de precio es una estimación.": "位于阿布扎比亚斯岛的赛车场,全长5.281公里,由Hermann Tilke设计(Wikipedia)。价格水平是估算的。",
 "Mirá en su web oficial el calendario de eventos.": "请在其官方网站查看活动日程。",
@@ -584,6 +583,5 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Bur Dubai y Al Fahidi ·": "布尔迪拜和法希迪 ·",
 "Dubai Marina y JBR ·": "迪拜码头和JBR ·",
 "Business Bay y el Canal ·": "商业湾和运河 ·",
-"Terrazas, bares de hotel y paseos nocturnos": "露台、酒店酒吧和夜间散步",
-"Lo esencial si tenés una sola jornada. Tocá cada parada para ver el detalle.": "只有一天时的精华行程。点击每一站查看详情。"
+"Terrazas, bares de hotel y paseos nocturnos": "露台、酒店酒吧和夜间散步"
 });

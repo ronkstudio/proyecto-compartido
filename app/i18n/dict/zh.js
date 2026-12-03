@@ -2065,6 +2065,7 @@ window.I18N_FULL = {
 "Más planes de noche": "更多夜间活动",
 "puerto deportivo": "游艇码头",
 "Palm": "Palm",
+"Ferrari": "法拉利",
 "Warner": "华纳",
 "parque acuático": "水上乐园",
 "Yas": "亚斯",
@@ -2080,6 +2081,7 @@ window.I18N_FULL = {
 "Lego": "乐高",
 "esquí": "滑雪",
 "Cines y espectáculos": "电影院和演出",
+"Lo esencial si tenés una sola jornada. Tocá cada parada para ver el detalle.": "只有一天时的精华行程。点击每一站查看详情。",
 "Seis líneas": "六条线路",
 "Trenes sin conductor": "无人驾驶列车",
 "Buses": "巴士",
@@ -2414,6 +2416,7 @@ window.I18N_FULL = {
 ["^Guía de (.+)$", "{1}指南"],
 ["^1 ([A-Z]{3}) ≈ ([\\d.,]+) euros$", "1 $1 ≈ $2 欧元"],
 ["^Desde el (\\d{1,2}/\\d{1,2})$", "$1起"],
-["^Hoy \\((.+)\\) no: suele cerrar los (.+)\\.$", "今天不营业：通常{2}休息。"]
+["^Hoy \\((.+)\\) no: suele cerrar los (.+)\\.$", "今天不营业：通常{2}休息。"],
+["^1 ([A-Z]{3}) ≈ ([\\d.,]+) dólares de Singapur$", "1 $1 ≈ $2 新加坡元"]
 ]
 };

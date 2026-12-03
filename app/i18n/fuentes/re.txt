@@ -49,3 +49,4 @@
 ^1 ([A-Z]{3}) ≈ ([\d.,]+) euros$
 ^Desde el (\d{1,2}/\d{1,2})$
 ^Hoy \((.+)\) no: suele cerrar los (.+)\.$
+^1 ([A-Z]{3}) ≈ ([\d.,]+) dólares de Singapur$

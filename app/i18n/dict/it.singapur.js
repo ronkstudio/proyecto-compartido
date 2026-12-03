@@ -545,5 +545,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Museo de cera en el mirador de Imbiah, en Sentosa; abrió en 2014 (Wikipedia). El nivel de precio es una estimación.": "Museo delle cere a Imbiah Lookout, a Sentosa; ha aperto nel 2014 (Wikipedia). La fascia di prezzo è una stima.",
 "Combinalo con otros planes de Sentosa en el mismo día.": "Abbinalo ad altre attività a Sentosa nello stesso giorno.",
 "Memorial en el norte de la isla dedicado a quienes murieron defendiendo Singapur en la Segunda Guerra Mundial (Wikipedia).": "Memoriale nel nord dell'isola dedicato a chi morì difendendo Singapore nella Seconda guerra mondiale (Wikipedia).",
-"Es un lugar de recuerdo: andá en silencio y con respeto.": "È un luogo della memoria: visitalo in silenzio e con rispetto."
+"Es un lugar de recuerdo: andá en silencio y con respeto.": "È un luogo della memoria: visitalo in silenzio e con rispetto.",
+"Terrazas, bares sobre el río y paseos nocturnos": "Terrazze, bar sul fiume e passeggiate serali"
 });
