@@ -10,6 +10,7 @@
 #   3. Servicio meteorológico de EE. UU. (api.weather.gov): alertas graves para Nueva York.
 #   4. TfL: líneas del metro de Londres cortadas, con demoras importantes o cerradas.
 #   5. MTA: líneas del metro de Nueva York cortadas o con demoras, ahora mismo.
+#   6. NYC Open Data: desfiles y carreras de hoy que cortan calles en Manhattan o Brooklyn.
 # Si una fuente falla, no aporta avisos (las otras siguen). Cada aviso vence hoy o mañana: si este paso deja de correr, no quedan avisos viejos.
 #
 # El archivo NO lleva textos: lleva claves ("t" título, "x" texto, frases de cada línea) que la app convierte en frases ya traducidas
@@ -180,6 +181,25 @@ if ($avisos.Contains("nuevayork")) {
     }
     Write-Host "MTA: $($items.Count) líneas con problemas."
   } catch { Write-Host "MTA falló: $($_.Exception.Message)" }
+}
+
+# 6. Nueva York: desfiles y carreras de hoy que cortan calles enteras en Manhattan o Brooklyn (NYC Permitted Events, datos abiertos de la Ciudad).
+if ($avisos.Contains("nuevayork")) {
+  try {
+    $loc = Local "nuevayork"; $d0 = $loc.Date.ToString("yyyy-MM-ddT00:00:00"); $d1 = $loc.Date.ToString("yyyy-MM-ddT23:59:59")
+    $w = "start_date_time between '$d0' and '$d1' AND street_closure_type='Full Street Closure' AND event_type in ('Parade','Athletic Race / Tour') AND event_borough in ('Manhattan','Brooklyn')"
+    $r = Bajar ("https://data.cityofnewyork.us/resource/tvpp-9vvx.json?`$limit=50&`$where=" + [Uri]::EscapeDataString($w))
+    $crudo = $r | ConvertFrom-Json; $items = @(); $vistos = @{}
+    foreach ($e in @($crudo | ForEach-Object { $_ })) {
+      $nom = ([string]$e.event_name).Trim(); if (-not $nom -or $vistos[$nom]) { continue }; $vistos[$nom] = 1
+      $items += , @("$nom ($($e.event_borough))", "calles-cortadas")
+    }
+    if ($items.Count) {
+      $hoy = Dia $loc.Date
+      Sumar "nuevayork" ([ordered]@{ tipo = "corte"; t = "desfiles-nuevayork"; items = @($items | Select-Object -First 6); desde = $hoy; hasta = $hoy; fuente = "NYC Open Data"; link = "https://data.cityofnewyork.us/City-Government/NYC-Permitted-Event-Information/tvpp-9vvx" })
+    }
+    Write-Host "Desfiles Nueva York: $($items.Count)."
+  } catch { Write-Host "Desfiles Nueva York falló: $($_.Exception.Message)" }
 }
 
 $res = [ordered]@{ _leeme = "Lo arma herramientas/armar-avisos.ps1 al publicar (tarjeta #302). No editar a mano: los avisos a mano van en avisos.json."; armado = [DateTime]::UtcNow.ToString("yyyy-MM-ddTHH:mm:ssZ") }

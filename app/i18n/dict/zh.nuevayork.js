@@ -817,5 +817,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Puentes, parques, pizza y barrios con vida. Tocá cada parada para ver el detalle.": "桥梁、公园、披萨和热闹的街区。点击每一站查看详情。",
 "Centro de toxicología: intoxicaciones y envenenamientos": "毒物控制中心：中毒求助",
 "En Estados Unidos se maneja por la derecha.": "美国靠右行驶。",
-"Para pedir y pagar los taxis amarillos desde el celular.": "用手机叫黄色出租车并付款。"
+"Para pedir y pagar los taxis amarillos desde el celular.": "用手机叫黄色出租车并付款。",
+"⭐ Destacados de la semana. 📅 Eventos públicos de los parques de la Ciudad. Confirmá en su página antes de ir.": "⭐ 本周精选。📅 市内公园的公共活动。出发前请在其页面上确认。"
 });

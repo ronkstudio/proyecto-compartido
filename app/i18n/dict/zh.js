@@ -881,6 +881,8 @@ window.I18N_FULL = {
 "Cerrada": "关闭",
 "Cerrada en un tramo": "部分区段关闭",
 "Cerrada por obras": "因施工关闭",
+"Desfiles y carreras con calles cortadas hoy": "今天有游行和赛跑，部分街道封闭",
+"Calles cortadas": "街道封闭",
 "Armá tu viaje en 10 segundos": "10 秒规划你的行程",
 "Buenos Aires en 1 día": "一天玩转布宜诺斯艾利斯",
 "3 días clásicos": "经典三日游",

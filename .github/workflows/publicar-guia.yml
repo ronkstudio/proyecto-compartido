@@ -5,7 +5,7 @@
 #   - cada hora, para traer la agenda de "Hoy" y los avisos automáticos (clima, alertas oficiales y metro, tarjeta #302);
 #   - a mano, desde la pestaña Actions > "Publicar la guía" > Run workflow.
 #
-# Qué hace: baja la agenda del día de Buenos Aires, Berlín, París, Madrid y Barcelona (si una falla, se usa la que está en el repositorio;
+# Qué hace: baja la agenda del día de Buenos Aires, Berlín, París, Madrid, Barcelona y Nueva York (si una falla, se usa la que está en el repositorio;
 # las otras ciudades no tienen una agenda oficial que se pueda leer y usan solo su agenda fija),
 # copia app/ sin los documentos internos y la publica. No cambia nada en el repositorio.
 # No necesita claves: usa el permiso que GitHub le da a cada repositorio para publicar su propia página.
@@ -53,6 +53,10 @@ jobs:
         continue-on-error: true
         shell: pwsh
         run: ./herramientas/armar-hoy-barcelona.ps1 -out app/data/hoy-barcelona.json
+      - name: Bajar la agenda de Nueva York (eventos públicos de los parques)
+        continue-on-error: true
+        shell: pwsh
+        run: ./herramientas/armar-hoy-nuevayork.ps1 -out app/data/hoy-nuevayork.json
       - name: Armar los avisos automáticos (clima, alertas oficiales y metro)
         continue-on-error: true
         shell: pwsh

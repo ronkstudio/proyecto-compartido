@@ -888,6 +888,8 @@ window.I18N_FULL = {
 "Cerrada": "Fechada",
 "Cerrada en un tramo": "Fechada em um trecho",
 "Cerrada por obras": "Fechada para obras",
+"Desfiles y carreras con calles cortadas hoy": "Desfiles e corridas com ruas fechadas hoje",
+"Calles cortadas": "Ruas fechadas",
 "Armá tu viaje en 10 segundos": "Monte sua viagem em 10 segundos",
 "Buenos Aires en 1 día": "Buenos Aires em 1 dia",
 "3 días clásicos": "3 dias clássicos",

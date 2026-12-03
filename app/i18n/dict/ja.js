@@ -881,6 +881,8 @@ window.I18N_FULL = {
 "Cerrada": "閉鎖",
 "Cerrada en un tramo": "一部区間で閉鎖",
 "Cerrada por obras": "工事のため閉鎖",
+"Desfiles y carreras con calles cortadas hoy": "今日はパレードやレースで通行止めあり",
+"Calles cortadas": "通行止め",
 "Armá tu viaje en 10 segundos": "10秒で旅程を作成",
 "Buenos Aires en 1 día": "1日で巡るブエノスアイレス",
 "3 días clásicos": "定番の3日間",
