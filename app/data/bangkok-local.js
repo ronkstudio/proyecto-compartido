@@ -81,10 +81,12 @@
         ["Bolt", "Otra app para pedir autos y tuk-tuks, a veces más barata.", 675033630, "ee.mtakso.client"],
         ["Google Maps", "Recorridos en tren aéreo, metro y barco.", 585027354, "com.google.android.apps.maps"]
       ]],
-      ["💬", "Para comunicarse", [
-        ["LINE", "La app de mensajes que usan todos en Tailandia, incluidos hoteles y restaurantes.", 443904275, "jp.naver.line.android"],
-        ["Google Traductor", "Traduce carteles y menús con la cámara.", 414706506, "com.google.android.apps.translate"]
+      ["💬", "Para comunicarte", [
+        ["LINE", "La app de mensajes que usan todos en Tailandia, incluidos hoteles y restaurantes.", 443904275, "jp.naver.line.android"]
       ]],
+      ["🗣️", "Para traducir", [
+        ["Google Traductor", "Para hablar con quien no habla tu idioma: traduce lo que decís, textos y carteles con la cámara.", 414706506, "com.google.android.apps.translate"]
+      ]]
       ["🛟", "Para estar tranquilo", [
         ["IQAir AirVisual", "La calidad del aire, para saber si conviene usar barbijo.", 1048912974, "com.airvisual"]
       ]]

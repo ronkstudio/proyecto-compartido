@@ -85,9 +85,11 @@
       ["🍽️", "Para comer", [
         ["talabat", "Comida a domicilio.", 451001072, "com.talabat"]
       ]],
-      ["💬", "Para comunicarse", [
-        ["Google Traductor", "Traduce carteles y menús con la cámara.", 414706506, "com.google.android.apps.translate"],
+      ["💬", "Para comunicarte", [
         ["WhatsApp", "Para hablar con tu alojamiento y con quien viajás.", 310633997, "com.whatsapp"]
+      ]],
+      ["🗣️", "Para traducir", [
+        ["Google Traductor", "Para hablar con quien no habla tu idioma: traduce lo que decís, textos y carteles con la cámara.", 414706506, "com.google.android.apps.translate"]
       ]]
     ],
     /* Paros y cortes: dónde fijarse antes de salir. */

@@ -8,6 +8,7 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 
 ## Últimos cambios
 
+- 03/12 · #297 · Apps útiles: los traductores (Google Traductor, Papago, Pleco, DeepL) quedan en su propio grupo "Para traducir", separados de WhatsApp y LINE; Google Traductor se suma en Ámsterdam, Lisboa, Londres, París, Río y Roma y explica que sirve para hablar con quien no habla tu idioma.
 - 03/12 · #284 · Ciudad de México, ciudad 20: 236 lugares con ubicación (imperdibles, comer, noche, hoteles, mercados, tiendas de abarrotes, supermercados, excursiones y deportes), 102 fotos revisadas, ayuda, embajadas, Info completa, identidad visual e intro y 8 idiomas.
 - 03/12 · #291 · Consulados que faltaban en Info > Ayuda: Dubái (embajadas en Abu Dabi y consulado de Italia), Nueva York, Singapur y Lisboa. Donde no se pudo verificar la dirección queda una búsqueda en el mapa.
 - 03/12 · #288 · Info completa en Seúl, Singapur, Dubái, Estambul y Nueva York: apps locales (Naver Map, Kakao T, Grab, Careem, BiTaksi, Curb…), agencias de alquiler y consejos para manejar, más aerolíneas y frases, teléfonos de emergencia revisados en webs oficiales (Estambul: el 112 es el número único), consejos contra estafas y calendario con 6 a 8 fiestas por ciudad. Todo en los 8 idiomas.
@@ -17,7 +18,6 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 - 03/12 · #280 · Singapur, ciudad 18: 455 lugares ubicados con OpenStreetMap y Wikipedia (imperdibles, hawker centres, noche, hoteles, parques, islas, excursiones, supermercados y minimarts), niveles de precio completos, 89 fotos revisadas, hospitales, policía y embajadas, agenda, identidad visual e intro y los 8 idiomas.
 - 02/12 · #278 · Dubái, ciudad 17: 433 lugares ubicados con OpenStreetMap y Wikipedia (imperdibles, zocos, centros comerciales, comer, hoteles, parques, excursiones al desierto y a los otros emiratos, bakalas y supermercados), niveles de precio completos, 70 fotos revisadas, ayuda y agenda de Hoy, tema propio con intro de estrella árabe, 8 idiomas. Fuentes en `docs/fuentes-dubai.md`.
 - 02/12 · #274 · Estambul, ciudad 16: 315 lugares ubicados con OpenStreetMap y Wikipedia (imperdibles, comer, hammams, islas, supermercados y almacenes), niveles de precio completos, 96 fotos revisadas, ayuda y agenda de Hoy, tema propio con intro de Santa Sofía y tulipanes, 8 idiomas. Fuentes en `docs/fuentes-estambul.md`.
-- 02/12 · #272 · Nueva York, ciudad 15: 237 lugares ubicados con OpenStreetMap en 9 zonas de Manhattan y los otros 4 distritos, 10 grupos de líneas de subte con 579 estaciones, ayuda (policía, hospitales, 6 consulados), "Hoy" con agenda fija, traducciones a los 7 idiomas, fotos de 154 lugares revisadas, tema propio (verde de la Estatua de la Libertad) e intro con rascacielos y manzanas. Arreglado de paso: el conversor de monedas fallaba en una ciudad que usa dólares.
 
 ## Decidido
 

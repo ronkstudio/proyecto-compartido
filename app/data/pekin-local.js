@@ -84,7 +84,9 @@
         ["Trip.com", "Pasajes de tren, hoteles y entradas, en inglés.", 681752345, "ctrip.english"]
       ]],
       ["🛟", "Para estar tranquilo", [
-        ["IQAir AirVisual", "La calidad del aire, para saber si conviene usar barbijo.", 1048912974, "com.airvisual"],
+        ["IQAir AirVisual", "La calidad del aire, para saber si conviene usar barbijo.", 1048912974, "com.airvisual"]
+      ]],
+      ["🗣️", "Para traducir", [
         ["Pleco", "Diccionario de chino: traduce carteles con la cámara.", 341922306, "com.pleco.chinesesystem"]
       ]]
     ],

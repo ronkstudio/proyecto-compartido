@@ -88,11 +88,13 @@
         ["Uber", "Taxis y autos con chofer.", 368677368, "com.ubercab"]
       ]],
       ["🛟", "Para estar tranquilo", [
-        ["Safety tips", "La app oficial con alertas de terremotos, tifones y otras emergencias, en varios idiomas.", 858357174, "jp.co.rcsc.safetyTips.android"],
-        ["Google Translate", "Traduce carteles y menús con la cámara.", 414706506, "com.google.android.apps.translate"]
+        ["Safety tips", "La app oficial con alertas de terremotos, tifones y otras emergencias, en varios idiomas.", 858357174, "jp.co.rcsc.safetyTips.android"]
       ]],
       ["💬", "Para comunicarte", [
         ["LINE", "La app de mensajes que se usa en Japón.", 443904275, "jp.naver.line.android"]
+      ]],
+      ["🗣️", "Para traducir", [
+        ["Google Traductor", "Para hablar con quien no habla tu idioma: traduce lo que decís, textos y carteles con la cámara.", 414706506, "com.google.android.apps.translate"]
       ]]
     ],
     /* Paros y cortes: dónde fijarse antes de salir. Revisadas el 19/11/2026. */
