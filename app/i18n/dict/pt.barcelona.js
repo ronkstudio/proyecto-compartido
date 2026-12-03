@@ -278,7 +278,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Modernista": "Modernista",
 "2 joyas del modernismo": "2 joias do modernismo",
 "Modernismo": "Modernismo",
-"Pies en la arena": "Pés na areia",
 "La hora del vermut": "A hora do vermute",
 "Una vermutería": "Uma vermuteria",
 "Barcelonés honorario": "Barcelonês honorário",
