@@ -106,9 +106,16 @@ window.CITY_DATA.cdmx = {
   /* ───────────── SEGURIDAD ───────────── */
   /* Wikivoyage: Mexico City. Número 911: Wikipedia en inglés (9-1-1). Leídos el 3/12/2026. */
   emergencies: [
-    { n: "911", t: "Emergencias: policía, bomberos y ambulancia" }
+    { n: "911", t: "Emergencias: policía, bomberos y ambulancia" },
+    { n: "55 5286 7097", t: "Línea de asistencia al turista" },
+    { n: "55 5658 1111", t: "Locatel: información y ayuda de la ciudad" },
+    { n: "089", t: "Denuncia anónima (no es para urgencias)" }
   ],
   safety: [
+    { icon: "🏧", title: "Dinero y cajeros", tone: "warn", items: [
+      "Usá cajeros dentro de bancos o centros comerciales y tapá el teclado al marcar la clave.",
+      "No pierdas de vista tu tarjeta cuando pagás."
+    ] },
     { icon: "✅", title: "Una ciudad enorme", tone: "ok", items: [
       "Las zonas turísticas tienen mucho movimiento y buen transporte.",
       "Cuidá el celular y la billetera, sobre todo en el metro y en las multitudes."

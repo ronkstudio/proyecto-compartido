@@ -84,8 +84,18 @@ window.CITY_EXTRA.cdmx = {
     kiosco: "tienda de abarrotes", almacen: "tienda de abarrotes", tiendita: "tienda de abarrotes", abarrotes: "tienda de abarrotes", supermercado: "supermercado", museo: "museo", museos: "museo", piramides: "arqueología", trajineras: "trajinera"
   },
 
-  /* Calendario: sin fechas con fuente todavía. */
+  /* Calendario: fechas en docs/fuentes-cdmx.md. */
   events: [
+    { m: [2], when: "Febrero", icon: "🎨", name: "Zona Maco", desc: "Una gran feria de arte contemporáneo, con muestras y actividades en distintos puntos de la ciudad." },
+    { m: [3], when: "Mediados de marzo", icon: "🎸", name: "Vive Latino", desc: "Festival de música con grupos mexicanos y de otros países. Las entradas se compran con tiempo." },
+    { m: [4], when: "Principios de abril", icon: "🎭", name: "Festival del Centro Histórico", desc: "Música, danza, teatro y arte en lugares históricos del centro." },
+    { m: [6], when: "Último sábado de junio", icon: "🌈", name: "Marcha del Orgullo", desc: "Una marcha muy concurrida por el centro: hay calles cortadas y mucha gente en el metro." },
+    { m: [7], when: "Mediados de julio", icon: "💐", name: "Feria de las Flores de San Ángel", desc: "Adornos de flores, muestras y conciertos en el barrio de San Ángel." },
+    { m: [8], when: "Cuarto domingo de agosto", icon: "🏃", name: "Maratón de la Ciudad de México", desc: "La carrera corta calles buena parte de la mañana." },
+    { m: [9], when: "15 y 16 de septiembre", icon: "🇲🇽", name: "Fiestas de la Independencia", desc: "El Grito en el Zócalo la noche del 15 y el desfile militar el 16. Hay muchísima gente en el centro." },
+    { m: [10, 11], when: "De mediados de octubre a mediados de noviembre", icon: "💀", name: "Día de Muertos", desc: "Ofrendas, flores de cempasúchil, desfiles y una gran ofrenda en el Zócalo. Reservá alojamiento con tiempo." },
+    { m: [12], when: "12 de diciembre", icon: "🕯️", name: "Día de la Virgen de Guadalupe", desc: "Peregrinos de todo el país llegan a la Basílica de Guadalupe. La zona se llena." },
+    { m: [12], when: "Del 16 al 24 de diciembre", icon: "🪅", name: "Posadas", desc: "Reuniones y fiestas de la temporada navideña, con piñatas y ponche." }
   ],
 
   /* Bloques extra para Info práctica. */

@@ -61,8 +61,12 @@
     /* Alquiler de auto: no conviene dentro de la ciudad. */
     autos: {
       intro: "Dentro de la ciudad conviene el metro, el Metrobús y los viajes por app: el tránsito es muy pesado y estacionar es complicado.",
-      acts: [],
-      tips: ["Antes de manejar, averiguá qué días puede circular el auto que alquilás.",
+      acts: [
+        ["🚗", "Avis México", "https://avis.mx/", "Web oficial para alquilar"],
+        ["🚗", "Sixt México", "https://www.sixt.com.mx/", "Web oficial para alquilar"],
+        ["🚗", "Alamo México", "https://www.alamo.com.mx/", "Web oficial para alquilar"]
+      ],
+      tips: ["En México se maneja por la derecha.", "Antes de manejar, averiguá qué días puede circular el auto que alquilás.",
         "Preguntá en la agencia por el seguro obligatorio y los peajes."]
     },
     /* Apps útiles: número del App Store y nombre en Google Play, los mismos que usan las otras ciudades. */
@@ -72,6 +76,9 @@
         ["DiDi", "Autos con chofer y taxis, suele ser la más barata.", 1362398401, "com.didiglobal.passenger"],
         ["Citymapper", "Cómo llegar en metro, colectivo o a pie, paso a paso.", 469463298, "com.citymapper.app.release"],
         ["Google Maps", "Recorridos en metro, colectivo y a pie.", 585027354, "com.google.android.apps.maps"]
+      ]],
+      ["🍔", "Para pedir comida", [
+        ["Rappi", "Comida y compras a domicilio.", 984044296, "com.grability.rappi"]
       ]],
       ["💬", "Para comunicarse", [
         ["WhatsApp", "La más usada para escribir y llamar.", 310633997, "com.whatsapp"]
@@ -95,7 +102,9 @@
     ["LATAM", "https://www.latamairlines.com/"],
     ["Copa Airlines", "https://www.copaair.com/"],
     ["Avianca", "https://www.avianca.com/"],
-    ["Iberia", "https://www.iberia.com/"]
+    ["Iberia", "https://www.iberia.com/"],
+    ["American Airlines", "https://www.aa.com/"],
+    ["Delta", "https://www.delta.com/"]
     ],
     vueloAeropuertos: "Ciudad de México tiene dos aeropuertos: Benito Juárez (MEX), dentro de la ciudad, y Felipe Ángeles (NLU), lejos, al norte.",
     /* Palabras propias: se habla castellano, pero hay expresiones de México. La frase queda como se dice allá y abajo se explica. */
@@ -108,7 +117,10 @@
     ["Con todo", "Al pedir tacos: con cebolla, cilantro y lo demás"],
     ["Para llevar", "Para llevarte la comida"],
     ["¿Me trae la cuenta?", "Para pedir la cuenta"],
-    ["Necesito un médico.", "En una urgencia"]
+    ["Necesito un médico.", "En una urgencia"],
+    ["¡Aguas!", "¡Cuidado!"],
+    ["¿Neta?", "¿En serio?"],
+    ["¿Me regala un agua?", "Forma común de pedir algo en un local; se paga igual"]
     ],
     /* Aviso de bienvenida: qué hay en Info */
     aviso: ["🛬 Cómo llegar desde el aeropuerto a tu alojamiento", "💳 Cómo pagar el transporte con la tarjeta de movilidad", "🛂 Entrada: qué necesitás según tu pasaporte",

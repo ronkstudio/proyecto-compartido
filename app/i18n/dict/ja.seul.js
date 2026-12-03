@@ -509,7 +509,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Traductor coreano muy usado: traduce texto, voz y carteles con la cámara.": "韓国でよく使われる翻訳アプリ。文字や音声、カメラで看板も翻訳できます。",
 "Seollal (Año Nuevo lunar)": "ソルラル（旧正月）",
 "Tres días de feriado en que muchas familias viajan a sus pueblos: algunos comercios cierran y los trenes y micros se llenan. Los palacios suelen organizar actividades tradicionales.": "3日間の休日で、多くの家族が帰省します。一部の店が閉まり、列車や高速バスは混み合います。王宮では伝統行事が行われることが多いです。",
-"Principios de abril": "4月上旬",
 "Cerezos en flor de Yeouido": "汝矣島（ヨイド）の桜",
 "Las calles junto al parlamento, en la isla de Yeouido, se llenan de cerezos en flor y de gente que sale a pasear.": "汝矣島の国会議事堂そばの通りが桜で彩られ、散歩する人でにぎわいます。",
 "Abril o mayo, antes del cumpleaños de Buda": "4月か5月、釈迦の誕生日の前",

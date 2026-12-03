@@ -16,6 +16,7 @@ window.CITY_ZONES.cdmx = {
     transporte: { name: "Aeropuertos y estaciones", icon: "🚉", color: "#5f3dc4" }
   },
   help: [
+    { id: "i-templo", type: "info", name: "Módulo de información turística (Templo Mayor)", address: "Plaza Seminario, Centro Histórico", ll: [19.43500, -99.13200] },
     { id: "p-aux", type: "policia", name: "Policía Auxiliar", address: "Avenida Insurgentes Norte", ll: [19.45358, -99.15230],
       note: "Para una urgencia llamá al 911." },
     { id: "s-abc", type: "salud", name: "Hospital ABC (Observatorio)", address: "Avenida Observatorio", ll: [19.40114, -99.20472],
@@ -38,6 +39,9 @@ window.CITY_ZONES.cdmx = {
     { id: "c-cn", type: "consul", name: "Embajada de China", address: "Avenida San Jerónimo", ll: [19.33603, -99.19720] },
     { id: "c-jp", type: "consul", name: "Embajada de Japón", address: "Paseo de la Reforma", ll: [19.42626, -99.17081] },
     { id: "c-ca", type: "consul", name: "Embajada de Canadá", address: "Schiller, Polanco", ll: [19.42897, -99.18609] },
+    { id: "c-co", type: "consul", name: "Embajada de Colombia", address: "Paseo de la Reforma 412, Juárez", ll: [19.42478, -99.17087],
+      note: "Confirmá la dirección en su web oficial antes de ir." },
+    { id: "c-pe", type: "consul", name: "Embajada del Perú", address: "Paseo de la Reforma", ll: [19.39589, -99.23893] },
     { id: "t-mex", type: "transporte", name: "Aeropuerto Benito Juárez (MEX)", address: "Venustiano Carranza", ll: [19.43423, -99.07331],
       note: "El aeropuerto principal. Fijate de qué terminal sale tu vuelo." },
     { id: "t-tapo", type: "transporte", name: "Terminal de Autobuses de Oriente (TAPO)", address: "Calzada Ignacio Zaragoza", ll: [19.43007, -99.11228],

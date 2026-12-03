@@ -612,3 +612,48 @@
 612|parc d'attractions
 613|Consultez la programmation.
 614|Consultez le programme sur son site.
+615|Ligne d'assistance aux touristes
+616|Locatel : informations et aide de la ville
+617|Signalement anonyme (pas pour les urgences)
+618|Argent et distributeurs
+619|Utilisez les distributeurs dans les banques ou les centres commerciaux et cachez le clavier en tapant votre code.
+620|Ne perdez pas votre carte de vue quand vous payez.
+621|Avis Mexique
+622|Sixt Mexique
+623|Alamo Mexique
+624|Au Mexique, on roule à droite.
+625|Attention !
+626|Sérieux ?
+627|Façon courante de demander quelque chose dans un commerce ; on paie quand même
+628|Kiosque d'information touristique (Templo Mayor)
+629|Vérifiez l'adresse sur son site officiel avant d'y aller.
+630|Ambassade du Pérou
+631|Zona Maco
+632|Une grande foire d'art contemporain, avec expositions et activités dans plusieurs lieux de la ville.
+633|Mi-mars
+634|Vive Latino
+635|Festival de musique avec des groupes mexicains et étrangers. Achetez les billets à l'avance.
+636|Festival du Centre historique
+637|Musique, danse, théâtre et art dans des lieux historiques du centre.
+638|Dernier samedi de juin
+639|Une marche très suivie dans le centre : rues fermées et métro bondé.
+640|Mi-juillet
+641|Foire aux fleurs de San Ángel
+642|Décorations florales, expositions et concerts dans le quartier de San Ángel.
+643|Quatrième dimanche d'août
+644|Marathon de Mexico
+645|La course ferme des rues une bonne partie de la matinée.
+646|15 et 16 septembre
+647|Fêtes de l'Indépendance
+648|Le « Grito » sur le Zócalo le soir du 15 et le défilé militaire le 16. Le centre est noir de monde.
+649|De mi-octobre à mi-novembre
+650|Jour des Morts
+651|Autels, œillets d'Inde, défilés et une grande offrande sur le Zócalo. Réservez votre hébergement tôt.
+652|12 décembre
+653|Fête de la Vierge de Guadalupe
+654|Des pèlerins de tout le pays affluent à la basilique de Guadalupe. Le quartier est bondé.
+655|Du 16 au 24 décembre
+656|Posadas
+657|Réunions et fêtes de la période de Noël, avec piñatas et punch aux fruits.
+658|Pour commander à manger
+659|Livraison de repas et de courses.

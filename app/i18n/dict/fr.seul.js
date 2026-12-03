@@ -509,7 +509,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Traductor coreano muy usado: traduce texto, voz y carteles con la cámara.": "Traducteur coréen très utilisé : traduit le texte, la voix et les panneaux avec l'appareil photo.",
 "Seollal (Año Nuevo lunar)": "Seollal (Nouvel An lunaire)",
 "Tres días de feriado en que muchas familias viajan a sus pueblos: algunos comercios cierran y los trenes y micros se llenan. Los palacios suelen organizar actividades tradicionales.": "Trois jours fériés pendant lesquels de nombreuses familles rentrent dans leur village : certains commerces ferment et les trains et cars sont pleins. Les palais organisent souvent des activités traditionnelles.",
-"Principios de abril": "Début avril",
 "Cerezos en flor de Yeouido": "Cerisiers en fleurs de Yeouido",
 "Las calles junto al parlamento, en la isla de Yeouido, se llenan de cerezos en flor y de gente que sale a pasear.": "Les rues près du Parlement, sur l'île de Yeouido, se couvrent de cerisiers en fleurs et de promeneurs.",
 "Abril o mayo, antes del cumpleaños de Buda": "Avril ou mai, avant l'anniversaire de Bouddha",
