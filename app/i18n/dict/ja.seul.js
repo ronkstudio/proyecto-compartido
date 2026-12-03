@@ -495,5 +495,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Mirá en la cartelera si la función tiene subtítulos en inglés.": "上映に英語字幕があるか、上映案内で確認しましょう。",
 "Un cine en Dongdaemun. Ubicación y tipo tomados de OpenStreetMap; el nivel de precio es una estimación por el tipo de lugar y la zona.": "東大門にある映画館。位置と種類はOpenStreetMapより。価格帯は施設の種類とエリアからの推定です。",
 "Un cine en Hongdae. Ubicación y tipo tomados de OpenStreetMap; el nivel de precio es una estimación por el tipo de lugar y la zona.": "弘大にある映画館。位置と種類はOpenStreetMapより。価格帯は施設の種類とエリアからの推定です。",
-"Un cine en Jongno e Insadong. Ubicación y tipo tomados de OpenStreetMap; el nivel de precio es una estimación por el tipo de lugar y la zona.": "鍾路・仁寺洞にある映画館。位置と種類はOpenStreetMapより。価格帯は施設の種類とエリアからの推定です。"
+"Un cine en Jongno e Insadong. Ubicación y tipo tomados de OpenStreetMap; el nivel de precio es una estimación por el tipo de lugar y la zona.": "鍾路・仁寺洞にある映画館。位置と種類はOpenStreetMapより。価格帯は施設の種類とエリアからの推定です。",
+"Bares, música en vivo y clubes": "バー、ライブ音楽、クラブ"
 });

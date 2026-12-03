@@ -495,5 +495,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Mirá en la cartelera si la función tiene subtítulos en inglés.": "Vérifiez dans le programme si la séance est sous-titrée en anglais.",
 "Un cine en Dongdaemun. Ubicación y tipo tomados de OpenStreetMap; el nivel de precio es una estimación por el tipo de lugar y la zona.": "Un cinéma à Dongdaemun. Emplacement et type tirés d'OpenStreetMap ; le niveau de prix est une estimation selon le type de lieu et le quartier.",
 "Un cine en Hongdae. Ubicación y tipo tomados de OpenStreetMap; el nivel de precio es una estimación por el tipo de lugar y la zona.": "Un cinéma à Hongdae. Emplacement et type tirés d'OpenStreetMap ; le niveau de prix est une estimation selon le type de lieu et le quartier.",
-"Un cine en Jongno e Insadong. Ubicación y tipo tomados de OpenStreetMap; el nivel de precio es una estimación por el tipo de lugar y la zona.": "Un cinéma à Jongno et Insadong. Emplacement et type tirés d'OpenStreetMap ; le niveau de prix est une estimation selon le type de lieu et le quartier."
+"Un cine en Jongno e Insadong. Ubicación y tipo tomados de OpenStreetMap; el nivel de precio es una estimación por el tipo de lugar y la zona.": "Un cinéma à Jongno et Insadong. Emplacement et type tirés d'OpenStreetMap ; le niveau de prix est une estimation selon le type de lieu et le quartier.",
+"Bares, música en vivo y clubes": "Bars, concerts et clubs"
 });

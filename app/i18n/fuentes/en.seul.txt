@@ -506,120 +506,121 @@
 506|A cinema in Dongdaemun. Location and type taken from OpenStreetMap; the price level is an estimate based on the type of place and the area.
 507|A cinema in Hongdae. Location and type taken from OpenStreetMap; the price level is an estimate based on the type of place and the area.
 508|A cinema in Jongno and Insadong. Location and type taken from OpenStreetMap; the price level is an estimate based on the type of place and the area.
-509|Tours and experiences
-510|Outside the centre
-511|Good for a day visit.
-512|The essentials if you only have one day.
-513|Day 1 · morning
-514|Day 1 · midday
-515|Day 1 · afternoon
-516|Day 1 · evening
-517|Day 2 · morning
-518|Day 2 · afternoon
-519|Day 2 · evening
-520|Day 3 · morning
-521|Day 3 · afternoon
-522|Day 3 · evening
-523|The best without paying for tickets.
-524|A day designed for kids.
-525|Metro
-526|Lots of routes
-527|Weather
-528|Police
-529|Fire brigade and ambulance
-530|Still, take care of your phone and wallet as in any big city.
-531|Fake websites
-532|Use only the official government website for formalities.
-533|Money exchange
-534|Eating like a local
-535|For sharing
-536|Spring and autumn
-537|Toilets
-538|Palaces
-539|Markets
-540|Official airport website
-541|Only take a taxi at the official rank or via an app: don't accept offers of a ride inside the terminal.
-542|One of the country's mobile operators
-543|Another of the mobile operators
-544|The easiest option is a travel eSIM bought before you leave: it keeps you connected as soon as you land.
-545|Always check the official website: lines and fares change over time.
-546|If you want to drive, check on the official government website which licence visitors are required to have.
-547|Ask the agency how tolls are charged.
-548|How to get there by metro, bus or on foot, step by step.
-549|Routes by metro, bus and on foot.
-550|To communicate
-551|Translates signs and menus with the camera.
-552|Closures, heavy rain and shutdowns in the day's news.
-553|⭐ Highlights of the week. For more plans, check the official event calendars: confirm before you go.
-554|Hello
-555|Thank you
-556|Please
-557|How much does this cost?
-558|Where is the toilet?
-559|I don't understand
-560|Help!
-561|🛂 Entry: what you need depending on your passport
-562|Tourist help
-563|Hospitals
-564|Consulates
-565|Airports and stations
-566|Embassy of Argentina
-567|Embassy of Brazil
-568|Embassy of Chile
-569|Embassy of Peru
-570|Embassy of Colombia
-571|Embassy of Mexico
-572|Embassy of Uruguay
-573|Embassy of Spain
-574|Embassy of Italy
-575|Embassy of Portugal
-576|Embassy of the United States
-577|Embassy of China
-578|Embassy of Japan
-579|Medical and fire emergencies.
-580|Pharmacies nearby, on the map.
-581|Finds embassies on the map.
-582|Toilet
-583|Museum buff
-584|Museums and art
-585|From market to market
-586|Markets and streets
-587|Close to the sky
-588|2 viewpoints
-589|Tours and viewpoints
-590|Valid passport and a copy on your phone
-591|Buy a travel eSIM or activate roaming
-592|Download this guide before leaving
-593|Day trips
-594|shopping mall
-595|Emergencies
-596|Medication
-597|Travel with insurance that covers medical care abroad.
-598|The guide includes places with a source: Wikipedia, OpenStreetMap and official websites. Each entry says where it comes from.
-599|We use levels ($ to $$$$) instead of amounts because prices change often. In many places the level is an estimate, and this is stated.
-600|galleries
-601|cafés
-602|Respect the masses.
-603|Wear clothes that cover shoulders and knees.
-604|contemporary art
-605|Book ahead.
-606|Book on their official website.
-607|Food markets
-608|street food
-609|international cuisine
-610|Cafés and breakfast
-611|live music
-612|mountain
-613|guided tour
-614|cable car
-615|theme park
-616|full day
-617|water park
-618|Luxury hotels
-619|Hostels and budget hotels
-620|Check the reviews and the location on the map before booking.
-621|Hotels
-622|ski
-623|Cinemas and shows
-624|Check the program on its website.
-625|show
+509|Bars, live music and clubs
+510|Tours and experiences
+511|Outside the centre
+512|Good for a day visit.
+513|The essentials if you only have one day.
+514|Day 1 · morning
+515|Day 1 · midday
+516|Day 1 · afternoon
+517|Day 1 · evening
+518|Day 2 · morning
+519|Day 2 · afternoon
+520|Day 2 · evening
+521|Day 3 · morning
+522|Day 3 · afternoon
+523|Day 3 · evening
+524|The best without paying for tickets.
+525|A day designed for kids.
+526|Metro
+527|Lots of routes
+528|Weather
+529|Police
+530|Fire brigade and ambulance
+531|Still, take care of your phone and wallet as in any big city.
+532|Fake websites
+533|Use only the official government website for formalities.
+534|Money exchange
+535|Eating like a local
+536|For sharing
+537|Spring and autumn
+538|Toilets
+539|Palaces
+540|Markets
+541|Official airport website
+542|Only take a taxi at the official rank or via an app: don't accept offers of a ride inside the terminal.
+543|One of the country's mobile operators
+544|Another of the mobile operators
+545|The easiest option is a travel eSIM bought before you leave: it keeps you connected as soon as you land.
+546|Always check the official website: lines and fares change over time.
+547|If you want to drive, check on the official government website which licence visitors are required to have.
+548|Ask the agency how tolls are charged.
+549|How to get there by metro, bus or on foot, step by step.
+550|Routes by metro, bus and on foot.
+551|To communicate
+552|Translates signs and menus with the camera.
+553|Closures, heavy rain and shutdowns in the day's news.
+554|⭐ Highlights of the week. For more plans, check the official event calendars: confirm before you go.
+555|Hello
+556|Thank you
+557|Please
+558|How much does this cost?
+559|Where is the toilet?
+560|I don't understand
+561|Help!
+562|🛂 Entry: what you need depending on your passport
+563|Tourist help
+564|Hospitals
+565|Consulates
+566|Airports and stations
+567|Embassy of Argentina
+568|Embassy of Brazil
+569|Embassy of Chile
+570|Embassy of Peru
+571|Embassy of Colombia
+572|Embassy of Mexico
+573|Embassy of Uruguay
+574|Embassy of Spain
+575|Embassy of Italy
+576|Embassy of Portugal
+577|Embassy of the United States
+578|Embassy of China
+579|Embassy of Japan
+580|Medical and fire emergencies.
+581|Pharmacies nearby, on the map.
+582|Finds embassies on the map.
+583|Toilet
+584|Museum buff
+585|Museums and art
+586|From market to market
+587|Markets and streets
+588|Close to the sky
+589|2 viewpoints
+590|Tours and viewpoints
+591|Valid passport and a copy on your phone
+592|Buy a travel eSIM or activate roaming
+593|Download this guide before leaving
+594|Day trips
+595|shopping mall
+596|Emergencies
+597|Medication
+598|Travel with insurance that covers medical care abroad.
+599|The guide includes places with a source: Wikipedia, OpenStreetMap and official websites. Each entry says where it comes from.
+600|We use levels ($ to $$$$) instead of amounts because prices change often. In many places the level is an estimate, and this is stated.
+601|galleries
+602|cafés
+603|Respect the masses.
+604|Wear clothes that cover shoulders and knees.
+605|contemporary art
+606|Book ahead.
+607|Book on their official website.
+608|Food markets
+609|street food
+610|international cuisine
+611|Cafés and breakfast
+612|live music
+613|mountain
+614|guided tour
+615|cable car
+616|theme park
+617|full day
+618|water park
+619|Luxury hotels
+620|Hostels and budget hotels
+621|Check the reviews and the location on the map before booking.
+622|Hotels
+623|ski
+624|Cinemas and shows
+625|Check the program on its website.
+626|show

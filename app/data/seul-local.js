@@ -22,7 +22,7 @@
     rutaEj2: "Ej.: Myeongdong, Itaewon, Gangnam…",
     aerolineasEj: "Ej.: Korean Air, Asiana, Aerolíneas Argentinas…",
     atajos: [["Palacios", { q: "palacio" }], ["Mercados", { q: "mercado" }]],
-    moneda: { codigo: "KRW", nombre: "Won surcoreano", plural: "wones", aria: "Monto en wones", formato: "ko-KR" },
+    moneda: { codigo: "KRW", nombre: "Won surcoreano", plural: "wones", aria: "Monto en wones", formato: "en-US" },
     centro: { q: "Seoul City Hall", label: "Hasta el centro (City Hall)" },
     /* Recién llegado */
     aeropuertos: [

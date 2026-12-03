@@ -495,5 +495,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Mirá en la cartelera si la función tiene subtítulos en inglés.": "请在排片表中查看该场次是否有英文字幕。",
 "Un cine en Dongdaemun. Ubicación y tipo tomados de OpenStreetMap; el nivel de precio es una estimación por el tipo de lugar y la zona.": "东大门的一家电影院。位置和类型取自OpenStreetMap；价格水平是根据场所类型和区域估计的。",
 "Un cine en Hongdae. Ubicación y tipo tomados de OpenStreetMap; el nivel de precio es una estimación por el tipo de lugar y la zona.": "弘大的一家电影院。位置和类型取自OpenStreetMap；价格水平是根据场所类型和区域估计的。",
-"Un cine en Jongno e Insadong. Ubicación y tipo tomados de OpenStreetMap; el nivel de precio es una estimación por el tipo de lugar y la zona.": "钟路和仁寺洞的一家电影院。位置和类型取自OpenStreetMap；价格水平是根据场所类型和区域估计的。"
+"Un cine en Jongno e Insadong. Ubicación y tipo tomados de OpenStreetMap; el nivel de precio es una estimación por el tipo de lugar y la zona.": "钟路和仁寺洞的一家电影院。位置和类型取自OpenStreetMap；价格水平是根据场所类型和区域估计的。",
+"Bares, música en vivo y clubes": "酒吧、现场音乐和夜店"
 });
