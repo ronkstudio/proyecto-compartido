@@ -477,9 +477,9 @@
 477|Combine it with a visit to the station.
 478|A museum in the Archaeological Museums complex, opposite the main building.
 479|It is part of the same route.
-480|A park in the Moda neighborhood, on the Asian coast, for walking by the Sea of Marmara. Location and type taken from OpenStreetMap.
+480|A park in the Moda neighborhood, on the Asian coast, for walking by the Sea of Marmara.
 481|Combine it with a walk along the coastal promenade and a stop at a neighborhood café.
-482|A park next to the Fenerbahçe coast, on the Asian side. Location and type taken from OpenStreetMap.
+482|A park next to the Fenerbahçe coast, on the Asian side.
 483|It is near the Kalamış and Fenerbahçe marinas, so it can be combined with a walk along the coast.
 484|A contemporary Istanbul restaurant known for its "new Anatolian" cuisine, with views of the city.
 485|For special occasions: book ahead on its official website.
@@ -494,34 +494,34 @@
 494|Ottoman cuisine
 495|The nickname of the Lale restaurant, in Sultanahmet, a classic place in the historic center.
 496|It is right in the tourist circuit: compare it with alternatives on side streets.
-497|A fish and seafood restaurant in Istanbul, a port city. Location and type taken from OpenStreetMap.
+497|A fish and seafood restaurant in Istanbul, a port city.
 498|Ask for the fish of the day and ask how they prepare it; confirm the price level on its website before going.
-499|A Turkish cuisine restaurant (kebabs, ocakbaşı and traditional dishes). Location and type taken from OpenStreetMap.
+499|A Turkish cuisine restaurant (kebabs, ocakbaşı and traditional dishes).
 500|At an ocakbaşı you eat in front of the grill; check its website for the current menu.
 501|Pides, döner and lokantas
-502|A place for quick, homestyle Turkish food (döner, pide, köfte or lokanta), the kind that serves a tasty dish without spending much. Location and type taken from OpenStreetMap.
+502|A place for quick, homestyle Turkish food (döner, pide, köfte or lokanta), the kind that serves a tasty dish without spending much.
 503|Lokantas show the dishes of the day in a display case: point at what you want.
 504|Turkish food
-505|A café in central Istanbul, the kind that serves coffee, tea and something sweet for a break. Location and type taken from OpenStreetMap.
+505|A café in central Istanbul, the kind that serves coffee, tea and something sweet for a break.
 506|For a Turkish breakfast or a calm çay; check its website or the map for how it is doing today.
-507|A Turkish cuisine restaurant in central Kadıköy. Location and type taken from OpenStreetMap.
+507|A Turkish cuisine restaurant in central Kadıköy.
 508|You can try several regional dishes; ask at the place.
 509|Bars
-510|A bar in central Istanbul for a drink at night. Location and type taken from OpenStreetMap; the price level is an estimate for the area.
+510|A bar in central Istanbul for a drink at night.
 511|Check its website or social media for which days there is music; the Beyoğlu area is the liveliest.
-512|A pub in central Istanbul for a drink at night. Location and type taken from OpenStreetMap; the price level is an estimate for the area.
+512|A pub in central Istanbul for a drink at night.
 513|Streets and clubs
-514|A pedestrian street in Beyoğlu, in the heart of the bar and restaurant area, with places on the street (OpenStreetMap lists, for example, a fish restaurant). Location and type taken from OpenStreetMap.
+514|A pedestrian street in Beyoğlu, in the heart of the bar and restaurant area, with places on the street.
 515|Walking around costs nothing; if you sit down to eat or have a drink, check the price carefully before ordering.
-516|A street in central Kadıköy, on the Asian coast, surrounded by bars and nightlife spots (OpenStreetMap records several bars on it and on the neighboring streets). Location and type taken from OpenStreetMap.
+516|A street in central Kadıköy, on the Asian coast, surrounded by bars and nightlife spots.
 517|Walking and looking costs nothing; it is an area with a more local atmosphere than Beyoğlu.
-518|A street in the Asmalımescit neighborhood, in Beyoğlu, where OpenStreetMap records bars such as a jazz and blues club. Location and type taken from OpenStreetMap.
+518|A street in the Asmalımescit neighbourhood, in Beyoğlu, with bars, including a jazz and blues club.
 519|It is an area to walk around and choose where to stop; check each place's social media for live music.
-520|A nightclub in the coastal area of Ortaköy, on the Bosphorus. Location and type taken from OpenStreetMap; the price level is an estimate for the area.
+520|A nightclub in the coastal area of Ortaköy, on the Bosphorus.
 521|Coastal clubs often have entry and dress rules: check their social media before going.
-522|A nightclub in the coastal neighborhood of Kuruçeşme, on the Bosphorus. Location and type taken from OpenStreetMap; the price level is an estimate for the area.
+522|A nightclub in the coastal neighborhood of Kuruçeşme, on the Bosphorus.
 523|Check their social media for party days and entry conditions.
-524|A nightclub in Kuruçeşme, on the Bosphorus coast. Location and type taken from OpenStreetMap; the price level is an estimate for the area.
+524|A nightclub in Kuruçeşme, on the Bosphorus coast.
 525|Check their social media to find out when they open and what entry rules they have.
 526|A historic hammam in the heart of Sultanahmet's old town.
 527|Ask beforehand what services each option includes and be wary of anyone who takes you to another hammam.
@@ -535,11 +535,11 @@
 535|It is a few steps from the Grand Bazaar.
 536|A historic Ottoman hammam between the Grand Bazaar and Eminönü, near the Rüstem Pasha mosque.
 537|It combines with a walk through the bazaars.
-538|A boat ride on the Bosphorus departing from Eminönü, with the municipal company Şehir Hatları (OpenStreetMap records its Boğaz turu ticket office on the pier). Location and type taken from OpenStreetMap; the price level is an estimate because it is the municipal company.
+538|A boat ride on the Bosphorus departing from Eminönü, with the municipal company Şehir Hatları.
 539|Check the Şehir Hatları website for the current tour times and departures.
-540|A ferry crossing of the Golden Horn to the Asian coast, from the Eminönü pier, with views of Sultanahmet. Pier location taken from OpenStreetMap; the price level is an estimate because it is public transport.
+540|A ferry crossing of the Golden Horn to the Asian coast, from the Eminönü pier, with views of Sultanahmet.
 541|Check the Şehir Hatları website for current lines and schedules.
-542|A boat ride on the Bosphorus with a private operator whose ticket office is listed on OpenStreetMap, in Karaköy. Location and type taken from OpenStreetMap; the price level is an estimate.
+542|A boat ride on the Bosphorus with a private operator, with a ticket office in Karaköy. The price level is an estimate.
 543|Compare with the municipal company's offer and confirm what it includes before paying.
 544|Walking routes
 545|A walking route through the old town that links places in this guide: Hagia Sophia, the Blue Mosque, the Hippodrome of Constantinople and Gülhane Park. It is a self-guided route, with no guide.
@@ -552,12 +552,12 @@
 552|It has climbs; you can do it in stretches and stop at a café.
 553|Galata
 554|İstiklal
-555|A boat trip from the Kabataş pier to the Princes' Islands, in the Sea of Marmara (the pier is listed in OpenStreetMap). The price level is an estimate because it is public transport.
+555|A boat trip from the Kabataş pier to the Princes' Islands, in the Sea of Marmara. The price level is an estimate because it is public transport.
 556|Check the Şehir Hatları website for current lines and departures before you go.
 557|Marmara
-558|A dinner cruise on the Bosphorus by a private operator whose sales point is listed in OpenStreetMap, near the Kabataş pier. The price level is an estimate based on the type of service.
+558|A dinner cruise on the Bosphorus with a private operator, with a sales point near Kabataş pier. The price level is an estimate based on the type of service.
 559|Compare operators and confirm on their website what is included before paying.
-560|A dinner cruise and yacht rental service on the Bosphorus, whose sales point is listed in OpenStreetMap, near the Kabataş pier. The price level is an estimate based on the type of service.
+560|A dinner cruise and yacht rental service on the Bosphorus, with a sales point near Kabataş pier. The price level is an estimate based on the type of service.
 561|It is a private service: ask for a written quote and check what is included.
 562|A walking route on the Asian side that links the Kadıköy market with the Moda neighborhood and its seaside promenade, all places in this guide. It is a self-guided route, with no guide.
 563|Do it in comfortable shoes and stop for a bite at the market.
@@ -570,33 +570,33 @@
 570|Bring water and comfortable shoes.
 571|A museum in Büyükada dedicated to the past of the Princes' Islands.
 572|A short stop on the island.
-573|An island in the Princes' Islands group, in the Sea of Marmara, with a village and a coast with a public beach. Location taken from OpenStreetMap; the price level is an estimate based on the boat to the island.
+573|An island in the Princes' Islands group, in the Sea of Marmara, with a village and a coast with a public beach.
 574|You get there by boat from the city; check the Şehir Hatları lines.
-575|A public beach (halk plajı) on the island of Kınalıada. Location and type taken from OpenStreetMap.
+575|A public beach (halk plajı) on the island of Kınalıada.
 576|Confirm on the spot whether the area charges a fee; the boat to the island has its own cost.
-577|A mixed deciduous forest next to Istanbul, named after the neighboring village, settled by Serbs brought from Belgrade in 1521 (Wikipedia). Location from OpenStreetMap.
+577|A mixed deciduous forest next to Istanbul, named after the neighboring village, settled by Serbs brought from Belgrade in 1521.
 578|Bring water and comfortable shoes; confirm on the spot which areas are open.
-579|Kilyos is a seaside resort district on the Black Sea, on the European side of Istanbul Province, famous for its beaches (Wikipedia). Location from OpenStreetMap.
+579|Kilyos is a seaside resort district on the Black Sea, on the European side of Istanbul Province, famous for its beaches.
 580|Confirm on the spot whether the beach area charges a fee; the trip from the center takes a while.
 581|Black Sea
-582|Şile is a small town on the Black Sea coast, about 70 km from Istanbul (Wikipedia); the lighthouse is listed in OpenStreetMap. The price level is an estimate based on the cost of a day trip.
+582|Şile is a small town on the Black Sea coast, about 70 km from Istanbul, with a lighthouse. The price level is an estimate for the cost of a day trip.
 583|It is a long trip from the center: look up how to get there and when it is best to head back.
-584|A village in the Beykoz district founded in the 1840s to house Polish refugees; Adampol is its original name (Wikipedia). The price level is an estimate based on the cost of a day trip.
+584|A village in the Beykoz district founded in the 1840s to house Polish refugees; Adampol is its original name. The price level is an estimate based on the cost of a day trip.
 585|It goes well with a walk in the nearby forest; confirm how to get there by public transport.
-586|Ağva is a seaside village in the Şile district, on the Black Sea coast (Wikipedia). The price level is an estimate based on the cost of a day trip.
+586|Ağva is a seaside village in the Şile district, on the Black Sea coast. The price level is an estimate based on the cost of a day trip.
 587|It is far from the center: it is best to leave early and check how to get back.
 588|Long getaways
-589|A freshwater lake between the Gulf of İzmit and the Adapazarı plain; the town of Sapanca became a tourist destination for its natural setting and its closeness to Istanbul (Wikipedia). The price level is an estimate for an overnight getaway.
+589|A freshwater lake between the Gulf of İzmit and the Adapazarı plain; the town of Sapanca became a tourist destination for its natural setting and its closeness to Istanbul. The price level is an estimate for an overnight getaway.
 590|Think of it as a weekend getaway; book accommodation in advance.
-591|A city in northwestern Turkey, the fourth most populous in the country (Wikipedia). The price level is an estimate for an overnight getaway.
+591|A city in northwestern Turkey, the fourth most populous in the country. The price level is an estimate for an overnight getaway.
 592|It is a long trip from Istanbul: check the transport websites to see how to cross the Sea of Marmara.
 593|Ottoman
-594|A city in eastern Thrace, the second capital of the Ottoman Empire from the 1360s until 1453 and a few kilometers from the borders with Greece and Bulgaria (Wikipedia). The price level is an estimate for an overnight getaway.
+594|A city in eastern Thrace, the second capital of the Ottoman Empire from the 1360s until 1453 and a few kilometers from the borders with Greece and Bulgaria. The price level is an estimate for an overnight getaway.
 595|It is close to the border: bring your passport and check how to get there from Istanbul.
-596|A mountain in Bursa Province, 2,543 meters high, the highest in the Marmara region (Wikipedia). The price level is an estimate for a trip of several nights.
+596|A mountain in Bursa Province, 2,543 meters high, the highest in the Marmara region. The price level is an estimate for a trip of several nights.
 597|It is a mountain destination: check the weather and the condition of the access roads before you go.
 598|mountain
-599|A national park in the Mudurnu district, Bolu Province, established on June 10, 2022 (Wikipedia). The price level is an estimate for an overnight trip.
+599|A national park in the Mudurnu district, Bolu Province, established on June 10, 2022. The price level is an estimate for an overnight trip.
 600|It is a long outing from Istanbul: plan transport and accommodation ahead of time.
 601|national park
 602|Luxury hotel
@@ -614,11 +614,11 @@
 614|A former wooden mansion, once the Hotel Yeşil Ev, in Sultanahmet, now a boutique hotel.
 615|Book ahead: it is one of the most sought-after hotels in the neighborhood.
 616|Boutique hotels
-617|A hotel in central Istanbul. Location and type taken from OpenStreetMap; the price level is an estimate based on the area and type, so confirm it on its website.
+617|A hotel in central Istanbul.
 618|Check the reviews and the location on the map before booking; book directly on the official website.
 619|Hotels
 620|Hostels
-621|A hostel in central Istanbul for traveling on a small budget. Location and type taken from OpenStreetMap; the price level is an estimate based on the type of accommodation.
+621|A hostel in central Istanbul for traveling on a small budget.
 622|Shopping centers and avenues
 623|A shopping mall in the Levent business district.
 624|For shopping when it rains or when it is hot.
@@ -634,31 +634,31 @@
 634|It is a classic shopping mall of the city.
 635|A shopping street in Istanbul, near the Grand Bazaar.
 636|Haggling is expected; compare prices with the shops in the area.
-637|A branch of the BİM supermarket, a Turkish chain, with water, bread, snacks and the basics to stock up near where you are. Location from OpenStreetMap.
+637|A branch of the BİM supermarket, a Turkish chain, with water, bread, snacks and the basics to stock up near where you are.
 638|In Turkish it is called "market" or "süpermarket": look for it with the near-me button. Check the opening hours on the sign at the door.
-639|A branch of the A101 supermarket, a Turkish chain, with water, bread, snacks and the basics to stock up near where you are. Location from OpenStreetMap.
-640|A branch of the ŞOK supermarket, a Turkish chain, with water, bread, snacks and the basics to stock up near where you are. Location from OpenStreetMap.
-641|A branch of the Migros Jet supermarket, a Turkish chain, with water, bread, snacks and the basics to stock up near where you are. Location from OpenStreetMap.
-642|A neighborhood shop like a büfe, the kind that sells water, snacks, bread and the basics at any hour of the day. Location from OpenStreetMap.
+639|A branch of the A101 supermarket, a Turkish chain, with water, bread, snacks and the basics to stock up near where you are.
+640|A branch of the ŞOK supermarket, a Turkish chain, with water, bread, snacks and the basics to stock up near where you are.
+641|A branch of the Migros Jet supermarket, a Turkish chain, with water, bread, snacks and the basics to stock up near where you are.
+642|A neighborhood shop like a büfe, the kind that sells water, snacks, bread and the basics at any hour of the day.
 643|In Turkey the neighborhood grocery store is called "bakkal" and the kiosk "büfe": they are cheaper than tourist shops for buying water. Look for one with the near-me button.
-644|A neighborhood shop like a grocery store (gıda), the kind that sells water, snacks, bread and the basics at any hour of the day. Location from OpenStreetMap.
-645|A neighborhood shop like a bakkal, the kind that sells water, snacks, bread and the basics at any hour of the day. Location from OpenStreetMap.
-646|A neighborhood shop like a bakkal with a liquor store (tekel), the kind that sells water, snacks, bread and the basics at any hour of the day. Location from OpenStreetMap.
-647|A book market in Beyazıt, next to the Grand Bazaar, with stalls of new, used and antique books. Location and type taken from OpenStreetMap.
+644|A neighborhood shop like a grocery store (gıda), the kind that sells water, snacks, bread and the basics at any hour of the day.
+645|A neighborhood shop like a bakkal, the kind that sells water, snacks, bread and the basics at any hour of the day.
+646|A neighborhood shop like a bakkal with a liquor store (tekel), the kind that sells water, snacks, bread and the basics at any hour of the day.
+647|A book market in Beyazıt, next to the Grand Bazaar, with stalls of new, used and antique books.
 648|Looking is free; if you buy old books, ask carefully which edition it is.
-649|A small covered bazaar of crafts and souvenirs right next to the Blue Mosque, in Sultanahmet. Location and type taken from OpenStreetMap.
+649|A small covered bazaar of crafts and souvenirs right next to the Blue Mosque, in Sultanahmet.
 650|Walking through costs nothing; you can compare prices with the Grand Bazaar before buying.
-651|The market and shopping district in the center of Kadıköy, on the Asian side, with food stalls, spices and local products. Location and type taken from OpenStreetMap.
+651|The market and shopping district in the center of Kadıköy, on the Asian side, with food stalls, spices and local products.
 652|It is a good place to go hungry and try things on the go; looking and strolling cost nothing.
-653|A shopping mall in Altunizade, on the Asian side. Location and type taken from OpenStreetMap; the price level is an estimate based on the type of place.
+653|A shopping mall in Altunizade, on the Asian side.
 654|Check its website for the stores and the mall map.
-655|A long avenue on the Asian side, with shops, cafés and street-front stores. Location and type taken from OpenStreetMap; the price level is an estimate based on the area.
+655|A long avenue on the Asian side, with shops, cafés and street-front stores.
 656|It is best walked in sections; you can combine the walk with a stop at a café.
-657|A shopping mall in the Ataşehir district, on the Asian side. Location and type taken from OpenStreetMap; the price level is an estimate based on the type of place.
+657|A shopping mall in the Ataşehir district, on the Asian side.
 658|Check on its website which brands it has before going all the way there.
-659|A shopping mall in Nişantaşı, the neighborhood of designer-brand stores. Location and type taken from OpenStreetMap; the price level is an estimate based on the area.
+659|A shopping mall in Nişantaşı, the neighborhood of designer-brand stores.
 660|Combine it with a walk through the streets of Nişantaşı.
-661|One of the avenues of Nişantaşı, the neighborhood of designer-brand stores and boutiques. Location and type taken from OpenStreetMap; the price level is an estimate based on the area.
+661|One of the avenues of Nişantaşı, the neighborhood of designer-brand stores and boutiques.
 662|Even if you do not buy anything, it is a nice stroll to look at shop windows and cafés.
 663|Stadiums, ice and pools
 664|The Fenerbahçe football stadium, in Kadıköy, on the Asian side.
@@ -670,31 +670,31 @@
 670|A multipurpose stadium, also called the Kasımpaşa stadium, next to the Golden Horn.
 671|It is a smaller stadium: a good place to see a local match.
 672|Sea, beaches and boating
-673|A seaside promenade in Moda, on the Asian side, for walking, running or watching the sunset over the Marmara. Location taken from OpenStreetMap, where it is listed as a sunset viewing spot.
+673|A seaside promenade in Moda, on the Asian side, for walking, running or watching the sunset over the Marmara.
 674|It is free to enter; at sunset it fills up with people, so it is best to go early if you want a good spot.
-675|An urban beach with a seaside promenade on the Asian coast of Istanbul, in the Caddebostan neighborhood. Location and type taken from OpenStreetMap.
+675|An urban beach with a seaside promenade on the Asian coast of Istanbul, in the Caddebostan neighborhood.
 676|The seaside promenade is free; confirm on the spot whether the beach area charges a fee.
-677|A public beach (halk plajı, in Turkish) on the Marmara coast, in Bostancı. Location and type taken from OpenStreetMap.
+677|A public beach (halk plajı, in Turkish) on the Marmara coast, in Bostancı.
 678|Public areas are usually free, but confirm it on the spot before making your plan.
 679|public
-680|An ice-skating rink of the Istanbul municipality, near the old city walls. Location and type taken from OpenStreetMap; the price level is an estimate because it is a municipal facility.
+680|An ice-skating rink of the Istanbul municipality, near the old city walls.
 681|Check the municipality's website for skating days and sessions before you go.
-682|A municipal ice rink in Zeytinburnu, on the Marmara coast. Location and type taken from OpenStreetMap; the price level is an estimate because it is a municipal facility.
+682|A municipal ice rink in Zeytinburnu, on the Marmara coast.
 683|Check the Zeytinburnu municipality's website to see how to book a session.
-684|A swimming pool of the Istanbul municipality in the Beyoğlu neighborhood. Location and type taken from OpenStreetMap; the price level is an estimate because it is a municipal facility.
+684|A swimming pool of the Istanbul municipality in the Beyoğlu neighborhood.
 685|Find out on its official website the conditions of use for visitors.
-686|A golf course on the Asian side of Istanbul. Location and type taken from OpenStreetMap; the price level is an estimate based on the type of sport.
+686|A golf course on the Asian side of Istanbul.
 687|Book in advance on its website and ask whether they rent equipment.
-688|A marina on the Asian coast of the Marmara, for pleasure boats. Location and type taken from OpenStreetMap; the price level is an estimate based on the type of place.
+688|A marina on the Asian coast of the Marmara, for pleasure boats.
 689|If you want to sail, look on its website for the services it offers visitors.
 690|boating
-691|A marina on the Bosphorus, in the Tarabya neighborhood. Location and type taken from OpenStreetMap; the price level is an estimate based on the type of place.
+691|A marina on the Bosphorus, in the Tarabya neighborhood.
 692|Check on its website whether they offer boat rides or boat rentals.
-693|One of the big marinas on the Asian coast, in the Kalamış bay, with moorings for yachts and sailboats. Location and type taken from OpenStreetMap; the price level is an estimate based on the type of place.
+693|One of the big marinas on the Asian coast, in the Kalamış bay, with moorings for yachts and sailboats.
 694|It is a zone of yachts and restaurants with a view; check its website for visitor services.
-695|A marina next to the Fenerbahçe bay, for yachts and sailboats. Location and type taken from OpenStreetMap; the price level is an estimate based on the type of place.
+695|A marina next to the Fenerbahçe bay, for yachts and sailboats.
 696|Check on its website whether they offer services for people who do not own a boat.
-697|A marina in the İstinye bay, on the Bosphorus. Location and type taken from OpenStreetMap; the price level is an estimate based on the type of place.
+697|A marina in the İstinye bay, on the Bosphorus.
 698|It is close to İstinye Park; check on its website whether there are visitor services.
 699|The largest theater and concert hall dedicated to the performing arts in Turkey, inside the Zorlu Center.
 700|Check the schedule on its official website.
@@ -705,34 +705,34 @@
 705|Check on the official website which shows are on, and book.
 706|A theater founded in 1968 by the Kenter family of actors.
 707|The shows are in Turkish.
-708|A wooded park on the Bosphorus hill, in the Emirgan neighborhood. Location and type taken from OpenStreetMap.
+708|A wooded park on the Bosphorus hill, in the Emirgan neighborhood.
 709|It is a place for a relaxed stroll; bring something to eat or have a drink in one of its cafés.
-710|An urban park between Nişantaşı and Beşiktaş, ideal for a walk or a break from the pace of the center. Location and type taken from OpenStreetMap.
+710|An urban park between Nişantaşı and Beşiktaş, ideal for a walk or a break from the pace of the center.
 711|It is free to enter and close to several central neighborhoods.
-712|A wooded park on the hill above Beşiktaş, next to the Yıldız Palace. Location and type taken from OpenStreetMap.
+712|A wooded park on the hill above Beşiktaş, next to the Yıldız Palace.
 713|Combine it with a visit to the palace and its clock tower.
 714|Cinemas and theaters
-715|A cinema in the Beyoğlu neighborhood, right in the center. Location and type taken from OpenStreetMap; the price level is an estimate based on the type of place.
+715|A cinema in the Beyoğlu neighborhood, right in the center.
 716|Check on its website whether the films have subtitles before buying tickets.
 717|film
-718|A cinema in the Kadıköy neighborhood, on the Asian side. Location and type taken from OpenStreetMap; the price level is an estimate based on the type of place.
+718|A cinema in the Kadıköy neighborhood, on the Asian side.
 719|Check its schedule and the languages of the films before going.
-720|A cinema in the center of Kadıköy. Location and type taken from OpenStreetMap; the price level is an estimate based on the type of place.
+720|A cinema in the center of Kadıköy.
 721|Check on its website which films are showing and in what language.
 722|Amusement parks
-723|An amusement park and entertainment center in the west of the city. Location and type taken from OpenStreetMap; the price level is an estimate based on the type of place.
+723|An amusement park and entertainment center in the west of the city.
 724|It is far from the center: check the website for how to get there and when it opens.
 725|theme park
-726|An activity park designed for kids, located on the Asian side. Location and type taken from OpenStreetMap; the price level is an estimate based on the type of place.
+726|An activity park designed for kids, located on the Asian side.
 727|Check its website for the ages and how tickets are bought.
-728|A theater in the center of Kadıköy, on the Asian coast, listed in OpenStreetMap as a theater and with an opera name. The price level is an estimate based on the type of show.
+728|A theatre in the centre of Kadıköy, on the Asian side. The price level is an estimate based on the type of show.
 729|Check its schedule to see what is on.
-730|A viewpoint with views of the city in the Sapphire skyscraper, in Levent; in OpenStreetMap it is listed as a viewpoint. The price level is an estimate based on the type of place.
+730|An observation deck with city views in the Sapphire skyscraper, in Levent. The price level is an estimate based on the type of place.
 731|Check on its website how to buy tickets and when it opens.
 732|Levent
-733|A theme park of scale models, on the shores of the Golden Horn. Location and type taken from OpenStreetMap; the price level is an estimate based on the type of place.
+733|A theme park of scale models, on the shores of the Golden Horn.
 734|Check on its website how tickets are bought and when it opens.
-735|A dolphinarium near Miniatürk, on the Golden Horn, listed in OpenStreetMap as a zoo. The price level is an estimate based on the type of place.
+735|A dolphinarium near Miniatürk, on the Golden Horn. The price level is an estimate based on the type of place.
 736|Check on its website which shows they offer and how tickets are bought.
 737|Tours and experiences
 738|Colourful houses

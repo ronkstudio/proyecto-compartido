@@ -805,7 +805,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Pedí varias tapas al centro. Los fines de semana hay espera.": "点几份塔帕斯分享。周末要等位。",
 "Andá temprano: lo más pedido se termina.": "早点去：最受欢迎的会卖完。",
 "Llevate pan para el viaje: se conserva bien un par de días.": "带点面包路上吃：能保存两三天。",
-"Los días de cierre varían según la fuente: fijate antes de ir.": "各来源的休息日不一致：去之前确认。",
+"Los días de cierre pueden cambiar: fijate antes de ir.": "休息日可能会变动：出发前请确认。",
 "Queda al lado del Viktoriapark. Confirmá los días de apertura antes de ir.": "就在十字山公园旁边。去之前确认营业日。",
 "Tocá el timbre y esperá. Conviene reservar; adentro se pide no usar el celular.": "按门铃等一下。最好订位；店里请大家不要用手机。",
 "Llegá temprano: es chico y se llena. De ahí podés seguir de bar en bar por la misma calle.": "早点到：店小很快就满。从这里可以沿同一条街逛好几家酒吧。",

@@ -805,7 +805,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Pedí varias tapas al centro. Los fines de semana hay espera.": "Bestell mehrere Tapas zum Teilen. Am Wochenende gibt es Wartezeiten.",
 "Andá temprano: lo más pedido se termina.": "Komm früh: Das Beliebteste ist schnell weg.",
 "Llevate pan para el viaje: se conserva bien un par de días.": "Nimm Brot für die Reise mit: Es hält sich gut ein paar Tage.",
-"Los días de cierre varían según la fuente: fijate antes de ir.": "Die Ruhetage unterscheiden sich je nach Quelle: Schau vorher nach.",
+"Los días de cierre pueden cambiar: fijate antes de ir.": "Die Ruhetage können sich ändern: Informiere dich vorher.",
 "Queda al lado del Viktoriapark. Confirmá los días de apertura antes de ir.": "Direkt am Viktoriapark. Prüf die Öffnungstage vor dem Besuch.",
 "Tocá el timbre y esperá. Conviene reservar; adentro se pide no usar el celular.": "Klingeln und warten. Besser reservieren; drinnen wird gebeten, das Handy nicht zu benutzen.",
 "Llegá temprano: es chico y se llena. De ahí podés seguir de bar en bar por la misma calle.": "Komm früh: Die Bar ist klein und schnell voll. Von dort kannst du in derselben Straße von Bar zu Bar ziehen.",

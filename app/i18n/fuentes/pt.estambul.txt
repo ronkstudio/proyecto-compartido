@@ -477,9 +477,9 @@
 477|Combine com uma visita à estação.
 478|Um museu do complexo dos Museus Arqueológicos, em frente ao edifício principal.
 479|Faz parte do mesmo roteiro.
-480|Um parque no bairro de Moda, na costa asiática, para passear junto ao mar de Mármara. Localização e tipo tirados do OpenStreetMap.
+480|Um parque no bairro de Moda, na costa asiática, para passear junto ao mar de Mármara.
 481|Combine com uma caminhada pelo passeio da costa e uma parada em um café do bairro.
-482|Um parque junto à costa de Fenerbahçe, no lado asiático. Localização e tipo tirados do OpenStreetMap.
+482|Um parque junto à costa de Fenerbahçe, no lado asiático.
 483|Fica perto das marinas de Kalamış e Fenerbahçe, então pode ser combinado com um passeio pela costa.
 484|Um restaurante contemporâneo de Istambul conhecido por sua cozinha "nova anatólia", com vista para a cidade.
 485|Para ocasiões especiais: reserve com antecedência no site oficial.
@@ -494,34 +494,34 @@
 494|cozinha otomana
 495|O apelido do restaurante Lale, em Sultanahmet, um lugar clássico do centro histórico.
 496|Fica em pleno circuito turístico: compare com alternativas de ruas laterais.
-497|Um restaurante de peixes e frutos do mar em Istambul, cidade portuária. Localização e tipo tirados do OpenStreetMap.
+497|Um restaurante de peixes e frutos do mar em Istambul, cidade portuária.
 498|Peça o peixe do dia e pergunte como é preparado; confirme o nível de preço no site antes de ir.
-499|Um restaurante de cozinha turca (kebabs, ocakbaşı e pratos tradicionais). Localização e tipo tirados do OpenStreetMap.
+499|Um restaurante de cozinha turca (kebabs, ocakbaşı e pratos tradicionais).
 500|Em um ocakbaşı você come diante da grelha; consulte o site para o cardápio atual.
 501|Pides, döner e lokantas
-502|Um lugar de comida turca rápida e caseira (döner, pide, köfte ou lokanta), dos que servem um prato gostoso sem gastar muito. Localização e tipo tirados do OpenStreetMap.
+502|Um lugar de comida turca rápida e caseira (döner, pide, köfte ou lokanta), dos que servem um prato gostoso sem gastar muito.
 503|As lokantas mostram os pratos do dia em uma vitrine: aponte o que quiser.
 504|comida turca
-505|Um café do centro de Istambul, dos que servem café, chá e algo doce para uma pausa. Localização e tipo tirados do OpenStreetMap.
+505|Um café do centro de Istambul, dos que servem café, chá e algo doce para uma pausa.
 506|Para um café da manhã turco ou um çay tranquilo; veja no site ou no mapa como está hoje.
-507|Um restaurante de cozinha turca no centro de Kadıköy. Localização e tipo tirados do OpenStreetMap.
+507|Um restaurante de cozinha turca no centro de Kadıköy.
 508|Dá para provar vários pratos regionais; pergunte no local.
 509|Bares
-510|Um bar do centro de Istambul para tomar algo à noite. Localização e tipo tirados do OpenStreetMap; o nível de preço é uma estimativa pela região.
+510|Um bar do centro de Istambul para tomar algo à noite.
 511|Veja no site ou nas redes em que dias há música; a zona de Beyoğlu é a mais movimentada.
-512|Um pub do centro de Istambul para tomar algo à noite. Localização e tipo tirados do OpenStreetMap; o nível de preço é uma estimativa pela região.
+512|Um pub do centro de Istambul para tomar algo à noite.
 513|Ruas e clubes
-514|Uma rua de pedestres de Beyoğlu, no coração da zona de bares e restaurantes, com locais na rua (no OpenStreetMap consta, por exemplo, um restaurante de peixe). Localização e tipo tirados do OpenStreetMap.
+514|Uma rua de pedestres de Beyoğlu, no coração da zona de bares e restaurantes, com locais na rua.
 515|Passear não custa nada; se sentar para comer ou beber algo, confira bem o preço antes de pedir.
-516|Uma rua do centro de Kadıköy, na costa asiática, cercada de bares e locais noturnos (o OpenStreetMap registra vários bares nela e nas ruas vizinhas). Localização e tipo tirados do OpenStreetMap.
+516|Uma rua do centro de Kadıköy, na costa asiática, cercada de bares e locais noturnos.
 517|Caminhar e olhar não custa nada; é uma zona de ambiente mais local que a de Beyoğlu.
-518|Uma rua do bairro de Asmalımescit, em Beyoğlu, onde o OpenStreetMap registra bares como um clube de jazz e blues. Localização e tipo tirados do OpenStreetMap.
+518|Uma rua do bairro de Asmalımescit, em Beyoğlu, com bares, entre eles um clube de jazz e blues.
 519|É uma zona para percorrer a pé e escolher onde parar; veja nas redes de cada local se há música ao vivo.
-520|Uma casa noturna na zona costeira de Ortaköy, no Bósforo. Localização e tipo tirados do OpenStreetMap; o nível de preço é uma estimativa pela região.
+520|Uma casa noturna na zona costeira de Ortaköy, no Bósforo.
 521|Os clubes da costa costumam ter regras de entrada e vestimenta: veja as redes deles antes de ir.
-522|Uma casa noturna no bairro costeiro de Kuruçeşme, no Bósforo. Localização e tipo tirados do OpenStreetMap; o nível de preço é uma estimativa pela região.
+522|Uma casa noturna no bairro costeiro de Kuruçeşme, no Bósforo.
 523|Veja as redes deles para saber os dias de festa e as condições de entrada.
-524|Uma casa noturna em Kuruçeşme, na costa do Bósforo. Localização e tipo tirados do OpenStreetMap; o nível de preço é uma estimativa pela região.
+524|Uma casa noturna em Kuruçeşme, na costa do Bósforo.
 525|Consulte as redes deles para saber quando abrem e quais são as regras de entrada.
 526|Um hammam histórico no coração da cidade antiga de Sultanahmet.
 527|Pergunte antes quais serviços cada opção inclui e desconfie de quem levar você a outro hammam.
@@ -535,11 +535,11 @@
 535|Fica a poucos passos do Grande Bazar.
 536|Um hammam otomano histórico entre o Grande Bazar e Eminönü, perto da mesquita de Rüstem Pasha.
 537|Combina com uma caminhada pelos bazares.
-538|Um passeio de barco pelo Bósforo que sai de Eminönü, com a companhia municipal Şehir Hatları (o OpenStreetMap registra sua bilheteria de Boğaz turu no cais). Localização e tipo tirados do OpenStreetMap; o nível de preço é uma estimativa por ser a companhia municipal.
+538|Um passeio de barco pelo Bósforo que sai de Eminönü, com a companhia municipal Şehir Hatları.
 539|Consulte no site da Şehir Hatları os horários e saídas vigentes do passeio.
-540|Uma travessia de ferry do Corno de Ouro até a costa asiática, saindo do cais de Eminönü, com vistas de Sultanahmet. Localização do cais tirada do OpenStreetMap; o nível de preço é uma estimativa por ser transporte público.
+540|Uma travessia de ferry do Corno de Ouro até a costa asiática, saindo do cais de Eminönü, com vistas de Sultanahmet.
 541|Veja no site da Şehir Hatları as linhas e os horários vigentes.
-542|Um passeio de barco pelo Bósforo de um operador privado cuja bilheteria consta no OpenStreetMap, em Karaköy. Localização e tipo tirados do OpenStreetMap; o nível de preço é uma estimativa.
+542|Um passeio de barco pelo Bósforo de um operador privado, com bilheteria em Karaköy. O nível de preço é uma estimativa.
 543|Compare com a oferta da companhia municipal e confirme o que inclui antes de pagar.
 544|Roteiros a pé
 545|Um roteiro a pé pela cidade antiga que une lugares deste guia: Santa Sofia, a Mesquita Azul, o Hipódromo de Constantinopla e o Parque Gülhane. É um roteiro por conta própria, sem guia.
@@ -552,12 +552,12 @@
 552|Tem subidas; dá para fazer aos poucos e parar em um café.
 553|Gálata
 554|İstiklal
-555|Uma viagem de barco do cais de Kabataş até as Ilhas dos Príncipes, no mar de Mármara (o cais consta no OpenStreetMap). O nível de preço é uma estimativa por ser transporte público.
+555|Uma viagem de barco do cais de Kabataş até as Ilhas dos Príncipes, no mar de Mármara. O nível de preço é uma estimativa por ser transporte público.
 556|Veja no site da Şehir Hatları quais linhas e horários estão em vigor antes de ir.
 557|Mármara
-558|Um cruzeiro com jantar pelo Bósforo, de um operador privado cujo ponto de venda consta no OpenStreetMap, perto do cais de Kabataş. O nível de preço é uma estimativa pelo tipo de serviço.
+558|Um cruzeiro com jantar pelo Bósforo de um operador privado, com ponto de venda perto do píer de Kabataş. O nível de preço é uma estimativa pelo tipo de serviço.
 559|Compare operadores e confirme no site o que está incluído antes de pagar.
-560|Um serviço de cruzeiro com jantar e aluguel de iate pelo Bósforo, cujo ponto de venda consta no OpenStreetMap, perto do cais de Kabataş. O nível de preço é uma estimativa pelo tipo de serviço.
+560|Um serviço de cruzeiro com jantar e aluguel de iate pelo Bósforo, com ponto de venda perto do píer de Kabataş. O nível de preço é uma estimativa pelo tipo de serviço.
 561|É um serviço privado: peça um orçamento por escrito e verifique o que está incluído.
 562|Uma rota a pé pela costa asiática que liga o mercado de Kadıköy ao bairro de Moda e seu calçadão à beira-mar, todos lugares deste guia. É uma rota por conta própria, sem guia.
 563|Faça com calçado confortável e pare para comer algo no mercado.
@@ -570,33 +570,33 @@
 570|Leve água e calçado confortável.
 571|Um museu em Büyükada dedicado ao passado das Ilhas dos Príncipes.
 572|Uma parada curta na ilha.
-573|Uma ilha do grupo das Ilhas dos Príncipes, no mar de Mármara, com um povoado e uma costa com praia pública. Localização tirada do OpenStreetMap; o nível de preço é uma estimativa pelo barco até a ilha.
+573|Uma ilha do grupo das Ilhas dos Príncipes, no mar de Mármara, com um povoado e uma costa com praia pública.
 574|Chega-se de barco a partir da cidade; veja as linhas da Şehir Hatları.
-575|Uma praia pública (halk plajı) na ilha de Kınalıada. Localização e tipo tirados do OpenStreetMap.
+575|Uma praia pública (halk plajı) na ilha de Kınalıada.
 576|Confirme no local se o setor cobra alguma taxa; o barco até a ilha tem seu próprio custo.
-577|Uma floresta mista de árvores de folha caduca colada a Istambul, que leva o nome da aldeia vizinha, povoada por sérvios trazidos de Belgrado em 1521 (Wikipédia). Localização do OpenStreetMap.
+577|Uma floresta mista de árvores de folha caduca colada a Istambul, que leva o nome da aldeia vizinha, povoada por sérvios trazidos de Belgrado em 1521.
 578|Leve água e calçado confortável; confirme no local quais setores estão abertos.
-579|Kilyos é um bairro balneário no mar Negro, do lado europeu da província de Istambul, famoso por suas praias (Wikipédia). Localização do OpenStreetMap.
+579|Kilyos é um bairro balneário no mar Negro, do lado europeu da província de Istambul, famoso por suas praias.
 580|Confirme no local se o setor de praia cobra alguma taxa; a viagem desde o centro leva um tempo.
 581|mar Negro
-582|Şile é uma pequena cidade na costa do mar Negro, a cerca de 70 km de Istambul (Wikipédia); o farol consta no OpenStreetMap. O nível de preço é uma estimativa pelo custo de um passeio de um dia.
+582|Şile é uma pequena cidade na costa do mar Negro, a cerca de 70 km de Istambul, com um farol. O nível de preço é uma estimativa pelo custo de um dia de passeio.
 583|É uma viagem longa desde o centro: pesquise como chegar e quando convém voltar.
-584|Um povoado do distrito de Beykoz fundado na década de 1840 para abrigar refugiados poloneses; Adampol é seu nome original (Wikipédia). O nível de preço é uma estimativa pelo custo de um passeio de um dia.
+584|Um povoado do distrito de Beykoz fundado na década de 1840 para abrigar refugiados poloneses; Adampol é seu nome original. O nível de preço é uma estimativa pelo custo de um passeio de um dia.
 585|Combina bem com uma caminhada pela floresta próxima; confirme como chegar de transporte público.
-586|Ağva é um povoado balneário do distrito de Şile, na costa do mar Negro (Wikipédia). O nível de preço é uma estimativa pelo custo de um passeio de um dia.
+586|Ağva é um povoado balneário do distrito de Şile, na costa do mar Negro. O nível de preço é uma estimativa pelo custo de um passeio de um dia.
 587|Fica longe do centro: convém sair cedo e verificar como voltar.
 588|Escapadas longas
-589|Um lago de água doce entre o golfo de İzmit e a planície de Adapazarı; o povoado de Sapanca virou destino turístico por seu entorno natural e sua proximidade com Istambul (Wikipédia). O nível de preço é uma estimativa para uma escapada com pernoite.
+589|Um lago de água doce entre o golfo de İzmit e a planície de Adapazarı; o povoado de Sapanca virou destino turístico por seu entorno natural e sua proximidade com Istambul. O nível de preço é uma estimativa para uma escapada com pernoite.
 590|Pense nisso como uma escapada de fim de semana; reserve a hospedagem com antecedência.
-591|Uma cidade do noroeste da Turquia, a quarta mais populosa do país (Wikipédia). O nível de preço é uma estimativa para uma escapada com pernoite.
+591|Uma cidade do noroeste da Turquia, a quarta mais populosa do país. O nível de preço é uma estimativa para uma escapada com pernoite.
 592|É uma viagem longa desde Istambul: veja nos sites de transporte como se atravessa o mar de Mármara.
 593|Otomano
-594|Uma cidade da Trácia oriental, segunda capital do Império Otomano desde a década de 1360 até 1453 e a poucos quilômetros das fronteiras com a Grécia e a Bulgária (Wikipédia). O nível de preço é uma estimativa para uma escapada com pernoite.
+594|Uma cidade da Trácia oriental, segunda capital do Império Otomano desde a década de 1360 até 1453 e a poucos quilômetros das fronteiras com a Grécia e a Bulgária. O nível de preço é uma estimativa para uma escapada com pernoite.
 595|Fica perto da fronteira: leve o passaporte e veja como chegar desde Istambul.
-596|Uma montanha da província de Bursa, de 2543 metros, a mais alta da região de Mármara (Wikipédia). O nível de preço é uma estimativa para uma viagem com várias noites.
+596|Uma montanha da província de Bursa, de 2543 metros, a mais alta da região de Mármara. O nível de preço é uma estimativa para uma viagem com várias noites.
 597|É um destino de montanha: verifique o clima e o estado dos acessos antes de ir.
 598|montanha
-599|Um parque nacional no distrito de Mudurnu, província de Bolu, estabelecido em 10 de junho de 2022 (Wikipédia). O nível de preço é uma estimativa para uma viagem com pernoite.
+599|Um parque nacional no distrito de Mudurnu, província de Bolu, estabelecido em 10 de junho de 2022. O nível de preço é uma estimativa para uma viagem com pernoite.
 600|É uma saída longa desde Istambul: planeje o transporte e a hospedagem com tempo.
 601|parque nacional
 602|Hotel de luxo
@@ -614,11 +614,11 @@
 614|Uma antiga mansão de madeira, antes Hotel Yeşil Ev, em Sultanahmet, hoje hotel boutique.
 615|Reserve com antecedência: é um dos hotéis mais procurados do bairro.
 616|Hotéis boutique
-617|Um hotel no centro de Istambul. Localização e tipo tirados do OpenStreetMap; o nível de preço é uma estimativa pela zona e pelo tipo, então confirme no site.
+617|Um hotel no centro de Istambul.
 618|Veja as avaliações e a localização no mapa antes de reservar; reserve direto no site oficial.
 619|Hotéis
 620|Hostels
-621|Um hostel no centro de Istambul para viajar com pouco orçamento. Localização e tipo tirados do OpenStreetMap; o nível de preço é uma estimativa pelo tipo de hospedagem.
+621|Um hostel no centro de Istambul para viajar com pouco orçamento.
 622|Centros e avenidas de compras
 623|Um shopping no bairro de negócios de Levent.
 624|Para fazer compras com chuva ou com calor.
@@ -634,31 +634,31 @@
 634|É um shopping clássico da cidade.
 635|Uma rua comercial de Istambul, perto do Grande Bazar.
 636|Pechincha-se; compare preços com as lojas da região.
-637|Filial do supermercado BİM, uma rede turca, com água, pão, lanches e o básico para se abastecer perto de onde você estiver. Localização do OpenStreetMap.
+637|Filial do supermercado BİM, uma rede turca, com água, pão, lanches e o básico para se abastecer perto de onde você estiver.
 638|Em turco se diz "market" ou "süpermarket": procure com o botão de perto de mim. Veja o horário na placa da porta.
-639|Filial do supermercado A101, uma rede turca, com água, pão, lanches e o básico para se abastecer perto de onde você estiver. Localização do OpenStreetMap.
-640|Filial do supermercado ŞOK, uma rede turca, com água, pão, lanches e o básico para se abastecer perto de onde você estiver. Localização do OpenStreetMap.
-641|Filial do supermercado Migros Jet, uma rede turca, com água, pão, lanches e o básico para se abastecer perto de onde você estiver. Localização do OpenStreetMap.
-642|Uma lojinha de bairro tipo büfe, dessas que vendem água, lanches, pão e o básico a qualquer hora do dia. Localização do OpenStreetMap.
+639|Filial do supermercado A101, uma rede turca, com água, pão, lanches e o básico para se abastecer perto de onde você estiver.
+640|Filial do supermercado ŞOK, uma rede turca, com água, pão, lanches e o básico para se abastecer perto de onde você estiver.
+641|Filial do supermercado Migros Jet, uma rede turca, com água, pão, lanches e o básico para se abastecer perto de onde você estiver.
+642|Uma lojinha de bairro tipo büfe, dessas que vendem água, lanches, pão e o básico a qualquer hora do dia.
 643|Na Turquia o armazém de bairro se chama "bakkal" e a banca "büfe": são mais baratos que os comércios turísticos para comprar água. Procure com o botão de perto de mim.
-644|Uma lojinha de bairro tipo armazém (gıda), dessas que vendem água, lanches, pão e o básico a qualquer hora do dia. Localização do OpenStreetMap.
-645|Uma lojinha de bairro tipo bakkal, dessas que vendem água, lanches, pão e o básico a qualquer hora do dia. Localização do OpenStreetMap.
-646|Uma lojinha de bairro tipo bakkal com loja de bebidas (tekel), dessas que vendem água, lanches, pão e o básico a qualquer hora do dia. Localização do OpenStreetMap.
-647|Um mercado de livros em Beyazıt, junto ao Grande Bazar, com barracas de livros novos, usados e antigos. Localização e tipo tirados do OpenStreetMap.
+644|Uma lojinha de bairro tipo armazém (gıda), dessas que vendem água, lanches, pão e o básico a qualquer hora do dia.
+645|Uma lojinha de bairro tipo bakkal, dessas que vendem água, lanches, pão e o básico a qualquer hora do dia.
+646|Uma lojinha de bairro tipo bakkal com loja de bebidas (tekel), dessas que vendem água, lanches, pão e o básico a qualquer hora do dia.
+647|Um mercado de livros em Beyazıt, junto ao Grande Bazar, com barracas de livros novos, usados e antigos.
 648|Olhar é de graça; se comprar livros antigos, pergunte bem de que edição se trata.
-649|Um pequeno bazar coberto de artesanato e lembranças colado à Mesquita Azul, em Sultanahmet. Localização e tipo tirados do OpenStreetMap.
+649|Um pequeno bazar coberto de artesanato e lembranças colado à Mesquita Azul, em Sultanahmet.
 650|Percorrê-lo não custa nada; você pode comparar preços com o Grande Bazar antes de comprar.
-651|O mercado e bairro comercial do centro de Kadıköy, na costa asiática, com barracas de comida, especiarias e produtos locais. Localização e tipo tirados do OpenStreetMap.
+651|O mercado e bairro comercial do centro de Kadıköy, na costa asiática, com barracas de comida, especiarias e produtos locais.
 652|É um bom lugar para ir com fome e provar coisas pelo caminho; olhar e passear não custa nada.
-653|Um shopping em Altunizade, do lado asiático. Localização e tipo tirados do OpenStreetMap; o nível de preço é uma estimativa pelo tipo de lugar.
+653|Um shopping em Altunizade, do lado asiático.
 654|Veja o site para conhecer as lojas e o mapa do shopping.
-655|Uma avenida longa do lado asiático, com lojas, cafés e comércios na calçada. Localização e tipo tirados do OpenStreetMap; o nível de preço é uma estimativa pela zona.
+655|Uma avenida longa do lado asiático, com lojas, cafés e comércios na calçada.
 656|Percorre-se melhor em trechos; você pode combinar a caminhada com uma parada num café.
-657|Um shopping do distrito de Ataşehir, no lado asiático. Localização e tipo tirados do OpenStreetMap; o nível de preço é uma estimativa pelo tipo de lugar.
+657|Um shopping do distrito de Ataşehir, no lado asiático.
 658|Veja no site quais marcas há antes de ir até lá.
-659|Um shopping em Nişantaşı, o bairro das lojas de grife. Localização e tipo tirados do OpenStreetMap; o nível de preço é uma estimativa pela zona.
+659|Um shopping em Nişantaşı, o bairro das lojas de grife.
 660|Combine com uma caminhada pelas ruas de Nişantaşı.
-661|Uma das avenidas de Nişantaşı, o bairro de lojas de grife e butiques. Localização e tipo tirados do OpenStreetMap; o nível de preço é uma estimativa pela zona.
+661|Uma das avenidas de Nişantaşı, o bairro de lojas de grife e butiques.
 662|Mesmo sem comprar, é um passeio agradável para ver vitrines e cafés.
 663|Estádios, gelo e piscinas
 664|O estádio de futebol do Fenerbahçe, em Kadıköy, no lado asiático.
@@ -670,31 +670,31 @@
 670|Um estádio multiuso, também chamado de estádio Kasımpaşa, junto ao Chifre de Ouro.
 671|É um estádio menor: bom lugar para ver um jogo local.
 672|Mar, praias e náutica
-673|Um calçadão à beira-mar em Moda, na costa asiática, para caminhar, correr ou ver o pôr do sol sobre o Mármara. Localização tirada do OpenStreetMap, onde consta como lugar para ver o pôr do sol.
+673|Um calçadão à beira-mar em Moda, na costa asiática, para caminhar, correr ou ver o pôr do sol sobre o Mármara.
 674|É de acesso livre; no pôr do sol fica cheio de gente, então convém ir com antecedência se quiser um bom lugar.
-675|Uma praia urbana com calçadão à beira-mar na costa asiática de Istambul, no bairro de Caddebostan. Localização e tipo tirados do OpenStreetMap.
+675|Uma praia urbana com calçadão à beira-mar na costa asiática de Istambul, no bairro de Caddebostan.
 676|O calçadão à beira-mar é livre; confirme no local se o setor de praia cobra alguma taxa.
-677|Uma praia pública (halk plajı, em turco) na costa do Mármara, em Bostancı. Localização e tipo tirados do OpenStreetMap.
+677|Uma praia pública (halk plajı, em turco) na costa do Mármara, em Bostancı.
 678|Os setores públicos costumam ser livres, mas confirme no local antes de fazer o plano.
 679|público
-680|Uma pista de patinação no gelo da prefeitura de Istambul, perto das antigas muralhas. Localização e tipo tirados do OpenStreetMap; o nível de preço é uma estimativa por ser um equipamento municipal.
+680|Uma pista de patinação no gelo da prefeitura de Istambul, perto das antigas muralhas.
 681|Veja no site da prefeitura os dias e turnos de patinação antes de ir.
-682|Uma pista de gelo municipal em Zeytinburnu, na costa do Mármara. Localização e tipo tirados do OpenStreetMap; o nível de preço é uma estimativa por ser um equipamento municipal.
+682|Uma pista de gelo municipal em Zeytinburnu, na costa do Mármara.
 683|Consulte o site da prefeitura de Zeytinburnu para saber como se reserva o horário.
-684|Uma piscina da prefeitura de Istambul no bairro de Beyoğlu. Localização e tipo tirados do OpenStreetMap; o nível de preço é uma estimativa por ser um equipamento municipal.
+684|Uma piscina da prefeitura de Istambul no bairro de Beyoğlu.
 685|Informe-se no site oficial sobre as condições de uso para visitantes.
-686|Um campo de golfe no lado asiático de Istambul. Localização e tipo tirados do OpenStreetMap; o nível de preço é uma estimativa pelo tipo de esporte.
+686|Um campo de golfe no lado asiático de Istambul.
 687|Reserve com antecedência pelo site e pergunte se alugam equipamento.
-688|Um porto esportivo (marina) na costa asiática do Mármara, para embarcações esportivas. Localização e tipo tirados do OpenStreetMap; o nível de preço é uma estimativa pelo tipo de lugar.
+688|Um porto esportivo (marina) na costa asiática do Mármara, para embarcações esportivas.
 689|Se quiser navegar, procure no site os serviços que oferecem a visitantes.
 690|náutica
-691|Um porto esportivo (marina) no Bósforo, no bairro de Tarabya. Localização e tipo tirados do OpenStreetMap; o nível de preço é uma estimativa pelo tipo de lugar.
+691|Um porto esportivo (marina) no Bósforo, no bairro de Tarabya.
 692|Veja no site se oferecem passeios ou aluguel de embarcações.
-693|Uma das grandes marinas esportivas da costa asiática, na baía de Kalamış, com atracadouros para iates e veleiros. Localização e tipo tirados do OpenStreetMap; o nível de preço é uma estimativa pelo tipo de lugar.
+693|Uma das grandes marinas esportivas da costa asiática, na baía de Kalamış, com atracadouros para iates e veleiros.
 694|É uma zona de iates e restaurantes com vista; consulte o site para os serviços a visitantes.
-695|Um porto esportivo (marina) junto à baía de Fenerbahçe, para iates e veleiros. Localização e tipo tirados do OpenStreetMap; o nível de preço é uma estimativa pelo tipo de lugar.
+695|Um porto esportivo (marina) junto à baía de Fenerbahçe, para iates e veleiros.
 696|Veja no site se oferecem serviços para quem não é dono de embarcação.
-697|Um porto esportivo (marina) na baía de İstinye, no Bósforo. Localização e tipo tirados do OpenStreetMap; o nível de preço é uma estimativa pelo tipo de lugar.
+697|Um porto esportivo (marina) na baía de İstinye, no Bósforo.
 698|Fica perto do İstinye Park; veja no site se há serviços para visitantes.
 699|O maior teatro e sala de concertos dedicado às artes cênicas da Turquia, dentro do Zorlu Center.
 700|Veja a programação no site oficial.
@@ -705,34 +705,34 @@
 705|Veja no site oficial quais espetáculos estão em cartaz e reserve.
 706|Um teatro fundado em 1968 pela família de atores Kenter.
 707|Os espetáculos são em turco.
-708|Um parque arborizado na colina do Bósforo, no bairro de Emirgan. Localização e tipo tirados do OpenStreetMap.
+708|Um parque arborizado na colina do Bósforo, no bairro de Emirgan.
 709|É um lugar para passear com calma; leve algo para comer ou tome algo num dos cafés.
-710|Um parque urbano entre Nişantaşı e Beşiktaş, ideal para passear ou fazer uma pausa do ritmo do centro. Localização e tipo tirados do OpenStreetMap.
+710|Um parque urbano entre Nişantaşı e Beşiktaş, ideal para passear ou fazer uma pausa do ritmo do centro.
 711|É de acesso livre e fica a mão de vários bairros centrais.
-712|Um parque arborizado na colina sobre Beşiktaş, junto ao Palácio de Yıldız. Localização e tipo tirados do OpenStreetMap.
+712|Um parque arborizado na colina sobre Beşiktaş, junto ao Palácio de Yıldız.
 713|Combine com uma visita ao palácio e à sua torre do relógio.
 714|Cinemas e teatros
-715|Um cinema do bairro de Beyoğlu, em pleno centro. Localização e tipo tirados do OpenStreetMap; o nível de preço é uma estimativa pelo tipo de lugar.
+715|Um cinema do bairro de Beyoğlu, em pleno centro.
 716|Veja no site se os filmes têm legendas antes de comprar ingressos.
 717|filme
-718|Um cinema no bairro de Kadıköy, do lado asiático. Localização e tipo tirados do OpenStreetMap; o nível de preço é uma estimativa pelo tipo de lugar.
+718|Um cinema no bairro de Kadıköy, do lado asiático.
 719|Veja a programação e os idiomas dos filmes antes de ir.
-720|Um cinema no centro de Kadıköy. Localização e tipo tirados do OpenStreetMap; o nível de preço é uma estimativa pelo tipo de lugar.
+720|Um cinema no centro de Kadıköy.
 721|Veja no site quais filmes estão em cartaz e em que idioma.
 722|Parques de diversões
-723|Um parque de diversões e centro de entretenimento no oeste da cidade. Localização e tipo tirados do OpenStreetMap; o nível de preço é uma estimativa pelo tipo de lugar.
+723|Um parque de diversões e centro de entretenimento no oeste da cidade.
 724|Fica longe do centro: veja no site como chegar e quando abre.
 725|parque temático
-726|Um parque de atividades pensado para crianças, localizado do lado asiático. Localização e tipo tirados do OpenStreetMap; o nível de preço é uma estimativa pelo tipo de lugar.
+726|Um parque de atividades pensado para crianças, localizado do lado asiático.
 727|Veja o site para saber as idades e como se compram os ingressos.
-728|Um teatro no centro de Kadıköy, na costa asiática, que consta no OpenStreetMap como teatro e com nome de ópera. O nível de preço é uma estimativa pelo tipo de espetáculo.
+728|Um teatro no centro de Kadıköy, na costa asiática. O nível de preço é uma estimativa pelo tipo de espetáculo.
 729|Veja a programação para saber o que está em cartaz.
-730|Um mirante com vista da cidade no arranha-céu Sapphire, em Levent; no OpenStreetMap consta como mirante. O nível de preço é uma estimativa pelo tipo de lugar.
+730|Um mirante com vista da cidade no arranha-céu Sapphire, em Levent. O nível de preço é uma estimativa pelo tipo de lugar.
 731|Veja no site como se compra o ingresso e quando abre.
 732|Levent
-733|Um parque temático de miniaturas, às margens do Chifre de Ouro. Localização e tipo tirados do OpenStreetMap; o nível de preço é uma estimativa pelo tipo de lugar.
+733|Um parque temático de miniaturas, às margens do Chifre de Ouro.
 734|Veja no site como se compram os ingressos e quando abre.
-735|Um golfinário perto do Miniatürk, no Chifre de Ouro, que consta no OpenStreetMap como zoológico. O nível de preço é uma estimativa pelo tipo de lugar.
+735|Um delfinário perto do Miniatürk, no Corno de Ouro. O nível de preço é uma estimativa pelo tipo de lugar.
 736|Veja no site quais espetáculos oferecem e como se compram os ingressos.
 737|Passeios e experiências
 738|Casas coloridas
