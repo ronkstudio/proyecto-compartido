@@ -679,6 +679,45 @@
   }
 }
 
+/* Singapur (tarjeta #280): la ciudad jardín. Verde profundo de las plantas, el violeta de las orquídeas y el agua de Marina Bay. Letra Sora. */
+:root[data-ciudad="singapur"] {
+  --accent: #8a2478;
+  --accent-ink: #ffffff;
+  --bg: #f4f7f3;
+  --brand: #0c3328;
+  --hero-bg: linear-gradient(170deg, #0c3328 0%, #11503f 48%, #17705f 76%, #7a2a70 100%);
+  --hero-glow: radial-gradient(circle, rgba(229, 139, 208, .4), rgba(229, 139, 208, 0) 66%);
+  --hero-motif: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48' viewBox='0 0 48 48' fill='none' stroke='%23fff' stroke-width='1.2'%3E%3Cpath d='M24 46V20M24 22L8 8M24 22L17 5M24 22L31 5M24 22L40 8M6 9Q24-4 42 9'/%3E%3C/svg%3E");
+  --hero-motif-op: .13;
+  --hero-motif-size: 48px 48px;
+  --hero-shadow: rgba(12, 51, 40, .28);
+  --ink: #18201d;
+  --ink-2: #414c47;
+  --ink-3: #5d6963;
+  --line: #d6ded5;
+  --radius: 16px;
+  --serif: "Sora", "Segoe UI", sans-serif;
+  --shadow: 0 1px 0 rgba(12, 51, 40, .08), 0 6px 16px rgba(12, 51, 40, .1);
+  --sun: #e58bd0;
+  --sun-ink: #3c0a33;
+  --surface: #ffffff;
+  --surface-2: #e6ede5;
+}
+@media (prefers-color-scheme: dark) {
+  :root[data-ciudad="singapur"] {
+    --accent: #ee9ada;
+    --accent-ink: #3a0a31;
+    --bg: #0b1512;
+    --brand: #06100d;
+    --ink: #ecf2ee;
+    --ink-2: #c4cec8;
+    --ink-3: #95a29b;
+    --line: #24382f;
+    --surface: #12201b;
+    --surface-2: #1a2d26;
+  }
+}
+
 /* Detalles propios de algunas ciudades */
 /* Buenos Aires: la letra fileteada viene en un solo grosor; no se inventa negrita. */
 :root[data-ciudad="caba"] { font-synthesis: none; }

@@ -41,6 +41,6 @@ window.GUIA_CIUDADES = [
     files: ["estambul", "estambul-coords", "estambul-extra", "estambul-zones", "estambul-lugares", "estambul-hoy", "estambul-local"] },
   { id: "dubai", name: "Dubái", country: "Emiratos Árabes Unidos", flag: "🇦🇪", letra: "Almarai:wght@700;800",
     files: ["dubai", "dubai-coords", "dubai-extra", "dubai-zones", "dubai-lugares", "dubai-hoy", "dubai-local"] },
-  { id: "singapur", name: "Singapur", country: "Singapur", flag: "🇸🇬", letra: "Lexend:wght;700",
+  { id: "singapur", name: "Singapur", country: "Singapur", flag: "🇸🇬", letra: "Sora:wght@600;700",
     files: ["singapur", "singapur-coords", "singapur-extra", "singapur-zones", "singapur-lugares", "singapur-hoy", "singapur-local"] }
 ];
