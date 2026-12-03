@@ -8,6 +8,7 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 
 ## Últimos cambios
 
+- 03/12 · #284 · Ciudad de México, ciudad 20: 236 lugares con ubicación (imperdibles, comer, noche, hoteles, mercados, tiendas de abarrotes, supermercados, excursiones y deportes), 102 fotos revisadas, ayuda, embajadas, Info completa, identidad visual e intro y 8 idiomas.
 - 03/12 · #291 · Consulados que faltaban en Info > Ayuda: Dubái (embajadas en Abu Dabi y consulado de Italia), Nueva York, Singapur y Lisboa. Donde no se pudo verificar la dirección queda una búsqueda en el mapa.
 - 03/12 · #288 · Info completa en Seúl, Singapur, Dubái, Estambul y Nueva York: apps locales (Naver Map, Kakao T, Grab, Careem, BiTaksi, Curb…), agencias de alquiler y consejos para manejar, más aerolíneas y frases, teléfonos de emergencia revisados en webs oficiales (Estambul: el 112 es el número único), consejos contra estafas y calendario con 6 a 8 fiestas por ciudad. Todo en los 8 idiomas.
 - 03/12 · #287 · Las fichas de lugares ya no nombran la fuente: se sacó "Ubicación tomada de OpenStreetMap" y "(Wikipedia)" de 689 textos de Estambul, Dubái, Singapur, Seúl, Roma y Berlín, también en las traducciones. Los 27 que decían algo más se reescribieron a mano.
@@ -17,7 +18,6 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 - 02/12 · #278 · Dubái, ciudad 17: 433 lugares ubicados con OpenStreetMap y Wikipedia (imperdibles, zocos, centros comerciales, comer, hoteles, parques, excursiones al desierto y a los otros emiratos, bakalas y supermercados), niveles de precio completos, 70 fotos revisadas, ayuda y agenda de Hoy, tema propio con intro de estrella árabe, 8 idiomas. Fuentes en `docs/fuentes-dubai.md`.
 - 02/12 · #274 · Estambul, ciudad 16: 315 lugares ubicados con OpenStreetMap y Wikipedia (imperdibles, comer, hammams, islas, supermercados y almacenes), niveles de precio completos, 96 fotos revisadas, ayuda y agenda de Hoy, tema propio con intro de Santa Sofía y tulipanes, 8 idiomas. Fuentes en `docs/fuentes-estambul.md`.
 - 02/12 · #272 · Nueva York, ciudad 15: 237 lugares ubicados con OpenStreetMap en 9 zonas de Manhattan y los otros 4 distritos, 10 grupos de líneas de subte con 579 estaciones, ayuda (policía, hospitales, 6 consulados), "Hoy" con agenda fija, traducciones a los 7 idiomas, fotos de 154 lugares revisadas, tema propio (verde de la Estatua de la Libertad) e intro con rascacielos y manzanas. Arreglado de paso: el conversor de monedas fallaba en una ciudad que usa dólares.
-- 02/12 · #265 · Bangkok suma 11 lugares de todos los días en las zonas turísticas: 6 7-Eleven (Khao San, Maha Rat, Chit Lom, Sukhumvit Soi 4, Talat Noi y Silom) y 5 supermercados (2 Villa Market y 3 Lotus's), y el botón "cerca mío" busca también supermercados.
 
 ## Decidido
 
@@ -65,6 +65,7 @@ Todas tienen la misma estructura: lugares en 9 categorías, mapa con puntos de a
 | Estambul | 315 | Agenda fija (ferrys del Bósforo, Kadıköy, Gran Bazar) | `docs/fuentes-estambul.md` | Fotos de 96 de 315 lugares; estaciones de metro y tranvía (X.stations); consulados (van como búsqueda); celular real, "cerca mío" con permiso real, compartir e impresión real |
 | Singapur | 455 | Agenda fija | `docs/fuentes-singapur.md` | Fotos de 366 lugares; estaciones de metro (X.stations); niveles de precio de comida, noche y hoteles puestos por tipo de local, sin confirmar; celular real |
 | Seúl | 204 | Sin agenda cargada | `docs/fuentes-seul.md` | Pocos lugares en imperdibles $$$ y tours $$$ y $$$$; fotos de 144 lugares; estaciones de metro; embajadas de Francia y Alemania; celular real |
+| Ciudad de México (`cdmx`) | 236 | Agenda fija | `docs/fuentes-cdmx.md` | Fotos de 134 lugares; estaciones de metro; menos de 3 tours en $$, $$$ y $$$$; precios de varios locales estimados; celular real |
 
 La cantidad de lugares se contó el 19/11/2026 desde `data/` (lista `places` de cada ciudad). Las agendas automáticas las baja `.github/workflows/publicar-guia.yml` dos veces por día con los scripts de `herramientas/`. Solo Buenos Aires tiene las 6 capas de zonas del mapa.
 

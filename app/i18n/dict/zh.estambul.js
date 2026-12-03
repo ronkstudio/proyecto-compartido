@@ -159,7 +159,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Tomá taxi solo en la fila oficial frente a las terminales: nunca aceptes a quien te ofrece viaje dentro del edificio.": "只在航站楼前的官方排队处乘出租车:绝对不要接受在大楼里主动揽客的人。",
 "El viaje en taxi desde el aeropuerto de Estambul hasta el centro lleva aproximadamente una hora.": "从伊斯坦布尔机场乘出租车到市中心大约需要一小时。",
 "La tercera gran compañía": "第三家大运营商",
-"Hay wifi en muchos cafés y hoteles.": "很多咖啡馆和酒店都有无线网络。",
 "Las tarjetas sin contacto se aceptan en la mayoría de los lugares.": "大多数地方都接受非接触式银行卡。",
 "Tené algo de efectivo para puestos chicos y bazares.": "带一些现金,用于小摊和集市。",
 "Si el lector de tarjetas te ofrece cobrarte en tu moneda, elegí pagar en liras.": "如果刷卡机提示用你本国的货币扣款,请选择以里拉支付。",

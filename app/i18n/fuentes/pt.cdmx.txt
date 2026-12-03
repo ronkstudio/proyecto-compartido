@@ -1,0 +1,704 @@
+1|Cidade do México
+2|Pirâmides, murais, mercados e tacos a qualquer hora
+3|Centro histórico, museus, bairros e parques
+4|Tacos, cozinha mexicana, mercados e cafés
+5|Cantinas, bares, mariachis e casas noturnas
+6|Trajineras, mirantes e passeios
+7|Pirâmides, povoados e montanhas
+8|Mercados, artesanato, tienditas e supermercados
+9|Futebol, lucha libre, beisebol e corridas
+10|Museus para crianças, parques, cinemas e espetáculos
+11|O coração antigo
+12|O núcleo original da cidade, com o Zócalo, o Templo Mayor, palácios e museus.
+13|Ideal para percorrer a pé; há hostels e hotéis de todo tipo.
+14|Avenida, monumentos e vida noturna
+15|O Paseo de la Reforma, o Anjo da Independência e a colonia Juárez, com a Zona Rosa.
+16|Muito bem conectado, com muitos hotéis.
+17|Roma e Condesa
+18|Cafés, parques e boa comida
+19|Bairros arborizados com muitos cafés, restaurantes, galerias e vida noturna.
+20|Muito procurados para caminhar e sair para comer.
+21|Polanco e Chapultepec
+22|Museus, bosque e luxo
+23|O Bosque de Chapultepec com seus museus, e Polanco, com restaurantes e lojas de luxo.
+24|Hotéis de preço alto.
+25|Coyoacán e San Ángel
+26|Praças, casas coloridas e arte
+27|Bairros tradicionais do sul, com o Museu Frida Kahlo e a Cidade Universitária por perto.
+28|Mais tranquilo, um pouco longe do centro.
+29|Canais, santuários e excursões
+30|Xochimilco, a Basílica de Guadalupe e os bate-voltas: Teotihuacán, Puebla ou Tepoztlán.
+31|Cidade do México em 1 dia
+32|Cidade do México de graça
+33|De oeste a leste pelo centro
+34|Observatorio, Chapultepec, Pantitlán
+35|Do oeste ao centro e ao sul
+36|Cuatro Caminos, Zócalo, Tasqueña
+37|De norte a sul da cidade
+38|Coyoacán, Viveros, Universidad
+39|Pelo oeste, de norte a sul
+40|El Rosario, Auditorio, Barranca del Muerto
+41|Cartão de Mobilidade Integrada (Tarjeta de Movilidad Integrada)
+42|É um cartão recarregável e sem contato para o metrô, o Metrobús, o Tren Ligero, o Cablebús e a Ecobici.
+43|Pergunte nas estações de metrô ou de Metrobús e recarregue com dinheiro.
+44|12 linhas
+45|Cada linha tem seu número ou letra e sua cor. A rede tem 195 estações.
+46|Horário de pico
+47|Fica muito cheio: leve a mochila na frente e cuide do celular.
+48|Metrobús
+49|Faixa exclusiva
+50|É um sistema de ônibus rápidos com linhas numeradas e coloridas. Confira o sentido na plataforma antes de embarcar.
+51|Benito Juárez (MEX)
+52|O principal aeroporto, dentro da cidade.
+53|Felipe Ángeles (NLU)
+54|Fica longe, ao norte, no Estado do México. Confira bem de qual sai o seu voo.
+55|Os aplicativos de transporte são muito usados. Confira a placa antes de entrar.
+56|Táxis de ponto (de sitio)
+57|Os táxis de ponto são os mais seguros. Evite pegar um qualquer na rua à noite.
+58|A cidade fica a mais de 2.000 metros de altitude: no primeiro dia, vá com calma.
+59|É o sistema de bicicletas públicas; pode ser usado com o cartão de mobilidade conforme o seu plano.
+60|Emergências: polícia, bombeiros e ambulância
+61|Uma cidade enorme
+62|As áreas turísticas têm muito movimento e bom transporte.
+63|Cuide do celular e da carteira, principalmente no metrô e em multidões.
+64|Use aplicativos de transporte ou táxis de ponto, principalmente à noite e saindo do aeroporto.
+65|Se o seu aplicativo oferecer um código de verificação para o motorista, ative-o.
+66|Terremotos e chuvas
+67|É uma zona sísmica: se o alerta soar, siga as instruções e as rotas de saída.
+68|As chuvas costumam ser fortes no verão, muitas vezes à tarde.
+69|Para entrar no México
+70|Alguns países entram sem visto, outros podem usar uma autorização eletrônica e os demais precisam de visto. Confira o seu caso no site oficial antes de comprar as passagens.
+71|Peso mexicano (MXN), com o símbolo $.
+72|Em barracas e mercados convém ter notas pequenas; em muitos estabelecimentos dá para pagar com cartão.
+73|Em restaurantes é costume deixar gorjeta: veja se já vem incluída na conta.
+74|Pergunte se o molho é apimentado antes de colocar.
+75|Tienditas
+76|As mercearias de bairro vendem água, petiscos e o básico.
+77|Beba água engarrafada ou filtrada.
+78|Clima e altitude
+79|Ameno o ano todo
+80|Os dias costumam ser amenos e as noites frescas: leve um agasalho.
+81|Sol forte
+82|Por causa da altitude, use protetor solar mesmo com nuvens.
+83|Fala-se espanhol, com muitas palavras próprias do México.
+84|Em mercados e estações costuma haver banheiros pagos: leve moedas.
+85|Passaporte da Cidade do México
+86|Marque os lugares que você conhece e ganhe carimbos: museus, mercados, pirâmides, bairros…
+87|Madrugada na Cidade do México
+88|🌃 Cantinas, mariachis e casas noturnas
+89|Sem estação de metrô por perto: melhor ir de Metrobús ou táxi por aplicativo
+90|O que você procura? Museus, mercados, tacos, mariachis…
+91|Ex.: Zócalo, Colonia Roma, Coyoacán…
+92|Ex.: Polanco, Reforma, Xochimilco…
+93|Ex.: Aeroméxico, Copa, Aerolíneas Argentinas…
+94|pesos mexicanos
+95|Valor em pesos mexicanos
+96|Até o centro (Zócalo)
+97|Do aeroporto Benito Juárez (MEX)
+98|Do aeroporto Felipe Ángeles (NLU)
+99|Aeroporto Benito Juárez (MEX)
+100|Aeroporto Felipe Ángeles (NLU)
+101|Confira bem de qual aeroporto sai o seu voo: Felipe Ángeles fica muito mais longe que Benito Juárez.
+102|Pegue táxi somente nos guichês ou pontos oficiais, ou por aplicativo: não aceite quem oferecer corrida no terminal.
+103|O trânsito é pesado: saia para o aeroporto com bastante antecedência.
+104|Você também pode comprar um chip pré-pago em lojas de celular e de conveniência.
+105|Paga-se com cartão em muitos lugares; em barracas e mercados convém ter dinheiro vivo.
+106|Se a maquininha oferecer cobrar na sua moeda, escolha pagar em pesos mexicanos.
+107|Metrô, Metrobús, aeroportos e aplicativos
+108|O Cartão de Mobilidade Integrada vale no metrô e no Metrobús.
+109|No horário de pico o metrô fica muito cheio: se puder, viaje em outro momento.
+110|Metrô, Metrobús, aeroportos e táxis
+111|Dentro da cidade convêm o metrô, o Metrobús e as corridas por aplicativo: o trânsito é muito pesado e estacionar é complicado.
+112|Antes de dirigir, descubra em quais dias o carro alugado pode circular.
+113|Pergunte na locadora sobre o seguro obrigatório e os pedágios.
+114|Interdições, passeatas e chuvas fortes nas notícias do dia.
+115|Mexico City: site oficial de turismo
+116|A Cidade do México tem dois aeroportos: Benito Juárez (MEX), dentro da cidade, e Felipe Ángeles (NLU), longe, ao norte.
+117|Forma gentil de dizer "o quê?" ou "como?"
+118|Daqui a pouco, não necessariamente agora
+119|Para perguntar se algo é apimentado
+120|Ao pedir tacos: com cebola, coentro e o resto
+121|Para levar a comida para viagem
+122|🛬 Como ir do aeroporto até a sua hospedagem
+123|💳 Como pagar o transporte com o cartão de mobilidade
+124|🌧️ Chuvas fortes no verão e noites frescas
+125|Polícia Auxiliar (Policía Auxiliar)
+126|Em uma emergência, ligue para o 911.
+127|Hospital ABC (Observatorio)
+128|Hospital Español
+129|Hospital General de México
+130|Hospital Ángeles del Pedregal
+131|Médica Sur
+132|Embaixada do Canadá
+133|Terminal de Ônibus do Oriente (TAPO)
+134|Ônibus de longa distância para o leste.
+135|Polícia, bombeiros e ambulância.
+136|Mercearia (tienda de abarrotes)
+137|De bairro em bairro
+138|3 bairros ou ruas
+139|Mercados e feiras
+140|Taco a taco
+141|3 taquerias
+142|Taquerias e antojitos
+143|Chilango honorário
+144|Verificar no site oficial do governo se você precisa de visto ou autorização conforme o seu passaporte
+145|Ir com calma no primeiro dia por causa da altitude
+146|Levar agasalho para a noite e protetor solar para o dia
+147|Comprar e carregar o cartão de mobilidade
+148|Clássicos da cidade
+149|Bairros para caminhar
+150|Zonas arqueológicas
+151|Taquerias
+152|Centro Histórico e Chapultepec
+153|Coyoacán, Roma e Reforma
+154|taqueria
+155|mercearia
+156|O 911 atende polícia, bombeiros e ambulância.
+157|Praças, igrejas e monumentos
+158|A principal praça da cidade, a Plaza de la Constitución, cercada pela catedral e pelo Palácio Nacional.
+159|Costuma haver eventos e montagens: veja o que há antes de ir.
+160|A catedral católica da cidade, no lado norte do Zócalo. É uma igreja em funcionamento.
+161|Respeite as missas e não use flash.
+162|O grande templo de México-Tenochtitlan, com suas ruínas junto ao Zócalo.
+163|Percorra também o museu do sítio: ajuda a entender o que se vê do lado de fora.
+164|Residência oficial e sede do Poder Executivo, no lado leste do Zócalo.
+165|A visita depende da agenda oficial: confirme antes e leve um documento.
+166|Um dos espaços de arte mais importantes do México, iniciado no fim do governo de Porfirio Díaz.
+167|Veja a programação: assistir a um espetáculo lá dentro é outra experiência.
+168|O edifício dos correios do início do século XX, símbolo do Porfiriato.
+169|Continua funcionando como agência dos correios: entre e olhe para cima.
+170|Palácio vice-reinal assim conhecido por sua fachada coberta de azulejos de talavera.
+171|Fica na rua Madero: passe a caminho do Zócalo.
+172|Avenida do centro que vai do Eje Central ao Zócalo.
+173|Fica muito cheia nos fins de semana: cuide dos seus pertences.
+174|Praça pública a noroeste do centro histórico, com os portais dos “evangelistas” (escrivães públicos).
+175|Combine com o Antiguo Colegio de San Ildefonso.
+176|Parques e natureza
+177|Parque do centro que data de 1592, considerado o jardim público mais antigo do México e da América.
+178|Fica ao lado de Bellas Artes: serve para descansar.
+179|Edifício colonial transformado em museu e centro cultural da UNAM.
+180|Não perca os murais dos pátios.
+181|O MUNAL reúne arte mexicana desde a época vice-reinal até a primeira metade do século XX.
+182|Veja também a praça Manuel Tolsá, em frente.
+183|Uma das principais coleções de artes decorativas do México, com mostras de design e fotografia.
+184|O pátio é um bom lugar para uma pausa.
+185|Museu no antigo palácio dos condes de Santiago de Calimaya, a três quadras do Zócalo.
+186|Veja quais exposições temporárias estão em cartaz.
+187|Guarda o mural Sueño de una tarde dominical en la Alameda Central, de Diego Rivera.
+188|Fica em frente à Alameda: a visita é rápida.
+189|Museu dedicado à memória e à tolerância, em frente à Alameda.
+190|Tem conteúdo forte: leve isso em conta se for com crianças.
+191|Museu do centro histórico, na rua Madero.
+192|O terraço dá para as cúpulas do centro: pergunte se está aberto.
+193|cultura popular
+194|Edifício construído entre 1793 e 1807, hoje sede da Biblioteca do México e do Centro de la Imagen.
+195|Ao lado há um mercado de artesanato muito conhecido.
+196|Em Tlatelolco, reúne vestígios pré-hispânicos, um templo vice-reinal e edifícios modernos.
+197|Vá de dia e percorra as ruínas pela passarela.
+198|Um dos museus mais importantes do México e da América, dedicado ao seu legado arqueológico e étnico.
+199|É enorme: escolha duas ou três salas.
+200|Castelo sobre o morro de Chapultepec, a 2.325 metros de altitude, com origem no vice-reinado.
+201|Chega-se a pé, subindo: leve água e calçado confortável.
+202|O maior bosque urbano da América Latina, com museus, lagos e locais históricos.
+203|É dividido em seções: veja qual fica mais perto de você.
+204|Museu de arte contemporânea dentro de Chapultepec, em homenagem a Rufino Tamayo.
+205|Combine com o de Antropologia, que fica perto.
+206|Dedicado à arte mexicana produzida desde a década de 1930.
+207|Tem um jardim de esculturas para percorrer sem pressa.
+208|Museu da Fundação Carlos Slim com mais de 30 séculos de arte americana e europeia.
+209|Comece pelo último andar e desça.
+210|Museu de arte contemporânea da Fundação Jumex, aberto em 2013.
+211|Fica ao lado do Soumaya: visite os dois juntos.
+212|Coleções da biodiversidade do México e do planeta, na segunda seção de Chapultepec.
+213|Boa opção com crianças.
+214|Bairro com embaixadas, hotéis, restaurantes e lojas de luxo, e ruas com nomes de pensadores.
+215|Caminhe pela avenida Masaryk e pelo Parque Lincoln.
+216|A coluna na Reforma inaugurada em 1910 para o centenário da Independência.
+217|Atravesse só pelas faixas de pedestres: a rotatória tem muito trânsito.
+218|A avenida mais emblemática da cidade, traçada na época de Maximiliano.
+219|Em alguns domingos é aberta para bicicletas: confirme antes.
+220|Zona comercial do bairro Juárez com lojas, hotéis, bares, restaurantes e vida noturna.
+221|À noite, circule pelas ruas mais iluminadas.
+222|Bairro com arquitetura variada, do colonial espanhol ao art déco, com museus e galerias.
+223|Percorra as ruas Havre e Marsella.
+224|Bairro do início do século XX, dividido em Roma Norte e Roma Sur.
+225|Percorra a avenida Álvaro Obregón e a praça Río de Janeiro.
+226|Bairro com muitos cafés, livrarias, restaurantes, galerias e vida noturna.
+227|A avenida Ámsterdam, ovalada, é ideal para caminhar.
+228|Parque art déco da Condesa, feito sobre o antigo hipódromo do Jockey Club.
+229|Costuma haver gente passeando com cachorros: bom lugar para observar a vida do bairro.
+230|Parque público entre os bairros Roma e Condesa.
+231|Fica a poucas quadras do Parque México.
+232|O MODO conta histórias com objetos do cotidiano no México, numa casa art nouveau.
+233|Veja qual mostra está em cartaz antes de ir: elas mudam.
+234|Grande biblioteca junto à estação Buenavista, muito comentada por seu design.
+235|Suba pelas passarelas, em silêncio.
+236|Museu universitário dedicado a promover a arte contemporânea.
+237|Veja a programação de cinema e música.
+238|A casa-museu de Frida Kahlo no bairro Del Carmen, com parte de seu legado.
+239|Fica lotado: compre o ingresso com antecedência no site oficial.
+240|A casa onde Trótski viveu e foi assassinado, ambientada como naquela época.
+241|Fica a poucas quadras do Museu Frida Kahlo.
+242|Templo para a arte projetado por Diego Rivera, com uma grande coleção pré-hispânica.
+243|Fica longe do centro de Coyoacán: calcule o deslocamento.
+244|O coração de um dos bairros mais tradicionais e bonitos da cidade.
+245|Nos fins de semana há muito movimento nas praças.
+246|Antigo povoado do sul da cidade, ligado ao colégio carmelita que lhe deu o nome.
+247|Aos sábados costuma haver um bazar de arte e artesanato.
+248|Museu sobre a ordem dos carmelitas descalços, com pintura novo-hispânica.
+249|Combine com um passeio por San Ángel.
+250|O principal campus da UNAM, Patrimônio da Humanidade desde 2007.
+251|Veja os murais da Biblioteca Central.
+252|O museu de arte contemporânea da UNAM.
+253|Fica dentro da Ciudad Universitaria, junto ao seu centro cultural.
+254|Santuário dedicado à Virgem de Guadalupe, ao pé do cerro do Tepeyac. É uma igreja em atividade.
+255|Por volta de 12 de dezembro há multidões.
+256|Espaço natural sobre chinampas, criado para recuperar o ecossistema lacustre.
+257|Cozinha mexicana
+258|Mercado gastronômico aberto em 2014, com barracas de tacos, pozole, tapas e mais.
+259|Lota na hora do almoço.
+260|comida gourmet
+261|O restaurante do chef Enrique Olvera, de cozinha mexicana, com duas estrelas Michelin no primeiro guia do México.
+262|Reserve com bastante antecedência no site oficial.
+263|Cozinha mexicana contemporânea em Polanco, com duas estrelas Michelin.
+264|É preciso reservar com antecedência.
+265|Restaurante da chef Elena Reygadas, de cozinha mexicana com influência mediterrânea.
+266|Reserve antes; o cardápio muda conforme a estação.
+267|Restaurante de frutos do mar aberto em 1998 perto da fonte de Cibeles.
+268|Lota na hora do almoço: reserve.
+269|Um dos restaurantes mais tradicionais do centro, fundado em 1912.
+270|Observe os salões antigos enquanto come.
+271|Churreria no Eje Central, para churros com chocolate.
+272|Há várias unidades: escolha a que ficar no seu caminho.
+273|Uma taqueria em Reforma e Juárez para comer tacos em pé ou sentado.
+274|Pergunte qual molho arde menos antes de colocar.
+275|Uma taqueria em Roma e Condesa para comer tacos em pé ou sentado.
+276|Uma taqueria em Polanco e Chapultepec para comer tacos em pé ou sentado.
+277|Uma taqueria em Coyoacán e San Ángel para comer tacos em pé ou sentado.
+278|Um restaurante de cozinha mexicana no Centro Histórico. O nível de preço é uma estimativa pelo tipo de lugar e pela região.
+279|cozinha mexicana
+280|Um restaurante de cozinha internacional no Centro Histórico. O nível de preço é uma estimativa pelo tipo de lugar e pela região.
+281|Um restaurante de cozinha mexicana em Reforma e Juárez. O nível de preço é uma estimativa pelo tipo de lugar e pela região.
+282|Um restaurante de cozinha internacional em Reforma e Juárez. O nível de preço é uma estimativa pelo tipo de lugar e pela região.
+283|Um restaurante de cozinha mexicana em Roma e Condesa. O nível de preço é uma estimativa pelo tipo de lugar e pela região.
+284|Um restaurante de cozinha internacional em Roma e Condesa. O nível de preço é uma estimativa pelo tipo de lugar e pela região.
+285|Um restaurante de cozinha internacional em Polanco e Chapultepec. O nível de preço é uma estimativa pelo tipo de lugar e pela região.
+286|Um restaurante de cozinha mexicana em Polanco e Chapultepec. O nível de preço é uma estimativa pelo tipo de lugar e pela região.
+287|Um restaurante de cozinha mexicana em Coyoacán e San Ángel. O nível de preço é uma estimativa pelo tipo de lugar e pela região.
+288|Um restaurante de cozinha internacional em Coyoacán e San Ángel. O nível de preço é uma estimativa pelo tipo de lugar e pela região.
+289|Uma taqueria no Centro Histórico para comer tacos em pé ou sentado.
+290|Um local de antojitos mexicanos em Polanco e Chapultepec, para algo rápido e barato.
+291|Um local de antojitos mexicanos em Coyoacán e San Ángel, para algo rápido e barato.
+292|Um café no Centro Histórico para fazer uma pausa com café e algo doce ou salgado. O nível de preço é uma estimativa pelo tipo de lugar e pela região.
+293|Veja no mapa ou nas redes sociais o que servem hoje.
+294|Um café em Reforma e Juárez para fazer uma pausa com café e algo doce ou salgado. O nível de preço é uma estimativa pelo tipo de lugar e pela região.
+295|Um café em Roma e Condesa para fazer uma pausa com café e algo doce ou salgado. O nível de preço é uma estimativa pelo tipo de lugar e pela região.
+296|Um café em Polanco e Chapultepec para fazer uma pausa com café e algo doce ou salgado. O nível de preço é uma estimativa pelo tipo de lugar e pela região.
+297|Um café em Coyoacán e San Ángel para fazer uma pausa com café e algo doce ou salgado. O nível de preço é uma estimativa pelo tipo de lugar e pela região.
+298|Praça famosa pelos grupos de mariachis, norteños e trios que tocam com seus trajes típicos.
+299|Combine o valor da música antes de começarem e volte de táxi por aplicativo.
+300|Cantinas e bares
+301|Uma cantina do centro, na avenida 5 de Mayo.
+302|Pergunte como são servidas as botanas.
+303|Ruas e praças à noite
+304|Rua do centro com mesas ao ar livre, para caminhar à noite.
+305|Vá pelas quadras com mais movimento.
+306|A principal avenida da Colonia Roma, com canteiro central arborizado e muitos lugares para sair.
+307|Caminhe pelo canteiro central e escolha com calma.
+308|A praça de Coyoacán, cercada de cantinas e cafés.
+309|Nos fins de semana há muito movimento.
+310|A rua de pedestres da Zona Rosa, com muitos bares.
+311|À noite, fique atento aos seus pertences.
+312|Uma pulquería do centro, onde se toma pulque, bebida tradicional.
+313|Prove uma porção pequena se nunca tomou pulque.
+314|pulquería
+315|Cantina da Plaza Garibaldi com música de mariachi.
+316|Combine antes o valor das músicas.
+317|Um bar no Centro Histórico para tomar algo à noite. O nível de preço é uma estimativa pelo tipo de lugar e pela região.
+318|Um bar em Reforma e Juárez para tomar algo à noite. O nível de preço é uma estimativa pelo tipo de lugar e pela região.
+319|Um bar em Roma e Condesa para tomar algo à noite. O nível de preço é uma estimativa pelo tipo de lugar e pela região.
+320|Um bar em Polanco e Chapultepec para tomar algo à noite. O nível de preço é uma estimativa pelo tipo de lugar e pela região.
+321|Um bar em Coyoacán e San Ángel para tomar algo à noite. O nível de preço é uma estimativa pelo tipo de lugar e pela região.
+322|Um lugar noturno com dança no Centro Histórico. O nível de preço é uma estimativa pelo tipo de lugar e pela região.
+323|Confira nas redes sociais as regras de entrada e a idade mínima.
+324|Um lugar noturno com dança em Reforma e Juárez. O nível de preço é uma estimativa pelo tipo de lugar e pela região.
+325|Um lugar noturno com dança em Roma e Condesa. O nível de preço é uma estimativa pelo tipo de lugar e pela região.
+326|Passeios e roteiros
+327|Arranha-céu de 44 andares na Madero com o Eje Central, um dos edifícios mais reconhecíveis da cidade.
+328|Suba num dia limpo para ver mais longe.
+329|Monumento e mausoléu da Revolução Mexicana, concluído em 1938.
+330|Pergunte sobre a subida ao mirante.
+331|Nos canais do sul navega-se em trajineras, barcos de fundo chato impulsionados com uma vara.
+332|Vá a um embarcadouro oficial e combine o valor antes de embarcar.
+333|Ônibus turístico que percorre os principais pontos da cidade.
+334|Sobe-se e desce-se nas paradas: veja as rotas no site.
+335|ônibus turístico
+336|Transporte por teleférico, em geral em zonas altas, com três linhas.
+337|Paga-se com o cartão de mobilidade; vá de dia.
+338|Trem leve de cerca de 13 quilômetros no sul da cidade.
+339|Serve para chegar a Xochimilco a partir de Tasqueña.
+340|Natureza e montanha
+341|Morro em Iztapalapa com vestígios de antigos assentamentos.
+342|Vá de dia e acompanhado.
+343|Parque nacional com bosques em Cuajimalpa, com um antigo convento.
+344|É mais fresco que na cidade: leve um agasalho.
+345|Povoados e zonas arqueológicas
+346|Um dos maiores complexos arqueológicos da Mesoamérica, com suas grandes pirâmides.
+347|Saia cedo: há pouca sombra e o sol é forte.
+348|pirâmides
+349|A antiga capital do estado tolteca.
+350|Leve chapéu e água.
+351|Capital do estado de Puebla, fundada em 1531.
+352|Chega-se de ônibus saindo dos terminais: compre a volta com antecedência.
+353|Cidade colada a Puebla, no assentamento da antiga cidade pré-hispânica de Cholula.
+354|Combina-se com Puebla no mesmo dia.
+355|Cidade de montanha no norte do estado de Guerrero.
+356|Fica longe: convém passar uma noite.
+357|Povoado de Morelos muito visitado pela proximidade e pelo clima.
+358|A subida ao morro é íngreme: leve um bom calçado.
+359|Capital de Morelos, a cerca de 80 km ao sul da cidade.
+360|Boa para um dia de calor ameno.
+361|Vulcão do Estado do México com lagoas na cratera.
+362|Informe-se antes sobre as condições de acesso; faz muito frio.
+363|vulcão
+364|Maciço vulcânico a sudoeste, o ponto mais alto da cidade, com 3930 metros.
+365|Faz frio e a altitude se faz sentir: não vá sem preparo.
+366|Área verde do norte, no cerro do Tepeyac.
+367|Pode ser combinada com a Basílica.
+368|Cidade do Estado do México, a cerca de 156 km da capital.
+369|Fica longe: convém ficar para dormir.
+370|Pueblo Mágico do estado de Querétaro.
+371|Melhor com uma noite no meio.
+372|pueblo mágico
+373|Pueblo Mágico do Estado do México, a uma hora e pouco da cidade.
+374|Vá cedo.
+375|Parque nacional com grutas no norte de Guerrero.
+376|Leve calçado antiderrapante.
+377|Um hostel atrás da catedral; o nível de preço é uma estimativa.
+378|Veja as avaliações antes de reservar.
+379|Um hostel perto do Monumento a la Revolución; o nível de preço é uma estimativa.
+380|Um hotel grande em Polanco, em frente a Chapultepec; o nível de preço é uma estimativa.
+381|Um hotel no Centro Histórico. O nível de preço é uma estimativa pelo tipo de lugar e pela região.
+382|Um hotel em Reforma e Juárez. O nível de preço é uma estimativa pelo tipo de lugar e pela região.
+383|Um hotel em Roma e Condesa. O nível de preço é uma estimativa pelo tipo de lugar e pela região.
+384|Um hotel em Polanco e Chapultepec. O nível de preço é uma estimativa pelo tipo de lugar e pela região.
+385|Um hotel em Coyoacán e San Ángel. O nível de preço é uma estimativa pelo tipo de lugar e pela região.
+386|Um hostel no Centro Histórico para viajar com pouco orçamento. O nível de preço é uma estimativa pelo tipo de lugar e pela região.
+387|Um hostel em Reforma e Juárez para viajar com pouco orçamento. O nível de preço é uma estimativa pelo tipo de lugar e pela região.
+388|Um hostel em Roma e Condesa para viajar com pouco orçamento. O nível de preço é uma estimativa pelo tipo de lugar e pela região.
+389|O maior mercado varejista de alimentos tradicionais da cidade.
+390|Vá de manhã, leve pouca coisa e fique atento aos seus pertences.
+391|Mercados do bairro de San Juan, dos mais antigos da cidade.
+392|Bom lugar para provar coisas pouco comuns.
+393|Mercado especializado em flores e plantas, aberto na década de 1950.
+394|É muito colorido para fotos: peça permissão nas bancas.
+395|Mercado tradicional com cerâmica, artigos de festa, brinquedos e artesanato.
+396|Cuide dos seus pertences e pergunte antes de tirar fotos.
+397|Lojas, artesanato e shoppings
+398|Mercado de artesanato ao lado do edifício de La Ciudadela.
+399|Compare entre as bancas antes de decidir.
+400|Bazar de arte e artesanato em San Ángel.
+401|Como diz o nome, é aos sábados: confirme antes de ir.
+402|Bazar de contracultura e música com cerca de 200 bancas, montado aos sábados.
+403|Vá de dia e com dinheiro em espécie.
+404|Complexo de torres na Reforma com shopping.
+405|Serve para uma pausa se chover.
+406|Shopping de luxo ao ar livre em Polanco.
+407|Fica perto do museu Soumaya.
+408|O maior shopping do México, inaugurado em 1993.
+409|Fica longe: leve em conta o trânsito.
+410|Grande loja de departamentos de luxo de uma empresa fundada em 1891.
+411|Veja no site os serviços para visitantes.
+412|A avenida das lojas caras de Polanco.
+413|Dá para passear mesmo sem comprar.
+414|O conjunto onde fica o Museo Soumaya, com lojas e lugares para comer.
+415|Combine as compras com os museus.
+416|Shopping na zona sul da cidade.
+417|Fica perto da Ciudad Universitaria.
+418|Um mercado no Centro Histórico para passear, comprar frutas ou comer algo nas bancas.
+419|Leve notas pequenas.
+420|Um mercado em Reforma e Juárez para passear, comprar frutas ou comer algo nas bancas.
+421|Um mercado em Roma e Condesa para passear, comprar frutas ou comer algo nas bancas.
+422|Um mercado em Polanco e Chapultepec para passear, comprar frutas ou comer algo nas bancas.
+423|Um mercado em Coyoacán e San Ángel para passear, comprar frutas ou comer algo nas bancas.
+424|Um supermercado no Centro Histórico, com água, pão, botanas (petiscos) e o básico para se abastecer.
+425|Um supermercado em Reforma e Juárez, com água, pão, botanas (petiscos) e o básico para se abastecer.
+426|Um supermercado em Roma e Condesa, com água, pão, botanas (petiscos) e o básico para se abastecer.
+427|Um supermercado em Polanco e Chapultepec, com água, pão, botanas (petiscos) e o básico para se abastecer.
+428|Um supermercado em Coyoacán e San Ángel, com água, pão, botanas (petiscos) e o básico para se abastecer.
+429|Uma loja no Centro Histórico para água, botanas (petiscos) e o que faltar; no México, a mercearia de bairro é chamada de tienda de abarrotes.
+430|No mapa, procure como "abarrotes" ou "tienda de conveniencia"; confirme o horário na placa.
+431|Uma loja em Reforma e Juárez para água, botanas (petiscos) e o que faltar; no México, a mercearia de bairro é chamada de tienda de abarrotes.
+432|Uma loja em Roma e Condesa para água, botanas (petiscos) e o que faltar; no México, a mercearia de bairro é chamada de tienda de abarrotes.
+433|Uma loja em Polanco e Chapultepec para água, botanas (petiscos) e o que faltar; no México, a mercearia de bairro é chamada de tienda de abarrotes.
+434|Uma loja em Coyoacán e San Ángel para água, botanas (petiscos) e o que faltar; no México, a mercearia de bairro é chamada de tienda de abarrotes.
+435|Estádios e espetáculos esportivos
+436|O maior estádio do país, projetado por Pedro Ramírez Vázquez e Rafael Mijares; hoje se chama Estadio Banorte.
+437|Compre os ingressos apenas em canais oficiais.
+438|O grande palco da lucha libre mexicana, no bairro Doctores.
+439|Vá e volte de carro por aplicativo; pergunte o que pode levar para dentro.
+440|lucha libre (luta livre mexicana)
+441|O estádio de beisebol dos Diablos Rojos, inaugurado em 2019.
+442|Veja o calendário da temporada.
+443|Autódromo na zona leste da cidade, construído em 1959.
+444|Os ingressos das grandes corridas esgotam com meses de antecedência.
+445|Recinto de pelota basca inaugurado em 1929, em frente ao Monumento a la Revolución.
+446|Veja a programação antes de ir.
+447|jai alai
+448|pelota basca
+449|O estádio da UNAM na Ciudad Universitaria.
+450|O relevo externo pode ser visto mesmo sem jogo.
+451|olímpico
+452|Esporte para praticar
+453|A piscina onde se nadou nos Jogos Olímpicos de 1968.
+454|Pergunte quais requisitos são exigidos para nadar.
+455|Viveiro do governo que funciona como parque e produz árvores para reflorestamento.
+456|Muito usado para caminhar e correr de manhã.
+457|Área natural protegida de 253 hectares na zona sul.
+458|Tem trilhas para correr e caminhar: vá de dia.
+459|Hipódromo inaugurado em 1943, em Lomas de Sotelo.
+460|Veja em quais dias há corridas e as regras de entrada.
+461|Um boliche perto de San Ángel; o nível de preço é uma estimativa.
+462|Veja no mapa em que dias abre.
+463|Uma pista de patinação no gelo em Santa Fe; o nível de preço é uma estimativa.
+464|Leve meias quentes.
+465|Um boliche na região de Polanco; o nível de preço é uma estimativa.
+466|Nos fins de semana convém reservar.
+467|Uma parede de escalada na Roma; o nível de preço é uma estimativa.
+468|Pergunte se alugam o equipamento.
+469|Parque na zona norte da cidade, em Azcapotzalco.
+470|Dá para caminhar ou correr; vá de dia.
+471|O museu interativo de ciências da UNAM.
+472|Reserve várias horas: há muitas salas.
+473|Instituição dedicada a preservar e exibir cinema no México.
+474|Os jardins são um bom programa antes da sessão.
+475|A principal casa de espetáculos do país, na Reforma.
+476|Veja a programação e use o metrô Auditorio.
+477|Aquário com 1,6 milhão de litros de água.
+478|Compre o ingresso on-line para evitar filas.
+479|Zoológico inaugurado em 1923 dentro do bosque, com serpentário e borboletário.
+480|Vá cedo: anda-se muito.
+481|zoológico
+482|Museu interativo para crianças sobre ciência, tecnologia, arte e comunicação.
+483|Reserve o horário no site oficial.
+484|Parque de diversões da rede Six Flags, na zona sul da cidade.
+485|Confira no site oficial em que dias abre.
+486|Teatro do centro, na rua Donceles, com fachada neoclássica.
+487|Teatro de concertos, musicais e dança, sede do festival de jazz da cidade.
+488|Compre apenas em canais oficiais.
+489|O primeiro planetário do México aberto ao público, de 1967, do Instituto Politécnico.
+490|Veja os horários das sessões no site.
+491|Centro de entretenimento familiar de uma rede nascida no México.
+492|Compre o ingresso antes no site.
+493|Estádio para eventos de massa, antes chamado Foro Sol.
+494|Programe-se com folga: a saída dos shows é lenta.
+495|Centro cultural universitário dentro do Bosque de Chapultepec.
+496|Veja a programação: há atividades gratuitas e outras não.
+497|Parque construído no terreno de uma antiga refinaria.
+498|Bom passeio ao ar livre com crianças.
+499|Um cinema no Centro Histórico. O nível de preço é uma estimativa pelo tipo de lugar e pela região.
+500|Um cinema em Reforma e Juárez. O nível de preço é uma estimativa pelo tipo de lugar e pela região.
+501|Um cinema em Roma e Condesa. O nível de preço é uma estimativa pelo tipo de lugar e pela região.
+502|Um cinema em Polanco e Chapultepec. O nível de preço é uma estimativa pelo tipo de lugar e pela região.
+503|Um cinema em Coyoacán e San Ángel. O nível de preço é uma estimativa pelo tipo de lugar e pela região.
+504|Passeios e experiências
+505|Hostels e hotéis
+506|Fora do centro
+507|Para visitar em um dia.
+508|O essencial se você tem só um dia.
+509|Dia 1 · manhã
+510|Dia 1 · meio-dia
+511|Dia 1 · tarde
+512|Dia 2 · manhã
+513|Dia 2 · noite
+514|Dia 3 · manhã
+515|Dia 3 · tarde
+516|Dia 3 · noite
+517|O melhor sem gastar com ingressos.
+518|Um dia pensado para crianças.
+519|Onde conseguir
+520|Metrô
+521|A pé e de bicicleta
+522|Altitude
+523|Visto ou autorização conforme o seu passaporte
+524|Sites falsos
+525|Use apenas o site oficial do governo para trâmites.
+526|Comer como um local
+527|Pimenta
+528|Banheiros
+529|Mercados
+530|Site oficial do aeroporto
+531|Uma das operadoras de celular do país
+532|Outra das operadoras de celular
+533|O mais fácil é um eSIM de viagem comprado antes de sair: você fica conectado assim que pousa.
+534|Há wifi em muitos cafés e hotéis.
+535|Troque dinheiro em bancos ou casas de câmbio autorizadas, nunca na rua.
+536|Veja sempre o site oficial: as linhas e as tarifas mudam com o tempo.
+537|Táxis e carros com motorista. Você vê o preço antes de pedir.
+538|Carros com motorista e táxis, costuma ser o mais barato.
+539|Como chegar de metrô, ônibus ou a pé, passo a passo.
+540|Trajetos de metrô, ônibus e a pé.
+541|Para se comunicar
+542|⭐ Destaques da semana. Para mais programas, veja as agendas oficiais: confirme antes de ir.
+543|Que legal!
+544|Para pedir a conta
+545|🛂 Entrada: o que você precisa conforme o seu passaporte
+546|Ajuda ao turista
+547|Polícia
+548|Hospitais
+549|Consulados
+550|Aeroportos e estações
+551|Embaixada da Argentina
+552|Embaixada do Brasil
+553|Embaixada do Chile
+554|Embaixada do Uruguai
+555|Embaixada da Espanha
+556|Embaixada da Itália
+557|Embaixada da França
+558|Embaixada da Alemanha
+559|Embaixada de Portugal
+560|Embaixada dos Estados Unidos
+561|Embaixada do Reino Unido
+562|Embaixada da China
+563|Embaixada do Japão
+564|O aeroporto principal. Veja de qual terminal sai o seu voo.
+565|Emergências: 911
+566|Farmácias perto, no mapa.
+567|Procura embaixadas no mapa.
+568|Banheiro
+569|Rato de museu
+570|Museus e arte
+571|Bairros e ruas
+572|De mercado em mercado
+573|2 mercados
+574|Passaporte válido e uma cópia no celular
+575|Comprar um eSIM de viagem ou ativar o roaming
+576|Baixar esta guia antes de sair
+577|Passeios de um dia
+578|shopping
+579|arqueologia
+580|Emergências
+581|Medicamentos
+582|Antes de viajar com medicamentos, consulte o site oficial do governo e o da sua embaixada.
+583|Viaje com um seguro que cubra atendimento médico no exterior.
+584|O guia inclui lugares verificados, cada um localizado no mapa.
+585|Usamos níveis ($ a $$$$) em vez de valores porque os preços mudam com frequência. Em muitos lugares o nível é uma estimativa, e isso é indicado.
+586|arte contemporânea
+587|cafés
+588|art déco
+589|Leve protetor solar e água.
+590|Cafés e café da manhã
+591|Pergunte sobre o nível de picância antes de pedir.
+592|Veja o site deles para ver o cardápio atual e reservar.
+593|cozinha internacional
+594|Veja o cardápio no balcão.
+595|Casas noturnas e música ao vivo
+596|Veja no mapa ou nas redes sociais em que dias abre.
+597|teleférico
+598|montanha
+599|Hostels
+600|Hotéis de luxo
+601|Veja as avaliações e reserve no site oficial.
+602|Hotéis
+603|Veja as avaliações e a localização no mapa; reserve no site oficial.
+604|Veja as avaliações e a localização no mapa antes de reservar.
+605|loja de departamentos
+606|Procure pelo botão perto de mim; confirme o horário na placa.
+607|mercadinho
+608|natação
+609|Parques e museus para crianças
+610|Cinemas e espetáculos
+611|espetáculos
+612|parque de diversões
+613|Vê a programação.
+614|Veja a programação no site.
+615|Linha de assistência ao turista
+616|Locatel: informação e ajuda da cidade
+617|Denúncia anônima (não é para urgências)
+618|Dinheiro e caixas eletrônicos
+619|Use caixas eletrônicos dentro de bancos ou shoppings e cubra o teclado ao digitar a senha.
+620|Não perca seu cartão de vista ao pagar.
+621|Avis México
+622|Sixt México
+623|Alamo México
+624|No México se dirige pela direita.
+625|Cuidado!
+626|Sério?
+627|Forma comum de pedir algo numa loja; paga-se do mesmo jeito
+628|Posto de informação turística (Templo Mayor)
+629|Confirme o endereço no site oficial antes de ir.
+630|Embaixada do Peru
+631|Zona Maco
+632|Uma grande feira de arte contemporânea, com mostras e atividades em vários pontos da cidade.
+633|Meados de março
+634|Vive Latino
+635|Festival de música com grupos mexicanos e de outros países. Compre os ingressos com antecedência.
+636|Festival do Centro Histórico
+637|Música, dança, teatro e arte em lugares históricos do centro.
+638|Último sábado de junho
+639|Uma marcha muito concorrida pelo centro: há ruas fechadas e muita gente no metrô.
+640|Meados de julho
+641|Feira das Flores de San Ángel
+642|Enfeites de flores, mostras e shows no bairro de San Ángel.
+643|Quarto domingo de agosto
+644|Maratona da Cidade do México
+645|A corrida fecha ruas durante boa parte da manhã.
+646|15 e 16 de setembro
+647|Festas da Independência
+648|O Grito no Zócalo na noite do dia 15 e o desfile militar no dia 16. O centro fica lotado.
+649|De meados de outubro a meados de novembro
+650|Dia dos Mortos
+651|Oferendas, flores de cempasúchil, desfiles e uma grande oferenda no Zócalo. Reserve hospedagem com antecedência.
+652|12 de dezembro
+653|Dia da Virgem de Guadalupe
+654|Peregrinos de todo o país chegam à Basílica de Guadalupe. A região lota.
+655|De 16 a 24 de dezembro
+656|Posadas
+657|Reuniões e festas da temporada de Natal, com piñatas e ponche.
+658|Para pedir comida
+659|Comida e compras em casa.
+660|A antiga Casa Prieto López, obra de Luis Barragán no Pedregal, visitada com guia.
+661|Entrada só com reserva: confirme o idioma da visita.
+662|Visita guiada gratuita por camarins, terraço e outros espaços do Palácio de Bellas Artes.
+663|As vagas são limitadas: pergunte no local em quais dias há.
+664|Aos domingos, várias avenidas, entre elas a Reforma, ficam para bicicletas e pedestres, sem custo.
+665|O trajeto muda por causa de eventos: veja o aviso da semana.
+666|O MIDE explica a economia com salas interativas em um prédio histórico do centro.
+667|Reserve umas duas horas: há muito para tocar e experimentar.
+668|economia
+669|Museu com figuras de cera de famosos, em um casarão da colônia Juárez.
+670|Boa opção para um dia de chuva.
+671|A casa e estúdio do arquiteto Luis Barragán, conhecida pelo uso da cor e da luz.
+672|Visita com reserva: marque com bastante antecedência no site.
+673|Uma das obras mais conhecidas de Luis Barragán, encomendada em 1975 e famosa pelas cores.
+674|É uma casa particular: só se entra com hora marcada.
+675|Coquetelaria em estilo clandestino na colônia Juárez, muito reconhecida em rankings internacionais de bares.
+676|Reserve antes: há poucos lugares.
+677|coquetelaria
+678|A coquetelaria do hotel Four Seasons, no Paseo de la Reforma.
+679|Boa para um drinque tranquilo; veja no site como reservar.
+680|Passeio de balão para ver as pirâmides de Teotihuacán do alto.
+681|Voa-se cedo e depende do tempo: deixe margem para mudar o dia.
+682|Saltos duplos com instrutor em uma área de salto de Morelos.
+683|Reserve no site e pergunte antes os requisitos para saltar.
+684|Saída guiada para provar a comida de Puebla, com pratos como cemitas e mole.
+685|A viagem desde a capital é por sua conta: confirme o ponto de encontro.
+686|Passeios guiados gratuitos aos domingos, organizados pela Secretaria de Cultura da cidade.
+687|O ponto de partida muda: veja a programação do mês antes de ir.
+688|Passeios em grupos pequenos, com guias locais, para provar comida de rua e de mercado.
+689|Escolha o passeio e reserve no site.
+690|comida de rua
+691|Passeio do Turibús até a luta livre, com encontro com um lutador e ingresso.
+692|Confirme no site o ponto e o dia de saída.
+693|Campo de golfe arborizado no sul da cidade, em um clube exclusivo.
+694|É um clube de sócios: pergunte antes se visitantes podem entrar.
+695|Clube com campo de golfe em Coyoacán.
+696|É um clube privado: confirme antes as condições para visitantes.
+697|Reforma e Juárez
+698|Cantinas, mariachis e clubes
+699|Puente de Piedra, Tlalpan
+700|Paseo de las Palmas
+701|Lope Díaz de Armendáriz
+702|Paseo de la Reforma, Juárez
+703|Paseo de la Reforma
+704|Paseo de la Reforma 412, Juárez

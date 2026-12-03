@@ -245,7 +245,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Micros de larga distancia y a Nueva Jersey.": "Ônibus de longa distância e para Nova Jersey.",
 "Terminal del ferry de Staten Island (Whitehall)": "Terminal da balsa de Staten Island (Whitehall)",
 "El ferry gratis a Staten Island.": "A balsa gratuita para Staten Island.",
-"Emergencias: 911": "Emergências: 911",
 "Policía, ambulancia y bomberos, en inglés y con intérpretes en castellano.": "Polícia, ambulância e bombeiros, em inglês e com intérpretes em espanhol.",
 "Ciudad de Nueva York: 311": "Cidade de Nova York: 311",
 "Información y reclamos de la ciudad (no es para emergencias).": "Informações e reclamações da cidade (não é para emergências).",

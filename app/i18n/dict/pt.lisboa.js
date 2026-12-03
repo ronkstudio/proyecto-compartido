@@ -475,7 +475,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El boliche más famoso de Lisboa, en un depósito frente al río, con una terraza para ver el amanecer.": "A discoteca mais famosa de Lisboa, num armazém em frente ao rio, com um terraço para ver o nascer do sol.",
 "Abre tarde y la puerta elige.": "Abre tarde e a porta escolhe.",
 "Un club bajo un puente de la Rua Cor-de-Rosa, con conciertos y DJ.": "Um clube debaixo de uma ponte da Rua Cor-de-Rosa, com concertos e DJ.",
-"Mirá la programación.": "Vê a programação.",
 "Un club de música africana (kizomba, semba, funaná) frente al río.": "Um clube de música africana (kizomba, semba, funaná) em frente ao rio.",
 "Si no sabés bailar, alguien te enseña.": "Se não sabes dançar, alguém te ensina.",
 "La calle pintada de rosa del viejo barrio de los marineros, llena de bares y gente.": "A rua pintada de cor-de-rosa do antigo bairro dos marinheiros, cheia de bares e gente.",

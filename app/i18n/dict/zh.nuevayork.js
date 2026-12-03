@@ -245,7 +245,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Micros de larga distancia y a Nueva Jersey.": "长途大巴及前往新泽西的巴士。",
 "Terminal del ferry de Staten Island (Whitehall)": "史泰登岛渡轮码头（Whitehall）",
 "El ferry gratis a Staten Island.": "前往史泰登岛的免费渡轮。",
-"Emergencias: 911": "紧急电话：911",
 "Policía, ambulancia y bomberos, en inglés y con intérpretes en castellano.": "警察、救护车和消防，使用英语，并有西班牙语口译。",
 "Ciudad de Nueva York: 311": "纽约市：311",
 "Información y reclamos de la ciudad (no es para emergencias).": "城市信息与投诉热线（非紧急情况使用）。",

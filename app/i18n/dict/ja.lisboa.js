@@ -475,7 +475,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El boliche más famoso de Lisboa, en un depósito frente al río, con una terraza para ver el amanecer.": "リスボンで最も有名なクラブ。川沿いの倉庫にあり、日の出を見るテラスも。",
 "Abre tarde y la puerta elige.": "開店は遅く、入口で選別があります。",
 "Un club bajo un puente de la Rua Cor-de-Rosa, con conciertos y DJ.": "ピンク通りの橋の下にあるクラブ。ライブとDJ。",
-"Mirá la programación.": "プログラムをチェック。",
 "Un club de música africana (kizomba, semba, funaná) frente al río.": "川沿いのアフリカ音楽クラブ（キゾンバ、センバ、フナナ）。",
 "Si no sabés bailar, alguien te enseña.": "踊れなくても誰かが教えてくれます。",
 "La calle pintada de rosa del viejo barrio de los marineros, llena de bares y gente.": "昔の船乗りの街のピンクに塗られた通り。バーと人でいっぱい。",

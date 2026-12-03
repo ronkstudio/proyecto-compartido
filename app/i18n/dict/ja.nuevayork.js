@@ -245,7 +245,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Micros de larga distancia y a Nueva Jersey.": "長距離バスとニュージャージー行きのバスです。",
 "Terminal del ferry de Staten Island (Whitehall)": "スタテン島フェリーターミナル（ホワイトホール）",
 "El ferry gratis a Staten Island.": "スタテン島への無料フェリーです。",
-"Emergencias: 911": "緊急通報：911",
 "Policía, ambulancia y bomberos, en inglés y con intérpretes en castellano.": "警察・救急車・消防です。英語対応で、スペイン語の通訳もいます。",
 "Ciudad de Nueva York: 311": "ニューヨーク市：311",
 "Información y reclamos de la ciudad (no es para emergencias).": "市の案内・苦情窓口です（緊急時用ではありません）。",
