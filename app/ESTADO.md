@@ -8,6 +8,7 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 
 ## Últimos cambios
 
+- 02/12 · #278 · Dubái, ciudad 17: 433 lugares ubicados con OpenStreetMap y Wikipedia (imperdibles, zocos, centros comerciales, comer, hoteles, parques, excursiones al desierto y a los otros emiratos, bakalas y supermercados), niveles de precio completos, 70 fotos revisadas, ayuda y agenda de Hoy, tema propio con intro de estrella árabe, 8 idiomas. Fuentes en `docs/fuentes-dubai.md`.
 - 02/12 · #274 · Estambul, ciudad 16: 315 lugares ubicados con OpenStreetMap y Wikipedia (imperdibles, comer, hammams, islas, supermercados y almacenes), niveles de precio completos, 96 fotos revisadas, ayuda y agenda de Hoy, tema propio con intro de Santa Sofía y tulipanes, 8 idiomas. Fuentes en `docs/fuentes-estambul.md`.
 - 02/12 · #272 · Nueva York, ciudad 15: 237 lugares ubicados con OpenStreetMap en 9 zonas de Manhattan y los otros 4 distritos, 10 grupos de líneas de subte con 579 estaciones, ayuda (policía, hospitales, 6 consulados), "Hoy" con agenda fija, traducciones a los 7 idiomas, fotos de 154 lugares revisadas, tema propio (verde de la Estatua de la Libertad) e intro con rascacielos y manzanas. Arreglado de paso: el conversor de monedas fallaba en una ciudad que usa dólares.
 - 02/12 · #265 · Bangkok suma 11 lugares de todos los días en las zonas turísticas: 6 7-Eleven (Khao San, Maha Rat, Chit Lom, Sukhumvit Soi 4, Talat Noi y Silom) y 5 supermercados (2 Villa Market y 3 Lotus's), y el botón "cerca mío" busca también supermercados.
@@ -17,7 +18,6 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 - 01/12 · #260 · Regla única de qué mide cada nivel de precio (README) y precio para los 113 lugares que no tenían (compras de 8 ciudades, excursiones de Madrid y dos templos), para que aparezcan en el filtro de precio.
 - 01/12 · #258 · Bangkok, ciudad 14: 185 lugares ubicados con OpenStreetMap (nombre en tailandés para el taxista), 10 líneas de tren aéreo, metro y trenes con 191 estaciones, ayuda, 9 embajadas (a Uruguay la atiende Kuala Lumpur), "Hoy", traducciones a los 7 idiomas, 72 fotos, colores de río al atardecer y taxi rosa e intro propia (Wat Arun, el río y un tuk-tuk). Se tradujo "Mucho calor…" del clima, que faltaba en todas las ciudades.
 - 30/11 · #254 · Londres: 21 fotos más revisadas a ojo (The O2, el andén 9¾, pubs, hostels, tours y paseos), de 136 a 157 de 167 lugares.
-- 30/11 · #255 · Pekín: 38 fotos más, revisadas una por una (restaurantes, tiendas, hoteles, templos y parques): de 95 a 133 lugares con foto.
 
 ## Decidido
 
@@ -61,6 +61,7 @@ Todas tienen la misma estructura: lugares en 9 categorías, mapa con puntos de a
 | Londres | 167 | Agenda fija (mercados de Columbia Road y Maltby Street) | `docs/fuentes-londres.md` | Confirmar a mano en tfl.gov.uk lo de pagar el transporte (la web bloquea a los robots); fotos de 10 restaurantes y bares (no hay libres); capas de zonas |
 | Bangkok | 205 | Agenda fija (mercado de Chatuchak, Amphawa y muay thai en Rajadamnern) | `docs/fuentes-bangkok.md` | Fotos de 113 lugares (sobre todo restaurantes, bares, hoteles y tours); confirmar a mano cómo se paga el BTS, la tarjeta TDAC y las estadías sin visa de Argentina, Brasil, Chile y Perú; capas de zonas y límites de barrios |
 | Nueva York | 237 | Agenda fija (Smorgasburg, TKTS, jazz de los lunes en el Village Vanguard, pistas de patinaje de invierno) | `docs/fuentes-nuevayork.md` | Fotos de 83 lugares (sobre todo tiendas, bodegas, supermercados y tours); confirmar las ubicaciones de Grand Central, Penn Station, Port Authority y Whitehall en el mapa de ayuda; consulados de Chile, Colombia y Uruguay (van como búsqueda) |
+| Dubái | 433 | Agenda fija (Burj Khalifa, Fuente de Dubái, zocos y paseos por el Creek) | `docs/fuentes-dubai.md` | Fotos de 70 de 433 lugares; estaciones del metro y tranvía (X.stations); visa sin lista de países (no se pudo leer la tabla oficial); consulados (van como búsqueda); celular real, "cerca mío" con permiso real, compartir e impresión real |
 | Estambul | 315 | Agenda fija (ferrys del Bósforo, Kadıköy, Gran Bazar) | `docs/fuentes-estambul.md` | Fotos de 96 de 315 lugares; estaciones de metro y tranvía (X.stations); consulados (van como búsqueda); celular real, "cerca mío" con permiso real, compartir e impresión real |
 
 La cantidad de lugares se contó el 19/11/2026 desde `data/` (lista `places` de cada ciudad). Las agendas automáticas las baja `.github/workflows/publicar-guia.yml` dos veces por día con los scripts de `herramientas/`. Solo Buenos Aires tiene las 6 capas de zonas del mapa.
