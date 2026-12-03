@@ -205,8 +205,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Nudo de metro y Marmaray en el lado europeo.": "Knotenpunkt von U-Bahn und Marmaray auf der europäischen Seite.",
 "Ferries y paseos en barco hacia Kadıköy y el Bósforo.": "Fähren und Bootsfahrten nach Kadıköy und auf dem Bosporus.",
 "Policía, ambulancia y bomberos en Turquía.": "Polizei, Rettungsdienst und Feuerwehr in der Türkei.",
-"Consulado de Chile": "Konsulat von Chile",
-"Consulado de Colombia": "Konsulat von Kolumbien",
 "Consulado de Uruguay": "Konsulat von Uruguay",
 "Farmacias (eczane)": "Apotheken (eczane)",
 "Farmacia (eczane)": "Apotheke (eczane)",

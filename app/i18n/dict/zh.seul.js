@@ -331,7 +331,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Se llena al atardecer.": "日落时分很拥挤。",
 "Recorrido turístico en colectivo con paradas en el centro.": "在市中心设站的观光巴士线路。",
 "Elegí el circuito según lo que quieras ver.": "根据想看的内容选择线路。",
-"bus turístico": "观光巴士",
 "Historia y cultura": "历史与文化",
 "Fortaleza que rodea el centro de Suwon, construida entre 1794 y 1796. El precio es el de la entrada, sin el viaje.": "环绕水原（Suwon）市中心的城堡，建于1794至1796年间。价格为门票价，不含交通。",
 "Se llega en tren desde Seúl; llevá calzado cómodo para recorrer la muralla.": "从首尔乘火车可达；请穿舒适的鞋走城墙。",

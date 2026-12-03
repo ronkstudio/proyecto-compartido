@@ -331,7 +331,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Se llena al atardecer.": "It fills up at sunset.",
 "Recorrido turístico en colectivo con paradas en el centro.": "Sightseeing bus tour with stops in the center.",
 "Elegí el circuito según lo que quieras ver.": "Choose the route according to what you want to see.",
-"bus turístico": "sightseeing bus",
 "Historia y cultura": "History and culture",
 "Fortaleza que rodea el centro de Suwon, construida entre 1794 y 1796. El precio es el de la entrada, sin el viaje.": "Fortress surrounding the center of Suwon, built between 1794 and 1796. The price is for admission, not including the trip.",
 "Se llega en tren desde Seúl; llevá calzado cómodo para recorrer la muralla.": "You get there by train from Seoul; wear comfortable shoes to walk the wall.",

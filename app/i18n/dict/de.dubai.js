@@ -597,7 +597,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Fecha cambia cada año (en 2027, febrero y marzo)": "Das Datum ändert sich jedes Jahr (2027: Februar und März)",
 "Eid al-Fitr y Eid al-Adha": "Eid al-Fitr und Eid al-Adha",
 "Las dos grandes fiestas musulmanas, con feriados, luces y fuegos artificiales. Muchos comercios cambian sus horarios.": "Die zwei großen muslimischen Feste mit Feiertagen, Lichtern und Feuerwerk. Viele Geschäfte ändern ihre Öffnungszeiten.",
-"Fines de marzo o principios de abril": "Ende März oder Anfang April",
 "Dubai World Cup": "Dubai World Cup",
 "Una de las carreras de caballos más importantes del mundo, en el hipódromo de Meydan.": "Eines der wichtigsten Pferderennen der Welt, auf der Rennbahn Meydan.",
 "De fines de octubre a fines de noviembre": "Von Ende Oktober bis Ende November",

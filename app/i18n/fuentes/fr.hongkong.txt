@@ -1,0 +1,752 @@
+1|Hong Kong
+2|Gratte-ciel, montagnes, bateaux et dim sum à deux pas de la mer
+3|Points de vue, temples, musées, quartiers et parcs
+4|Dim sum, nouilles, cuisine cantonaise et cafés
+5|Bars, musique live et stands de rue
+6|Bateaux, tramways et circuits
+7|Îles, plages, villages et villes voisines
+8|Marchés, centres commerciaux, kiosques et supermarchés
+9|Sentiers, plages, piscines et golf
+10|Parcs, courses, cinémas et spectacles
+11|Central et Sheung Wan
+12|Le quartier des affaires et les rues en pente
+13|Gratte-ciel, temples, marchés et bars, avec la montée au Pic.
+14|Très bien desservi ; hôtels de catégorie moyenne et supérieure.
+15|Wan Chai et Causeway Bay
+16|Shopping, gastronomie et vie nocturne
+17|Rues bondées, centres commerciaux, tramways et le port.
+18|Un bon point de chute, avec beaucoup de choix.
+19|Tsim Sha Tsui
+20|La plus belle vue sur le port
+21|La promenade au bord de l'eau, les musées, les boutiques et le Star Ferry.
+22|Très pratique pour un premier voyage.
+23|Mong Kok et Yau Ma Tei
+24|Marchés et enseignes
+25|Des rues très denses avec marchés, étals et cuisine bon marché.
+26|Auberges et hôtels plus économiques.
+27|Kowloon
+28|Quartiers chargés d'histoire et temples
+29|Temples, jardins, le district culturel de West Kowloon et Sham Shui Po.
+30|Plus calme, bien desservi par le métro.
+31|Sud de l'île
+32|Plages et ports
+33|Stanley, Repulse Bay, Aberdeen et des sentiers avec vue sur la mer.
+34|Pour les journées plage.
+35|Lantau et les îles
+36|Nature, temples et îles
+37|Le grand Bouddha, le téléphérique, des villages de pêcheurs et des îles.
+38|Pour une excursion d'une journée ou des nuits au calme.
+39|Nouveaux Territoires
+40|Villages, montagnes et côte
+41|Villages fortifiés, zones humides, le géoparc et des plages.
+42|Loin du centre.
+43|Hors de Hong Kong
+44|Excursions de l'autre côté de la frontière
+45|Macao et les villes voisines, avec leurs propres formalités d'entrée.
+46|Vérifiez à l'avance les documents nécessaires.
+47|Hong Kong en 1 jour
+48|Hong Kong gratuit
+49|Le long de la côte nord de l'île de Hong Kong
+50|Central, Wan Chai, Causeway Bay
+51|De Central à Kowloon et Tsuen Wan par Nathan Road
+52|Tsim Sha Tsui, Mong Kok, Sham Shui Po
+53|Vers Lantau
+54|Kowloon, Sunny Bay, Tung Chung
+55|Vers les Nouveaux Territoires et la frontière
+56|Admiralty, Sha Tin, Lo Wu
+57|Carte Octopus
+58|Carte rechargeable pour le métro, le tramway, les bus et les ferries, mais aussi les kiosques et supermarchés. Une version touristique est disponible à l'aéroport.
+59|Carte bancaire sans contact
+60|Aux tourniquets du métro, on peut aussi présenter une carte de crédit sans contact.
+61|Métro (MTR)
+62|Rapide et clair
+63|Les panneaux sont en chinois et en anglais. Le tarif dépend de la distance.
+64|Il est interdit de manger et de boire dans les stations et les trains. Sur les escalators, tenez-vous à droite.
+65|Tramway et ferries
+66|Tramway à deux étages
+67|Il longe la côte nord de l'île ; on monte par l'arrière et on paie en descendant.
+68|Il traverse le port entre Central, Wan Chai et Tsim Sha Tsui : une balade à part entière.
+69|Hong Kong (HKG)
+70|Il se trouve à Lantau. Le train Airport Express est le moyen le plus rapide et confortable de rejoindre le centre ; il y a aussi des bus et des taxis.
+71|Trois couleurs
+72|Rouges en ville, verts dans les Nouveaux Territoires et bleus à Lantau. Dans le doute, prenez un rouge.
+73|Adresse en chinois
+74|Emportez l'adresse écrite en chinois : beaucoup de chauffeurs parlent peu anglais.
+75|Escalators de Central
+76|Un réseau d'escalators et de passerelles aide à gravir les rues en pente.
+77|Police : demandes non urgentes
+78|Ligne anti-arnaques
+79|Renseignements sur les services publics
+80|Une ville sûre
+81|La criminalité violente est rare et beaucoup de gens marchent seuls la nuit.
+82|Il y a tout de même des pickpockets dans les lieux bondés, surtout dans les transports aux heures de pointe.
+83|Arnaques
+84|Méfiez-vous des appels ou messages qui demandent de l'argent ou des données.
+85|Demandez le prix avant d'acheter à un étal et avant de commander du poisson.
+86|Typhons et fortes pluies
+87|Les typhons surviennent généralement entre mai et novembre. Les signaux 8, 9 et 10 paralysent presque tout.
+88|En cas d'alerte pluie rouge ou noire, restez à l'abri.
+89|Chaleur et sentiers
+90|En été, la chaleur et l'humidité sont fortes : emportez de l'eau et ne partez pas marcher à midi.
+91|Dans les zones sans signal, le 112 permet aussi de joindre les secours dès qu'un réseau est disponible.
+92|Pour entrer à Hong Kong
+93|De nombreux pays sont exemptés de visa. Vérifiez votre situation sur le site officiel de l'Immigration avant d'acheter vos billets.
+94|Chine continentale et Macao
+95|Ils ont leurs propres conditions d'entrée : un visa de Hong Kong n'est pas valable pour la Chine continentale.
+96|Dollar de Hong Kong (HKD).
+97|Beaucoup de petits commerces n'acceptent que les espèces ; on trouve des distributeurs partout.
+98|Ce n'est pas l'usage. Dans les restaurants de catégorie moyenne et supérieure, des frais de service sont généralement ajoutés à l'addition.
+99|Tables partagées
+100|Dans les petites gargotes, il est normal de partager sa table.
+101|Cha chaan teng
+102|Des cafés populaires de cuisine locale, rapides et très fréquentés.
+103|Climat et eau
+104|Été humide
+105|Les étés sont très chauds et très pluvieux ; l'hiver est doux.
+106|L'eau du réseau est potable, mais dans les vieux immeubles la tuyauterie peut être en mauvais état : beaucoup la font bouillir ou achètent de l'eau.
+107|Prises électriques
+108|Trois fiches plates, type G, en 220 volts.
+109|On roule à gauche
+110|En traversant, regardez d'abord à droite.
+111|On parle cantonais, et l'anglais est très présent sur les panneaux.
+112|Passeport de Hong Kong
+113|Cochez les lieux que vous connaissez et gagnez des tampons : temples, musées, sentiers, marchés…
+114|Nuit blanche à Hong Kong
+115|🌃 Bars, musique live et stands de rue
+116|Pas de station de métro à proximité : mieux vaut prendre le bus, le minibus ou le taxi
+117|Que cherchez-vous ? Temples, dim sum, points de vue, marchés…
+118|Ex. : Central, Tsim Sha Tsui, Mong Kok…
+119|Ex. : Lantau, Stanley, Sai Kung…
+120|Ex. : Cathay Pacific, Qatar, Emirates…
+121|Dollar de Hong Kong
+122|dollars de Hong Kong
+123|Montant en dollars de Hong Kong
+124|Jusqu'au centre (Central)
+125|Depuis l'aéroport de Hong Kong (HKG)
+126|Aéroport de Hong Kong (HKG)
+127|MTR et Airport Express
+128|Le train Airport Express est le moyen le plus rapide et confortable de rejoindre le centre.
+129|Si vous prenez un taxi, faites la file officielle : à chaque zone sa couleur de taxi.
+130|Les tunnels et péages s'ajoutent au prix du taxi.
+131|L'un des opérateurs mobiles
+132|Le plus simple est une eSIM de voyage achetée avant le départ.
+133|Des cartes SIM prépayées pour touristes sont aussi vendues à l'aéroport et dans les supérettes.
+134|Il y a du wifi dans de nombreux cafés, hôtels et centres commerciaux.
+135|La carte Octopus sert à se déplacer et à faire de petits achats.
+136|Aux étals et dans les petites gargotes, mieux vaut avoir des espèces.
+137|Si le terminal propose de vous débiter dans votre monnaie, choisissez de payer en dollars de Hong Kong.
+138|Métro, tramway, ferries, taxis et applis
+139|La carte Octopus fonctionne dans presque tous les transports publics.
+140|Aux heures de pointe, le métro est bondé.
+141|Consultez toujours le site officiel : les horaires et les tarifs changent.
+142|Métro, tramway, ferries et taxis
+143|C'est rarement intéressant : on roule à gauche, le stationnement est rare et cher, et les transports publics vont presque partout.
+144|Avis Hong Kong
+145|Hertz Hong Kong
+146|Europcar Hong Kong
+147|À Hong Kong, on roule à gauche.
+148|Demandez à l'agence quel permis elle accepte pour votre pays.
+149|Les tunnels se paient en plus.
+150|L'appli officielle du métro : itinéraires et horaires.
+151|Commandes de repas à livrer ou à emporter.
+152|Moteur de recherche de restaurants avec avis.
+153|Fermetures, manifestations et tempêtes dans les actualités du jour.
+154|Observatoire de Hong Kong
+155|Alertes officielles de typhon et de pluie.
+156|Discover Hong Kong : site officiel du tourisme
+157|Hong Kong possède un aéroport international (HKG), sur l'île de Lantau.
+158|Merci pour un service, ou s'il vous plaît
+159|Merci pour un cadeau
+160|Excusez-moi, pour attirer l'attention
+161|Au revoir
+162|Délicieux (nourriture)
+163|Je n'en veux pas
+164|Au secours !
+165|S'il vous plaît, appelez un médecin
+166|💳 Comment utiliser la carte Octopus
+167|🌀 Typhons et fortes pluies
+168|Office de tourisme (Tsim Sha Tsui)
+169|Office de tourisme (aéroport)
+170|Police de Central
+171|En cas d'urgence, appelez le 999.
+172|Commissariat de Tsim Sha Tsui
+173|Commissariat de Wan Chai
+174|Queen Mary Hospital
+175|Ruttonjee Hospital
+176|Queen Elizabeth Hospital
+177|Kwong Wah Hospital
+178|North Lantau Hospital
+179|Prince of Wales Hospital
+180|Consulat d'Argentine
+181|Consulat du Brésil
+182|Consulat d'Espagne
+183|Consulat d'Italie
+184|Consulat de France
+185|Consulat d'Allemagne
+186|Consulat du Royaume-Uni
+187|Consulat du Canada
+188|Consulat du Japon
+189|Consulat du Pérou
+190|Consulat du Mexique
+191|C'est d'ici que part le train Airport Express vers le centre.
+192|Urgences : 999
+193|Ambassade ou consulat du Portugal
+194|Cherchez-le sur la carte ou sur le site de son ministère des Affaires étrangères.
+195|Ambassade ou consulat d'Uruguay
+196|Supérette
+197|Entre les temples
+198|3 temples ou monastères
+199|Temples et monastères
+200|L'heure des dim sum
+201|2 restaurants de dim sum
+202|Dim sum
+203|En marche
+204|2 sentiers
+205|Sentiers
+206|Hongkongais d'honneur
+207|Vérifier sur le site officiel de l'Immigration si votre passeport nécessite un visa
+208|Emporter un adaptateur pour prises de type G
+209|Acheter et recharger la carte Octopus
+210|Noter l'adresse de l'hébergement en chinois
+211|Consulter la météo et les alertes typhon ou pluie
+212|Points de vue et port
+213|Central et Tsim Sha Tsui
+214|Wan Chai, Mong Kok et Kowloon
+215|Nouvel An chinois
+216|La fête la plus importante : défilés, lions et feux d'artifice. Beaucoup de commerces ferment quelques jours.
+217|Festival des arts de Hong Kong
+218|Un mois de musique, de danse et de théâtre de plusieurs pays.
+219|Hong Kong Sevens
+220|Le grand tournoi de rugby à sept. Les billets s'arrachent : achetez très à l'avance.
+221|Mars et avril
+222|Festival international du film
+223|Trois semaines de projections dans différents cinémas.
+224|Fête de Tin Hau
+225|Célébration de la déesse de la mer dans les temples de Tin Hau.
+226|Fête des petits pains de Cheung Chau
+227|Concours d'escalade de tours de petits pains sur l'île de Cheung Chau.
+228|Fête des bateaux-dragons
+229|Courses de bateaux-dragons et petits paquets de riz gluant.
+230|Des lanternes dans les rues et les parcs, et les gâteaux de lune.
+231|1er octobre
+232|Fête nationale chinoise
+233|Jour férié, parfois avec un feu d'artifice sur le port.
+234|Chung Yeung
+235|Jour férié où beaucoup de familles montent aux cimetières et sur les hauteurs.
+236|Réveillon du Nouvel An
+237|Énormément de monde près du port et des transports toute la nuit.
+238|Le 999 couvre la police, les pompiers et l'ambulance.
+239|Avant de voyager avec des médicaments, consultez le site officiel du gouvernement et de votre consulat.
+240|La colline de l'ouest de l'île de Hong Kong, avec la vue la plus célèbre sur la ville et le port.
+241|Allez-y par ciel dégagé et restez jusqu'à ce que les lumières s'allument.
+242|Le funiculaire qui monte depuis les environs d'Admiralty jusqu'aux hauteurs de l'île ; touristes et habitants l'empruntent.
+243|Évitez l'heure du coucher du soleil si vous ne voulez pas faire la queue.
+244|Le port naturel qui sépare l'île de Hong Kong de la péninsule de Kowloon.
+245|Le front de mer de Tsim Sha Tsui offre la plus belle vue sur les immeubles de l'île.
+246|Une place ouverte face au port à Wan Chai, qui tire son nom de la fleur de bauhinia dorée.
+247|Combinez-la avec une balade sur le front de mer.
+248|Un observatoire couvert à 360 degrés au 100e étage de l'International Commerce Centre.
+249|Consultez la météo : par temps brumeux, on voit peu de choses.
+250|Temple consacré au dieu de la littérature et au dieu de la guerre, issus de la tradition populaire chinoise.
+251|C'est un lieu de culte : parlez à voix basse et ne gênez pas ceux qui prient.
+252|Sanctuaire très connu consacré à Wong Tai Sin, le Grand Immortel Wong.
+253|Vous verrez des gens faire des offrandes : demandez avant de photographier quelqu'un.
+254|Un vaste ensemble de temples bouddhistes à Diamond Hill.
+255|Visitez-le en même temps que le jardin Nan Lian, juste à côté.
+256|Monastère bouddhiste chan sur le plateau de Ngong Ping, sur l'île de Lantau.
+257|Il est à côté du Grand Bouddha : faites les deux ensemble.
+258|La grande statue de Bouddha en bronze achevée en 1993, à côté du monastère Po Lin.
+259|Il y a un long escalier : montez tranquillement et emportez de l'eau.
+260|Temple consacré à Che Kung dans le secteur de Sha Tin.
+261|Au Nouvel An lunaire, c'est la grande foule.
+262|Temple bouddhiste du milieu du XXe siècle à Sha Tin, connu pour ses nombreuses figures de Bouddha.
+263|Il faut monter beaucoup de marches : portez des chaussures confortables.
+264|Le premier et principal musée d'art de la ville, sur le front de mer de Salisbury Road.
+265|Consultez son site pour connaître les expositions et les jours de fermeture.
+266|Musée public d'astronomie et de sciences spatiales, ouvert en 1980.
+267|Le planétarium propose des séances à part : consultez le programme.
+268|Musée des sciences à Tsim Sha Tsui East, en face du Musée d'histoire.
+269|Idéal un jour de pluie avec des enfants.
+270|Musée qui conserve le patrimoine historique et culturel de Hong Kong, à côté du Musée des sciences.
+271|Vérifiez à l'avance quelles salles sont ouvertes : il y a eu des travaux.
+272|Musée d'art et de design des XXe et XXIe siècles dans le quartier culturel de West Kowloon.
+273|Prenez votre billet sur son site et gardez du temps pour la terrasse.
+274|Musée de West Kowloon qui présente des pièces de la collection du Musée du Palais de Chine.
+275|Mieux vaut réserver son billet sur son site.
+276|Musée d'histoire, d'art et de culture à Sha Tin, au bord de la rivière Shing Mun.
+277|Combinez-le avec une promenade au bord de la rivière.
+278|Musée sur la mer et la navigation, aux embarcadères de Central.
+279|Il est tout près du ferry : ajoutez-le à une traversée du port.
+280|Musée de la médecine dans un bâtiment édouardien de trois étages à Sheung Wan, ouvert depuis 1996.
+281|Le quartier est en pente : prévoyez du temps.
+282|Musée consacré au révolutionnaire et homme d'État chinois Sun Yat-sen, dans l'ancienne demeure Kom Tong Hall.
+283|La maison à elle seule vaut la visite.
+284|Parc public inauguré en 1991 près de Cotton Tree Drive, au milieu des gratte-ciel.
+285|Un bon endroit pour se reposer entre Admiralty et le funiculaire.
+286|Le plus ancien parc de Hong Kong, avec jardin botanique et animaux.
+287|Parfait avec des enfants, et c'est gratuit.
+288|Un grand parc au cœur de Tsim Sha Tsui, à deux pas de Nathan Road.
+289|Parfait pour souffler un peu entre deux achats.
+290|Parc à l'emplacement de l'ancienne citadelle de Kowloon, poste militaire depuis le XVe siècle.
+291|Regardez les panneaux qui racontent à quoi cela ressemblait.
+292|Jardin chinois classique à Diamond Hill, près de la station du même nom.
+293|Parcourez-le sans vous presser et respectez le sens de la visite.
+294|Le grand parc de Causeway Bay, qui porte le nom de la reine Victoria.
+295|Lors de fêtes comme celle de la Mi-Automne, il y a des lanternes et des stands.
+296|L'ancien quartier général de la police et sa prison, aujourd'hui un centre culturel avec trois monuments classés.
+297|Il y a des expositions, des bars et des cours : agréable de jour comme de nuit.
+298|D'anciens logements de policiers transformés en espace de design et d'ateliers.
+299|Parcourez les étages : il y a beaucoup de petites boutiques de créateurs.
+300|L'ancien quartier général de la police maritime, achevé en 1884, aujourd'hui restauré et doté de boutiques.
+301|Passez-y le soir, quand il est illuminé.
+302|L'ancien bâtiment de la Cour suprême, face à Statue Square.
+303|Regardez-le depuis la place, à côté des immeubles modernes.
+304|La cathédrale anglicane de l'île de Hong Kong.
+305|C'est une église en activité : entrez en silence.
+306|Un très long réseau d'escalators couverts qui monte à flanc de colline depuis Central.
+307|Vérifiez le sens : il change selon le moment de la journée.
+308|Promenade sur le port consacrée au cinéma de Hong Kong, inspirée de celle d'Hollywood.
+309|Restez pour voir les lumières de l'île la nuit.
+310|Un village de pêcheurs à l'ouest de l'île de Lantau, en partie sur un îlot.
+311|Combinez-le avec le Grand Bouddha et arrivez tôt.
+312|Quartier au bord du chenal qui sépare Kowloon de l'île de Hong Kong, réputé pour le poisson et les fruits de mer.
+313|Demandez le prix au poids avant de choisir.
+314|Un immeuble d'habitation de quatre étages à balcons, peint en bleu, à Wan Chai.
+315|Des habitants y vivent : regardez sans vous montrer intrusif.
+316|Cinq immeubles d'habitation accolés sur King's Road, à Quarry Bay, très prisés pour les photos.
+317|L'immeuble est habité : pas de bruit ni de drones.
+318|Bâtiment victorien de 1846, élevé à Central comme résidence d'officiers puis déplacé à Stanley.
+319|Ajoutez-le à votre balade à Stanley.
+320|Un ancien fort près de Tung Chung, entouré de villages.
+321|Combinez-le avec le téléphérique.
+322|Un village fortifié de Yuen Long, connu sous le nom de Kam Tin.
+323|C'est un lieu habité : demandez la permission avant de photographier les gens.
+324|village fortifié
+325|Le musée de cire de la Peak Tower, ouvert en 2000.
+326|Ajoutez-le si vous montez déjà au Peak.
+327|musée de cire
+328|La place historique de Central, entre les banques et l'ancien palais de justice.
+329|Le dimanche, elle se remplit de gens qui se retrouvent pour manger : cela fait partie de la ville.
+330|La terrasse en plein air au sommet de la Peak Tower, qui domine toute la baie.
+331|Montez par temps dégagé.
+332|Cuisine cantonaise
+333|Restaurant cantonais gastronomique au sein de l'hôtel Four Seasons, deux étoiles Michelin.
+334|Restaurant chinois de Wellington Street, célèbre pour son oie rôtie.
+335|Commandez l'oie à partager.
+336|oie rôtie
+337|Maison de thé classique de Stanley Street.
+338|Réservez si vous y allez à midi.
+339|Chaîne de dim sum de Hong Kong devenue célèbre pour son étoile Michelin à petits prix.
+340|Notez votre commande sur la fiche posée sur la table.
+341|Nouilles et wontons
+342|Maison cantonaise traditionnelle spécialisée dans les nouilles aux wontons.
+343|Les portions sont petites : prévoyez d'en reprendre.
+344|Cha chaan teng et cafés
+345|Un cha chaan teng (café-restaurant à la mode de Hong Kong) de Jordan, connu pour ses œufs brouillés et son dessert au lait.
+346|Le service est très rapide : choisissez pendant la file d'attente.
+347|Chaîne de cha chaan teng, les cafés-restaurants de Hong Kong.
+348|Goûtez le pain au lait concentré.
+349|cha chaan teng
+350|Café-restaurant de Mong Kok connu pour son petit pain sucré fourré au beurre.
+351|Il y a souvent la queue ; elle avance vite.
+352|thé au lait
+353|Un restaurant de dim sum à Central et Sheung Wan, sur Hollywood Road.
+354|Commandez plusieurs petits plats à partager et du thé.
+355|Un restaurant de dim sum à Wan Chai et Causeway Bay, sur Hennessy Road.
+356|Une échoppe de nouilles à Central et Sheung Wan, sur Burd Street, pour manger vite et pas cher.
+357|Il faut souvent partager sa table : c'est normal.
+358|Un restaurant de cuisine internationale à Central et Sheung Wan, sur Man Kwong Street.
+359|Consultez la carte et réservez si possible.
+360|Une échoppe de nouilles à Central et Sheung Wan, sur Queen Victoria Street, pour manger vite et pas cher.
+361|Une échoppe de nouilles à Wan Chai et Causeway Bay, sur Jaffe Road, pour manger vite et pas cher.
+362|Un restaurant de cuisine internationale à Tsim Sha Tsui, sur Nathan Road.
+363|Un restaurant de cuisine internationale à Tsim Sha Tsui, sur Science Museum Square.
+364|Un restaurant de cuisine chinoise à Mong Kok et Yau Ma Tei, sur Pak Hoi Street.
+365|Les plats se partagent au centre de la table.
+366|cuisine cantonaise
+367|Une échoppe de nouilles à Mong Kok et Yau Ma Tei, sur Reclamation Street, pour manger vite et pas cher.
+368|Un café à Central et Sheung Wan, sur Gage Street, pour faire une pause.
+369|Idéal pour souffler entre deux visites.
+370|Un café à Wan Chai et Causeway Bay, sur Paterson Street, pour faire une pause.
+371|Restaurant français moderne de l'hôtel Landmark Mandarin Oriental, à Central.
+372|Réservez à l'avance et signalez toute restriction alimentaire.
+373|Restaurant gastronomique français contemporain à l'hôtel Four Seasons.
+374|Demandez une table près de la fenêtre en réservant.
+375|Restaurant gastronomique italien à Alexandra House, Central.
+376|Réservez à l'avance sur son site.
+377|Rôtisserie cantonaise, surtout pour le char siu (porc laqué), dont les origines remontent à la fin de la dynastie Qing.
+378|Allez-y hors des heures de pointe et partagez la table sans façons.
+379|char siu
+380|Un cha chaan teng d'époque à l'angle de Temple Street, à Yau Ma Tei.
+381|Installez-vous à l'étage, près des fenêtres.
+382|Quelques rues et ruelles de Central remplies de bars et de restaurants.
+383|S'y promener est gratuit ; regardez les prix avant d'entrer.
+384|Le quartier de bars et restaurants à la lisière ouest de Central, près des escalators.
+385|Montez par les escalators et redescendez à pied.
+386|Rue en terrasse de Tsim Sha Tsui connue pour ses bars, pubs et restaurants.
+387|Un bon plan après le front de mer.
+388|Un bar à Wan Chai et Causeway Bay, sur Lockhart Road, pour prendre un verre le soir.
+389|Demandez s'il y a un happy hour avant de commander.
+390|Un bar à Tsim Sha Tsui, sur Salisbury Road, pour prendre un verre le soir.
+391|Dai pai dong et étals
+392|Un dai pai dong (étal de restauration en plein air) de Sham Shui Po, pour dîner tard avec une bière.
+393|Venez prêt à partager plats et table.
+394|dai pai dong
+395|Dai pai dong de Sham Shui Po avec des tables sur le trottoir.
+396|Demandez les prix avant de commander du poisson.
+397|Étal de restauration en plein air sur Stanley Street, l'un des rares qui subsistent à Central.
+398|Les tables sont installées dans la rue : soyez patient.
+399|Cantine de rue sur Woosung Street, près du marché de nuit de Temple Street.
+400|Associez-le à une balade dans le marché.
+401|Petit bar avec musique live sur Peel Street.
+402|Arrivez tôt : il y a peu de places.
+403|Bar sur le toit de l'immeuble H Zentre, avec vue sur le port.
+404|bar en hauteur
+405|Le bar à cocktails de l'hôtel Four Seasons, très reconnu dans les classements des bars d'Asie.
+406|Réservez si vous venez en groupe.
+407|Le bar de jazz de l'hôtel Rosewood, avec musique live.
+408|Réservé aux plus de 18 ans.
+409|Un bar à Central et Sheung Wan, sur Wing Wah Lane, pour prendre un verre le soir.
+410|Un bar à Central et Sheung Wan, sur Wyndham Street, pour prendre un verre le soir.
+411|Balades et transports
+412|Les bateaux qui traversent le port depuis des générations, à la fois transport et balade classique.
+413|Faites la traversée une fois de jour et une fois de nuit.
+414|Les tramways à deux étages qui parcourent l'île de Hong Kong de Kennedy Town vers l'est.
+415|Montez à l'étage et asseyez-vous devant. On paie en descendant.
+416|Le téléphérique de Lantau qui monte de Tung Chung à Ngong Ping.
+417|Réservez sur son site et vérifiez qu'il n'est pas arrêté à cause du vent.
+418|Une grande roue de 60 mètres sur le front de mer de Central.
+419|Agréable au coucher du soleil.
+420|grande roue
+421|Le secteur du port de pêche d'Aberdeen, au sud-ouest de l'île.
+422|Demandez le prix du tour en petit bateau avant d'embarquer.
+423|Une jonque marchande chinoise qui navigue dans le port de Hong Kong.
+424|Réservez sur son site et demandez de quel quai elle part.
+425|Une autre des jonques traditionnelles qui sillonnent le port.
+426|Confirmez le quai de départ en réservant.
+427|Circuit en bus touristique à toit ouvert.
+428|Regardez le plan des arrêts avant d'acheter le pass.
+429|Le siège du Conseil législatif de Hong Kong.
+430|Les visites se réservent à l'avance sur son site et une pièce d'identité est demandée.
+431|Parcours patrimonial à pied dans Central et l'ouest de l'île, conçu par le bureau des antiquités du gouvernement.
+432|Visite libre : choisissez un tronçon.
+433|Promenade patrimoniale d'environ deux heures à Wan Chai, lancée en 2009.
+434|Partez tôt pour éviter la chaleur.
+435|La croisière dans le port de la compagnie du Star Ferry, avec des départs l'après-midi et le soir.
+436|Choisissez le départ au coucher du soleil.
+437|Service de location de yachts et de jonques pour des sorties en groupe le long de la côte.
+438|Demandez ce qui est inclus avant de réserver.
+439|bateau privé
+440|La jonque aux voiles rouges peut être privatisée, pour quelques heures ou la journée entière.
+441|Demandez un devis à l'avance.
+442|Vols en hélicoptère au-dessus du port et des montagnes.
+443|Vérifiez les dates sans vols avant de planifier.
+444|Îles et villages
+445|Une petite île au sud-ouest de Hong Kong, accessible en ferry depuis Central.
+446|Évitez les week-ends si vous voulez fuir la foule.
+447|La troisième plus grande île de Hong Kong, idéale pour marcher d'un village à l'autre.
+448|Marchez de Yung Shue Wan à Sok Kwu Wan et rentrez en ferry.
+449|Un îlot au nord-est de Lantau, connu pour ses temples, la pêche et les fruits de mer.
+450|Elle est paisible et se parcourt à pied.
+451|Bourg côtier de la péninsule de Sai Kung, porte d'accès aux plages et aux îles des environs.
+452|De petits bateaux partent de la jetée ; convenez du prix à l'avance.
+453|Village côtier du sud de l'île, très fréquenté.
+454|Prenez le bus à deux étages et asseyez-vous en haut.
+455|Une baie avec plage au sud de l'île de Hong Kong.
+456|Bondée en été : allez-y en semaine.
+457|Village et plage au sud-est de l'île.
+458|Associez-le au sentier Dragon's Back.
+459|Parc des zones humides avec centre d'interprétation à Tin Shui Wai.
+460|Emportez un répulsif.
+461|Réserve naturelle de zones humides près de Yuen Long, importante pour les oiseaux.
+462|Accès sur visite guidée ou permis : réservez à l'avance.
+463|Région administrative spéciale voisine, avec sa péninsule et les îles de Taipa et Coloane.
+464|Il y a un autre contrôle frontalier : prenez votre passeport et vérifiez les conditions avant.
+465|La ville voisine de Chine continentale, de l'autre côté de la frontière.
+466|Avant de partir, vérifiez si vous avez besoin d'un visa pour la Chine.
+467|Parcours patrimonial à pied dans le secteur de Ping Shan, à Yuen Long, ouvert dans les années 1990.
+468|Emportez de l'eau : on marche de village en village.
+469|Une grande baie bordée de plages sur la côte est de la péninsule de Sai Kung.
+470|Partez tôt : on y accède à pied ou en bateau, et les services sont très limités.
+471|Une grotte naturelle de Cheung Chau où, selon la légende, un pirate cachait son trésor.
+472|Prenez une lampe torche : l'intérieur est très étroit et sombre.
+473|Île du nord-est faisant partie du géoparc.
+474|Le bateau ne circule que certains jours : vérifiez l'horaire de retour avant de partir.
+475|géologie
+476|L'île de l'Herbe, une petite île du nord-est.
+477|Confirmez les bateaux de retour avant de partir.
+478|L'île principale du groupe Po Toi, le plus méridional de Hong Kong.
+479|Le ferry ne circule pas tous les jours.
+480|La capitale de la province du Guangdong, aussi connue sous le nom de Canton.
+481|On s'y rend en train à grande vitesse depuis West Kowloon ; vérifiez le visa.
+482|Ville côtière voisine de Macao, dans le delta de la rivière des Perles.
+483|C'est la Chine continentale : vérifiez le visa.
+484|Complexe hôtelier et casino à Macao, appartenant au groupe Las Vegas Sands.
+485|Le casino est réservé aux adultes.
+486|Tour de congrès et de divertissement de Macao, avec belvédère.
+487|Pour les activités en hauteur, réservez à l'avance.
+488|Île face à la péninsule de Sai Kung, qui abrite des golfs publics.
+489|On y accède en ferry depuis Sai Kung et la réservation est obligatoire.
+490|L'hôtel classique de style colonial de Tsim Sha Tsui, fleuron de la chaîne Peninsula.
+491|Le thé de l'après-midi dans le hall est accessible aux non-résidents.
+492|Hôtel cinq étoiles sur Connaught Road, à Central.
+493|Hôtel cinq étoiles à Victoria Dockside, surplombant le port.
+494|Demandez une chambre avec vue sur le port.
+495|Hôtel cinq étoiles dans le complexe IFC, près de la gare du train de l'aéroport.
+496|L'un des hôtels les plus hauts du monde, aux derniers étages de la tour ICC.
+497|Par temps de brume, on ne voit rien : tenez-en compte.
+498|Un immeuble de Nathan Road rempli d'hébergements bon marché, de bureaux de change et de cantines.
+499|Consultez les avis sur l'hébergement précis avant de réserver.
+500|L'hôtel de la YMCA sur Salisbury Road, à côté du port.
+501|Réservez tôt : son emplacement le rend très demandé.
+502|Un hôtel à Central et Sheung Wan, sur Pacific Place Drive.
+503|Comparez les avis et réservez sur son site officiel ; les chambres sont souvent petites.
+504|Un hôtel à Central et Sheung Wan, sur Garden Road.
+505|Un hôtel à Wan Chai et Causeway Bay, sur Justice Drive.
+506|Un hôtel à Wan Chai et Causeway Bay, sur Queen's Road East.
+507|Un hôtel à Wan Chai et Causeway Bay, sur Tai Yuen Street.
+508|Un hôtel à Tsim Sha Tsui, sur Middle Road.
+509|Un hôtel à Tsim Sha Tsui, sur Mody Road.
+510|Un hôtel à Tsim Sha Tsui, sur Kimberley Road.
+511|Un hôtel à Mong Kok et Yau Ma Tei, sur le Kowloon City flyover.
+512|Un hôtel à Mong Kok et Yau Ma Tei, sur Pak Hoi Street.
+513|Une auberge à Central et Sheung Wan, sur Queen's Road Central, pour voyager avec un petit budget.
+514|Regardez les photos et les avis : les chambres peuvent être minuscules.
+515|Une auberge à Wan Chai et Causeway Bay, sur Yee Wo Street, pour voyager avec un petit budget.
+516|Une auberge à Tsim Sha Tsui, sur Nathan Road, pour voyager avec un petit budget.
+517|Une auberge à Mong Kok et Yau Ma Tei, sur Argyle Street, pour voyager avec un petit budget.
+518|La rue de Jordan et Yau Ma Tei connue pour son marché nocturne et ses stands de nourriture.
+519|Surveillez vos affaires et marchandez avec bonne humeur.
+520|Le marché de Tung Choi Street, à Mong Kok, avec vêtements, accessoires et souvenirs.
+521|Comparez plusieurs stands avant d'acheter.
+522|Le tronçon de Fa Yuen Street rempli de boutiques de baskets.
+523|Vérifiez la pointure et la garantie avant de payer.
+524|La rue des étals de fleurs et de plantes de Mong Kok.
+525|Associez-la au jardin aux oiseaux, juste à côté.
+526|Jardin où se retrouvent éleveurs et vendeurs d'oiseaux, près du stade de Mong Kok.
+527|Regardez sans toucher les cages.
+528|oiseaux
+529|Rue-marché de Sham Shui Po, connue pour l'électronique et les articles d'occasion.
+530|Testez les appareils électroniques avant de payer.
+531|Le marché de rue de Stanley, avec vêtements et souvenirs.
+532|Associez-le à une promenade sur le littoral.
+533|Rue de Sheung Wan avec des étals d'antiquités et de curiosités.
+534|Ne croyez pas que tout ce qui paraît ancien l'est : achetez parce que ça vous plaît.
+535|L'une des plus anciennes constructions de Sheung Wan, qui abrite aujourd'hui des boutiques.
+536|Passez-y si vous allez prendre le tramway.
+537|Grand centre commercial de Tsim Sha Tsui, aux étages inférieurs de plusieurs tours.
+538|C'est immense : consultez le plan avant de commencer.
+539|Centre commercial mêlant art et design dans le complexe Victoria Dockside, sur le port.
+540|Montez aux terrasses pour la vue.
+541|Centre commercial des tours IFC, au-dessus de la gare du train pour l'aéroport.
+542|La terrasse du dernier étage permet de se reposer.
+543|Centre commercial et tour de bureaux à Causeway Bay.
+544|La place à l'entrée est un bon point de rendez-vous.
+545|Complexe d'Admiralty avec centre commercial, hôtels et bureaux.
+546|Il est relié à la station Admiralty.
+547|Ensemble de centres commerciaux à l'ouest de Causeway Bay.
+548|Parcourez-le en même temps que les rues alentour.
+549|Centre commercial de Mong Kok inauguré en 2005.
+550|Idéal pour échapper à la chaleur.
+551|Un marché à Central et Sheung Wan, sur Gage Street, pour flâner entre les étals et observer la vie du quartier.
+552|Prenez de la petite monnaie.
+553|Un marché à Wan Chai et Causeway Bay, sur Tai Yuen Street, pour flâner entre les étals et observer la vie du quartier.
+554|Un marché à Tsim Sha Tsui, sur Kowloon Park Drive, pour flâner entre les étals et observer la vie du quartier.
+555|Un supermarché à Central et Sheung Wan, sur Queen's Road Central, avec eau, fruits et l'essentiel pour vous ravitailler.
+556|Un supermarché à Wan Chai et Causeway Bay, sur Jaffe Road, avec eau, fruits et l'essentiel pour vous ravitailler.
+557|Un supermarché à Tsim Sha Tsui, sur Granville Road, avec eau, fruits et l'essentiel pour vous ravitailler.
+558|Un supermarché à Mong Kok et Yau Ma Tei, sur Mong Kok Road, avec eau, fruits et l'essentiel pour vous ravitailler.
+559|Un supermarché à Central et Sheung Wan, sur Queen's Road West, avec eau, fruits et l'essentiel pour vous ravitailler.
+560|Un supermarché à Wan Chai et Causeway Bay, sur Great George Street, avec eau, fruits et l'essentiel pour vous ravitailler.
+561|Un supermarché à Tsim Sha Tsui, sur Jordan Road, avec eau, fruits et l'essentiel pour vous ravitailler.
+562|Un supermarché à Mong Kok et Yau Ma Tei, sur Public Square Street, avec eau, fruits et l'essentiel pour vous ravitailler.
+563|Une supérette (convenience store, en chinois 便利店) à Central et Sheung Wan, sur Pottinger Street, pour de l'eau, un en-cas rapide et recharger la carte Octopus. Ici, ces petits commerces s'appellent convenience store ou si-do (士多).
+564|Sur la carte, cherchez "convenience store" ou "便利店".
+565|Une supérette (convenience store, en chinois 便利店) à Wan Chai et Causeway Bay, sur Lun Fat Street, pour de l'eau, un en-cas rapide et recharger la carte Octopus. Ici, ces petits commerces s'appellent convenience store ou si-do (士多).
+566|Une supérette (convenience store, en chinois 便利店) à Tsim Sha Tsui, sur Granville Square, pour de l'eau, un en-cas rapide et recharger la carte Octopus. Ici, ces petits commerces s'appellent convenience store ou si-do (士多).
+567|Une supérette (convenience store, en chinois 便利店) à Mong Kok et Yau Ma Tei, sur Hoi Wang Road, pour de l'eau, un en-cas rapide et recharger la carte Octopus. Ici, ces petits commerces s'appellent convenience store ou si-do (士多).
+568|Une supérette (convenience store, en chinois 便利店) à Central et Sheung Wan, sur Bonham Road, pour de l'eau, un en-cas rapide et recharger la carte Octopus. Ici, ces petits commerces s'appellent convenience store ou si-do (士多).
+569|Une supérette (convenience store, en chinois 便利店) à Wan Chai et Causeway Bay, sur Canal Road East, pour de l'eau, un en-cas rapide et recharger la carte Octopus. Ici, ces petits commerces s'appellent convenience store ou si-do (士多).
+570|Une supérette (convenience store, en chinois 便利店) à Tsim Sha Tsui, sur Humphreys Avenue, pour de l'eau, un en-cas rapide et recharger la carte Octopus. Ici, ces petits commerces s'appellent convenience store ou si-do (士多).
+571|Une supérette (convenience store, en chinois 便利店) à Mong Kok et Yau Ma Tei, sur Sai Yeung Choi Street South, pour de l'eau, un en-cas rapide et recharger la carte Octopus. Ici, ces petits commerces s'appellent convenience store ou si-do (士多).
+572|Centre commercial de Kowloon Tong.
+573|Il y a une patinoire à l'intérieur.
+574|L'un des plus grands centres commerciaux, à Taikoo Shing.
+575|On y accède facilement en métro.
+576|Centre commercial au centre de Sha Tin.
+577|Associez-le au Heritage Museum.
+578|La deuxième plus haute montagne de Hong Kong, dans le sud de Lantau.
+579|C'est une montée exigeante : évitez-la par forte chaleur ou orage.
+580|Une crête au sud-est de l'île, avec l'un des sentiers les plus connus.
+581|Prenez de l'eau et une casquette ; il n'y a presque pas d'ombre.
+582|La colline en forme de lion entre Kowloon et Sha Tin.
+583|Le dernier tronçon est raide : partez avec une bonne marge de lumière.
+584|Géoparc reconnu par l'Unesco, avec des formations rocheuses en bord de mer.
+585|Peu de réseau et peu de commerces : emportez de l'eau et de la nourriture.
+586|Plages et sport
+587|Piscine publique à côté du parc Victoria.
+588|Vérifiez les jours de fermeture pour nettoyage.
+589|Piscine publique à l'intérieur du parc de Kowloon.
+590|Apportez un cadenas pour le casier.
+591|Une plage tranquille au sud de l'île.
+592|Regardez les drapeaux avant d'entrer dans l'eau.
+593|Club de golf privé où se joue le Hong Kong Open.
+594|Renseignez-vous avant : accueillent-ils des visiteurs, et quels jours ?
+595|Club de golf sur la côte, dans la péninsule de Clearwater Bay.
+596|Consultez sur leur site les conditions pour les visiteurs.
+597|Parcours de golf dans les collines de Discovery Bay, à Lantau.
+598|Il faut réserver à l'avance.
+599|La plus haute montagne de Hong Kong, à 957 mètres.
+600|En haut, il fait plus froid et il y a souvent du brouillard.
+601|Long sentier de 78 kilomètres qui traverse l'île et les parcs de l'intérieur ; on le parcourt par étapes.
+602|Choisissez un tronçon et vérifiez comment revenir.
+603|Longue plage sur la côte sud de Lantau.
+604|Regardez les drapeaux et les horaires des sauveteurs sur le panneau.
+605|L'un des clubs sportifs les plus anciens et prestigieux de Hong Kong, consacré à la voile.
+606|C'est un club réservé aux membres : demandez s'il existe des cours ouverts à tous.
+607|Patinoire à l'intérieur du centre commercial Festival Walk.
+608|Prévoyez des chaussettes hautes et des gants.
+609|patinage sur glace
+610|Patinoire à Discovery Bay.
+611|Vérifiez avant qu'il y a une séance ouverte au public.
+612|Bowling sur l'avenue du Kai Tak Sports Park.
+613|Réservez une piste le week-end.
+614|Club de kayak de mer au sud de l'île.
+615|Écrivez-leur avant : demandez s'il y a des sorties pour les visiteurs.
+616|Location et sorties en kayak dans la baie de Sheung Sze Wan.
+617|Vérifiez le vent et les vagues avant de sortir.
+618|Piscine publique de Kennedy Town.
+619|Location de kayaks à Sheung Sze Wan, dans le secteur de Sai Kung.
+620|Portez toujours un gilet de sauvetage.
+621|Parcs, courses et stades
+622|Parc d'attractions et animalier à Wong Chuk Hang, ouvert en 1977.
+623|Arrivez tôt et consultez le plan des spectacles.
+624|Le parc Disney à Lantau.
+625|Achetez les billets à l'avance sur le site officiel.
+626|L'un des deux hippodromes de la ville, entouré d'immeubles.
+627|Les courses en nocturne valent le détour ; consultez le calendrier. Les paris sont réservés aux majeurs.
+628|L'autre hippodrome de Hong Kong, à Sha Tin.
+629|Consultez le calendrier avant d'y aller.
+630|Le stade rouvert en 1994 à So Kon Po.
+631|Cela ne vaut la peine que s'il y a un événement.
+632|Complexe sportif et de spectacles sur le site de l'ancien aéroport de Kai Tak.
+633|Consultez le programme : concerts et matchs.
+634|Centre culturel public sur Salisbury Road, au bord du port.
+635|Consultez l'affiche et achetez à la billetterie officielle.
+636|Salle consacrée à l'opéra chinois, premier bâtiment achevé du quartier de West Kowloon.
+637|Cherchez les représentations courtes pensées pour ceux qui n'ont jamais vu d'opéra cantonais.
+638|opéra cantonais
+639|Grand quartier des arts avec promenade et pelouse face au port.
+640|Apportez de quoi vous asseoir pour regarder le coucher du soleil.
+641|Un cinéma à Wan Chai et Causeway Bay, sur Great George Street.
+642|Vérifiez la langue et les sous-titres avant d'acheter.
+643|Un cinéma à Tsim Sha Tsui, sur Salisbury Road.
+644|Un cinéma à Mong Kok et Yau Ma Tei, sur Tung Kun Street.
+645|Parc à thème chrétien sur l'île de Ma Wan.
+646|Vérifiez sur leur site les jours d'ouverture au public.
+647|Un vieux canon naval dans un petit enclos de Causeway Bay, tiré selon la tradition à midi.
+648|Arrivez quelques minutes en avance et empruntez le passage souterrain.
+649|Centre d'art sur Lower Albert Road avec de petites salles.
+650|Consultez le programme de la semaine.
+651|Un comedy club sur Shelley Street.
+652|Vérifiez la langue du spectacle avant d'acheter.
+653|La salle sous coupole du musée de l'Espace, avec des séances de cinéma et de planétarium.
+654|Consultez le programme avant d'y aller.
+655|La grande salle couverte de Hung Hom, où se produisent des artistes locaux et de la région.
+656|Les billets des artistes connus partent vite.
+657|Salle de grands concerts à côté de l'aéroport.
+658|On y accède par le train de l'aéroport.
+659|La cérémonie quotidienne du lever du drapeau, assurée par la police.
+660|C'est tôt le matin : vérifiez l'horaire à l'avance.
+661|Visites et expériences
+662|Auberges de jeunesse et hôtels
+663|L'essentiel si vous n'avez qu'une journée.
+664|Jour 1 · matin
+665|Jour 1 · après-midi
+666|Jour 1 · soir
+667|Jour 2 · matin
+668|Jour 2 · après-midi
+669|Jour 3 · matin
+670|Jour 3 · après-midi
+671|Jour 3 · soir
+672|Le meilleur sans payer d'entrées.
+673|Une journée pensée pour les enfants.
+674|Règles
+675|Aéroport
+676|Urgences : police, pompiers et ambulance
+677|Visa selon votre passeport
+678|Manger comme les locaux
+679|Temples
+680|Marchés
+681|Site officiel de l'aéroport
+682|Site officiel du métro
+683|Un autre des opérateurs mobiles
+684|Taxis et voitures avec chauffeur. Vous voyez le prix avant de commander.
+685|Comment s'y rendre en métro, en bus ou à pied, étape par étape.
+686|Itinéraires en métro, en bus et à pied.
+687|Pour manger
+688|Pour communiquer
+689|⭐ À ne pas manquer cette semaine. Pour d'autres idées, consultez les agendas officiels : confirmez avant d'y aller.
+690|Bonjour
+691|Bonjour
+692|Combien ça coûte ?
+693|🛬 Comment aller de l'aéroport à votre hébergement
+694|🛂 Entrée : ce qu'il vous faut selon votre passeport
+695|Aide aux touristes
+696|Police
+697|Hôpitaux
+698|Consulats
+699|Aéroports et gares
+700|Consulat du Chili
+701|Vérifiez l'adresse sur son site officiel avant d'y aller.
+702|Consulat de Colombie
+703|Police, pompiers et ambulance.
+704|Pharmacies à proximité, sur la carte.
+705|Toilettes
+706|Rat de musée
+707|Passeport valide et une copie sur le téléphone
+708|Acheter une eSIM de voyage ou activer l'itinérance
+709|Télécharger ce guide avant de partir
+710|Les classiques de la ville
+711|Marchés et rues
+712|Excursions d'une journée
+713|centre commercial
+714|dim sum
+715|supérette
+716|Février et mars
+717|Fin mars ou début avril
+718|Avril ou mai
+719|Mai
+720|Juin
+721|Fête de la mi-automne
+722|Octobre
+723|31 décembre
+724|Urgences
+725|Médicaments
+726|Voyagez avec une assurance qui couvre les soins médicaux à l'étranger.
+727|Le guide comprend des lieux vérifiés, chacun situé sur la carte.
+728|Nous utilisons des niveaux ($ à $$$$) plutôt que des montants, car les prix changent souvent. Dans beaucoup d'endroits, le niveau est une estimation, et c'est indiqué.
+729|Parcs et jardins
+730|Quartiers et rues
+731|Réservez longtemps à l'avance.
+732|cuisine internationale
+733|Bars
+734|musique live
+735|bar à cocktails
+736|tramway
+737|téléphérique
+738|bus touristique
+739|visite guidée
+740|politique
+741|hélicoptère
+742|Hôtels de luxe
+743|Réservez sur leur site officiel.
+744|Auberges de jeunesse
+745|Hôtels
+746|électro
+747|Centres commerciaux
+748|Trouvez-le avec le bouton près de moi ; vérifiez les horaires sur l'affiche.
+749|montagne
+750|natation
+751|Cinémas et spectacles
+752|parc à thème
