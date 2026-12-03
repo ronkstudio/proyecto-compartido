@@ -718,6 +718,45 @@
   }
 }
 
+/* Seúl (tarjeta #282): las tejas gris azulado de los palacios, el verde y el rojo de la pintura dancheong. Letra Gowun Batang. */
+:root[data-ciudad="seul"] {
+  --accent: #0d655c;
+  --accent-ink: #ffffff;
+  --bg: #f5f5f2;
+  --brand: #1c2735;
+  --hero-bg: linear-gradient(165deg, #1c2735 0%, #243a50 42%, #17564f 74%, #8c2f3a 100%);
+  --hero-glow: radial-gradient(circle, rgba(111, 183, 196, .38), rgba(111, 183, 196, 0) 66%);
+  --hero-motif: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='20' viewBox='0 0 32 20' fill='none' stroke='%23fff' stroke-width='1.2'%3E%3Cpath d='M0 0Q8 18 16 0Q24 18 32 0M-8 10Q0 28 8 10Q16 28 24 10Q32 28 40 10'/%3E%3C/svg%3E");
+  --hero-motif-op: .12;
+  --hero-motif-size: 32px 20px;
+  --hero-shadow: rgba(28, 39, 53, .3);
+  --ink: #1a1e24;
+  --ink-2: #434a53;
+  --ink-3: #5d6570;
+  --line: #d7d8d2;
+  --radius: 6px;
+  --serif: "Gowun Batang", Georgia, serif;
+  --shadow: 0 2px 0 rgba(28, 39, 53, .12);
+  --sun: #e4727c;
+  --sun-ink: #33070c;
+  --surface: #ffffff;
+  --surface-2: #e9e9e3;
+}
+@media (prefers-color-scheme: dark) {
+  :root[data-ciudad="seul"] {
+    --accent: #6fd0c2;
+    --accent-ink: #052b27;
+    --bg: #10151c;
+    --brand: #0a0e13;
+    --ink: #edf0f3;
+    --ink-2: #c3c9d1;
+    --ink-3: #959da8;
+    --line: #2b3542;
+    --surface: #171e28;
+    --surface-2: #212a37;
+  }
+}
+
 /* Detalles propios de algunas ciudades */
 /* Buenos Aires: la letra fileteada viene en un solo grosor; no se inventa negrita. */
 :root[data-ciudad="caba"] { font-synthesis: none; }

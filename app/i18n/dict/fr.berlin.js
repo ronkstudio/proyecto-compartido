@@ -40,7 +40,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Ej.: Puerta de Brandeburgo, East Side Gallery": "Ex. : porte de Brandebourg, East Side Gallery",
 "Ej.: Lufthansa, Ryanair, Iberia": "Ex. : Lufthansa, Ryanair, Iberia",
 "Muro de Berlín": "Mur de Berlin",
-"Clubes": "Clubs",
 "Desde el aeropuerto BER": "Depuis l'aéroport BER",
 "Hasta el centro (Alexanderplatz)": "Jusqu'au centre (Alexanderplatz)",
 "Tren al centro": "Train vers le centre",

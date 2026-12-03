@@ -212,6 +212,21 @@
       s += '<g class="a-agua" style="' + D(.35) + '" fill="none" stroke="#6fd3c4" stroke-width="4" stroke-linecap="round"><path d="M-40 262q20-10 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0"/><path d="M-20 280q20-10 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0"/></g>';
       s += '<g class="a-tren" style="' + D(.3) + '"><path d="M156 246H246L236 262H168Z" fill="#c4462f"/><rect x="174" y="232" width="52" height="14" rx="6" fill="#f4faf7"/><circle cx="238" cy="251" r="3" fill="#f4faf7"/></g>';
       return s;
+    },
+    /* Seúl (tarjeta #282): la luna, el monte Namsan con su torre, la puerta de un palacio con techo curvo y faroles. */
+    seul: () => {
+      let s = '<circle class="a-amanece" style="' + D(0) + '" cx="78" cy="76" r="28" fill="#f2efe6" opacity=".92"/>';
+      s += '<g class="a-sube" style="' + D(.1) + '"><path d="M170 240Q250 130 300 130T400 240Z" fill="#2f6b66"/></g>';
+      s += '<g class="a-sube" style="' + D(.22) + '"><path d="M297 134L299 70H305L307 134Z" fill="#e8eef0"/><rect x="290" y="82" width="24" height="16" rx="6" fill="#c4505a"/><path d="M302 70V40" stroke="#e8eef0" stroke-width="3"/></g>';
+      s += '<g class="a-sube" style="' + D(.3) + '"><rect x="62" y="196" width="156" height="44" fill="#b8404a"/>' +
+        [74, 106, 164, 196].map(x => '<rect x="' + x + '" y="200" width="10" height="40" fill="#7d252e"/>').join("") +
+        '<path d="M124 240V220Q140 202 156 220V240Z" fill="#2b1d1f"/><rect x="56" y="188" width="168" height="10" fill="#1d7a6e"/></g>';
+      s += '<g class="a-sube" style="' + D(.4) + '"><path d="M30 188Q58 184 84 160H196Q222 184 250 188Q230 194 214 190H66Q50 194 30 188Z" fill="#232d3b"/><path d="M84 160H196" stroke="#e8eef0" stroke-width="5" stroke-linecap="round"/></g>';
+      const farol = (x, n) => '<g class="a-amanece" style="' + D(n) + '"><path d="M' + x + ' 120V138" stroke="#e8eef0" stroke-width="1.5"/><rect x="' + (x - 9) + '" y="138" width="18" height="12" fill="#c4505a"/><rect x="' + (x - 9) + '" y="150" width="18" height="12" fill="#2f5fa8"/></g>';
+      s += farol(130, .5) + farol(168, .58) + farol(206, .66);
+      s += '<path class="a-draw" style="' + D(.45) + '" pathLength="1" d="M20 240H380" fill="none" stroke="#e8eef0" stroke-width="4" stroke-linecap="round"/>';
+      s += '<g class="a-agua" style="' + D(.35) + '" fill="none" stroke="#6fb7c4" stroke-width="4" stroke-linecap="round"><path d="M-40 264q20-10 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0"/></g>';
+      return s;
     }
   };
 
@@ -243,10 +258,12 @@
     /* Dubái: estrellas de ocho puntas, las de los patrones geométricos árabes */
     dubai: '<path d="M10 0L12.2 5.2 17.6 2.4 14.8 7.8 20 10 14.8 12.2 17.6 17.6 12.2 14.8 10 20 7.8 14.8 2.4 17.6 5.2 12.2 0 10 5.2 7.8 2.4 2.4 7.8 5.2Z" fill="#fff3e3" stroke="#ff9a5c" stroke-width="1"/>',
     /* Singapur: orquídeas, la flor nacional, que salen para todos lados */
-    singapur: '<g fill="#e58bd0" stroke="#fff" stroke-width=".7"><ellipse cx="10" cy="5" rx="3" ry="4.6"/><ellipse cx="5" cy="9" rx="4.6" ry="3" transform="rotate(15 5 9)"/><ellipse cx="15" cy="9" rx="4.6" ry="3" transform="rotate(-15 15 9)"/><ellipse cx="7" cy="14.5" rx="2.8" ry="4" transform="rotate(30 7 14.5)"/><ellipse cx="13" cy="14.5" rx="2.8" ry="4" transform="rotate(-30 13 14.5)"/></g><circle cx="10" cy="10.5" r="2.4" fill="#7b1f6a"/>'
+    singapur: '<g fill="#e58bd0" stroke="#fff" stroke-width=".7"><ellipse cx="10" cy="5" rx="3" ry="4.6"/><ellipse cx="5" cy="9" rx="4.6" ry="3" transform="rotate(15 5 9)"/><ellipse cx="15" cy="9" rx="4.6" ry="3" transform="rotate(-15 15 9)"/><ellipse cx="7" cy="14.5" rx="2.8" ry="4" transform="rotate(30 7 14.5)"/><ellipse cx="13" cy="14.5" rx="2.8" ry="4" transform="rotate(-30 13 14.5)"/></g><circle cx="10" cy="10.5" r="2.4" fill="#7b1f6a"/>',
+    /* Seúl: faroles de seda rojos y azules */
+    seul: '<path d="M10 1V4" stroke="#fff" stroke-width="1"/><rect x="5" y="4" width="10" height="6" fill="#c4505a" stroke="#fff" stroke-width=".6"/><rect x="5" y="10" width="10" height="6" fill="#2f5fa8" stroke="#fff" stroke-width=".6"/><path d="M7 16V19M10 16V19M13 16V19" stroke="#fff" stroke-width=".8"/>'
   };
   /* Cómo se mueven: "cae" (con gravedad, como monedas tiradas), "sube" (como burbujas) o "explota" (para todos lados). */
-  const MOV = { roma: "cae", rio: "sube", amsterdam: "cae", paris: "explota", madrid: "explota", berlin: "explota", caba: "explota", barcelona: "explota", bogota: "explota", lisboa: "cae", tokio: "cae", pekin: "sube", londres: "sube", bangkok: "explota", nuevayork: "cae", estambul: "cae", dubai: "explota", singapur: "explota" };
+  const MOV = { roma: "cae", rio: "sube", amsterdam: "cae", paris: "explota", madrid: "explota", berlin: "explota", caba: "explota", barcelona: "explota", bogota: "explota", lisboa: "cae", tokio: "cae", pekin: "sube", londres: "sube", bangkok: "explota", nuevayork: "cae", estambul: "cae", dubai: "explota", singapur: "explota", seul: "sube" };
 
   const nombreCiudad = id => {
     const c = (window.GUIA_CIUDADES || []).find(x => x.id === id);

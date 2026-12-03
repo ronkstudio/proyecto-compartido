@@ -670,7 +670,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Mirá su programación y los idiomas de las películas antes de ir.": "去之前请查看放映安排和影片语言。",
 "Un cine en el centro de Kadıköy. Ubicación y tipo tomados de OpenStreetMap; el nivel de precio es una estimación por el tipo de lugar.": "位于卡德柯伊中心的一家电影院。位置和类型取自 OpenStreetMap；价格等级根据场所类型估算。",
 "Revisá en su web qué películas y en qué idioma están.": "请在其网站上查看正在上映的影片及语言。",
-"Parques de diversiones": "游乐园",
 "Un parque de diversiones y centro de entretenimiento en el oeste de la ciudad. Ubicación y tipo tomados de OpenStreetMap; el nivel de precio es una estimación por el tipo de lugar.": "位于城市西部的一座游乐园兼娱乐中心。位置和类型取自 OpenStreetMap；价格等级根据场所类型估算。",
 "Queda lejos del centro: fijate en la web cómo llegar y cuándo abre.": "离市中心很远：请在网站上查看如何前往以及开放时间。",
 "Un parque de actividades pensado para chicos, ubicado del lado asiático. Ubicación y tipo tomados de OpenStreetMap; el nivel de precio es una estimación por el tipo de lugar.": "位于亚洲岸的一座专为儿童设计的活动乐园。位置和类型取自 OpenStreetMap；价格等级根据场所类型估算。",

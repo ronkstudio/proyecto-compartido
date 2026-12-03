@@ -670,7 +670,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Mirá su programación y los idiomas de las películas antes de ir.": "Veja a programação e os idiomas dos filmes antes de ir.",
 "Un cine en el centro de Kadıköy. Ubicación y tipo tomados de OpenStreetMap; el nivel de precio es una estimación por el tipo de lugar.": "Um cinema no centro de Kadıköy. Localização e tipo tirados do OpenStreetMap; o nível de preço é uma estimativa pelo tipo de lugar.",
 "Revisá en su web qué películas y en qué idioma están.": "Veja no site quais filmes estão em cartaz e em que idioma.",
-"Parques de diversiones": "Parques de diversões",
 "Un parque de diversiones y centro de entretenimiento en el oeste de la ciudad. Ubicación y tipo tomados de OpenStreetMap; el nivel de precio es una estimación por el tipo de lugar.": "Um parque de diversões e centro de entretenimento no oeste da cidade. Localização e tipo tirados do OpenStreetMap; o nível de preço é uma estimativa pelo tipo de lugar.",
 "Queda lejos del centro: fijate en la web cómo llegar y cuándo abre.": "Fica longe do centro: veja no site como chegar e quando abre.",
 "Un parque de actividades pensado para chicos, ubicado del lado asiático. Ubicación y tipo tomados de OpenStreetMap; el nivel de precio es una estimación por el tipo de lugar.": "Um parque de atividades pensado para crianças, localizado do lado asiático. Localização e tipo tirados do OpenStreetMap; o nível de preço é uma estimativa pelo tipo de lugar.",

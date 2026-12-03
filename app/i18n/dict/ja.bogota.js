@@ -8,7 +8,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Mercados, artesanías y centros comerciales": "市場、工芸品、ショッピングモール",
 "Fútbol, ciclovía y montaña": "サッカー、シクロビア、山",
 "Teatro, conciertos y planes con chicos": "演劇、コンサート、子ども連れのプラン",
-"El centro histórico": "歴史地区",
 "Calles empedradas, casas coloniales de colores, la Plaza de Bolívar, el Museo Botero, el Chorro de Quevedo y grafitis por todos lados.": "石畳、カラフルなコロニアル様式の家、ボリバル広場、ボテロ美術館、チョロ・デ・ケベド、そこらじゅうのグラフィティ。",
 "Lindo y lleno de hostels; de noche las calles quedan vacías: moverse en app.": "きれいでホステルが多いエリア。夜は人通りがなくなるので配車アプリで移動を。",
 "Museos y vida de ciudad": "美術館と街の暮らし",

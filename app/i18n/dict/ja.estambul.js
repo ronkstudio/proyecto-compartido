@@ -670,7 +670,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Mirá su programación y los idiomas de las películas antes de ir.": "行く前に上映スケジュールと映画の言語を確認してください。",
 "Un cine en el centro de Kadıköy. Ubicación y tipo tomados de OpenStreetMap; el nivel de precio es una estimación por el tipo de lugar.": "カドゥキョイの中心部にある映画館です。位置と種類は OpenStreetMap から取っており、価格帯は場所の種類による推定です。",
 "Revisá en su web qué películas y en qué idioma están.": "どんな映画が上映されていて、何語なのか、公式サイトで確認してください。",
-"Parques de diversiones": "遊園地",
 "Un parque de diversiones y centro de entretenimiento en el oeste de la ciudad. Ubicación y tipo tomados de OpenStreetMap; el nivel de precio es una estimación por el tipo de lugar.": "市の西部にある遊園地兼エンターテインメント施設です。位置と種類は OpenStreetMap から取っており、価格帯は場所の種類による推定です。",
 "Queda lejos del centro: fijate en la web cómo llegar y cuándo abre.": "中心部から遠いので、行き方と開園時間を公式サイトで確認してください。",
 "Un parque de actividades pensado para chicos, ubicado del lado asiático. Ubicación y tipo tomados de OpenStreetMap; el nivel de precio es una estimación por el tipo de lugar.": "アジア側にある、子ども向けのアクティビティパークです。位置と種類は OpenStreetMap から取っており、価格帯は場所の種類による推定です。",
