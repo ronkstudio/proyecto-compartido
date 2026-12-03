@@ -1,0 +1,27 @@
+# Avisa a Bautista al celular cuando el trabajo automático de la guía se traba (tarjeta #293).
+# La tarea programada la dispara con: gh workflow run avisar-traba.yml -f mensaje="..."
+# Comenta en #271 como robot de GitHub mencionando a Bautista: así le llega la notificación
+# (un comentario hecho desde su propia cuenta no le avisa).
+name: Avisar traba del trabajo automático
+
+on:
+  workflow_dispatch:
+    inputs:
+      mensaje:
+        description: "Qué pasó y qué tiene que hacer Bautista"
+        required: true
+
+permissions:
+  issues: write
+
+jobs:
+  avisar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Comentar en #271
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          MENSAJE: ${{ inputs.mensaje }}
+        run: |
+          gh issue comment 271 --repo "$REPO" --body "🚧 @ronkstudio el trabajo automático de la guía se trabó: $MENSAJE"
