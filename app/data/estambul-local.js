@@ -67,18 +67,31 @@
     /* Alquiler de auto: no conviene en la ciudad. */
     autos: {
       intro: "No conviene dentro de la ciudad: el tránsito es denso y el transporte público (metro, tranvía y ferris) llega a casi todos los lugares turísticos. Para salir de Estambul, mirá las opciones de micro.",
-      acts: [],
-      tips: ["Para manejar alcanza con tu licencia vigente por un tiempo; muchas agencias piden también el Permiso Internacional de Conducir.",
-        "En algunos puentes y autopistas se paga peaje electrónico: preguntá a la agencia cómo se cobra."]
+      acts: [
+        ["🚗", "Europcar Turquía", "https://www.europcar.com.tr/", "Web oficial para alquilar"],
+        ["🚗", "Sixt Turquía", "https://www.sixt.com.tr/", "Web oficial para alquilar"],
+        ["🚗", "Hertz", "https://www.hertz.com/", "Web oficial para alquilar"]
+      ],
+      tips: ["En Turquía se maneja por la derecha.",
+        "Para manejar alcanza con tu licencia vigente por un tiempo; muchas agencias piden también el Permiso Internacional de Conducir.",
+        "Los puentes del Bósforo y muchas autopistas cobran peaje electrónico (HGS): preguntá a la agencia si el auto tiene el adhesivo y cómo te lo cobran.",
+        "Antes de salir, revisá el auto y sacale fotos: si tiene algún golpe, que quede anotado en el contrato."]
     },
-    /* Apps útiles: número del App Store y nombre en Google Play, los mismos que usan las otras ciudades. */
+    /* Apps útiles: número del App Store y nombre en Google Play revisados uno por uno el 3/12/2026. */
     apps: [
       ["🚕", "Para moverse", [
+        ["BiTaksi", "Para pedir un taxi amarillo con la app y ver el recorrido.", 589500723, "com.bitaksi.musteri"],
+        ["İstanbulkart", "La app oficial de la tarjeta de transporte: cargás saldo y ves tus viajes.", 1352307391, "com.belbim.istanbulkart"],
+        ["Moovit", "Horarios y recorridos de colectivos, metro, tranvía y ferris.", 498477945, "com.tranzmate"],
         ["Citymapper", "Cómo llegar en metro, colectivo, ferry o a pie, paso a paso.", 469463298, "com.citymapper.app.release"],
         ["Google Maps", "Recorridos en metro, tranvía, colectivo y a pie.", 585027354, "com.google.android.apps.maps"]
       ]],
+      ["🍽️", "Para comer", [
+        ["Yemeksepeti", "Comida a domicilio.", 373034841, "com.inovel.app.yemeksepeti"]
+      ]],
       ["💬", "Para comunicarse", [
-        ["Google Traductor", "Traduce carteles y menús con la cámara.", 414706506, "com.google.android.apps.translate"]
+        ["Google Traductor", "Traduce carteles y menús con la cámara.", 414706506, "com.google.android.apps.translate"],
+        ["WhatsApp", "Para hablar con tu alojamiento y con quien viajás.", 310633997, "com.whatsapp"]
       ]]
     ],
     /* Paros y cortes: dónde fijarse antes de salir. */
@@ -101,7 +114,12 @@
     ["Iberia", "https://www.iberia.com/"],
     ["Lufthansa", "https://www.lufthansa.com/"],
     ["Air France", "https://www.airfrance.com/"],
-    ["Emirates", "https://www.emirates.com/"]
+    ["Emirates", "https://www.emirates.com/"],
+    ["Qatar Airways", "https://www.qatarairways.com/"],
+    ["KLM", "https://www.klm.com/check-in"],
+    ["British Airways", "https://www.britishairways.com/travel/olcilandingpageauthreq/public/en_gb"],
+    ["Delta", "https://www.delta.com/us/en/check-in-security/overview"],
+    ["United", "https://www.united.com/en/us/checkin"]
     ],
     vueloAeropuertos: "Estambul tiene dos aeropuertos grandes: el de Estambul (IST), en el lado europeo y lejos del centro, y Sabiha Gökçen (SAW), en el lado asiático. Fijate a cuál llega tu vuelo: cambia cómo vas al alojamiento.",
     /* Frases útiles en turco: la frase va como se escribe y abajo se explica. */

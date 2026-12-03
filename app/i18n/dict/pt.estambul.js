@@ -688,5 +688,18 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Bares, terrazas y música": "Bares, terraços e música",
 "Plaza de Aksaray": "Praça de Aksaray",
 "Lo esencial del casco histórico si tenés una sola jornada. Tocá cada parada para ver el detalle.": "O essencial do centro histórico se você tem só um dia. Toque em cada parada para ver o detalhe.",
-"Cruzar en ferry y recorrer Kadıköy, Moda y Üsküdar. Tocá cada parada para ver el detalle.": "Atravessar de balsa e conhecer Kadıköy, Moda e Üsküdar. Toque em cada parada para ver o detalhe."
+"Cruzar en ferry y recorrer Kadıköy, Moda y Üsküdar. Tocá cada parada para ver el detalle.": "Atravessar de balsa e conhecer Kadıköy, Moda e Üsküdar. Toque em cada parada para ver o detalhe.",
+"Número único de emergencias (policía, ambulancia, bomberos)": "Número único de emergência (polícia, ambulância, bombeiros)",
+"Policía: también te pasa al 112": "Polícia: também transfere para o 112",
+"Bomberos: también te pasa al 112": "Bombeiros: também transfere para o 112",
+"Línea de atención a extranjeros (YİMER)": "Linha de atendimento a estrangeiros (YİMER)",
+"Europcar Turquía": "Europcar Turquia",
+"Sixt Turquía": "Sixt Turquia",
+"En Turquía se maneja por la derecha.": "Na Turquia se dirige pela direita.",
+"Los puentes del Bósforo y muchas autopistas cobran peaje electrónico (HGS): preguntá a la agencia si el auto tiene el adhesivo y cómo te lo cobran.": "As pontes do Bósforo e muitas rodovias cobram pedágio eletrônico (HGS): pergunte à locadora se o carro tem o adesivo e como é cobrado.",
+"Para pedir un taxi amarillo con la app y ver el recorrido.": "Para pedir um táxi amarelo pelo aplicativo e ver o trajeto.",
+"La app oficial de la tarjeta de transporte: cargás saldo y ves tus viajes.": "O aplicativo oficial do cartão de transporte: você recarrega o saldo e vê suas viagens.",
+"Horarios y recorridos de colectivos, metro, tranvía y ferris.": "Horários e trajetos de ônibus, metrô, bonde e balsas.",
+"Festival de los Tulipanes": "Festival das Tulipas",
+"Millones de tulipanes florecen en los parques de la ciudad, como Emirgan, junto al Bósforo.": "Milhões de tulipas florescem nos parques da cidade, como Emirgan, junto ao Bósforo."
 });

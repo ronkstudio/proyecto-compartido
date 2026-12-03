@@ -137,9 +137,10 @@ window.CITY_DATA.estambul = {
 
   /* ───────────── SEGURIDAD ───────────── */
   emergencies: [
-    { n: "112", t: "Emergencias (policía, ambulancia, bomberos)" },
-    { n: "155", t: "Policía" },
-    { n: "110", t: "Bomberos" }
+    { n: "112", t: "Número único de emergencias (policía, ambulancia, bomberos)" },
+    { n: "155", t: "Policía: también te pasa al 112" },
+    { n: "110", t: "Bomberos: también te pasa al 112" },
+    { n: "157", t: "Línea de atención a extranjeros (YİMER)" }
   ],
   safety: [
     { icon: "✅", title: "Una ciudad turística muy visitada", tone: "ok", items: [

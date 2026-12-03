@@ -263,7 +263,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Respirando verde": "Durchatmen im Grünen",
 "4 parques": "4 Parks",
 "Neoyorquino honorario": "Ehren-New-Yorker",
-"Año Nuevo lunar": "Mondneujahr",
 "Desfiles, dragones y petardos en Chinatown y en Flushing, Queens.": "Paraden, Drachen und Böller in Chinatown und in Flushing, Queens.",
 "17 de marzo": "17. März",
 "Desfile de San Patricio": "St. Patrick's Day Parade",
@@ -817,5 +816,8 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Central Park, a la altura de la calle 65": "Central Park, auf Höhe der 65th Street",
 "Octava Avenida y calle 33": "Eighth Avenue und 33rd Street",
 "Jazz, bares y Broadway": "Jazz, Bars und Broadway",
-"Puentes, parques, pizza y barrios con vida. Tocá cada parada para ver el detalle.": "Brücken, Parks, Pizza und lebendige Viertel. Tippe auf jeden Halt, um die Details zu sehen."
+"Puentes, parques, pizza y barrios con vida. Tocá cada parada para ver el detalle.": "Brücken, Parks, Pizza und lebendige Viertel. Tippe auf jeden Halt, um die Details zu sehen.",
+"Centro de toxicología: intoxicaciones y envenenamientos": "Giftnotruf: Vergiftungen",
+"En Estados Unidos se maneja por la derecha.": "In den USA fährt man rechts.",
+"Para pedir y pagar los taxis amarillos desde el celular.": "Um gelbe Taxis per Handy zu rufen und zu bezahlen."
 });

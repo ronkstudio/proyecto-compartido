@@ -247,7 +247,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Comida que sobró en panaderías y restaurantes, a precio rebajado.": "面包店和餐厅剩余的食物，以优惠价出售。",
 "La app oficial del gobierno británico para sacar la autorización de viaje (ETA).": "英国政府申请旅行许可（ETA）的官方应用。",
 "uk.gov.HomeOffice.ho3": "uk.gov.HomeOffice.ho3",
-"Para hablar con tu alojamiento y con quien viajás.": "用来联系住宿和旅伴。",
 "TfL: estado de las líneas": "TfL：线路状态",
 "Metro, colectivos y trenes de la ciudad, hoy.": "今日市内的地铁、公交和火车。",
 "National Rail: problemas en los trenes": "National Rail：火车运行异常",

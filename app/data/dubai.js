@@ -122,7 +122,8 @@ window.CITY_DATA.dubai = {
   emergencies: [
     { n: "999", t: "Policía (emergencias)" },
     { n: "998", t: "Ambulancia" },
-    { n: "997", t: "Bomberos (Defensa Civil)" }
+    { n: "997", t: "Bomberos (Defensa Civil)" },
+    { n: "901", t: "Policía: consultas sin emergencia" }
   ],
   safety: [
     { icon: "✅", title: "Una ciudad muy turística", tone: "ok", items: [
@@ -139,6 +140,11 @@ window.CITY_DATA.dubai = {
       "El verano va de fines de abril a principios de octubre, con calor extremo y mucha humedad; julio y agosto son los más calurosos.",
       "Tomá agua seguido, usá protector solar y evitá caminar al mediodía en verano.",
       "El invierno es agradable, pero a veces llueve fuerte y se inunda: seguí las indicaciones de las autoridades."
+    ] },
+    { icon: "🧾", title: "Cuidado con estas cosas", tone: "warn", items: [
+      "Reservá excursiones al desierto y paseos en barco con empresas conocidas o desde tu alojamiento, no con vendedores en la calle.",
+      "Desconfiá de mensajes que se hacen pasar por la policía, un banco o una empresa de envíos y te piden datos o pagos.",
+      "Tomá taxis oficiales o pedilos con una app."
     ] }
   ],
 

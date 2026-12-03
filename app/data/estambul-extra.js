@@ -97,11 +97,12 @@ window.CITY_EXTRA.estambul = {
 
   /* Calendario: fechas habituales, a confirmar cada año. m = meses (1-12). */
   events: [
+    { m: [4], when: "Abril", icon: "🌷", name: "Festival de los Tulipanes", desc: "Millones de tulipanes florecen en los parques de la ciudad, como Emirgan, junto al Bósforo." },
     { m: [5], when: "5 y 6 de mayo", icon: "🌸", name: "Hıdırellez", desc: "Fiesta popular turca que empieza la noche del 5 de mayo y termina el 6." },
     { m: [7], when: "Julio", icon: "🎷", name: "Festival de Jazz de Estambul", desc: "Un festival que se hace todos los julios, con artistas de todo el mundo." },
     { m: [10], when: "28 y 29 de octubre", icon: "🇹🇷", name: "Día de la República", desc: "Feriado nacional por la proclamación de la República el 29 de octubre de 1923, con festejos desde la tarde del día 28." },
     { m: [11], when: "Noviembre", icon: "🏃", name: "Maratón de Estambul", desc: "El único maratón del mundo cuyo recorrido pasa por dos continentes. Habrá cortes de calles." },
-    { m: [3, 4, 5, 6, 7], when: "Fecha cambia cada año", icon: "🌙", name: "Fiestas religiosas (Bayram)", desc: "Las fiestas del calendario islámico, como la Fiesta del Sacrificio (Kurban Bayramı), cambian de fecha cada año: la ciudad se llena de gente y muchos comercios cierran. Consultá el calendario oficial antes de viajar." }
+    { m: [3, 5], when: "Fecha cambia cada año (en 2027, marzo y mayo)", icon: "🌙", name: "Fiestas religiosas (Bayram)", desc: "Las fiestas del calendario islámico, como la Fiesta del Sacrificio (Kurban Bayramı), cambian de fecha cada año: la ciudad se llena de gente y muchos comercios cierran. Consultá el calendario oficial antes de viajar." }
   ],
 
   /* Bloques extra para Info práctica. */

@@ -688,5 +688,18 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Bares, terrazas y música": "酒吧、露台和音乐",
 "Plaza de Aksaray": "阿克萨赖广场",
 "Lo esencial del casco histórico si tenés una sola jornada. Tocá cada parada para ver el detalle.": "如果只有一天，这是老城区的精华。点按每一站查看详情。",
-"Cruzar en ferry y recorrer Kadıköy, Moda y Üsküdar. Tocá cada parada para ver el detalle.": "乘渡轮过海，逛逛卡德柯伊、莫达和于斯屈达尔。点按每一站查看详情。"
+"Cruzar en ferry y recorrer Kadıköy, Moda y Üsküdar. Tocá cada parada para ver el detalle.": "乘渡轮过海，逛逛卡德柯伊、莫达和于斯屈达尔。点按每一站查看详情。",
+"Número único de emergencias (policía, ambulancia, bomberos)": "统一紧急电话（警察、急救、消防）",
+"Policía: también te pasa al 112": "警察：也会转接到112",
+"Bomberos: también te pasa al 112": "消防：也会转接到112",
+"Línea de atención a extranjeros (YİMER)": "外国人服务热线（YİMER）",
+"Europcar Turquía": "Europcar 土耳其",
+"Sixt Turquía": "Sixt 土耳其",
+"En Turquía se maneja por la derecha.": "土耳其靠右行驶。",
+"Los puentes del Bósforo y muchas autopistas cobran peaje electrónico (HGS): preguntá a la agencia si el auto tiene el adhesivo y cómo te lo cobran.": "博斯普鲁斯海峡大桥和许多高速公路实行电子收费（HGS）：问租车公司车上是否贴有标签以及如何收费。",
+"Para pedir un taxi amarillo con la app y ver el recorrido.": "用应用叫黄色出租车并查看路线。",
+"La app oficial de la tarjeta de transporte: cargás saldo y ves tus viajes.": "交通卡官方应用：充值并查看乘车记录。",
+"Horarios y recorridos de colectivos, metro, tranvía y ferris.": "公交、地铁、有轨电车和渡轮的时刻表与路线。",
+"Festival de los Tulipanes": "郁金香节",
+"Millones de tulipanes florecen en los parques de la ciudad, como Emirgan, junto al Bósforo.": "数百万朵郁金香在城市公园盛开，例如博斯普鲁斯海峡边的埃米尔甘公园。"
 });

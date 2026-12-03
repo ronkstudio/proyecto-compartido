@@ -90,7 +90,12 @@ window.CITY_EXTRA.dubai = {
 
   /* Calendario: fechas habituales, a confirmar cada año. m = meses (1-12). */
   events: [
-    { m: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], when: "Fecha cambia cada año", icon: "🌙", name: "Ramadán", desc: "Durante el Ramadán se come y se bebe con más discreción en la calle durante el día y cambian los horarios de muchos locales. Las fechas varían cada año: confirmalas antes de viajar." }
+    { m: [1, 12], when: "De mediados de diciembre a fines de enero", icon: "🛍️", name: "Dubai Shopping Festival", desc: "Más de un mes de descuentos en tiendas y centros comerciales, con fuegos artificiales, recitales y sorteos." },
+    { m: [2, 3], when: "Fecha cambia cada año (en 2027, febrero y marzo)", icon: "🌙", name: "Ramadán", desc: "Durante el Ramadán se come y se bebe con más discreción en la calle durante el día y cambian los horarios de muchos locales. Las fechas varían cada año: confirmalas antes de viajar." },
+    { m: [3, 5], when: "Fecha cambia cada año (en 2027, marzo y mayo)", icon: "🕌", name: "Eid al-Fitr y Eid al-Adha", desc: "Las dos grandes fiestas musulmanas, con feriados, luces y fuegos artificiales. Muchos comercios cambian sus horarios." },
+    { m: [3, 4], when: "Fines de marzo o principios de abril", icon: "🏇", name: "Dubai World Cup", desc: "Una de las carreras de caballos más importantes del mundo, en el hipódromo de Meydan." },
+    { m: [10, 11], when: "De fines de octubre a fines de noviembre", icon: "🏃", name: "Dubai Fitness Challenge", desc: "Un mes de actividades deportivas gratis en toda la ciudad, con días en que se corre o se pedalea por la autopista Sheikh Zayed Road." },
+    { m: [12], when: "2 de diciembre", icon: "🇦🇪", name: "Día Nacional", desc: "El aniversario de la unión de los Emiratos, con feriado, banderas, desfiles y fuegos artificiales." }
   ],
 
   /* Bloques extra para Info práctica. */

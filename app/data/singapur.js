@@ -118,7 +118,8 @@ window.CITY_DATA.singapur = {
   emergencies: [
     { n: "999", t: "Policía" },
     { n: "995", t: "Bomberos y ambulancia de emergencia" },
-    { n: "1777", t: "Ambulancia sin emergencia" }
+    { n: "1777", t: "Ambulancia sin emergencia" },
+    { n: "1800 255 0000", t: "Policía: línea para consultas y denuncias sin emergencia" }
   ],
   safety: [
     { icon: "✅", title: "Una ciudad muy turística", tone: "ok", items: [
@@ -132,6 +133,11 @@ window.CITY_DATA.singapur = {
     { icon: "🌧️", title: "Calor y lluvia", tone: "warn", items: [
       "Hace calor y humedad todo el año, con lluvias fuertes sobre todo en la temporada de monzón del noreste (de mediados de noviembre a principios de marzo).",
       "Tomá agua seguido, usá protector solar y llevá paraguas."
+    ] },
+    { icon: "🧾", title: "Cuidado con estas cosas", tone: "warn", items: [
+      "En algunas tiendas de electrónica para turistas hubo casos de precios inflados y presiones para comprar: compará antes y pedí siempre el ticket.",
+      "Desconfiá de mensajes o llamadas que se hacen pasar por la policía o un banco y te piden datos o pagos.",
+      "Pedí taxis en las paradas oficiales o con una app."
     ] }
   ],
 
