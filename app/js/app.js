@@ -48,15 +48,54 @@
   const fmtKm = d => d < 1 ? Math.max(50, Math.round(d * 20) * 50) + " m" : d.toFixed(1).replace(".", ",") + " km";
   const cityNow = () => { try { return new Date(new Date().toLocaleString("en-US", { timeZone: X.tz || city.tz || "UTC" })); } catch (e) { return new Date(); } };
   const listDays = a => a.map(d => DOWS[d]).join(a.length === 2 ? " y " : ", ");
-  /* Avisos de paros, marchas y cortes (tarjeta #120). La guía NO los detecta sola: los carga una persona en data/avisos.json,
-     con la fecha de inicio y de fin y la fuente. Cada aviso se ve solo entre "desde" y "hasta" (día de la ciudad) y después desaparece. */
+  /* Avisos de paros, marchas, cortes, clima y transporte. Vienen de dos archivos:
+     - data/avisos.json: los carga una persona a mano (tarjeta #120);
+     - data/avisos-auto.json: lo arma solo herramientas/armar-avisos.ps1 cada hora al publicar (tarjeta #302): clima fuerte,
+       alertas oficiales y problemas graves del metro. Trae claves, no textos: las frases están en AV_AUTO, así se traducen a los 8 idiomas.
+     Cada aviso se ve solo entre "desde" y "hasta" (día de la ciudad) y después desaparece. */
   let avisos = [];
+  const AV_AUTO = {
+    t: {
+      "calor-hoy": "Calor extremo hoy", "calor-manana": "Calor extremo mañana",
+      "frio-hoy": "Frío extremo hoy", "frio-manana": "Frío extremo mañana",
+      "lluvia-hoy": "Lluvias fuertes hoy", "lluvia-manana": "Lluvias fuertes mañana",
+      "nieve-hoy": "Nieve hoy", "nieve-manana": "Nieve mañana",
+      "viento-hoy": "Viento fuerte hoy", "viento-manana": "Viento fuerte mañana",
+      "tormenta-hoy": "Tormentas fuertes hoy", "tormenta-manana": "Tormentas fuertes mañana",
+      "oficial-naranja": "Alerta oficial naranja", "oficial-roja": "Alerta oficial roja",
+      "oficial-eeuu": "Alerta oficial del servicio meteorológico",
+      "metro-londres": "Metro de Londres: problemas en algunas líneas", "metro-nuevayork": "Metro de Nueva York: problemas en algunas líneas"
+    },
+    x: {
+      calor: "Calor fuerte: tomá mucha agua y evitá el sol del mediodía.",
+      frio: "Mucho frío: abrigate bien y planeá más actividades bajo techo.",
+      lluvia: "Lluvias fuertes: puede haber calles inundadas y demoras en el transporte.",
+      nieve: "Nieve o hielo: cuidado al caminar, puede haber demoras en el transporte.",
+      viento: "Viento fuerte: evitá parques y zonas con árboles.",
+      tormenta: "Tormentas fuertes: buscá planes bajo techo.",
+      niebla: "Niebla densa: puede haber demoras en vuelos y rutas.",
+      costa: "Mar peligroso: no te metas al agua y alejate de la orilla.",
+      incendio: "Riesgo de incendios forestales: no hagas fuego y seguí las indicaciones oficiales.",
+      inundacion: "Riesgo de inundaciones: evitá las zonas bajas y cerca de ríos.",
+      aire: "Aire de mala calidad: limitá las actividades al aire libre."
+    },
+    f: { cortada: "Sin servicio", "cortada-tramo": "Sin servicio en un tramo", demoras: "Demoras importantes", cerrada: "Cerrada",
+      "cerrada-tramo": "Cerrada en un tramo", "cerrada-obras": "Cerrada por obras" }
+  };
+  const avisoAuto = a => {
+    const titulo = AV_AUTO.t[a.t];
+    if (!titulo) return null;
+    const items = (a.items || []).filter(i => i && AV_AUTO.f[i[1]]).map(i => [i[0], AV_AUTO.f[i[1]]]);
+    return { tipo: a.tipo, titulo, texto: AV_AUTO.x[a.x] || "", items, desde: a.desde, hasta: a.hasta, fuente: a.fuente, link: a.link };
+  };
   const hoyISO = () => { const t = cityNow(); return t.getFullYear() + "-" + String(t.getMonth() + 1).padStart(2, "0") + "-" + String(t.getDate()).padStart(2, "0"); };
-  const AV_TIPO = { paro: "🪧 Paro", marcha: "📣 Marcha", corte: "🚧 Cortes de calles", otro: "⚠️ Aviso" };
+  const AV_TIPO = { paro: "🪧 Paro", marcha: "📣 Marcha", corte: "🚧 Cortes de calles", clima: "🌦️ Clima", transporte: "🚇 Transporte", otro: "⚠️ Aviso" };
   const avisoHtml = a => {
     const h = new Date(a.hasta + "T12:00:00");
     return '<div class="av-banner" role="status"><small>' + (AV_TIPO[a.tipo] || AV_TIPO.otro) + "</small><b>" + esc(a.titulo) + "</b>" +
       (a.texto ? "<p>" + esc(a.texto) + "</p>" : "") +
+      (a.items && a.items.length ? '<ul class="av-items">' + [...new Set(a.items.map(i => i[1]))].map(f => "<li><span>" + esc(f) + "</span>: <b data-notr>" +
+        esc(a.items.filter(i => i[1] === f).map(i => i[0]).join(", ")) + "</b></li>").join("") + "</ul>" : "") +
       '<p class="av-meta"><span>Hasta el</span> <span>' + DOW[h.getDay()] + " " + h.getDate() + "/" + (h.getMonth() + 1) + "</span> · " +
       '<a href="' + esc(a.link) + '" target="_blank" rel="noopener"><span>Fuente:</span> <span data-notr>' + esc(a.fuente || "") + "</span> ↗</a></p></div>";
   };
@@ -1363,9 +1402,11 @@
   loadHoy();
   const loadAvisos = () => {
     if (location.protocol === "file:" || !window.fetch) return;
-    fetch("data/avisos.json", { cache: "no-cache" }).then(r => (r.ok ? r.json() : null)).then(d => {
+    const bajar = f => fetch(f, { cache: "no-cache" }).then(r => (r.ok ? r.json() : null)).catch(() => null);
+    Promise.all([bajar("data/avisos.json"), bajar("data/avisos-auto.json")]).then(([d, auto]) => {
       const hoy = hoyISO();
-      avisos = ((d && d[CITY_ID]) || []).filter(a => a && a.titulo && a.desde <= hoy && hoy <= a.hasta && /^https:\/\//.test(a.link || ""));
+      const todos = ((d && d[CITY_ID]) || []).concat(((auto && auto[CITY_ID]) || []).map(avisoAuto));
+      avisos = todos.filter(a => a && a.titulo && a.desde <= hoy && hoy <= a.hasta && /^https:\/\//.test(a.link || ""));
       const r = route().name;
       if (avisos.length && sheetId === null && (r === "inicio" || r === "info")) rerender();
     }).catch(() => { /* sin conexión: sin avisos */ });

@@ -903,3 +903,39 @@
 903|Die Karte braucht eine Verbindung
 904|Sobald du Internet hast, kannst du sie sehen. Bis dahin funktioniert die Liste offline.
 905|Google Übersetzer
+906|🌦️ Wetter
+907|🚇 Verkehr
+908|Extreme Hitze heute
+909|Extreme Hitze morgen
+910|Extreme Kälte heute
+911|Extreme Kälte morgen
+912|Starkregen heute
+913|Starkregen morgen
+914|Schnee heute
+915|Schnee morgen
+916|Starker Wind heute
+917|Starker Wind morgen
+918|Schwere Gewitter heute
+919|Schwere Gewitter morgen
+920|Amtliche Warnung Stufe Orange
+921|Amtliche Warnung Stufe Rot
+922|Amtliche Warnung des Wetterdienstes
+923|Londoner U-Bahn: Störungen auf einigen Linien
+924|New Yorker U-Bahn: Störungen auf einigen Linien
+925|Starke Hitze: viel trinken und die Mittagssonne meiden.
+926|Sehr kalt: warm anziehen und mehr Aktivitäten drinnen planen.
+927|Starkregen: Straßen können überflutet sein, der Verkehr kann sich verspäten.
+928|Schnee oder Glätte: vorsichtig gehen, der Verkehr kann sich verspäten.
+929|Starker Wind: Parks und Bereiche mit Bäumen meiden.
+930|Schwere Gewitter: lieber etwas drinnen unternehmen.
+931|Dichter Nebel: Flüge und Straßenverkehr können sich verspäten.
+932|Gefährliches Meer: nicht ins Wasser gehen und Abstand zum Ufer halten.
+933|Waldbrandgefahr: kein Feuer machen und den offiziellen Anweisungen folgen.
+934|Hochwassergefahr: tief gelegene Gebiete und Flussufer meiden.
+935|Schlechte Luftqualität: Aktivitäten im Freien einschränken.
+936|Kein Betrieb
+937|Auf einem Abschnitt kein Betrieb
+938|Große Verspätungen
+939|Geschlossen
+940|Auf einem Abschnitt geschlossen
+941|Wegen Bauarbeiten geschlossen

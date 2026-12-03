@@ -733,6 +733,9 @@ h1, h2, .page-title, .section-head h2, .hero h1, .sheet h2 { font-family: var(--
 .av-banner p { margin: 6px 0 0; font-size: 14.5px; line-height: 1.45; }
 .av-banner .av-meta { font-size: 13px; opacity: .95; }
 .av-banner a { color: #fff; text-decoration: underline; }
+.av-banner .av-items { list-style: none; margin: 8px 0 0; padding: 0; font-size: 14.5px; line-height: 1.45; }
+.av-banner .av-items li + li { margin-top: 2px; }
+.av-banner .av-items b { display: inline; font-family: inherit; font-size: inherit; margin: 0; }
 
 /* ── Botón de ayuda arriba (tarjeta #121): lleva a Info > Ayuda desde cualquier pantalla ── */
 /* Botón de ayuda (tarjeta #150): píldora roja con un salvavidas dibujado y "SOS". */

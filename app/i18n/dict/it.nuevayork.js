@@ -187,7 +187,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Tené algo de efectivo para las propinas y los puestos chicos.": "Tieni un po' di contanti per le mance e le bancarelle.",
 "Si el lector de tarjetas te ofrece cobrarte en tu moneda, elegí pagar en dólares.": "Se il lettore ti propone di addebitare nella tua valuta, scegli di pagare in dollari.",
 "Subte, ferries, aeropuertos y apps": "Metro, traghetti, aeroporti e app",
-"MTA": "MTA",
 "Recorridos y cambios del día, en la web oficial": "Percorsi e modifiche del giorno, sul sito ufficiale",
 "Recorridos de los ferries": "Percorsi dei traghetti",
 "Pasás el molinete apoyando tu tarjeta sin contacto o el celular: usá siempre la misma para llegar al tope semanal.": "Passi il tornello appoggiando la carta contactless o il telefono: usa sempre la stessa per arrivare al tetto settimanale.",

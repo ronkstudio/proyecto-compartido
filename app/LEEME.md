@@ -27,7 +27,7 @@ La versión publicada está en https://ronkstudio.github.io/proyecto-compartido/
 | `css/styles.css` | El diseño común (tarjetas, botones, modo oscuro) |
 | `css/temas.css` | Los colores, la letra y el dibujo de portada de cada ciudad |
 | `data/ciudades.js` | La lista de ciudades, con sus archivos y su letra de títulos |
-| `data/avisos.json` | Avisos de paros, marchas y cortes (se ven solo entre sus fechas) |
+| `data/avisos.json` | Avisos de paros, marchas y cortes cargados a mano (se ven solo entre sus fechas). Los automáticos (clima, alertas oficiales, metro) los arma `herramientas/armar-avisos.ps1` al publicar, en `data/avisos-auto.json`, que no está en el repositorio |
 | `i18n/` | Los idiomas: `i18n.js` elige el idioma, `traductor.js` traduce la pantalla con los diccionarios de `i18n/dict/`. Las listas para traducir están en `i18n/fuentes/` (no se publican) |
 | `sw.js`, `manifest.webmanifest`, `icon.svg` | Para que funcione sin internet y se pueda instalar en el celular |
 | `servir.ps1` | Abre la app en la compu para probarla |
