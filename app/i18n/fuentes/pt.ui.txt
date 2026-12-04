@@ -903,3 +903,41 @@
 903|O mapa precisa de conexão
 904|Quando você tiver internet, vai poder vê-lo. Enquanto isso, a lista funciona sem conexão.
 905|Google Tradutor
+906|🌦️ Clima
+907|🚇 Transporte
+908|Calor extremo hoje
+909|Calor extremo amanhã
+910|Frio extremo hoje
+911|Frio extremo amanhã
+912|Chuva forte hoje
+913|Chuva forte amanhã
+914|Neve hoje
+915|Neve amanhã
+916|Vento forte hoje
+917|Vento forte amanhã
+918|Tempestades fortes hoje
+919|Tempestades fortes amanhã
+920|Alerta oficial laranja
+921|Alerta oficial vermelho
+922|Alerta oficial do serviço meteorológico
+923|Metrô de Londres: problemas em algumas linhas
+924|Metrô de Nova York: problemas em algumas linhas
+925|Calor forte: beba bastante água e evite o sol do meio-dia.
+926|Muito frio: agasalhe-se bem e planeje mais atividades em lugares fechados.
+927|Chuva forte: pode haver ruas alagadas e atrasos no transporte.
+928|Neve ou gelo: cuidado ao caminhar, pode haver atrasos no transporte.
+929|Vento forte: evite parques e áreas com árvores.
+930|Tempestades fortes: procure programas em lugares fechados.
+931|Neblina densa: pode haver atrasos em voos e estradas.
+932|Mar perigoso: não entre na água e afaste-se da beira.
+933|Risco de incêndios florestais: não faça fogo e siga as orientações oficiais.
+934|Risco de enchentes: evite áreas baixas e perto de rios.
+935|Ar de má qualidade: limite as atividades ao ar livre.
+936|Sem serviço
+937|Sem serviço em um trecho
+938|Atrasos importantes
+939|Fechada
+940|Fechada em um trecho
+941|Fechada para obras
+942|Desfiles e corridas com ruas fechadas hoje
+943|Ruas fechadas

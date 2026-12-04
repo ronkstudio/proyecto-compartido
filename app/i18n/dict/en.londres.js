@@ -108,7 +108,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "La tarjeta recargable de Londres, para quien no tiene una tarjeta sin contacto. Se compra en las máquinas de las estaciones y se le carga saldo.": "London's rechargeable card, for people without a contactless card. You buy it from station machines and top it up with credit.",
 "Los menores de 11 años viajan gratis en el metro y los colectivos si van con un adulto que paga.": "Under-11s travel free on the Tube and buses with a paying adult.",
 "25 de noviembre de 2026. Si algo no coincide, valen los carteles del transporte y la web oficial, tfl.gov.uk.": "25 November 2026. If anything doesn't match, the transport signs and the official website, tfl.gov.uk, take precedence.",
-"Metro de Londres": "London Underground",
 "El Tube": "The Tube",
 "El metro más antiguo del mundo, con 11 líneas de colores, más la Elizabeth line, el DLR y el Overground, que se usan igual.": "The oldest metro in the world, with 11 colour-coded lines, plus the Elizabeth line, the DLR and the Overground, which work the same way.",
 "La ciudad está dividida en zonas, del 1 (el centro) hacia afuera. Casi todo lo turístico está en las zonas 1 y 2; el precio depende de las zonas que cruzás.": "The city is divided into zones, from 1 (the centre) outwards. Nearly all the sights are in zones 1 and 2; the fare depends on the zones you cross.",

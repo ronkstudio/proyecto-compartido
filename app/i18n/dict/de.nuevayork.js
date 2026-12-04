@@ -187,7 +187,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Tené algo de efectivo para las propinas y los puestos chicos.": "Hab etwas Bargeld für Trinkgeld und kleine Stände dabei.",
 "Si el lector de tarjetas te ofrece cobrarte en tu moneda, elegí pagar en dólares.": "Wenn das Kartenterminal anbietet, in deiner Währung abzurechnen, wähl Zahlung in Dollar.",
 "Subte, ferries, aeropuertos y apps": "U-Bahn, Fähren, Flughäfen und Apps",
-"MTA": "MTA",
 "Recorridos y cambios del día, en la web oficial": "Strecken und heutige Änderungen auf der offiziellen Website",
 "Recorridos de los ferries": "Fährrouten",
 "Pasás el molinete apoyando tu tarjeta sin contacto o el celular: usá siempre la misma para llegar al tope semanal.": "Du gehst durchs Drehkreuz, indem du deine kontaktlose Karte oder dein Handy hinhältst: Nimm immer dieselbe, um das Wochenlimit zu erreichen.",
@@ -818,5 +817,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Puentes, parques, pizza y barrios con vida. Tocá cada parada para ver el detalle.": "Brücken, Parks, Pizza und lebendige Viertel. Tippe auf jeden Halt, um die Details zu sehen.",
 "Centro de toxicología: intoxicaciones y envenenamientos": "Giftnotruf: Vergiftungen",
 "En Estados Unidos se maneja por la derecha.": "In den USA fährt man rechts.",
-"Para pedir y pagar los taxis amarillos desde el celular.": "Um gelbe Taxis per Handy zu rufen und zu bezahlen."
+"Para pedir y pagar los taxis amarillos desde el celular.": "Um gelbe Taxis per Handy zu rufen und zu bezahlen.",
+"⭐ Destacados de la semana. 📅 Eventos públicos de los parques de la Ciudad. Confirmá en su página antes de ir.": "⭐ Highlights der Woche. 📅 Öffentliche Veranstaltungen in den Parks der Stadt. Vor dem Hingehen auf der Seite prüfen."
 });

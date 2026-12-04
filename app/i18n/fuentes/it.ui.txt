@@ -903,3 +903,41 @@
 903|La mappa ha bisogno di connessione
 904|Potrai vederla quando avrai internet. Nel frattempo, l'elenco funziona offline.
 905|Google Traduttore
+906|🌦️ Meteo
+907|🚇 Trasporti
+908|Caldo estremo oggi
+909|Caldo estremo domani
+910|Freddo estremo oggi
+911|Freddo estremo domani
+912|Piogge forti oggi
+913|Piogge forti domani
+914|Neve oggi
+915|Neve domani
+916|Vento forte oggi
+917|Vento forte domani
+918|Forti temporali oggi
+919|Forti temporali domani
+920|Allerta ufficiale arancione
+921|Allerta ufficiale rossa
+922|Allerta ufficiale del servizio meteorologico
+923|Metropolitana di Londra: problemi su alcune linee
+924|Metropolitana di New York: problemi su alcune linee
+925|Caldo intenso: bevi molta acqua ed evita il sole di mezzogiorno.
+926|Molto freddo: copriti bene e pianifica più attività al coperto.
+927|Piogge forti: possibili strade allagate e ritardi nei trasporti.
+928|Neve o ghiaccio: attenzione quando cammini, possibili ritardi nei trasporti.
+929|Vento forte: evita parchi e zone alberate.
+930|Forti temporali: scegli attività al coperto.
+931|Nebbia fitta: possibili ritardi per voli e strade.
+932|Mare pericoloso: non entrare in acqua e stai lontano dalla riva.
+933|Rischio di incendi boschivi: non accendere fuochi e segui le indicazioni ufficiali.
+934|Rischio di alluvioni: evita le zone basse e vicino ai fiumi.
+935|Aria di cattiva qualità: limita le attività all'aperto.
+936|Nessun servizio
+937|Servizio interrotto in un tratto
+938|Ritardi importanti
+939|Chiusa
+940|Chiusa in un tratto
+941|Chiusa per lavori
+942|Parate e gare con strade chiuse oggi
+943|Strade chiuse

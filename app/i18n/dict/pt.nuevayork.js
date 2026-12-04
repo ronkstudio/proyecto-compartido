@@ -187,7 +187,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Tené algo de efectivo para las propinas y los puestos chicos.": "Tenha um pouco de dinheiro para gorjetas e barraquinhas.",
 "Si el lector de tarjetas te ofrece cobrarte en tu moneda, elegí pagar en dólares.": "Se a maquininha oferecer cobrar na sua moeda, escolha pagar em dólares.",
 "Subte, ferries, aeropuertos y apps": "Metrô, balsas, aeroportos e apps",
-"MTA": "MTA",
 "Recorridos y cambios del día, en la web oficial": "Trajetos e mudanças do dia, no site oficial",
 "Recorridos de los ferries": "Trajetos das balsas",
 "Pasás el molinete apoyando tu tarjeta sin contacto o el celular: usá siempre la misma para llegar al tope semanal.": "Passe a catraca aproximando seu cartão por aproximação ou o celular: use sempre o mesmo para chegar ao teto semanal.",
@@ -818,5 +817,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Puentes, parques, pizza y barrios con vida. Tocá cada parada para ver el detalle.": "Pontes, parques, pizza e bairros cheios de vida. Toque em cada parada para ver os detalhes.",
 "Centro de toxicología: intoxicaciones y envenenamientos": "Centro de toxicologia: intoxicações e envenenamentos",
 "En Estados Unidos se maneja por la derecha.": "Nos Estados Unidos se dirige pela direita.",
-"Para pedir y pagar los taxis amarillos desde el celular.": "Para pedir e pagar os táxis amarelos pelo celular."
+"Para pedir y pagar los taxis amarillos desde el celular.": "Para pedir e pagar os táxis amarelos pelo celular.",
+"⭐ Destacados de la semana. 📅 Eventos públicos de los parques de la Ciudad. Confirmá en su página antes de ir.": "⭐ Destaques da semana. 📅 Eventos públicos nos parques da Cidade. Confirme na página antes de ir."
 });

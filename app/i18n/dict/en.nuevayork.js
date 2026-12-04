@@ -187,7 +187,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Tené algo de efectivo para las propinas y los puestos chicos.": "Keep some cash for tips and small stalls.",
 "Si el lector de tarjetas te ofrece cobrarte en tu moneda, elegí pagar en dólares.": "If the card reader offers to charge you in your own currency, choose to pay in dollars.",
 "Subte, ferries, aeropuertos y apps": "Subway, ferries, airports and apps",
-"MTA": "MTA",
 "Recorridos y cambios del día, en la web oficial": "Routes and today's changes, on the official website",
 "Recorridos de los ferries": "Ferry routes",
 "Pasás el molinete apoyando tu tarjeta sin contacto o el celular: usá siempre la misma para llegar al tope semanal.": "Go through the turnstile by tapping your contactless card or phone: always use the same one to reach the weekly cap.",
@@ -818,5 +817,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Puentes, parques, pizza y barrios con vida. Tocá cada parada para ver el detalle.": "Bridges, parks, pizza and lively neighborhoods. Tap each stop to see the details.",
 "Centro de toxicología: intoxicaciones y envenenamientos": "Poison Control Center: poisonings",
 "En Estados Unidos se maneja por la derecha.": "In the United States you drive on the right.",
-"Para pedir y pagar los taxis amarillos desde el celular.": "To hail and pay for yellow cabs from your phone."
+"Para pedir y pagar los taxis amarillos desde el celular.": "To hail and pay for yellow cabs from your phone.",
+"⭐ Destacados de la semana. 📅 Eventos públicos de los parques de la Ciudad. Confirmá en su página antes de ir.": "⭐ This week's highlights. 📅 Public events in the City's parks. Check their page before you go."
 });

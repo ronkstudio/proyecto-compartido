@@ -903,3 +903,41 @@ Sin conexión: no pudimos traer la cotización.
 El mapa necesita conexión
 Cuando tengas internet vas a poder verlo. Mientras tanto, la lista funciona sin conexión.
 Google Traductor
+🌦️ Clima
+🚇 Transporte
+Calor extremo hoy
+Calor extremo mañana
+Frío extremo hoy
+Frío extremo mañana
+Lluvias fuertes hoy
+Lluvias fuertes mañana
+Nieve hoy
+Nieve mañana
+Viento fuerte hoy
+Viento fuerte mañana
+Tormentas fuertes hoy
+Tormentas fuertes mañana
+Alerta oficial naranja
+Alerta oficial roja
+Alerta oficial del servicio meteorológico
+Metro de Londres: problemas en algunas líneas
+Metro de Nueva York: problemas en algunas líneas
+Calor fuerte: tomá mucha agua y evitá el sol del mediodía.
+Mucho frío: abrigate bien y planeá más actividades bajo techo.
+Lluvias fuertes: puede haber calles inundadas y demoras en el transporte.
+Nieve o hielo: cuidado al caminar, puede haber demoras en el transporte.
+Viento fuerte: evitá parques y zonas con árboles.
+Tormentas fuertes: buscá planes bajo techo.
+Niebla densa: puede haber demoras en vuelos y rutas.
+Mar peligroso: no te metas al agua y alejate de la orilla.
+Riesgo de incendios forestales: no hagas fuego y seguí las indicaciones oficiales.
+Riesgo de inundaciones: evitá las zonas bajas y cerca de ríos.
+Aire de mala calidad: limitá las actividades al aire libre.
+Sin servicio
+Sin servicio en un tramo
+Demoras importantes
+Cerrada
+Cerrada en un tramo
+Cerrada por obras
+Desfiles y carreras con calles cortadas hoy
+Calles cortadas

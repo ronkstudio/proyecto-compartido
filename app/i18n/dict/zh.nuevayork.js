@@ -187,7 +187,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Tené algo de efectivo para las propinas y los puestos chicos.": "备一些现金用于小费和小摊。",
 "Si el lector de tarjetas te ofrece cobrarte en tu moneda, elegí pagar en dólares.": "如果刷卡机提供以你的本国货币结算，请选择用美元支付。",
 "Subte, ferries, aeropuertos y apps": "地铁、渡轮、机场和应用",
-"MTA": "MTA",
 "Recorridos y cambios del día, en la web oficial": "官网查看线路和当日变动",
 "Recorridos de los ferries": "渡轮航线",
 "Pasás el molinete apoyando tu tarjeta sin contacto o el celular: usá siempre la misma para llegar al tope semanal.": "刷非接触卡或手机过闸：始终用同一张，才能达到每周封顶。",
@@ -818,5 +817,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Puentes, parques, pizza y barrios con vida. Tocá cada parada para ver el detalle.": "桥梁、公园、披萨和热闹的街区。点击每一站查看详情。",
 "Centro de toxicología: intoxicaciones y envenenamientos": "毒物控制中心：中毒求助",
 "En Estados Unidos se maneja por la derecha.": "美国靠右行驶。",
-"Para pedir y pagar los taxis amarillos desde el celular.": "用手机叫黄色出租车并付款。"
+"Para pedir y pagar los taxis amarillos desde el celular.": "用手机叫黄色出租车并付款。",
+"⭐ Destacados de la semana. 📅 Eventos públicos de los parques de la Ciudad. Confirmá en su página antes de ir.": "⭐ 本周精选。📅 市内公园的公共活动。出发前请在其页面上确认。"
 });

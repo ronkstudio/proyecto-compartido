@@ -99,8 +99,10 @@
       ["🚇", "MTA: cambios en el servicio", "Obras y desvíos del subte y los colectivos.", "https://www.mta.info/"],
       ["📰", "Noticias de hoy", "Cortes, tormentas y cierres en las noticias del día.", "https://news.google.com/search?q=New%20York%20subway%20OR%20closure%20OR%20storm%20when%3A1d&hl=en-US&gl=US&ceid=US%3Aen"]
     ],
-    /* Hoy: van la agenda fija de data/nuevayork-hoy.js y agendas oficiales para buscar más planes. */
-    hoyNota: "⭐ Destacados de la semana. Para más planes, mirá la agenda oficial de turismo de Nueva York: confirmá antes de ir.",
+    /* Hoy: la agenda fija de data/nuevayork-hoy.js y los eventos públicos de los parques que arma herramientas/armar-hoy-nuevayork.ps1
+       (NYC Parks, datos abiertos; tarjeta #304), y agendas oficiales para buscar más planes. */
+    hoy: "data/hoy-nuevayork.json",
+    hoyNota: "⭐ Destacados de la semana. 📅 Eventos públicos de los parques de la Ciudad. Confirmá en su página antes de ir.",
     agendas: [
       ["🗽", "Turismo de Nueva York: qué hacer (web oficial)", "https://www.nyctourism.com/"],
       ["🌳", "Parques de Nueva York: eventos", "https://www.nycgovparks.org/events"]
