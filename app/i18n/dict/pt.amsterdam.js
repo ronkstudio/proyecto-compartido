@@ -752,5 +752,19 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Siguiendo el río Amstel hacia el sur, en pocos minutos pasás de la ciudad al campo: molinos, vacas y el pueblo de Ouderkerk aan de Amstel.": "Seguindo o rio Amstel para o sul, em poucos minutos você passa da cidade ao campo: moinhos, vacas e o vilarejo de Ouderkerk aan de Amstel.",
 "Es plano y tiene bicisenda todo el camino. Llevá agua y algo de abrigo por el viento.": "É plano e tem ciclovia o caminho todo. Leve água e um agasalho por causa do vento.",
 "Tienda chica o avondwinkel (almacén de noche): bebidas, snacks y lo básico hasta tarde.": "Loja pequena ou avondwinkel (mercearia noturna): bebidas, lanches e o básico até tarde.",
-"Albert Heijn y Jumbo tienen comida lista para llevar, ideal para un almuerzo rápido.": "Albert Heijn e Jumbo têm comida pronta para levar, ideal para um almoço rápido."
+"Albert Heijn y Jumbo tienen comida lista para llevar, ideal para un almuerzo rápido.": "Albert Heijn e Jumbo têm comida pronta para levar, ideal para um almoço rápido.",
+"Un museo chico dedicado a las pianolas, los pianos que tocan solos, con visitas en las que se las escucha funcionar.": "Um museu pequeno dedicado às pianolas, pianos que tocam sozinhos, com visitas em que se pode ouvi-las funcionando.",
+"Abre pocos días por semana: mirá su web antes de ir.": "Abre poucos dias por semana: veja o site antes de ir.",
+"Alta cocina en el piso 23 del Hotel Okura, con menús de varios pasos y vista a la ciudad.": "Alta gastronomia no 23º andar do Hotel Okura, com menus de várias etapas e vista para a cidade.",
+"Reservá con tiempo. Suele cerrar domingos y lunes.": "Reserve com antecedência. Costuma fechar aos domingos e segundas.",
+"Visita guiada sin cargo a una fábrica de diamantes, donde explican cómo se cortan y qué se mira en cada piedra.": "Visita guiada gratuita a uma fábrica de diamantes, onde explicam como se lapidam e o que observar em cada pedra.",
+"Conviene reservar online. La visita es gratis, las joyas no.": "Convém reservar online. A visita é grátis, as joias não.",
+"Cena a la carta a bordo de un barco antiguo mientras recorre los canales, con mesa propia junto a la ventana.": "Jantar à la carte a bordo de um barco antigo que percorre os canais, com mesa própria junto à janela.",
+"Reservá antes. No admiten menores de 16 y se sube por escaleras.": "Reserve antes. Não admitem menores de 16 anos e o acesso é por escadas.",
+"Hotel de diseño de habitaciones compactas en la zona sur, cerca de los negocios del barrio Zuid.": "Hotel de design com quartos compactos na zona sul, perto do bairro de negócios Zuid.",
+"Para el centro vas en tranvía o en metro.": "Para o centro, vai-se de bonde ou metrô.",
+"Casa de diamantes que funciona desde 1840, con joyas y relojes, al lado de los museos.": "Casa de diamantes em atividade desde 1840, com joias e relógios, ao lado dos museus.",
+"Mirá y compará antes de comprar: son compras grandes.": "Olhe e compare antes de comprar: são compras altas.",
+"Un cine de barrio con películas de autor de todo el mundo.": "Um cinema de bairro com filmes de autor do mundo todo.",
+"Los subtítulos suelen ser en holandés: fijate el idioma de cada función.": "As legendas costumam ser em holandês: confira o idioma de cada sessão."
 });

@@ -602,7 +602,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Preguntá el idioma de la función.": "请询问放映语言。",
 "Cine independiente de barrio.": "独立社区影院。",
 "Ambiente muy local.": "本地气息浓厚。",
-"cine de barrio": "社区影院",
 "La sala de la cineteca en el centro.": "电影资料馆在市中心的放映厅。",
 "Ciclos y clásicos.": "主题影展与经典影片。",
 "Parques y estadios": "公园与体育场",

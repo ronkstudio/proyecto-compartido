@@ -602,7 +602,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Preguntá el idioma de la función.": "Chiedi in che lingua è lo spettacolo.",
 "Cine independiente de barrio.": "Cinema indipendente di quartiere.",
 "Ambiente muy local.": "Atmosfera molto locale.",
-"cine de barrio": "cinema di quartiere",
 "La sala de la cineteca en el centro.": "La sala della cineteca in centro.",
 "Ciclos y clásicos.": "Rassegne e classici.",
 "Parques y estadios": "Parchi e stadi",

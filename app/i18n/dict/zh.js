@@ -2524,6 +2524,7 @@ window.I18N_FULL = {
 "Calculá el viaje.": "请预留路上时间。",
 "Cines": "电影院",
 "cine de autor": "艺术电影",
+"cine de barrio": "社区影院",
 "Milan": "AC米兰",
 "Inter": "国际米兰",
 "astronomía": "天文",
