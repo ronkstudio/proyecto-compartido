@@ -157,7 +157,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "La estación del oeste: S-Bahn, U2, U9, regionales y muchos buses.": "西区的车站：城铁、U2、U9、区域列车和很多公交线路。",
 "Aeropuerto Berlin Brandenburg (BER)": "柏林勃兰登堡机场（BER）",
 "El único aeropuerto de Berlín. Entre 30 y 45 minutos del centro en tren.": "柏林唯一的机场。乘火车到市中心需 30 到 45 分钟。",
-"Adaptador de enchufe tipo F (230 V)": "F 型插头转换器（230 V）",
 "Reservar con tiempo la visita a la cúpula del Reichstag y los museos más pedidos": "提前预约国会大厦穹顶参观和最热门的博物馆",
 "Comprar el boleto de transporte de las zonas ABC en el aeropuerto y sellarlo": "在机场购买 ABC 区交通车票并打票",
 "Sacar algo de efectivo en un cajero de banco": "在银行取款机取一些现金",

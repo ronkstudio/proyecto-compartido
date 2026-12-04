@@ -648,7 +648,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Queda a más de dos horas: mejor con auto o quedate a dormir.": "距离两个多小时：最好开车，或在那里住一晚。",
 "Un pueblo medieval con un puente románico sobre el río.": "一座中世纪村庄，河上有一座罗马式古桥。",
 "Mejor con auto o en tour, combinado con Girona.": "最好开车或报团，和赫罗纳一起玩。",
-"Viñedos": "葡萄园",
 "La zona del cava, con bodegas que se visitan y degustaciones.": "卡瓦起泡酒产区，可以参观酒庄和品酒。",
 "Tren R4 hasta Sant Sadurní; algunas bodegas están a pasos de la estación.": "坐 R4 火车到 Sant Sadurní；有些酒庄离车站只有几步路。",
 "El gran parque de diversiones de España, con montañas rusas y un parque acuático.": "西班牙最大的游乐园，有过山车和水上乐园。",

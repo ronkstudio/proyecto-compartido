@@ -648,7 +648,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Queda a más de dos horas: mejor con auto o quedate a dormir.": "Fica a mais de duas horas: melhor de carro ou durma lá.",
 "Un pueblo medieval con un puente románico sobre el río.": "Um vilarejo medieval com uma ponte românica sobre o rio.",
 "Mejor con auto o en tour, combinado con Girona.": "Melhor de carro ou em tour, combinado com Girona.",
-"Viñedos": "Vinhedos",
 "La zona del cava, con bodegas que se visitan y degustaciones.": "A região do cava, com vinícolas que se visitam e degustações.",
 "Tren R4 hasta Sant Sadurní; algunas bodegas están a pasos de la estación.": "Trem R4 até Sant Sadurní; algumas vinícolas ficam a poucos passos da estação.",
 "El gran parque de diversiones de España, con montañas rusas y un parque acuático.": "O grande parque de diversões da Espanha, com montanhas-russas e um parque aquático.",

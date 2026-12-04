@@ -1,0 +1,1041 @@
+1|Viena
+2|Áustria
+3|Palácios, cafés, valsas e tabernas de vinho à beira do Danúbio
+4|Palácios, igrejas, museus, parques e mirantes
+5|Schnitzel, cafés históricos e doces
+6|Tabernas de vinho, bares, jazz e baladas
+7|Abadias, a Wachau e cidades próximas
+8|Hostels, pensões e hotéis
+9|Piscinas, estádios, patinação e ar livre
+10|Ópera, concertos, teatros, cinemas e Prater
+11|Innere Stadt
+12|O centro histórico dentro da Ring
+13|A catedral, o Hofburg, a Ópera e os cafés históricos.
+14|Leopoldstadt e Prater
+15|Entre o canal e o parque
+16|O Prater com sua roda-gigante, o Karmelitermarkt e a orla.
+17|Bem conectado e com preços um pouco menores.
+18|Landstraße e Belvedere
+19|Palácios e concertos
+20|O Belvedere, a casa Hundertwasser e o Stadtpark.
+21|Tranquilo e perto do centro.
+22|Wieden e Margareten
+23|Cafés e bairro criativo
+24|A Karlskirche, a Schleifmühlgasse e os beisl de bairro.
+25|Boa base, com muita vida local.
+26|Mariahilf e Neubau
+27|Compras, museus e design
+28|A Mariahilfer Straße, o Naschmarkt e o MuseumsQuartier.
+29|Central e animado.
+30|Josefstadt e Alsergrund
+31|Universidade e teatros
+32|Freud, a Votivkirche e os arcos do Gürtel.
+33|Calmo e elegante.
+34|Schönbrunn e Hietzing
+35|O palácio de verão
+36|Schönbrunn, o zoológico e ruas residenciais.
+37|Verde e tranquilo, com metrô até o centro.
+38|Döbling e colinas
+39|Vinhedos e mirantes
+40|O Kahlenberg, Grinzing, Heiligenstadt e as tabernas de vinho.
+41|Bonito e sereno; fica mais longe.
+42|Ottakring e o oeste
+43|Mercados e bairro jovem
+44|O Brunnenmarkt, a Yppenplatz e os bosques do oeste.
+45|Mais barato, com bondes e metrô.
+46|Do outro lado do Danúbio e o sul
+47|A Donauinsel, a Torre do Danúbio, Favoriten e o Cemitério Central.
+48|Veja se há metrô por perto.
+49|Fora de Viena
+50|Passeios pela Áustria e países vizinhos
+51|A Wachau, Melk, Baden, Eisenstadt e Bratislava.
+52|Viena em 1 dia
+53|Viena de graça
+54|De norte a sul, pelo centro
+55|Praterstern, Schwedenplatz, Stephansplatz, Karlsplatz
+56|Do leste ao centro, junto à Ring
+57|Messe-Prater, Schottentor, Rathaus, MuseumsQuartier
+58|De leste a oeste, pelo centro e pela Mariahilfer Straße
+59|Stephansplatz, Herrengasse, Neubaugasse, Westbahnhof
+60|De Hietzing e Schönbrunn ao canal do Danúbio
+61|Schönbrunn, Karlsplatz, Schwedenplatz, Heiligenstadt
+62|De norte a sul, pelo Gürtel
+63|Westbahnhof, Josefstädter Straße, Spittelau
+64|Valem no metrô, bondes, ônibus e trens dentro da cidade. São vendidos nas máquinas, nas Trafik (tabacarias) e no app WienMobil.
+65|O bilhete de papel sem data deve ser validado antes de entrar na plataforma ou ao embarcar. Há fiscalização frequente.
+66|Rápido e fácil: nenhuma linha se ramifica, e a placa mostra a estação final.
+67|Noites
+68|Nos fins de semana e vésperas de feriado o metrô funciona a noite toda.
+69|Bondes 1 e 2
+70|Dão a volta pela Ringstraße com bilhete comum.
+71|As linhas terminam em uma letra, como 3A, e levam a estações de metrô ou bonde.
+72|Viena (VIE)
+73|Fica em Schwechat. Chega-se ao centro com o City Airport Train (CAT), trens S-Bahn, ônibus ou táxi.
+74|Pegam-se nos pontos, por telefone ou por app.
+75|De bicicleta e a pé
+76|Não ande pela ciclovia e olhe antes de atravessá-la: as bicicletas passam rápido.
+77|Bicicleta no metrô
+78|Pode levar fora dos horários de pico.
+79|Acontece principalmente ao entrar no metrô, em grandes estações e em áreas muito turísticas.
+80|Leve a mochila na frente e não deixe o celular sobre a mesa.
+81|Falsos policiais que pedem para ver seu passaporte e sua carteira: não entregue e proponha ir à delegacia.
+82|A polícia de verdade usa a palavra Polizei e o brasão da Áustria.
+83|É uma das grandes cidades mais seguras; mesmo assim, fique atento em estações como Praterstern e em parques vazios.
+84|Cartões são aceitos em muitos lugares, mas algumas barracas e bares só aceitam dinheiro.
+85|Costuma-se arredondar ou deixar um pouco mais, avisando na hora de pagar.
+86|Costumes vienenses
+87|Você pode ficar horas com um único pedido; o café costuma vir com um copo de água.
+88|Heuriger
+89|As tabernas de vinho servem o próprio vinho e comida fria de bufê.
+90|Wiener Schnitzel, tafelspitz, salsichas, torta Sacher e apfelstrudel.
+91|Compre nos sites oficiais; os vendedores fantasiados na rua costumam oferecer outros espetáculos.
+92|Lojas e supermercados costumam fechar aos domingos, exceto alguns em estações.
+93|Quente, com tempestades.
+94|Frio, com vento e às vezes neve.
+95|230 V, tomadas tipo C e F.
+96|Alemão. Nas áreas turísticas muitos falam inglês.
+97|Passaporte vienense
+98|Marque os lugares que você conhece e ganhe selos: palácios, museus, cafés, explorador de bairros…
+99|Madrugada vienense
+100|🍷 Tabernas de vinho e noite
+101|O que você procura? Schnitzel, café, museu, Prater…
+102|Ex.: Catedral, Hofburg, Ópera…
+103|Ex.: Schönbrunn, Belvedere, Prater…
+104|Ex.: Austrian, Iberia, Ryanair…
+105|Até o centro (catedral)
+106|Do aeroporto de Viena (VIE)
+107|Aeroporto de Viena
+108|City Airport Train (CAT)
+109|Trem direto para Wien Mitte
+110|ÖBB: trens
+111|Trens saindo do aeroporto
+112|O CAT vai sem paradas até Wien Mitte; os trens S-Bahn demoram um pouco mais e costumam custar bem menos.
+113|Um bilhete só da cidade não basta: o aeroporto fica fora da zona de Viena.
+114|Use a fila oficial de táxis ou peça um por app.
+115|Na Áustria, para ativar um chip pré-pago é preciso se identificar.
+116|Muitos cafés e museus têm Wi-Fi grátis.
+117|Dá para pagar com cartão em muitos lugares, mas leve algum dinheiro para barracas e bares pequenos.
+118|Site oficial da Wiener Linien
+119|Compre o bilhete nas máquinas, em uma Trafik ou no app WienMobil.
+120|O bilhete de papel sem data deve ser validado antes de entrar na plataforma.
+121|Para circular por Viena não é necessário, e estacionar no centro é complicado. Serve para sair da cidade, por exemplo até os vinhedos ou povoados.
+122|Dirige-se pela direita. Para as autoestradas é preciso a vinheta: confirme que o carro a tenha.
+123|Em muitos bairros o estacionamento na rua é pago.
+124|Para pedir táxis de Viena.
+125|at.austrosoft.t4me.MB_Wien40100
+126|Carros com motorista.
+127|Para viajar para fora de Viena
+128|Horários e trajetos de trens e ônibus da Áustria.
+129|Passagens de trem.
+130|Trens privados rumo ao oeste.
+131|Wiener Linien: metrô, bondes e ônibus
+132|Interrupções e obras no transporte. Em alemão e inglês.
+133|Situação dos trens. Em alemão e inglês.
+134|Manifestações (Demonstration) e greves (Streik) nas notícias do dia.
+135|vienna.info: eventos
+136|Wiener Staatsoper: programação
+137|Viena usa o aeroporto de Viena (VIE), em Schwechat. Alguns voos baratos saem do aeroporto de Bratislava, na Eslováquia: veja bem qual é o seu.
+138|Saudação austríaca para entrar em qualquer lugar
+139|O jeito vienense de dizer que quer pagar
+140|O típico café vienense com leite espumado
+141|💳 Como pagar e as gorjetas
+142|🎫 Como pagar o metrô e o bonde
+143|Tourist-Info Wien (Albertinaplatz)
+144|Polícia (Brandstätte)
+145|Em uma emergência ligue 133 ou 112.
+146|Polícia (Karlsplatz)
+147|Polícia (Stiftgasse)
+148|Klinik Ottakring
+149|Em uma emergência ligue 144 ou 112.
+150|Klinik Favoriten
+151|Hospital das Irmãs da Caridade
+152|Aeroporto de Viena (VIE)
+153|Chega-se ao centro com o trem CAT, trens S-Bahn, ônibus ou táxi.
+154|Estação central (Wien Hauptbahnhof)
+155|Estação Oeste (Westbahnhof)
+156|Wien Mitte (trem CAT)
+157|Busca farmácias perto de você (Apotheke).
+158|Vida imperial
+159|3 museus de arte
+160|Museus de arte
+161|Cultura de café
+162|3 cafés vienenses
+163|Cafés vienenses
+164|Vinho novo
+165|2 tabernas de vinho
+166|Heuriger (tabernas de vinho)
+167|Vienense honorário
+168|Reservar com antecedência a Ópera e os concertos que você não quer perder
+169|Escolher como sair do aeroporto: trem, ônibus ou táxi
+170|Comprar o bilhete ou passe de transporte e validá-lo
+171|Levar algum dinheiro para barracas e bares pequenos
+172|Tabernas de vinho
+173|Música
+174|Ópera e música
+175|Centro e museus
+176|Belvedere e Schönbrunn
+177|Concerto de Ano Novo
+178|O famoso concerto da Filarmônica no Musikverein; os ingressos são sorteados com muita antecedência.
+179|Quinta-feira antes da Quarta-feira de Cinzas
+180|Baile da Ópera
+181|O baile mais famoso da temporada de carnaval, na Ópera Estatal.
+182|Maratona de Viena
+183|Milhares de corredores e ruas interditadas no centro.
+184|Wiener Festwochen
+185|O grande festival de teatro, música e artes da cidade.
+186|Um enorme festival de música ao ar livre e de entrada livre.
+187|Cinema na Rathausplatz
+188|Óperas e concertos em telão em frente à prefeitura.
+189|Viennale
+190|O festival internacional de cinema de Viena.
+191|A partir de meados de novembro
+192|Barracas, ponche e luzes na Rathausplatz, Spittelberg e outras praças.
+193|Eingang · Ausgang
+194|Geöffnet · Geschlossen
+195|Bahnsteig
+196|Trafik · Greißlerei
+197|A tabacaria que vende bilhetes e jornais, e a mercearia de bairro.
+198|Ligue 112 ou 144.
+199|Procure a placa Apotheke. À noite e aos domingos há farmácias de plantão.
+200|A catedral gótica no coração da cidade, com seu telhado de telhas coloridas.
+201|A nave é de visita livre; torres, catacumbas e tesouro são pagos à parte.
+202|Stephansdom
+203|A grande igreja barroca da Karlsplatz, com duas colunas esculpidas e uma cúpula pintada.
+204|No fim da tarde, o espelho d'água em frente reflete a fachada.
+205|Karlskirche
+206|Uma igreja barroca muito decorada, escondida a poucos passos do Graben.
+207|Costuma haver concertos curtos de órgão.
+208|órgão
+209|Igreja neogótica de duas torres pontiagudas junto à universidade.
+210|Combine com um café em frente ao parque.
+211|Considerada a igreja mais antiga da cidade, pequena e coberta de hera.
+212|Fica ao lado da área de bares do canal.
+213|igreja antiga
+214|Igreja gótica com uma torre de pedra rendilhada sobre uma escadaria.
+215|Ótima para fotos a partir do pé da escadaria.
+216|torre rendilhada
+217|A igreja modernista de Otto Wagner, com cúpula dourada, em uma colina do oeste.
+218|O interior só pode ser visitado em dias específicos: confira antes de ir.
+219|Otto Wagner
+220|cúpula dourada
+221|A residência de verão dos Habsburgo, com salões imperiais e jardins enormes.
+222|Reserve o horário de entrada com antecedência, principalmente no verão.
+223|Schloss Schönbrunn
+224|Sisi
+225|Os salões onde viviam os imperadores e o museu dedicado a Sisi.
+226|O ingresso inclui audioguia.
+227|Um palácio barroco com a maior coleção de Klimt, incluindo O beijo.
+228|Vá na abertura para ver O beijo com menos gente.
+229|Klimt
+230|O beijo
+231|O palácio inferior do Belvedere, com mostras temporárias e os estábulos.
+232|Os jardins que unem os dois palácios têm acesso livre.
+233|O palácio de inverno barroco de Eugênio de Saboia em pleno centro.
+234|Confira se está aberto com alguma mostra antes de ir.
+235|palácio de inverno
+236|A vila que o imperador deu a Sisi, no meio da reserva de Lainz.
+237|Use calçado confortável: chega-se caminhando pelo bosque.
+238|Um dos grandes museus da Europa, com Bruegel, antiguidades e um edifício suntuoso.
+239|Tome um café sob a cúpula.
+240|Kunsthistorisches
+241|Bruegel
+242|Museu de desenho e pintura moderna dentro de um palácio dos Habsburgo.
+243|Do terraço se vê a Ópera.
+244|Monet
+245|Picasso
+246|A grande coleção de Egon Schiele e arte vienense de 1900.
+247|Depois fique nos pátios do MuseumsQuartier.
+248|Egon Schiele
+249|MuseumsQuartier
+250|O museu de arte moderna, um bloco de pedra escura no MuseumsQuartier.
+251|Combine com a Kunsthalle ao lado.
+252|contemporâneo
+253|Mostras temporárias de arte contemporânea no MuseumsQuartier.
+254|Veja qual exposição está em cartaz antes de ir.
+255|O museu de artes aplicadas e design no Stubenring.
+256|O café do museu dá para o jardim.
+257|artes aplicadas
+258|O pavilhão da cúpula de folhas douradas, com o friso de Beethoven de Klimt.
+259|O friso fica no subsolo.
+260|Secession
+261|friso de Beethoven
+262|O museu idealizado por Hundertwasser, com pisos ondulados e cores.
+263|Fica a poucas quadras da casa Hundertwasser.
+264|Hundertwasser
+265|fotografia
+266|O palácio de jardim dos príncipes de Liechtenstein e seu parque.
+267|As coleções são vistas com visita reservada; o parque tem passagem livre.
+268|Gartenpalais
+269|Museus de história
+270|Dinossauros, meteoritos e a Vênus de Willendorf em frente ao museu de arte.
+271|É um bom programa com crianças.
+272|Naturhistorisches
+273|Vênus de Willendorf
+274|O museu da história da cidade na Karlsplatz.
+275|A mostra permanente costuma ter entrada livre.
+276|história de Viena
+277|Máquinas, trens e experimentos para tocar.
+278|Fica perto de Schönbrunn.
+279|Technisches Museum
+280|História militar da Áustria, com o carro do atentado de Sarajevo.
+281|Fica na área do Arsenal, perto da estação central.
+282|Heeresgeschichtliches
+283|Sarajevo
+284|A história da comunidade judaica de Viena.
+285|O ingresso costuma valer também para a sede da Judenplatz.
+286|Jüdisches Museum
+287|história judaica
+288|Os restos de uma sinagoga medieval e o memorial do Holocausto na praça.
+289|O memorial da praça pode ser visto livremente.
+290|sinagoga medieval
+291|Trajes, objetos e costumes populares no palácio Schönborn.
+292|O parque do palácio é um bom descanso.
+293|Volkskunde
+294|Casas e memória
+295|O apartamento e consultório onde Freud atendeu durante décadas.
+296|Reserve na alta temporada.
+297|Sigmund Freud
+298|psicanálise
+299|Berggasse
+300|O único apartamento de Mozart conservado em Viena.
+301|Fica a um minuto da catedral.
+302|Mozarthaus
+303|A casa onde nasceu Franz Schubert.
+304|Chega-se de bonde a partir do centro.
+305|Schubert Geburtshaus
+306|A casa onde Joseph Haydn passou seus últimos anos.
+307|É pequena e tranquila.
+308|Haydnhaus
+309|Haydn
+310|Um dos apartamentos onde Beethoven viveu e compôs.
+311|É preciso subir vários andares de escada.
+312|Beethoven
+313|Pasqualatihaus
+314|A casa do vilarejo onde Beethoven escreveu seu Testamento de Heiligenstadt.
+315|Combine com uma taberna de vinho próxima.
+316|Arquitetura e monumentos
+317|O prédio residencial colorido, com árvores nas janelas.
+318|É uma casa habitada: observa-se da rua.
+319|Hundertwasserhaus
+320|O parlamento em estilo grego, com a fonte de Atena à frente.
+321|Dá para entrar no centro de visitantes e há visitas guiadas.
+322|Parlament
+323|Atena
+324|Ringstraße
+325|A prefeitura neogótica, palco de feiras, cinema ao ar livre e patinação.
+326|Veja o que está montado na praça.
+327|Rathaus
+328|mercado de Natal
+329|A grande praça do Hofburg, com estátuas equestres.
+330|Liga-se ao Volksgarten e à Ringstraße.
+331|Um relógio modernista onde desfilam personagens da história vienense.
+332|Ao meio-dia passam todas as figuras juntas.
+333|Ankeruhr
+334|O longuíssimo conjunto de habitação social da Viena vermelha.
+335|Chega-se fácil de metrô até Heiligenstadt.
+336|habitação social
+337|Viena vermelha
+338|Quatro antigos gasômetros convertidos em moradias e galeria comercial.
+339|Entre para ver as cúpulas por dentro.
+340|Gasometer
+341|O parque com a estátua dourada de Johann Strauss.
+342|Entre pelo portal do rio Wien.
+343|estátua de Johann Strauss
+344|Jardim de roseiras e um templo grego junto ao Hofburg.
+345|Na primavera e no verão as roseiras estão no auge.
+346|O jardim do palácio, com a estátua de Mozart e gramado para deitar.
+347|Ao lado fica a estufa das borboletas.
+348|estátua de Mozart
+349|gramado
+350|Um parque ondulado com lagos, bem de bairro.
+351|Ideal para uma tarde sem turistas.
+352|Türkenschanzpark
+353|O enorme cemitério onde descansam Beethoven, Brahms e Strauss.
+354|Procure o setor dos túmulos de honra; o bonde leva até a porta.
+355|Zentralfriedhof
+356|Brahms
+357|Strauss
+358|Os jardins imperiais, com fontes e alamedas até a colina.
+359|Dá para percorrer sem entrar no palácio.
+360|Gloriette
+361|Uma longa escada em caracol até a melhor vista do centro antigo.
+362|Não há elevador.
+363|Südturm
+364|A torre mais alta para ver toda Viena e o Danúbio.
+365|Vá num dia claro.
+366|torre do Danúbio
+367|A colina clássica para ver Viena e o Danúbio do alto.
+368|Sobe-se de ônibus e dá para descer caminhando entre vinhedos.
+369|Uma torre mirante nos bosques do oeste.
+370|Suba só se não houver vento forte.
+371|A roda-gigante histórica do Prater, famosa pelo filme O terceiro homem.
+372|Ao entardecer a vista é a mais bonita.
+373|Riesenrad
+374|O terceiro homem
+375|Cozinha vienense
+376|A casa famosa pelo schnitzel enorme que sai do prato.
+377|Reserve: a fila é longa.
+378|milanesa vienense
+379|A casa de referência do tafelspitz, a carne cozida servida com seu caldo.
+380|Peça o corte com as guarnições e tome primeiro o caldo.
+381|carne cozida
+382|Uma adega num porão histórico com comida simples e vinho.
+383|Desça até os salões do fundo.
+384|Lugar de bairro com schnitzels em porção generosa.
+385|Costuma lotar: vá cedo.
+386|porções grandes
+387|Um beisl com pátio cheio de plantas nas ruelas de Spittelberg.
+388|No verão peça mesa no pátio.
+389|Spittelberg
+390|Um beisl clássico e sem frescuras perto do Naschmarkt.
+391|Convém reservar para a noite.
+392|Cozinha vienense numa casa tradicional com jardim.
+393|Boa pedida para um almoço tranquilo.
+394|Um pavilhão imperial no fim da avenida do Prater, transformado em restaurante.
+395|Combine com uma caminhada ou pedalada pela Hauptallee.
+396|pavilhão
+397|A cervejaria ao ar livre do Prater, famosa pelo joelho de porco assado.
+398|Uma stelze serve duas pessoas; costuma fechar no inverno.
+399|Uma das pousadas mais antigas de Viena, ao lado da igreja do povoado.
+400|pousada antiga
+401|O café de abóbadas altas onde se reuniam escritores e pensadores.
+402|Tem fila: vá cedo ou no meio da tarde.
+403|café histórico
+404|Herrengasse
+405|O café do hotel Sacher, casa da torta Sacher original.
+406|A torta vem com chantili.
+407|torta Sacher
+408|Doces e sorveterias
+409|A antiga confeitaria da corte, com a cozinha à vista.
+410|Olhe as vitrines mesmo que não entre.
+411|confeitaria imperial
+412|Um café boêmio que conserva o ar do pós-guerra.
+413|Peça os buchteln, pãezinhos doces.
+414|Café senhorial em frente ao Burgtheater.
+415|Bom lugar antes do teatro.
+416|Café tradicional com mesas de bilhar e jornais.
+417|Sente-se sem pressa: é o costume.
+418|café tradicional
+419|Café frequentado por artistas da Secessão.
+420|Fica perto da Ópera.
+421|Café com decoração dos anos cinquenta em frente ao MAK.
+422|Às vezes há piano.
+423|anos 50
+424|Stubenring
+425|Café clássico de Hietzing com jardim.
+426|Ideal depois de Schönbrunn.
+427|Hietzing
+428|Confeitaria da antiga fornecedora da corte.
+429|Suba até os salões de cima.
+430|confeitaria
+431|Kärntner Straße
+432|Sorveteria muito popular junto ao canal.
+433|Em dias de calor há fila.
+434|Sorvetes italianos e taças grandes.
+435|Dá para pedir para levar.
+436|Lugeck
+437|Sorvete feito com leite de fazenda.
+438|sorvete artesanal
+439|Sorveteria clássica na rua comercial.
+440|Uma pausa entre as compras.
+441|Salsichas e lanches rápidos
+442|Barraca de salsichas na praça do relógio Anker.
+443|A käsekrainer tem queijo dentro: cuidado que queima.
+444|würstel
+445|käsekrainer
+446|Sanduíches de leberkäse, um clássico para comer rápido.
+447|Peça o pão crocante.
+448|leberkäse
+449|Pãezinhos com pastas de muitos sabores, uma instituição.
+450|Come-se em pé com uma cerveja pequena.
+451|canapés
+452|pão preto
+453|Barraca junto à parada de bonde da universidade.
+454|Prático para quem está de passagem.
+455|Cozinha do Oriente Médio em pleno mercado.
+456|Peixes e frutos do mar numa banca do mercado.
+457|Pergunte pelo peixe do dia.
+458|Comida paquistanesa em ambiente estudantil.
+459|O costume é pagar o quanto você achou que valeu.
+460|paquistanês
+461|Bistrô com um teto pintado muito peculiar.
+462|Karmeliterviertel
+463|O restaurante mais renomado da cidade, em pleno Stadtpark.
+464|É preciso reservar com muita antecedência.
+465|Alta gastronomia com os vegetais como protagonistas, em menu degustação.
+466|menu degustação
+467|Cozinha autoral num palácio com uma adega enorme.
+468|Pergunte pela visita à adega.
+469|Silvio Nickol
+470|Cozinha autoral de uma família, longe do circuito turístico.
+471|Reserve e chegue com tempo.
+472|A irmã menor do Steirereck, famosa pelos queijos.
+473|Ótimo para o café da manhã.
+474|Um bar minúsculo projetado por Adolf Loos, todo de mármore e espelhos.
+475|Cabe pouca gente: vá cedo.
+476|Bar forrado de cartazes, com clientela de todo tipo.
+477|Bom lugar para o primeiro drinque.
+478|bar escuro
+479|Um bar onde os móveis estão à venda.
+480|Fica a poucos passos do MuseumsQuartier.
+481|Café e bar de bairro com clima boêmio.
+482|A rua está cheia de lugares para continuar a noite.
+483|bar de bairro
+484|Schleifmühlgasse
+485|Coquetelaria pequena e caprichada.
+486|Peça uma recomendação.
+487|Bar de coquetéis clássicos perto do canal.
+488|Reserve se forem em grupo.
+489|coquetelaria clássica
+490|Cervejaria que produz no próprio local.
+491|Prove uma degustação.
+492|Cerveja própria e pátio em Neubau.
+493|O pátio lota no verão.
+494|Cervejaria ao lado do Belvedere, com pratos fartos.
+495|Boa parada depois do museu.
+496|Belvedere
+497|Cervejaria de bairro com jardim.
+498|Pergunte pela cerveja da estação.
+499|cerveja da casa
+500|Taberna de vinho numa casa onde Beethoven morou.
+501|Sente no pátio se o tempo estiver bom.
+502|vinho novo
+503|Uma taberna de vinho muito antiga em Ottakring.
+504|Peça no bufê e acompanhe com o vinho da casa.
+505|Ottakring
+506|Taberna familiar com jardim.
+507|Vá de bonde e volte tranquilo.
+508|Taberna de vinho no lado oeste, perto da reserva de Lainz.
+509|Bom jantar depois de caminhar.
+510|Casa noturna histórica no canal do Danúbio.
+511|A programação muda a cada noite.
+512|Casa de música eletrônica numa antiga sauna.
+513|No verão há espaço ao ar livre.
+514|Balada grande com várias pistas ao lado da roda-gigante.
+515|várias pistas
+516|Espaço alternativo com shows e festas.
+517|Bar de rock e shows sob os arcos do metrô.
+518|Percorra os outros bares dos arcos.
+519|arcos do Gürtel
+520|Casa de bandas emergentes nos arcos.
+521|Os ingressos costumam ser vendidos na porta.
+522|Gürtel
+523|O principal clube de jazz da cidade.
+524|Reserve para os grandes nomes.
+525|Porão de jazz clássico sob a igreja de São Ruperto.
+526|Chegue cedo para conseguir mesa.
+527|Antigo matadouro transformado em casa de shows.
+528|No verão há cinema e shows ao ar livre.
+529|ao ar livre
+530|A orla do canal, com arte de rua e bares de temporada.
+531|No verão é o ponto de encontro.
+532|Os grandes edifícios do bulevar iluminados.
+533|Dá para percorrer nos bondes 1 e 2.
+534|edifícios iluminados
+535|Os pátios dos museus, ponto de encontro dos jovens.
+536|Procure os bancos gigantes coloridos.
+537|MQ
+538|As ruas de bares ao redor da igreja de São Ruperto.
+539|Bermudadreieck
+540|Terraços e bares de hotel
+541|Bar e restaurante no último andar de um hotel, com teto colorido e vista.
+542|Sofitel
+543|Um bar elegante e tradicional com música.
+544|bar clássico
+545|Terraço de hotel sobre os telhados do centro.
+546|Depende do clima e da temporada.
+547|Ritz-Carlton
+548|O salão do hotel Bristol, em frente à Ópera.
+549|Bom lugar depois do espetáculo.
+550|hotel Bristol
+551|Casa de música eletrônica junto ao canal, em Spittelau.
+552|A noite começa tarde.
+553|Passeio livre pelo bulevar que reúne ópera, museus, parlamento e prefeitura.
+554|Faça por trechos e descanse nos parques.
+555|Passeio livre da catedral pelo Graben e Kohlmarkt até o Hofburg.
+556|Melhor cedo, com as ruas tranquilas.
+557|Kohlmarkt
+558|Passeio livre para ver as fachadas modernistas junto ao Naschmarkt.
+559|Olhe para cima nas casas da Linke Wienzeile.
+560|Majolikahaus
+561|Caminhada guiada em que se paga o quanto quiser no final.
+562|É preciso se inscrever antes no site.
+563|free tour
+564|Passeios temáticos com guias credenciados sobre história, arte e bairros.
+565|Escolha pelo tema na agenda deles.
+566|guias oficiais
+567|temáticos
+568|De barco, bonde e carruagem
+569|Com bilhete comum, os bondes mostram quase todo o bulevar.
+570|Combine os dois para dar a volta completa.
+571|Passeios de barco pelo canal do Danúbio e pelo rio.
+572|A navegação é sazonal.
+573|DDSG
+574|Navegação entre vinhedos e vilarejos do Danúbio.
+575|Chega-se de trem até Melk ou Krems.
+576|O clássico passeio de carruagem pelas ruas do centro.
+577|Combine o trajeto antes de subir.
+578|carruagem
+579|Carruagem reservada com antecedência, para ocasiões especiais.
+580|Reserve pelo site.
+581|Passeios e aluguel de bicicletas.
+582|Funciona principalmente na temporada quente.
+583|Visita à sala, ao foyer e às escadarias da Ópera.
+584|Os horários mudam conforme os ensaios.
+585|Staatsoper
+586|Visita guiada pelos plenários e salões.
+587|Inscreva-se antes no site.
+588|Parlamento
+589|Visita pelos salões da prefeitura.
+590|Entre pelos fundos, na rua lateral.
+591|Visita ao teatro e às escadarias com pinturas de Klimt.
+592|As escadarias laterais são o melhor.
+593|Descida guiada aos esgotos onde o filme foi rodado.
+594|É sazonal e há escadas: use calçado firme.
+595|Third Man
+596|Um guia credenciado só para o seu grupo, com o tema que você escolher.
+597|Peça com antecedência.
+598|Saída de bicicleta com guia para um grupo próprio.
+599|Consulte a disponibilidade pelo site.
+600|Um percurso de bonde comum do Ring até o grande cemitério.
+601|Compre o bilhete antes de embarcar.
+602|O ônibus que sobe pelos vinhedos até o mirante.
+603|Desça em Grinzing na volta.
+604|38A
+605|Passeio de carruagem pelos jardins do palácio.
+606|Pergunte a duração antes de subir.
+607|Abadias e mosteiros
+608|Uma grande abadia agostiniana com vinícola, a minutos de Viena.
+609|Chega-se de trem ou ônibus em pouco tempo.
+610|O mosteiro barroco mais famoso da Áustria, sobre o Danúbio.
+611|Combine com a Wachau.
+612|Mosteiro cisterciense nos bosques de Viena.
+613|Há visitas guiadas e canto dos monges.
+614|Abadia no alto de uma colina sobre a Wachau.
+615|A vista vale a subida.
+616|Castelo medieval sobre as colinas de Mödling.
+617|O interior se visita com guia.
+618|Burg Liechtenstein
+619|Mödling
+620|Palácio com jardins em terraços e animais de fazenda.
+621|Fica perto da fronteira eslovaca.
+622|Castelo de ar medieval ao norte de Viena.
+623|Abre por temporada.
+624|O palácio onde Haydn trabalhou.
+625|Veja se há concerto.
+626|Elegante cidade termal, com parque e roseiral.
+627|Dá para ir no trem Badner Bahn.
+628|A capital eslovaca, muito perto, com centro histórico e castelo.
+629|Leve documento: você cruza a fronteira.
+630|Eslováquia
+631|Vilarejo da Wachau com torre azul e ruínas sobre a colina.
+632|Prove os produtos de damasco.
+633|A pequena capital de Burgenland, ligada a Haydn.
+634|Combine com o lago Neusiedl.
+635|Burgenland
+636|Os bosques que cercam a cidade, com trilhas e pousadas.
+637|Leve água e mapa.
+638|Um lago de estepe para pedalar e observar aves.
+639|No verão há praias e barcos.
+640|Matas ciliares entre Viena e Bratislava.
+641|Há caminhadas guiadas.
+642|Excursões organizadas
+643|A viagem rápida de barco até Bratislava, com passeio.
+644|Compre com antecedência.
+645|Twin City Liner
+646|Saída privada com guia credenciado aos vilarejos do Danúbio.
+647|Solicita-se à associação de guias.
+648|Combinação organizada de trem, barco e abadia.
+649|Cidade romana reconstruída a leste de Viena.
+650|Uma antiga mina com um lago subterrâneo que se percorre de bote.
+651|Dentro é fresco: leve agasalho.
+652|lago subterrâneo
+653|A casa onde Beethoven passava os verões e trabalhou na Nona Sinfonia.
+654|Combine com um passeio pelo parque termal.
+655|Beethovenhaus
+656|Nona Sinfonia
+657|A montanha clássica dos vienenses, com teleférico e trilhas.
+658|Lá em cima o tempo muda rápido.
+659|Rax
+660|O antigo pavilhão de caça ligado à morte do príncipe herdeiro Rodolfo, hoje um convento.
+661|Combina com Heiligenkreuz.
+662|Hostel de rede austríaca perto do mercado.
+663|Albergue da juventude em Neubau.
+664|Pergunte se é preciso carteirinha.
+665|albergue da juventude
+666|Hostel familiar com pátio, perto da estação oeste.
+667|Tem cozinha compartilhada.
+668|Quartos compartilhados e privativos perto do metrô.
+669|Conveniente para famílias.
+670|Favoriten
+671|hostel hotel
+672|Pensões e hotéis simples
+673|Pensão simples no centro.
+674|Pergunte sobre banheiro privativo.
+675|pensão
+676|central
+677|Pensão pequena perto da Karlsplatz.
+678|Boa localização para andar a pé.
+679|Pensão a poucos passos da Kärntner Straße.
+680|Peça um quarto interno se você tem sono leve.
+681|Hotel simples no bairro de Freud.
+682|Tranquilo e bem conectado.
+683|hotel simples
+684|Hotel de rede ao lado do Prater.
+685|O metrô fica ao lado.
+686|Hotel tradicional a poucos passos do canal.
+687|Dali dá para ir a pé até o centro.
+688|hotel histórico
+689|Hotel pequeno com obras de arte.
+690|Hotel ao lado da sala de concertos.
+691|Ideal para noites de música.
+692|Hotel com tema de circo ao lado dos museus.
+693|O terraço tem uma bela vista.
+694|Hotel imponente ao lado de Schönbrunn.
+695|O metrô leva rápido ao centro.
+696|O hotel mais famoso de Viena, atrás da Ópera.
+697|Mesmo sem se hospedar, passe no café.
+698|Sacher
+699|Antigo palácio transformado em hotel de alto luxo.
+700|Fica na Ringstraße.
+701|Suítes em um palácio do século XIX.
+702|Pergunte sobre as visitas.
+703|Hotel de luxo em um antigo banco.
+704|A piscina fica no antigo cofre.
+705|Am Hof
+706|Hotel boutique em frente aos museus.
+707|Tem spa com piscina.
+708|Pensão simples no bairro universitário.
+709|Pergunte como entrar fora do horário.
+710|Pensão pequena na Neuer Markt.
+711|Localização imbatível para andar a pé.
+712|Hotel clássico atrás da prefeitura.
+713|Boa opção tranquila.
+714|Hotel familiar em Josefstadt.
+715|Peça um quarto voltado para o jardim.
+716|O mercado mais famoso, com bancas e lugares para comer.
+717|Os preços sobem perto do centro: caminhe até o fundo.
+718|Feira de usados no final do Naschmarkt.
+719|Costuma acontecer aos sábados.
+720|Um longo mercado de bairro com bares ao redor.
+721|Termine na praça Yppen.
+722|mercado de rua
+723|Mercado pequeno e simpático do Karmeliterviertel.
+724|No sábado vêm os produtores.
+725|A principal rua de compras.
+726|Aos domingos as lojas fecham.
+727|Os calçadões elegantes do centro.
+728|À noite as vitrines ficam iluminadas.
+729|Os wafers vienenses de embalagem rosa.
+730|Bom presente para levar.
+731|Manner
+732|Bombons minúsculos em caixas que são objetos de design.
+733|As caixas em forma de móvel são um clássico.
+734|Chocolateria com produção própria.
+735|Fica na passagem do Freyung.
+736|Histórica loja de partituras.
+737|Para levar música de compositores vienenses.
+738|A grande loja de iguarias e café.
+739|Veja a adega no subsolo.
+740|A porcelana pintada à mão da Augarten.
+741|A manufatura fica no parque Augarten e pode ser visitada.
+742|Casa de cristais e lustres com museu próprio no andar de cima.
+743|Suba para ver as peças antigas.
+744|lustres
+745|A grande casa de leilões, com venda direta.
+746|Entrar para olhar não custa nada.
+747|Alfaiataria histórica com projeto de Adolf Loos.
+748|Veja a loja mesmo sem comprar.
+749|alfaiataria
+750|Trafik, a tabacaria austríaca: jornais, bilhetes de transporte e itens de conveniência.
+751|Serve para comprar o bilhete do metrô.
+752|Supermercado para comprar bebidas, comida e coisas do dia a dia.
+753|Quase todos fecham aos domingos.
+754|supermercado
+755|Chapelaria tradicional vienense.
+756|Pergunte pelos modelos sob medida.
+757|Casacos de loden e roupa tradicional austríaca.
+758|Fica em frente ao Hofburg.
+759|trajes típicos
+760|Piscinas e banhos
+761|Piscina municipal com arquitetura dos anos 1920.
+762|Leve cadeado e toalha.
+763|O banho municipal mais antigo em funcionamento.
+764|Veja se há horários separados.
+765|piscina municipal
+766|Balneário em uma ilha do Velho Danúbio.
+767|É de verão.
+768|As termas da cidade, em Oberlaa.
+769|O metrô chega até a porta.
+770|O estádio nacional, no Prater.
+771|Veja o calendário de jogos e shows.
+772|seleção
+773|A casa do Rapid Viena.
+774|A torcida verde é muito barulhenta.
+775|Rapid
+776|O grande ginásio coberto, com esportes e shows.
+777|O metrô fica ao lado.
+778|O estádio do outro grande, o Austria Viena.
+779|Chega-se de metrô e a pé.
+780|Austria Wien
+781|Uma ilha compridíssima para pedalar, correr e nadar.
+782|No verão leve protetor solar.
+783|A avenida arborizada para correr e pedalar.
+784|É fechada para carros.
+785|Reserva florestal murada com trilhas e animais.
+786|Confirme os dias de abertura.
+787|javalis
+788|Caminhadas até o ponto mais alto da cidade.
+789|Siga as marcações das trilhas.
+790|ponto mais alto
+791|Voo em túnel de vento ao lado do Prater.
+792|É preciso reservar antes.
+793|voo indoor
+794|O clube de golfe mais antigo do país, no Prater.
+795|Consulte as condições para visitantes.
+796|A pista de trote de Krieau, com corridas.
+797|Veja o calendário de reuniões.
+798|Gelo e escalada
+799|Grande ginásio de escalada.
+800|Alugam equipamento.
+801|Escalada indoor à beira do bosque.
+802|Combine com uma caminhada.
+803|As pistas de patinação de inverno em frente à prefeitura.
+804|Só na temporada fria.
+805|Grande pista de gelo ao ar livre.
+806|Só no inverno.
+807|Escola de vela no Velho Danúbio, com aluguel de barcos.
+808|É de temporada quente.
+809|Alte Donau
+810|Voos de balão organizados por uma empresa austríaca.
+811|O ponto de partida e a data dependem do clima: confirme ao reservar.
+812|Uma das grandes óperas do mundo.
+813|Há ingressos em pé no mesmo dia, bem mais baratos.
+814|A Sala Dourada do Concerto de Ano-Novo.
+815|Sala Dourada
+816|Sala de concertos com programação variada.
+817|Veja as sessões para jovens.
+818|Opereta, ópera e musicais.
+819|Mais descontraída que a Ópera Estatal.
+820|Concertos barrocos dentro da igreja.
+821|No inverno, leve agasalho.
+822|Vivaldi
+823|A apresentação dos cavalos lipizzanos no picadeiro do Hofburg.
+824|Os ensaios matinais são uma opção mais acessível.
+825|A missa com os Meninos Cantores de Viena.
+826|Cantam durante a temporada: confirme as datas.
+827|Sängerknaben
+828|Teatros
+829|O grande teatro de língua alemã.
+830|Há sessões com legendas.
+831|Teatro ao lado do MuseumsQuartier.
+832|O bar é um bom lugar.
+833|O teatro mais antigo em atividade na cidade.
+834|teatro histórico
+835|A casa dos grandes musicais.
+836|Reserve no site oficial.
+837|Sala enorme dos anos 1960.
+838|sala dos anos 60
+839|Cinema que costuma exibir O Terceiro Homem.
+840|Confira a programação.
+841|versão original
+842|Cinema de arte com saguão retrô.
+843|Boa programação independente.
+844|Cinema de bairro com programação cuidadosa.
+845|Tem sessões com café da manhã.
+846|cinema de arte
+847|Parques e diversões
+848|O parque de diversões com entrada gratuita; paga-se cada brinquedo.
+849|À noite fica iluminado.
+850|Óperas e concertos em telão, com barracas de comida.
+851|Um enorme festival ao ar livre e de entrada gratuita.
+852|Vai muita gente: use o metrô.
+853|Donauinselfest
+854|Um dos zoológicos mais antigos do mundo, muito bem cuidado.
+855|Reserve meio dia.
+856|Aquário dentro de uma torre antiaérea.
+857|Do terraço há uma boa vista.
+858|Museu interativo do som.
+859|Experimente reger a orquestra virtual.
+860|Haus der Musik
+861|Sessões sob a cúpula ao lado do Prater.
+862|Quase todas são em alemão.
+863|Cinema pequeno com bar ao lado.
+864|A programação é alternativa.
+865|Um cinema antigo dedicado a filmes de outras épocas.
+866|É uma verdadeira cápsula do tempo.
+867|cinema clássico
+868|Passeios e experiências
+869|A pé, de barco, de bonde e com guia
+870|Mercados, lojas, lojas de conveniência e supermercados
+871|Tudo a pé; é a região mais cara.
+872|Outros bairros
+873|Para ir e voltar no dia ou passar uma noite.
+874|O essencial se você tem só um dia.
+875|Dia 1 · manhã
+876|Dia 1 · tarde
+877|Dia 1 · noite
+878|Dia 2 · manhã
+879|Dia 2 · tarde
+880|Dia 3 · manhã
+881|Dia 3 · tarde
+882|Dia 3 · noite
+883|O melhor sem gastar com ingressos.
+884|Um dia pensado para crianças.
+885|Bilhetes e passes
+886|Validar
+887|Metrô
+888|Cinco linhas
+889|Bondes e ônibus
+890|Aeroporto
+891|Pontos e apps
+892|Ciclovias
+893|Emergências (número único europeu)
+894|Polícia
+895|Ambulância
+896|Médico de plantão
+897|O mais comum: batedores de carteira
+898|Leve só o necessário para o dia; o passaporte fica na hospedagem.
+899|Se for roubado, registre ocorrência na polícia: vai precisar para o seguro.
+900|Viaje com um seguro que cubra atendimento médico.
+901|Euro (EUR).
+902|Caixas eletrônicos
+903|Use os de bancos. Se oferecerem cobrar na sua moeda, escolha pagar em euros.
+904|O café
+905|Pratos da cidade
+906|Ingressos e reservas
+907|Ópera e concertos
+908|Domingos
+909|Clima e água
+910|Verão
+911|Inverno
+912|A água da torneira é potável e muito boa.
+913|Dirige-se pela direita
+914|Como na Argentina.
+915|Sem estação perto: melhor a pé, de ônibus ou de bonde
+916|Café
+917|Site oficial do aeroporto
+918|Saque dinheiro em caixas eletrônicos de bancos: os caixas avulsos das áreas turísticas cobram mais.
+919|Se o caixa eletrônico ou a maquininha oferecer cobrar na sua moeda, escolha pagar em euros.
+920|Bilhetes, passes e como se deslocar
+921|Linhas de metrô
+922|Bilhetes, metrô, táxis
+923|Sixt
+924|Europcar
+925|Hertz
+926|Avis
+927|Se sua carteira não é da União Europeia, leve também a Permissão Internacional para Dirigir.
+928|O app oficial do transporte: rotas, bilhetes e avisos do serviço.
+929|Táxis e carros com motorista. Você vê o preço antes de pedir.
+930|Para comer
+931|Reservas em restaurantes, às vezes com desconto.
+932|Comida em casa.
+933|Para traduzir
+934|Para falar com quem não fala o seu idioma: traduz o que você diz, textos e placas com a câmera.
+935|⭐ Destaques da semana. Confirme na página antes de ir.
+936|Para pedir a conta
+937|Informação turística
+938|Hospitais
+939|Consulados
+940|Aeroportos e estações
+941|Embaixada da Argentina
+942|Embaixada do Brasil
+943|Embaixada do Chile
+944|Embaixada da Colômbia
+945|Embaixada do Uruguai
+946|Embaixada do Peru
+947|Embaixada do México
+948|Embaixada da Espanha
+949|Embaixada da França
+950|Embaixada da Alemanha
+951|Embaixada da Itália
+952|Embaixada dos Estados Unidos
+953|Embaixada do Reino Unido
+954|Embaixada do Canadá
+955|Embaixada do Japão
+956|Embaixada de Portugal
+957|Emergências: 112
+958|Número único europeu.
+959|Farmácias no mapa
+960|Mercearia
+961|Banca
+962|3 palácios
+963|Palácios
+964|Rato de museu
+965|Adaptador de tomada tipo F (230 V)
+966|Comprar um eSIM de viagem ou ativar o roaming
+967|Baixar esta guia antes de sair
+968|Clássicos da cidade
+969|Passeios de um dia
+970|mercadinho
+971|1º de janeiro
+972|Maio e junho
+973|Julho e agosto
+974|Outubro
+975|Mercados de Natal
+976|Palavras que você vai ver
+977|Entrada e saída.
+978|Aberto e fechado.
+979|Plataforma.
+980|Farmácia.
+981|Viaje com um seguro que cubra atendimento médico no exterior.
+982|O guia inclui lugares verificados, cada um localizado no mapa.
+983|Usamos níveis ($ a $$$$) em vez de valores porque os preços mudam com frequência. Em muitos lugares o nível é uma estimativa, e isso é indicado.
+984|Igrejas
+985|gótico
+986|cúpula
+987|neogótico
+988|românico
+989|arte moderna
+990|arte contemporânea
+991|Mozart
+992|Parques e jardins
+993|Mirantes
+994|vinhedos
+995|porão
+996|Prove os sabores da estação.
+997|Oriente Médio
+998|Reserva para o jantar.
+999|Michelin
+1000|Reserve antes.
+1001|Bares
+1002|Adolf Loos
+1003|coquetelaria
+1004|Cervejarias
+1005|cerveja artesanal
+1006|cervejaria
+1007|eletrônica
+1008|Leve um documento.
+1009|Passeios noturnos
+1010|Nos fins de semana lota.
+1011|Reserve uma mesa perto da janela.
+1012|Vista-se com capricho.
+1013|Ópera
+1014|bonde
+1015|Visitas guiadas
+1016|filme
+1017|guia
+1018|Castelos e palácios
+1019|Vilas e cidades
+1020|Saia cedo.
+1021|abadia
+1022|arqueologia
+1023|teleférico
+1024|montanha
+1025|Hostels
+1026|Reserve antes na alta temporada.
+1027|Hotéis
+1028|Hotéis de luxo
+1029|Mercados e ruas
+1030|rua comercial
+1031|Lojas tradicionais
+1032|art déco
+1033|Estádios
+1034|túnel de vento
+1035|Filarmônica
+1036|espetáculo
+1037|teatro nacional
+1038|Cinemas
+1039|Procure as sessões em versão original.
+1040|cinema de arte
+1041|parque de diversões

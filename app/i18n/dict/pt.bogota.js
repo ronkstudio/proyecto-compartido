@@ -93,7 +93,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Hay restricciones para los autos según el número de patente. Los taxis también tienen su propio pico y placa.": "Há restrições para carros conforme o número da placa. Os táxis também têm seu próprio rodízio.",
 "En bici y a pie": "De bicicleta e a pé",
 "Los domingos y festivos, desde temprano hasta el comienzo de la tarde, más de cien kilómetros de avenidas se cierran a los autos para bicis, patines y caminantes.": "Aos domingos e feriados, de manhã cedo até o começo da tarde, mais de cem quilômetros de avenidas são fechados aos carros para bicicletas, patins e pedestres.",
-"Bicisendas": "Ciclovias",
 "Bogotá tiene una de las redes de ciclorrutas más grandes de América Latina.": "Bogotá tem uma das maiores redes de ciclovias da América Latina.",
 "La altura": "A altitude",
 "La ciudad está a 2.600 metros: los primeros días caminá despacio y tomá mucha agua.": "A cidade está a 2.600 metros: nos primeiros dias caminhe devagar e beba muita água.",

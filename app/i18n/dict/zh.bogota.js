@@ -93,7 +93,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Hay restricciones para los autos según el número de patente. Los taxis también tienen su propio pico y placa.": "根据车牌号码限行。出租车也有自己的限号规定。",
 "En bici y a pie": "骑车和步行",
 "Los domingos y festivos, desde temprano hasta el comienzo de la tarde, más de cien kilómetros de avenidas se cierran a los autos para bicis, patines y caminantes.": "周日和节假日从清晨到午后，一百多公里的大道禁止汽车通行，留给自行车、轮滑和行人。",
-"Bicisendas": "自行车道",
 "Bogotá tiene una de las redes de ciclorrutas más grandes de América Latina.": "波哥大拥有拉丁美洲最大的自行车道网络之一。",
 "La altura": "海拔",
 "La ciudad está a 2.600 metros: los primeros días caminá despacio y tomá mucha agua.": "城市海拔2600米：头几天走慢点，多喝水。",

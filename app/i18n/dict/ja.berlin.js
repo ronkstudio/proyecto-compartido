@@ -157,7 +157,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "La estación del oeste: S-Bahn, U2, U9, regionales y muchos buses.": "西側の拠点駅：Sバーン、U2、U9、近郊列車、多くのバス。",
 "Aeropuerto Berlin Brandenburg (BER)": "ベルリン・ブランデンブルク空港（BER）",
 "El único aeropuerto de Berlín. Entre 30 y 45 minutos del centro en tren.": "ベルリン唯一の空港。中心部から電車で30〜45分。",
-"Adaptador de enchufe tipo F (230 V)": "Fタイプの変換プラグ（230 V）",
 "Reservar con tiempo la visita a la cúpula del Reichstag y los museos más pedidos": "国会議事堂ドームの見学と人気の博物館を早めに予約する",
 "Comprar el boleto de transporte de las zonas ABC en el aeropuerto y sellarlo": "空港でABCゾーンのきっぷを買って刻印する",
 "Sacar algo de efectivo en un cajero de banco": "銀行のATMで現金を少し引き出す",

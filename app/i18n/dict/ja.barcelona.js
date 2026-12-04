@@ -648,7 +648,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Queda a más de dos horas: mejor con auto o quedate a dormir.": "2時間以上かかるので、車で行くか泊まるのがおすすめ。",
 "Un pueblo medieval con un puente románico sobre el río.": "川に架かるロマネスク様式の橋がある中世の村。",
 "Mejor con auto o en tour, combinado con Girona.": "車かツアーで、ジローナと組み合わせて。",
-"Viñedos": "ワイナリー",
 "La zona del cava, con bodegas que se visitan y degustaciones.": "カヴァの産地。見学できるワイナリーと試飲。",
 "Tren R4 hasta Sant Sadurní; algunas bodegas están a pasos de la estación.": "R4線でサン・サドゥルニへ。駅のすぐそばのワイナリーもある。",
 "El gran parque de diversiones de España, con montañas rusas y un parque acuático.": "スペイン最大の遊園地。ジェットコースターとウォーターパークがある。",

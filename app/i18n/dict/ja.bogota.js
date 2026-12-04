@@ -93,7 +93,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Hay restricciones para los autos según el número de patente. Los taxis también tienen su propio pico y placa.": "ナンバープレートの番号による走行規制があります。タクシーにも独自の規制あり。",
 "En bici y a pie": "自転車と徒歩",
 "Los domingos y festivos, desde temprano hasta el comienzo de la tarde, más de cien kilómetros de avenidas se cierran a los autos para bicis, patines y caminantes.": "日曜・祝日は早朝から午後の早い時間まで、100km以上の大通りが車両通行止めになり、自転車、スケート、歩行者に開放されます。",
-"Bicisendas": "自転車道",
 "Bogotá tiene una de las redes de ciclorrutas más grandes de América Latina.": "ボゴタには中南米最大級の自転車道網があります。",
 "La altura": "標高",
 "La ciudad está a 2.600 metros: los primeros días caminá despacio y tomá mucha agua.": "街は標高2,600m。最初の数日はゆっくり歩き、水をたくさん飲みましょう。",

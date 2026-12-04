@@ -157,7 +157,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "La estación del oeste: S-Bahn, U2, U9, regionales y muchos buses.": "Der Bahnhof des Westens: S-Bahn, U2, U9, Regionalzüge und viele Busse.",
 "Aeropuerto Berlin Brandenburg (BER)": "Flughafen Berlin Brandenburg (BER)",
 "El único aeropuerto de Berlín. Entre 30 y 45 minutos del centro en tren.": "Berlins einziger Flughafen. 30 bis 45 Minuten mit dem Zug ins Zentrum.",
-"Adaptador de enchufe tipo F (230 V)": "Steckdosenadapter Typ F (230 V)",
 "Reservar con tiempo la visita a la cúpula del Reichstag y los museos más pedidos": "Den Besuch der Reichstagskuppel und der gefragtesten Museen rechtzeitig buchen",
 "Comprar el boleto de transporte de las zonas ABC en el aeropuerto y sellarlo": "Das ABC-Ticket am Flughafen kaufen und entwerten",
 "Sacar algo de efectivo en un cajero de banco": "Etwas Bargeld an einem Bankautomaten abheben",

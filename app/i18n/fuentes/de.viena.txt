@@ -1,0 +1,1041 @@
+1|Wien
+2|Österreich
+3|Paläste, Kaffeehäuser, Walzer und Weinschenken an der Donau
+4|Paläste, Kirchen, Museen, Parks und Aussichtspunkte
+5|Schnitzel, traditionelle Kaffeehäuser und Süßes
+6|Heurige, Bars, Jazz und Clubs
+7|Stifte, die Wachau und Städte in der Nähe
+8|Hostels, Pensionen und Hotels
+9|Bäder, Stadien, Eislaufen und Outdoor
+10|Oper, Konzerte, Theater, Kinos und Prater
+11|Innere Stadt
+12|Die Altstadt innerhalb des Rings
+13|Der Dom, die Hofburg, die Oper und die traditionellen Kaffeehäuser.
+14|Leopoldstadt und Prater
+15|Zwischen Kanal und Park
+16|Der Prater mit dem Riesenrad, der Karmelitermarkt und die Uferpromenade.
+17|Gut angebunden und etwas günstiger.
+18|Landstraße und Belvedere
+19|Paläste und Konzerte
+20|Das Belvedere, das Hundertwasserhaus und der Stadtpark.
+21|Ruhig und zentrumsnah.
+22|Wieden und Margareten
+23|Cafés und Kreativviertel
+24|Die Karlskirche, die Schleifmühlgasse und die Beisl im Grätzel.
+25|Guter Ausgangspunkt mit viel Lokalleben.
+26|Mariahilf und Neubau
+27|Shopping, Museen und Design
+28|Die Mariahilfer Straße, der Naschmarkt und das MuseumsQuartier.
+29|Zentral und lebendig.
+30|Josefstadt und Alsergrund
+31|Universität und Theater
+32|Freud, die Votivkirche und die Gürtelbögen.
+33|Ruhig und elegant.
+34|Schönbrunn und Hietzing
+35|Das Sommerschloss
+36|Schönbrunn, der Tiergarten und Wohnstraßen.
+37|Grün und ruhig, mit U-Bahn ins Zentrum.
+38|Döbling und Hügel
+39|Weinberge und Aussichtspunkte
+40|Kahlenberg, Grinzing, Heiligenstadt und die Heurigen.
+41|Schön und beschaulich; liegt weiter draußen.
+42|Ottakring und der Westen
+43|Märkte und junges Viertel
+44|Der Brunnenmarkt, der Yppenplatz und die Wälder im Westen.
+45|Günstiger, mit Straßenbahn und U-Bahn.
+46|Jenseits der Donau und der Süden
+47|Donauinsel, Donauturm, Favoriten und der Zentralfriedhof.
+48|Achte darauf, dass eine U-Bahn in der Nähe ist.
+49|Außerhalb Wiens
+50|Ausflüge in Österreich und die Nachbarländer
+51|Wachau, Melk, Baden, Eisenstadt und Bratislava.
+52|Wien an 1 Tag
+53|Wien gratis
+54|Von Nord nach Süd durchs Zentrum
+55|Praterstern, Schwedenplatz, Stephansplatz, Karlsplatz
+56|Vom Osten ins Zentrum, entlang des Rings
+57|Messe-Prater, Schottentor, Rathaus, MuseumsQuartier
+58|Von Ost nach West über Zentrum und Mariahilfer Straße
+59|Stephansplatz, Herrengasse, Neubaugasse, Westbahnhof
+60|Von Hietzing und Schönbrunn zum Donaukanal
+61|Schönbrunn, Karlsplatz, Schwedenplatz, Heiligenstadt
+62|Von Nord nach Süd entlang des Gürtels
+63|Westbahnhof, Josefstädter Straße, Spittelau
+64|Gültig in U-Bahn, Straßenbahn, Bus und Zug innerhalb der Stadt. Erhältlich an Automaten, in Trafiken und in der WienMobil-App.
+65|Papiertickets ohne Datum vor dem Betreten des Bahnsteigs oder beim Einsteigen entwerten. Es wird oft kontrolliert.
+66|Schnell und einfach: Keine Linie verzweigt sich, und die Anzeige nennt die Endstation.
+67|Nächte
+68|An Wochenenden und vor Feiertagen fährt die U-Bahn die ganze Nacht.
+69|Straßenbahnen 1 und 2
+70|Sie fahren mit normalem Fahrschein über die Ringstraße.
+71|Die Linien enden auf einen Buchstaben, etwa 3A, und führen zu U-Bahn- oder Straßenbahnstationen.
+72|Wien (VIE)
+73|Er liegt in Schwechat. Ins Zentrum kommt man mit dem City Airport Train (CAT), der S-Bahn, dem Bus oder Taxi.
+74|Man nimmt sie am Standplatz, bestellt telefonisch oder per App.
+75|Mit dem Rad und zu Fuß
+76|Geh nicht auf dem Radweg und schau, bevor du ihn querst: Die Räder sind schnell.
+77|Rad in der U-Bahn
+78|Außerhalb der Stoßzeiten erlaubt.
+79|Das passiert vor allem beim Einsteigen in die U-Bahn, in großen Stationen und sehr touristischen Gegenden.
+80|Trag den Rucksack vorne und lass das Handy nicht auf dem Tisch liegen.
+81|Falsche Polizisten, die Pass und Geldbörse sehen wollen: nichts aushändigen und vorschlagen, zur Wache zu gehen.
+82|Die echte Polizei trägt die Aufschrift Polizei und das österreichische Wappen.
+83|Eine der sichersten Großstädte; trotzdem an Bahnhöfen wie Praterstern und in leeren Parks aufpassen.
+84|Karten werden vielerorts akzeptiert, manche Stände und Bars nehmen aber nur Bargeld.
+85|Man rundet auf oder gibt etwas mehr und sagt das beim Bezahlen.
+86|Wiener Bräuche
+87|Man kann stundenlang bei einer Bestellung sitzen; zum Kaffee gibt es meist ein Glas Wasser.
+88|Heuriger
+89|Die Heurigen schenken eigenen Wein aus und bieten ein kaltes Buffet.
+90|Wiener Schnitzel, Tafelspitz, Würstel, Sachertorte und Apfelstrudel.
+91|Kauf auf den offiziellen Websites; kostümierte Straßenverkäufer bieten meist andere Vorstellungen an.
+92|Geschäfte und Supermärkte sind sonntags meist zu, außer einige in Bahnhöfen.
+93|Heiß, mit Gewittern.
+94|Kalt, windig und manchmal Schnee.
+95|230 V, Steckertypen C und F.
+96|Deutsch. In touristischen Gegenden sprechen viele Englisch.
+97|Wiener Pass
+98|Markiere die Orte, die du kennst, und sammle Stempel: Paläste, Museen, Cafés, Viertel-Entdecker…
+99|Wiener Nachtschwärmer
+100|🍷 Heurige und Nachtleben
+101|Was suchst du? Schnitzel, Café, Museum, Prater…
+102|Z. B.: Dom, Hofburg, Oper…
+103|Z. B.: Schönbrunn, Belvedere, Prater…
+104|Z. B.: Austrian, Iberia, Ryanair…
+105|Bis ins Zentrum (Dom)
+106|Vom Flughafen Wien (VIE)
+107|Flughafen Wien
+108|City Airport Train (CAT)
+109|Direktzug nach Wien Mitte
+110|ÖBB: Züge
+111|Züge ab Flughafen
+112|Der CAT fährt ohne Halt bis Wien Mitte; die S-Bahn braucht etwas länger und ist meist deutlich billiger.
+113|Ein reines Stadtticket reicht nicht: Der Flughafen liegt außerhalb der Wiener Zone.
+114|Nutze den offiziellen Taxistand oder bestell eines per App.
+115|In Österreich muss man sich ausweisen, um eine Prepaid-SIM zu aktivieren.
+116|Viele Cafés und Museen haben kostenloses WLAN.
+117|Vielerorts kann man mit Karte zahlen, nimm aber etwas Bargeld für Stände und kleine Bars mit.
+118|Offizielle Website der Wiener Linien
+119|Kauf das Ticket am Automaten, in einer Trafik oder in der WienMobil-App.
+120|Papiertickets ohne Datum vor dem Betreten des Bahnsteigs entwerten.
+121|In Wien braucht man keines, und Parken im Zentrum ist schwierig. Nützlich für Fahrten aus der Stadt, etwa zu Weinbergen oder in Dörfer.
+122|Es herrscht Rechtsverkehr. Auf Autobahnen braucht man eine Vignette: Prüfe, ob das Auto eine hat.
+123|In vielen Bezirken ist das Parken auf der Straße gebührenpflichtig.
+124|Zum Bestellen von Wiener Taxis.
+125|at.austrosoft.t4me.MB_Wien40100
+126|Autos mit Fahrer.
+127|Für Fahrten außerhalb Wiens
+128|Fahrpläne und Routen für Züge und Busse in Österreich.
+129|Zugtickets.
+130|Privatbahn Richtung Westen.
+131|Wiener Linien: U-Bahn, Straßenbahn und Bus
+132|Störungen und Bauarbeiten im Verkehr. Auf Deutsch und Englisch.
+133|Zugstatus. Auf Deutsch und Englisch.
+134|Demonstrationen und Streiks in den Tagesnachrichten.
+135|vienna.info: Veranstaltungen
+136|Wiener Staatsoper: Spielplan
+137|Wien nutzt den Flughafen Wien (VIE) in Schwechat. Manche Billigflüge gehen ab Bratislava in der Slowakei: Prüf genau, welcher deiner ist.
+138|Österreichischer Gruß beim Eintreten
+139|So sagt man in Wien, dass man zahlen will
+140|Der typisch wienerische Kaffee mit Milchschaum
+141|💳 Bezahlen und Trinkgeld
+142|🎫 So bezahlt man U-Bahn und Straßenbahn
+143|Tourist-Info Wien (Albertinaplatz)
+144|Polizei (Brandstätte)
+145|Im Notfall 133 oder 112 anrufen.
+146|Polizei (Karlsplatz)
+147|Polizei (Stiftgasse)
+148|Klinik Ottakring
+149|Im Notfall 144 oder 112 anrufen.
+150|Klinik Favoriten
+151|Krankenhaus der Barmherzigen Schwestern
+152|Flughafen Wien (VIE)
+153|Ins Zentrum mit dem CAT, der S-Bahn, dem Bus oder Taxi.
+154|Wien Hauptbahnhof
+155|Westbahnhof
+156|Wien Mitte (CAT)
+157|Sucht Apotheken in deiner Nähe.
+158|Kaiserliches Leben
+159|3 Kunstmuseen
+160|Kunstmuseen
+161|Kaffeehauskultur
+162|3 Wiener Kaffeehäuser
+163|Wiener Kaffeehäuser
+164|Neuer Wein
+165|2 Heurige
+166|Heurige (Weinschenken)
+167|Ehrenwiener
+168|Oper und Konzerte, die du nicht verpassen willst, früh buchen
+169|Wahl der Fahrt vom Flughafen: Zug, Bus oder Taxi
+170|Ticket oder Netzkarte kaufen und entwerten
+171|Etwas Bargeld für Stände und kleine Bars mitnehmen
+172|Heurige
+173|Musik
+174|Oper und Musik
+175|Zentrum und Museen
+176|Belvedere und Schönbrunn
+177|Neujahrskonzert
+178|Das berühmte Konzert der Philharmoniker im Musikverein; die Karten werden lange im Voraus verlost.
+179|Donnerstag vor Aschermittwoch
+180|Opernball
+181|Der berühmteste Ball der Faschingssaison, in der Staatsoper.
+182|Vienna City Marathon
+183|Tausende Läufer und Straßensperren im Zentrum.
+184|Wiener Festwochen
+185|Das große Theater-, Musik- und Kunstfestival der Stadt.
+186|Ein riesiges Open-Air-Musikfestival bei freiem Eintritt.
+187|Filmfestival am Rathausplatz
+188|Opern und Konzerte auf Großleinwand vor dem Rathaus.
+189|Viennale
+190|Das internationale Filmfestival Wiens.
+191|Ab Mitte November
+192|Stände, Punsch und Lichter am Rathausplatz, am Spittelberg und auf anderen Plätzen.
+193|Eingang · Ausgang
+194|Geöffnet · Geschlossen
+195|Bahnsteig
+196|Trafik · Greißlerei
+197|Die Trafik mit Fahrscheinen und Zeitungen und der kleine Laden im Grätzel.
+198|Ruf 112 oder 144 an.
+199|Achte auf das Apotheken-Schild. Nachts und sonntags gibt es Bereitschaftsapotheken.
+200|Der gotische Dom im Herzen der Stadt mit seinem bunten Ziegeldach.
+201|Das Langhaus ist frei zugänglich; Türme, Katakomben und Schatzkammer kosten extra.
+202|Stephansdom
+203|Die große Barockkirche am Karlsplatz mit zwei Reliefsäulen und bemalter Kuppel.
+204|Am frühen Abend spiegelt sich die Fassade im Teich davor.
+205|Karlskirche
+206|Eine reich verzierte Barockkirche, versteckt nur wenige Schritte vom Graben.
+207|Oft gibt es kurze Orgelkonzerte.
+208|Orgel
+209|Neugotische Kirche mit zwei spitzen Türmen neben der Universität.
+210|Verbinde sie mit einem Kaffee gegenüber dem Park.
+211|Gilt als älteste Kirche der Stadt, klein und von Efeu bewachsen.
+212|Sie liegt neben der Barmeile am Kanal.
+213|alte Kirche
+214|Gotische Kirche mit durchbrochenem Steinturmhelm über einer Freitreppe.
+215|Schönes Fotomotiv vom Fuß der Treppe aus.
+216|durchbrochener Turm
+217|Otto Wagners Jugendstilkirche mit goldener Kuppel auf einem Hügel im Westen.
+218|Das Innere kann nur an bestimmten Tagen besichtigt werden: vorher nachsehen.
+219|Otto Wagner
+220|goldene Kuppel
+221|Die Sommerresidenz der Habsburger mit kaiserlichen Prunkräumen und riesigen Gärten.
+222|Die Einlasszeit vorab reservieren, vor allem im Sommer.
+223|Schloss Schönbrunn
+224|Sisi
+225|Die Räume, in denen die Kaiser lebten, und das Sisi-Museum.
+226|Der Eintritt beinhaltet einen Audioguide.
+227|Ein Barockschloss mit der größten Klimt-Sammlung, darunter Der Kuss.
+228|Gleich zur Öffnung kommen, um Der Kuss mit weniger Andrang zu sehen.
+229|Klimt
+230|Der Kuss
+231|Das Untere Belvedere mit Wechselausstellungen und dem Prunkstall.
+232|Die Gärten zwischen den beiden Schlössern sind frei zugänglich.
+233|Das barocke Winterpalais Prinz Eugens von Savoyen mitten im Zentrum.
+234|Vorher nachsehen, ob es für eine Ausstellung geöffnet ist.
+235|Winterpalais
+236|Die Villa, die der Kaiser Sisi schenkte, mitten im Lainzer Tiergarten.
+237|Bequeme Schuhe anziehen: Der Weg führt zu Fuß durch den Wald.
+238|Eines der großen Museen Europas, mit Bruegel, Antiken und einem prachtvollen Gebäude.
+239|Einen Kaffee unter der Kuppel trinken.
+240|Kunsthistorisches
+241|Bruegel
+242|Museum für Zeichnungen und moderne Malerei in einem Habsburgerpalais.
+243|Von der Terrasse sieht man die Oper.
+244|Monet
+245|Picasso
+246|Die große Egon-Schiele-Sammlung und Wiener Kunst um 1900.
+247|Danach in den Höfen des MuseumsQuartiers verweilen.
+248|Egon Schiele
+249|MuseumsQuartier
+250|Das Museum moderner Kunst, ein dunkler Steinblock im MuseumsQuartier.
+251|Mit der Kunsthalle nebenan kombinieren.
+252|zeitgenössisch
+253|Wechselausstellungen zeitgenössischer Kunst im MuseumsQuartier.
+254|Vorher nachsehen, welche Ausstellung läuft.
+255|Das Museum für angewandte Kunst und Design am Stubenring.
+256|Das Museumscafé blickt auf den Garten.
+257|angewandte Kunst
+258|Der Pavillon mit der goldenen Blätterkuppel und Klimts Beethovenfries.
+259|Der Fries befindet sich im Untergeschoss.
+260|Secession
+261|Beethovenfries
+262|Das von Hundertwasser entworfene Museum mit welligen Böden und Farben.
+263|Nur wenige Straßen vom Hundertwasserhaus entfernt.
+264|Hundertwasser
+265|Fotografie
+266|Das Gartenpalais der Fürsten von Liechtenstein mit seinem Park.
+267|Die Sammlungen sind nur mit Reservierung zu sehen; der Park ist frei zugänglich.
+268|Gartenpalais
+269|Geschichtsmuseen
+270|Dinosaurier, Meteoriten und die Venus von Willendorf gegenüber dem Kunstmuseum.
+271|Ein guter Ausflug mit Kindern.
+272|Naturhistorisches
+273|Venus von Willendorf
+274|Das Museum zur Stadtgeschichte am Karlsplatz.
+275|Die Dauerausstellung ist meist frei zugänglich.
+276|Geschichte Wiens
+277|Maschinen, Züge und Experimente zum Anfassen.
+278|In der Nähe von Schönbrunn.
+279|Technisches Museum
+280|Österreichische Militärgeschichte, mit dem Auto des Attentats von Sarajevo.
+281|Auf dem Gelände des Arsenals, nahe dem Hauptbahnhof.
+282|Heeresgeschichtliches
+283|Sarajevo
+284|Die Geschichte der jüdischen Gemeinde Wiens.
+285|Die Eintrittskarte gilt meist auch für den Standort Judenplatz.
+286|Jüdisches Museum
+287|jüdische Geschichte
+288|Die Reste einer mittelalterlichen Synagoge und das Holocaust-Mahnmal auf dem Platz.
+289|Das Mahnmal auf dem Platz ist frei zu besichtigen.
+290|mittelalterliche Synagoge
+291|Trachten, Objekte und Volksbräuche im Palais Schönborn.
+292|Der Palaispark eignet sich gut für eine Pause.
+293|Volkskunde
+294|Wohnhäuser und Gedenken
+295|Wohnung und Praxis, in der Freud jahrzehntelang ordinierte.
+296|In der Hauptsaison reservieren.
+297|Sigmund Freud
+298|Psychoanalyse
+299|Berggasse
+300|Die einzige erhaltene Mozartwohnung in Wien.
+301|Eine Minute vom Dom entfernt.
+302|Mozarthaus
+303|Das Geburtshaus von Franz Schubert.
+304|Mit der Straßenbahn vom Zentrum erreichbar.
+305|Schubert Geburtshaus
+306|Das Haus, in dem Joseph Haydn seine letzten Jahre verbrachte.
+307|Es ist klein und ruhig.
+308|Haydnhaus
+309|Haydn
+310|Eine der Wohnungen, in denen Beethoven lebte und komponierte.
+311|Man muss mehrere Stockwerke zu Fuß hinaufsteigen.
+312|Beethoven
+313|Pasqualatihaus
+314|Das Dorfhaus, in dem Beethoven sein Heiligenstädter Testament schrieb.
+315|Mit einem Heurigen in der Nähe kombinieren.
+316|Architektur und Denkmäler
+317|Das bunte Wohnhaus mit Bäumen in den Fenstern.
+318|Das Haus ist bewohnt: Man betrachtet es von der Straße aus.
+319|Hundertwasserhaus
+320|Das Parlament im griechischen Stil mit dem Athenebrunnen davor.
+321|Das Besucherzentrum ist zugänglich und es gibt Führungen.
+322|Parlament
+323|Athene
+324|Ringstraße
+325|Das neugotische Rathaus, Schauplatz von Märkten, Freiluftkino und Eislaufen.
+326|Nachsehen, was gerade auf dem Platz aufgebaut ist.
+327|Rathaus
+328|Christkindlmarkt
+329|Der große Platz der Hofburg mit Reiterstandbildern.
+330|Er geht in den Volksgarten und die Ringstraße über.
+331|Eine Jugendstiluhr, an der Figuren der Wiener Geschichte vorbeiziehen.
+332|Mittags ziehen alle Figuren gemeinsam vorbei.
+333|Ankeruhr
+334|Der extrem lange Gemeindebau des Roten Wien.
+335|Leicht mit der U-Bahn bis Heiligenstadt erreichbar.
+336|Gemeindebau
+337|Rotes Wien
+338|Vier alte Gasbehälter, umgebaut zu Wohnungen und Einkaufspassage.
+339|Hineingehen, um die Kuppeln von innen zu sehen.
+340|Gasometer
+341|Der Park mit der vergoldeten Statue von Johann Strauss.
+342|Durch das Wienflussportal eintreten.
+343|Johann-Strauss-Denkmal
+344|Rosengarten und griechischer Tempel neben der Hofburg.
+345|Im Frühling und Sommer sind die Rosen am schönsten.
+346|Der Hofgarten mit dem Mozartdenkmal und Rasen zum Hinlegen.
+347|Nebenan ist das Schmetterlinghaus.
+348|Mozartdenkmal
+349|Rasen
+350|Ein hügeliger Park mit Teichen und echtem Grätzlflair.
+351|Ideal für einen Nachmittag ohne Touristen.
+352|Türkenschanzpark
+353|Der riesige Friedhof, auf dem Beethoven, Brahms und Strauss ruhen.
+354|Die Ehrengräber suchen; die Straßenbahn fährt bis zum Tor.
+355|Zentralfriedhof
+356|Brahms
+357|Strauss
+358|Die kaiserlichen Gärten mit Brunnen und Alleen bis zum Hügel.
+359|Man kann ihn erkunden, ohne ins Schloss zu gehen.
+360|Gloriette
+361|Eine lange Wendeltreppe zum besten Blick über die Altstadt.
+362|Es gibt keinen Aufzug.
+363|Südturm
+364|Der höchste Turm, um ganz Wien und die Donau zu sehen.
+365|An einem klaren Tag hingehen.
+366|Donauturm
+367|Der klassische Hügel, um Wien und die Donau von oben zu sehen.
+368|Mit dem Bus hinauf, zu Fuß durch die Weinberge hinunter.
+369|Ein Aussichtsturm in den westlichen Wäldern.
+370|Nur hinaufsteigen, wenn kein starker Wind weht.
+371|Das historische Riesenrad im Prater, berühmt durch den Film Der dritte Mann.
+372|Bei Sonnenuntergang ist der Blick am schönsten.
+373|Riesenrad
+374|Der dritte Mann
+375|Wiener Küche
+376|Das Lokal, berühmt für das riesige Schnitzel, das über den Tellerrand ragt.
+377|Reservieren: Die Schlange ist lang.
+378|Wiener Schnitzel
+379|Die erste Adresse für Tafelspitz, gekochtes Rindfleisch in seiner Suppe.
+380|Das Fleischstück mit Beilagen bestellen und zuerst die Suppe essen.
+381|gekochtes Rindfleisch
+382|Ein Weinkeller in historischem Gewölbe mit einfachem Essen und Wein.
+383|Zu den hinteren Räumen hinuntergehen.
+384|Grätzllokal mit großzügigen Schnitzelportionen.
+385|Wird oft voll: früh kommen.
+386|große Portionen
+387|Ein Beisl mit begrüntem Innenhof in den Gassen des Spittelbergs.
+388|Im Sommer einen Tisch im Hof verlangen.
+389|Spittelberg
+390|Ein klassisches, schnörkelloses Beisl nahe dem Naschmarkt.
+391|Abends besser reservieren.
+392|Wiener Küche in einem traditionellen Haus mit Garten.
+393|Gut für ein gemütliches Mittagessen.
+394|Ein kaiserlicher Pavillon am Ende der Prater-Allee, heute ein Restaurant.
+395|Mit einem Spaziergang oder einer Radtour auf der Hauptallee verbinden.
+396|Pavillon
+397|Der Biergarten im Prater, berühmt für die gegrillte Stelze.
+398|Eine Stelze reicht für zwei; im Winter meist geschlossen.
+399|Eines der ältesten Gasthäuser Wiens, neben der Dorfkirche.
+400|altes Gasthaus
+401|Das Café mit hohen Gewölben, Treffpunkt von Schriftstellern und Denkern.
+402|Es gibt eine Schlange: früh oder am Nachmittag kommen.
+403|historisches Café
+404|Herrengasse
+405|Das Café des Hotel Sacher, Heimat der Original Sacher-Torte.
+406|Die Torte kommt mit Schlagobers.
+407|Sachertorte
+408|Süßes und Eissalons
+409|Die ehemalige Hofzuckerbäckerei mit Blick in die Backstube.
+410|Die Schaufenster ansehen, auch ohne hineinzugehen.
+411|k. u. k. Zuckerbäckerei
+412|Ein Bohemecafé mit bewahrtem Nachkriegsflair.
+413|Die Buchteln bestellen, süße Germteigstücke.
+414|Herrschaftliches Café gegenüber dem Burgtheater.
+415|Gut vor dem Theaterbesuch.
+416|Traditionelles Café mit Billardtischen und Zeitungen.
+417|Ohne Eile sitzen bleiben: So ist es üblich.
+418|traditionelles Kaffeehaus
+419|Ein von Secessionskünstlern besuchtes Café.
+420|In der Nähe der Oper.
+421|Café im Stil der Fünfzigerjahre gegenüber dem MAK.
+422|Manchmal gibt es Klaviermusik.
+423|50er-Jahre
+424|Stubenring
+425|Klassisches Hietzinger Café mit Garten.
+426|Ideal nach Schönbrunn.
+427|Hietzing
+428|Konditorei des ehemaligen Hoflieferanten.
+429|In die oberen Salons hinaufgehen.
+430|Konditorei
+431|Kärntner Straße
+432|Sehr beliebter Eissalon am Kanal.
+433|An heißen Tagen gibt es eine Schlange.
+434|Italienisches Eis und große Eisbecher.
+435|Man kann es auch zum Mitnehmen bestellen.
+436|Lugeck
+437|Eis aus Bauernmilch.
+438|handgemachtes Eis
+439|Klassischer Eissalon an der Einkaufsstraße.
+440|Eine Pause beim Einkaufen.
+441|Würstel und Imbiss
+442|Würstelstand am Platz mit der Ankeruhr.
+443|Die Käsekrainer ist mit Käse gefüllt: Vorsicht, heiß.
+444|würstel
+445|käsekrainer
+446|Leberkäsesemmeln, ein Imbissklassiker.
+447|Verlang eine knusprige Semmel.
+448|leberkäse
+449|Belegte Brötchen in vielen Sorten, eine Institution.
+450|Man isst sie im Stehen mit einem kleinen Bier.
+451|Brötchen
+452|Schwarzbrot
+453|Stand an der Straßenbahnhaltestelle bei der Universität.
+454|Praktisch für unterwegs.
+455|Nahöstliche Küche mitten am Markt.
+456|Fisch und Meeresfrüchte an einem Marktstand.
+457|Frag nach dem Fang des Tages.
+458|Pakistanisches Essen mit Studentenflair.
+459|Man zahlt, so viel es einem wert war.
+460|pakistanisch
+461|Bistro mit einer ganz besonderen bemalten Decke.
+462|Karmeliterviertel
+463|Das renommierteste Restaurant der Stadt, mitten im Stadtpark.
+464|Man muss lange im Voraus reservieren.
+465|Gehobene Küche mit Gemüse in der Hauptrolle, als Degustationsmenü.
+466|Degustationsmenü
+467|Autorenküche in einem Palais mit riesigem Weinkeller.
+468|Frag nach einer Kellerführung.
+469|Silvio Nickol
+470|Kreative Familienküche abseits der Touristenpfade.
+471|Reservier und komm rechtzeitig.
+472|Die kleine Schwester des Steirereck, berühmt für ihren Käse.
+473|Schön zum Frühstücken.
+474|Eine winzige Bar von Adolf Loos, ganz aus Marmor und Spiegeln.
+475|Wenig Platz: geh früh hin.
+476|Mit Plakaten tapezierte Bar mit bunt gemischtem Publikum.
+477|Gut für den ersten Drink.
+478|dunkle Bar
+479|Eine Bar, in der die Möbel zu kaufen sind.
+480|Nur ein paar Schritte vom MuseumsQuartier.
+481|Grätzl-Café und Bar mit Bohème-Flair.
+482|In der Straße gibt es viele Lokale zum Weiterziehen.
+483|Grätzlbar
+484|Schleifmühlgasse
+485|Kleine, feine Cocktailbar.
+486|Lass dich beraten.
+487|Bar für klassische Cocktails nahe dem Kanal.
+488|Reserviert, wenn ihr in der Gruppe kommt.
+489|klassische Cocktailbar
+490|Brauerei, die vor Ort braut.
+491|Probier eine Verkostung.
+492|Eigenes Bier und Innenhof in Neubau.
+493|Im Sommer ist der Hof voll.
+494|Bräu neben dem Belvedere mit üppigen Portionen.
+495|Guter Stopp nach dem Museum.
+496|Belvedere
+497|Grätzlbrauerei mit Garten.
+498|Frag nach dem Saisonbier.
+499|Hausbier
+500|Heuriger in einem Haus, in dem Beethoven wohnte.
+501|Bei schönem Wetter setz dich in den Hof.
+502|junger Wein
+503|Ein sehr alter Heuriger in Ottakring.
+504|Hol dir etwas vom Buffet und dazu den Hauswein.
+505|Ottakring
+506|Familienheuriger mit Garten.
+507|Fahr mit der Straßenbahn hin und entspannt zurück.
+508|Heuriger im Westen, nahe dem Lainzer Tiergarten.
+509|Gutes Abendessen nach einer Wanderung.
+510|Traditionsclub am Donaukanal.
+511|Das Programm wechselt jede Nacht.
+512|Elektroclub in einer ehemaligen Sauna.
+513|Im Sommer gibt es einen Außenbereich.
+514|Große Disco mit mehreren Floors neben dem Riesenrad.
+515|mehrere Floors
+516|Alternativer Ort mit Konzerten und Partys.
+517|Rockbar mit Livemusik in den U-Bahn-Bögen.
+518|Schau auch in die anderen Lokale in den Bögen.
+519|Gürtelbögen
+520|Lokal für Nachwuchsbands in den Bögen.
+521|Karten gibt es meist an der Abendkasse.
+522|Gürtel
+523|Der wichtigste Jazzclub der Stadt.
+524|Für große Namen reservieren.
+525|Klassischer Jazzkeller unter der Ruprechtskirche.
+526|Komm früh, um einen Tisch zu bekommen.
+527|Ehemaliger Schlachthof, heute Konzerthalle.
+528|Im Sommer gibt es Freiluftkino und Shows.
+529|im Freien
+530|Das Kanalufer mit Street-Art und Saisonbars.
+531|Im Sommer ist es der Treffpunkt.
+532|Die großen Prachtbauten am Ring, beleuchtet.
+533|Man kann sie mit den Straßenbahnen 1 und 2 abfahren.
+534|beleuchtete Gebäude
+535|Die Museumshöfe, Treffpunkt junger Leute.
+536|Such die riesigen bunten Sitzmöbel.
+537|MQ
+538|Die Lokalgassen rund um die Ruprechtskirche.
+539|Bermudadreieck
+540|Dachterrassen und Hotelbars
+541|Bar und Restaurant im obersten Stock eines Hotels, mit bunter Decke und Aussicht.
+542|Sofitel
+543|Eine elegante, traditionsreiche Bar mit Musik.
+544|klassische Bar
+545|Hotelterrasse über den Dächern der Innenstadt.
+546|Je nach Wetter und Saison.
+547|Ritz-Carlton
+548|Der Salon des Hotel Bristol gegenüber der Oper.
+549|Gut für nach der Vorstellung.
+550|Hotel Bristol
+551|Elektroclub am Kanal in der Spittelau.
+552|Die Nacht beginnt spät.
+553|Freier Spaziergang über den Ring mit Oper, Museen, Parlament und Rathaus.
+554|Geh in Etappen und rast in den Parks.
+555|Freier Bummel vom Dom über Graben und Kohlmarkt zur Hofburg.
+556|Am besten früh, wenn die Straßen ruhig sind.
+557|Kohlmarkt
+558|Freier Spaziergang zu den Jugendstilfassaden am Naschmarkt.
+559|Schau an den Häusern der Linken Wienzeile nach oben.
+560|Majolikahaus
+561|Führung zu Fuß, bei der man am Ende nach Belieben zahlt.
+562|Man muss sich vorher online anmelden.
+563|Free Tour
+564|Themenspaziergänge mit staatlich geprüften Guides zu Geschichte, Kunst und Vierteln.
+565|Wähl im Programm nach Thema aus.
+566|offizielle Guides
+567|thematisch
+568|Mit Schiff, Straßenbahn und Kutsche
+569|Mit normalem Fahrschein sieht man von der Straßenbahn fast den ganzen Ring.
+570|Kombinier beide für die ganze Runde.
+571|Schifffahrten auf Donaukanal und Donau.
+572|Die Schifffahrt ist saisonal.
+573|DDSG
+574|Fahrt zwischen Weingärten und Donauorten.
+575|Anreise mit dem Zug nach Melk oder Krems.
+576|Die klassische Fiakerfahrt durch die Innenstadt.
+577|Vereinbare die Route vor dem Einsteigen.
+578|Fiaker
+579|Vorab reservierter Fiaker für besondere Anlässe.
+580|Über die Website reservieren.
+581|Radtouren und Fahrradverleih.
+582|Vor allem in der warmen Jahreszeit.
+583|Führung durch Zuschauerraum, Foyer und Treppenhäuser der Oper.
+584|Die Zeiten richten sich nach den Proben.
+585|Staatsoper
+586|Führung durch die Sitzungssäle und Salons.
+587|Vorher auf der Website anmelden.
+588|Parlament
+589|Führung durch die Säle des Rathauses.
+590|Eingang hinten, in der Seitenstraße.
+591|Führung durch das Theater und die Treppenhäuser mit Klimt-Gemälden.
+592|Die seitlichen Prunkstiegen sind das Beste.
+593|Geführter Abstieg in die Kanalisation, Drehort des Films.
+594|Nur saisonal und mit Treppen: festes Schuhwerk tragen.
+595|Third Man
+596|Ein geprüfter Guide nur für deine Gruppe, zum Thema deiner Wahl.
+597|Rechtzeitig anfragen.
+598|Geführte Radtour für die eigene Gruppe.
+599|Verfügbarkeit auf der Website prüfen.
+600|Eine Fahrt mit der normalen Straßenbahn vom Ring zum Zentralfriedhof.
+601|Fahrschein vor dem Einsteigen kaufen.
+602|Der Bus, der durch die Weingärten zum Aussichtspunkt fährt.
+603|Auf der Rückfahrt in Grinzing aussteigen.
+604|38A
+605|Kutschenfahrt durch den Schlosspark.
+606|Frag vor dem Einsteigen nach der Dauer.
+607|Stifte und Klöster
+608|Ein großes Augustiner-Chorherrenstift mit Weingut, Minuten von Wien.
+609|Mit Zug oder Bus in kurzer Zeit erreichbar.
+610|Österreichs berühmtestes Barockstift, über der Donau.
+611|Mit der Wachau kombinieren.
+612|Zisterzienserstift im Wienerwald.
+613|Es gibt Führungen und den Gesang der Mönche.
+614|Stift auf einem Hügel über der Wachau.
+615|Die Aussicht lohnt den Aufstieg.
+616|Mittelalterliche Burg auf den Hügeln bei Mödling.
+617|Innen nur mit Führung.
+618|Burg Liechtenstein
+619|Mödling
+620|Schloss mit Terrassengärten und Bauernhoftieren.
+621|Nahe der slowakischen Grenze.
+622|Mittelalterlich anmutende Burg nördlich von Wien.
+623|Saisonal geöffnet.
+624|Das Schloss, in dem Haydn wirkte.
+625|Schau, ob es ein Konzert gibt.
+626|Elegante Kurstadt mit Park und Rosarium.
+627|Mit der Badner Bahn erreichbar.
+628|Die nahe slowakische Hauptstadt mit Altstadt und Burg.
+629|Ausweis mitnehmen: es geht über die Grenze.
+630|Slowakei
+631|Wachauer Ort mit blauem Turm und Ruine am Hügel.
+632|Probier die Marillenprodukte.
+633|Die kleine Hauptstadt des Burgenlands, eng mit Haydn verbunden.
+634|Mit dem Neusiedler See kombinieren.
+635|Burgenland
+636|Die Wälder rund um die Stadt mit Wegen und Gasthäusern.
+637|Wasser und Karte mitnehmen.
+638|Ein Steppensee zum Radfahren und Vogelbeobachten.
+639|Im Sommer gibt es Strände und Boote.
+640|Auwälder zwischen Wien und Bratislava.
+641|Es gibt geführte Wanderungen.
+642|Organisierte Ausflüge
+643|Die schnelle Schiffsfahrt nach Bratislava mit Spaziergang.
+644|Rechtzeitig kaufen.
+645|Twin City Liner
+646|Privatausflug mit geprüftem Guide zu den Donauorten.
+647|Beim Verband der Fremdenführer anfragen.
+648|Organisierte Kombination aus Zug, Schiff und Stift.
+649|Rekonstruierte Römerstadt östlich von Wien.
+650|Ein ehemaliges Bergwerk mit unterirdischem See, den man per Boot befährt.
+651|Drinnen ist es kühl: Jacke mitnehmen.
+652|unterirdischer See
+653|Das Haus, in dem Beethoven Sommer verbrachte und an der Neunten Sinfonie arbeitete.
+654|Verbinde es mit einem Spaziergang durch den Kurpark.
+655|Beethovenhaus
+656|Neunte Sinfonie
+657|Der klassische Hausberg der Wiener, mit Seilbahn und Wanderwegen.
+658|Oben schlägt das Wetter schnell um.
+659|Rax
+660|Das ehemalige Jagdschloss, das mit dem Tod von Kronprinz Rudolf verbunden ist, heute ein Kloster.
+661|Lässt sich mit Heiligenkreuz verbinden.
+662|Hostel einer österreichischen Kette nahe dem Markt.
+663|Jugendherberge in Neubau.
+664|Frag, ob man einen Mitgliedsausweis braucht.
+665|Jugendherberge
+666|Familiäres Hostel mit Innenhof, nahe dem Westbahnhof.
+667|Es gibt eine Gemeinschaftsküche.
+668|Mehrbett- und Privatzimmer nahe der U-Bahn.
+669|Praktisch für Familien.
+670|Favoriten
+671|Hostel-Hotel
+672|Pensionen und einfache Hotels
+673|Einfache Pension im Zentrum.
+674|Frag nach einem eigenen Bad.
+675|Pension
+676|zentral
+677|Kleine Pension nahe dem Karlsplatz.
+678|Gute Lage, um zu Fuß unterwegs zu sein.
+679|Pension nur wenige Schritte von der Kärntner Straße.
+680|Bitte um ein Zimmer zum Hof, wenn du einen leichten Schlaf hast.
+681|Einfaches Hotel in Freuds Viertel.
+682|Ruhig und gut angebunden.
+683|einfaches Hotel
+684|Kettenhotel beim Prater.
+685|Die U-Bahn ist gleich nebenan.
+686|Traditionshotel nur wenige Schritte vom Kanal.
+687|Von dort geht man zu Fuß ins Zentrum.
+688|historisches Hotel
+689|Kleines Hotel mit Kunstwerken.
+690|Hotel neben dem Konzerthaus.
+691|Ideal für Musikabende.
+692|Hotel im Zirkusstil neben den Museen.
+693|Die Terrasse bietet eine schöne Aussicht.
+694|Herrschaftliches Hotel neben Schönbrunn.
+695|Die U-Bahn bringt dich schnell ins Zentrum.
+696|Das berühmteste Hotel Wiens, hinter der Oper.
+697|Auch wenn du dort nicht übernachtest, schau im Café vorbei.
+698|Sacher
+699|Ehemaliges Palais, heute ein Luxushotel der Spitzenklasse.
+700|Es liegt an der Ringstraße.
+701|Suiten in einem Palais aus dem 19. Jahrhundert.
+702|Frag nach Führungen.
+703|Luxushotel in einer ehemaligen Bank.
+704|Der Pool liegt im alten Tresorraum.
+705|Am Hof
+706|Boutiquehotel gegenüber den Museen.
+707|Es hat ein Spa mit Pool.
+708|Einfache Pension im Universitätsviertel.
+709|Frag, wie man außerhalb der Zeiten hineinkommt.
+710|Kleine Pension am Neuen Markt.
+711|Unschlagbare Lage zum Spazieren.
+712|Klassisches Hotel hinter dem Rathaus.
+713|Eine gute, ruhige Wahl.
+714|Familiengeführtes Hotel in der Josefstadt.
+715|Bitte um ein Zimmer zum Garten.
+716|Der berühmteste Markt, mit Ständen und Lokalen.
+717|Nahe dem Zentrum sind die Preise höher: Geh bis ans hintere Ende.
+718|Flohmarkt am Ende des Naschmarkts.
+719|Er findet meist samstags statt.
+720|Ein langer Grätzelmarkt mit Bars rundherum.
+721|Zum Abschluss geht's zum Yppenplatz.
+722|Straßenmarkt
+723|Kleiner, sympathischer Markt im Karmeliterviertel.
+724|Samstags kommen die Bauern.
+725|Die wichtigste Einkaufsstraße.
+726|Sonntags sind die Geschäfte geschlossen.
+727|Die eleganten Fußgängerzonen im Zentrum.
+728|Abends sind die Schaufenster beleuchtet.
+729|Die Wiener Waffeln in der rosa Verpackung.
+730|Ein gutes Mitbringsel.
+731|Manner
+732|Winzige Pralinen in Schachteln, die Designobjekte sind.
+733|Die Schachteln in Möbelform sind ein Klassiker.
+734|Chocolaterie mit eigener Herstellung.
+735|Sie liegt in der Freyung-Passage.
+736|Traditionsreiches Musikaliengeschäft.
+737|Um Musik Wiener Komponisten mitzunehmen.
+738|Das große Feinkost- und Kaffeegeschäft.
+739|Wirf einen Blick in den Weinkeller im Untergeschoss.
+740|Das handbemalte Porzellan von Augarten.
+741|Die Manufaktur liegt im Augarten und kann besichtigt werden.
+742|Glas- und Lusterhaus mit eigenem Museum im Obergeschoss.
+743|Geh hinauf und sieh dir die alten Stücke an.
+744|Kronleuchter
+745|Das große Auktionshaus, mit Freiverkauf.
+746|Hineingehen und schauen kostet nichts.
+747|Historische Schneiderei mit Gestaltung von Adolf Loos.
+748|Sieh dir das Geschäft an, auch ohne zu kaufen.
+749|Schneiderei
+750|Trafik, die österreichische Tabakwarenhandlung: Zeitungen, Fahrscheine und Kleinigkeiten.
+751|Hier kann man den U-Bahn-Fahrschein kaufen.
+752|Supermarkt für Getränke, Essen und Dinge des Alltags.
+753|Fast alle haben sonntags geschlossen.
+754|Supermarkt
+755|Traditioneller Wiener Hutmacher.
+756|Frag nach Maßanfertigungen.
+757|Lodenmäntel und österreichische Tracht.
+758|Es liegt gegenüber der Hofburg.
+759|Trachten
+760|Bäder und Schwimmbecken
+761|Städtisches Bad mit Architektur der Zwanzigerjahre.
+762|Nimm ein Schloss und ein Handtuch mit.
+763|Das älteste noch betriebene städtische Bad.
+764|Prüfe, ob es getrennte Zeiten gibt.
+765|städtisches Bad
+766|Strandbad auf einer Insel in der Alten Donau.
+767|Nur im Sommer.
+768|Die Therme der Stadt in Oberlaa.
+769|Die U-Bahn fährt bis vor die Tür.
+770|Das Nationalstadion im Prater.
+771|Sieh im Kalender nach Spielen und Konzerten.
+772|Nationalteam
+773|Die Heimat von Rapid Wien.
+774|Die grün-weißen Fans sind sehr laut.
+775|Rapid
+776|Die große Halle für Sport und Konzerte.
+777|Die U-Bahn ist gleich daneben.
+778|Das Stadion des anderen großen Klubs, der Austria Wien.
+779|Man erreicht es mit der U-Bahn und zu Fuß.
+780|Austria Wien
+781|Eine sehr lange Insel zum Radfahren, Laufen und Schwimmen.
+782|Im Sommer Sonnenschutz mitnehmen.
+783|Die Allee zum Laufen und Radfahren.
+784|Sie ist für Autos gesperrt.
+785|Ummauertes Waldreservat mit Wegen und Tieren.
+786|Prüfe die Öffnungstage.
+787|Wildschweine
+788|Wanderungen zum höchsten Punkt der Stadt.
+789|Folge den Wegmarkierungen.
+790|höchster Punkt
+791|Fliegen im Windkanal beim Prater.
+792|Vorab reservieren.
+793|Indoor-Skydiving
+794|Der älteste Golfclub des Landes, im Prater.
+795|Erkundige dich nach den Bedingungen für Gäste.
+796|Die Trabrennbahn Krieau mit Rennen.
+797|Sieh im Renntagekalender nach.
+798|Eis und Klettern
+799|Große Kletterhalle.
+800|Ausrüstung kann ausgeliehen werden.
+801|Hallenklettern am Waldrand.
+802|Verbinde es mit einer Wanderung.
+803|Die winterlichen Eisflächen vor dem Rathaus.
+804|Nur in der kalten Jahreszeit.
+805|Großer Eislaufplatz im Freien.
+806|Nur im Winter.
+807|Segelschule an der Alten Donau mit Bootsverleih.
+808|Nur in der warmen Jahreszeit.
+809|Alte Donau
+810|Ballonfahrten eines österreichischen Anbieters.
+811|Startplatz und Datum hängen vom Wetter ab: Kläre sie bei der Buchung.
+812|Eines der großen Opernhäuser der Welt.
+813|Am selben Tag gibt es viel günstigere Stehplatzkarten.
+814|Der Goldene Saal des Neujahrskonzerts.
+815|Goldener Saal
+816|Konzertsaal mit vielseitigem Programm.
+817|Achte auf Vorstellungen für junges Publikum.
+818|Operette, Oper und Musical.
+819|Lockerer als die Staatsoper.
+820|Barockkonzerte in der Kirche.
+821|Im Winter warm anziehen.
+822|Vivaldi
+823|Die Vorführung der Lipizzaner in der Reitschule der Hofburg.
+824|Die Morgenarbeit ist eine günstigere Alternative.
+825|Die Messe mit den Wiener Sängerknaben.
+826|Gesungen wird in der Saison: Termine prüfen.
+827|Sängerknaben
+828|Theater
+829|Die große deutschsprachige Bühne.
+830|Es gibt Vorstellungen mit Übertiteln.
+831|Theater neben dem MuseumsQuartier.
+832|Die Bar dort ist ein guter Ort.
+833|Das älteste noch bespielte Theater der Stadt.
+834|historisches Theater
+835|Das Haus der großen Musicals.
+836|Buche über die offizielle Website.
+837|Riesiger Saal aus den Sechzigerjahren.
+838|60er-Jahre-Saal
+839|Kino, das oft Der dritte Mann zeigt.
+840|Sieh ins Programm.
+841|Originalfassung
+842|Programmkino mit Retro-Foyer.
+843|Gutes unabhängiges Programm.
+844|Grätzelkino mit sorgfältig ausgewähltem Programm.
+845|Es gibt Vorstellungen mit Frühstück.
+846|Programmkino
+847|Parks und Vergnügen
+848|Der Vergnügungspark mit freiem Eintritt, bezahlt wird pro Fahrgeschäft.
+849|Abends ist er beleuchtet.
+850|Opern und Konzerte auf Großleinwand, mit Essensständen.
+851|Ein riesiges Open-Air-Festival mit freiem Eintritt.
+852|Es ist sehr voll: Nimm die U-Bahn.
+853|Donauinselfest
+854|Einer der ältesten Zoos der Welt, sehr gepflegt.
+855|Plane einen halben Tag ein.
+856|Aquarium in einem Flakturm.
+857|Vom Dach hat man eine gute Aussicht.
+858|Interaktives Klangmuseum.
+859|Dirigiere einmal das virtuelle Orchester.
+860|Haus der Musik
+861|Vorführungen unter der Kuppel beim Prater.
+862|Fast alle sind auf Deutsch.
+863|Kleines Kino mit Bar nebenan.
+864|Das Programm ist alternativ.
+865|Ein altes Kino, das Filmen vergangener Zeiten gewidmet ist.
+866|Eine richtige Zeitkapsel.
+867|klassisches Kino
+868|Touren und Erlebnisse
+869|Zu Fuß, per Boot, mit der Tram und mit Führung
+870|Märkte, Geschäfte, Convenience Stores und Supermärkte
+871|Alles zu Fuß; die teuerste Gegend.
+872|Weitere Viertel
+873|Als Tagesausflug oder mit einer Übernachtung.
+874|Das Wichtigste, wenn du nur einen Tag hast.
+875|Tag 1 · Vormittag
+876|Tag 1 · Nachmittag
+877|Tag 1 · Abend
+878|Tag 2 · Vormittag
+879|Tag 2 · Nachmittag
+880|Tag 3 · Vormittag
+881|Tag 3 · Nachmittag
+882|Tag 3 · Abend
+883|Das Beste, ohne für Eintritte zu zahlen.
+884|Ein Tag für Kinder.
+885|Tickets und Pässe
+886|Entwerten
+887|Metro
+888|Fünf Linien
+889|Straßenbahnen und Busse
+890|Flughafen
+891|Taxistände und Apps
+892|Radwege
+893|Notruf (europaweite Nummer)
+894|Polizei
+895|Rettungsdienst
+896|Ärztlicher Notdienst
+897|Am häufigsten: Taschendiebe
+898|Nur das Nötigste für den Tag mitnehmen; den Pass in der Unterkunft lassen.
+899|Bei Diebstahl Anzeige bei der Polizei erstatten: Die Versicherung verlangt sie.
+900|Mit einer Versicherung reisen, die ärztliche Behandlung abdeckt.
+901|Euro (EUR).
+902|Geldautomaten
+903|Automaten von Banken nutzen. Wird die Abrechnung in der Heimatwährung angeboten, Euro wählen.
+904|Der Kaffee
+905|Gerichte der Stadt
+906|Tickets und Reservierungen
+907|Oper und Konzerte
+908|Sonntage
+909|Klima und Wasser
+910|Sommer
+911|Winter
+912|Leitungswasser ist trinkbar und sehr gut.
+913|Rechtsverkehr
+914|Wie in Argentinien.
+915|Keine Station in der Nähe: besser zu Fuß, mit Bus oder Straßenbahn
+916|Café
+917|Offizielle Website des Flughafens
+918|Heb Geld an Bankautomaten ab: Freistehende Automaten in Touristengegenden verlangen mehr.
+919|Wenn der Automat oder das Kartenlesegerät anbietet, in deiner Währung abzurechnen, wähle die Zahlung in Euro.
+920|Tickets, Pässe und wie du dich bewegst
+921|Metrolinien
+922|Tickets, Metro, Taxis
+923|Sixt
+924|Europcar
+925|Hertz
+926|Avis
+927|Wenn Ihr Führerschein nicht aus der EU ist, nehmen Sie auch den Internationalen Führerschein mit.
+928|Die offizielle Nahverkehrs-App: Routen, Tickets und Störungsmeldungen.
+929|Taxis und Mietwagen mit Fahrer. Du siehst den Preis vor der Bestellung.
+930|Zum Essen
+931|Restaurantreservierungen, manchmal mit Rabatt.
+932|Essenslieferung.
+933|Zum Übersetzen
+934|Um mit Menschen zu sprechen, die deine Sprache nicht sprechen: übersetzt, was du sagst, Texte und Schilder mit der Kamera.
+935|⭐ Highlights der Woche. Prüf vor dem Hingehen die Seite.
+936|Um die Rechnung zu bitten
+937|Touristeninformation
+938|Krankenhäuser
+939|Konsulate
+940|Flughäfen und Bahnhöfe
+941|Botschaft von Argentinien
+942|Botschaft von Brasilien
+943|Botschaft von Chile
+944|Botschaft von Kolumbien
+945|Botschaft von Uruguay
+946|Botschaft von Peru
+947|Botschaft von Mexiko
+948|Botschaft von Spanien
+949|Französische Botschaft
+950|Deutsche Botschaft
+951|Botschaft von Italien
+952|Botschaft der Vereinigten Staaten
+953|Britische Botschaft
+954|Botschaft von Kanada
+955|Japanische Botschaft
+956|Portugiesische Botschaft
+957|Notruf: 112
+958|Europaweite Notrufnummer.
+959|Apotheken auf der Karte
+960|Lebensmittelladen
+961|Kiosk
+962|3 Paläste
+963|Paläste
+964|Museumsfan
+965|Steckdosenadapter Typ F (230 V)
+966|Eine Reise-eSIM kaufen oder Roaming aktivieren
+967|Diesen Guide vor der Abreise herunterladen
+968|Klassiker der Stadt
+969|Tagesausflüge
+970|Lebensmittelladen
+971|1. Januar
+972|Mai und Juni
+973|Juli und August
+974|Oktober
+975|Weihnachtsmärkte
+976|Wörter, die du sehen wirst
+977|Eingang und Ausgang.
+978|Geöffnet und geschlossen.
+979|Bahnsteig.
+980|Apotheke.
+981|Reise mit einer Versicherung, die ärztliche Behandlung im Ausland abdeckt.
+982|Der Führer enthält geprüfte Orte, jeder auf der Karte verortet.
+983|Wir verwenden Stufen ($ bis $$$$) statt Beträge, weil sich die Preise oft ändern. An vielen Orten ist die Stufe eine Schätzung, und das wird angegeben.
+984|Kirchen
+985|Gotik
+986|Kuppel
+987|neugotisch
+988|Romanik
+989|moderne Kunst
+990|zeitgenössische Kunst
+991|Mozart
+992|Parks und Gärten
+993|Aussichtspunkte
+994|Weinberge
+995|Keller
+996|Probieren Sie die Sorten der Saison.
+997|Naher Osten
+998|Fürs Abendessen reservieren.
+999|Michelin
+1000|Reservier vorher.
+1001|Bars
+1002|Adolf Loos
+1003|Cocktailbar
+1004|Bierlokale
+1005|Craft-Bier
+1006|Brauerei
+1007|Elektro
+1008|Nimm einen Ausweis mit.
+1009|Abendspaziergänge
+1010|Am Wochenende ist es voll.
+1011|Reservier einen Tisch am Fenster.
+1012|Gepflegt kleiden.
+1013|Oper
+1014|Straßenbahn
+1015|Führungen
+1016|Film
+1017|Guide
+1018|Burgen und Paläste
+1019|Orte und Städte
+1020|Fahr früh los.
+1021|Abtei
+1022|Archäologie
+1023|Seilbahn
+1024|Berg
+1025|Hostels
+1026|In der Hochsaison früh reservieren.
+1027|Hotels
+1028|Luxushotels
+1029|Märkte und Straßen
+1030|Einkaufsstraße
+1031|Traditionsgeschäfte
+1032|Art déco
+1033|Stadien
+1034|Windkanal
+1035|Philharmonie
+1036|Show
+1037|Nationaltheater
+1038|Kinos
+1039|Such nach Vorstellungen in Originalfassung.
+1040|Arthouse-Kino
+1041|Freizeitpark
