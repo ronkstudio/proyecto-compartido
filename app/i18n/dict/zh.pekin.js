@@ -872,5 +872,9 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Museo sobre la historia del campo en China, de entrada gratis.": "介绍中国农业历史的博物馆，免费入场。",
 "Llevá el pasaporte. Suele cerrar los lunes.": "请带护照。周一通常闭馆。",
 "Una de las bibliotecas más grandes del mundo, de entrada gratis y con una biblioteca para chicos.": "世界上规模最大的图书馆之一，免费入场，设有少儿图书馆。",
-"Llevá el pasaporte: se pide para registrarse.": "请带护照，登记时需要。"
+"Llevá el pasaporte: se pide para registrarse.": "请带护照，登记时需要。",
+"Olla caliente de cordero en el barrio musulmán, con una fila larga de pekineses en la puerta.": "牛街一带的涮羊肉火锅，门口常有北京人排长队。",
+"La calle del barrio musulmán, con panaderías, carnicerías y puestos de dulces y bocaditos.": "穆斯林聚居区的主街，有面食铺、肉铺和卖甜食小吃的摊位。",
+"Avisá antes si hay algo que no querés comer.": "如果有不想吃的东西，请提前告知。",
+"Tiendas y librerías": "商店与书店"
 });

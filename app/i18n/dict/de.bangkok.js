@@ -785,5 +785,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un supermercado Lotus's del lado de Thonburi, sobre la avenida Charoen Nakhon, cerca del shopping Iconsiam.": "Ein Lotus's-Supermarkt auf der Thonburi-Seite, an der Charoen Nakhon Road, nahe dem Einkaufszentrum Iconsiam.",
 "Sirve para comprar de todo si te alojás de este lado del río.": "Praktisch für alles, wenn du auf dieser Seite des Flusses wohnst.",
 "Un Lotus's en pleno Chinatown, para comprar agua, frutas y lo básico entre un puesto de comida y otro.": "Ein Lotus's mitten in Chinatown, für Wasser, Obst und das Nötigste zwischen zwei Essensständen.",
-"Útil para comprar algo fresco sin salir del barrio.": "Praktisch, um etwas Frisches zu kaufen, ohne das Viertel zu verlassen."
+"Útil para comprar algo fresco sin salir del barrio.": "Praktisch, um etwas Frisches zu kaufen, ohne das Viertel zu verlassen.",
+"En el Año Nuevo chino y en otras fiestas chinas se llena: es cuando más vida tiene.": "Zum chinesischen Neujahr und an anderen chinesischen Festen ist er voll: Dann ist am meisten los."
 });
