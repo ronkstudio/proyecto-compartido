@@ -600,123 +600,126 @@
 600|Apresentação nos melhores lugares.
 601|Veja a programação da temporada.
 602|Jantar e jogo no grande hotel de Carrasco.
-603|Uruguai
-604|Passeios e experiências
-605|Hostels e hotéis
-606|O essencial se você tem só um dia.
-607|Dia 1 · manhã
-608|Dia 1 · meio-dia
-609|Dia 1 · tarde
-610|Dia 2 · manhã
-611|Dia 2 · tarde
-612|Dia 2 · fim de tarde
-613|Dia 3 · manhã
-614|Dia 3 · tarde
-615|O melhor sem gastar com ingressos.
-616|Um dia pensado para crianças.
-617|Aeroporto
-618|Taxi
-619|Ônibus de longa distância
-620|Emergências
-621|Furtos relâmpago
-622|Onde circular
-623|Requisitos conforme o seu passaporte
-624|Confira no site oficial do consulado qual documento ou visto você precisa antes de comprar as passagens.
-625|Comer como um local
-626|Clima
-627|Fala-se espanhol.
-628|Pegue o táxi ou transfer nos balcões do terminal: não aceite quem oferece corrida na passagem.
-629|Outra das operadoras de celular
-630|Outra opção de chip pré-pago
-631|O mais fácil é um eSIM de viagem comprado antes de sair: você fica conectado assim que pousa.
-632|Olhe sempre o site oficial: os itinerários e as tarifas mudam.
-633|Não deixe coisas à vista dentro do carro estacionado.
-634|Táxis e carros com motorista. Você vê o preço antes de pedir.
-635|Carros com motorista e táxis, com preço fechado antes de pedir.
-636|Para se comunicar
-637|Bloqueios, passeatas e greves nas notícias do dia.
-638|⭐ Destaques da semana. Para mais programas, veja as agendas oficiais: confirme antes de ir.
-639|O ônibus
-640|Para pedir a conta
-641|🛬 Como ir do aeroporto até a sua hospedagem
-642|🛂 Entrada: o que você precisa conforme o seu passaporte
-643|☀️ As estações são ao contrário do hemisfério norte
-644|Ajuda ao turista
-645|Polícia
-646|Hospitais
-647|Consulados
-648|Aeroportos e estações
-649|Em uma emergência, ligue para o 911.
-650|Embaixada da Argentina
-651|Embaixada do Brasil
-652|Embaixada do Chile
-653|Embaixada da Colômbia
-654|Embaixada da Espanha
-655|Embaixada da Itália
-656|Embaixada do México
-657|Embaixada do Peru
-658|Embaixada dos Estados Unidos
-659|Embaixada do Reino Unido
-660|Embaixada da França
-661|Embaixada da Alemanha
-662|Embaixada de Portugal
-663|Embaixada da China
-664|Embaixada do Japão
-665|Embaixada do Canadá
-666|Emergências: 911
-667|Emergências médicas.
-668|Farmácias perto, no mapa.
-669|Procura embaixadas no mapa.
-670|Mercearia
-671|Banca
-672|Banheiro
-673|Rato de museu
-674|Museus e arte
-675|Ao ar livre
-676|Mercados e feiras
-677|Passaporte ou documento válido e uma cópia no celular
-678|Conferir no site oficial o que você precisa para entrar de acordo com seu passaporte
-679|Comprar um eSIM de viagem ou ativar o roaming
-680|Baixar esta guia antes de sair
-681|Pegar o táxi ou transfer em um balcão dentro do aeroporto
-682|Clássicos da cidade
-683|shopping
-684|Carnaval
-685|Outubro
-686|Medicamentos
-687|Antes de viajar com medicamentos, consulte o site oficial do governo e o da sua embaixada.
-688|Viaje com um seguro que cubra atendimento médico no exterior.
-689|O guia inclui lugares verificados, cada um localizado no mapa.
-690|Usamos níveis ($ a $$$$) em vez de valores porque os preços mudam com frequência. Em muitos lugares o nível é uma estimativa, e isso é indicado.
-691|É uma igreja em uso: respeite as missas.
-692|arqueologia
-693|Vá de dia.
-694|Vá de táxi e durante o dia.
-695|As porções costumam ser generosas.
-696|Reserve antes.
-697|Pergunte pelo peixe do dia.
-698|Compartilhe vários pratos.
-699|confeitaria
-700|Peça uma degustação.
-701|visita guiada
-702|Visita com reserva.
-703|Cidades e vilarejos
-704|Vale a pena passar uma noite.
-705|Litoral e campo
-706|Hostels
-707|Boa base para caminhar.
-708|Peça andar alto.
-709|Reserve com antecedência.
-710|Ideal para um dia de chuva.
-711|Vá ao meio-dia.
-712|cerâmica
-713|Shoppings
-714|Leve notas pequenas.
-715|Reserve a quadra.
-716|Leve água.
-717|Consulte se recebem visitantes.
-718|Consulte as condições para visitantes.
-719|Veja a programação.
-720|Chegue cedo para escolher lugar.
-721|Nos fins de semana há mais movimento.
-722|Um bom programa para um dia de chuva.
+603|Tango, candombe, bares e baladas
+604|25 de Mayo, Ciudad Vieja
+605|Hospital de Clínicas
+606|Uruguai
+607|Passeios e experiências
+608|Hostels e hotéis
+609|O essencial se você tem só um dia.
+610|Dia 1 · manhã
+611|Dia 1 · meio-dia
+612|Dia 1 · tarde
+613|Dia 2 · manhã
+614|Dia 2 · tarde
+615|Dia 2 · fim de tarde
+616|Dia 3 · manhã
+617|Dia 3 · tarde
+618|O melhor sem gastar com ingressos.
+619|Um dia pensado para crianças.
+620|Aeroporto
+621|Taxi
+622|Ônibus de longa distância
+623|Emergências
+624|Furtos relâmpago
+625|Onde circular
+626|Requisitos conforme o seu passaporte
+627|Confira no site oficial do consulado qual documento ou visto você precisa antes de comprar as passagens.
+628|Comer como um local
+629|Clima
+630|Fala-se espanhol.
+631|Pegue o táxi ou transfer nos balcões do terminal: não aceite quem oferece corrida na passagem.
+632|Outra das operadoras de celular
+633|Outra opção de chip pré-pago
+634|O mais fácil é um eSIM de viagem comprado antes de sair: você fica conectado assim que pousa.
+635|Olhe sempre o site oficial: os itinerários e as tarifas mudam.
+636|Não deixe coisas à vista dentro do carro estacionado.
+637|Táxis e carros com motorista. Você vê o preço antes de pedir.
+638|Carros com motorista e táxis, com preço fechado antes de pedir.
+639|Para se comunicar
+640|Bloqueios, passeatas e greves nas notícias do dia.
+641|⭐ Destaques da semana. Para mais programas, veja as agendas oficiais: confirme antes de ir.
+642|O ônibus
+643|Para pedir a conta
+644|🛬 Como ir do aeroporto até a sua hospedagem
+645|🛂 Entrada: o que você precisa conforme o seu passaporte
+646|☀️ As estações são ao contrário do hemisfério norte
+647|Ajuda ao turista
+648|Polícia
+649|Hospitais
+650|Consulados
+651|Aeroportos e estações
+652|Em uma emergência, ligue para o 911.
+653|Embaixada da Argentina
+654|Embaixada do Brasil
+655|Embaixada do Chile
+656|Embaixada da Colômbia
+657|Embaixada da Espanha
+658|Embaixada da Itália
+659|Embaixada do México
+660|Embaixada do Peru
+661|Embaixada dos Estados Unidos
+662|Embaixada do Reino Unido
+663|Embaixada da França
+664|Embaixada da Alemanha
+665|Embaixada de Portugal
+666|Embaixada da China
+667|Embaixada do Japão
+668|Embaixada do Canadá
+669|Emergências: 911
+670|Emergências médicas.
+671|Farmácias perto, no mapa.
+672|Procura embaixadas no mapa.
+673|Mercearia
+674|Banca
+675|Banheiro
+676|Rato de museu
+677|Museus e arte
+678|Ao ar livre
+679|Mercados e feiras
+680|Passaporte ou documento válido e uma cópia no celular
+681|Conferir no site oficial o que você precisa para entrar de acordo com seu passaporte
+682|Comprar um eSIM de viagem ou ativar o roaming
+683|Baixar esta guia antes de sair
+684|Pegar o táxi ou transfer em um balcão dentro do aeroporto
+685|Clássicos da cidade
+686|shopping
+687|Carnaval
+688|Outubro
+689|Medicamentos
+690|Antes de viajar com medicamentos, consulte o site oficial do governo e o da sua embaixada.
+691|Viaje com um seguro que cubra atendimento médico no exterior.
+692|O guia inclui lugares verificados, cada um localizado no mapa.
+693|Usamos níveis ($ a $$$$) em vez de valores porque os preços mudam com frequência. Em muitos lugares o nível é uma estimativa, e isso é indicado.
+694|É uma igreja em uso: respeite as missas.
+695|arqueologia
+696|Vá de dia.
+697|Vá de táxi e durante o dia.
+698|As porções costumam ser generosas.
+699|Reserve antes.
+700|Pergunte pelo peixe do dia.
+701|Compartilhe vários pratos.
+702|confeitaria
+703|Peça uma degustação.
+704|visita guiada
+705|Visita com reserva.
+706|Cidades e vilarejos
+707|Vale a pena passar uma noite.
+708|Litoral e campo
+709|Hostels
+710|Boa base para caminhar.
+711|Peça andar alto.
+712|Reserve com antecedência.
+713|Ideal para um dia de chuva.
+714|Vá ao meio-dia.
+715|cerâmica
+716|Shoppings
+717|Leve notas pequenas.
+718|Reserve a quadra.
+719|Leve água.
+720|Consulte se recebem visitantes.
+721|Consulte as condições para visitantes.
+722|Veja a programação.
+723|Chegue cedo para escolher lugar.
+724|Nos fins de semana há mais movimento.
+725|Um bom programa para um dia de chuva.

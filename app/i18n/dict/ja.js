@@ -2792,6 +2792,7 @@ window.I18N_FULL = {
 "Centro de información turística": "観光案内所",
 "Llevá agua y protector.": "水と日焼け止めを持参しましょう。",
 "Llevá calzado cómodo.": "歩きやすい靴で行きましょう。",
+"Hospital de Clínicas": "クリニカス病院",
 "carne": "肉",
 "reserva": "要予約",
 "clásico": "定番",

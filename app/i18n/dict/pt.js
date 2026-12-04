@@ -2799,6 +2799,7 @@ window.I18N_FULL = {
 "Centro de información turística": "Centro de informações turísticas",
 "Llevá agua y protector.": "Leve água e protetor solar.",
 "Llevá calzado cómodo.": "Use calçado confortável.",
+"Hospital de Clínicas": "Hospital de Clínicas",
 "carne": "carne",
 "reserva": "reserva",
 "clásico": "clássico",

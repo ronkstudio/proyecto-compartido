@@ -593,5 +593,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Comprá con mucha anticipación.": "かなり早めに購入しましょう。",
 "Función desde las mejores ubicaciones.": "最良の席で鑑賞する公演。",
 "Mirá la temporada.": "シーズンの演目を確認しましょう。",
-"Cena y juego en el gran hotel de Carrasco.": "Carrascoの大型ホテルでディナーとカジノゲーム。"
+"Cena y juego en el gran hotel de Carrasco.": "Carrascoの大型ホテルでディナーとカジノゲーム。",
+"Tango, candombe, bares y boliches": "タンゴ、カンドンベ、バーとクラブ",
+"25 de Mayo, Ciudad Vieja": "25 de Mayo 通り、旧市街"
 });

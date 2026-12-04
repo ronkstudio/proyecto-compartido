@@ -593,5 +593,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Comprá con mucha anticipación.": "请尽早购票。",
 "Función desde las mejores ubicaciones.": "在最佳座位观看演出。",
 "Mirá la temporada.": "请查看演出季安排。",
-"Cena y juego en el gran hotel de Carrasco.": "在Carrasco大酒店享用晚餐并试手气。"
+"Cena y juego en el gran hotel de Carrasco.": "在Carrasco大酒店享用晚餐并试手气。",
+"Tango, candombe, bares y boliches": "探戈、坎东贝、酒吧和夜店",
+"25 de Mayo, Ciudad Vieja": "25 de Mayo 街，老城"
 });

@@ -2792,6 +2792,7 @@ window.I18N_FULL = {
 "Centro de información turística": "旅游信息中心",
 "Llevá agua y protector.": "请带上水和防晒霜。",
 "Llevá calzado cómodo.": "请穿舒适的鞋。",
+"Hospital de Clínicas": "Clínicas 医院",
 "carne": "肉",
 "reserva": "需预订",
 "clásico": "经典",

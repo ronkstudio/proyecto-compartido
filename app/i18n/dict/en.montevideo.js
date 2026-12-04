@@ -593,5 +593,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Comprá con mucha anticipación.": "Buy well in advance.",
 "Función desde las mejores ubicaciones.": "A performance from the best seats.",
 "Mirá la temporada.": "Check the season programme.",
-"Cena y juego en el gran hotel de Carrasco.": "Dinner and gaming at Carrasco's grand hotel."
+"Cena y juego en el gran hotel de Carrasco.": "Dinner and gaming at Carrasco's grand hotel.",
+"Tango, candombe, bares y boliches": "Tango, candombe, bars and clubs",
+"25 de Mayo, Ciudad Vieja": "25 de Mayo, Ciudad Vieja"
 });

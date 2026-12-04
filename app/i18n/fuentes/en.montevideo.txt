@@ -600,123 +600,126 @@
 600|A performance from the best seats.
 601|Check the season programme.
 602|Dinner and gaming at Carrasco's grand hotel.
-603|Uruguay
-604|Tours and experiences
-605|Hostels and hotels
-606|The essentials if you only have one day.
-607|Day 1 · morning
-608|Day 1 · midday
-609|Day 1 · afternoon
-610|Day 2 · morning
-611|Day 2 · afternoon
-612|Day 2 · sunset
-613|Day 3 · morning
-614|Day 3 · afternoon
-615|The best without paying for tickets.
-616|A day designed for kids.
-617|Airport
-618|Taxi
-619|Long-distance buses
-620|Emergencies
-621|Snatch theft
-622|Where to go
-623|Requirements depending on your passport
-624|Check on the consulate's official website which document or visa you need before buying tickets.
-625|Eating like a local
-626|Weather
-627|Spanish is spoken.
-628|Get your taxi or transfer at the terminal counters: don't accept rides from people who approach you.
-629|Another of the mobile operators
-630|Another option for a prepaid SIM
-631|The easiest option is a travel eSIM bought before you leave: it keeps you connected as soon as you land.
-632|Always check the official website: routes and fares change.
-633|Don't leave things in view inside a parked car.
-634|Taxis and chauffeured cars. You see the price before ordering.
-635|Ride-hailing cars and taxis, with a fixed price before you book.
-636|To communicate
-637|Road blocks, marches and strikes in the day's news.
-638|⭐ Highlights of the week. For more plans, check the official event calendars: confirm before you go.
-639|The bus
-640|To ask for the bill
-641|🛬 How to get from the airport to your accommodation
-642|🛂 Entry: what you need depending on your passport
-643|☀️ The seasons are the reverse of the northern hemisphere
-644|Tourist help
-645|Police
-646|Hospitals
-647|Consulates
-648|Airports and stations
-649|In an emergency, call 911.
-650|Embassy of Argentina
-651|Embassy of Brazil
-652|Embassy of Chile
-653|Embassy of Colombia
-654|Embassy of Spain
-655|Embassy of Italy
-656|Embassy of Mexico
-657|Embassy of Peru
-658|Embassy of the United States
-659|British Embassy
-660|Embassy of France
-661|Embassy of Germany
-662|Embassy of Portugal
-663|Embassy of China
-664|Embassy of Japan
-665|Embassy of Canada
-666|Emergencies: 911
-667|Medical emergencies.
-668|Pharmacies nearby, on the map.
-669|Finds embassies on the map.
-670|Grocery
-671|Kiosk
-672|Toilet
-673|Museum buff
-674|Museums and art
-675|Outdoors
-676|Markets and fairs
-677|Valid passport or ID and a copy on your phone
-678|Check the official website for what you need to enter with your passport
-679|Buy a travel eSIM or activate roaming
-680|Download this guide before leaving
-681|Get your taxi or transfer at a counter inside the airport
-682|City classics
-683|shopping mall
-684|Carnival
-685|October
-686|Medication
-687|Before traveling with medication, check the official websites of the government and of your embassy.
-688|Travel with insurance that covers medical care abroad.
-689|The guide includes verified places, each one located on the map.
-690|We use levels ($ to $$$$) instead of amounts because prices change often. In many places the level is an estimate, and this is stated.
-691|It's an active church: respect the masses.
-692|archaeology
-693|Go during the day.
-694|Go by taxi and during the day.
-695|Portions are usually generous.
-696|Book ahead.
-697|Ask about the catch of the day.
-698|Share several dishes.
-699|pastry shop
-700|Order a tasting flight.
-701|guided tour
-702|Visits by reservation.
-703|Cities and towns
-704|It's worth staying a night.
-705|Coast and countryside
-706|Hostels
-707|A good base for walking.
-708|Ask for a high floor.
-709|Book ahead.
-710|Ideal for a rainy day.
-711|Go at midday.
-712|ceramics
-713|Shopping malls
-714|Carry small bills.
-715|Book the court.
-716|Bring water.
-717|Check whether they accept visitors.
-718|Check the conditions for visitors.
-719|Check what's on.
-720|Get there early to choose a spot.
-721|Weekends are busier.
-722|A good plan for a rainy day.
+603|Tango, candombe, bars and clubs
+604|25 de Mayo, Ciudad Vieja
+605|Hospital de Clínicas
+606|Uruguay
+607|Tours and experiences
+608|Hostels and hotels
+609|The essentials if you only have one day.
+610|Day 1 · morning
+611|Day 1 · midday
+612|Day 1 · afternoon
+613|Day 2 · morning
+614|Day 2 · afternoon
+615|Day 2 · sunset
+616|Day 3 · morning
+617|Day 3 · afternoon
+618|The best without paying for tickets.
+619|A day designed for kids.
+620|Airport
+621|Taxi
+622|Long-distance buses
+623|Emergencies
+624|Snatch theft
+625|Where to go
+626|Requirements depending on your passport
+627|Check on the consulate's official website which document or visa you need before buying tickets.
+628|Eating like a local
+629|Weather
+630|Spanish is spoken.
+631|Get your taxi or transfer at the terminal counters: don't accept rides from people who approach you.
+632|Another of the mobile operators
+633|Another option for a prepaid SIM
+634|The easiest option is a travel eSIM bought before you leave: it keeps you connected as soon as you land.
+635|Always check the official website: routes and fares change.
+636|Don't leave things in view inside a parked car.
+637|Taxis and chauffeured cars. You see the price before ordering.
+638|Ride-hailing cars and taxis, with a fixed price before you book.
+639|To communicate
+640|Road blocks, marches and strikes in the day's news.
+641|⭐ Highlights of the week. For more plans, check the official event calendars: confirm before you go.
+642|The bus
+643|To ask for the bill
+644|🛬 How to get from the airport to your accommodation
+645|🛂 Entry: what you need depending on your passport
+646|☀️ The seasons are the reverse of the northern hemisphere
+647|Tourist help
+648|Police
+649|Hospitals
+650|Consulates
+651|Airports and stations
+652|In an emergency, call 911.
+653|Embassy of Argentina
+654|Embassy of Brazil
+655|Embassy of Chile
+656|Embassy of Colombia
+657|Embassy of Spain
+658|Embassy of Italy
+659|Embassy of Mexico
+660|Embassy of Peru
+661|Embassy of the United States
+662|British Embassy
+663|Embassy of France
+664|Embassy of Germany
+665|Embassy of Portugal
+666|Embassy of China
+667|Embassy of Japan
+668|Embassy of Canada
+669|Emergencies: 911
+670|Medical emergencies.
+671|Pharmacies nearby, on the map.
+672|Finds embassies on the map.
+673|Grocery
+674|Kiosk
+675|Toilet
+676|Museum buff
+677|Museums and art
+678|Outdoors
+679|Markets and fairs
+680|Valid passport or ID and a copy on your phone
+681|Check the official website for what you need to enter with your passport
+682|Buy a travel eSIM or activate roaming
+683|Download this guide before leaving
+684|Get your taxi or transfer at a counter inside the airport
+685|City classics
+686|shopping mall
+687|Carnival
+688|October
+689|Medication
+690|Before traveling with medication, check the official websites of the government and of your embassy.
+691|Travel with insurance that covers medical care abroad.
+692|The guide includes verified places, each one located on the map.
+693|We use levels ($ to $$$$) instead of amounts because prices change often. In many places the level is an estimate, and this is stated.
+694|It's an active church: respect the masses.
+695|archaeology
+696|Go during the day.
+697|Go by taxi and during the day.
+698|Portions are usually generous.
+699|Book ahead.
+700|Ask about the catch of the day.
+701|Share several dishes.
+702|pastry shop
+703|Order a tasting flight.
+704|guided tour
+705|Visits by reservation.
+706|Cities and towns
+707|It's worth staying a night.
+708|Coast and countryside
+709|Hostels
+710|A good base for walking.
+711|Ask for a high floor.
+712|Book ahead.
+713|Ideal for a rainy day.
+714|Go at midday.
+715|ceramics
+716|Shopping malls
+717|Carry small bills.
+718|Book the court.
+719|Bring water.
+720|Check whether they accept visitors.
+721|Check the conditions for visitors.
+722|Check what's on.
+723|Get there early to choose a spot.
+724|Weekends are busier.
+725|A good plan for a rainy day.
