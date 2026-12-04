@@ -54,5 +54,7 @@ window.GUIA_CIUDADES = [
   { id: "kualalumpur", name: "Kuala Lumpur", country: "Malasia", flag: "🇲🇾", letra: "Outfit:wght@600;700",
     files: ["kualalumpur", "kualalumpur-coords", "kualalumpur-extra", "kualalumpur-zones", "kualalumpur-lugares", "kualalumpur-hoy", "kualalumpur-local"] },
   { id: "praga", name: "Praga", country: "República Checa", flag: "🇨🇿", letra: "Cormorant+Garamond:wght@600;700",
-    files: ["praga", "praga-coords", "praga-extra", "praga-zones", "praga-lugares", "praga-hoy", "praga-local"] }
+    files: ["praga", "praga-coords", "praga-extra", "praga-zones", "praga-lugares", "praga-hoy", "praga-local"] },
+  { id: "viena", name: "Viena", country: "Austria", flag: "🇦🇹", letra: "Spectral:wght@600;700",
+    files: ["viena", "viena-coords", "viena-extra", "viena-zones", "viena-lugares", "viena-hoy", "viena-local"] }
 ];

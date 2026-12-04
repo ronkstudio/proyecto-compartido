@@ -87,6 +87,7 @@ $zonasMA = @(
   @{ id = "roma"; pais = "italy"; cod = @("IT012"); nom = "^(Roma|Lazio)$" },
   @{ id = "milan"; pais = "italy"; cod = @("IT003"); nom = "^Lombardia$" },
   @{ id = "praga"; pais = "czechia"; cod = @(); nom = "(m.sto Praha|^Praha$)" },
+  @{ id = "viena"; pais = "austria"; cod = @(); nom = "^(Wien|Vienna)$" },
   @{ id = "lisboa"; pais = "portugal"; cod = @(); nom = "^Lisboa$" },
   @{ id = "amsterdam"; pais = "netherlands"; cod = @("NL011"); nom = "^Noord-Holland$" },
   @{ id = "londres"; pais = "united-kingdom"; cod = @("UK258"); nom = "London" }
