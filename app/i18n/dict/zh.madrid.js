@@ -717,7 +717,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Tienda de alimentación de barrio: bebidas, snacks y lo básico, muchas abiertas hasta tarde.": "街区食品杂货店：有饮料、零食和日用品，很多营业到很晚。",
 "Para armar una cena en tu alojamiento: jamón, queso, pan y vino a buen precio.": "在住处吃晚餐的好选择：火腿、奶酪、面包和葡萄酒都很实惠。",
 "La plaza peatonal que da nombre al barrio, junto al comienzo de la Gran Vía, con mucho movimiento cuando cae la noche.": "以街区命名的步行广场，紧邻格兰大道起点，入夜后十分热闹。",
-"Estar en la plaza no cuesta nada. Cuidá tus cosas cuando está llena.": "在广场上逗留不花钱。人多时看好随身物品。",
 "Una plaza en pendiente del Madrid medieval, en La Latina, rodeada de calles antiguas y bares.": "拉丁区一座倾斜的中世纪马德里广场，周围是古老的街道和酒吧。",
 "Pasear no cuesta. Hablá bajo: alrededor vive gente.": "逛一逛不花钱。请小声说话：周围住着居民。",
 "Una plaza octogonal en el corazón del barrio de Trafalgar, donde confluyen varias calles, con bares alrededor.": "特拉法尔加街区中心的八角形广场，数条街道在此汇合，周围有酒吧。",

@@ -717,7 +717,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Tienda de alimentación de barrio: bebidas, snacks y lo básico, muchas abiertas hasta tarde.": "街角の食料品店：飲み物、お菓子、日用品がそろい、遅くまで開いている店が多い。",
 "Para armar una cena en tu alojamiento: jamón, queso, pan y vino a buen precio.": "宿での夕食に：生ハム、チーズ、パン、ワインが手ごろな値段で買えます。",
 "La plaza peatonal que da nombre al barrio, junto al comienzo de la Gran Vía, con mucho movimiento cuando cae la noche.": "地区名の由来となった歩行者広場。グラン・ビアの起点そばで、日が暮れるととてもにぎやかです。",
-"Estar en la plaza no cuesta nada. Cuidá tus cosas cuando está llena.": "広場で過ごすのは無料です。混んでいるときは持ち物に注意してください。",
 "Una plaza en pendiente del Madrid medieval, en La Latina, rodeada de calles antiguas y bares.": "ラ・ラティーナ地区にある中世マドリードの坂の広場。古い通りとバーに囲まれています。",
 "Pasear no cuesta. Hablá bajo: alrededor vive gente.": "歩くだけなら無料。周りに人が住んでいるので静かに話しましょう。",
 "Una plaza octogonal en el corazón del barrio de Trafalgar, donde confluyen varias calles, con bares alrededor.": "トラファルガー地区の中心にある八角形の広場。何本もの通りが集まり、周りにバーがあります。",
