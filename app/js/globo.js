@@ -20,7 +20,7 @@
   "use strict";
 
   /* Ubicación de cada ciudad: [longitud, latitud]. */
-  const GEO = { caba: [-58.38, -34.60], berlin: [13.40, 52.52], paris: [2.35, 48.86], madrid: [-3.70, 40.42], roma: [12.50, 41.90], barcelona: [2.17, 41.39], amsterdam: [4.90, 52.37], rio: [-43.20, -22.91], bogota: [-74.07, 4.71], lisboa: [-9.14, 38.72], tokio: [139.69, 35.69], pekin: [116.40, 39.90], londres: [-0.13, 51.51], bangkok: [100.50, 13.75], nuevayork: [-74.01, 40.71], estambul: [28.98, 41.01], dubai: [55.27, 25.20], singapur: [103.85, 1.29], seul: [126.98, 37.57], cdmx: [-99.13, 19.43], hongkong: [114.17, 22.32], milan: [9.19, 45.46], kualalumpur: [101.69, 3.14], praga: [14.42, 50.09], viena: [16.37, 48.21], santiago: [-70.65, -33.45], lima: [-77.04, -12.05] };
+  const GEO = { caba: [-58.38, -34.60], berlin: [13.40, 52.52], paris: [2.35, 48.86], madrid: [-3.70, 40.42], roma: [12.50, 41.90], barcelona: [2.17, 41.39], amsterdam: [4.90, 52.37], rio: [-43.20, -22.91], bogota: [-74.07, 4.71], lisboa: [-9.14, 38.72], tokio: [139.69, 35.69], pekin: [116.40, 39.90], londres: [-0.13, 51.51], bangkok: [100.50, 13.75], nuevayork: [-74.01, 40.71], estambul: [28.98, 41.01], dubai: [55.27, 25.20], singapur: [103.85, 1.29], seul: [126.98, 37.57], cdmx: [-99.13, 19.43], hongkong: [114.17, 22.32], milan: [9.19, 45.46], kualalumpur: [101.69, 3.14], praga: [14.42, 50.09], viena: [16.37, 48.21], santiago: [-70.65, -33.45], lima: [-77.04, -12.05], montevideo: [-56.19, -34.91] };
   /* Ciudades que vienen: se ven en el globo con un círculo vacío y "pronto". Madrid se sumó en la tarjeta #100: ya no hay ninguna. */
   const PRONTO = [];
 
@@ -29,10 +29,10 @@
     { name: "Buenos Aires", id: "caba", p: [-58.38, -34.60], tz: ["America/Argentina/Buenos_Aires", "America/Buenos_Aires"] },
     { name: "Córdoba", p: [-64.18, -31.42], tz: ["America/Argentina/Cordoba", "America/Cordoba"] },
     { name: "Mendoza", p: [-68.83, -32.89], tz: ["America/Argentina/Mendoza", "America/Mendoza"] },
-    { name: "Montevideo", p: [-56.16, -34.90], tz: ["America/Montevideo"] },
     { name: "Santiago de Chile", p: [-70.65, -33.45], tz: ["America/Santiago"] },
     { name: "San Pablo", p: [-46.63, -23.55], tz: ["America/Sao_Paulo"] },
     { name: "Lima", p: [-77.04, -12.05], tz: ["America/Lima"] },
+    { name: "Montevideo", id: "montevideo", p: [-56.19, -34.91], tz: ["America/Montevideo"] },
     { name: "Bogotá", p: [-74.07, 4.71], tz: ["America/Bogota"] },
     { name: "Nueva York", p: [-74.01, 40.71], tz: ["America/New_York", "America/Toronto"] },
     { name: "Los Ángeles", p: [-118.24, 34.05], tz: ["America/Los_Angeles"] },
