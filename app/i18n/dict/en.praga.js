@@ -732,5 +732,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "En verano se juntan vecinos a mirar el atardecer.": "In summer locals gather to watch the sunset.",
 "Llevá una manta.": "Bring a blanket.",
 "El festival de música clásica más famoso del país, en grandes salas.": "The country's most famous classical music festival, in grand halls.",
-"Los conciertos principales se agotan rápido.": "The main concerts sell out quickly."
+"Los conciertos principales se agotan rápido.": "The main concerts sell out quickly.",
+"Cervecerías y noche": "Breweries and nightlife"
 });

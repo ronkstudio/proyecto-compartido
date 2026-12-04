@@ -732,5 +732,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "En verano se juntan vecinos a mirar el atardecer.": "夏天当地人聚在这里看日落。",
 "Llevá una manta.": "请带条毯子。",
 "El festival de música clásica más famoso del país, en grandes salas.": "全国最著名的古典音乐节，在大型音乐厅举行。",
-"Los conciertos principales se agotan rápido.": "主要场次很快售罄。"
+"Los conciertos principales se agotan rápido.": "主要场次很快售罄。",
+"Cervecerías y noche": "啤酒馆与夜生活"
 });

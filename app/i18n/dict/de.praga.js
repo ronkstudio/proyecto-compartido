@@ -732,5 +732,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "En verano se juntan vecinos a mirar el atardecer.": "Im Sommer treffen sich Einheimische zum Sonnenuntergang.",
 "Llevá una manta.": "Decke mitbringen.",
 "El festival de música clásica más famoso del país, en grandes salas.": "Das bekannteste Klassikfestival des Landes in großen Sälen.",
-"Los conciertos principales se agotan rápido.": "Die Hauptkonzerte sind schnell ausverkauft."
+"Los conciertos principales se agotan rápido.": "Die Hauptkonzerte sind schnell ausverkauft.",
+"Cervecerías y noche": "Brauereien und Nachtleben"
 });

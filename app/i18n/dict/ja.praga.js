@@ -732,5 +732,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "En verano se juntan vecinos a mirar el atardecer.": "夏は地元の人が夕日を見に集まります。",
 "Llevá una manta.": "敷物を持参しましょう。",
 "El festival de música clásica más famoso del país, en grandes salas.": "大ホールで開かれる国内随一のクラシック音楽祭。",
-"Los conciertos principales se agotan rápido.": "主要公演はすぐに売り切れます。"
+"Los conciertos principales se agotan rápido.": "主要公演はすぐに売り切れます。",
+"Cervecerías y noche": "ビアホールとナイトライフ"
 });

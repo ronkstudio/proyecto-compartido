@@ -771,136 +771,137 @@
 771|Bring a blanket.
 772|The country's most famous classical music festival, in grand halls.
 773|The main concerts sell out quickly.
-774|Tours and experiences
-775|Hostels and hotels
-776|Other neighbourhoods
-777|Farther from the centre
-778|For a day trip or an overnight stay.
-779|The essentials if you only have one day.
-780|Day 1 · morning
-781|Day 1 · afternoon
-782|Day 1 · evening
-783|Day 2 · morning
-784|Day 2 · afternoon
-785|Day 3 · morning
-786|Day 3 · afternoon
-787|Day 3 · evening
-788|The best without paying for tickets.
-789|A day designed for kids.
-790|Validate
-791|Metro
-792|Trams and buses
-793|Airport
-794|Emergencies (single European number)
-795|Police
-796|Ambulance
-797|Most common: pickpockets
-798|Carry only what you need for the day; leave your passport at your accommodation.
-799|ATMs
-800|Shared tables
-801|Mondays
-802|Many museums are usually closed on Mondays.
-803|Climate and water
-804|Summer
-805|Winter
-806|Driving is on the right
-807|As in Argentina.
-808|Café
-809|Official airport website
-810|Tickets, passes and getting around
-811|Tickets and passes
-812|Metro lines
-813|Hertz
-814|Avis
-815|Europcar
-816|Sixt
-817|Budget
-818|If your licence isn't from the European Union, also bring an International Driving Permit.
-819|Taxis and cars with drivers.
-820|Taxis and chauffeured cars. You see the price before ordering.
-821|For eating out
-822|Food delivery.
-823|To translate
-824|To talk with people who don't speak your language: it translates what you say, texts and signs with the camera.
-825|⭐ Highlights of the week. Check their page before going.
-826|To ask for the bill
-827|To order a beer
-828|To ask if they speak English
-829|To say goodbye
-830|Tourist information
-831|Hospitals
-832|Consulates
-833|Airports and stations
-834|Embassy of Argentina
-835|Embassy of Brazil
-836|Embassy of Chile
-837|Embassy of Spain
-838|Embassy of France
-839|Embassy of Germany
-840|Embassy of the United States
-841|British Embassy
-842|Embassy of Canada
-843|Embassy of Japan
-844|Embassy of Peru
-845|Embassy of Mexico
-846|Embassy of Portugal
-847|Embassy of Italy
-848|Consulate of Uruguay
-849|It is an honorary consulate.
-850|Emergencies: 112
-851|Single European number.
-852|Grocery
-853|Kiosk
-854|Museum buff
-855|Buy a travel eSIM or activate roaming
-856|Download this guide before leaving
-857|City classics
-858|Historic cafés
-859|Day trips
-860|grocery store
-861|March or April
-862|1 May
-863|May and June
-864|Christmas markets
-865|Words you will see
-866|Entrance and exit.
-867|Open and closed.
-868|Pharmacy.
-869|Travel with insurance that covers medical care abroad.
-870|The guide includes verified places, each one located on the map.
-871|We use levels ($ to $$$$) instead of amounts because prices change often. In many places the level is an estimate, and this is stated.
-872|gothic
-873|brewery
-874|Parks and viewpoints
-875|modern art
-876|Architecture
-877|Cold War
-878|contemporary art
-879|Michelin
-880|A good place for breakfast.
-881|Book for dinner.
-882|neon
-883|electronic
-884|Check the programme before going.
-885|Night walks
-886|Watch your belongings.
-887|tram
-888|Book ahead.
-889|mountain
-890|Request a quote well in advance.
-891|guide
-892|Hostels
-893|Hotels
-894|Markets and streets
-895|Compare prices before buying.
-896|handicrafts
-897|shopping mall
-898|Bring your own bag.
-899|Seen from outside.
-900|swimming
-901|You get there by tram.
-902|Check whether they accept visitors.
-903|wind tunnel
-904|Theaters and music
-905|Buy on the official website.
-906|classical music
+774|Breweries and nightlife
+775|Tours and experiences
+776|Hostels and hotels
+777|Other neighbourhoods
+778|Farther from the centre
+779|For a day trip or an overnight stay.
+780|The essentials if you only have one day.
+781|Day 1 · morning
+782|Day 1 · afternoon
+783|Day 1 · evening
+784|Day 2 · morning
+785|Day 2 · afternoon
+786|Day 3 · morning
+787|Day 3 · afternoon
+788|Day 3 · evening
+789|The best without paying for tickets.
+790|A day designed for kids.
+791|Validate
+792|Metro
+793|Trams and buses
+794|Airport
+795|Emergencies (single European number)
+796|Police
+797|Ambulance
+798|Most common: pickpockets
+799|Carry only what you need for the day; leave your passport at your accommodation.
+800|ATMs
+801|Shared tables
+802|Mondays
+803|Many museums are usually closed on Mondays.
+804|Climate and water
+805|Summer
+806|Winter
+807|Driving is on the right
+808|As in Argentina.
+809|Café
+810|Official airport website
+811|Tickets, passes and getting around
+812|Tickets and passes
+813|Metro lines
+814|Hertz
+815|Avis
+816|Europcar
+817|Sixt
+818|Budget
+819|If your licence isn't from the European Union, also bring an International Driving Permit.
+820|Taxis and cars with drivers.
+821|Taxis and chauffeured cars. You see the price before ordering.
+822|For eating out
+823|Food delivery.
+824|To translate
+825|To talk with people who don't speak your language: it translates what you say, texts and signs with the camera.
+826|⭐ Highlights of the week. Check their page before going.
+827|To ask for the bill
+828|To order a beer
+829|To ask if they speak English
+830|To say goodbye
+831|Tourist information
+832|Hospitals
+833|Consulates
+834|Airports and stations
+835|Embassy of Argentina
+836|Embassy of Brazil
+837|Embassy of Chile
+838|Embassy of Spain
+839|Embassy of France
+840|Embassy of Germany
+841|Embassy of the United States
+842|British Embassy
+843|Embassy of Canada
+844|Embassy of Japan
+845|Embassy of Peru
+846|Embassy of Mexico
+847|Embassy of Portugal
+848|Embassy of Italy
+849|Consulate of Uruguay
+850|It is an honorary consulate.
+851|Emergencies: 112
+852|Single European number.
+853|Grocery
+854|Kiosk
+855|Museum buff
+856|Buy a travel eSIM or activate roaming
+857|Download this guide before leaving
+858|City classics
+859|Historic cafés
+860|Day trips
+861|grocery store
+862|March or April
+863|1 May
+864|May and June
+865|Christmas markets
+866|Words you will see
+867|Entrance and exit.
+868|Open and closed.
+869|Pharmacy.
+870|Travel with insurance that covers medical care abroad.
+871|The guide includes verified places, each one located on the map.
+872|We use levels ($ to $$$$) instead of amounts because prices change often. In many places the level is an estimate, and this is stated.
+873|gothic
+874|brewery
+875|Parks and viewpoints
+876|modern art
+877|Architecture
+878|Cold War
+879|contemporary art
+880|Michelin
+881|A good place for breakfast.
+882|Book for dinner.
+883|neon
+884|electronic
+885|Check the programme before going.
+886|Night walks
+887|Watch your belongings.
+888|tram
+889|Book ahead.
+890|mountain
+891|Request a quote well in advance.
+892|guide
+893|Hostels
+894|Hotels
+895|Markets and streets
+896|Compare prices before buying.
+897|handicrafts
+898|shopping mall
+899|Bring your own bag.
+900|Seen from outside.
+901|swimming
+902|You get there by tram.
+903|Check whether they accept visitors.
+904|wind tunnel
+905|Theaters and music
+906|Buy on the official website.
+907|classical music
