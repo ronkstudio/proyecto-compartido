@@ -17,3 +17,7 @@ Todas leídas el 3/12/2026.
 
 - México: 152 Beach Road, The Gateway East, según la guía de viaje de la cancillería mexicana (portales.sre.gob.mx), leída con el buscador. **Confirmar a mano.** Ubicación: OpenStreetMap.
 - Uruguay: no se encontró ninguna sede en Singapur ni cuál la cubre. Va como búsqueda en Canales.
+
+## Estaciones (#337)
+
+- OpenStreetMap (Overpass, relaciones de metro, tren y tranvía y sus paradas), consultado el 4/12/2026.

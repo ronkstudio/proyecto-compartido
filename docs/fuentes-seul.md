@@ -20,3 +20,7 @@ Todas leídas el 3/12/2026.
 - Teléfonos 1345 (inmigración) y 02-120 (ciudad de Seúl): web oficial en inglés del gobierno de Seúl (english.seoul.go.kr).
 - Agencias de alquiler: webs oficiales (Lotte, SK, Sixt Corea), revisadas que abren.
 - Calendario: fiestas y festivales conocidos de la ciudad, sin fecha exacta salvo los feriados fijos (15 de agosto). Para confirmar cada año: english.visitseoul.net.
+
+## Estaciones (#337)
+
+- OpenStreetMap (Overpass, relaciones de metro, tren y tranvía y sus paradas), consultado el 4/12/2026.

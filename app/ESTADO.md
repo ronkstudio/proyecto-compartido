@@ -8,6 +8,7 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 
 ## Últimos cambios
 
+- 04/12 · #337 · Estaciones de metro, tren y tranvía en Estambul, Dubái, Singapur, Seúl, Ciudad de México y Hong Kong: la ficha de cada lugar ya muestra la estación más cercana.
 - 04/12 · #337 · Arreglos de la revisión general: dos fotos rotas, menciones de dieta con fuente o sacadas, librerías de Pekín agrupadas y un botón que se salía en Bangkok. Faltan las estaciones de metro de seis ciudades.
 - 04/12 · #336 · Río de Janeiro: 14 lugares más para completar niveles de precio (paseos gratis, senderos, tranvía, ferias y centros comerciales). Quedan niveles sin completar por falta de fuente.
 - 04/12 · #333 · Pekín: 18 lugares más para completar niveles de precio (centros comerciales, bares de hotel, paseos gratis, Tianjin, museos gratis y tenis). Quedan niveles sin completar por falta de fuente.
@@ -17,7 +18,6 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 - 04/12 · #326 · Londres: opciones en más niveles de precio (excursiones, tours, noche, deportes, planes con chicos), 6 almacenes y 5 supermercados; de 167 a 208 lugares. Quedan algunos niveles sin completar por falta de fuente.
 - 04/12 · #324 · Montevideo, ciudad 28 y última del lote de #271: 226 lugares con los niveles de precio completos, almacenes, kioscos y supermercados, ayuda y consulados, 79 fotos, identidad visual e intro y los 8 idiomas.
 - 04/12 · #318 · Lima, ciudad 27: 202 lugares con los niveles de precio completos, bodegas y supermercados, ayuda y consulados, 74 fotos, identidad visual e intro y los 8 idiomas.
-- 04/12 · #321 · Selector de destino del globo rediseñado para muchas ciudades: abajo un panel con buscador (ciudad o país), pestañas por continente que giran el globo y tarjetas con bandera que se deslizan de costado. Al buscar o girar el globo con el dedo, la lista acompaña.
 
 ## Decidido
 
