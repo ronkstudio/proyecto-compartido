@@ -215,6 +215,7 @@ window.CITY_COORDS.santiago = {
   "club-de-polo-san-cristobal": [-33.38669, -70.58849],
   "estadio-san-carlos-de-apoquindo": [-33.39587, -70.50142],
   "ciclorecreovia": [-33.42600, -70.61000],
+  "rafting-en-el-cajon-del-maipo": [-33.64300, -70.35300],
   "teatro-municipal-de-santiago": [-33.44083, -70.64750],
   "museo-interactivo-mirador": [-33.51887, -70.61345],
   "fantasilandia": [-33.45956, -70.66278],

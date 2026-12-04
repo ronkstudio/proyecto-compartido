@@ -229,6 +229,7 @@
     ["deporte", "Deporte para practicar", "Club de Polo San Cristóbal", "Las Condes y Vitacura", "Vitacura", 3, "Club de polo y equitación en Vitacura.", "Consultá qué actividades admiten visitas.", ["polo","equitación"]],
     ["deporte", "Deporte para practicar", "Estadio San Carlos de Apoquindo", "Las Condes y Vitacura", "Las Condes", 3, "La cancha de Universidad Católica, al pie de la cordillera.", "Mirá cómo volver: queda alto.", ["fútbol","Universidad Católica"]],
     ["deporte", "Deporte para practicar", "CicloRecreoVía", "Providencia", "Providencia y otras comunas", 0, "Calles que se cierran a los autos para andar en bici, patinar o correr.", "Es de domingo: confirmá el recorrido.", ["bici","running","calle"]],
+    ["deporte", "Deporte para practicar", "Rafting en el Cajón del Maipo", "Fuera de Santiago", "San José de Maipo", 3, "Bajadas en balsa por el río Maipo con guías.", "Contratá un operador habilitado y llevá ropa de recambio.", ["rafting","río","aventura"]],
     /* ───────────── OCIO ───────────── */
     ["ocio", "Cines y espectáculos", "Teatro Municipal de Santiago", "Centro Histórico", "Agustinas 794", 4, "El gran teatro de la ciudad para ópera, ballet y conciertos.", "Las mejores plateas se agotan: comprá con tiempo.", ["ópera","ballet","teatro"]],
     ["ocio", "Parques y museos para chicos", "Museo Interactivo Mirador", "Estación Central y sur", "Punta Arenas 6711", 2, "Un museo de ciencias pensado para tocar y experimentar.", "Andá temprano en vacaciones.", ["museo","ciencia","chicos"]],
