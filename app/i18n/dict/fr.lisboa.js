@@ -30,7 +30,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Los descubrimientos": "Les Grandes Découvertes",
 "Junto al río, el Monasterio de los Jerónimos, la Torre de Belém, el Padrão dos Descobrimentos, el MAAT y los pastéis de Belém.": "Au bord du fleuve, le monastère des Hiéronymites, la tour de Belém, le Padrão dos Descobrimentos, le MAAT et les pastéis de Belém.",
 "Para visitar; está a unos minutos del centro en tranvía o tren.": "À visiter ; à quelques minutes du centre en tram ou en train.",
-"Alcântara": "Alcântara",
 "Fábricas convertidas": "Usines reconverties",
 "La LX Factory, el puente 25 de Abril y la ribera con bares y restaurantes en viejos depósitos.": "La LX Factory, le pont du 25-Avril et les quais avec bars et restaurants dans d'anciens entrepôts.",
 "Más para salir y comer que para dormir.": "Plutôt pour sortir et manger que pour dormir.",

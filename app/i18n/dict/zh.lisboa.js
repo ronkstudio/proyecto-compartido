@@ -30,7 +30,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Los descubrimientos": "大航海时代",
 "Junto al río, el Monasterio de los Jerónimos, la Torre de Belém, el Padrão dos Descobrimentos, el MAAT y los pastéis de Belém.": "河边有热罗尼莫斯修道院、贝伦塔、发现者纪念碑、MAAT和贝伦蛋挞。",
 "Para visitar; está a unos minutos del centro en tranvía o tren.": "适合游览；乘电车或火车离市中心几分钟。",
-"Alcântara": "Alcântara",
 "Fábricas convertidas": "改造的工厂",
 "La LX Factory, el puente 25 de Abril y la ribera con bares y restaurantes en viejos depósitos.": "LX工厂、四月二十五日大桥，以及旧仓库改成酒吧和餐厅的河岸。",
 "Más para salir y comer que para dormir.": "更适合吃饭和玩，不适合住。",
