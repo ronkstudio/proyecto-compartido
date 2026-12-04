@@ -217,7 +217,6 @@ window.CITY_COORDS.madrid = {
   "plaza-de-la-paja": [40.41299, -3.71158],
   "plaza-de-olavide": [40.43277, -3.70103],
   "plaza-de-las-comendadoras": [40.42725, -3.70886],
-  "mercado-de-motores": [40.39932, -3.69215],
   "guitarras-ramirez": [40.41568, -3.70393],
   "loewe-calle-de-serrano": [40.42521, -3.68768],
   "fundacion-juan-march": [40.43127, -3.68145],

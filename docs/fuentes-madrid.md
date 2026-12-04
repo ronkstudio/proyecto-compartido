@@ -80,11 +80,11 @@ Salen de OpenStreetMap (buscador Nominatim, comercios con shop=convenience, kios
 
 ## Opciones por precio (tarjeta #349, 4/12/2026)
 
-Se sumaron 19 lugares. La ciudad pasa de 220 (tope orientativo); no se borró ninguno.
+Se sumaron 18 lugares. La ciudad pasa de 220 (tope orientativo); no se borró ninguno.
 
-- Webs leídas el 4/12/2026: mercadodemotores.es, guitarrasramirez.com/es/contacto, preciadoshotel.com, golfnegralejo.com, madridfly.com, globosboreal.com, safarimadrid.com, puydufouespana.com, madridcitytourism.com (Parque Juan Carlos I y Parque Lineal del Manzanares).
+- Webs leídas el 4/12/2026: guitarrasramirez.com/es/contacto, preciadoshotel.com, golfnegralejo.com, madridfly.com, globosboreal.com, safarimadrid.com, puydufouespana.com, madridcitytourism.com (Parque Juan Carlos I y Parque Lineal del Manzanares).
 - Wikivoyage en inglés (Madrid y sus distritos): Casa Loewe, Fundación Juan March.
 - Wikipedia en español: plazas de Chueca, de la Paja, de Olavide y de las Comendadoras, Embalse de San Juan, Hayedo de Montejo, La Pedriza.
 - Ubicaciones: OpenStreetMap (Nominatim) y, para La Pedriza y el embalse, las coordenadas de Wikipedia; el globo usa el punto de Segovia ya cargado.
-- Sin fuente suficiente quedan: imperdibles $$$; noche $$$$; tours gratis, $, $$$ y $$$$; excursiones $$$ y $$$$; compras $$$; deporte $$$ y $$$$; entretenimiento gratis y $$$$.
+- Sin fuente suficiente quedan: imperdibles $$$; noche $$$$; tours gratis, $, $$$ y $$$$; excursiones $$$ y $$$$; compras gratis y $$$; excursiones $$; deporte $$$ y $$$$; entretenimiento gratis y $$$$.
 - Las visitas al Congreso y al Senado no se cargaron: sus páginas no dejaron leerse.
