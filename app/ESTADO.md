@@ -8,7 +8,7 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 
 ## Últimos cambios
 
-- 04/12 · #349 · Madrid: 19 lugares más para completar niveles de precio (plazas de noche, un mercado, tiendas, parques, un embalse, golf, túnel de viento, globo, naturaleza, parques para el día y un hotel). Quedan niveles sin completar por falta de fuente.
+- 04/12 · #349 · Madrid: 18 lugares más para completar niveles de precio (plazas de noche, tiendas, parques, un embalse, golf, túnel de viento, globo, naturaleza, parques para el día y un hotel). Quedan niveles sin completar por falta de fuente.
 - 04/12 · #347 · Barcelona: 20 lugares más para completar niveles de precio (plazas y paseos de noche, pueblos, mercados, tiendas de lujo, golf, velero, globo y un hotel). Quedan niveles sin completar por falta de fuente.
 - 04/12 · #344 · Ámsterdam: 7 lugares más para completar niveles de precio (museo de pianolas, visita gratis a una fábrica de diamantes, cena en barco, un restaurante de alta cocina, un cine, un hotel y una joyería). Tres pueblos y un mercado pasan a gratis. Quedan niveles sin completar por falta de fuente.
 - 04/12 · #342 · Bogotá: 5 lugares más para completar niveles de precio (pueblos de Boyacá, Casa Terracota y un hotel). Quedan niveles sin completar; solo se buscó en Wikivoyage.
@@ -50,7 +50,7 @@ Todas tienen la misma estructura: lugares en 9 categorías, mapa con puntos de a
 | Berlín | 400 | Agenda oficial automática + agenda fija | `docs/fuentes-berlin.md` | Capas de zonas y límites de barrios en el mapa; fotos; confirmar Brotquelle para volver a ponerle sin TACC |
 | París | 249 | Agenda oficial automática + agenda fija | — | Capas de zonas; fotos; el pago con tarjeta en el metro sale de la prensa |
 | Roma | 245 | Agenda fija (no hay agenda oficial legible) | `docs/fuentes-roma.md` | Capas de zonas; fotos de comida y noche |
-| Madrid | 238 | Agenda oficial automática + agenda fija | `docs/fuentes-madrid.md` | Fotos; pocos sin TACC con fuente; revisar las horas gratis de los museos cada temporada |
+| Madrid | 237 | Agenda oficial automática + agenda fija | `docs/fuentes-madrid.md` | Fotos; pocos sin TACC con fuente; revisar las horas gratis de los museos cada temporada |
 | Barcelona | 245 | Agenda oficial automática + agenda fija | `docs/fuentes-barcelona.md` | Fotos; revisar las horas gratis de los museos cada temporada |
 | Ámsterdam | 204 | Agenda fija (la oficial terminó en 2022) | `docs/fuentes-amsterdam.md` | Fotos; confirmar que los restaurantes sigan abiertos; dirección del servicio de ayuda al turista (ATAS) |
 | Río de Janeiro | 177 | Agenda fija | `docs/fuentes-rio.md` | Fotos; fuente oficial de los días de samba de la Pedra do Sal |
