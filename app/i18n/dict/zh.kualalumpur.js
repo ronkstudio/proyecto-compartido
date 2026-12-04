@@ -165,7 +165,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Por favor (para pedir ayuda)": "请（用于求助）",
 "Para pedir: \"Quiero esto\"": "点餐时：\"我要这个\"",
 "Para pedir sin picante": "点餐要求不辣",
-"Para saber si hablan inglés": "询问对方是否会说英语",
 "En una urgencia: necesito un médico": "紧急情况：我需要医生",
 "💳 Cómo pagar y qué tarjeta de transporte usar": "💳 如何付款、该用哪种交通卡",
 "🚇 Cómo moverte en metro y en Grab": "🚇 如何乘地铁和用Grab出行",

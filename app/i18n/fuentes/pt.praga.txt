@@ -1,0 +1,910 @@
+1|Praga
+2|República Tcheca
+3|O castelo, a Ponte Carlos, cem torres e cerveja tcheca
+4|O castelo, pontes, igrejas, museus e mirantes
+5|Cozinha tcheca, cafés históricos e doces
+6|Cervejarias, bares, jazz e baladas
+7|A pé, de barco, de bonde e com guia
+8|Castelos e vilarejos da Boêmia
+9|Mercados, cristais, quiosques e supermercados
+10|Estádios, piscinas e ar livre
+11|Ópera, concertos, marionetes e cinemas
+12|Staré Město e Josefov
+13|A Cidade Velha e o bairro judeu
+14|A praça com o relógio astronômico, as sinagogas e as ruas medievais.
+15|Tudo a pé; é a região mais turística.
+16|Malá Strana
+17|Barroco aos pés do castelo
+18|Palácios, jardins, a ilha de Kampa e a Ponte Carlos.
+19|Muito bonito e tranquilo à noite; há subidas.
+20|Hradčany
+21|O bairro do castelo
+22|O castelo, a catedral, o Loreto e o mosteiro de Strahov.
+23|Silencioso; fica mais longe da vida noturna.
+24|Nové Město e Vyšehrad
+25|A Cidade Nova e a fortaleza do sul
+26|A praça Venceslau, o Teatro Nacional, a Casa Dançante e Vyšehrad.
+27|Central e bem conectado.
+28|Vinohrady
+29|Bairro elegante e de cafés
+30|Casarões, parques e muita gastronomia.
+31|Ótima base, com metrô e bonde.
+32|Žižkov
+33|Bares e a torre com bebês
+34|O bairro com mais bares, a torre de TV e a colina de Vítkov.
+35|Mais econômico; pode haver barulho.
+36|Karlín
+37|Bairro renovado à beira do rio
+38|Fábricas revitalizadas, padarias e restaurantes novos.
+39|Moderno e perto do centro.
+40|Holešovice e Letná
+41|Arte, parques e mercados
+42|Museus de arte, o parque Letná, Stromovka e o antigo mercado (tržnice).
+43|Clima local e bons bondes.
+44|Smíchov
+45|Bairro de compras e cerveja
+46|A região de Anděl, um grande shopping e a cervejaria Staropramen.
+47|Prático e com metrô.
+48|Troja com o zoológico, Divoká Šárka, estádios e piscinas.
+49|Veja se há bonde ou metrô por perto.
+50|Fora de Praga
+51|Passeios pela Boêmia
+52|Kutná Hora, Karlštejn, Český Krumlov, Karlovy Vary e mais.
+53|Praga em 1 dia
+54|Praga de graça
+55|Do oeste, a caminho do aeroporto, ao leste, passando pelo centro
+56|Nádraží Veleslavín, Malostranská, Staroměstská, Můstek
+57|Do sudoeste ao leste, cruzando o centro
+58|Anděl, Národní třída, Můstek, Florenc
+59|De norte a sul, pelas estações de trem e ônibus
+60|Hlavní nádraží, Muzeum, Florenc, Vyšehrad
+61|Bilhetes por tempo
+62|O bilhete vale por um tempo (30 ou 90 minutos) ou por 24 ou 72 horas, em metrô, bonde e ônibus, com baldeações.
+63|Onde comprar
+64|No app PID Lítačka, em máquinas na rua e no metrô, em quiosques e com cartão por aproximação dentro de bondes e ônibus.
+65|O bilhete de papel deve ser validado assim que você embarca ou entra no metrô. Há fiscais à paisana.
+66|Três linhas
+67|Rápido e frequente. De madrugada para e ficam os bondes noturnos.
+68|Área paga
+69|Depois da linha e dos validadores amarelos é preciso ter bilhete, mesmo sem catracas.
+70|O jeito mais bonito
+71|O bonde 22 sobe ao castelo e cruza os bairros históricos.
+72|Os números que começam com 9 são noturnos.
+73|Václav Havel (PRG)
+74|Chega-se ao centro de ônibus e metrô, num ônibus direto até a estação central ou de táxi.
+75|Melhor por app
+76|Peça por app ou a uma empresa conhecida e evite parar táxis nas áreas muito turísticas. Sempre podem dar recibo.
+77|Paralelepípedos
+78|O centro se percorre bem a pé, mas com calçado confortável.
+79|Travessias
+80|Atravesse na faixa e com o bonequinho verde: pode haver multa.
+81|Polícia municipal
+82|Agem em grupo na Ponte Carlos, na praça Venceslau, na praça da Cidade Velha e nos bondes lotados.
+83|Leve a mochila fechada e na frente, e a carteira fora do bolso de trás.
+84|Câmbio e caixas eletrônicos
+85|Evite as casas de câmbio das áreas muito turísticas e nunca troque dinheiro na rua.
+86|Pergunte quanto vai receber antes de entregar o dinheiro.
+87|Nos caixas eletrônicos, recuse a conversão oferecida e pague em coroas.
+88|Falsos fiscais do metrô ou do bonde: peça que mostrem a identificação.
+89|Táxis que cobram a mais entre a estação, o aeroporto e a Cidade Velha.
+90|Casas noturnas da praça Venceslau que cobram consumo caro.
+91|É uma cidade bem segura, também à noite, com atenção normal.
+92|Se for roubado, registre ocorrência na polícia: vai precisar para o seguro.
+93|Coroa tcheca (CZK). O euro não é a moeda do país.
+94|São aceitos em quase todo lugar, também por aproximação. Convém ter algum dinheiro.
+95|É costume deixar um pouco se o atendimento foi bom; costuma-se dizer o total ao pagar.
+96|Use os de bancos e evite os caixas avulsos das áreas turísticas.
+97|Comer e beber como em Praga
+98|Cerveja
+99|Em muitas tabernas trazem a próxima sozinha: ponha o porta-copos sobre o copo para parar.
+100|Pratos típicos
+101|Svíčková (carne com molho e knedlíky), goulash e joelho de porco.
+102|Nas tabernas é normal sentar com desconhecidos; pergunte se está livre.
+103|Ingressos e horários
+104|O castelo
+105|Há controle de segurança na entrada: não leve objetos cortantes.
+106|Bairro judeu
+107|Os locais costumam fechar aos sábados e nos feriados judaicos.
+108|De agradável a quente, com tempestades.
+109|Frio, às vezes com neve e pouca luz.
+110|230 V, tomadas tipo E (dois pinos redondos e um orifício).
+111|Tcheco. Nas áreas turísticas muitos falam inglês.
+112|Passaporte praguense
+113|Marque os lugares que você conhece e ganhe selos: castelos, igrejas, cervejarias, explorador de bairros…
+114|Noitada praguense
+115|🍺 Cervejarias e noite
+116|Sem estação perto: melhor a pé ou de bonde
+117|O que você procura? Cerveja, castelo, café, jazz…
+118|Ex.: Castelo, Ponte Carlos, Vyšehrad…
+119|Ex.: Malá Strana, Vinohrady, Žižkov…
+120|Ex.: Ryanair, Iberia, Lufthansa…
+121|Coroa tcheca
+122|coroas tchecas
+123|Valor em coroas tchecas
+124|Até o centro (Cidade Velha)
+125|Do aeroporto Václav Havel (PRG)
+126|Aeroporto Václav Havel de Praga
+127|Ônibus e metrô até o centro
+128|Site oficial do transporte de Praga
+129|Trens da estação central
+130|Ferrovias Tchecas
+131|Dá para ir ao centro de ônibus até o metrô, num ônibus direto até a estação central ou de táxi.
+132|O bilhete comum de transporte vale no ônibus e no metrô.
+133|No aeroporto, troque o mínimo: as casas de câmbio de lá costumam pagar menos.
+134|Se pegar táxi, use a fila oficial ou peça por app.
+135|As três principais operadoras vendem chips nas lojas.
+136|Muitos cafés e hotéis têm Wi-Fi grátis.
+137|A moeda é a coroa tcheca: muitas lojas não aceitam euros ou aceitam com câmbio ruim.
+138|Saque em caixas de bancos e evite os caixas avulsos das áreas turísticas.
+139|Se o caixa ou a maquininha oferecer cobrar na sua moeda, escolha pagar em coroas.
+140|Site oficial do transporte integrado
+141|O bilhete vale por tempo em metrô, bonde e ônibus, com baldeações.
+142|O bilhete de papel deve ser validado assim que você embarca ou entra no metrô.
+143|Bilhetes, metrô, bondes
+144|Para circular em Praga não é preciso. Serve para percorrer a Boêmia e chegar a castelos com pouco transporte.
+145|Dirige-se pela direita, como na Argentina.
+146|As rodovias são pagas com uma vinheta eletrônica: confirme se o carro tem.
+147|No centro é difícil estacionar: leia bem as placas ou use um estacionamento.
+148|O app oficial do transporte: bilhetes e trajetos.
+149|Mapas tchecos muito detalhados, também offline.
+150|Táxis na cidade, com preço antes de pedir.
+151|Para viajar para fora de Praga
+152|Horários e conexões de trens e ônibus em todo o país.
+153|O app das Ferrovias Tchecas: bilhetes e atrasos.
+154|Delivery de comida e supermercado.
+155|PID: mudanças no transporte
+156|Interrupções, desvios e obras no metrô, bondes e ônibus.
+157|Trens e novidades do serviço. Em inglês.
+158|Greves (stávka) e manifestações (demonstrace) no noticiário do dia.
+159|Prague City Tourism
+160|Teatro Nacional: programação
+161|Praga tem um único aeroporto, o Václav Havel (PRG), com dois terminais. Veja de qual sai seu voo: depende de o destino estar dentro ou fora do espaço Schengen.
+162|Cumprimento ao entrar em qualquer loja
+163|Por favor, e também "de nada"
+164|💳 Como pagar em coroas e evitar câmbio ruim
+165|🎫 Como funcionam os bilhetes do transporte
+166|Prague City Tourism (Cidade Velha)
+167|Prague City Tourism (Rytířská)
+168|Informações turísticas (Malá Strana)
+169|Polícia tcheca (Bartolomějská)
+170|Em caso de urgência, ligue 158 ou 112.
+171|Polícia tcheca (Můstek)
+172|Polícia tcheca (Malá Strana)
+173|Nemocnice Na Františku
+174|Em caso de urgência, ligue 155 ou 112.
+175|Hospital ao pé de Petřín (São Carlos Borromeu)
+176|Fakultní nemocnice Královské Vinohrady
+177|Aeroporto Václav Havel (PRG)
+178|Chega-se ao centro de ônibus e metrô ou de táxi.
+179|Estação central (Praha hlavní nádraží)
+180|Terminal rodoviário de Florenc
+181|Farmácias no mapa
+182|Busca farmácias perto de você (lékárna).
+183|Embaixada da Colômbia: buscar
+184|Busca no mapa a embaixada que atende você.
+185|Cem torres
+186|3 igrejas ou sinagogas
+187|Igrejas e sinagogas
+188|Mesa tcheca
+189|2 lugares de cozinha tcheca
+190|Cozinha tcheca
+191|Na zdraví
+192|2 cervejarias ou tabernas
+193|Cervejarias e tabernas
+194|Praguense honorário
+195|Adaptador de tomada tipo E (230 V)
+196|Reservar com antecedência as salas de concerto que você não quer perder
+197|Escolher como sair do aeroporto: ônibus e metrô, ou táxi
+198|Comprar um passe de transporte se for se deslocar muito
+199|Levar calçado confortável para os paralelepípedos
+200|Cafés e doces
+201|Cervejarias
+202|Castelo e Malá Strana
+203|Cidade Velha e Cidade Nova
+204|Segunda-feira de Páscoa
+205|É feriado: supermercados e lojas grandes costumam fechar.
+206|Primeiro de maio em Petřín
+207|Segundo a tradição, os casais se beijam sob uma árvore florida, junto à estátua do poeta Mácha.
+208|Primavera de Praga
+209|O grande festival de música clássica da cidade.
+210|28 de setembro
+211|Dia de São Venceslau
+212|Feriado nacional em homenagem ao padroeiro do país.
+213|Um fim de semana de outubro
+214|Signal Festival
+215|Projeções e instalações de luz em prédios do centro, Vinohrady e Karlín.
+216|17 de novembro
+217|Revolução de Veludo
+218|1989 é lembrado com atos e velas na avenida Národní.
+219|A grande árvore e as barracas na Praça da Cidade Velha e na Praça Venceslau.
+220|Vchod · Východ
+221|Otevřeno · Zavřeno
+222|Nástupiště
+223|Plataforma.
+224|Potraviny · Večerka · Trafika
+225|Mercearia, mercearia que fecha tarde e banca-tabacaria.
+226|Ligue para o 112 ou o 155.
+227|Procure a placa Lékárna. À noite só algumas abrem.
+228|Castelos e palácios
+229|O grande conjunto do castelo, com pátios, palácios e a catedral, sede do presidente do país.
+230|Vá cedo: na alta temporada há fila no controle de segurança.
+231|Pražský hrad
+232|A catedral gótica dentro do castelo, a mais importante do país.
+233|Repare nos vitrais, entre eles o de Alfons Mucha.
+234|A residência original dos reis da Boêmia, com o Salão Vladislav e suas abóbadas.
+235|Costuma fazer parte do circuito do castelo: veja o que seu ingresso inclui.
+236|Uma rua de casinhas coloridas dentro do castelo, onde Franz Kafka morou por um tempo.
+237|Fica lotada: melhor ir perto da abertura ou no fim da tarde.
+238|Zlatá ulička
+239|Kafka
+240|Um palácio do castelo com coleção de arte, partituras originais de Beethoven e vista da cidade.
+241|Costumam oferecer concertos ao meio-dia.
+242|Um santuário barroco com claustro, um tesouro e um carrilhão.
+243|Fica a poucos passos do castelo e de Strahov.
+244|Loreta
+245|Um mosteiro no alto com duas famosas salas de biblioteca e uma pinacoteca.
+246|Desça a pé em direção a Petřín para ver a cidade do alto.
+247|A coleção de mestres antigos da Galeria Nacional, junto à praça do castelo.
+248|Costuma fechar às segundas.
+249|Galeria Nacional
+250|Praças e pontes
+251|A ponte medieval com estátuas barrocas que liga a Cidade Velha a Malá Strana.
+252|Ao amanhecer, caminha-se quase sozinho.
+253|Karlův most
+254|A grande igreja barroca que domina a praça de Malá Strana.
+255|É possível subir ao campanário para ver os telhados.
+256|cúpula
+257|A pequena imagem venerada na igreja de Santa Maria da Vitória.
+258|Entre em silêncio: é uma igreja em uso.
+259|Pražské Jezulátko
+260|Um muro coberto de grafites e mensagens inspirado em John Lennon, perto de um canal com roda de moinho.
+261|Fica a um passo da Ponte Carlos.
+262|Lennon
+263|Uma ilha tranquila com praça, gramado e vista da Ponte Carlos.
+264|Bom lugar para descansar ao meio-dia.
+265|Kampa
+266|Um museu de arte moderna da Europa Central às margens do rio Moldava.
+267|O jardim de esculturas pode ser visitado à parte.
+268|A vida e a obra de Kafka, com cartas, fotos e ambientes escuros.
+269|Na porta há uma fonte de David Černý.
+270|O jardim barroco do Palácio Wallenstein, hoje sede do Senado, com pavões.
+271|Abre na temporada: no inverno costuma estar fechado.
+272|Valdštejnská zahrada
+273|Uma colina verde com pomares, trilhas e vista de toda a cidade.
+274|Suba de funicular ou a pé a partir de Újezd.
+275|Uma torre de ferro parecida com uma pequena torre Eiffel, no alto de Petřín.
+276|Em dia claro, dá para ver muito longe.
+277|A praça principal, cercada de edifícios góticos, renascentistas e barrocos.
+278|Cuide dos seus pertences nas aglomerações.
+279|Staroměstské náměstí
+280|O relógio medieval da Antiga Prefeitura, com figuras que desfilam quando muda a hora.
+281|É possível subir à torre da prefeitura com ingresso.
+282|Orloj
+283|A igreja gótica das duas torres pontiagudas sobre a praça.
+284|A entrada fica atrás dos prédios da praça.
+285|Týn
+286|Um edifício art nouveau com sala de concertos, café e restaurantes decorados.
+287|As visitas guiadas mostram salões que não se veem do café.
+288|Obecní dům
+289|Uma das antigas portas da cidade, que separa a Cidade Velha da Nova.
+290|Do alto veem-se os telhados do centro.
+291|Prašná brána
+292|Um enorme conjunto histórico com uma sala de biblioteca barroca e uma torre astronômica.
+293|A visita é guiada: reserve na alta temporada.
+294|Um auditório neorrenascentista, casa da Filarmônica Tcheca.
+295|A estátua de Dvořák está na praça em frente.
+296|Filarmônica
+297|O primeiro edifício gótico de Praga, com arte medieval da Galeria Nacional.
+298|Os jardins são tranquilos.
+299|Anežský klášter
+300|arte medieval
+301|Vidro, cerâmica, móveis e design em um palácio em frente ao cemitério judaico.
+302|Móveis e arte cubista na Casa da Virgem Negra.
+303|No mesmo prédio fica o café Grand Café Orient.
+304|Virgem Negra
+305|Uma sinagoga de estilo mourisco, muito decorada, do Museu Judaico.
+306|O ingresso do Museu Judaico combina vários locais.
+307|Josefov
+308|A sinagoga em uso mais antiga da Europa.
+309|Os homens cobrem a cabeça.
+310|Milhares de lápides apertadas no antigo gueto, parte do Museu Judaico.
+311|Costuma fechar aos sábados.
+312|lápides
+313|Suas paredes trazem escritos os nomes das vítimas do Holocausto da Boêmia e Morávia.
+314|É um lugar de memória: visite com respeito.
+315|O grande bulevar da Cidade Nova, palco dos momentos decisivos do país.
+316|Evite trocar dinheiro nas casas de câmbio da região.
+317|Václavské náměstí
+318|O grande museu de história e ciências no fim da Praça Venceslau.
+319|A cúpula pode ser visitada com ingresso.
+320|O edifício curvo de Frank Gehry e Vlado Milunić, junto ao rio.
+321|No alto há um bar com terraço e vista.
+322|Frank Gehry
+323|Tančící dům
+324|As muralhas sobre o rio onde dizem que Praga começou, com parque e vista.
+325|Vá ao entardecer; é muito mais tranquilo que o castelo.
+326|Vyšehrad
+327|O cemitério onde descansam Dvořák, Smetana, Mucha e outros grandes tchecos.
+328|Fica ao lado da basílica.
+329|Dvořák
+330|Smetana
+331|A basílica neogótica de Vyšehrad, com interior muito pintado.
+332|Combine com o cemitério.
+333|neogótico
+334|Uma sinagoga colorida, de estilo mourisco com detalhes art nouveau.
+335|Costuma fechar no inverno e aos sábados.
+336|A vida na Tchecoslováquia comunista até a Revolução de Veludo.
+337|É uma boa visita para um dia de chuva.
+338|Cartazes e obras de Alfons Mucha, o grande artista da art nouveau.
+339|Confirme o endereço no site: o museu mudou de sede.
+340|Alfons Mucha
+341|art nouveau
+342|A torre com bebês gigantes engatinhando e mirantes sobre a cidade.
+343|No alto há restaurante e bar.
+344|bebês
+345|David Černý
+346|A enorme estátua equestre de Jan Žižka e um museu com terraço panorâmico.
+347|Subir a colina a pé é um belo passeio a partir de Karlín.
+348|Jan Žižka
+349|Uma igreja moderna de Jože Plečnik, com um grande relógio na torre.
+350|Na praça há feira de produtores vários dias.
+351|Plečnik
+352|Jiřího z Poděbrad
+353|Um parque em declive com uma das melhores vistas do castelo ao entardecer.
+354|No verão abre o jardim cervejeiro.
+355|Um parque com uma gruta artificial, vinhedos e terraços.
+356|É uma boa fuga do centro.
+357|vinhedo
+358|O platô verde sobre o rio, com o metrônomo gigante e vista das pontes.
+359|No verão há jardim cervejeiro.
+360|Letná
+361|metrônomo
+362|O maior parque da cidade, com lagos e muito espaço.
+363|Ideal para alugar uma bicicleta e seguir até Troja.
+364|Motos, carros, aviões e máquinas em uma coleção enorme.
+365|Muito bom para ir com crianças.
+366|A arte dos séculos XIX a XXI da Galeria Nacional em um edifício funcionalista.
+367|Reserve várias horas.
+368|Veletržní palác
+369|Um centro de arte contemporânea com um dirigível de madeira no terraço.
+370|Costuma fechar às terças.
+371|Um dos zoológicos mais bem avaliados da Europa, em Troja.
+372|Leve calçado confortável: é grande e tem subidas.
+373|Troja
+374|Um palácio barroco com jardim e esculturas, em frente ao zoológico.
+375|Abre na temporada.
+376|Jardins ao ar livre, um jardim japonês, vinhedo e estufa tropical.
+377|Combine com o zoológico.
+378|botânico
+379|Um cemitério arborizado onde está o túmulo de Franz Kafka.
+380|Os homens cobrem a cabeça; costuma fechar aos sábados.
+381|A casa de Adolf Loos, marco da arquitetura moderna.
+382|Somente com visita guiada e reserva.
+383|Adolf Loos
+384|Um refeitório self-service com pratos tchecos caseiros em pleno centro.
+385|Você recebe um tíquete na entrada: não o perca.
+386|Uma cantina moderna com pratos tchecos bem feitos e cerveja de tanque.
+387|Reserve para a noite: lota.
+388|Pratos tchecos fartos em uma ruazinha escondida perto da praça.
+389|Os ensopados são bem servidos.
+390|Uma cervejaria histórica com comida tcheca tradicional.
+391|Pergunte pela cerveja feita na casa.
+392|Uma taverna clássica onde a cerveja de Pilsen foi servida desde cedo em Praga.
+393|O pátio é lindo no verão.
+394|Pilsner
+395|Cozinha tcheca na entrada do castelo, onde se escolhe olhando as panelas. Está no Guia Michelin.
+396|O terraço tem uma vista enorme.
+397|Uma casa de cozinha tcheca incluída no Guia Michelin.
+398|Reserve antes de ir.
+399|Cozinha tcheca moderna em um hotel de Malá Strana, no Guia Michelin.
+400|O terraço dá para os telhados do bairro.
+401|Um menu-degustação inspirado em antigas receitas boêmias.
+402|Reserva-se com bastante antecedência.
+403|Cozinha europeia contemporânea focada no produto, no Guia Michelin.
+404|Restaurante junto a um vinhedo em Troja, no Guia Michelin.
+405|Combine com o zoológico ou o jardim botânico.
+406|Cozinha moderna no alto de um hotel à beira do rio, no Guia Michelin.
+407|Peça uma mesa com vista.
+408|Cozinha tradicional em uma colina de Smíchov, no Guia Michelin.
+409|Chega-se melhor de ônibus.
+410|Um café com paredes e teto de mosaicos, que também está no Guia Michelin.
+411|Olhe o teto antes de pedir.
+412|Um café histórico no primeiro andar, frequentado por Kafka, com mesas de bilhar.
+413|O café de artistas e escritores em frente ao Teatro Nacional, com vista para o castelo.
+414|Peça uma mesa junto à janela.
+415|Um café elegante com teto pintado e confeitaria própria.
+416|O café da manhã é muito procurado: vá cedo.
+417|Um café cubista na Casa da Virgem Negra.
+418|Experimente o věneček, um doce em forma de rosca.
+419|O café art nouveau da Casa Municipal.
+420|Boa parada entre a Torre da Pólvora e as compras.
+421|Um café boêmio com história, em uma rua tranquila.
+422|Ideal para descansar das multidões.
+423|Uma confeitaria tcheca clássica com salão.
+424|Experimente uma taça de sorvete ou um větrník.
+425|Confeitaria de bairro em um prédio funcionalista de Letná.
+426|Leve algo para comer no parque.
+427|Sorveteria com sabores feitos na casa.
+428|Melhor que os cones recheados para turistas.
+429|Sorvete artesanal em Vinohrady.
+430|Combine com um passeio pelos Havlíčkovy sady.
+431|Sorveteria muito querida, a um passo de Petřín.
+432|Peça um ao descer a colina.
+433|Menu vietnamita contemporâneo em um pequeno balcão, no Guia Michelin.
+434|Há poucos lugares: reserve.
+435|Cozinha asiática em mesas compartilhadas, no Guia Michelin.
+436|asiática
+437|Sopas e pratos vietnamitas a bom preço, no Guia Michelin.
+438|Costuma haver fila no almoço.
+439|Cozinha japonesa e sushi, no Guia Michelin.
+440|Reserve no balcão.
+441|Cozinha italiana com boas carnes e peixes, no Guia Michelin.
+442|Padaria e restaurante em uma fábrica reaproveitada, com cozinha tcheca moderna.
+443|O café da manhã de fim de semana é muito procurado.
+444|A cantina tcheca de Karlín, com cardápio que muda com frequência.
+445|Bom lugar para provar o gulash.
+446|Comida belga e muitas cervejas na Náměstí Míru.
+447|As panelas de mexilhões são a especialidade.
+448|Uma das tavernas mais famosas, com gente local e cerveja muito fresca.
+449|Vá antes de abrir: enche logo.
+450|Uma taverna pequena e autêntica abaixo do castelo.
+451|As mesas são compartilhadas.
+452|Um bar famoso de Žižkov, com pátio e muita personalidade.
+453|Fica ao pé da colina de Vítkov.
+454|Uma cervejaria histórica que produz a própria cerveja escura, com salões grandes.
+455|As bebidas trazidas sem pedir são cobradas: você pode recusar.
+456|cerveja escura
+457|Cervejaria de bairro com produção própria.
+458|Bom lugar longe do turismo.
+459|A cervejaria do mosteiro de Strahov, com pátio.
+460|Ideal depois da visita à biblioteca.
+461|Bares e coquetelaria
+462|Coquetelaria clássica com muitíssimos absintos e runs.
+463|Convém reservar.
+464|Um bar no porão gótico de um hotel da praça.
+465|Reserve para o fim de semana.
+466|porão
+467|Um bar temático com drinques de apresentação teatral.
+468|Peça o cardápio para escolher pelo sabor.
+469|Coquetelaria descontraída na área de bares de Žižkov.
+470|Enche tarde.
+471|Bar tiki especializado em coquetéis.
+472|A equipe fala inglês.
+473|Coquetéis, cerveja artesanal e jogos de tabuleiro em um porão.
+474|Há mesas de pebolim e dardos.
+475|Um bar de vinhos que se estende por um labirinto de porões.
+476|Siga até o fundo para encontrar mesas.
+477|porões
+478|Coquetelaria no alto do hotel Hilton, com vista para a cidade.
+479|Reserve uma mesa ao ar livre quando o tempo estiver bom.
+480|Um terraço com vista direta para a praça e o Relógio Astronômico.
+481|Peça uma mesa ao entardecer.
+482|O bar do hotel Four Seasons, à beira do rio.
+483|Vista-se com capricho.
+484|Música ao vivo e baladas
+485|Clube de jazz em um porão abobadado, com shows todas as noites.
+486|Reserve uma mesa perto do palco.
+487|Um dos clubes de jazz mais antigos da cidade.
+488|Chegue um pouco antes do show.
+489|Bar com jazz ao vivo no porão.
+490|O porão é pequeno: reserve.
+491|Shows e noites de música dos anos oitenta na galeria Lucerna.
+492|Há chapelaria: leve dinheiro vivo.
+493|Um clube com decoração de peças metálicas que se movem e várias salas.
+494|De dia também funciona como café.
+495|Espaço alternativo com shows e bares.
+496|Uma balada com história em um antigo teatro.
+497|Com o castelo iluminado e muito menos gente que de dia.
+498|Leve um agasalho: junto ao rio esfria.
+499|As torres de Týn iluminadas e a praça movimentada.
+500|A orla com bares em barcos e gente sentada à beira d'água.
+501|Fica mais animada com tempo bom.
+502|A sequência de pontes iluminadas vista do alto.
+503|Suba antes de o sol se pôr.
+504|Visitas guiadas
+505|Visita guiada pelos salões art nouveau da Casa Municipal.
+506|As vagas são poucas: reserve com antecedência.
+507|A sala barroca, a torre astronômica e a vista sobre a Ponte Carlos.
+508|As escadas da torre são íngremes.
+509|Visita aos porões românicos e à torre da prefeitura.
+510|Embaixo é fresco mesmo no verão.
+511|Visita à fábrica onde nasceu a cerveja tipo pilsen, com as adegas.
+512|Chega-se de trem; reserve a visita antes.
+513|Pilsen
+514|fábrica
+515|De barco e de bonde
+516|Aluguel de barcos a remo em frente ao Teatro Nacional.
+517|Só com tempo bom; leve um documento.
+518|A linha comum que cruza o rio e sobe até o castelo, pelo preço de um bilhete.
+519|Valide o bilhete ao embarcar e cuide da carteira.
+520|Sobe de Újezd até o topo de Petřín.
+521|Confirme antes de ir se está funcionando: passou por obras longas.
+522|Petřín
+523|O trajeto que os reis faziam na coroação, da Torre da Pólvora até o castelo.
+524|Faça cedo para cruzar a ponte com menos gente.
+525|Caminho Real
+526|por conta própria
+527|Monte um passeio entre suas obras: a cabeça giratória de Kafka, os bebês da torre de Žižkov e a fonte do Museu Kafka.
+528|A cabeça de Kafka fica atrás do shopping Quadrio.
+529|Černý
+530|A orla com bares em barcos, feiras e vista para o castelo, ideal para caminhar.
+531|Aos sábados costuma haver feira de produtores.
+532|orla do rio
+533|Passeios e aluguel de bicicletas para percorrer a cidade e arredores.
+534|Confirme no site deles antes de ir.
+535|Saídas de bicicleta de estrada e de montanha fora do circuito turístico.
+536|Um corredor local mostra o principal da cidade em ritmo de trote.
+537|Escolha a distância conforme seu ritmo.
+538|Um cruzeiro curto pelo canal da Veneza de Praga com degustação de vinhos locais.
+539|Reserve no site deles.
+540|Cruzeiro com jantar para ver a cidade iluminada a partir da água.
+541|Um cruzeiro que combina passeio pelo rio e show de jazz.
+542|Chegue um pouco antes ao píer.
+543|Na temporada dá para ir de barco do centro ao zoológico de Troja.
+544|Costuma funcionar de maio a outubro.
+545|Cruzeiros privados para o seu grupo pelo Moldava.
+546|Um roteiro sob medida com guias credenciados.
+547|Conte o que lhe interessa ao reservar.
+548|guia credenciado
+549|Passeios privados para grupos por Praga e arredores.
+550|Pergunte em que idioma é o guia.
+551|Passeio guiado que combina ônibus, barco e caminhada.
+552|Serve para se localizar no primeiro dia.
+553|Visita guiada e degustação na cervejaria de Smíchov.
+554|Confirme o idioma da visita.
+555|Vilas e cidades
+556|A capela decorada com ossos humanos, a uma hora de trem.
+557|O ingresso costuma ser combinado com a catedral.
+558|Kutná Hora
+559|A catedral gótica da antiga cidade mineradora de prata.
+560|Caminhe pela rua com estátuas até o centro.
+561|UNESCO
+562|Castelos
+563|O castelo gótico de Carlos IV sobre um bosque, muito perto de Praga de trem.
+564|Da estação há uma subida a pé.
+565|Carlos IV
+566|A residência do arquiduque Francisco Ferdinando, com coleções e parque.
+567|No inverno costuma fechar boa parte.
+568|Francisco Ferdinando
+569|Um castelo medieval em meio a bosques, menos visitado.
+570|Chega-se de trem por um vale muito bonito.
+571|A fortaleza que foi gueto e prisão durante a ocupação nazista, hoje memorial.
+572|É uma visita pesada; reserve boa parte do dia.
+573|Uma cidade com castelo e mirante onde o Moldava se junta ao Elba.
+574|É famosa por seus vinhos.
+575|rios
+576|Uma cidade medieval de conto de fadas cercada pelo rio.
+577|A viagem é longa: saia cedo ou durma uma noite.
+578|cidade medieval
+579|A cidade termal das colunatas e das fontes de água quente.
+580|Os ônibus diretos costumam ser práticos.
+581|O memorial do povoado arrasado em 1942, com jardim de rosas e estátuas das crianças.
+582|O parque é de acesso livre; o museu é pago.
+583|Um castelo sobre o rio Sázava, com visita guiada.
+584|De transporte público demora: veja as conexões.
+585|rio Sázava
+586|A cidade alemã dos palácios barrocos, acessível de trem.
+587|Leve o passaporte: há travessia de fronteira.
+588|Torres de arenito, florestas e castelos para caminhar.
+589|Aproveita-se melhor de carro ou em um tour.
+590|Excursões guiadas
+591|Excursão de dia inteiro com guia e transporte saindo de Praga.
+592|Confirme quais ingressos estão incluídos.
+593|tour de um dia
+594|Passeio sob medida com guia e transporte só para o seu grupo.
+595|Peça orçamento a empresas habilitadas.
+596|Voo panorâmico de balão sobre o sul da Boêmia.
+597|Depende do clima: deixe uma folga.
+598|Passeio organizado à cidade termal, com mirante e funicular.
+599|Compare o que cada opção inclui.
+600|Visita de um dia a outra cidade termal do norte da Boêmia.
+601|Leve roupa de banho se pretende usar as termas.
+602|Hostel moderno com quartos compartilhados e privativos.
+603|Fica a poucas paradas de bonde do centro.
+604|Hostel com móveis antigos e clima para conhecer gente.
+605|Confira a parada de bonde antes de chegar.
+606|Hostel animado com bar no subsolo.
+607|Se quer dormir cedo, escolha outro.
+608|Hostel com jardim perto da rodoviária.
+609|Hostel bem cuidado e de design na Cidade Nova.
+610|Perto do metrô I. P. Pavlova.
+611|Mistura de hotel e hostel, com bar e restaurante.
+612|Tem quartos de várias categorias.
+613|Um hotel flutuante no rio Moldava.
+614|As cabines são pequenas: peça o lado do rio.
+615|Hotel simples ao lado da Casa Dançante.
+616|Boa opção para se deslocar de bonde.
+617|Hotel pequeno numa rua tranquila de Vinohrady.
+618|Perto de Náměstí Míru.
+619|Hotel pequeno e familiar a poucos metros da praça.
+620|No centro pode haver barulho à noite.
+621|Quartos no prédio de uma cervejaria histórica.
+622|A cerveja fica embaixo.
+623|Hotel de design retrô perto do castelo.
+624|Há uma subida a partir do bonde.
+625|Hotel boutique com uma das melhores vistas da cidade.
+626|O acesso é em subida: peça traslado.
+627|Hotel de luxo à beira do rio, perto da Ponte Carlos.
+628|Peça um quarto com vista para o castelo.
+629|Hotel de luxo num antigo convento de Malá Strana.
+630|A rua é muito tranquila.
+631|Hotel barroco com spa.
+632|Fica a poucos passos da praça de Malá Strana.
+633|Hotel art nouveau do início do século XX.
+634|Fica ao lado da Casa Municipal.
+635|Hotel grande à beira do rio em Karlín.
+636|Perto da estação Florenc.
+637|A feira ao ar livre do centro, com frutas e lembranças.
+638|Feira à beira do rio com comida, pão e produtos locais.
+639|Costuma acontecer nas manhãs de sábado.
+640|Bancas de produtores na praça da igreja de Plečnik.
+641|Não acontece todos os dias.
+642|A avenida arborizada das marcas de luxo.
+643|Vale também para observar os prédios.
+644|O antigo mercado e matadouro, hoje com bancas e lojas variadas.
+645|Nos fins de semana há mais movimento.
+646|Cristal e design
+647|A tradicional casa de cristal da Boêmia.
+648|Peça que embalem para viagem.
+649|cristal da Boêmia
+650|Lojas de cristal e lembranças de design azul.
+651|Guarde o recibo.
+652|Cosméticos e artesanato tchecos, como os de cerveja.
+653|São lembranças fáceis de levar.
+654|cosméticos
+655|Sabonetes, óleos e produtos naturais feitos na Boêmia.
+656|Fica no pátio de Ungelt.
+657|Grande shopping ao lado da Torre da Pólvora.
+658|Tem praça de alimentação.
+659|Um dos maiores shoppings, junto à estação de bondes Anděl.
+660|Tem hipermercado dentro.
+661|Um prédio dos anos setenta reformado, com lojas e entretenimento.
+662|A cabeça de Kafka fica atrás.
+663|Shopping médio junto ao metrô Flora, com cinema IMAX.
+664|Prático para um dia de chuva.
+665|Minimercado de uma rede muito comum (chama-se potraviny ou večerka).
+666|Costuma fechar mais tarde que um supermercado.
+667|Minimercado em pleno centro para água e algo rápido.
+668|Mais barato que as barracas da praça.
+669|Uma večerka, a mercearia de bairro que fecha tarde.
+670|Leve dinheiro vivo por via das dúvidas.
+671|večerka
+672|Mercearia de bairro aberta até tarde, perto do rio.
+673|Serve para pequenas compras.
+674|Uma banca (trafika) onde costumam vender bilhetes de transporte.
+675|Peça o bilhete do bonde antes de embarcar.
+676|Mercearia pequena junto ao mercado de Havel.
+677|Potraviny quer dizer mantimentos.
+678|Supermercado grande no centro.
+679|Albert
+680|Supermercado na Praça Venceslau.
+681|Prático na volta para o hotel.
+682|Supermercado central com comida pronta.
+683|As garrafas podem ter vasilhame retornável.
+684|Billa
+685|Supermercado para quem se hospeda em Letná.
+686|Bom lugar para montar um piquenique.
+687|Supermercado junto ao metrô Náměstí Míru.
+688|Fecha mais tarde que as lojas pequenas.
+689|Joalheria com granada tcheca, a pedra vermelha típica do país.
+690|Peça o certificado da pedra.
+691|Joalheria tcheca de design.
+692|Guarde o comprovante.
+693|A outra loja central da casa de cristais Moser.
+694|Peças grandes podem ser enviadas: pergunte.
+695|Estádios
+696|O estádio do SK Slavia, onde a seleção também joga.
+697|Compre o ingresso no site oficial do clube.
+698|Slavia
+699|O estádio do Sparta Praga, em Letná.
+700|Evite camisas do rival na região.
+701|Sparta
+702|A grande arena coberta, com hóquei no gelo e shows.
+703|O hóquei é muito popular: reserve.
+704|Um dos maiores estádios do mundo, hoje parcialmente desativado.
+705|Piscinas e spa
+706|Um grande complexo de piscinas ao ar livre e cobertas.
+707|Leve touca e chinelos.
+708|Balneário de bairro com piscina ao ar livre.
+709|Abre na temporada de calor.
+710|Piscina coberta em Žižkov.
+711|Leve cadeado para o vestiário.
+712|Banhos em tinas de madeira com ingredientes de cerveja.
+713|É preciso reservar.
+714|Trilhas planas para correr, patinar ou pedalar.
+715|Você divide o caminho com pedestres.
+716|O caminho junto ao Moldava, rumo ao sul.
+717|Aos sábados há feira e se anda mais devagar.
+718|Um vale rochoso com trilhas e um espelho d'água para nadar no verão.
+719|Clube de golfe histórico dentro da cidade.
+720|Um campo de campeonato fora da cidade.
+721|Reserve o horário de saída.
+722|A pista de kart mais longa da Europa, segundo o local.
+723|Um túnel de vento para sentir a queda livre em local fechado.
+724|É preciso reservar e usar roupa confortável.
+725|Uma piscina coberta num prédio histórico de Malá Strana.
+726|Veja os horários para o público antes de ir.
+727|Campo de golfe à beira do rio, no sul da cidade.
+728|A grande sala dourada do Teatro Nacional, com ópera e balé.
+729|Os melhores lugares acabam rápido: compre antes.
+730|O teatro onde Mozart estreou Don Giovanni.
+731|Convém ir bem arrumado.
+732|Mozart
+733|A segunda grande casa de ópera da cidade.
+734|Tem um interior muito restaurado.
+735|Concertos da Filarmônica Tcheca numa sala histórica.
+736|Música clássica na Sala Smetana, art nouveau.
+737|Evite ingressos de vendedores de rua.
+738|Concertos de música clássica em igrejas do centro.
+739|Pode fazer frio lá dentro.
+740|Marionetes de tradição tcheca em espetáculos de ópera.
+741|O espetáculo é curto e divertido.
+742|Don Giovanni
+743|Espetáculo que mistura atores, dança e projeções.
+744|Não é preciso saber tcheco.
+745|sem idioma
+746|O teatro de luz negra, uma especialidade de Praga.
+747|luz negra
+748|Cinema e mais
+749|Um cinema antigo dentro da galeria Lucerna.
+750|Veja se o filme tem legendas em inglês.
+751|Cinema de autor no centro.
+752|Há sessões de filmes tchecos com legendas.
+753|Cinema de bairro em Letná, com bar.
+754|Tem espreguiçadeiras na primeira fileira.
+755|Sessões sob a cúpula em Stromovka.
+756|Algumas sessões têm tradução: pergunte.
+757|Uma maquete gigante de trens junto a Anděl.
+758|Ótimo com crianças.
+759|Salas para tirar fotos impossíveis.
+760|Leve o celular carregado.
+761|Um jogo de fuga cooperativo para resolver em equipe.
+762|Reserve e pergunte sobre o idioma.
+763|Uma exposição de águas-vivas com luz e som num shopping.
+764|Ideal para um momento tranquilo.
+765|A galeria art nouveau com a estátua do cavalo invertido de David Černý.
+766|É um bom refúgio quando chove.
+767|Músicos e artistas animam a ponte durante o dia.
+768|Uma moeda é sempre bem-vinda.
+769|músicos
+770|No verão os moradores se reúnem para ver o pôr do sol.
+771|Leve uma manta.
+772|O festival de música clássica mais famoso do país, em grandes salas.
+773|Os principais concertos esgotam rápido.
+774|Cervejarias e noite
+775|Um bar com terraço no alto perto do metrô Křižíkova.
+776|Chegue cedo às sextas: lota.
+777|O bar de um hotel de luxo com ambientação oriental e música.
+778|Passeios e experiências
+779|Hostels e hotéis
+780|Outros bairros
+781|Mais longe do centro
+782|Para ir e voltar no dia ou passar uma noite.
+783|O essencial se você tem só um dia.
+784|Dia 1 · manhã
+785|Dia 1 · tarde
+786|Dia 1 · noite
+787|Dia 2 · manhã
+788|Dia 2 · tarde
+789|Dia 3 · manhã
+790|Dia 3 · tarde
+791|Dia 3 · noite
+792|O melhor sem gastar com ingressos.
+793|Um dia pensado para crianças.
+794|Validar
+795|Metrô
+796|Bondes e ônibus
+797|Aeroporto
+798|Emergências (número único europeu)
+799|Polícia
+800|Ambulância
+801|O mais comum: batedores de carteira
+802|Leve só o necessário para o dia; o passaporte fica na hospedagem.
+803|Caixas eletrônicos
+804|Mesas compartilhadas
+805|Segundas-feiras
+806|Muitos museus costumam fechar às segundas.
+807|Clima e água
+808|Verão
+809|Inverno
+810|Dirige-se pela direita
+811|Como na Argentina.
+812|Café
+813|Site oficial do aeroporto
+814|Bilhetes, passes e como se deslocar
+815|Bilhetes e passes
+816|Linhas de metrô
+817|Hertz
+818|Avis
+819|Europcar
+820|Sixt
+821|Budget
+822|Se sua carteira não é da União Europeia, leve também a Permissão Internacional para Dirigir.
+823|Táxis e carros com motorista.
+824|Táxis e carros com motorista. Você vê o preço antes de pedir.
+825|Para comer
+826|Comida em casa.
+827|Para traduzir
+828|Para falar com quem não fala o seu idioma: traduz o que você diz, textos e placas com a câmera.
+829|⭐ Destaques da semana. Confirme na página antes de ir.
+830|Para pedir a conta
+831|Para pedir uma cerveja
+832|Para saber se falam inglês
+833|Para se despedir
+834|Informação turística
+835|Hospitais
+836|Consulados
+837|Aeroportos e estações
+838|Embaixada da Argentina
+839|Embaixada do Brasil
+840|Embaixada do Chile
+841|Embaixada da Espanha
+842|Embaixada da França
+843|Embaixada da Alemanha
+844|Embaixada dos Estados Unidos
+845|Embaixada do Reino Unido
+846|Embaixada do Canadá
+847|Embaixada do Japão
+848|Embaixada do Peru
+849|Embaixada do México
+850|Embaixada de Portugal
+851|Embaixada da Itália
+852|Consulado do Uruguai
+853|É um consulado honorário.
+854|Emergências: 112
+855|Número único europeu.
+856|Mercearia
+857|Banca
+858|Rato de museu
+859|Comprar um eSIM de viagem ou ativar o roaming
+860|Baixar esta guia antes de sair
+861|Clássicos da cidade
+862|Cafés históricos
+863|Passeios de um dia
+864|mercadinho
+865|Março ou abril
+866|1º de maio
+867|Maio e junho
+868|Mercados de Natal
+869|Palavras que você vai ver
+870|Entrada e saída.
+871|Aberto e fechado.
+872|Farmácia.
+873|Viaje com um seguro que cubra atendimento médico no exterior.
+874|O guia inclui lugares verificados, cada um localizado no mapa.
+875|Usamos níveis ($ a $$$$) em vez de valores porque os preços mudam com frequência. Em muitos lugares o nível é uma estimativa, e isso é indicado.
+876|gótico
+877|cervejaria
+878|Parques e mirantes
+879|arte moderna
+880|Arquitetura
+881|Guerra Fria
+882|arte contemporânea
+883|Michelin
+884|Bom lugar para o café da manhã.
+885|Reserva para o jantar.
+886|neon
+887|eletrônica
+888|Veja a programação antes de ir.
+889|Passeios noturnos
+890|Cuide dos seus pertences.
+891|bonde
+892|Reserve com antecedência.
+893|montanha
+894|Peça um orçamento com antecedência.
+895|guia
+896|Hostels
+897|Hotéis
+898|Mercados e ruas
+899|Compare os preços antes de comprar.
+900|artesanato
+901|shopping
+902|Leve sua sacola.
+903|Vê-se por fora.
+904|natação
+905|Chega-se de bonde.
+906|Consulte se recebem visitantes.
+907|túnel de vento
+908|Teatros e música
+909|Compre no site oficial.
+910|música clássica

@@ -165,7 +165,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Por favor (para pedir ayuda)": "Bitte (um Hilfe zu erbitten)",
 "Para pedir: \"Quiero esto\"": "Zum Bestellen: \"Ich möchte das\"",
 "Para pedir sin picante": "Um ohne Schärfe zu bestellen",
-"Para saber si hablan inglés": "Um zu fragen, ob man Englisch spricht",
 "En una urgencia: necesito un médico": "Im Notfall: Ich brauche einen Arzt",
 "💳 Cómo pagar y qué tarjeta de transporte usar": "💳 Wie du bezahlst und welche Fahrkarte du nutzt",
 "🚇 Cómo moverte en metro y en Grab": "🚇 So kommst du mit Metro und Grab herum",

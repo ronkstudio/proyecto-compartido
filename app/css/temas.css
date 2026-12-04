@@ -938,3 +938,46 @@
 :root[data-ciudad="tokio"] .hero h1 { letter-spacing: .03em; }
 /* Ciudad de México: Bree Serif viene en un solo grosor; no se inventa negrita. */
 :root[data-ciudad="cdmx"] { font-synthesis: none; }
+
+/* Praga (tarjeta #312): tejados de terracota, oro de las cúpulas y azul del Moldava, con las torres en punta. */
+:root[data-ciudad="praga"] {
+  --accent: #8f2f20;
+  --accent-ink: #ffffff;
+  --bg: #f8f4ec;
+  --brand: #1f2a44;
+  --hero-bg: linear-gradient(180deg, #131c33 0%, #2b3560 45%, #6a3448 72%, #9a3b22 100%);
+  --hero-glow: radial-gradient(circle, rgba(232, 184, 84, .40), rgba(232, 184, 84, 0) 64%);
+  --hero-motif: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='40' viewBox='0 0 36 40' fill='none' stroke='%23fff' stroke-width='1.2'%3E%3Cpath d='M4 40V20L8 6L12 20V40M8 6V2M22 40V26L28 14L34 26V40M28 14V10M25 26V18L26 16M31 26V18L30 16'/%3E%3C/svg%3E");
+  --hero-motif-op: .13;
+  --hero-motif-size: 36px 40px;
+  --hero-shadow: rgba(31, 42, 68, .32);
+  --ink: #1d2030;
+  --ink-2: #44475a;
+  --ink-3: #646779;
+  --line: #e6ddcc;
+  --radius: 3px;
+  --serif: "Cormorant Garamond", Georgia, serif;
+  --shadow: 0 2px 0 rgba(31, 42, 68, .14), 0 6px 16px rgba(31, 42, 68, .10);
+  --sun: #e8b854;
+  --sun-ink: #33220a;
+  --surface: #fffdf8;
+  --surface-2: #f0e9da;
+}
+@media (prefers-color-scheme: dark) {
+  :root[data-ciudad="praga"] {
+    --accent: #ff9b82;
+    --accent-ink: #3a0e05;
+    --bg: #10131e;
+    --brand: #0c1020;
+    --hero-bg: linear-gradient(180deg, #070b17 0%, #151c38 45%, #3d1d2c 72%, #6b2917 100%);
+    --hero-glow: radial-gradient(circle, rgba(232, 184, 84, .30), rgba(232, 184, 84, 0) 64%);
+    --hero-shadow: rgba(0, 0, 0, .5);
+    --ink: #f1ede3;
+    --ink-2: #cfcabc;
+    --ink-3: #a7a294;
+    --line: #2b3044;
+    --shadow: 0 2px 0 rgba(0, 0, 0, .4), 0 6px 16px rgba(0, 0, 0, .35);
+    --surface: #181c2a;
+    --surface-2: #222738;
+  }
+}

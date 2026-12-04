@@ -453,7 +453,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "La confitería más antigua de Río, de 1860, famosa por sus pasteles portugueses.": "里约最古老的甜品店，创于1860年，以葡式点心闻名。",
 "Probá el pastel de nata.": "尝尝葡式蛋挞。",
 "Una panadería y almacén gourmet con sándwiches y desayunos en la vereda.": "面包店兼美食杂货铺，可在人行道上吃三明治和早餐。",
-"Buen lugar para desayunar.": "吃早餐的好地方。",
 "Un café de barrio con desayunos, tortas y buen café, a una cuadra de la playa.": "离海滩一个街区的社区咖啡馆，有早餐、蛋糕和好咖啡。",
 "Ideal antes de la playa.": "去海滩前来正好。",
 "Sándwiches de lomo con ananá a la parrilla, abierto hasta la madrugada desde 1955.": "1955年开业，营业到凌晨的烤牛肉菠萝三明治店。",

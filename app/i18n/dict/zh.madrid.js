@@ -293,7 +293,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Recuerda el levantamiento de 1808 contra Napoleón, con actos en la Puerta del Sol y en Malasaña.": "纪念1808年反抗拿破仑的起义，在太阳门和马拉萨尼亚有活动。",
 "15 de mayo": "5月15日",
 "La fiesta del patrono de Madrid: gente vestida de chulapo, verbenas, conciertos y romería en la pradera de San Isidro.": "马德里主保圣人节：人们穿传统服装，有街头舞会、音乐会和在圣伊西德罗草地的朝圣野餐。",
-"Mayo y junio": "五月和六月",
 "Cientos de casetas de librerías y editoriales en el Retiro, con autores firmando libros.": "丽池公园里数百个书店和出版社的摊位，有作家签售。",
 "Principios de julio": "七月初",
 "Orgullo Madrid": "马德里骄傲节",

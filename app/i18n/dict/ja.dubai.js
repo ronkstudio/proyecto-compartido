@@ -258,7 +258,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Museo dedicado al poeta Al Oqaili, en su antigua casa construida en 1923 en el borde del Zoco de las Especias. El nivel de precio es una estimación.": "詩人アル・オカイリを記念した博物館で、1923年に建てられた彼の旧居にあり、スパイス・スークのはずれに位置しています。価格帯は目安です。",
 "Se combina con el Zoco de las Especias.": "スパイス・スークと一緒に回るのがおすすめです。",
 "Edificio histórico a orillas del Creek, en Al Shindagha, que fue residencia del jeque Saeed bin Maktoum, antiguo gobernante de Dubái. El nivel de precio es una estimación.": "クリーク沿いのアル・シンダガにある歴史的建築で、ドバイの元統治者シェイク・サイード・ビン・マクトゥームの邸宅でした。価格帯は目安です。",
-"casa histórica": "歴史的な邸宅",
 "Lugar de culto de la comunidad hindú de Dubái, en Jebel Ali. El nivel de precio es una estimación: se visita sin entrada.": "ドバイのヒンドゥー教徒コミュニティの礼拝所で、ジェベル・アリにあります。価格帯は目安で、入場券なしで見学できます。",
 "Vestite con respeto y confirmá en el lugar las normas de visita.": "敬意のある服装を心がけ、見学のルールは現地で確認してください。",
 "Parroquia católica del Vicariato Apostólico del Sur de Arabia, una de las dos iglesias católicas de Dubái. El nivel de precio es una estimación.": "南アラビア使徒座代理区のカトリック教会で、ドバイに2つあるカトリック教会の一つです。価格帯は目安です。",

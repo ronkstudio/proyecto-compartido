@@ -293,7 +293,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Recuerda el levantamiento de 1808 contra Napoleón, con actos en la Puerta del Sol y en Malasaña.": "1808年のナポレオンに対する蜂起を記念。プエルタ・デル・ソルとマラサーニャで式典。",
 "15 de mayo": "5月15日",
 "La fiesta del patrono de Madrid: gente vestida de chulapo, verbenas, conciertos y romería en la pradera de San Isidro.": "マドリードの守護聖人の祭り。伝統衣装チュラポ姿の人々、夜祭り、コンサート、サン・イシドロの草原での巡礼。",
-"Mayo y junio": "5月と6月",
 "Cientos de casetas de librerías y editoriales en el Retiro, con autores firmando libros.": "レティーロに書店や出版社の屋台が何百も並び、作家のサイン会も。",
 "Principios de julio": "7月初め",
 "Orgullo Madrid": "マドリード・プライド",

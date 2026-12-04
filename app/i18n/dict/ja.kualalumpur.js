@@ -165,7 +165,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Por favor (para pedir ayuda)": "お願いします（助けを求めるとき）",
 "Para pedir: \"Quiero esto\"": "注文するとき：「これをください」",
 "Para pedir sin picante": "辛くしないでと頼むとき",
-"Para saber si hablan inglés": "英語が話せるか聞くとき",
 "En una urgencia: necesito un médico": "緊急時：医者が必要です",
 "💳 Cómo pagar y qué tarjeta de transporte usar": "💳 支払い方法と使うべき交通カード",
 "🚇 Cómo moverte en metro y en Grab": "🚇 地下鉄とGrabでの移動方法",
