@@ -377,7 +377,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "La gran plaza de mercado: frutas exóticas, flores, comida típica y jugos.": "The great market hall: exotic fruit, flowers, typical food and juices.",
 "Andá temprano y probá frutas que no conocés.": "Go early and try fruit you've never had.",
 "Una plaza de barrio famosa por sus cocinas de mujeres que hacen ajiaco y comida del Pacífico.": "A neighbourhood market hall famous for its kitchens run by women cooking ajiaco and Pacific-coast food.",
-"Andá al mediodía.": "Go at midday.",
 "Un mercado de barrio con cocinas y frutas en Usaquén.": "A neighbourhood market with kitchens and fruit in Usaquén.",
 "Combinalo con el mercado de pulgas.": "Combine it with the flea market.",
 "Una plaza de mercado popular con comida barata y frutas.": "A popular market hall with cheap food and fruit.",

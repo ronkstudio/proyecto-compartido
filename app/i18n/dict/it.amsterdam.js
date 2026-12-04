@@ -539,7 +539,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Llegá con el ferry gratis hasta NDSM.": "Arriva con il traghetto gratuito fino al NDSM.",
 "Un restaurante enorme dentro de una vieja estación de bombeo de agua, con techos altísimos.": "Un enorme ristorante dentro una vecchia stazione di pompaggio dell'acqua, con soffitti altissimi.",
 "Buen lugar para grupos y familias.": "Buon posto per gruppi e famiglie.",
-"Cocina de mercado": "Cucina di mercato",
 "Cocina de estación con productos holandeses, en un barrio fuera del circuito turístico.": "Cucina di stagione con prodotti olandesi, in un quartiere fuori dal circuito turistico.",
 "Probá el menú de varios pasos.": "Prova il menù degustazione.",
 "Pescados y mariscos frescos, cerca del Museumplein, con mostrador a la vista.": "Pesce e frutti di mare freschi vicino al Museumplein, con bancone a vista.",

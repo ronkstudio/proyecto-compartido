@@ -157,7 +157,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "2 templos, mezquitas o iglesias": "2 templi, moschee o chiese",
 "Mesa coreana": "Tavola coreana",
 "3 lugares de cocina coreana": "3 locali di cucina coreana",
-"Cocina coreana": "Cucina coreana",
 "Seulense honorario": "Cittadino onorario di Seul",
 "Revisar en la web oficial del gobierno si necesitás visa, K-ETA o tarjeta de llegada según tu pasaporte": "Controllare sul sito ufficiale del governo se ti servono visto, K-ETA o carta d'arrivo in base al tuo passaporto",
 "Llevar ropa según la estación: veranos calurosos e inviernos fríos": "Portare abiti adatti alla stagione: estati calde e inverni freddi",

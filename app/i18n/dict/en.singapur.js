@@ -378,7 +378,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un puerto deportivo en Keppel Bay.": "A marina at Keppel Bay.",
 "Un club náutico en West Coast.": "A yacht club on West Coast.",
 "Consultá si reciben visitantes y qué salidas ofrecen.": "Ask whether they welcome visitors and what outings they offer.",
-"club náutico": "sailing club",
 "Reserva natural cerca del centro geográfico de la isla, en la ladera del cerro Bukit Timah, el punto natural más alto del país.": "Nature reserve near the island's geographic centre, on the slopes of Bukit Timah Hill, the country's highest natural point.",
 "Llevá agua, repelente y calzado cerrado: hace calor y humedad.": "Bring water, insect repellent and closed shoes: it's hot and humid.",
 "Reserva en el noroeste de la isla, la primera de humedales declarada del país; es escala de aves migratorias.": "Reserve in the northwest of the island, the country's first designated wetland reserve; it is a stopover for migratory birds.",

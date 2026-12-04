@@ -539,7 +539,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Llegá con el ferry gratis hasta NDSM.": "Get there on the free ferry to NDSM.",
 "Un restaurante enorme dentro de una vieja estación de bombeo de agua, con techos altísimos.": "A huge restaurant inside an old water pumping station, with very high ceilings.",
 "Buen lugar para grupos y familias.": "A good place for groups and families.",
-"Cocina de mercado": "Market-led cooking",
 "Cocina de estación con productos holandeses, en un barrio fuera del circuito turístico.": "Seasonal cooking with Dutch produce, in a neighbourhood off the tourist trail.",
 "Probá el menú de varios pasos.": "Try the tasting menu.",
 "Pescados y mariscos frescos, cerca del Museumplein, con mostrador a la vista.": "Fresh fish and seafood near Museumplein, with an open counter.",

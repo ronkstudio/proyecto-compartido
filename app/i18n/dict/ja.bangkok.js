@@ -173,7 +173,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "220 V. Los enchufes aceptan dos patas planas o redondas, y muchos también tres patas. Llevá un adaptador universal.": "220V。コンセントは平型・丸型の2ピンに対応し、3ピン対応も多い。マルチ変換プラグを持っていこう。",
 "El agua de la canilla no se toma: comprá agua embotellada. El hielo de los bares y restaurantes es de fábrica y en general es seguro.": "水道水は飲めないのでボトルの水を買おう。バーやレストランの氷は工場製で、たいてい安全です。",
 "Se habla tailandés. En los lugares turísticos se habla inglés básico. En cada ficha de esta guía está el nombre del lugar en tailandés, para mostrarlo.": "公用語はタイ語。観光地では簡単な英語が通じます。このガイドの各スポットにはタイ語名があるので見せましょう。",
-"Alcohol": "Alcohol",
 "Hay horas del día en que las tiendas no pueden vender alcohol, y en algunos feriados budistas no se vende en todo el país.": "店で酒を売れない時間帯があり、仏教の祝日には国内全域で販売禁止になる日もあります。",
 "Hay uno en cada esquina: agua, comida, chips de celular y cargas de la tarjeta Rabbit.": "どの角にもあって、水、食べ物、SIMカード、ラビットカードのチャージがそろいます。",
 "Fuera de Bangkok": "バンコク郊外",

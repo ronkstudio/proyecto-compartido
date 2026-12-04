@@ -173,7 +173,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "220 V. Los enchufes aceptan dos patas planas o redondas, y muchos también tres patas. Llevá un adaptador universal.": "220 V. Le prese accettano due spinotti piatti o tondi, e molte anche tre. Porta un adattatore universale.",
 "El agua de la canilla no se toma: comprá agua embotellada. El hielo de los bares y restaurantes es de fábrica y en general es seguro.": "L'acqua del rubinetto non è potabile: compra acqua in bottiglia. Il ghiaccio di bar e ristoranti è industriale e in genere sicuro.",
 "Se habla tailandés. En los lugares turísticos se habla inglés básico. En cada ficha de esta guía está el nombre del lugar en tailandés, para mostrarlo.": "Si parla thailandese. Nei luoghi turistici si parla un inglese di base. In ogni scheda di questa guida c'è il nome thailandese del posto, da mostrare.",
-"Alcohol": "Alcohol",
 "Hay horas del día en que las tiendas no pueden vender alcohol, y en algunos feriados budistas no se vende en todo el país.": "Ci sono ore del giorno in cui i negozi non possono vendere alcol, e in alcune feste buddiste non si vende in tutto il paese.",
 "Hay uno en cada esquina: agua, comida, chips de celular y cargas de la tarjeta Rabbit.": "Ce n'è uno a ogni angolo: acqua, cibo, SIM e ricariche della carta Rabbit.",
 "Fuera de Bangkok": "Fuori Bangkok",

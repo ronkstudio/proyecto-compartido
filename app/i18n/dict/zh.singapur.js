@@ -378,7 +378,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un puerto deportivo en Keppel Bay.": "吉宝湾的一处游艇码头。",
 "Un club náutico en West Coast.": "西海岸的一家游艇俱乐部。",
 "Consultá si reciben visitantes y qué salidas ofrecen.": "请咨询是否接待访客以及提供哪些出行活动。",
-"club náutico": "帆船俱乐部",
 "Reserva natural cerca del centro geográfico de la isla, en la ladera del cerro Bukit Timah, el punto natural más alto del país.": "位于全岛地理中心附近的自然保护区，坐落在全国天然最高点武吉知马山的山坡上。",
 "Llevá agua, repelente y calzado cerrado: hace calor y humedad.": "请带上水、驱蚊液，并穿包脚的鞋：天气又热又潮。",
 "Reserva en el noroeste de la isla, la primera de humedales declarada del país; es escala de aves migratorias.": "位于全岛西北部的保护区，是全国首个湿地保护区，也是候鸟的中途停歇地。",
