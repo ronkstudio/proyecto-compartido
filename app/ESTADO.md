@@ -8,6 +8,7 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 
 ## Últimos cambios
 
+- 04/12 · #316 · Santiago de Chile, ciudad 26: 232 lugares con los niveles de precio completos, kioscos y supermercados, ayuda y consulados, 111 fotos, identidad visual e intro y los 8 idiomas.
 - 04/12 · #314 · Viena, ciudad 25: 264 lugares con los niveles de precio completos, kioscos y supermercados, ayuda y consulados, 64 fotos, identidad visual e intro y los 8 idiomas.
 - 04/12 · #312 · Praga, ciudad 24: 239 lugares con los niveles de precio completos, kioscos y supermercados, ayuda y consulados, 95 fotos, identidad visual e intro y los 8 idiomas.
 - 04/12 · #310 · Kuala Lumpur, ciudad 23: 214 lugares (imperdibles, comer, noche, hoteles, mercados, kioscos, supermercados, excursiones y deportes), niveles de precio completos, ayuda y consulados, 85 fotos, identidad visual e intro y los 8 idiomas.
@@ -17,7 +18,6 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 - 03/12 · #302 · Avisos automáticos: al publicar (ahora cada hora) se arman solos avisos de clima fuerte para todas las ciudades (Open-Meteo), alertas oficiales naranja y roja (MeteoAlarm en 8 ciudades de Europa, servicio meteorológico de EE. UU. en Nueva York) y cortes o demoras graves del metro de Londres (TfL) y Nueva York (MTA). Salen como cartel en Inicio e Info, traducidos, y vencen solos. Script: herramientas/armar-avisos.ps1.
 - 03/12 · #296 · Hong Kong, ciudad 21: 221 lugares (imperdibles, comer, noche, hoteles, mercados, kioscos, supermercados, islas, senderos), niveles de precio completos, ayuda y consulados, 124 fotos, diseño e intro propios y los 8 idiomas.
 - 03/12 · #297 · Apps útiles: los traductores (Google Traductor, Papago, Pleco, DeepL) quedan en su propio grupo "Para traducir", separados de WhatsApp y LINE; Google Traductor se suma en Ámsterdam, Lisboa, Londres, París, Río y Roma y explica que sirve para hablar con quien no habla tu idioma.
-- 03/12 · #284 · Ciudad de México, ciudad 20: 236 lugares con ubicación (imperdibles, comer, noche, hoteles, mercados, tiendas de abarrotes, supermercados, excursiones y deportes), 102 fotos revisadas, ayuda, embajadas, Info completa, identidad visual e intro y 8 idiomas.
 
 ## Decidido
 
@@ -69,6 +69,7 @@ Todas tienen la misma estructura: lugares en 9 categorías, mapa con puntos de a
 | Hong Kong (`hongkong`) | 221 | Agenda fija | `docs/fuentes-hongkong.md` | Fotos de 97 lugares; estaciones de metro; precios estimados (varios bares y deportes salen solo del mapa); celular real |
 | Milán (`milan`) | 222 | Agenda fija | `docs/fuentes-milan.md` | Fotos de 88 lugares; precios estimados; consulados sin confirmar en sus webs; celular real |
 | Kuala Lumpur (`kualalumpur`) | 214 | Agenda fija | `docs/fuentes-kualalumpur.md` | Fotos de 129 lugares; niveles de precio estimados; meses de las fiestas lunares a confirmar cada año; celular real |
+| Santiago de Chile (`santiago`) | 232 | Agenda fija | `docs/fuentes-santiago.md` | Fotos de 111 lugares; niveles de precio estimados; celular real |
 | Viena (`viena`) | 264 | Agenda fija | `docs/fuentes-viena.md` | Fotos de 64 lugares; niveles de precio estimados; avisos del clima sin probar con una alerta real; celular real |
 | Praga (`praga`) | 239 | Agenda fija | `docs/fuentes-praga.md` | Fotos de 95 lugares; niveles de precio estimados; embajada de Colombia como búsqueda en el mapa; avisos del clima sin probar con una alerta real; celular real |
 
