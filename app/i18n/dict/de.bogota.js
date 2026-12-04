@@ -523,8 +523,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Estación de policía": "Polizeistation",
 "Tienda de barrio o minimercado: bebidas, snacks y lo básico, casi en cada esquina.": "Laden im Viertel oder Minimarkt: Getränke, Snacks und das Nötigste, fast an jeder Ecke.",
 "Probá las frutas colombianas que no conocés: lulo, granadilla, maracuyá, pitahaya.": "Probier kolumbianische Früchte, die du nicht kennst: Lulo, Granadilla, Maracuja, Pitahaya.",
-"Visitas guiadas sin costo en el museo de la policía; las salas más buscadas cuentan la persecución de Pablo Escobar.": "Kostenlose Führungen im Polizeimuseum; die beliebtesten Säle erzählen von der Jagd auf Pablo Escobar.",
-"Queda a pocas cuadras de la Plaza de Bolívar.": "Nur wenige Blocks von der Plaza de Bolívar entfernt.",
 "La capital de Boyacá, fundada en 1539, con una plaza grande y muchas iglesias coloniales. Es la capital de departamento más alta del país.": "Die 1539 gegründete Hauptstadt von Boyacá mit einem großen Platz und vielen Kolonialkirchen. Sie ist die höchstgelegene Departamento-Hauptstadt des Landes.",
 "Llevá abrigo: está más alta que Bogotá.": "Nimm warme Kleidung mit: Es liegt höher als Bogotá.",
 "El pueblo de Boyacá conocido como la capital artesanal de Colombia, por su cerámica y sus objetos de barro.": "Der Ort in Boyacá, der wegen seiner Keramik und Tonwaren als Kunsthandwerkshauptstadt Kolumbiens gilt.",
@@ -533,8 +531,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Está cerca de Tunja: conviene verlos el mismo día.": "Liegt nahe Tunja: am besten am selben Tag besichtigen.",
 "Una casa enorme hecha a mano con arcilla cocida al sol, obra del arquitecto Octavio Mendoza.": "Ein riesiges, von Hand aus sonnengebranntem Ton gebautes Haus des Architekten Octavio Mendoza.",
 "Sumala a un día en Villa de Leyva.": "Plane es bei einem Tag in Villa de Leyva mit ein.",
-"Un hotel con habitaciones con cocina, comedor y minibar, en la zona de la avenida a El Dorado.": "Ein Hotel mit Zimmern mit Küche, Essbereich und Minibar, nahe der Allee zum Flughafen El Dorado.",
-"Práctico para eventos y para el aeropuerto.": "Praktisch für Veranstaltungen und für den Flughafen.",
-"La tienda de la marca francesa de lujo, en plena zona de compras caras.": "Das Geschäft der französischen Luxusmarke mitten im teuren Einkaufsviertel.",
-"Está a pasos del Centro Andino y la Zona T.": "Nur wenige Schritte vom Centro Andino und der Zona T entfernt."
+"Un hotel con habitaciones con cocina, comedor y minibar, en la zona de Quinta Paredes.": "Ein Hotel mit Zimmern mit Küche, Essbereich und Minibar im Viertel Quinta Paredes.",
+"Antes de reservar, mirá en el mapa a qué distancia queda de lo que querés visitar.": "Schau vor dem Buchen auf der Karte, wie weit es zu deinen Zielen ist."
 });

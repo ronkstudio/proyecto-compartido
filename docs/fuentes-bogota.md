@@ -59,9 +59,10 @@ Salen de OpenStreetMap (buscador Nominatim, comercios con shop=convenience, kios
 
 ## Opciones por precio (tarjeta #342, 4/12/2026)
 
-Se sumaron 7 lugares.
+Se sumaron 5 lugares.
 
 - Datos: Wikivoyage (fichas de Bogotá, Tunja y Villa de Leyva) y Wikipedia en español e inglés (Tunja, Ráquira, Puente de Boyacá), leídas el 4/12/2026.
-- Ubicación: OpenStreetMap (Nominatim); el Museo de la Policía usa el punto de Wikivoyage.
-- Niveles: gratis, pueblos y monumento al aire libre y visitas guiadas del museo; $$, Casa Terracota y Hotel Santafé Real (montos de Wikivoyage, comparados con los lugares ya cargados); $$$$, Louis Vuitton (marca de lujo).
-- Siguen con menos de 3 (se buscó en Wikivoyage): imperdibles $$ y $$$; noche gratis, $ y $$$$; tours $, $$$ y $$$$; excursiones $$$ y $$$$; compras gratis y $$$; deporte $, $$, $$$ y $$$$; entretenimiento gratis, $$$ y $$$$.
+- Ubicación: OpenStreetMap (Nominatim).
+- Niveles: gratis, Tunja, Ráquira y el Puente de Boyacá (recorrerlos no pide entrada; Guatavita y Villa de Leyva quedan en su nivel anterior); $$, Casa Terracota y Hotel Santafé Real (montos de Wikivoyage, comparados con los lugares ya cargados).
+- Quedaron afuera el Museo de la Policía como visita guiada y la tienda Louis Vuitton (está dentro del Centro Andino, ya cargado, y no hay fuente de nivel).
+- Siguen con menos de 3 (solo se buscó en Wikivoyage): imperdibles $$ y $$$; noche gratis, $ y $$$$; tours gratis, $, $$$ y $$$$; excursiones $$$ y $$$$; compras gratis, $$$ y $$$$; deporte $, $$, $$$ y $$$$; entretenimiento gratis, $$$ y $$$$.

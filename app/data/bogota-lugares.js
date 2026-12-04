@@ -164,13 +164,11 @@
     ["compras", "Supermercados", "Olímpica (Avenida Jiménez)", "La Candelaria", "Avenida Jiménez", 1, "Supermercado para comprar comida, bebidas y cosas para cocinar en tu alojamiento.", "Para armar el desayuno o cocinar algo simple en tu alojamiento.", ["supermercado","comida"]],
     ["compras", "Supermercados", "Olímpica Calle 63", "Chapinero", "Avenida Calle 63 # 16-13", 1, "Supermercado para comprar comida, bebidas y cosas para cocinar en tu alojamiento.", "Probá las frutas colombianas que no conocés: lulo, granadilla, maracuyá, pitahaya.", ["supermercado","comida"]],
     /* Opciones por precio (tarjeta #342, 4/12/2026) */
-    ["tours", "Visita guiada", "Visita al Museo Histórico de la Policía", "La Candelaria", "Calle 9 # 9-27", 0, "Visitas guiadas sin costo en el museo de la policía; las salas más buscadas cuentan la persecución de Pablo Escobar.", "Queda a pocas cuadras de la Plaza de Bolívar.", ["historia","gratis","lluvia"]],
     ["escapadas", "Ciudad y pueblo", "Tunja", F, "Tunja", 0, "La capital de Boyacá, fundada en 1539, con una plaza grande y muchas iglesias coloniales. Es la capital de departamento más alta del país.", "Llevá abrigo: está más alta que Bogotá.", ["historia","gratis","clásico"]],
     ["escapadas", "Ciudad y pueblo", "Ráquira", F, "Ráquira", 0, "El pueblo de Boyacá conocido como la capital artesanal de Colombia, por su cerámica y sus objetos de barro.", "Se puede combinar con Villa de Leyva.", ["gratis","fotos"]],
     ["escapadas", "Ciudad y pueblo", "Puente de Boyacá", F, "Puente de Boyacá, Boyacá", 0, "El puente y los monumentos del campo donde la batalla del 7 de agosto de 1819 marcó la independencia.", "Está cerca de Tunja: conviene verlos el mismo día.", ["historia","gratis"]],
     ["escapadas", "Ciudad y pueblo", "Casa Terracota", F, "Villa de Leyva", 2, "Una casa enorme hecha a mano con arcilla cocida al sol, obra del arquitecto Octavio Mendoza.", "Sumala a un día en Villa de Leyva.", ["arte","fotos"]],
-    ["dormir", "Hotel", "Hotel Santafé Real", "Salitre y Simón Bolívar", "Avenida Calle 24 # 40-11", 2, "Un hotel con habitaciones con cocina, comedor y minibar, en la zona de la avenida a El Dorado.", "Práctico para eventos y para el aeropuerto.", ["económico"]],
-    ["compras", "Zona comercial", "Louis Vuitton (Zona Rosa)", "Zona Rosa y Zona T", "Carrera 11 # 82-71", 4, "La tienda de la marca francesa de lujo, en plena zona de compras caras.", "Está a pasos del Centro Andino y la Zona T.", ["lujo"]]
+    ["dormir", "Hotel", "Hotel Santafé Real", "Teusaquillo", "Avenida Calle 24 # 40-11", 2, "Un hotel con habitaciones con cocina, comedor y minibar, en la zona de Quinta Paredes.", "Antes de reservar, mirá en el mapa a qué distancia queda de lo que querés visitar.", ["lluvia"]]
   ];
 
   /* Barrios que se ofrecen en el filtro de Explorar (los más visitados). */

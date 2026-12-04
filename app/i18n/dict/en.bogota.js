@@ -523,8 +523,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Estación de policía": "Police station",
 "Tienda de barrio o minimercado: bebidas, snacks y lo básico, casi en cada esquina.": "Neighborhood tienda or minimarket: drinks, snacks and the basics, on almost every corner.",
 "Probá las frutas colombianas que no conocés: lulo, granadilla, maracuyá, pitahaya.": "Try Colombian fruits you've never had: lulo, granadilla, passion fruit, pitahaya.",
-"Visitas guiadas sin costo en el museo de la policía; las salas más buscadas cuentan la persecución de Pablo Escobar.": "Free guided visits at the police museum; the most popular rooms tell the story of the hunt for Pablo Escobar.",
-"Queda a pocas cuadras de la Plaza de Bolívar.": "It is a few blocks from Plaza de Bolívar.",
 "La capital de Boyacá, fundada en 1539, con una plaza grande y muchas iglesias coloniales. Es la capital de departamento más alta del país.": "The capital of Boyacá, founded in 1539, with a large square and many colonial churches. It is the highest departmental capital in the country.",
 "Llevá abrigo: está más alta que Bogotá.": "Bring warm clothes: it is higher than Bogotá.",
 "El pueblo de Boyacá conocido como la capital artesanal de Colombia, por su cerámica y sus objetos de barro.": "The Boyacá town known as the handicraft capital of Colombia, for its pottery and clay objects.",
@@ -533,8 +531,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Está cerca de Tunja: conviene verlos el mismo día.": "It is near Tunja: best seen on the same day.",
 "Una casa enorme hecha a mano con arcilla cocida al sol, obra del arquitecto Octavio Mendoza.": "A huge house built by hand from sun-baked clay, the work of architect Octavio Mendoza.",
 "Sumala a un día en Villa de Leyva.": "Add it to a day in Villa de Leyva.",
-"Un hotel con habitaciones con cocina, comedor y minibar, en la zona de la avenida a El Dorado.": "A hotel with rooms that have a kitchen, dining area and minibar, near the avenue to El Dorado.",
-"Práctico para eventos y para el aeropuerto.": "Handy for events and for the airport.",
-"La tienda de la marca francesa de lujo, en plena zona de compras caras.": "The French luxury brand's store, in the middle of the upscale shopping area.",
-"Está a pasos del Centro Andino y la Zona T.": "It is steps from Centro Andino and Zona T."
+"Un hotel con habitaciones con cocina, comedor y minibar, en la zona de Quinta Paredes.": "A hotel with rooms that have a kitchen, dining area and minibar, in the Quinta Paredes area.",
+"Antes de reservar, mirá en el mapa a qué distancia queda de lo que querés visitar.": "Before booking, check on the map how far it is from what you want to visit."
 });

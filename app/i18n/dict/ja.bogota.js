@@ -523,8 +523,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Estación de policía": "警察署",
 "Tienda de barrio o minimercado: bebidas, snacks y lo básico, casi en cada esquina.": "街角の商店やミニマーケット：飲み物、お菓子、日用品がそろい、ほぼどの角にもあります。",
 "Probá las frutas colombianas que no conocés: lulo, granadilla, maracuyá, pitahaya.": "知らないコロンビアの果物を試してみて：ルロ、グラナディージャ、パッションフルーツ、ピタハヤ。",
-"Visitas guiadas sin costo en el museo de la policía; las salas más buscadas cuentan la persecución de Pablo Escobar.": "警察博物館の無料ガイドツアー。人気の展示室ではパブロ・エスコバル追跡の経緯を紹介しています。",
-"Queda a pocas cuadras de la Plaza de Bolívar.": "ボリバル広場から数ブロックです。",
 "La capital de Boyacá, fundada en 1539, con una plaza grande y muchas iglesias coloniales. Es la capital de departamento más alta del país.": "1539年に築かれたボヤカ県の県都で、大きな広場とコロニアル様式の教会がたくさんあります。国内で最も標高の高い県都です。",
 "Llevá abrigo: está más alta que Bogotá.": "暖かい服を持っていきましょう。ボゴタより標高が高いです。",
 "El pueblo de Boyacá conocido como la capital artesanal de Colombia, por su cerámica y sus objetos de barro.": "陶器や土の工芸品で知られ、コロンビアの工芸の都と呼ばれるボヤカの町です。",
@@ -533,8 +531,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Está cerca de Tunja: conviene verlos el mismo día.": "トゥンハの近くなので、同じ日に回るのがおすすめです。",
 "Una casa enorme hecha a mano con arcilla cocida al sol, obra del arquitecto Octavio Mendoza.": "建築家オクタビオ・メンドーサが、天日で焼いた粘土を使い手作業で造った大きな家です。",
 "Sumala a un día en Villa de Leyva.": "ビジャ・デ・レイバを訪れる日に加えましょう。",
-"Un hotel con habitaciones con cocina, comedor y minibar, en la zona de la avenida a El Dorado.": "キッチン、食事スペース、ミニバー付きの客室があるホテルで、エルドラドへ向かう大通りの近くです。",
-"Práctico para eventos y para el aeropuerto.": "イベントや空港への移動に便利です。",
-"La tienda de la marca francesa de lujo, en plena zona de compras caras.": "高級ショッピングエリアの中心にある、フランスの高級ブランドの店です。",
-"Está a pasos del Centro Andino y la Zona T.": "セントロ・アンディーノとゾナTからすぐです。"
+"Un hotel con habitaciones con cocina, comedor y minibar, en la zona de Quinta Paredes.": "キッチン、食事スペース、ミニバー付きの客室があるホテルで、キンタ・パレデス地区にあります。",
+"Antes de reservar, mirá en el mapa a qué distancia queda de lo que querés visitar.": "予約の前に、行きたい場所までの距離を地図で確認しましょう。"
 });
