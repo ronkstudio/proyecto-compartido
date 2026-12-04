@@ -176,7 +176,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Invierno (dic–feb)": "Winter (Dec–Feb)",
 "Frío, húmedo y con pocas horas de luz, pero con el festival de luces y pistas de patinaje.": "Cold, damp and with few daylight hours, but with the light festival and ice rinks.",
 "Llueve seguido todo el año: llevá campera impermeable y un paraguas chico.": "It rains often all year round: bring a waterproof jacket and a small umbrella.",
-"El agua de la canilla es potable y muy buena.": "Tap water is safe to drink and very good.",
 "Se habla neerlandés, pero casi todo el mundo habla muy bien inglés.": "Dutch is spoken, but almost everyone speaks very good English.",
 "Las farmacias se llaman \"apotheek\". Para algo que no es urgente a la noche, llamá al médico de guardia antes de ir. Urgencias: 112.": "Pharmacies are called \"apotheek\". For something non-urgent at night, call the out-of-hours doctor before going. Emergencies: 112.",
 "Entre conocidos se saludan con tres besos. Con desconocidos, un apretón de manos.": "Friends greet each other with three kisses. With strangers, a handshake.",

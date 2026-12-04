@@ -176,7 +176,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Invierno (dic–feb)": "冬季（12月至2月）",
 "Frío, húmedo y con pocas horas de luz, pero con el festival de luces y pistas de patinaje.": "寒冷潮湿、日照短，但有灯光节和溜冰场。",
 "Llueve seguido todo el año: llevá campera impermeable y un paraguas chico.": "全年常下雨：带件防水外套和一把小伞。",
-"El agua de la canilla es potable y muy buena.": "自来水可以直接喝，品质很好。",
 "Se habla neerlandés, pero casi todo el mundo habla muy bien inglés.": "说荷兰语，但几乎人人英语都很好。",
 "Las farmacias se llaman \"apotheek\". Para algo que no es urgente a la noche, llamá al médico de guardia antes de ir. Urgencias: 112.": "药店叫“apotheek”。夜里不紧急的问题，去之前先打电话给值班医生。紧急：112。",
 "Entre conocidos se saludan con tres besos. Con desconocidos, un apretón de manos.": "熟人之间亲脸三下打招呼。和陌生人握手。",

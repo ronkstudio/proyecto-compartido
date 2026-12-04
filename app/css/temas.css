@@ -981,3 +981,47 @@
     --surface-2: #222738;
   }
 }
+
+/* Viena (tarjeta #314): salas blancas y bordó de la Ópera, cobre verde de las cúpulas y pentagrama de vals. */
+:root[data-ciudad="viena"] {
+  --accent: #1f5e50;
+  --accent-ink: #ffffff;
+  --bg: #fbf8f6;
+  --brand: #4a1222;
+  --hero-bg: linear-gradient(165deg, #2e0a15 0%, #5c1529 48%, #8a2438 80%, #a3384a 100%);
+  --hero-glow: radial-gradient(circle, rgba(244, 224, 214, .30), rgba(244, 224, 214, 0) 64%);
+  --hero-motif: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='36' viewBox='0 0 60 36' fill='none' stroke='%23fff' stroke-width='1.2'%3E%3Cpath d='M0 8Q15 2 30 8T60 8M0 16Q15 10 30 16T60 16M0 24Q15 18 30 24T60 24'/%3E%3Cellipse cx='16' cy='22' rx='3.5' ry='2.6' fill='%23fff'/%3E%3Cpath d='M19.5 22V8'/%3E%3C/svg%3E");
+  --hero-motif-op: .12;
+  --hero-motif-size: 60px 36px;
+  --hero-shadow: rgba(74, 18, 34, .30);
+  --ink: #2a171c;
+  --ink-2: #55404a;
+  --ink-3: #735e66;
+  --line: #ecdfdd;
+  --radius: 14px;
+  --serif: "Spectral", Georgia, serif;
+  --shadow: 0 1px 2px rgba(74, 18, 34, .10), 0 8px 22px rgba(74, 18, 34, .08);
+  --sun: #f1c9bd;
+  --sun-ink: #4a1222;
+  --surface: #ffffff;
+  --surface-2: #f3e9e7;
+}
+@media (prefers-color-scheme: dark) {
+  :root[data-ciudad="viena"] {
+    --accent: #7fd1bb;
+    --accent-ink: #04231c;
+    --bg: #170c10;
+    --brand: #22080f;
+    --hero-bg: linear-gradient(165deg, #150308 0%, #330b17 48%, #531522 80%, #66202d 100%);
+    --hero-glow: radial-gradient(circle, rgba(244, 224, 214, .22), rgba(244, 224, 214, 0) 64%);
+    --hero-shadow: rgba(0, 0, 0, .5);
+    --ink: #f4ebea;
+    --ink-2: #d4c4c6;
+    --ink-3: #ab989c;
+    --line: #3a252b;
+    --shadow: 0 1px 2px rgba(0, 0, 0, .4), 0 8px 22px rgba(0, 0, 0, .35);
+    --surface: #211318;
+    --surface-2: #2d1b21;
+  }
+}
+:root[data-ciudad="viena"] { font-synthesis: none; }

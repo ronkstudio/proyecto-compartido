@@ -93,7 +93,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Hay restricciones para los autos según el número de patente. Los taxis también tienen su propio pico y placa.": "There are driving restrictions according to the number plate. Taxis also have their own pico y placa.",
 "En bici y a pie": "By bike and on foot",
 "Los domingos y festivos, desde temprano hasta el comienzo de la tarde, más de cien kilómetros de avenidas se cierran a los autos para bicis, patines y caminantes.": "On Sundays and public holidays, from early morning until early afternoon, more than a hundred kilometres of avenues are closed to cars for bikes, skates and walkers.",
-"Bicisendas": "Cycle paths",
 "Bogotá tiene una de las redes de ciclorrutas más grandes de América Latina.": "Bogotá has one of the largest cycle-path networks in Latin America.",
 "La altura": "The altitude",
 "La ciudad está a 2.600 metros: los primeros días caminá despacio y tomá mucha agua.": "The city is at 2,600 metres: for the first few days walk slowly and drink plenty of water.",
