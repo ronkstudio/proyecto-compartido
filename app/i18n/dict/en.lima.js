@@ -176,7 +176,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Es pequeña por fuera y sorprende por dentro.": "It's small on the outside and surprising on the inside.",
 "Una gran plaza señorial unida a la Plaza Mayor por el Jirón de la Unión.": "A grand, stately square linked to the Plaza Mayor by Jirón de la Unión.",
 "Caminá la peatonal de una plaza a la otra.": "Walk the pedestrian street from one square to the other.",
-"Naturaleza y parques": "Nature and parks",
 "El parque de las fuentes, con juegos de agua y luces: el Circuito Mágico del Agua.": "The fountain park, with water and light shows: the Magic Water Circuit.",
 "El espectáculo luce más de noche: llevá algo para taparte.": "The show looks best at night: bring something to cover up with.",
 "Un parque céntrico con fuentes, jardín japonés y el teatro La Cabaña.": "A central park with fountains, a Japanese garden and the La Cabaña theater.",

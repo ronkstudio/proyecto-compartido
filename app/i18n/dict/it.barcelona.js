@@ -790,7 +790,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Joyería y relojería de alta gama sobre el Passeig de Gràcia.": "Gioielleria e orologeria di alta gamma sul Passeig de Gràcia.",
 "La casa española de artículos de cuero y moda de lujo, en la planta baja de la Casa Lleó Morera.": "La casa spagnola di pelletteria e moda di lusso, al pianterreno di Casa Lleó Morera.",
 "Aprovechá para mirar la fachada modernista del edificio.": "Approfittane per guardare la facciata modernista del palazzo.",
-"Para practicar": "Per praticare",
 "Gimnasio de escalada con paredes con cuerda y sin cuerda, para principiantes y avanzados.": "Palestra di arrampicata con pareti con e senza corda, per principianti ed esperti.",
 "Preguntá por la entrada de día. Llevá ropa cómoda.": "Chiedi l'ingresso giornaliero. Porta abiti comodi.",
 "Campo de golf de montaña en Osona que recibe visitantes.": "Campo da golf di montagna a Osona aperto ai visitatori.",
