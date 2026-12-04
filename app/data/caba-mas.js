@@ -347,7 +347,18 @@
     ["compras", "Supermercados", "Disco (Rodríguez Peña)", "Recoleta", "Rodríguez Peña 1430", 1, "Supermercado para comprar comida, bebidas y cosas para cocinar en tu alojamiento.", "Para armar el desayuno o cocinar algo simple en tu alojamiento.", ["supermercado","comida"]],
     ["compras", "Supermercados", "Dia Market (Avenida de Mayo)", "Centro", "Avenida de Mayo", 1, "Supermercado para comprar comida, bebidas y cosas para cocinar en tu alojamiento.", "Para armar una picada o el desayuno: en los súper chicos de barrio también hay de todo.", ["supermercado","comida"]],
     ["compras", "Supermercados", "Dia Market (Thames)", "Palermo", "Thames 5101", 1, "Supermercado para comprar comida, bebidas y cosas para cocinar en tu alojamiento.", "Para armar el desayuno o cocinar algo simple en tu alojamiento.", ["supermercado","comida"]],
-    ["compras", "Supermercados", "Carrefour express (Balcarce)", "Puerto Madero", "Balcarce", 1, "Supermercado para comprar comida, bebidas y cosas para cocinar en tu alojamiento.", "Para armar una picada o el desayuno: en los súper chicos de barrio también hay de todo.", ["supermercado","comida"]]
+    ["compras", "Supermercados", "Carrefour express (Balcarce)", "Puerto Madero", "Balcarce", 1, "Supermercado para comprar comida, bebidas y cosas para cocinar en tu alojamiento.", "Para armar una picada o el desayuno: en los súper chicos de barrio también hay de todo.", ["supermercado","comida"]],
+    /* Niveles de precio que faltaban (tarjeta #359, 4/12/2026) */
+    ["noche", "Plazas y calles", "Boulevard Caseros", "San Telmo", "Av. Caseros 450", 0, "Un tramo de la avenida Caseros que se volvió polo gastronómico, con pizzerías, parrillas y bodegones a pocos metros del Parque Lezama.", "Caminalo de punta a punta antes de elegir mesa.", ["caminar", "salidas", "comida"]],
+    ["noche", "Plazas y calles", "Calle Reconquista (zona de pubs)", "Retiro", "Reconquista 900", 0, "El tramo de Retiro de una de las calles del casco histórico, conocido por sus bares y pubs donde la gente de las oficinas va al salir del trabajo.", "El mejor ambiente es al terminar la jornada en días de semana.", ["caminar", "salidas", "bares"]],
+    ["noche", "Plazas y calles", "Calle Báez, en Las Cañitas", "Palermo", "Báez 300", 0, "La calle principal de Las Cañitas, un rincón de Palermo junto al Campo Argentino de Polo, donde se juntan restaurantes y bares en pocas cuadras.", "Tiene más movimiento de noche que de día.", ["caminar", "salidas", "comida"]],
+    ["noche", "Plazas y calles", "Defensa y Chile de noche", "San Telmo", "Defensa 700", 0, "Las calles Defensa y Chile concentran la noche de San Telmo, con muchos restaurantes y bares, algunos con música en vivo.", "Asomate a escuchar qué suena antes de sentarte.", ["caminar", "salidas", "música"]],
+    ["compras", "Tiendas", "Arandú Talabartería", "Recoleta", "Ayacucho 1920", 3, "Talabartería con productos argentinos hechos a mano: bolsos, cinturones y botas de cuero, además de mantas de lana.", "Queda cerca del Cementerio de la Recoleta: podés sumarlo al mismo paseo.", ["cuero", "artesanías", "regalos"]],
+    ["compras", "Tiendas", "López Taibo", "Recoleta", "Av. Alvear 1902", 4, "Una de las casas de cuero más respetadas de la ciudad, fundada en 1897 y manejada por la misma familia durante cuatro generaciones.", "Recorré también la avenida Alvear, con sus palacios.", ["cuero", "lujo", "historia"]],
+    ["compras", "Tiendas", "Casa López", "Retiro", "Marcelo T. de Alvear 640", 4, "Una casa especializada en cuero de mucha calidad: carteras, cinturones, valijas, guantes, zapatos y billeteras.", "Queda cerca de Plaza San Martín.", ["cuero", "lujo", "regalos"]],
+    ["compras", "Tiendas", "Malambo", "Palermo", "Thames 2098", 2, "Una vinería muy completa, con un pequeño sector de quesos y fiambres.", "Pedí que te recomienden un vino argentino según lo que vayas a comer.", ["vinos", "regalos", "comida"]],
+    ["dormir", "Hotel", "La Querencia de Buenos Aires", "San Telmo", "Carlos Calvo 1328", 2, "Una casa con dos patios chicos y habitaciones para huéspedes alrededor, atendida por su dueño.", "Son pocas habitaciones: reservá con tiempo.", ["alojamiento", "tranquilo", "patio"]],
+
   ];
 
   /* Barrios que aparecen en el filtro de Explorar y del Mapa (tarjeta #56): los que más recorre un turista.
@@ -676,7 +687,16 @@
     "artemisia": [-34.5803, -58.4375],
     "las-pizarras": [-34.5831, -58.4243],
     "casa-cavia": [-34.5777, -58.4074],
-    "kansas": [-34.5656, -58.4324]
+    "kansas": [-34.5656, -58.4324],
+    "boulevard-caseros": [-34.6268, -58.3718],
+    "calle-reconquista-zona-de-pubs": [-34.5974, -58.373],
+    "calle-baez-en-las-canitas": [-34.5722, -58.4311],
+    "defensa-y-chile-de-noche": [-34.6159, -58.3716],
+    "arandu-talabarteria": [-34.588, -58.3898],
+    "lopez-taibo": [-34.5877, -58.3894],
+    "casa-lopez": [-34.5963, -58.3766],
+    "la-querencia-de-buenos-aires": [-34.6199, -58.3848],
+    "malambo": [-34.5848, -58.4265]
   };
   const todas = (window.CITY_COORDS = window.CITY_COORDS || {});
   todas.caba = Object.assign(todas.caba || {}, coords);
