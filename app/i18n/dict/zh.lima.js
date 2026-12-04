@@ -579,5 +579,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Casino en el centro de Miraflores, solo para adultos.": "Miraflores 中心的赌场，仅限成人入场。",
 "Casino grande en Miraflores, solo para adultos.": "Miraflores 的大型赌场，仅限成人入场。",
 "Salas de juego junto al hotel del mismo nombre, solo para adultos.": "同名酒店旁的博彩厅，仅限成人入场。",
-"Poné un tope antes de entrar.": "入场前先设好消费上限。"
+"Poné un tope antes de entrar.": "入场前先设好消费上限。",
+"Bares, peñas y música": "酒吧、民乐酒馆和音乐",
+"Centro de Lima": "利马市中心"
 });

@@ -579,5 +579,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Casino en el centro de Miraflores, solo para adultos.": "Casino im Zentrum von Miraflores, nur für Erwachsene.",
 "Casino grande en Miraflores, solo para adultos.": "Großes Casino in Miraflores, nur für Erwachsene.",
 "Salas de juego junto al hotel del mismo nombre, solo para adultos.": "Spielsäle neben dem gleichnamigen Hotel, nur für Erwachsene.",
-"Poné un tope antes de entrar.": "Setz dir vor dem Eintritt ein Limit."
+"Poné un tope antes de entrar.": "Setz dir vor dem Eintritt ein Limit.",
+"Bares, peñas y música": "Bars, Peñas und Musik",
+"Centro de Lima": "Zentrum von Lima"
 });

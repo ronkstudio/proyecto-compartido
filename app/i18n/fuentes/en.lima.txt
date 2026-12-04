@@ -600,146 +600,148 @@
 600|Large casino in Miraflores, adults only.
 601|Gaming rooms next to the hotel of the same name, adults only.
 602|Set a limit before going in.
-603|Peru
-604|Tours and experiences
-605|Hostels and hotels
-606|Historic Centre
-607|For a day trip or an overnight stay.
-608|The essentials if you only have one day.
-609|Day 1 · morning
-610|Day 1 · midday
-611|Day 1 · afternoon
-612|Day 2 · morning
-613|Day 2 · afternoon
-614|Day 2 · sunset
-615|Day 3 · morning
-616|Day 3 · afternoon
-617|The best without paying for tickets.
-618|A day designed for kids.
-619|Rush hour
-620|Metro
-621|Airport
-622|On the street
-623|Police
-624|Ambulance (SAMU)
-625|Avoid showing expensive jewelry or watches on the street.
-626|Requirements depending on your passport
-627|Check on the consulate's official website which document or visa you need before buying tickets.
-628|Entry slip
-629|Card and cash
-630|Eating like a local
-631|Bodegas
-632|Weather
-633|Strong sun
-634|Traffic
-635|E.g.: LATAM, Sky, JetSMART…
-636|Official airport website
-637|One of the country's mobile operators
-638|Another of the mobile operators
-639|The easiest option is a travel eSIM bought before you leave: it keeps you connected as soon as you land.
-640|There is wifi in many cafés and hotels.
-641|Official website
-642|Always check the official website: routes and fares change.
-643|Taxis and chauffeured cars. You see the price before ordering.
-644|Ride-hailing cars and taxis, with a fixed price before you book.
-645|Cars with drivers and taxis, usually the cheapest.
-646|Metro and bus routes, with live times.
-647|Routes by metro, bus and on foot.
-648|To communicate
-649|⭐ Highlights of the week. For more plans, check the official event calendars: confirm before you go.
-650|Right away
-651|A beer
-652|To ask for the bill
-653|🛬 How to get from the airport to your accommodation
-654|🛂 Entry: what you need depending on your passport
-655|☀️ The seasons are the reverse of the northern hemisphere
-656|Tourist help
-657|Hospitals
-658|Consulates
-659|Airports and stations
-660|Tourist information office (center)
-661|Embassy of Argentina
-662|Embassy of Brazil
-663|Embassy of Uruguay
-664|Embassy of Chile
-665|Consulate of Colombia
-666|Embassy of Mexico
-667|Embassy of Spain
-668|Embassy of Italy
-669|Embassy of France
-670|Embassy of Germany
-671|Embassy of Portugal
-672|Embassy of the United States
-673|British Embassy
-674|Embassy of China
-675|Embassy of Japan
-676|Embassy of Canada
-677|Police, for emergencies.
-678|Medical emergencies.
-679|Pharmacies nearby, on the map.
-680|Finds embassies on the map.
-681|Toilet
-682|Museum buff
-683|Museums and art
-684|From market to market
-685|2 markets
-686|Markets and fairs
-687|Valid passport or ID and a copy on your phone
-688|Check the official website for what you need to enter with your passport
-689|Buy a travel eSIM or activate roaming
-690|Download this guide before leaving
-691|City classics
-692|Viewpoints
-693|Markets
-694|shopping mall
-695|Holy Week
-696|Late July
-697|Fiestas Patrias (national holidays)
-698|First half of August
-699|Late August
-700|October
-701|31 October
-702|Emergencies
-703|Medication
-704|Before traveling with medication, check the official websites of the government and of your embassy.
-705|Travel with insurance that covers medical care abroad.
-706|The guide includes verified places, each one located on the map.
-707|We use levels ($ to $$$$) instead of amounts because prices change often. In many places the level is an estimate, and this is stated.
-708|Squares, churches and monuments
-709|Watch your belongings: it's a very busy area.
-710|It's an active church: respect the masses.
-711|Visits by reservation.
-712|Seen from outside.
-713|archaeology
-714|contemporary art
-715|photography
-716|It's an intense visit: give yourself time.
-717|house museum
-718|Book before you go.
-719|fusion
-720|Cafés
-721|Dress smartly.
-722|craft beer
-723|live music
-724|Go ready to dance.
-725|sightseeing bus
-726|Book ahead.
-727|Go hungry.
-728|guided tour
-729|In the sea
-730|full day
-731|bay
-732|mountain
-733|Book ahead in summer.
-734|Good location for walking.
-735|Ask for a high floor.
-736|Luxury hotels
-737|Ask for a room with a view.
-738|Ask to taste before you buy.
-739|Go during the day.
-740|Shopping malls
-741|grocery store
-742|swimming
-743|zoo
-744|Check the listings.
-745|Bring ID.
+603|Bars, peñas and music
+604|Central Lima
+605|Peru
+606|Tours and experiences
+607|Hostels and hotels
+608|Historic Centre
+609|For a day trip or an overnight stay.
+610|The essentials if you only have one day.
+611|Day 1 · morning
+612|Day 1 · midday
+613|Day 1 · afternoon
+614|Day 2 · morning
+615|Day 2 · afternoon
+616|Day 2 · sunset
+617|Day 3 · morning
+618|Day 3 · afternoon
+619|The best without paying for tickets.
+620|A day designed for kids.
+621|Rush hour
+622|Metro
+623|Airport
+624|On the street
+625|Police
+626|Ambulance (SAMU)
+627|Avoid showing expensive jewelry or watches on the street.
+628|Requirements depending on your passport
+629|Check on the consulate's official website which document or visa you need before buying tickets.
+630|Entry slip
+631|Card and cash
+632|Eating like a local
+633|Bodegas
+634|Weather
+635|Strong sun
+636|Traffic
+637|E.g.: LATAM, Sky, JetSMART…
+638|Official airport website
+639|One of the country's mobile operators
+640|Another of the mobile operators
+641|The easiest option is a travel eSIM bought before you leave: it keeps you connected as soon as you land.
+642|There is wifi in many cafés and hotels.
+643|Official website
+644|Always check the official website: routes and fares change.
+645|Taxis and chauffeured cars. You see the price before ordering.
+646|Ride-hailing cars and taxis, with a fixed price before you book.
+647|Cars with drivers and taxis, usually the cheapest.
+648|Metro and bus routes, with live times.
+649|Routes by metro, bus and on foot.
+650|To communicate
+651|⭐ Highlights of the week. For more plans, check the official event calendars: confirm before you go.
+652|Right away
+653|A beer
+654|To ask for the bill
+655|🛬 How to get from the airport to your accommodation
+656|🛂 Entry: what you need depending on your passport
+657|☀️ The seasons are the reverse of the northern hemisphere
+658|Tourist help
+659|Hospitals
+660|Consulates
+661|Airports and stations
+662|Tourist information office (center)
+663|Embassy of Argentina
+664|Embassy of Brazil
+665|Embassy of Uruguay
+666|Embassy of Chile
+667|Consulate of Colombia
+668|Embassy of Mexico
+669|Embassy of Spain
+670|Embassy of Italy
+671|Embassy of France
+672|Embassy of Germany
+673|Embassy of Portugal
+674|Embassy of the United States
+675|British Embassy
+676|Embassy of China
+677|Embassy of Japan
+678|Embassy of Canada
+679|Police, for emergencies.
+680|Medical emergencies.
+681|Pharmacies nearby, on the map.
+682|Finds embassies on the map.
+683|Toilet
+684|Museum buff
+685|Museums and art
+686|From market to market
+687|2 markets
+688|Markets and fairs
+689|Valid passport or ID and a copy on your phone
+690|Check the official website for what you need to enter with your passport
+691|Buy a travel eSIM or activate roaming
+692|Download this guide before leaving
+693|City classics
+694|Viewpoints
+695|Markets
+696|shopping mall
+697|Holy Week
+698|Late July
+699|Fiestas Patrias (national holidays)
+700|First half of August
+701|Late August
+702|October
+703|31 October
+704|Emergencies
+705|Medication
+706|Before traveling with medication, check the official websites of the government and of your embassy.
+707|Travel with insurance that covers medical care abroad.
+708|The guide includes verified places, each one located on the map.
+709|We use levels ($ to $$$$) instead of amounts because prices change often. In many places the level is an estimate, and this is stated.
+710|Squares, churches and monuments
+711|Watch your belongings: it's a very busy area.
+712|It's an active church: respect the masses.
+713|Visits by reservation.
+714|Seen from outside.
+715|archaeology
+716|contemporary art
+717|photography
+718|It's an intense visit: give yourself time.
+719|house museum
+720|Book before you go.
+721|fusion
+722|Cafés
+723|Dress smartly.
+724|craft beer
+725|live music
+726|Go ready to dance.
+727|sightseeing bus
+728|Book ahead.
+729|Go hungry.
+730|guided tour
+731|In the sea
+732|full day
+733|bay
+734|mountain
+735|Book ahead in summer.
+736|Good location for walking.
+737|Ask for a high floor.
+738|Luxury hotels
+739|Ask for a room with a view.
+740|Ask to taste before you buy.
+741|Go during the day.
+742|Shopping malls
+743|grocery store
+744|swimming
+745|zoo
+746|Check the listings.
+747|Bring ID.

@@ -579,5 +579,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Casino en el centro de Miraflores, solo para adultos.": "ミラフロレス中心部のカジノ。大人専用。",
 "Casino grande en Miraflores, solo para adultos.": "ミラフロレスの大型カジノ。大人専用。",
 "Salas de juego junto al hotel del mismo nombre, solo para adultos.": "同名ホテルに隣接するゲーミングルーム。大人専用。",
-"Poné un tope antes de entrar.": "入る前に上限額を決めておきましょう。"
+"Poné un tope antes de entrar.": "入る前に上限額を決めておきましょう。",
+"Bares, peñas y música": "バー、ペーニャ、音楽",
+"Centro de Lima": "リマ中心部"
 });

@@ -17,3 +17,6 @@ Todo leído el 4/12/2026. Los precios son niveles estimados, nunca montos. Sin h
 - OpenStreetMap (Overpass): embajadas y consulados, hospitales, comisarías, oficina de información turística y estaciones.
 - Webs oficiales abiertas: lima-airport.com, airportexpresslima.com, lineauno.pe, claro.com.pe, movistar.com.pe, entel.pe, avisperu.com, hertzperu.com.pe, budgetperu.com, peru.travel, ytuqueplanes.com.
 - Casinos y platería: acity.com.pe e ilaria.com.pe.
+
+## Fotos
+- Wikimedia Commons: elegidas por Wikidata (imagen del elemento cercano con el mismo nombre) y por la imagen principal del artículo de Wikipedia, revisadas a ojo el 4/12/2026.

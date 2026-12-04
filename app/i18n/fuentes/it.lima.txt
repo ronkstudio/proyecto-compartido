@@ -600,146 +600,148 @@
 600|Grande casinò a Miraflores, solo per adulti.
 601|Sale da gioco accanto all'omonimo hotel, solo per adulti.
 602|Stabilisci un tetto di spesa prima di entrare.
-603|Perù
-604|Tour ed esperienze
-605|Ostelli e hotel
-606|Centro storico
-607|Da visitare in giornata o con un pernottamento.
-608|L'essenziale se hai una sola giornata.
-609|Giorno 1 · mattina
-610|Giorno 1 · mezzogiorno
-611|Giorno 1 · pomeriggio
-612|Giorno 2 · mattina
-613|Giorno 2 · pomeriggio
-614|Giorno 2 · tramonto
-615|Giorno 3 · mattina
-616|Giorno 3 · pomeriggio
-617|Il meglio senza spendere in biglietti.
-618|Una giornata pensata per i bambini.
-619|Ora di punta
-620|Metro
-621|Aeroporto
-622|Per strada
-623|Polizia
-624|Ambulanza (SAMU)
-625|Evita di mostrare gioielli o orologi costosi per strada.
-626|Requisiti in base al tuo passaporto
-627|Controlla sul sito ufficiale del consolato quale documento o visto ti serve prima di comprare i biglietti.
-628|Documento d'ingresso
-629|Carta e contanti
-630|Mangiare come la gente del posto
-631|Bodegas
-632|Clima
-633|Sole forte
-634|Traffico
-635|Es.: LATAM, Sky, JetSMART…
-636|Sito ufficiale dell'aeroporto
-637|Uno degli operatori di telefonia mobile del Paese
-638|Un altro degli operatori di telefonia mobile
-639|La cosa più facile è una eSIM da viaggio comprata prima di partire: sei connesso appena atterri.
-640|C'è il wifi in molti caffè e hotel.
-641|Sito ufficiale
-642|Controlla sempre il sito ufficiale: percorsi e tariffe cambiano.
-643|Taxi e auto con conducente. Vedi il prezzo prima di ordinare.
-644|Auto con conducente e taxi, con prezzo chiuso prima di ordinare.
-645|Auto con autista e taxi, di solito la più economica.
-646|Percorsi in metro e autobus, con orari in tempo reale.
-647|Percorsi in metro, autobus e a piedi.
-648|Per comunicare
-649|⭐ In evidenza della settimana. Per altre idee, guarda le agende ufficiali: conferma prima di andare.
-650|Subito
-651|Una birra
-652|Per chiedere il conto
-653|🛬 Come arrivare dall'aeroporto al tuo alloggio
-654|🛂 Ingresso: cosa ti serve in base al passaporto
-655|☀️ Le stagioni sono invertite rispetto all'emisfero nord
-656|Aiuto ai turisti
-657|Ospedali
-658|Consolati
-659|Aeroporti e stazioni
-660|Ufficio informazioni turistiche (centro)
-661|Ambasciata d'Argentina
-662|Ambasciata del Brasile
-663|Ambasciata dell'Uruguay
-664|Ambasciata del Cile
-665|Consolato della Colombia
-666|Ambasciata del Messico
-667|Ambasciata di Spagna
-668|Ambasciata d'Italia
-669|Ambasciata di Francia
-670|Ambasciata di Germania
-671|Ambasciata del Portogallo
-672|Ambasciata degli Stati Uniti
-673|Ambasciata del Regno Unito
-674|Ambasciata di Cina
-675|Ambasciata del Giappone
-676|Ambasciata del Canada
-677|Polizia, per le emergenze.
-678|Emergenze mediche.
-679|Farmacie vicine, sulla mappa.
-680|Cerca le ambasciate sulla mappa.
-681|Bagno
-682|Topo da museo
-683|Musei e arte
-684|Di mercato in mercato
-685|2 mercati
-686|Mercati e fiere
-687|Passaporto o documento valido e una copia sul cellulare
-688|Controllare sul sito ufficiale cosa serve per entrare in base al tuo passaporto
-689|Comprare una eSIM da viaggio o attivare il roaming
-690|Scaricare questa guida prima di partire
-691|I classici della città
-692|Belvedere
-693|Mercati
-694|centro commerciale
-695|Settimana Santa
-696|Fine luglio
-697|Fiestas Patrias (feste nazionali)
-698|Prima metà di agosto
-699|Fine agosto
-700|Ottobre
-701|31 ottobre
-702|Emergenze
-703|Medicinali
-704|Prima di viaggiare con dei farmaci, consulta il sito ufficiale del governo e della tua ambasciata.
-705|Viaggia con un'assicurazione che copra le cure mediche all'estero.
-706|La guida include luoghi verificati, ognuno indicato sulla mappa.
-707|Usiamo livelli ($ - $$$$) invece di importi perché i prezzi cambiano spesso. In molti luoghi il livello è una stima, e viene indicato.
-708|Piazze, chiese e monumenti
-709|Attenzione alle tue cose: è una zona molto affollata.
-710|È una chiesa in uso: rispetta le messe.
-711|Si visita su prenotazione.
-712|Si vede da fuori.
-713|archeologia
-714|arte contemporanea
-715|fotografia
-716|È una visita intensa: vacci con calma.
-717|casa museo
-718|Prenotate prima di andare.
-719|fusion
-720|Caffè
-721|Vestitevi in modo curato.
-722|birra artigianale
-723|musica dal vivo
-724|Vai con la voglia di ballare.
-725|bus turistico
-726|Prenota prima.
-727|Vai a stomaco vuoto.
-728|visita guidata
-729|In mare
-730|giornata intera
-731|baia
-732|montagna
-733|In estate prenota.
-734|Buona posizione per girare a piedi.
-735|Chiedi un piano alto.
-736|Hotel di lusso
-737|Chiedi una camera con vista.
-738|Chiedi di assaggiare prima di comprare.
-739|Vacci di giorno.
-740|Centri commerciali
-741|alimentari
-742|nuoto
-743|zoo
-744|Controlla la programmazione.
-745|Porta un documento.
+603|Bar, peñas e musica
+604|Centro di Lima
+605|Perù
+606|Tour ed esperienze
+607|Ostelli e hotel
+608|Centro storico
+609|Da visitare in giornata o con un pernottamento.
+610|L'essenziale se hai una sola giornata.
+611|Giorno 1 · mattina
+612|Giorno 1 · mezzogiorno
+613|Giorno 1 · pomeriggio
+614|Giorno 2 · mattina
+615|Giorno 2 · pomeriggio
+616|Giorno 2 · tramonto
+617|Giorno 3 · mattina
+618|Giorno 3 · pomeriggio
+619|Il meglio senza spendere in biglietti.
+620|Una giornata pensata per i bambini.
+621|Ora di punta
+622|Metro
+623|Aeroporto
+624|Per strada
+625|Polizia
+626|Ambulanza (SAMU)
+627|Evita di mostrare gioielli o orologi costosi per strada.
+628|Requisiti in base al tuo passaporto
+629|Controlla sul sito ufficiale del consolato quale documento o visto ti serve prima di comprare i biglietti.
+630|Documento d'ingresso
+631|Carta e contanti
+632|Mangiare come la gente del posto
+633|Bodegas
+634|Clima
+635|Sole forte
+636|Traffico
+637|Es.: LATAM, Sky, JetSMART…
+638|Sito ufficiale dell'aeroporto
+639|Uno degli operatori di telefonia mobile del Paese
+640|Un altro degli operatori di telefonia mobile
+641|La cosa più facile è una eSIM da viaggio comprata prima di partire: sei connesso appena atterri.
+642|C'è il wifi in molti caffè e hotel.
+643|Sito ufficiale
+644|Controlla sempre il sito ufficiale: percorsi e tariffe cambiano.
+645|Taxi e auto con conducente. Vedi il prezzo prima di ordinare.
+646|Auto con conducente e taxi, con prezzo chiuso prima di ordinare.
+647|Auto con autista e taxi, di solito la più economica.
+648|Percorsi in metro e autobus, con orari in tempo reale.
+649|Percorsi in metro, autobus e a piedi.
+650|Per comunicare
+651|⭐ In evidenza della settimana. Per altre idee, guarda le agende ufficiali: conferma prima di andare.
+652|Subito
+653|Una birra
+654|Per chiedere il conto
+655|🛬 Come arrivare dall'aeroporto al tuo alloggio
+656|🛂 Ingresso: cosa ti serve in base al passaporto
+657|☀️ Le stagioni sono invertite rispetto all'emisfero nord
+658|Aiuto ai turisti
+659|Ospedali
+660|Consolati
+661|Aeroporti e stazioni
+662|Ufficio informazioni turistiche (centro)
+663|Ambasciata d'Argentina
+664|Ambasciata del Brasile
+665|Ambasciata dell'Uruguay
+666|Ambasciata del Cile
+667|Consolato della Colombia
+668|Ambasciata del Messico
+669|Ambasciata di Spagna
+670|Ambasciata d'Italia
+671|Ambasciata di Francia
+672|Ambasciata di Germania
+673|Ambasciata del Portogallo
+674|Ambasciata degli Stati Uniti
+675|Ambasciata del Regno Unito
+676|Ambasciata di Cina
+677|Ambasciata del Giappone
+678|Ambasciata del Canada
+679|Polizia, per le emergenze.
+680|Emergenze mediche.
+681|Farmacie vicine, sulla mappa.
+682|Cerca le ambasciate sulla mappa.
+683|Bagno
+684|Topo da museo
+685|Musei e arte
+686|Di mercato in mercato
+687|2 mercati
+688|Mercati e fiere
+689|Passaporto o documento valido e una copia sul cellulare
+690|Controllare sul sito ufficiale cosa serve per entrare in base al tuo passaporto
+691|Comprare una eSIM da viaggio o attivare il roaming
+692|Scaricare questa guida prima di partire
+693|I classici della città
+694|Belvedere
+695|Mercati
+696|centro commerciale
+697|Settimana Santa
+698|Fine luglio
+699|Fiestas Patrias (feste nazionali)
+700|Prima metà di agosto
+701|Fine agosto
+702|Ottobre
+703|31 ottobre
+704|Emergenze
+705|Medicinali
+706|Prima di viaggiare con dei farmaci, consulta il sito ufficiale del governo e della tua ambasciata.
+707|Viaggia con un'assicurazione che copra le cure mediche all'estero.
+708|La guida include luoghi verificati, ognuno indicato sulla mappa.
+709|Usiamo livelli ($ - $$$$) invece di importi perché i prezzi cambiano spesso. In molti luoghi il livello è una stima, e viene indicato.
+710|Piazze, chiese e monumenti
+711|Attenzione alle tue cose: è una zona molto affollata.
+712|È una chiesa in uso: rispetta le messe.
+713|Si visita su prenotazione.
+714|Si vede da fuori.
+715|archeologia
+716|arte contemporanea
+717|fotografia
+718|È una visita intensa: vacci con calma.
+719|casa museo
+720|Prenotate prima di andare.
+721|fusion
+722|Caffè
+723|Vestitevi in modo curato.
+724|birra artigianale
+725|musica dal vivo
+726|Vai con la voglia di ballare.
+727|bus turistico
+728|Prenota prima.
+729|Vai a stomaco vuoto.
+730|visita guidata
+731|In mare
+732|giornata intera
+733|baia
+734|montagna
+735|In estate prenota.
+736|Buona posizione per girare a piedi.
+737|Chiedi un piano alto.
+738|Hotel di lusso
+739|Chiedi una camera con vista.
+740|Chiedi di assaggiare prima di comprare.
+741|Vacci di giorno.
+742|Centri commerciali
+743|alimentari
+744|nuoto
+745|zoo
+746|Controlla la programmazione.
+747|Porta un documento.
