@@ -259,7 +259,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Dejá al menos dos horas; está al lado de la mezquita nacional.": "Prévois au moins deux heures ; il est à côté de la mosquée nationale.",
 "El museo nacional: la historia del país desde la prehistoria hasta hoy.": "Le musée national : l'histoire du pays de la préhistoire à nos jours.",
 "Se llega fácil desde la estación Muzium Negara del metro.": "Facile d'accès depuis la station de métro Muzium Negara.",
-"museo nacional": "musée national",
 "Un museo gratuito sobre la historia de la policía, con vehículos y uniformes.": "Un musée gratuit sur l'histoire de la police, avec véhicules et uniformes.",
 "Está a pocos pasos del museo de arte islámico.": "Il est à deux pas du musée d'art islamique.",
 "Una galería sobre la historia y el futuro de la ciudad, con una gran maqueta.": "Une galerie sur l'histoire et l'avenir de la ville, avec une grande maquette.",

@@ -259,7 +259,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Dejá al menos dos horas; está al lado de la mezquita nacional.": "至少预留两小时；就在国家清真寺旁。",
 "El museo nacional: la historia del país desde la prehistoria hasta hoy.": "国家博物馆：从史前到当代的国家历史。",
 "Se llega fácil desde la estación Muzium Negara del metro.": "从Muzium Negara地铁站出发很方便。",
-"museo nacional": "国家博物馆",
 "Un museo gratuito sobre la historia de la policía, con vehículos y uniformes.": "免费的警察历史博物馆，展有车辆和制服。",
 "Está a pocos pasos del museo de arte islámico.": "距伊斯兰艺术博物馆仅几步之遥。",
 "Una galería sobre la historia y el futuro de la ciudad, con una gran maqueta.": "介绍城市历史与未来的展馆，有大型城市模型。",

@@ -8,6 +8,7 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 
 ## Últimos cambios
 
+- 04/12 · #355 · París: 15 lugares más para completar niveles de precio (calles con bares, casas de alta costura, dos teatros, un castillo, un barco restaurante y otros). Sale el mirador de la Torre Montparnasse, cerrado por obras. Quedan niveles sin completar por falta de fuente.
 - 04/12 · #353 · Roma: 10 lugares más para completar niveles de precio (plazas de noche, recorridos a pie sin tarifa, dos hoteles y dos boutiques). Cuatro excursiones, un mercado y una calle pasan a gratis. Quedan niveles sin completar por falta de fuente.
 - 04/12 · #349 · Madrid: 18 lugares más para completar niveles de precio (plazas de noche, tiendas, parques, un embalse, golf, túnel de viento, globo, naturaleza, parques para el día y un hotel). Quedan niveles sin completar por falta de fuente.
 - 04/12 · #347 · Barcelona: 20 lugares más para completar niveles de precio (plazas y paseos de noche, pueblos, mercados, tiendas de lujo, golf, velero, globo y un hotel). Quedan niveles sin completar por falta de fuente.
@@ -17,7 +18,6 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 - 04/12 · #337 · Arreglos de la revisión general: dos fotos rotas, menciones de dieta con fuente o sacadas, librerías de Pekín agrupadas y un botón que se salía en Bangkok. Faltan las estaciones de metro de seis ciudades.
 - 04/12 · #336 · Río de Janeiro: 14 lugares más para completar niveles de precio (paseos gratis, senderos, tranvía, ferias y centros comerciales). Quedan niveles sin completar por falta de fuente.
 - 04/12 · #333 · Pekín: 18 lugares más para completar niveles de precio (centros comerciales, bares de hotel, paseos gratis, Tianjin, museos gratis y tenis). Quedan niveles sin completar por falta de fuente.
-- 04/12 · #331 · Tokio: 14 lugares más para completar niveles de precio (anguila, un hotel, mercados y calles gratis, joyerías, un bar en altura, visitas guiadas gratis, un parque de diversiones y boxeo). Quedan niveles sin completar por falta de fuente.
 
 ## Decidido
 
@@ -48,7 +48,7 @@ Todas tienen la misma estructura: lugares en 9 categorías, mapa con puntos de a
 |---|---|---|---|---|
 | Buenos Aires (`caba`) | 588 | Agenda oficial automática + agenda fija | `docs/fuentes-de-informacion.md` | Fotos de restaurantes, bares y hoteles; unas 45 ubicaciones aproximadas; el consulado general de Uruguay (va la embajada); no entró en la revisión de que sigan abiertos (#179) |
 | Berlín | 400 | Agenda oficial automática + agenda fija | `docs/fuentes-berlin.md` | Capas de zonas y límites de barrios en el mapa; fotos; confirmar Brotquelle para volver a ponerle sin TACC |
-| París | 249 | Agenda oficial automática + agenda fija | — | Capas de zonas; fotos; el pago con tarjeta en el metro sale de la prensa |
+| París | 274 | Agenda oficial automática + agenda fija | — | Capas de zonas; fotos; el pago con tarjeta en el metro sale de la prensa |
 | Roma | 266 | Agenda fija (no hay agenda oficial legible) | `docs/fuentes-roma.md` | Capas de zonas; fotos de comida y noche |
 | Madrid | 237 | Agenda oficial automática + agenda fija | `docs/fuentes-madrid.md` | Fotos; pocos sin TACC con fuente; revisar las horas gratis de los museos cada temporada |
 | Barcelona | 245 | Agenda oficial automática + agenda fija | `docs/fuentes-barcelona.md` | Fotos; revisar las horas gratis de los museos cada temporada |
