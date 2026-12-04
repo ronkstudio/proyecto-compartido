@@ -585,7 +585,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El club de música electrónica más conocido de Tokio, con una bola de espejos gigante.": "巨大なミラーボールがある、東京で一番有名なクラブ。",
 "Llevá el pasaporte: lo piden en la puerta.": "パスポート必携。入口で確認される。",
 "Un club enorme en el subsuelo de la torre nueva de Kabukicho.": "歌舞伎町の新しいタワーの地下にある巨大クラブ。",
-"Llevá el pasaporte.": "パスポート必携。",
 "Un club de hip hop y pop en varios pisos, muy de la juventud tokiota.": "若者に人気の、複数フロアのヒップホップ・ポップのクラブ。",
 "Un club con vista a la ciudad en Roppongi, el barrio de la noche internacional.": "国際的な夜の街・六本木にある、街を見渡せるクラブ。",
 "Llevá el pasaporte. En Roppongi, cuidado con los promotores de la calle.": "パスポート必携。六本木では路上の客引きに注意。",

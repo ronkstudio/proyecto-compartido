@@ -108,3 +108,13 @@ La ubicación en el mapa sale de OpenStreetMap (office=diplomatic), 26/11/2026.
 ## Kioscos, almacenes y supermercados (tarjeta #265, 4/12/2026)
 
 Salen de OpenStreetMap (buscador Nominatim, comercios con shop=convenience, kiosk y supermarket) alrededor de las zonas turísticas de la guía. Se eligieron los que tienen nombre y dirección, se dejaron afuera puestos de diarios, mayoristas y comercios especializados (carnicerías, vinotecas, dietéticas). No se escriben horarios: los que en OpenStreetMap figuran abiertos hasta tarde llevan el consejo de confirmar el horario en Google Maps.
+
+## Opciones por precio (tarjeta #333, 4/12/2026)
+
+- Wikivoyage en inglés (páginas de Beijing, Chaoyang, Dongcheng, Xicheng, Haidian, Changping y Tianjin), leída el 4/12/2026: Opera Bombana, The Place, mercado de flores de Liangma, hoteles Bvlgari y Rosewood, Oriental Plaza, China World Mall, centro de tenis, calles de Tianjin.
+- Wikipedia en inglés y chino, leída el 4/12/2026: Cinco Grandes Avenidas, China World Trade Center, centro de tenis y China Open, Museo Agrícola, Museo de Aviación, Biblioteca Nacional.
+- Webs vistas el 4/12/2026: peninsula.com (galería del Peninsula), bulgarihotels.com (Il Bar), rosewoodhotels.com (MEI), hilton.com (Peacock Alley), jardines.com (WF Central), english.beijing.gov.cn (paseo del río Liangma), govt.chinadaily.com.cn y visitbeijing.com.cn (museos de Aviación y Agrícola). Que el Museo Agrícola y la Biblioteca Nacional son gratis sale de guías de viaje, no de la web del propio lugar.
+- Ubicación: OpenStreetMap (Nominatim); las de los hoteles y centros comerciales sin resultado propio usan la del edificio vecino ya cargado, y las del río, el mercado de flores y las Cinco Avenidas son aproximadas.
+- Los niveles de precio son una estimación sin montos a partir del tipo de lugar y de la guía.
+- Descartado: centro de esquí Huaibei (sin fuente: su dominio está a la venta).
+- Quedan niveles sin completar por falta de fuente (ver $$$, tours y escapadas caros, deporte y ocio en algunos niveles).
