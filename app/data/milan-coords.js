@@ -179,7 +179,7 @@ window.CITY_COORDS.milan = {
   "tabaccheria-buenos-aires": [45.47503, 9.20604],
   "tabaccheria-montello": [45.48053, 9.18107],
   "ar-alimentari": [45.44391, 9.17920],
-  "la-colubrina": [45.47737, 9.20633],
+  "amici-alimentari": [45.44309, 9.17908],
   "esselunga-via-mercato": [45.47075, 9.18425],
   "pam-local-duomo": [45.46289, 9.18629],
   "carrefour-express-moscova": [45.47691, 9.18931],

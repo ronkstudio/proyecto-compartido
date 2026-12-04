@@ -116,7 +116,7 @@
     /* Hoy: agendas para buscar más planes. */
     hoyNota: "⭐ Destacados de la semana. Confirmá en su página antes de ir.",
     agendas: [
-      ["📰", "YesMilano: eventos", "https://www.yesmilano.it/en/events"],
+      ["📰", "YesMilano: eventos", "https://www.yesmilano.it/en/whats-on/all-events"],
       ["🎭", "Teatro alla Scala: programación", "https://www.teatroallascala.org/en/index.html"]
     ],
     /* Tu vuelo: pantallas de check-in (las mismas que se revisaron para Roma). */

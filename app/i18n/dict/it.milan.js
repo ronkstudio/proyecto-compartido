@@ -198,7 +198,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "La Fórmula 1 corre en el autódromo de Monza, cerca de Milán.": "La Formula 1 corre all'autodromo di Monza, vicino a Milano.",
 "7 de diciembre": "7 dicembre",
 "Sant'Ambrogio": "Sant'Ambrogio",
-"La fiesta del patrono de la ciudad, con la feria Oh Bej! Oh Bej! junto al Castello y la apertura de temporada de la Scala.": "La festa del patrono della città, con la fiera Oh Bej! Oh Bej! accanto al Castello e l'apertura della stagione della Scala.",
+"La fiesta del patrono de la ciudad, con la feria Oh Bej! Oh Bej! y la apertura de temporada de la Scala.": "La festa del patrono della città, con la fiera Oh Bej! Oh Bej! e l'apertura della stagione della Scala.",
 "Tabaccheria · Alimentari": "Tabaccheria · Alimentari",
 "El kiosco con la T (boletos y tarjetas) y el almacén de barrio.": "La tabaccheria con la T (biglietti e tessere) e l'alimentari di quartiere.",
 "Llamá al 112 o al 118. Los hospitales grandes tienen guardia (Pronto Soccorso).": "Chiamate il 112 o il 118. I grandi ospedali hanno il Pronto Soccorso.",
@@ -658,5 +658,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Combinalo con San Siro.": "Abbinalo a San Siro.",
 "Aperitivo y noche": "Aperitivo e notte",
 "De Amicis": "De Amicis",
-"De Angeli": "De Angeli"
+"De Angeli": "De Angeli",
+"Es un consulado honorario.": "È un consolato onorario."
 });

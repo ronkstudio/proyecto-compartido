@@ -198,7 +198,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "La Fórmula 1 corre en el autódromo de Monza, cerca de Milán.": "F1はミラノ近郊のモンツァ・サーキットで開催される。",
 "7 de diciembre": "12月7日",
 "Sant'Ambrogio": "サンタンブロージョ",
-"La fiesta del patrono de la ciudad, con la feria Oh Bej! Oh Bej! junto al Castello y la apertura de temporada de la Scala.": "街の守護聖人の祭り。城のそばでOh Bej! Oh Bej!の市が立ち、スカラ座のシーズンが開幕する。",
+"La fiesta del patrono de la ciudad, con la feria Oh Bej! Oh Bej! y la apertura de temporada de la Scala.": "街の守護聖人の祭り。Oh Bej! Oh Bej!の市が立ち、スカラ座のシーズンが開幕する。",
 "Tabaccheria · Alimentari": "Tabaccheria · Alimentari",
 "El kiosco con la T (boletos y tarjetas) y el almacén de barrio.": "Tの看板のtabaccheria（切符やカードを販売）と、近所の食料品店alimentari。",
 "Llamá al 112 o al 118. Los hospitales grandes tienen guardia (Pronto Soccorso).": "112または118に電話を。大病院には救急外来（Pronto Soccorso）がある。",
@@ -658,5 +658,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Combinalo con San Siro.": "サン・シーロと合わせて訪れて。",
 "Aperitivo y noche": "アペリティーボと夜遊び",
 "De Amicis": "De Amicis",
-"De Angeli": "De Angeli"
+"De Angeli": "De Angeli",
+"Es un consulado honorario.": "名誉領事館です。"
 });

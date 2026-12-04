@@ -198,7 +198,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "La Fórmula 1 corre en el autódromo de Monza, cerca de Milán.": "F1赛事在米兰附近的蒙扎赛道举行。",
 "7 de diciembre": "12月7日",
 "Sant'Ambrogio": "圣安波罗修节",
-"La fiesta del patrono de la ciudad, con la feria Oh Bej! Oh Bej! junto al Castello y la apertura de temporada de la Scala.": "城市主保圣人的节日，城堡旁有Oh Bej! Oh Bej!集市，斯卡拉歌剧院演出季也在此时开幕。",
+"La fiesta del patrono de la ciudad, con la feria Oh Bej! Oh Bej! y la apertura de temporada de la Scala.": "城市主保圣人的节日，有Oh Bej! Oh Bej!集市，斯卡拉歌剧院演出季也在此时开幕。",
 "Tabaccheria · Alimentari": "Tabaccheria · Alimentari",
 "El kiosco con la T (boletos y tarjetas) y el almacén de barrio.": "挂T字招牌的tabaccheria（售车票和卡）以及社区食品杂货店alimentari。",
 "Llamá al 112 o al 118. Los hospitales grandes tienen guardia (Pronto Soccorso).": "请拨打112或118。大型医院设有急诊（Pronto Soccorso）。",
@@ -658,5 +658,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Combinalo con San Siro.": "可与圣西罗球场一起游览。",
 "Aperitivo y noche": "开胃酒与夜生活",
 "De Amicis": "De Amicis",
-"De Angeli": "De Angeli"
+"De Angeli": "De Angeli",
+"Es un consulado honorario.": "这是名誉领事馆。"
 });

@@ -205,7 +205,7 @@
 205|Formula 1 races at the Monza circuit, near Milan.
 206|December 7
 207|Sant'Ambrogio
-208|The feast of the city's patron saint, with the Oh Bej! Oh Bej! fair by the Castello and the opening of La Scala's season.
+208|The feast of the city's patron saint, with the Oh Bej! Oh Bej! fair and the opening of La Scala's season.
 209|Tabaccheria · Alimentari
 210|The tabaccheria with the T sign (tickets and cards) and the alimentari, the neighbourhood grocery.
 211|Call 112 or 118. Large hospitals have an emergency room (Pronto Soccorso).
@@ -712,142 +712,143 @@
 712|Aperitivo & nightlife
 713|De Amicis
 714|De Angeli
-715|Tours and experiences
-716|Hostels and hotels
-717|Historic Centre
-718|The essentials if you only have one day.
-719|Day 1 · morning
-720|Day 1 · afternoon
-721|Day 1 · evening
-722|Day 2 · morning
-723|Day 2 · afternoon
-724|Day 3 · morning
-725|Day 3 · afternoon
-726|Day 3 · evening
-727|The best without paying for tickets.
-728|A day designed for kids.
-729|Tickets and passes
-730|Metro
-731|Emergencies (single European number)
-732|Police
-733|Ambulance
-734|Violence against women
-735|Most common: pickpockets
-736|Euro (EUR).
-737|The cover charge
-738|ATMs
-739|Aperitivo
-740|Churches
-741|Mondays
-742|Climate and water
-743|Summer
-744|Winter
-745|No station nearby: better on foot, by bus or by tram
-746|E.g.: ITA Airways, Iberia, Ryanair…
-747|Gelato
-748|Trains to the centre
-749|Official airport website
-750|Prepaid SIM, activated at machines in the shops
-751|In Italy, they ask for your passport to activate a SIM.
-752|Many bars and museums have free Wi-Fi.
-753|You can pay for almost everything by card, including contactless.
-754|Withdraw cash at bank ATMs (Bancomat): standalone ATMs in tourist areas charge more.
-755|If the ATM or card reader offers to charge you in your own currency, choose to pay in euros.
-756|Tickets, passes and getting around
-757|Metro lines
-758|On the metro, buses and trams you can pay by tapping your contactless card: no need to buy a ticket.
-759|Tickets, metro, taxis
-760|Hertz
-761|Avis
-762|Europcar
-763|Sixt
-764|If your licence isn't from the European Union, in Italy you must also carry an International Driving Permit or an official translation.
-765|Motorways have tolls: you pay when you exit, by card or in cash.
-766|Routes by metro, bus and tram, with live times.
-767|To book official taxis.
-768|Taxis and chauffeured cars, with an estimated price.
-769|Taxis and chauffeured cars. You see the price before ordering.
-770|Fast and regional trains all over Italy: timetables, tickets and delays.
-771|High-speed trains to Italy's major cities: timetables and tickets.
-772|For eating out
-773|Restaurant bookings, sometimes with a discount.
-774|Food delivery.
-775|To translate
-776|To talk with people who don't speak your language: it translates what you say, texts and signs with the camera.
-777|Service news, works and strikes (sciopero). In Italian and English.
-778|Strikes (sciopero) and demonstrations (manifestazione) in today's news.
-779|⭐ Highlights of the week. Check their page before going.
-780|Greeting when entering any shop (in the afternoon, "Buonasera")
-781|At the bar: it means an espresso
-782|💳 How to pay and what the cover charge is
-783|🎫 How to pay for the metro and bus by card
-784|Tourist information
-785|Hospitals
-786|Consulates
-787|Airports and stations
-788|Consulate of Argentina
-789|Consulate of Brazil
-790|Consulate of Chile
-791|Consulate of Spain
-792|Consulate of France
-793|Consulate of Germany
-794|Consulate of the United Kingdom
-795|Consulate of Canada
-796|Consulate of Japan
-797|Consulate of Peru
-798|Consulate of Mexico
-799|Consulate of Colombia
-800|Consulate of Uruguay
-801|Emergencies: 112
-802|Emergency pharmacies
-803|Museum buff
-804|Gelato
-805|2 gelato shops
-806|Type F or L plug adapter (230 V)
-807|Buy a travel eSIM or activate roaming
-808|Download this guide before leaving
-809|Carry a scarf to enter churches with your shoulders covered
-810|City classics
-811|Day trips
-812|6 January
-813|February or March
-814|Fashion Week
-815|Late June
-816|Words you will see
-817|Entrata · Uscita
-818|Entrance and exit.
-819|Aperto · Chiuso
-820|Open and closed.
-821|Binario
-822|Platform, at train stations.
-823|Sciopero
-824|Strike: if you see it on transport, check how to get around that day.
-825|Travel with insurance that covers medical care abroad.
-826|The guide includes verified places, each one located on the map.
-827|We use levels ($ to $$$$) instead of amounts because prices change often. In many places the level is an estimate, and this is stated.
-828|gothic
-829|contemporary art
-830|Parks and monuments
-831|archaeology
-832|Book ahead.
-833|Pizza
-834|Book well in advance.
-835|Dress smartly.
-836|Get your ticket in advance.
-837|Check the programme on its website.
-838|Walks and tours
-839|on foot
-840|tram
-841|guided tour
-842|mountain
-843|Hostels
-844|Hotels
-845|Markets and fairs
-846|grocery store
-847|water sports
-848|historic
-849|Bring water.
-850|classical music
-851|Look for original-version screenings.
-852|Formula 1
-853|amusement park
+715|It is an honorary consulate.
+716|Tours and experiences
+717|Hostels and hotels
+718|Historic Centre
+719|The essentials if you only have one day.
+720|Day 1 · morning
+721|Day 1 · afternoon
+722|Day 1 · evening
+723|Day 2 · morning
+724|Day 2 · afternoon
+725|Day 3 · morning
+726|Day 3 · afternoon
+727|Day 3 · evening
+728|The best without paying for tickets.
+729|A day designed for kids.
+730|Tickets and passes
+731|Metro
+732|Emergencies (single European number)
+733|Police
+734|Ambulance
+735|Violence against women
+736|Most common: pickpockets
+737|Euro (EUR).
+738|The cover charge
+739|ATMs
+740|Aperitivo
+741|Churches
+742|Mondays
+743|Climate and water
+744|Summer
+745|Winter
+746|No station nearby: better on foot, by bus or by tram
+747|E.g.: ITA Airways, Iberia, Ryanair…
+748|Gelato
+749|Trains to the centre
+750|Official airport website
+751|Prepaid SIM, activated at machines in the shops
+752|In Italy, they ask for your passport to activate a SIM.
+753|Many bars and museums have free Wi-Fi.
+754|You can pay for almost everything by card, including contactless.
+755|Withdraw cash at bank ATMs (Bancomat): standalone ATMs in tourist areas charge more.
+756|If the ATM or card reader offers to charge you in your own currency, choose to pay in euros.
+757|Tickets, passes and getting around
+758|Metro lines
+759|On the metro, buses and trams you can pay by tapping your contactless card: no need to buy a ticket.
+760|Tickets, metro, taxis
+761|Hertz
+762|Avis
+763|Europcar
+764|Sixt
+765|If your licence isn't from the European Union, in Italy you must also carry an International Driving Permit or an official translation.
+766|Motorways have tolls: you pay when you exit, by card or in cash.
+767|Routes by metro, bus and tram, with live times.
+768|To book official taxis.
+769|Taxis and chauffeured cars, with an estimated price.
+770|Taxis and chauffeured cars. You see the price before ordering.
+771|Fast and regional trains all over Italy: timetables, tickets and delays.
+772|High-speed trains to Italy's major cities: timetables and tickets.
+773|For eating out
+774|Restaurant bookings, sometimes with a discount.
+775|Food delivery.
+776|To translate
+777|To talk with people who don't speak your language: it translates what you say, texts and signs with the camera.
+778|Service news, works and strikes (sciopero). In Italian and English.
+779|Strikes (sciopero) and demonstrations (manifestazione) in today's news.
+780|⭐ Highlights of the week. Check their page before going.
+781|Greeting when entering any shop (in the afternoon, "Buonasera")
+782|At the bar: it means an espresso
+783|💳 How to pay and what the cover charge is
+784|🎫 How to pay for the metro and bus by card
+785|Tourist information
+786|Hospitals
+787|Consulates
+788|Airports and stations
+789|Consulate of Argentina
+790|Consulate of Brazil
+791|Consulate of Chile
+792|Consulate of Spain
+793|Consulate of France
+794|Consulate of Germany
+795|Consulate of the United Kingdom
+796|Consulate of Canada
+797|Consulate of Japan
+798|Consulate of Peru
+799|Consulate of Mexico
+800|Consulate of Colombia
+801|Consulate of Uruguay
+802|Emergencies: 112
+803|Emergency pharmacies
+804|Museum buff
+805|Gelato
+806|2 gelato shops
+807|Type F or L plug adapter (230 V)
+808|Buy a travel eSIM or activate roaming
+809|Download this guide before leaving
+810|Carry a scarf to enter churches with your shoulders covered
+811|City classics
+812|Day trips
+813|6 January
+814|February or March
+815|Fashion Week
+816|Late June
+817|Words you will see
+818|Entrata · Uscita
+819|Entrance and exit.
+820|Aperto · Chiuso
+821|Open and closed.
+822|Binario
+823|Platform, at train stations.
+824|Sciopero
+825|Strike: if you see it on transport, check how to get around that day.
+826|Travel with insurance that covers medical care abroad.
+827|The guide includes verified places, each one located on the map.
+828|We use levels ($ to $$$$) instead of amounts because prices change often. In many places the level is an estimate, and this is stated.
+829|gothic
+830|contemporary art
+831|Parks and monuments
+832|archaeology
+833|Book ahead.
+834|Pizza
+835|Book well in advance.
+836|Dress smartly.
+837|Get your ticket in advance.
+838|Check the programme on its website.
+839|Walks and tours
+840|on foot
+841|tram
+842|guided tour
+843|mountain
+844|Hostels
+845|Hotels
+846|Markets and fairs
+847|grocery store
+848|water sports
+849|historic
+850|Bring water.
+851|classical music
+852|Look for original-version screenings.
+853|Formula 1
+854|amusement park

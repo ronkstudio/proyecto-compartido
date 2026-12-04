@@ -87,7 +87,7 @@ window.CITY_EXTRA.milan = {
     { m: [4], when: "Abril", icon: "🪑", name: "Salone del Mobile y Fuorisalone", desc: "La gran semana del diseño: muestras por toda la ciudad. Reservá alojamiento con tiempo." },
     { m: [6], when: "Fines de junio", icon: "🌈", name: "Milano Pride", desc: "Desfile y festival del orgullo." },
     { m: [9], when: "Septiembre", icon: "🏎️", name: "Gran Premio de Italia", desc: "La Fórmula 1 corre en el autódromo de Monza, cerca de Milán." },
-    { m: [12], when: "7 de diciembre", icon: "🎄", name: "Sant'Ambrogio", desc: "La fiesta del patrono de la ciudad, con la feria Oh Bej! Oh Bej! junto al Castello y la apertura de temporada de la Scala." }
+    { m: [12], when: "7 de diciembre", icon: "🎄", name: "Sant'Ambrogio", desc: "La fiesta del patrono de la ciudad, con la feria Oh Bej! Oh Bej! y la apertura de temporada de la Scala." }
   ],
 
   practicalMore: [
