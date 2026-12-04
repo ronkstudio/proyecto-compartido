@@ -234,7 +234,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Pintura y escultura, sobre todo del siglo XIX, en una villa con jardín.": "庭園付きの館で、19世紀を中心とした絵画と彫刻を鑑賞。",
 "El jardín es un buen descanso.": "庭園はちょうどよい休憩場所。",
 "Una villa de los años treinta con jardín y pileta.": "庭とプールのある1930年代の邸宅。",
-"Plazas y calles": "広場と通り",
 "El pasaje techado con cúpula de vidrio que une el Duomo con la Scala.": "ドゥオーモとスカラ座を結ぶ、ガラスドームのアーケード。",
 "Pasá temprano para verla sin tanta gente.": "人の少ない早い時間に訪れよう。",
 "La plaza central de la ciudad, frente a la catedral.": "大聖堂の正面に広がる街の中央広場。",

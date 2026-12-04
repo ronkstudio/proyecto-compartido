@@ -636,7 +636,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Reservá con anticipación desde su web y preguntá si alquilan equipo.": "公式サイトで事前に予約し、用具のレンタルがあるか聞いてみましょう。",
 "Un puerto deportivo (marina) en la costa asiática del Mármara, para embarcaciones deportivas.": "マルマラ海のアジア側沿岸にある、レジャーボート用のマリーナです。",
 "Si querés navegar, buscá en su web los servicios que ofrecen a visitantes.": "航海を楽しみたいなら、訪問者向けのサービスを公式サイトで調べてみましょう。",
-"náutica": "マリンスポーツ",
 "Un puerto deportivo (marina) sobre el Bósforo, en el barrio de Tarabya.": "ボスポラス海峡のタラビヤ（Tarabya）地区にあるマリーナです。",
 "Mirá en su web si ofrecen paseos o alquiler de embarcaciones.": "遊覧船やボートのレンタルがあるか、公式サイトで確認してください。",
 "Una de las grandes marinas deportivas de la costa asiática, en la bahía de Kalamış, con amarras para yates y veleros.": "アジア側沿岸の大型マリーナのひとつで、カラムシュ（Kalamış）湾にあり、ヨットや帆船の係留場があります。",

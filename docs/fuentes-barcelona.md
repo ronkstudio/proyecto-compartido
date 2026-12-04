@@ -99,3 +99,14 @@ De dónde sale cada dato de Barcelona en la guía. Revisado el 18/11/2026.
 ## Kioscos, almacenes y supermercados (tarjeta #265, 4/12/2026)
 
 Salen de OpenStreetMap (buscador Nominatim, comercios con shop=convenience, kiosk y supermarket) alrededor de las zonas turísticas de la guía. Se eligieron los que tienen nombre y dirección, se dejaron afuera puestos de diarios, mayoristas y comercios especializados (carnicerías, vinotecas, dietéticas). No se escriben horarios: los que en OpenStreetMap figuran abiertos hasta tarde llevan el consejo de confirmar el horario en Google Maps.
+
+## Opciones por precio (tarjeta #347, 4/12/2026)
+
+Se sumaron 20 lugares. La ciudad pasa de 220 (tope orientativo); no se borró ninguno.
+
+- Webs leídas el 4/12/2026: parlament.cat, mercatgoticbcn.com, mercatdominicaldesantantoni.com, victurisme.cat (días de mercado), rupitpruit.cat, globuskontiki.com, barcelonasailingcharter.com, santaeulalia.com, rabat.net, sharmaclimbing.com (Poble Nou), golfmontanya.com, golfsantcugat.com, escolanautica.com.
+- Wikipedia: Tossa de Mar (Vila Vella), Rambla del Raval, Casa Lleó Morera (historia de Loewe en el edificio). Wikivoyage (fichas de Barcelona): Plaça del Sol, Plaça de la Vila de Gràcia y el precio del hotel ibis.
+- Passeig del Born: el ambiente de bares sale de la ficha del barrio que ya estaba en la guía.
+- Loewe: la tienda en Passeig de Gràcia 35 está en OpenStreetMap.
+- Ubicación: OpenStreetMap (Nominatim).
+- Siguen con menos de 3: noche $$$$; tours $, $$$ y $$$$; excursiones $$$ y $$$$; deporte $$$; entretenimiento gratis y $$$$.

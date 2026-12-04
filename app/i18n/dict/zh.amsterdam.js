@@ -764,7 +764,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Hotel de diseño de habitaciones compactas en la zona sur, cerca de los negocios del barrio Zuid.": "位于城南的设计酒店，客房紧凑，靠近南区商务区。",
 "Para el centro vas en tranvía o en metro.": "去市中心可乘有轨电车或地铁。",
 "Casa de diamantes que funciona desde 1840, con joyas y relojes, al lado de los museos.": "自1840年经营至今的钻石世家，出售珠宝和腕表，就在博物馆旁。",
-"Mirá y compará antes de comprar: son compras grandes.": "购买前多看多比较，这可是大额消费。",
 "Un cine de barrio con películas de autor de todo el mundo.": "放映世界各地艺术电影的社区影院。",
 "Los subtítulos suelen ser en holandés: fijate el idioma de cada función.": "字幕通常为荷兰语，请留意每场的语言。",
 "Un hotel de la cadena citizenM en la zona sur, con cama grande y ducha tipo lluvia en las habitaciones.": "位于城南的citizenM连锁酒店，客房配有大床和雨淋式花洒。"

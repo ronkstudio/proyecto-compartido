@@ -580,7 +580,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Centro municipal con piscina y actividades.": "Städtisches Zentrum mit Schwimmbad und Aktivitäten.",
 "Preguntá por el pase por el día.": "Frag nach der Tageskarte.",
 "Muro de escalada tipo boulder.": "Boulder-Kletterwand.",
-"Llevá ropa cómoda.": "Bequeme Kleidung tragen.",
 "Canchas de pádel cerca de Bellavista.": "Padelplätze nahe Bellavista.",
 "pádel": "Padel",
 "Club de golf tradicional.": "Traditionsreicher Golfclub.",

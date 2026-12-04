@@ -867,7 +867,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Visita gratis por los jardines del recinto imperial, organizada por la Agencia de la Casa Imperial.": "Kostenlose Führung durch die Gärten des Palastgeländes, organisiert vom Kaiserlichen Hofamt.",
 "Anotate antes en la web de la Agencia.": "Melde dich vorher auf der Website des Hofamts an.",
 "Recorrido gratis por la sede central del banco, en un edificio histórico. Las explicaciones son en japonés.": "Kostenlose Führung durch die Zentrale der Bank in einem historischen Gebäude. Die Erklärungen sind auf Japanisch.",
-"Hay que reservar antes en su web.": "Du musst vorher auf der Website reservieren.",
 "Parque de diversiones al pie del monte Fuji, conocido por sus montañas rusas.": "Freizeitpark am Fuß des Fuji, bekannt für seine Achterbahnen.",
 "Con buen tiempo, el Fuji se ve desde los juegos.": "Bei gutem Wetter sieht man den Fuji von den Fahrgeschäften.",
 "Pequeño estadio cubierto de Tokyo Dome City, clásico para ver boxeo y lucha libre.": "Kleine Halle in Tokyo Dome City, ein Klassiker für Boxen und Wrestling.",

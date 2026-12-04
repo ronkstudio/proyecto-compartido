@@ -234,7 +234,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Pintura y escultura, sobre todo del siglo XIX, en una villa con jardín.": "Painting and sculpture, mainly 19th century, in a villa with a garden.",
 "El jardín es un buen descanso.": "The garden is a nice break.",
 "Una villa de los años treinta con jardín y pileta.": "A 1930s villa with garden and pool.",
-"Plazas y calles": "Squares and streets",
 "El pasaje techado con cúpula de vidrio que une el Duomo con la Scala.": "The glass-domed arcade that links the Duomo with La Scala.",
 "Pasá temprano para verla sin tanta gente.": "Come by early to see it with fewer people.",
 "La plaza central de la ciudad, frente a la catedral.": "The city's central square, facing the cathedral.",
