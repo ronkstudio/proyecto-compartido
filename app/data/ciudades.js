@@ -52,5 +52,7 @@ window.GUIA_CIUDADES = [
   { id: "milan", name: "Milán", country: "Italia", flag: "🇮🇹", letra: "Josefin+Sans:wght@600;700",
     files: ["milan", "milan-coords", "milan-extra", "milan-zones", "milan-lugares", "milan-hoy", "milan-local"] },
   { id: "kualalumpur", name: "Kuala Lumpur", country: "Malasia", flag: "🇲🇾", letra: "Outfit:wght@600;700",
-    files: ["kualalumpur", "kualalumpur-coords", "kualalumpur-extra", "kualalumpur-zones", "kualalumpur-lugares", "kualalumpur-hoy", "kualalumpur-local"] }
+    files: ["kualalumpur", "kualalumpur-coords", "kualalumpur-extra", "kualalumpur-zones", "kualalumpur-lugares", "kualalumpur-hoy", "kualalumpur-local"] },
+  { id: "praga", name: "Praga", country: "República Checa", flag: "🇨🇿", letra: "Cormorant+Garamond:wght@600;700",
+    files: ["praga", "praga-coords", "praga-extra", "praga-zones", "praga-lugares", "praga-hoy", "praga-local"] }
 ];
