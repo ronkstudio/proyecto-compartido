@@ -8,6 +8,7 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 
 ## Últimos cambios
 
+- 04/12 · #326 · Londres: opciones en más niveles de precio (excursiones, tours, noche, deportes, planes con chicos), 6 almacenes y 5 supermercados; de 167 a 208 lugares. Quedan algunos niveles sin completar por falta de fuente.
 - 04/12 · #324 · Montevideo, ciudad 28 y última del lote de #271: 226 lugares con los niveles de precio completos, almacenes, kioscos y supermercados, ayuda y consulados, 79 fotos, identidad visual e intro y los 8 idiomas.
 - 04/12 · #318 · Lima, ciudad 27: 202 lugares con los niveles de precio completos, bodegas y supermercados, ayuda y consulados, 74 fotos, identidad visual e intro y los 8 idiomas.
 - 04/12 · #321 · Selector de destino del globo rediseñado para muchas ciudades: abajo un panel con buscador (ciudad o país), pestañas por continente que giran el globo y tarjetas con bandera que se deslizan de costado. Al buscar o girar el globo con el dedo, la lista acompaña.
@@ -17,7 +18,6 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 - 04/12 · #310 · Kuala Lumpur, ciudad 23: 214 lugares (imperdibles, comer, noche, hoteles, mercados, kioscos, supermercados, excursiones y deportes), niveles de precio completos, ayuda y consulados, 85 fotos, identidad visual e intro y los 8 idiomas.
 - 04/12 · #301 · Milán, ciudad 22: 222 lugares (imperdibles, comer, noche, hoteles, mercados, kioscos, supermercados, lagos y excursiones), niveles de precio completos, ayuda y consulados, 88 fotos, alertas de MeteoAlarm, diseño e intro propios y los 8 idiomas.
 - 03/12 · #306 · Bangkok: arreglada la pestaña Apps útiles, que daba error por una coma que faltaba.
-- 03/12 · #304 · Hoy en Nueva York suma los eventos públicos de los parques de la Ciudad (NYC Parks, datos abiertos: arte, historia, recorridos, naturaleza, fiestas), y los avisos automáticos suman los desfiles y carreras del día que cortan calles en Manhattan o Brooklyn. Todo se actualiza cada hora al publicar.
 
 ## Decidido
 
@@ -58,7 +58,7 @@ Todas tienen la misma estructura: lugares en 9 categorías, mapa con puntos de a
 | Lisboa | 170 | Agenda fija | `docs/fuentes-lisboa.md` | Fotos; consulado de Uruguay (sin fuente oficial legible) |
 | Tokio | 217 | Agenda fija (torneos de sumo y cerezos) | `docs/fuentes-tokio.md` | Fotos de 53 lugares; ubicación aproximada de la embajada de Uruguay (se mudó en 2023) |
 | Pekín | 222 | Agenda fija (bandera, flores del Día Nacional y acrobacia) | `docs/fuentes-pekin.md` | Fotos de 89 lugares (sobre todo restaurantes, bares y tours); límites de barrios y capas de zonas; revisar la regla de ingreso sin visa (vence el 31/12/2026) |
-| Londres | 167 | Agenda fija (mercados de Columbia Road y Maltby Street) | `docs/fuentes-londres.md` | Confirmar a mano en tfl.gov.uk lo de pagar el transporte (la web bloquea a los robots); fotos de 10 restaurantes y bares (no hay libres); capas de zonas |
+| Londres | 208 | Agenda fija (mercados de Columbia Road y Maltby Street) | `docs/fuentes-londres.md` | Confirmar a mano en tfl.gov.uk lo de pagar el transporte (la web bloquea a los robots); fotos de 10 restaurantes y bares (no hay libres); capas de zonas |
 | Bangkok | 205 | Agenda fija (mercado de Chatuchak, Amphawa y muay thai en Rajadamnern) | `docs/fuentes-bangkok.md` | Fotos de 113 lugares (sobre todo restaurantes, bares, hoteles y tours); confirmar a mano cómo se paga el BTS, la tarjeta TDAC y las estadías sin visa de Argentina, Brasil, Chile y Perú; capas de zonas y límites de barrios |
 | Nueva York | 237 | Agenda fija (Smorgasburg, TKTS, jazz de los lunes en el Village Vanguard, pistas de patinaje de invierno) | `docs/fuentes-nuevayork.md` | Fotos de 83 lugares (sobre todo tiendas, bodegas, supermercados y tours); confirmar las ubicaciones de Grand Central, Penn Station, Port Authority y Whitehall en el mapa de ayuda; consulados de Chile, Colombia y Uruguay (van como búsqueda) |
 | Dubái | 433 | Agenda fija (Burj Khalifa, Fuente de Dubái, zocos y paseos por el Creek) | `docs/fuentes-dubai.md` | Fotos de 70 de 433 lugares; estaciones del metro y tranvía (X.stations); visa sin lista de países (no se pudo leer la tabla oficial); consulados (van como búsqueda); celular real, "cerca mío" con permiso real, compartir e impresión real |
