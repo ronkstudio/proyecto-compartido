@@ -286,7 +286,21 @@
       s += '<g class="a-sube" style="' + D(.5) + '" fill="#1f2a44">' + [50, 110, 170, 230, 290, 350].map(x => '<path d="M' + (x - 3) + ' 222v-14h6v14Z"/><circle cx="' + x + '" cy="204" r="4"/>').join("") + '</g>';
       s += '<g class="a-agua" style="' + D(.35) + '" fill="none" stroke="#8fb4d6" stroke-width="4" stroke-linecap="round"><path d="M-40 278q20-10 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0"/><path d="M-20 294q20-10 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0"/></g>';
       return s;
+    },
+    viena: () => {
+      let s = '<circle class="a-amanece" style="' + D(0) + '" cx="80" cy="66" r="20" fill="#f6dcd2" opacity=".9"/>';
+      s += '<g class="a-sube" style="' + D(.1) + '" stroke="#e8d3cb" stroke-width="5" stroke-linecap="round"><path d="M200 150L160 262M200 150L240 262"/></g>';
+      let r = '<circle cx="200" cy="150" r="92" fill="none" stroke="#f4ebe8" stroke-width="3"/><circle cx="200" cy="150" r="10" fill="#7fd1bb"/>';
+      for (let i = 0; i < 12; i++) {
+        const a = i * Math.PI / 6, x = (200 + 92 * Math.cos(a)).toFixed(1), y = (150 + 92 * Math.sin(a)).toFixed(1);
+        r += '<path d="M200 150L' + x + ' ' + y + '" stroke="#f4ebe8" stroke-width="1.5"/><rect x="' + (x - 9) + '" y="' + (y - 6) + '" width="18" height="13" rx="3" fill="#c23b4e" stroke="#fff" stroke-width="1.5"/>';
+      }
+      s += '<g class="a-gira" style="' + D(.25) + '">' + r + '</g>';
+      s += [[54, 150, .5], [336, 100, .62], [320, 200, .74], [70, 224, .86]].map(n => '<g class="a-pop" style="' + D(n[2]) + '" fill="#7fd1bb"><ellipse cx="' + n[0] + '" cy="' + n[1] + '" rx="8" ry="6"/><path d="M' + (n[0] + 8) + ' ' + n[1] + 'v-30q10 4 12 14" fill="none" stroke="#7fd1bb" stroke-width="3"/></g>').join("");
+      s += '<g class="a-agua" style="' + D(.4) + '" fill="none" stroke="#8fb4d6" stroke-width="4" stroke-linecap="round"><path d="M-40 278q20-10 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0"/></g>';
+      return s;
     }
+
   };
 
   /* Figuras que salen al tocar la portada. */
@@ -329,10 +343,11 @@
     /* Kuala Lumpur: flores de hibisco */
     kualalumpur: '<g fill="#e8486a" stroke="#fff" stroke-width=".6"><ellipse cx="10" cy="5.2" rx="3.4" ry="4.6"/><ellipse cx="14.6" cy="8.5" rx="3.4" ry="4.6" transform="rotate(72 14.6 8.5)"/><ellipse cx="12.8" cy="13.9" rx="3.4" ry="4.6" transform="rotate(144 12.8 13.9)"/><ellipse cx="7.2" cy="13.9" rx="3.4" ry="4.6" transform="rotate(216 7.2 13.9)"/><ellipse cx="5.4" cy="8.5" rx="3.4" ry="4.6" transform="rotate(288 5.4 8.5)"/></g><circle cx="10" cy="10" r="2.4" fill="#ffd1da"/>',
     /* Praga: jarras de cerveza con espuma */
-    praga: '<path d="M4 6H14V18Q14 19.5 12.5 19.5H5.5Q4 19.5 4 18Z" fill="#e8a92c" stroke="#fff" stroke-width=".8"/><path d="M14 9Q18.5 9 18.5 12.5Q18.5 16 14 16" fill="none" stroke="#fff" stroke-width="1.6"/><path d="M3 6Q2 3 5 3Q6 .8 8.5 2.4Q11 .6 12.5 2.8Q16 2.4 15 6Q13 7.5 11 6.4Q9 8 7 6.6Q5 7.8 3 6Z" fill="#fff"/><path d="M7 10v6M11 10v6" stroke="#fff3c4" stroke-width="1"/>'
+    praga: '<path d="M4 6H14V18Q14 19.5 12.5 19.5H5.5Q4 19.5 4 18Z" fill="#e8a92c" stroke="#fff" stroke-width=".8"/><path d="M14 9Q18.5 9 18.5 12.5Q18.5 16 14 16" fill="none" stroke="#fff" stroke-width="1.6"/><path d="M3 6Q2 3 5 3Q6 .8 8.5 2.4Q11 .6 12.5 2.8Q16 2.4 15 6Q13 7.5 11 6.4Q9 8 7 6.6Q5 7.8 3 6Z" fill="#fff"/><path d="M7 10v6M11 10v6" stroke="#fff3c4" stroke-width="1"/>',
+    viena: '<ellipse cx="7" cy="18" rx="4.2" ry="3.2" fill="#fff"/><path d="M11 18V3Q17 5 18 10" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/>'
   };
   /* Cómo se mueven: "cae" (con gravedad, como monedas tiradas), "sube" (como burbujas) o "explota" (para todos lados). */
-  const MOV = { roma: "cae", rio: "sube", amsterdam: "cae", paris: "explota", madrid: "explota", berlin: "explota", caba: "explota", barcelona: "explota", bogota: "explota", lisboa: "cae", tokio: "cae", pekin: "sube", londres: "sube", bangkok: "explota", nuevayork: "cae", estambul: "cae", dubai: "explota", singapur: "explota", seul: "sube", cdmx: "cae", hongkong: "cae", milan: "sube", kualalumpur: "cae", praga: "sube" };
+  const MOV = { roma: "cae", rio: "sube", amsterdam: "cae", paris: "explota", madrid: "explota", berlin: "explota", caba: "explota", barcelona: "explota", bogota: "explota", lisboa: "cae", tokio: "cae", pekin: "sube", londres: "sube", bangkok: "explota", nuevayork: "cae", estambul: "cae", dubai: "explota", singapur: "explota", seul: "sube", cdmx: "cae", hongkong: "cae", milan: "sube", kualalumpur: "cae", praga: "sube", viena: "sube" };
 
   const nombreCiudad = id => {
     const c = (window.GUIA_CIUDADES || []).find(x => x.id === id);
