@@ -30,7 +30,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Los descubrimientos": "The discoveries",
 "Junto al río, el Monasterio de los Jerónimos, la Torre de Belém, el Padrão dos Descobrimentos, el MAAT y los pastéis de Belém.": "By the river: the Jerónimos Monastery, the Belém Tower, the Padrão dos Descobrimentos, the MAAT and the pastéis de Belém.",
 "Para visitar; está a unos minutos del centro en tranvía o tren.": "For visiting; a few minutes from the centre by tram or train.",
-"Alcântara": "Alcântara",
 "Fábricas convertidas": "Converted factories",
 "La LX Factory, el puente 25 de Abril y la ribera con bares y restaurantes en viejos depósitos.": "The LX Factory, the 25 de Abril bridge and the riverside with bars and restaurants in old warehouses.",
 "Más para salir y comer que para dormir.": "More for going out and eating than for sleeping.",

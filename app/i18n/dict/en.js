@@ -1861,6 +1861,7 @@ window.I18N_FULL = {
 "Mirá la cartelera.": "Check what's on.",
 "Pasaporte vigente y una copia en el celular": "Valid passport and a copy on your phone",
 "Graça": "Graça",
+"Alcântara": "Alcântara",
 "Día 3 · todo el día": "Day 3 · all day",
 "Trenes y barcos": "Trains and boats",
 "Barcos": "Boats",

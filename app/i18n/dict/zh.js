@@ -1861,6 +1861,7 @@ window.I18N_FULL = {
 "Mirá la cartelera.": "看看演出单。",
 "Pasaporte vigente y una copia en el celular": "有效护照，手机里存一份副本",
 "Graça": "Graça",
+"Alcântara": "Alcântara",
 "Día 3 · todo el día": "第3天 · 全天",
 "Trenes y barcos": "火车和渡轮",
 "Barcos": "渡轮",

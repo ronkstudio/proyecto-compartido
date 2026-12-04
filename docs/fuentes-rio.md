@@ -55,3 +55,14 @@ De dónde sale cada dato de Río de Janeiro en la guía. Revisado el 18/11/2026.
 ## Kioscos, almacenes y supermercados (tarjeta #265, 4/12/2026)
 
 Salen de OpenStreetMap (buscador Nominatim, comercios con shop=convenience, kiosk y supermarket) alrededor de las zonas turísticas de la guía. Se eligieron los que tienen nombre y dirección, se dejaron afuera puestos de diarios, mayoristas y comercios especializados (carnicerías, vinotecas, dietéticas). No se escriben horarios: los que en OpenStreetMap figuran abiertos hasta tarde llevan el consejo de confirmar el horario en Google Maps.
+
+## Opciones por precio (tarjeta #336, 4/12/2026)
+
+Se sumaron 16 lugares. Datos y nivel de precio leídos en Wikivoyage en inglés (páginas Rio de Janeiro, Centro, Zona Sul, Petrópolis, Teresópolis y Paraty, abiertas el 4/12/2026). Los montos de esas páginas son viejos: solo se usaron para ubicar el nivel. Ubicación: Wikivoyage u OpenStreetMap (Nominatim).
+
+- Gratis: Mirador do Soberbo, Palácio de Cristal, Catedral de São Pedro de Alcântara, senderos Parque Lage–Corcovado y Morro da Urca, Praia do Recreio, calles de Lapa, Escuela de Música de la UFRJ, feria orgánica de Glória.
+- $: Bonde de Santa Teresa, pedalinhos de la Lagoa.
+- $$$: Cook in Rio, São Conrado Fashion Mall, BarraShopping (centros comerciales descriptos como de gama alta), Astoria Palace Hotel.
+- $$$$: lancha privada en Paraty.
+- Quedó afuera Rio Design Hotel: no aparece en OpenStreetMap.
+- Sin completar por falta de fuente: imperdibles $$$; noche gratis, $, $$$ y $$$$; tours $$$; excursiones $$$ y $$$$; dormir $$$; compras $$$$; deporte $$$ y $$$$; entretenimiento gratis, $ y $$$$.

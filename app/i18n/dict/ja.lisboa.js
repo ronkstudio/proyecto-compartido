@@ -30,7 +30,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Los descubrimientos": "大航海時代",
 "Junto al río, el Monasterio de los Jerónimos, la Torre de Belém, el Padrão dos Descobrimentos, el MAAT y los pastéis de Belém.": "川沿いにジェロニモス修道院、ベレンの塔、発見のモニュメント、MAAT、そしてパステイス・デ・ベレン。",
 "Para visitar; está a unos minutos del centro en tranvía o tren.": "観光向け。中心部からトラムか電車で数分。",
-"Alcântara": "Alcântara",
 "Fábricas convertidas": "工場のリノベーション",
 "La LX Factory, el puente 25 de Abril y la ribera con bares y restaurantes en viejos depósitos.": "LXファクトリー、4月25日橋、古い倉庫を使ったバーやレストランが並ぶ川沿い。",
 "Más para salir y comer que para dormir.": "泊まるより食事や遊び向き。",

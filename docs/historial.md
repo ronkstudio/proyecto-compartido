@@ -269,3 +269,4 @@ Hasta el 13/11 estuvo en `ronkstudio/menu-3d-publico/guia-buenos-aires/`. Ese re
 - 04/12 · #301 · Milán, ciudad 22: 222 lugares (imperdibles, comer, noche, hoteles, mercados, kioscos, supermercados, lagos y excursiones), niveles de precio completos, ayuda y consulados, 88 fotos, alertas de MeteoAlarm, diseño e intro propios y los 8 idiomas.
 - 04/12 · #310 · Kuala Lumpur, ciudad 23: 214 lugares (imperdibles, comer, noche, hoteles, mercados, kioscos, supermercados, excursiones y deportes), niveles de precio completos, ayuda y consulados, 85 fotos, identidad visual e intro y los 8 idiomas.
 - 04/12 · #312 · Praga, ciudad 24: 239 lugares con los niveles de precio completos, kioscos y supermercados, ayuda y consulados, 95 fotos, identidad visual e intro y los 8 idiomas.
+- 04/12 · #314 · Viena, ciudad 25: 264 lugares con los niveles de precio completos, kioscos y supermercados, ayuda y consulados, 64 fotos, identidad visual e intro y los 8 idiomas.

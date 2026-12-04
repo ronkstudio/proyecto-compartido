@@ -1861,6 +1861,7 @@ window.I18N_FULL = {
 "Mirá la cartelera.": "Schau ins Programm.",
 "Pasaporte vigente y una copia en el celular": "Gültiger Reisepass und eine Kopie auf dem Handy",
 "Graça": "Graça",
+"Alcântara": "Alcântara",
 "Día 3 · todo el día": "Tag 3 · ganztägig",
 "Trenes y barcos": "Züge und Fähren",
 "Barcos": "Fähren",

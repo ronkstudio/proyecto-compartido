@@ -1861,6 +1861,7 @@ window.I18N_FULL = {
 "Mirá la cartelera.": "上演作品を確認して。",
 "Pasaporte vigente y una copia en el celular": "有効なパスポートとスマホにコピー",
 "Graça": "Graça",
+"Alcântara": "Alcântara",
 "Día 3 · todo el día": "3日目・終日",
 "Trenes y barcos": "電車と船",
 "Barcos": "船",
