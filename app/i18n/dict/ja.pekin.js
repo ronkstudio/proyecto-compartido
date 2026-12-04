@@ -835,5 +835,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Parque del Bosque Olímpico, Chaoyang": "オリンピック森林公園（朝陽区）",
 "Foso de la Ciudad Prohibida, Dongcheng": "紫禁城の堀（東城区）",
 "Distrito de Shijingshan": "石景山区",
-"Distrito de Haidian": "海淀区"
+"Distrito de Haidian": "海淀区",
+"Tienda de conveniencia (7-Eleven, FamilyMart, Lawson o cadenas chinas): bebidas, snacks y comida lista, muchas abiertas día y noche.": "コンビニ（セブン-イレブン、ファミリーマート、ローソン、中国のチェーン）：飲み物、お菓子、お総菜がそろい、昼も夜も開いている店が多い。",
+"Casi todo se paga con Alipay o WeChat Pay: tené también algo de efectivo.": "ほとんどの支払いは Alipay か WeChat Pay。現金も少し持っておきましょう。"
 });

@@ -835,5 +835,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Parque del Bosque Olímpico, Chaoyang": "Parc forestier olympique, Chaoyang",
 "Foso de la Ciudad Prohibida, Dongcheng": "Douves de la Cité interdite, Dongcheng",
 "Distrito de Shijingshan": "District de Shijingshan",
-"Distrito de Haidian": "District de Haidian"
+"Distrito de Haidian": "District de Haidian",
+"Tienda de conveniencia (7-Eleven, FamilyMart, Lawson o cadenas chinas): bebidas, snacks y comida lista, muchas abiertas día y noche.": "Supérette (7-Eleven, FamilyMart, Lawson ou chaînes chinoises) : boissons, en-cas et plats préparés, beaucoup ouvertes jour et nuit.",
+"Casi todo se paga con Alipay o WeChat Pay: tené también algo de efectivo.": "Presque tout se paie avec Alipay ou WeChat Pay : gardez aussi un peu d'espèces."
 });

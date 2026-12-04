@@ -167,5 +167,16 @@ window.CITY_COORDS.lisboa = {
   "pavilhao-do-conhecimento": [38.76228, -9.09558],
   "jardim-zoologico": [38.74209, -9.16891],
   "telecabine-lisboa": [38.76227, -9.09240],
-  "museu-de-marinha": [38.69712, -9.20803]
+  "museu-de-marinha": [38.69712, -9.20803],
+  "my-auchan-largo-do-calhariz": [38.71072, -9.14561],
+  "mercearia-poco-dos-negros": [38.70996, -9.15120],
+  "mercadinho-7-colinas": [38.71289, -9.12796],
+  "zhu-yongjun": [38.73416, -9.14123],
+  "mercearia-sao-paulo": [38.70788, -9.14452],
+  "my-auchan-praca-das-flores": [38.71496, -9.15103],
+  "pingo-doce-praca-do-duque-da-terceira": [38.70566, -9.14475],
+  "supermercado-chiado": [38.71097, -9.14837],
+  "continente-bom-dia-rua-da-palma": [38.71955, -9.13582],
+  "lidl-avenida-ressano-garcia": [38.73438, -9.15462],
+  "amanhecer-supermercado-oriental": [38.71598, -9.13695]
 };

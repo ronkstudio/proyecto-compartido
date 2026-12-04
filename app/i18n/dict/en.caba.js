@@ -623,6 +623,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Para lo básico sin ir lejos.": "For the basics without going far.",
 "Una plaza chica y arbolada en el sur del laberinto, con juegos para chicos y aparatos para hacer ejercicio.": "A small, leafy square in the south of the maze, with a playground and outdoor exercise equipment.",
 "Queda a dos cuadras de la plaza Hamburgo: recorrelas juntas.": "It's two blocks from plaza Hamburgo: visit both together.",
+"Maxikiosco o almacén de barrio: golosinas, bebidas y lo básico, muchos abiertos hasta tarde.": "Maxikiosco or neighborhood almacén: sweets, drinks and the basics, many open late.",
 "Andá de mañana en día de semana para verla con movimiento. La Catedral guarda el mausoleo de San Martín y la entrada es libre.": "Go on a weekday morning to see it busy. The Cathedral holds San Martín's mausoleum and entry is free.",
 "De noche Corrientes es peatonal en un tramo: ideal para pizza y teatro.": "At night a stretch of Corrientes is pedestrian-only: ideal for pizza and theatre.",
 "Las visitas guiadas salen varias veces por día. Para funciones, las localidades de pie y las más altas son muy accesibles.": "Guided tours leave several times a day. For performances, standing tickets and the upper tiers are very affordable.",
@@ -1158,5 +1159,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Ideal para merendar. Time Out la recomienda entre las mejores meriendas de la ciudad.": "Perfect for an afternoon snack. Time Out lists it among the best merienda spots in the city.",
 "Buena carta de vinos por copa. Se llena después de la oficina.": "Good wines by the glass. It fills up after office hours.",
 "Reservá para las catas. Te ayudan a elegir un vino para llevar.": "Book for the tastings. They will help you choose a bottle to take away.",
-"Para entrar, consultá antes por visitas: es un templo en uso. Combinala con el Templo Libertad.": "Ask about visits before going: it is a working synagogue. Combine it with Templo Libertad."
+"Para entrar, consultá antes por visitas: es un templo en uso. Combinala con el Templo Libertad.": "Ask about visits before going: it is a working synagogue. Combine it with Templo Libertad.",
+"Para armar una picada o el desayuno: en los súper chicos de barrio también hay de todo.": "To put together a picada or breakfast: small neighborhood supermarkets have everything too."
 });

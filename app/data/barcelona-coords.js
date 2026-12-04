@@ -201,5 +201,16 @@ window.CITY_COORDS.barcelona = {
   "umami-plant-based": [41.39983, 2.16066], "potstot": [41.38867, 2.15831], "mundo-vegan": [41.38880, 2.15678], "veganashi": [41.37246, 2.15556],
   "messie-pizza-sin-gluten": [41.40099, 2.15960], "aruku-sin-gluten": [41.39951, 2.16762], "gluten-tag": [41.40178, 2.15832],
   "mercat-de-l-abaceria-central": [41.40207, 2.15953], "yeah-barcelona-hostel": [41.40007, 2.16456], "parque-natural-de-collserola": [41.45575, 2.07381],
-  "casa-museu-gaudi": [41.41442, 2.15357], "parc-de-la-creueta-del-coll": [41.41902, 2.14615], "placa-de-gaudi": [41.40448, 2.17549], "avinguda-de-gaudi": [41.40602, 2.17441]
+  "casa-museu-gaudi": [41.41442, 2.15357], "parc-de-la-creueta-del-coll": [41.41902, 2.14615], "placa-de-gaudi": [41.40448, 2.17549], "avinguda-de-gaudi": [41.40602, 2.17441],
+  "carrefour-express-carrer-nou-de-la-rambla": [41.37678, 2.17201],
+  "supermercat-24": [41.39084, 2.16277],
+  "super-mercat": [41.39187, 2.17877],
+  "charter": [41.37453, 2.16654],
+  "express-supermercats": [41.40497, 2.15788],
+  "supermerkat-sial": [41.37710, 2.17694],
+  "veritas-via-laietana": [41.38453, 2.17825],
+  "coaliment-carrer-de-bonavista": [41.39839, 2.15974],
+  "condis-carrer-del-bruc": [41.39111, 2.17400],
+  "bonarea-carrer-de-radas": [41.37381, 2.16089],
+  "suma-carrer-de-corsega": [41.39874, 2.16245]
 };

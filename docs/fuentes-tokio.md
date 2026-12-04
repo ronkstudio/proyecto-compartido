@@ -88,3 +88,7 @@ De dónde sale cada dato de Tokio en la guía. Revisado el 19/11/2026.
 ## Fotos
 
 - De Wikimedia Commons con licencia libre (19/11/2026), buscadas por nombre en OpenStreetMap y en Commons cerca de cada lugar, y revisadas a ojo. Se cargaron 95 y se descartaron 27 que mostraban otra cosa (gente en primer plano, carteles, estaciones, una peluquería, un motor de auto, etc.).
+
+## Kioscos, almacenes y supermercados (tarjeta #265, 4/12/2026)
+
+Salen de OpenStreetMap (buscador Nominatim, comercios con shop=convenience, kiosk y supermarket) alrededor de las zonas turísticas de la guía. Se eligieron los que tienen nombre y dirección, se dejaron afuera puestos de diarios, mayoristas y comercios especializados (carnicerías, vinotecas, dietéticas). No se escriben horarios: los que en OpenStreetMap figuran abiertos hasta tarde llevan el consejo de confirmar el horario en Google Maps.

@@ -626,5 +626,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Tranvía 28": "28番トラム",
 "Colombia · Embajada (sección consular)": "コロンビア · 大使館（領事部）",
 "Perú · Embajada (sección consular)": "ペルー · 大使館（領事部）",
-"Fado y noche": "ファドと夜遊び"
+"Fado y noche": "ファドと夜遊び",
+"Mercearia o minimercado: almacén chico con bebidas, snacks y lo básico, muchos abiertos hasta tarde.": "メルセアリアやミニマーケット：飲み物、お菓子、日用品がそろう小さな食料品店で、遅くまで開いている店が多い。",
+"Pingo Doce y Continente tienen comida lista y pastéis de nata a buen precio.": "Pingo Doce や Continente には総菜やパステル・デ・ナタが手ごろな値段でそろっています。"
 });

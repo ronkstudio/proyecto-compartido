@@ -759,5 +759,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Una avenida peatonal con terrazas que une la Sagrada Família con el Recinte Modernista de Sant Pau.": "Eine Fußgängerallee mit Terrassen zwischen der Sagrada Família und dem modernistischen Gelände von Sant Pau.",
 "Ideal para almorzar entre las dos visitas.": "Ideal fürs Mittagessen zwischen den beiden Besichtigungen.",
 "La sierra que rodea la ciudad, con senderos para caminar, correr y andar en bici entre bosques.": "Die Hügelkette rund um die Stadt mit Waldwegen zum Wandern, Laufen und Radfahren.",
-"Hay mapas de senderos en el centro de visitantes.": "Im Besucherzentrum gibt es Wegekarten."
+"Hay mapas de senderos en el centro de visitantes.": "Im Besucherzentrum gibt es Wegekarten.",
+"Colmado o tienda de alimentación de barrio: bebidas, snacks y lo básico, muchos abiertos hasta tarde.": "Colmado oder Lebensmittelladen im Viertel: Getränke, Snacks und das Nötigste, oft bis spät geöffnet.",
+"Para la playa o una cena en tu alojamiento: fruta, pan, embutidos y bebidas a buen precio.": "Für den Strand oder ein Abendessen in der Unterkunft: Obst, Brot, Wurst und Getränke zu guten Preisen."
 });

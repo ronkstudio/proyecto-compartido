@@ -713,5 +713,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Cocina vegana de mercado en el barrio de Conde Duque.": "孔德杜克街区的应季纯素料理。",
 "Cocina vegana de autor, a pasos de la Gran Vía.": "离格兰大道几步的创意纯素料理。",
 "Una panadería y pastelería sin gluten en el barrio de Salamanca.": "萨拉曼卡区的无麸质面包糕点店。",
-"Panadería y pastelería sin gluten en Chamberí.": "钱贝里的无麸质面包糕点店。"
+"Panadería y pastelería sin gluten en Chamberí.": "钱贝里的无麸质面包糕点店。",
+"Tienda de alimentación de barrio: bebidas, snacks y lo básico, muchas abiertas hasta tarde.": "街区食品杂货店：有饮料、零食和日用品，很多营业到很晚。",
+"Para armar una cena en tu alojamiento: jamón, queso, pan y vino a buen precio.": "在住处吃晚餐的好选择：火腿、奶酪、面包和葡萄酒都很实惠。"
 });

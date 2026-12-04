@@ -759,5 +759,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Una avenida peatonal con terrazas que une la Sagrada Família con el Recinte Modernista de Sant Pau.": "Uma avenida para pedestres com terraços que liga a Sagrada Família ao Recinte Modernista de Sant Pau.",
 "Ideal para almorzar entre las dos visitas.": "Ideal para almoçar entre as duas visitas.",
 "La sierra que rodea la ciudad, con senderos para caminar, correr y andar en bici entre bosques.": "A serra que rodeia a cidade, com trilhas para caminhar, correr e pedalar entre bosques.",
-"Hay mapas de senderos en el centro de visitantes.": "Há mapas de trilhas no centro de visitantes."
+"Hay mapas de senderos en el centro de visitantes.": "Há mapas de trilhas no centro de visitantes.",
+"Colmado o tienda de alimentación de barrio: bebidas, snacks y lo básico, muchos abiertos hasta tarde.": "Colmado ou mercearia de bairro: bebidas, lanches e o básico, muitos abertos até tarde.",
+"Para la playa o una cena en tu alojamiento: fruta, pan, embutidos y bebidas a buen precio.": "Para a praia ou um jantar onde você está hospedado: frutas, pão, embutidos e bebidas a bom preço."
 });

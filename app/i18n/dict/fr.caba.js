@@ -623,6 +623,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Para lo básico sin ir lejos.": "Pour l'essentiel sans aller loin.",
 "Una plaza chica y arbolada en el sur del laberinto, con juegos para chicos y aparatos para hacer ejercicio.": "Une petite place arborée au sud du labyrinthe, avec des jeux pour enfants et des appareils de sport.",
 "Queda a dos cuadras de la plaza Hamburgo: recorrelas juntas.": "Elle est à deux pâtés de maisons de la place Hamburgo : visitez les deux ensemble.",
+"Maxikiosco o almacén de barrio: golosinas, bebidas y lo básico, muchos abiertos hasta tarde.": "Maxikiosco ou épicerie de quartier : bonbons, boissons et l'essentiel, souvent ouverts tard.",
 "Andá de mañana en día de semana para verla con movimiento. La Catedral guarda el mausoleo de San Martín y la entrada es libre.": "Allez-y un matin en semaine pour la voir animée. La cathédrale abrite le mausolée de San Martín et l'entrée est libre.",
 "De noche Corrientes es peatonal en un tramo: ideal para pizza y teatro.": "Le soir, un tronçon de Corrientes devient piéton : idéal pour une pizza et un théâtre.",
 "Las visitas guiadas salen varias veces por día. Para funciones, las localidades de pie y las más altas son muy accesibles.": "Les visites guidées partent plusieurs fois par jour. Pour les représentations, les places debout et les plus hautes sont très abordables.",
@@ -1158,5 +1159,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Ideal para merendar. Time Out la recomienda entre las mejores meriendas de la ciudad.": "Idéal pour le goûter. Time Out la recommande parmi les meilleurs goûters de la ville.",
 "Buena carta de vinos por copa. Se llena después de la oficina.": "Bonne carte de vins au verre. C'est plein après le bureau.",
 "Reservá para las catas. Te ayudan a elegir un vino para llevar.": "Réservez pour les dégustations. On vous aide à choisir une bouteille à emporter.",
-"Para entrar, consultá antes por visitas: es un templo en uso. Combinala con el Templo Libertad.": "Pour entrer, renseignez-vous avant sur les visites : c'est une synagogue en activité. Combinez avec le Templo Libertad."
+"Para entrar, consultá antes por visitas: es un templo en uso. Combinala con el Templo Libertad.": "Pour entrer, renseignez-vous avant sur les visites : c'est une synagogue en activité. Combinez avec le Templo Libertad.",
+"Para armar una picada o el desayuno: en los súper chicos de barrio también hay de todo.": "Pour préparer une picada ou le petit-déjeuner : les petits supermarchés de quartier ont aussi de tout."
 });

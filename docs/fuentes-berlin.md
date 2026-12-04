@@ -429,3 +429,7 @@ Se cruzaron los 193 lugares de comida, noche y hospedaje de Berlín con OpenStre
 
 - **Chutnify** (sin gluten en la mayoría de los platos) y **Café Vux** (todo vegano): leídos en visitBerlin. [fuente 1](https://www.visitberlin.de/de/blog/11-tipps-fuer-leckeres-glutenfreies-essen-berlin), [fuente 2](https://www.visitberlin.de/en/cafe-vux)
 - **Curry 61** y **Maroush**: opciones veganas según OpenStreetMap (diet:vegan=yes, consultado el 20/11/2026).
+
+## Kioscos, almacenes y supermercados (tarjeta #265, 4/12/2026)
+
+Salen de OpenStreetMap (buscador Nominatim, comercios con shop=convenience, kiosk y supermarket) alrededor de las zonas turísticas de la guía. Se eligieron los que tienen nombre y dirección, se dejaron afuera puestos de diarios, mayoristas y comercios especializados (carnicerías, vinotecas, dietéticas). No se escriben horarios: los que en OpenStreetMap figuran abiertos hasta tarde llevan el consejo de confirmar el horario en Google Maps.

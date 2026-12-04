@@ -1113,5 +1113,8 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Si tu licencia no es de la Unión Europea, llevá también el Permiso Internacional de Conducir o una traducción al alemán: algunas agencias y la policía lo piden.": "Se la tua patente non è dell'Unione Europea, porta anche il permesso internazionale o una traduzione in tedesco: alcune agenzie e la polizia lo chiedono.",
 "El centro, dentro del anillo de la S-Bahn, es zona ambiental: los autos necesitan la etiqueta verde. Los de alquiler ya la traen.": "Il centro, dentro l'anello della S-Bahn, è zona ambientale: le auto devono avere il bollino verde. Quelle a noleggio ce l'hanno già.",
 "Con MILES alquilás un auto por un rato desde la app y lo dejás en la calle, dentro de la zona de la ciudad.": "Con MILES noleggi un'auto per poco tempo dall'app e la lasci in strada, dentro la zona della città.",
-"MILES (auto compartido)": "MILES (car sharing)"
+"MILES (auto compartido)": "MILES (car sharing)",
+"Späti: el kiosco de Berlín que abre hasta tarde, con bebidas, snacks y lo básico. Muchos tienen mesitas afuera.": "Späti: il negozietto di Berlino aperto fino a tardi, con bevande, snack e il necessario. Molti hanno tavolini fuori.",
+"Los domingos casi todos los súper cierran: ahí te salva el Späti. Confirmá el horario en Google Maps.": "La domenica quasi tutti i supermercati sono chiusi: lì ti salva lo Späti. Controlla l'orario su Google Maps.",
+"Los domingos casi todos los súper cierran: comprá el sábado. Devolvé las botellas con depósito (Pfand) en la máquina de la entrada.": "La domenica quasi tutti i supermercati chiudono: fai la spesa il sabato. Restituisci le bottiglie con cauzione (Pfand) alla macchina all'ingresso."
 });

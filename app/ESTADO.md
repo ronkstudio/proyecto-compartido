@@ -8,6 +8,7 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 
 ## Últimos cambios
 
+- 04/12 · #265 · Kioscos, almacenes y supermercados en Berlín, París, Roma, Madrid, Barcelona, Ámsterdam, Río, Bogotá, Lisboa, Tokio, Pekín y Buenos Aires (Centro, San Telmo, Palermo, Recoleta, Puerto Madero): 6 y 5 por ciudad en las zonas turísticas, de OpenStreetMap, para comprar algo a la noche o cosas para cocinar. Con esto las 29 ciudades los tienen.
 - 04/12 · #326 · Londres: opciones en más niveles de precio (excursiones, tours, noche, deportes, planes con chicos), 6 almacenes y 5 supermercados; de 167 a 208 lugares. Quedan algunos niveles sin completar por falta de fuente.
 - 04/12 · #324 · Montevideo, ciudad 28 y última del lote de #271: 226 lugares con los niveles de precio completos, almacenes, kioscos y supermercados, ayuda y consulados, 79 fotos, identidad visual e intro y los 8 idiomas.
 - 04/12 · #318 · Lima, ciudad 27: 202 lugares con los niveles de precio completos, bodegas y supermercados, ayuda y consulados, 74 fotos, identidad visual e intro y los 8 idiomas.
@@ -17,7 +18,6 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 - 04/12 · #312 · Praga, ciudad 24: 239 lugares con los niveles de precio completos, kioscos y supermercados, ayuda y consulados, 95 fotos, identidad visual e intro y los 8 idiomas.
 - 04/12 · #310 · Kuala Lumpur, ciudad 23: 214 lugares (imperdibles, comer, noche, hoteles, mercados, kioscos, supermercados, excursiones y deportes), niveles de precio completos, ayuda y consulados, 85 fotos, identidad visual e intro y los 8 idiomas.
 - 04/12 · #301 · Milán, ciudad 22: 222 lugares (imperdibles, comer, noche, hoteles, mercados, kioscos, supermercados, lagos y excursiones), niveles de precio completos, ayuda y consulados, 88 fotos, alertas de MeteoAlarm, diseño e intro propios y los 8 idiomas.
-- 03/12 · #306 · Bangkok: arreglada la pestaña Apps útiles, que daba error por una coma que faltaba.
 
 ## Decidido
 

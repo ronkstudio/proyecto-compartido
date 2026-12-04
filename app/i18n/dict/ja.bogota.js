@@ -520,5 +520,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "La Candelaria y Monserrate": "ラ・カンデラリアとモンセラーテ",
 "Chapinero, Zona Rosa y Usaquén": "チャピネロ、ソナ・ロサ、ウサケン",
 "Salsa y noche": "サルサと夜遊び",
-"Estación de policía": "警察署"
+"Estación de policía": "警察署",
+"Tienda de barrio o minimercado: bebidas, snacks y lo básico, casi en cada esquina.": "街角の商店やミニマーケット：飲み物、お菓子、日用品がそろい、ほぼどの角にもあります。",
+"Probá las frutas colombianas que no conocés: lulo, granadilla, maracuyá, pitahaya.": "知らないコロンビアの果物を試してみて：ルロ、グラナディージャ、パッションフルーツ、ピタハヤ。"
 });

@@ -713,5 +713,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Cocina vegana de mercado en el barrio de Conde Duque.": "コンデ・ドゥケ地区の、市場の食材を使ったヴィーガン料理。",
 "Cocina vegana de autor, a pasos de la Gran Vía.": "グラン・ビアのすぐ近くで創作ヴィーガン料理。",
 "Una panadería y pastelería sin gluten en el barrio de Salamanca.": "サラマンカ地区のグルテンフリーのパン屋兼菓子店。",
-"Panadería y pastelería sin gluten en Chamberí.": "チャンベリのグルテンフリーのパン屋兼菓子店。"
+"Panadería y pastelería sin gluten en Chamberí.": "チャンベリのグルテンフリーのパン屋兼菓子店。",
+"Tienda de alimentación de barrio: bebidas, snacks y lo básico, muchas abiertas hasta tarde.": "街角の食料品店：飲み物、お菓子、日用品がそろい、遅くまで開いている店が多い。",
+"Para armar una cena en tu alojamiento: jamón, queso, pan y vino a buen precio.": "宿での夕食に：生ハム、チーズ、パン、ワインが手ごろな値段で買えます。"
 });

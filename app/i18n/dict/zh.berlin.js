@@ -1113,5 +1113,8 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Si tu licencia no es de la Unión Europea, llevá también el Permiso Internacional de Conducir o una traducción al alemán: algunas agencias y la policía lo piden.": "如果你的驾照不是欧盟签发的，请同时携带国际驾照或德语翻译件：有些租车公司和警察会要求。",
 "El centro, dentro del anillo de la S-Bahn, es zona ambiental: los autos necesitan la etiqueta verde. Los de alquiler ya la traen.": "S-Bahn 环线以内的市中心是环保区：汽车需要绿色环保标签。租来的车已经贴好了。",
 "Con MILES alquilás un auto por un rato desde la app y lo dejás en la calle, dentro de la zona de la ciudad.": "用 MILES 可以通过应用短时间租车，用完停在市区服务范围内的路边即可。",
-"MILES (auto compartido)": "MILES（共享汽车）"
+"MILES (auto compartido)": "MILES（共享汽车）",
+"Späti: el kiosco de Berlín que abre hasta tarde, con bebidas, snacks y lo básico. Muchos tienen mesitas afuera.": "Späti：柏林营业到深夜的小卖部，有饮料、零食和日用品。很多店门外摆着小桌子。",
+"Los domingos casi todos los súper cierran: ahí te salva el Späti. Confirmá el horario en Google Maps.": "周日几乎所有超市都关门，这时就靠 Späti 了。请在 Google 地图上确认营业时间。",
+"Los domingos casi todos los súper cierran: comprá el sábado. Devolvé las botellas con depósito (Pfand) en la máquina de la entrada.": "周日几乎所有超市都关门，记得周六采购。押金瓶（Pfand）可以在入口的机器退还。"
 });

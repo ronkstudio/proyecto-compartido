@@ -181,5 +181,16 @@ window.CITY_COORDS.amsterdam = {
   "the-amsterdam-dungeon": [52.37020, 4.89217],
   "body-worlds": [52.37475, 4.89489],
   "vondelpark-openluchttheater": [52.35843, 4.87112],
-  "muziekgebouw-aan-t-ij": [52.37827, 4.91311]
+  "muziekgebouw-aan-t-ij": [52.37827, 4.91311],
+  "spar-city-rokin": [52.36953, 4.89276],
+  "albert-heijn-to-go-reguliersbreestraat": [52.36661, 4.89434],
+  "nightshop-dolf": [52.38113, 4.88433],
+  "spar-city-hobbemakade": [52.35442, 4.88627],
+  "bonsoir": [52.36231, 4.87439],
+  "jumbo-city": [52.37620, 4.89678],
+  "albert-heijn-nieuwezijds-voorburgwal": [52.37284, 4.89025],
+  "ekoplaza-weteringschans": [52.36013, 4.88923],
+  "dirk-tweede-nassaustraat": [52.38256, 4.87787],
+  "lidl-hemonylaan": [52.35791, 4.90151],
+  "albert-heijn-van-baerlestraat": [52.35721, 4.87978]
 };

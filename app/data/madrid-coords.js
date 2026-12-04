@@ -201,5 +201,16 @@ window.CITY_COORDS.madrid = {
   "planetario-de-madrid": [40.3927, -3.68531],
   "museo-de-cera-de-madrid": [40.4248, -3.69141],
   "la-encomienda": [40.41063, -3.70596], "santa-y-pura": [40.41020, -3.69727], "frutas-prohibidas": [40.42742, -3.71039], "vega": [40.42231, -3.70610],
-  "sana-locura": [40.43608, -3.68017], "leon-the-baker": [40.44401, -3.69850]
+  "sana-locura": [40.43608, -3.68017], "leon-the-baker": [40.44401, -3.69850],
+  "carrefour-express-calle-de-san-bernardo": [40.42251, -3.70754],
+  "carrefour-express-calle-de-santa-isabel": [40.41096, -3.69851],
+  "abierto-24-horas": [40.42893, -3.70277],
+  "la-huerta-de-almeria": [40.41156, -3.70736],
+  "carrefour-express-calle-de-la-lechuga": [40.41438, -3.70706],
+  "super-mercado-mini-market": [40.42069, -3.69978],
+  "dia-market-corredera-baja-de-san-pablo": [40.42296, -3.70331],
+  "ahorramas": [40.40783, -3.69748],
+  "lidl-calle-de-fuencarral": [40.42800, -3.70209],
+  "maxi-dia": [40.41084, -3.71365],
+  "eroski-city-calle-de-juan-duque": [40.41197, -3.71936]
 };

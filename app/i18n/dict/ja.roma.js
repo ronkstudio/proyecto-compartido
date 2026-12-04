@@ -780,5 +780,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Trenes regionales, también al aeropuerto de Fiumicino (FL1), y la línea B del metro (Piramide).": "近郊列車（フィウミチーノ空港行きFL1も）と、メトロB線（ピラミデ駅）。",
 "Estación de trenes regionales a pocas cuadras del Vaticano.": "バチカンから数ブロックの近郊列車の駅。",
 "Para moverte por Roma no hace falta, y al centro no se puede entrar con auto. Sirve para salir de la ciudad, por ejemplo a la Toscana, a Tívoli o a la costa.": "ローマ市内の移動には必要なく、中心部には車で入れません。トスカーナ、ティヴォリ、海岸など、市外へ出るときに便利です。",
-"No entres al centro histórico: es zona de tránsito limitado (ZTL), con cámaras, y las multas llegan después a tu tarjeta. Retirá el auto en el aeropuerto o en Termini.": "歴史地区には入らないでください。カメラ付きの交通制限区域（ZTL）で、罰金は後からカードに請求されます。車は空港かテルミニ駅で受け取りましょう。"
+"No entres al centro histórico: es zona de tránsito limitado (ZTL), con cámaras, y las multas llegan después a tu tarjeta. Retirá el auto en el aeropuerto o en Termini.": "歴史地区には入らないでください。カメラ付きの交通制限区域（ZTL）で、罰金は後からカードに請求されます。車は空港かテルミニ駅で受け取りましょう。",
+"Minimarket o alimentari de barrio: bebidas, snacks y lo básico, muchos abiertos hasta tarde.": "街角のミニマーケットやアリメンターリ：飲み物、お菓子、日用品がそろい、遅くまで開いている店が多い。",
+"Para un picnic: pan, fiambres, quesos y fruta a buen precio.": "ピクニックにぴったり：パン、ハム類、チーズ、果物が手ごろな値段で買えます。"
 });

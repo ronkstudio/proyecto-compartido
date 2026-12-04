@@ -147,5 +147,16 @@ window.CITY_COORDS.rio = {
   /* Tarjeta #225 (20/11/2026), de OpenStreetMap (Nominatim). */
   "bar-lagoa": [-22.98000, -43.20331],
   "academia-da-cachaca": [-23.00540, -43.31288],
-  "cobal-do-leblon": [-22.98004, -43.22179]
+  "cobal-do-leblon": [-22.98004, -43.22179],
+  "multifruti": [-22.96991, -43.18381],
+  "americanas-express": [-22.89909, -43.18007],
+  "americanas-local-rua-arnaldo-quintela": [-22.95472, -43.18213],
+  "br-mania": [-22.97391, -43.18648],
+  "lojas-americanas-express": [-22.91065, -43.18427],
+  "americanas-local-rua-general-polidoro": [-22.95299, -43.18368],
+  "pao-de-acucar-rua-pompeu-loureiro": [-22.97287, -43.19193],
+  "super-prix-rua-visconde-de-piraja": [-22.98422, -43.20298],
+  "pao-de-acucar-rua-jose-linhares": [-22.98142, -43.22252],
+  "milenium": [-22.90672, -43.17463],
+  "zona-sul-rua-arnaldo-quintela": [-22.95518, -43.18333]
 };

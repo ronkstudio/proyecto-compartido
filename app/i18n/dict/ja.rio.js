@@ -609,5 +609,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El planetario con cúpulas de proyección y un museo interactivo del universo.": "投影ドームと宇宙のインタラクティブ博物館のあるプラネタリウム。",
 "Mirá los horarios de las funciones.": "上映時間を確認して。",
 "Una vuelta al mundo gigante en el puerto con vista a la bahía y el puente a Niterói.": "港にある巨大観覧車。湾とニテロイへの橋の眺め。",
-"Samba y noche": "サンバと夜遊び"
+"Samba y noche": "サンバと夜遊び",
+"Mercadinho o tienda de conveniencia: bebidas, snacks y lo básico, muchos abiertos hasta tarde.": "メルカジーニョ（小さな商店）やコンビニ：飲み物、お菓子、日用品がそろい、遅くまで開いている店が多い。",
+"Para la playa: agua, fruta, protector solar y snacks, más baratos que en la arena.": "ビーチ用に：水、果物、日焼け止め、お菓子が砂浜で買うより安く手に入ります。"
 });

@@ -623,6 +623,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Para lo básico sin ir lejos.": "遠くまで行かずに必要なものを。",
 "Una plaza chica y arbolada en el sur del laberinto, con juegos para chicos y aparatos para hacer ejercicio.": "迷路の南にある木の多い小さな広場。子どもの遊具と運動器具がある。",
 "Queda a dos cuadras de la plaza Hamburgo: recorrelas juntas.": "Hamburgo広場から2ブロック。あわせて回ろう。",
+"Maxikiosco o almacén de barrio: golosinas, bebidas y lo básico, muchos abiertos hasta tarde.": "マキシキオスコや街角の食料品店：お菓子、飲み物、日用品がそろい、遅くまで開いている店が多い。",
 "Andá de mañana en día de semana para verla con movimiento. La Catedral guarda el mausoleo de San Martín y la entrada es libre.": "平日の午前中に行くとにぎわいが見られます。大聖堂にはサン・マルティンの霊廟があり、入場無料。",
 "De noche Corrientes es peatonal en un tramo: ideal para pizza y teatro.": "夜はコリエンテス通りの一部が歩行者天国に：ピザと演劇にぴったり。",
 "Las visitas guiadas salen varias veces por día. Para funciones, las localidades de pie y las más altas son muy accesibles.": "ガイドツアーは1日に数回あります。公演なら立ち見や上階席がとても手頃です。",
@@ -1158,5 +1159,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Ideal para merendar. Time Out la recomienda entre las mejores meriendas de la ciudad.": "メリエンダ（午後のおやつ）にぴったり。Time Outが市内屈指のメリエンダの店に挙げています。",
 "Buena carta de vinos por copa. Se llena después de la oficina.": "グラスワインが充実。仕事帰りの時間は混みます。",
 "Reservá para las catas. Te ayudan a elegir un vino para llevar.": "試飲会は予約を。持ち帰りのワイン選びも手伝ってくれます。",
-"Para entrar, consultá antes por visitas: es un templo en uso. Combinala con el Templo Libertad.": "入る前に見学について問い合わせを：現役のシナゴーグです。テンプロ・リベルタードと組み合わせて。"
+"Para entrar, consultá antes por visitas: es un templo en uso. Combinala con el Templo Libertad.": "入る前に見学について問い合わせを：現役のシナゴーグです。テンプロ・リベルタードと組み合わせて。",
+"Para armar una picada o el desayuno: en los súper chicos de barrio también hay de todo.": "ピカーダ（おつまみ盛り）や朝食に：街の小さなスーパーにも何でもそろっています。"
 });

@@ -520,5 +520,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "La Candelaria y Monserrate": "坎德拉里亚和蒙塞拉特山",
 "Chapinero, Zona Rosa y Usaquén": "查皮内罗、玫瑰区和乌萨肯",
 "Salsa y noche": "萨尔萨与夜生活",
-"Estación de policía": "警察局"
+"Estación de policía": "警察局",
+"Tienda de barrio o minimercado: bebidas, snacks y lo básico, casi en cada esquina.": "街区小店或小超市：有饮料、零食和日用品，几乎每个街角都有。",
+"Probá las frutas colombianas que no conocés: lulo, granadilla, maracuyá, pitahaya.": "尝尝没吃过的哥伦比亚水果：露露果、甜百香果、百香果、火龙果。"
 });

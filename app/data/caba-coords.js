@@ -327,6 +327,16 @@ window.CITY_COORDS.caba = {
   "dia-market-gamarra": [-34.58298, -58.47686],
   "supermercado-cba": [-34.58430, -58.47898],
   "jiang-rong": [-34.58515, -58.47897],
-  "supermercado-hugo": [-34.58311, -58.47704]
-
+  "supermercado-hugo": [-34.58311, -58.47704],
+  "carrefour-express-peru": [-34.61351, -58.37473],
+  "maxikiosko-french": [-34.58907, -58.40210],
+  "carrefour-express-avenida-corrientes": [-34.60340, -58.37984],
+  "kiosco-godoy-24-hs": [-34.58708, -58.43293],
+  "carrefour-express-avenida-leandro-n-alem": [-34.60564, -58.37041],
+  "express-peru": [-34.61877, -58.37408],
+  "coto-peru": [-34.62542, -58.37371],
+  "disco-rodriguez-pena": [-34.59297, -58.39160],
+  "dia-market-avenida-de-mayo": [-34.60925, -58.38658],
+  "dia-market-thames": [-34.59062, -58.43520],
+  "carrefour-express-balcarce": [-34.61214, -58.37061]
 };

@@ -626,5 +626,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Tranvía 28": "28路电车",
 "Colombia · Embajada (sección consular)": "哥伦比亚 · 大使馆（领事部）",
 "Perú · Embajada (sección consular)": "秘鲁 · 大使馆（领事部）",
-"Fado y noche": "法朵与夜生活"
+"Fado y noche": "法朵与夜生活",
+"Mercearia o minimercado: almacén chico con bebidas, snacks y lo básico, muchos abiertos hasta tarde.": "杂货店（mercearia）或小超市：有饮料、零食和日用品，很多营业到很晚。",
+"Pingo Doce y Continente tienen comida lista y pastéis de nata a buen precio.": "Pingo Doce 和 Continente 有现成的饭菜和实惠的葡式蛋挞。"
 });

@@ -713,5 +713,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Cocina vegana de mercado en el barrio de Conde Duque.": "Market-led vegan cooking in the Conde Duque area.",
 "Cocina vegana de autor, a pasos de la Gran Vía.": "Creative vegan cuisine, steps from the Gran Vía.",
 "Una panadería y pastelería sin gluten en el barrio de Salamanca.": "A gluten-free bakery and patisserie in the Salamanca district.",
-"Panadería y pastelería sin gluten en Chamberí.": "Gluten-free bakery and patisserie in Chamberí."
+"Panadería y pastelería sin gluten en Chamberí.": "Gluten-free bakery and patisserie in Chamberí.",
+"Tienda de alimentación de barrio: bebidas, snacks y lo básico, muchas abiertas hasta tarde.": "Neighborhood grocery: drinks, snacks and the basics, many open late.",
+"Para armar una cena en tu alojamiento: jamón, queso, pan y vino a buen precio.": "To put together dinner where you're staying: ham, cheese, bread and wine at good prices."
 });

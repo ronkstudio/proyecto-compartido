@@ -219,5 +219,15 @@ window.CITY_COORDS.pekin = {
   "teatro-de-titeres-de-china": [39.96667, 116.39487],
   "museo-del-ferrocarril-de-china": [39.89846, 116.39415],
   "museo-geologico-de-china": [39.92187, 116.36629],
-  "museo-de-paleozoologia": [39.93596, 116.32786]
+  "museo-de-paleozoologia": [39.93596, 116.32786],
+  "hi-24-convenience-store": [39.93930, 116.39791],
+  "hi-24": [39.93273, 116.45751],
+  "7-eleven-wangfujing-y-dongsi": [39.91813, 116.41114],
+  "jd-convenience-qianmen-y-templo-del-cielo": [39.89683, 116.39197],
+  "chaoshifa-shichahai-y-houhai": [39.93195, 116.37782],
+  "lawson-gulou-y-templo-de-los-lamas": [39.93648, 116.41095],
+  "jenny-lou-s-sanlitun": [39.93655, 116.44564],
+  "wumart-qianmen-y-templo-del-cielo": [39.89061, 116.39381],
+  "jingkelong-sanlitun": [39.93031, 116.46109],
+  "bella-s-grocery-sanlitun": [39.93095, 116.44710]
 };

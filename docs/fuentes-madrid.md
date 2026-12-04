@@ -73,3 +73,7 @@ De dónde sale cada dato de Madrid en la guía. Revisado entre el 17 y el 18/11/
 - **Veganos:** La Encomienda, Santa y Pura, Frutas Prohibidas y VEGA (calle de la Luna). Los cuatro figuran en OpenStreetMap con `diet:vegan=only`, y su web dice que la cocina es vegana.
 - **Sin TACC:** Sana Locura y LEON The Baker. Las dos figuran en OpenStreetMap con `diet:gluten_free=only`, y su web lo dice. No se encontró un tercero con fuente: Celicioso no respondió.
 - **Fotos:** 14 más, buscadas por el local en OpenStreetMap y por fotos de Commons sacadas a menos de 150 m que nombran el lugar. Se miraron una por una y se sacaron 2: un tapiz en lugar de la Real Fábrica de Tapices y un retrato en lugar del Teatro Real.
+
+## Kioscos, almacenes y supermercados (tarjeta #265, 4/12/2026)
+
+Salen de OpenStreetMap (buscador Nominatim, comercios con shop=convenience, kiosk y supermarket) alrededor de las zonas turísticas de la guía. Se eligieron los que tienen nombre y dirección, se dejaron afuera puestos de diarios, mayoristas y comercios especializados (carnicerías, vinotecas, dietéticas). No se escriben horarios: los que en OpenStreetMap figuran abiertos hasta tarde llevan el consejo de confirmar el horario en Google Maps.

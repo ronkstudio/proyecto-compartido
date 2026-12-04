@@ -750,5 +750,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Sala de música contemporánea y clásica sobre el agua, al lado del Bimhuis.": "Sala de música contemporânea e clássica sobre a água, ao lado do Bimhuis.",
 "La terraza tiene una linda vista.": "O terraço tem uma bela vista.",
 "Siguiendo el río Amstel hacia el sur, en pocos minutos pasás de la ciudad al campo: molinos, vacas y el pueblo de Ouderkerk aan de Amstel.": "Seguindo o rio Amstel para o sul, em poucos minutos você passa da cidade ao campo: moinhos, vacas e o vilarejo de Ouderkerk aan de Amstel.",
-"Es plano y tiene bicisenda todo el camino. Llevá agua y algo de abrigo por el viento.": "É plano e tem ciclovia o caminho todo. Leve água e um agasalho por causa do vento."
+"Es plano y tiene bicisenda todo el camino. Llevá agua y algo de abrigo por el viento.": "É plano e tem ciclovia o caminho todo. Leve água e um agasalho por causa do vento.",
+"Tienda chica o avondwinkel (almacén de noche): bebidas, snacks y lo básico hasta tarde.": "Loja pequena ou avondwinkel (mercearia noturna): bebidas, lanches e o básico até tarde.",
+"Albert Heijn y Jumbo tienen comida lista para llevar, ideal para un almuerzo rápido.": "Albert Heijn e Jumbo têm comida pronta para levar, ideal para um almoço rápido."
 });
