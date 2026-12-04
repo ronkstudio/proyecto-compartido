@@ -876,5 +876,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Olla caliente de cordero en el barrio musulmán, con una fila larga de pekineses en la puerta.": "Lamb hotpot in the Muslim quarter, with a long line of Beijingers at the door.",
 "La calle del barrio musulmán, con panaderías, carnicerías y puestos de dulces y bocaditos.": "The main street of the Muslim quarter, with bakeries, butchers and stalls selling sweets and snacks.",
 "Avisá antes si hay algo que no querés comer.": "Say beforehand if there is anything you don't want to eat.",
-"Tiendas y librerías": "Shops and bookshops"
+"Tiendas y librerías": "Shops and bookshops",
+"Mirar los cajones de hierbas ya vale la visita. No hace falta comprar nada para recorrerla.": "Just seeing the herb drawers is worth the visit. You don't need to buy anything to look around."
 });

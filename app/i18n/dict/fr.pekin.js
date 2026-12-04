@@ -876,5 +876,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Olla caliente de cordero en el barrio musulmán, con una fila larga de pekineses en la puerta.": "Fondue chinoise à l'agneau dans le quartier musulman, avec une longue file de Pékinois à la porte.",
 "La calle del barrio musulmán, con panaderías, carnicerías y puestos de dulces y bocaditos.": "La rue du quartier musulman, avec boulangeries, boucheries et étals de douceurs et d'en-cas.",
 "Avisá antes si hay algo que no querés comer.": "Prévenez à l'avance s'il y a quelque chose que vous ne voulez pas manger.",
-"Tiendas y librerías": "Boutiques et librairies"
+"Tiendas y librerías": "Boutiques et librairies",
+"Mirar los cajones de hierbas ya vale la visita. No hace falta comprar nada para recorrerla.": "Rien que voir les tiroirs à herbes vaut la visite. Pas besoin d'acheter quoi que ce soit pour la parcourir."
 });
