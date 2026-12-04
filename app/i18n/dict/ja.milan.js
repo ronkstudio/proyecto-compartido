@@ -602,7 +602,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Preguntá el idioma de la función.": "上映言語を確認して。",
 "Cine independiente de barrio.": "地元の独立系映画館。",
 "Ambiente muy local.": "とても地元らしい雰囲気。",
-"cine de barrio": "街の映画館",
 "La sala de la cineteca en el centro.": "中心部にあるシネマテークの上映館。",
 "Ciclos y clásicos.": "特集上映と名作。",
 "Parques y estadios": "公園とスタジアム",
