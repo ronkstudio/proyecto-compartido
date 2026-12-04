@@ -56,3 +56,13 @@ Ubicación: OpenStreetMap (office=diplomatic o la dirección en Nominatim).
 ## Kioscos, almacenes y supermercados (tarjeta #265, 4/12/2026)
 
 Salen de OpenStreetMap (buscador Nominatim, comercios con shop=convenience, kiosk y supermarket) alrededor de las zonas turísticas de la guía. Se eligieron los que tienen nombre y dirección, se dejaron afuera puestos de diarios, mayoristas y comercios especializados (carnicerías, vinotecas, dietéticas). No se escriben horarios: los que en OpenStreetMap figuran abiertos hasta tarde llevan el consejo de confirmar el horario en Google Maps.
+
+## Opciones por precio (tarjeta #342, 4/12/2026)
+
+Se sumaron 5 lugares.
+
+- Datos: Wikivoyage (fichas de Bogotá, Tunja y Villa de Leyva) y Wikipedia en español e inglés (Tunja, Ráquira, Puente de Boyacá), leídas el 4/12/2026.
+- Ubicación: OpenStreetMap (Nominatim).
+- Niveles: gratis, Tunja, Ráquira y el Puente de Boyacá (recorrerlos no pide entrada; Guatavita y Villa de Leyva quedan en su nivel anterior); $$, Casa Terracota y Hotel Santafé Real (montos de Wikivoyage, comparados con los lugares ya cargados).
+- Quedaron afuera el Museo de la Policía como visita guiada y la tienda Louis Vuitton (está dentro del Centro Andino, ya cargado, y no hay fuente de nivel).
+- Siguen con menos de 3 (solo se buscó en Wikivoyage): imperdibles $$ y $$$; noche gratis, $ y $$$$; tours gratis, $, $$$ y $$$$; excursiones $$$ y $$$$; compras gratis, $$$ y $$$$; deporte $, $$, $$$ y $$$$; entretenimiento gratis, $$$ y $$$$.

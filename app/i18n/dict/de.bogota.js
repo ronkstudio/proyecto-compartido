@@ -522,5 +522,15 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Salsa y noche": "Salsa und Nachtleben",
 "Estación de policía": "Polizeistation",
 "Tienda de barrio o minimercado: bebidas, snacks y lo básico, casi en cada esquina.": "Laden im Viertel oder Minimarkt: Getränke, Snacks und das Nötigste, fast an jeder Ecke.",
-"Probá las frutas colombianas que no conocés: lulo, granadilla, maracuyá, pitahaya.": "Probier kolumbianische Früchte, die du nicht kennst: Lulo, Granadilla, Maracuja, Pitahaya."
+"Probá las frutas colombianas que no conocés: lulo, granadilla, maracuyá, pitahaya.": "Probier kolumbianische Früchte, die du nicht kennst: Lulo, Granadilla, Maracuja, Pitahaya.",
+"La capital de Boyacá, fundada en 1539, con una plaza grande y muchas iglesias coloniales. Es la capital de departamento más alta del país.": "Die 1539 gegründete Hauptstadt von Boyacá mit einem großen Platz und vielen Kolonialkirchen. Sie ist die höchstgelegene Departamento-Hauptstadt des Landes.",
+"Llevá abrigo: está más alta que Bogotá.": "Nimm warme Kleidung mit: Es liegt höher als Bogotá.",
+"El pueblo de Boyacá conocido como la capital artesanal de Colombia, por su cerámica y sus objetos de barro.": "Der Ort in Boyacá, der wegen seiner Keramik und Tonwaren als Kunsthandwerkshauptstadt Kolumbiens gilt.",
+"Se puede combinar con Villa de Leyva.": "Lässt sich gut mit Villa de Leyva verbinden.",
+"El puente y los monumentos del campo donde la batalla del 7 de agosto de 1819 marcó la independencia.": "Die Brücke und die Denkmäler auf dem Schlachtfeld, wo die Schlacht vom 7. August 1819 die Unabhängigkeit besiegelte.",
+"Está cerca de Tunja: conviene verlos el mismo día.": "Liegt nahe Tunja: am besten am selben Tag besichtigen.",
+"Una casa enorme hecha a mano con arcilla cocida al sol, obra del arquitecto Octavio Mendoza.": "Ein riesiges, von Hand aus sonnengebranntem Ton gebautes Haus des Architekten Octavio Mendoza.",
+"Sumala a un día en Villa de Leyva.": "Plane es bei einem Tag in Villa de Leyva mit ein.",
+"Un hotel con habitaciones con cocina, comedor y minibar, en la zona de Quinta Paredes.": "Ein Hotel mit Zimmern mit Küche, Essbereich und Minibar im Viertel Quinta Paredes.",
+"Antes de reservar, mirá en el mapa a qué distancia queda de lo que querés visitar.": "Schau vor dem Buchen auf der Karte, wie weit es zu deinen Zielen ist."
 });

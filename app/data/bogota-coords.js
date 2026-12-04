@@ -131,5 +131,10 @@ window.CITY_COORDS.bogota = {
   "carulla-calle-110": [4.69120, -74.03811],
   "ara-avenida-calle-19": [4.60325, -74.06701],
   "olimpica-avenida-jimenez": [4.60080, -74.07149],
-  "olimpica-calle-63": [4.64981, -74.06701]
+  "olimpica-calle-63": [4.64981, -74.06701],
+  "tunja": [5.53243, -73.36160],
+  "raquira": [5.53801, -73.63222],
+  "puente-de-boyaca": [5.45047, -73.43033],
+  "casa-terracota": [5.63481, -73.53652],
+  "hotel-santafe-real": [4.63124, -74.09339]
 };

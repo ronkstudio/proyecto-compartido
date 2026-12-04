@@ -522,5 +522,15 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Salsa y noche": "Salsa e noite",
 "Estación de policía": "Delegacia de polícia",
 "Tienda de barrio o minimercado: bebidas, snacks y lo básico, casi en cada esquina.": "Loja de bairro ou minimercado: bebidas, lanches e o básico, quase em cada esquina.",
-"Probá las frutas colombianas que no conocés: lulo, granadilla, maracuyá, pitahaya.": "Prove as frutas colombianas que você não conhece: lulo, granadilha, maracujá, pitaia."
+"Probá las frutas colombianas que no conocés: lulo, granadilla, maracuyá, pitahaya.": "Prove as frutas colombianas que você não conhece: lulo, granadilha, maracujá, pitaia.",
+"La capital de Boyacá, fundada en 1539, con una plaza grande y muchas iglesias coloniales. Es la capital de departamento más alta del país.": "A capital de Boyacá, fundada em 1539, com uma grande praça e muitas igrejas coloniais. É a capital de departamento mais alta do país.",
+"Llevá abrigo: está más alta que Bogotá.": "Leve agasalho: fica mais alto que Bogotá.",
+"El pueblo de Boyacá conocido como la capital artesanal de Colombia, por su cerámica y sus objetos de barro.": "A cidade de Boyacá conhecida como a capital do artesanato da Colômbia, por sua cerâmica e seus objetos de barro.",
+"Se puede combinar con Villa de Leyva.": "Dá para combinar com Villa de Leyva.",
+"El puente y los monumentos del campo donde la batalla del 7 de agosto de 1819 marcó la independencia.": "A ponte e os monumentos do campo onde a batalha de 7 de agosto de 1819 marcou a independência.",
+"Está cerca de Tunja: conviene verlos el mismo día.": "Fica perto de Tunja: convém ver os dois no mesmo dia.",
+"Una casa enorme hecha a mano con arcilla cocida al sol, obra del arquitecto Octavio Mendoza.": "Uma casa enorme feita à mão com argila cozida ao sol, obra do arquiteto Octavio Mendoza.",
+"Sumala a un día en Villa de Leyva.": "Inclua num dia em Villa de Leyva.",
+"Un hotel con habitaciones con cocina, comedor y minibar, en la zona de Quinta Paredes.": "Um hotel com quartos com cozinha, sala de jantar e frigobar, na região de Quinta Paredes.",
+"Antes de reservar, mirá en el mapa a qué distancia queda de lo que querés visitar.": "Antes de reservar, veja no mapa a que distância fica do que você quer visitar."
 });
