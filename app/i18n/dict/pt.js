@@ -1619,6 +1619,7 @@ window.I18N_FULL = {
 "Sixt": "Sixt",
 "Enterprise": "Enterprise",
 "Centauro": "Centauro",
+"Estar en la plaza no cuesta nada. Cuidá tus cosas cuando está llena.": "Ficar na praça não custa nada. Cuide dos seus pertences quando estiver cheia.",
 "Barcelona": "Barcelona",
 "Un pueblo dentro de la ciudad": "Uma vila dentro da cidade",
 "La parte alta": "A parte alta",

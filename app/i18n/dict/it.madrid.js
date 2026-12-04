@@ -717,7 +717,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Tienda de alimentación de barrio: bebidas, snacks y lo básico, muchas abiertas hasta tarde.": "Alimentari di quartiere: bevande, snack e il necessario, molti aperti fino a tardi.",
 "Para armar una cena en tu alojamiento: jamón, queso, pan y vino a buen precio.": "Per una cena nel tuo alloggio: prosciutto, formaggio, pane e vino a buon prezzo.",
 "La plaza peatonal que da nombre al barrio, junto al comienzo de la Gran Vía, con mucho movimiento cuando cae la noche.": "La piazza pedonale che dà il nome al quartiere, all'inizio della Gran Vía, molto animata al calar della sera.",
-"Estar en la plaza no cuesta nada. Cuidá tus cosas cuando está llena.": "Stare in piazza non costa nulla. Tieni d'occhio le tue cose quando è affollata.",
 "Una plaza en pendiente del Madrid medieval, en La Latina, rodeada de calles antiguas y bares.": "Una piazza in pendenza della Madrid medievale, a La Latina, circondata da vie antiche e bar.",
 "Pasear no cuesta. Hablá bajo: alrededor vive gente.": "Passeggiare non costa nulla. Parla piano: intorno ci abita gente.",
 "Una plaza octogonal en el corazón del barrio de Trafalgar, donde confluyen varias calles, con bares alrededor.": "Una piazza ottagonale nel cuore del quartiere Trafalgar, dove confluiscono varie vie, con bar intorno.",

@@ -717,7 +717,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Tienda de alimentación de barrio: bebidas, snacks y lo básico, muchas abiertas hasta tarde.": "Neighborhood grocery: drinks, snacks and the basics, many open late.",
 "Para armar una cena en tu alojamiento: jamón, queso, pan y vino a buen precio.": "To put together dinner where you're staying: ham, cheese, bread and wine at good prices.",
 "La plaza peatonal que da nombre al barrio, junto al comienzo de la Gran Vía, con mucho movimiento cuando cae la noche.": "The pedestrian square that gives the neighbourhood its name, by the start of Gran Vía, very lively after dark.",
-"Estar en la plaza no cuesta nada. Cuidá tus cosas cuando está llena.": "Being in the square costs nothing. Watch your belongings when it is crowded.",
 "Una plaza en pendiente del Madrid medieval, en La Latina, rodeada de calles antiguas y bares.": "A sloping square of medieval Madrid, in La Latina, surrounded by old streets and bars.",
 "Pasear no cuesta. Hablá bajo: alrededor vive gente.": "Strolling costs nothing. Keep your voice down: people live all around.",
 "Una plaza octogonal en el corazón del barrio de Trafalgar, donde confluyen varias calles, con bares alrededor.": "An octagonal square in the heart of the Trafalgar neighbourhood, where several streets meet, with bars around it.",

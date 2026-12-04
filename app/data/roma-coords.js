@@ -255,5 +255,13 @@ window.CITY_COORDS.roma = {
   "conad-city-piazza-dell-indipendenza": [41.90452, 12.50194],
   "todis-via-natale-del-grande": [41.88714, 12.47020],
   "tigre-via-in-arcione": [41.90218, 12.48614],
-  "in-s-mercato": [41.90860, 12.45187]
+  "in-s-mercato": [41.90860, 12.45187],
+  "piazza-trilussa": [41.89182, 12.47004],
+  "piazza-di-santa-maria-in-trastevere": [41.88956, 12.47051],
+  "piazza-di-pietra": [41.90002, 12.47936],
+  "bulgari-via-condotti": [41.90549, 12.48171],
+  "gucci-via-condotti": [41.90555, 12.48189],
+  "hotel-silla": [41.90935, 12.45912],
+  "hotel-santa-maria": [41.89006, 12.46986],
+  "piazza-farnese": [41.89506, 12.47126]
 };

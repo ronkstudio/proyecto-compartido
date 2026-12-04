@@ -1612,6 +1612,7 @@ window.I18N_FULL = {
 "Sixt": "Sixt",
 "Enterprise": "Enterprise",
 "Centauro": "Centauro",
+"Estar en la plaza no cuesta nada. Cuidá tus cosas cuando está llena.": "在广场上逗留不花钱。人多时看好随身物品。",
 "Barcelona": "Barcelona",
 "Un pueblo dentro de la ciudad": "城中之村",
 "La parte alta": "上城区",

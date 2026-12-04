@@ -1612,6 +1612,7 @@ window.I18N_FULL = {
 "Sixt": "Sixt",
 "Enterprise": "Enterprise",
 "Centauro": "Centauro",
+"Estar en la plaza no cuesta nada. Cuidá tus cosas cuando está llena.": "広場で過ごすのは無料です。混んでいるときは持ち物に注意してください。",
 "Barcelona": "Barcelona",
 "Un pueblo dentro de la ciudad": "街の中の村",
 "La parte alta": "山の手",

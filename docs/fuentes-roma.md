@@ -49,3 +49,15 @@ Los 104 lugares de comida, noche y hospedaje se cruzaron otra vez con OpenStreet
 ## Kioscos, almacenes y supermercados (tarjeta #265, 4/12/2026)
 
 Salen de OpenStreetMap (buscador Nominatim, comercios con shop=convenience, kiosk y supermarket) alrededor de las zonas turísticas de la guía. Se eligieron los que tienen nombre y dirección, se dejaron afuera puestos de diarios, mayoristas y comercios especializados (carnicerías, vinotecas, dietéticas). No se escriben horarios: los que en OpenStreetMap figuran abiertos hasta tarde llevan el consejo de confirmar el horario en Google Maps.
+
+## Opciones por precio (tarjeta #353, 4/12/2026)
+
+Se sumaron 10 lugares. La ciudad pasa de 220 (tope orientativo); no se borró ninguno.
+
+- Webs leídas el 4/12/2026: hotelsantamariatrastevere.it, hotelsillaroma.it, newromefreetour.com, romefreewalkingtour.com.
+- Wikivoyage en inglés (Roma): categoría del Hotel Silla y Via Condotti como calle de las grandes marcas.
+- Wikipedia: Piazza Trilussa, Piazza di Santa Maria in Trastevere, Piazza di Pietra, Piazza Farnese (italiano) y Bulgari (español).
+- Ubicaciones: OpenStreetMap (Nominatim). El Hotel Santa Maria queda ubicado a nivel de calle (Vicolo del Piede).
+- Reclasificados a gratis según la regla del README: Frascati, Lago de Bracciano, Lago Albano, Playa de Ostia, Mercado Trionfale y Via del Governo Vecchio.
+- Sin fuente suficiente quedan: noche $ y $$$$; tours $ y $$$$; excursiones $$$ y $$$$; compras $$$; deporte $, $$$ y $$$$; entretenimiento gratis y $$$$.
+- Golf: el Circolo del Golf Roma Acquasanta (golfroma.it) es de los más caros, pero no se cargó porque un tipo nuevo necesita 4 lugares.
