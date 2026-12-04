@@ -2784,7 +2784,7 @@ window.I18N_FULL = {
 "Hoteles de precio medio": "中価格帯のホテル",
 "platería": "銀細工",
 "Confirmá antes de ir.": "行く前に確認を。",
-"Montevideo": "Montevideo",
+"Montevideo": "モンテビデオ",
 "Ómnibus": "バス",
 "Viento": "風",
 "Parrillas": "炭火焼き店",

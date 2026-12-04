@@ -595,5 +595,12 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Mirá la temporada.": "请查看演出季安排。",
 "Cena y juego en el gran hotel de Carrasco.": "在Carrasco大酒店享用晚餐并试手气。",
 "Tango, candombe, bares y boliches": "探戈、坎东贝、酒吧和夜店",
-"25 de Mayo, Ciudad Vieja": "25 de Mayo 街，老城"
+"25 de Mayo, Ciudad Vieja": "25 de Mayo 街，老城",
+"Bar de la Ciudad Vieja para picar algo y tomar una cerveza.": "老城的酒吧，可以吃点小食、喝杯啤酒。",
+"Abre de día y de noche: confirmá antes de ir.": "白天和晚上都营业：出发前请确认。",
+"Cena con show de tango en una casona antigua de la Ciudad Vieja.": "在老城的一座老宅里享用晚餐、观看探戈表演。",
+"Recorrido corto por el edificio con subida a su mirador.": "大楼短程导览，可登上观景台。",
+"Confirmá los horarios en la entrada.": "请在入口处确认时间。",
+"Las letras gigantes con el nombre de la ciudad, al final de la playa de Pocitos.": "波西托斯海滩尽头，由巨型字母拼出的城市名。",
+"Al atardecer suele haber fila para la foto.": "日落时分拍照常要排队。"
 });

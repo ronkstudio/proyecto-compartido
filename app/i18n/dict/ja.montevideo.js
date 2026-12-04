@@ -595,5 +595,12 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Mirá la temporada.": "シーズンの演目を確認しましょう。",
 "Cena y juego en el gran hotel de Carrasco.": "Carrascoの大型ホテルでディナーとカジノゲーム。",
 "Tango, candombe, bares y boliches": "タンゴ、カンドンベ、バーとクラブ",
-"25 de Mayo, Ciudad Vieja": "25 de Mayo 通り、旧市街"
+"25 de Mayo, Ciudad Vieja": "25 de Mayo 通り、旧市街",
+"Bar de la Ciudad Vieja para picar algo y tomar una cerveza.": "旧市街のバー。軽くつまんでビールを一杯。",
+"Abre de día y de noche: confirmá antes de ir.": "昼も夜も営業。行く前に確認を。",
+"Cena con show de tango en una casona antigua de la Ciudad Vieja.": "旧市街の古い邸宅で、タンゴショー付きの夕食。",
+"Recorrido corto por el edificio con subida a su mirador.": "建物の短いツアー。展望台にも上がれる。",
+"Confirmá los horarios en la entrada.": "時間は入口で確認を。",
+"Las letras gigantes con el nombre de la ciudad, al final de la playa de Pocitos.": "ポシトス・ビーチの端にある、街の名前の巨大な文字。",
+"Al atardecer suele haber fila para la foto.": "夕暮れ時は写真待ちの列ができがち。"
 });

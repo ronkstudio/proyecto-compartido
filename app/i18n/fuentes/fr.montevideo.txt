@@ -603,123 +603,130 @@
 603|Tango, candombe, bars et boîtes
 604|25 de Mayo, Ciudad Vieja
 605|Hospital de Clínicas
-606|Uruguay
-607|Visites et expériences
-608|Auberges de jeunesse et hôtels
-609|L'essentiel si vous n'avez qu'une journée.
-610|Jour 1 · matin
-611|Jour 1 · midi
-612|Jour 1 · après-midi
-613|Jour 2 · matin
-614|Jour 2 · après-midi
-615|Jour 2 · coucher du soleil
-616|Jour 3 · matin
-617|Jour 3 · après-midi
-618|Le meilleur sans payer d'entrées.
-619|Une journée pensée pour les enfants.
-620|Aéroport
-621|Taxi
-622|Bus longue distance
-623|Urgences
-624|Vols à l'arraché
-625|Où se déplacer
-626|Conditions selon votre passeport
-627|Vérifiez sur le site officiel du consulat quel document ou visa il vous faut avant d'acheter vos billets.
-628|Manger comme les locaux
-629|Climat
-630|On parle espagnol.
-631|Prenez le taxi ou le transfert aux comptoirs du terminal : n'acceptez pas les propositions de course au passage.
-632|Un autre des opérateurs mobiles
-633|Autre option pour une carte SIM prépayée
-634|Le plus simple, c'est une eSIM de voyage achetée avant de partir : tu es connecté dès l'atterrissage.
-635|Consultez toujours le site officiel : les itinéraires et les tarifs changent.
-636|Ne laissez rien en vue dans la voiture garée.
-637|Taxis et voitures avec chauffeur. Vous voyez le prix avant de commander.
-638|VTC et taxis, avec un prix fixé avant de commander.
-639|Pour communiquer
-640|Coupures, manifestations et grèves dans les actualités du jour.
-641|⭐ À ne pas manquer cette semaine. Pour d'autres idées, consultez les agendas officiels : confirmez avant d'y aller.
-642|Le bus
-643|Pour demander l'addition
-644|🛬 Comment aller de l'aéroport à votre hébergement
-645|🛂 Entrée : ce qu'il vous faut selon votre passeport
-646|☀️ Les saisons sont inversées par rapport à l'hémisphère nord
-647|Aide aux touristes
-648|Police
-649|Hôpitaux
-650|Consulats
-651|Aéroports et gares
-652|En cas d'urgence, appelez le 911.
-653|Ambassade d'Argentine
-654|Ambassade du Brésil
-655|Ambassade du Chili
-656|Ambassade de Colombie
-657|Ambassade d'Espagne
-658|Ambassade d'Italie
-659|Ambassade du Mexique
-660|Ambassade du Pérou
-661|Ambassade des États-Unis
-662|Ambassade du Royaume-Uni
-663|Ambassade de France
-664|Ambassade d'Allemagne
-665|Ambassade du Portugal
-666|Ambassade de Chine
-667|Ambassade du Japon
-668|Ambassade du Canada
-669|Urgences : 911
-670|Urgences médicales.
-671|Pharmacies à proximité, sur la carte.
-672|Cherche les ambassades sur la carte.
-673|Épicerie
-674|Kiosque
-675|Toilettes
-676|Rat de musée
-677|Musées et art
-678|En plein air
-679|Marchés et foires
-680|Passeport ou pièce d'identité en cours de validité et une copie sur le téléphone
-681|Vérifier sur le site officiel ce qu'il vous faut pour entrer selon votre passeport
-682|Acheter une eSIM de voyage ou activer l'itinérance
-683|Télécharger ce guide avant de partir
-684|Prendre le taxi ou la navette à un comptoir à l'intérieur de l'aéroport
-685|Les classiques de la ville
-686|centre commercial
-687|Carnaval
-688|Octobre
-689|Médicaments
-690|Avant de voyager avec des médicaments, consultez le site officiel du gouvernement et celui de votre ambassade.
-691|Voyagez avec une assurance qui couvre les soins médicaux à l'étranger.
-692|Le guide comprend des lieux vérifiés, chacun situé sur la carte.
-693|Nous utilisons des niveaux ($ à $$$$) plutôt que des montants, car les prix changent souvent. Dans beaucoup d'endroits, le niveau est une estimation, et c'est indiqué.
-694|C'est une église en activité : respectez les messes.
-695|archéologie
-696|Allez-y de jour.
-697|Allez-y en taxi et de jour.
-698|Les portions sont généralement généreuses.
-699|Réserve à l'avance.
-700|Demandez la pêche du jour.
-701|Partagez plusieurs plats.
-702|pâtisserie
-703|Commandez une dégustation.
-704|visite guidée
-705|Visite sur réservation.
-706|Villes et villages
-707|Mieux vaut y passer une nuit.
-708|Côte et campagne
-709|Auberges de jeunesse
-710|Una buona base per girare a piedi.
-711|Demandez un étage élevé.
-712|Réservez à l'avance.
-713|Idéal par temps de pluie.
-714|Allez-y à midi.
-715|céramique
-716|Centres commerciaux
-717|Prévoyez des petites coupures.
-718|Prenota il campo.
-719|Emportez de l'eau.
-720|Renseignez-vous pour savoir s'ils accueillent les visiteurs.
-721|Renseignez-vous sur les conditions pour les visiteurs.
-722|Consultez la programmation.
-723|Arrivez tôt pour choisir votre place.
-724|Plus animé le week-end.
-725|Une bonne idée pour un jour de pluie.
+606|Bar de la vieille ville pour grignoter et boire une bière.
+607|Ouvert de jour comme de nuit : vérifiez avant d'y aller.
+608|Dîner-spectacle de tango dans une maison ancienne de la vieille ville.
+609|Courte visite de l'immeuble avec montée au belvédère.
+610|Vérifiez les horaires à l'entrée.
+611|Les lettres géantes au nom de la ville, au bout de la plage de Pocitos.
+612|Au coucher du soleil, il y a souvent la queue pour la photo.
+613|Uruguay
+614|Visites et expériences
+615|Auberges de jeunesse et hôtels
+616|L'essentiel si vous n'avez qu'une journée.
+617|Jour 1 · matin
+618|Jour 1 · midi
+619|Jour 1 · après-midi
+620|Jour 2 · matin
+621|Jour 2 · après-midi
+622|Jour 2 · coucher du soleil
+623|Jour 3 · matin
+624|Jour 3 · après-midi
+625|Le meilleur sans payer d'entrées.
+626|Une journée pensée pour les enfants.
+627|Aéroport
+628|Taxi
+629|Bus longue distance
+630|Urgences
+631|Vols à l'arraché
+632|Où se déplacer
+633|Conditions selon votre passeport
+634|Vérifiez sur le site officiel du consulat quel document ou visa il vous faut avant d'acheter vos billets.
+635|Manger comme les locaux
+636|Climat
+637|On parle espagnol.
+638|Prenez le taxi ou le transfert aux comptoirs du terminal : n'acceptez pas les propositions de course au passage.
+639|Un autre des opérateurs mobiles
+640|Autre option pour une carte SIM prépayée
+641|Le plus simple, c'est une eSIM de voyage achetée avant de partir : tu es connecté dès l'atterrissage.
+642|Consultez toujours le site officiel : les itinéraires et les tarifs changent.
+643|Ne laissez rien en vue dans la voiture garée.
+644|Taxis et voitures avec chauffeur. Vous voyez le prix avant de commander.
+645|VTC et taxis, avec un prix fixé avant de commander.
+646|Pour communiquer
+647|Coupures, manifestations et grèves dans les actualités du jour.
+648|⭐ À ne pas manquer cette semaine. Pour d'autres idées, consultez les agendas officiels : confirmez avant d'y aller.
+649|Le bus
+650|Pour demander l'addition
+651|🛬 Comment aller de l'aéroport à votre hébergement
+652|🛂 Entrée : ce qu'il vous faut selon votre passeport
+653|☀️ Les saisons sont inversées par rapport à l'hémisphère nord
+654|Aide aux touristes
+655|Police
+656|Hôpitaux
+657|Consulats
+658|Aéroports et gares
+659|En cas d'urgence, appelez le 911.
+660|Ambassade d'Argentine
+661|Ambassade du Brésil
+662|Ambassade du Chili
+663|Ambassade de Colombie
+664|Ambassade d'Espagne
+665|Ambassade d'Italie
+666|Ambassade du Mexique
+667|Ambassade du Pérou
+668|Ambassade des États-Unis
+669|Ambassade du Royaume-Uni
+670|Ambassade de France
+671|Ambassade d'Allemagne
+672|Ambassade du Portugal
+673|Ambassade de Chine
+674|Ambassade du Japon
+675|Ambassade du Canada
+676|Urgences : 911
+677|Urgences médicales.
+678|Pharmacies à proximité, sur la carte.
+679|Cherche les ambassades sur la carte.
+680|Épicerie
+681|Kiosque
+682|Toilettes
+683|Rat de musée
+684|Musées et art
+685|En plein air
+686|Marchés et foires
+687|Passeport ou pièce d'identité en cours de validité et une copie sur le téléphone
+688|Vérifier sur le site officiel ce qu'il vous faut pour entrer selon votre passeport
+689|Acheter une eSIM de voyage ou activer l'itinérance
+690|Télécharger ce guide avant de partir
+691|Prendre le taxi ou la navette à un comptoir à l'intérieur de l'aéroport
+692|Les classiques de la ville
+693|centre commercial
+694|Carnaval
+695|Octobre
+696|Médicaments
+697|Avant de voyager avec des médicaments, consultez le site officiel du gouvernement et celui de votre ambassade.
+698|Voyagez avec une assurance qui couvre les soins médicaux à l'étranger.
+699|Le guide comprend des lieux vérifiés, chacun situé sur la carte.
+700|Nous utilisons des niveaux ($ à $$$$) plutôt que des montants, car les prix changent souvent. Dans beaucoup d'endroits, le niveau est une estimation, et c'est indiqué.
+701|C'est une église en activité : respectez les messes.
+702|archéologie
+703|Allez-y de jour.
+704|Allez-y en taxi et de jour.
+705|Les portions sont généralement généreuses.
+706|Réserve à l'avance.
+707|Demandez la pêche du jour.
+708|Partagez plusieurs plats.
+709|pâtisserie
+710|Commandez une dégustation.
+711|visite guidée
+712|Visite sur réservation.
+713|Villes et villages
+714|Mieux vaut y passer une nuit.
+715|Côte et campagne
+716|Auberges de jeunesse
+717|Una buona base per girare a piedi.
+718|Demandez un étage élevé.
+719|Réservez à l'avance.
+720|Idéal par temps de pluie.
+721|Allez-y à midi.
+722|céramique
+723|Centres commerciaux
+724|Prévoyez des petites coupures.
+725|Prenota il campo.
+726|Emportez de l'eau.
+727|Renseignez-vous pour savoir s'ils accueillent les visiteurs.
+728|Renseignez-vous sur les conditions pour les visiteurs.
+729|Consultez la programmation.
+730|Arrivez tôt pour choisir votre place.
+731|Plus animé le week-end.
+732|Une bonne idée pour un jour de pluie.

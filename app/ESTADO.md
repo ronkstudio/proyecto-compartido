@@ -8,7 +8,7 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 
 ## Últimos cambios
 
-- 04/12 · #324 · Montevideo, ciudad 28 y última del lote de #271: 222 lugares con los niveles de precio completos, almacenes, kioscos y supermercados, ayuda y consulados, 79 fotos, identidad visual e intro y los 8 idiomas.
+- 04/12 · #324 · Montevideo, ciudad 28 y última del lote de #271: 226 lugares con los niveles de precio completos, almacenes, kioscos y supermercados, ayuda y consulados, 79 fotos, identidad visual e intro y los 8 idiomas.
 - 04/12 · #318 · Lima, ciudad 27: 202 lugares con los niveles de precio completos, bodegas y supermercados, ayuda y consulados, 74 fotos, identidad visual e intro y los 8 idiomas.
 - 04/12 · #321 · Selector de destino del globo rediseñado para muchas ciudades: abajo un panel con buscador (ciudad o país), pestañas por continente que giran el globo y tarjetas con bandera que se deslizan de costado. Al buscar o girar el globo con el dedo, la lista acompaña.
 - 04/12 · #316 · Santiago de Chile, ciudad 26: 232 lugares con los niveles de precio completos, kioscos y supermercados, ayuda y consulados, 111 fotos, identidad visual e intro y los 8 idiomas.
@@ -68,7 +68,7 @@ Todas tienen la misma estructura: lugares en 9 categorías, mapa con puntos de a
 | Ciudad de México (`cdmx`) | 236 | Agenda fija | `docs/fuentes-cdmx.md` | Fotos de 134 lugares; estaciones de metro; menos de 3 tours en $$, $$$ y $$$$; precios de varios locales estimados; celular real |
 | Hong Kong (`hongkong`) | 221 | Agenda fija | `docs/fuentes-hongkong.md` | Fotos de 97 lugares; estaciones de metro; precios estimados (varios bares y deportes salen solo del mapa); celular real |
 | Lima (`lima`) | 202 | Agenda fija | `docs/fuentes-lima.md` | Fotos de 74 lugares; niveles de precio estimados; consulados sin confirmar en sus webs; celular real |
-| Montevideo (`montevideo`) | 222 | Agenda fija | `docs/fuentes-montevideo.md` | Fotos de 143 lugares; niveles de precio estimados; consulados sin confirmar en sus webs; estaciones (no hay metro); celular real |
+| Montevideo (`montevideo`) | 226 | Agenda fija | `docs/fuentes-montevideo.md` | Fotos de 147 lugares; niveles de precio estimados; consulados sin confirmar en sus webs; estaciones (no hay metro); celular real |
 | Milán (`milan`) | 222 | Agenda fija | `docs/fuentes-milan.md` | Fotos de 88 lugares; precios estimados; consulados sin confirmar en sus webs; celular real |
 | Kuala Lumpur (`kualalumpur`) | 214 | Agenda fija | `docs/fuentes-kualalumpur.md` | Fotos de 129 lugares; niveles de precio estimados; meses de las fiestas lunares a confirmar cada año; celular real |
 | Santiago de Chile (`santiago`) | 232 | Agenda fija | `docs/fuentes-santiago.md` | Fotos de 111 lugares; niveles de precio estimados; celular real |

@@ -595,5 +595,12 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Mirá la temporada.": "Consultez la programmation de la saison.",
 "Cena y juego en el gran hotel de Carrasco.": "Dîner et jeu au grand hôtel de Carrasco.",
 "Tango, candombe, bares y boliches": "Tango, candombe, bars et boîtes",
-"25 de Mayo, Ciudad Vieja": "25 de Mayo, Ciudad Vieja"
+"25 de Mayo, Ciudad Vieja": "25 de Mayo, Ciudad Vieja",
+"Bar de la Ciudad Vieja para picar algo y tomar una cerveza.": "Bar de la vieille ville pour grignoter et boire une bière.",
+"Abre de día y de noche: confirmá antes de ir.": "Ouvert de jour comme de nuit : vérifiez avant d'y aller.",
+"Cena con show de tango en una casona antigua de la Ciudad Vieja.": "Dîner-spectacle de tango dans une maison ancienne de la vieille ville.",
+"Recorrido corto por el edificio con subida a su mirador.": "Courte visite de l'immeuble avec montée au belvédère.",
+"Confirmá los horarios en la entrada.": "Vérifiez les horaires à l'entrée.",
+"Las letras gigantes con el nombre de la ciudad, al final de la playa de Pocitos.": "Les lettres géantes au nom de la ville, au bout de la plage de Pocitos.",
+"Al atardecer suele haber fila para la foto.": "Au coucher du soleil, il y a souvent la queue pour la photo."
 });

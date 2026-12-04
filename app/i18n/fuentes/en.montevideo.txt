@@ -603,123 +603,130 @@
 603|Tango, candombe, bars and clubs
 604|25 de Mayo, Ciudad Vieja
 605|Hospital de Clínicas
-606|Uruguay
-607|Tours and experiences
-608|Hostels and hotels
-609|The essentials if you only have one day.
-610|Day 1 · morning
-611|Day 1 · midday
-612|Day 1 · afternoon
-613|Day 2 · morning
-614|Day 2 · afternoon
-615|Day 2 · sunset
-616|Day 3 · morning
-617|Day 3 · afternoon
-618|The best without paying for tickets.
-619|A day designed for kids.
-620|Airport
-621|Taxi
-622|Long-distance buses
-623|Emergencies
-624|Snatch theft
-625|Where to go
-626|Requirements depending on your passport
-627|Check on the consulate's official website which document or visa you need before buying tickets.
-628|Eating like a local
-629|Weather
-630|Spanish is spoken.
-631|Get your taxi or transfer at the terminal counters: don't accept rides from people who approach you.
-632|Another of the mobile operators
-633|Another option for a prepaid SIM
-634|The easiest option is a travel eSIM bought before you leave: it keeps you connected as soon as you land.
-635|Always check the official website: routes and fares change.
-636|Don't leave things in view inside a parked car.
-637|Taxis and chauffeured cars. You see the price before ordering.
-638|Ride-hailing cars and taxis, with a fixed price before you book.
-639|To communicate
-640|Road blocks, marches and strikes in the day's news.
-641|⭐ Highlights of the week. For more plans, check the official event calendars: confirm before you go.
-642|The bus
-643|To ask for the bill
-644|🛬 How to get from the airport to your accommodation
-645|🛂 Entry: what you need depending on your passport
-646|☀️ The seasons are the reverse of the northern hemisphere
-647|Tourist help
-648|Police
-649|Hospitals
-650|Consulates
-651|Airports and stations
-652|In an emergency, call 911.
-653|Embassy of Argentina
-654|Embassy of Brazil
-655|Embassy of Chile
-656|Embassy of Colombia
-657|Embassy of Spain
-658|Embassy of Italy
-659|Embassy of Mexico
-660|Embassy of Peru
-661|Embassy of the United States
-662|British Embassy
-663|Embassy of France
-664|Embassy of Germany
-665|Embassy of Portugal
-666|Embassy of China
-667|Embassy of Japan
-668|Embassy of Canada
-669|Emergencies: 911
-670|Medical emergencies.
-671|Pharmacies nearby, on the map.
-672|Finds embassies on the map.
-673|Grocery
-674|Kiosk
-675|Toilet
-676|Museum buff
-677|Museums and art
-678|Outdoors
-679|Markets and fairs
-680|Valid passport or ID and a copy on your phone
-681|Check the official website for what you need to enter with your passport
-682|Buy a travel eSIM or activate roaming
-683|Download this guide before leaving
-684|Get your taxi or transfer at a counter inside the airport
-685|City classics
-686|shopping mall
-687|Carnival
-688|October
-689|Medication
-690|Before traveling with medication, check the official websites of the government and of your embassy.
-691|Travel with insurance that covers medical care abroad.
-692|The guide includes verified places, each one located on the map.
-693|We use levels ($ to $$$$) instead of amounts because prices change often. In many places the level is an estimate, and this is stated.
-694|It's an active church: respect the masses.
-695|archaeology
-696|Go during the day.
-697|Go by taxi and during the day.
-698|Portions are usually generous.
-699|Book ahead.
-700|Ask about the catch of the day.
-701|Share several dishes.
-702|pastry shop
-703|Order a tasting flight.
-704|guided tour
-705|Visits by reservation.
-706|Cities and towns
-707|It's worth staying a night.
-708|Coast and countryside
-709|Hostels
-710|A good base for walking.
-711|Ask for a high floor.
-712|Book ahead.
-713|Ideal for a rainy day.
-714|Go at midday.
-715|ceramics
-716|Shopping malls
-717|Carry small bills.
-718|Book the court.
-719|Bring water.
-720|Check whether they accept visitors.
-721|Check the conditions for visitors.
-722|Check what's on.
-723|Get there early to choose a spot.
-724|Weekends are busier.
-725|A good plan for a rainy day.
+606|An Old Town bar for a snack and a beer.
+607|Open day and night: check before you go.
+608|Dinner with a tango show in an old house in the Old Town.
+609|A short tour of the building, going up to its viewpoint.
+610|Check the times at the entrance.
+611|The giant letters spelling the city's name, at the end of Pocitos beach.
+612|At sunset there is usually a queue for the photo.
+613|Uruguay
+614|Tours and experiences
+615|Hostels and hotels
+616|The essentials if you only have one day.
+617|Day 1 · morning
+618|Day 1 · midday
+619|Day 1 · afternoon
+620|Day 2 · morning
+621|Day 2 · afternoon
+622|Day 2 · sunset
+623|Day 3 · morning
+624|Day 3 · afternoon
+625|The best without paying for tickets.
+626|A day designed for kids.
+627|Airport
+628|Taxi
+629|Long-distance buses
+630|Emergencies
+631|Snatch theft
+632|Where to go
+633|Requirements depending on your passport
+634|Check on the consulate's official website which document or visa you need before buying tickets.
+635|Eating like a local
+636|Weather
+637|Spanish is spoken.
+638|Get your taxi or transfer at the terminal counters: don't accept rides from people who approach you.
+639|Another of the mobile operators
+640|Another option for a prepaid SIM
+641|The easiest option is a travel eSIM bought before you leave: it keeps you connected as soon as you land.
+642|Always check the official website: routes and fares change.
+643|Don't leave things in view inside a parked car.
+644|Taxis and chauffeured cars. You see the price before ordering.
+645|Ride-hailing cars and taxis, with a fixed price before you book.
+646|To communicate
+647|Road blocks, marches and strikes in the day's news.
+648|⭐ Highlights of the week. For more plans, check the official event calendars: confirm before you go.
+649|The bus
+650|To ask for the bill
+651|🛬 How to get from the airport to your accommodation
+652|🛂 Entry: what you need depending on your passport
+653|☀️ The seasons are the reverse of the northern hemisphere
+654|Tourist help
+655|Police
+656|Hospitals
+657|Consulates
+658|Airports and stations
+659|In an emergency, call 911.
+660|Embassy of Argentina
+661|Embassy of Brazil
+662|Embassy of Chile
+663|Embassy of Colombia
+664|Embassy of Spain
+665|Embassy of Italy
+666|Embassy of Mexico
+667|Embassy of Peru
+668|Embassy of the United States
+669|British Embassy
+670|Embassy of France
+671|Embassy of Germany
+672|Embassy of Portugal
+673|Embassy of China
+674|Embassy of Japan
+675|Embassy of Canada
+676|Emergencies: 911
+677|Medical emergencies.
+678|Pharmacies nearby, on the map.
+679|Finds embassies on the map.
+680|Grocery
+681|Kiosk
+682|Toilet
+683|Museum buff
+684|Museums and art
+685|Outdoors
+686|Markets and fairs
+687|Valid passport or ID and a copy on your phone
+688|Check the official website for what you need to enter with your passport
+689|Buy a travel eSIM or activate roaming
+690|Download this guide before leaving
+691|Get your taxi or transfer at a counter inside the airport
+692|City classics
+693|shopping mall
+694|Carnival
+695|October
+696|Medication
+697|Before traveling with medication, check the official websites of the government and of your embassy.
+698|Travel with insurance that covers medical care abroad.
+699|The guide includes verified places, each one located on the map.
+700|We use levels ($ to $$$$) instead of amounts because prices change often. In many places the level is an estimate, and this is stated.
+701|It's an active church: respect the masses.
+702|archaeology
+703|Go during the day.
+704|Go by taxi and during the day.
+705|Portions are usually generous.
+706|Book ahead.
+707|Ask about the catch of the day.
+708|Share several dishes.
+709|pastry shop
+710|Order a tasting flight.
+711|guided tour
+712|Visits by reservation.
+713|Cities and towns
+714|It's worth staying a night.
+715|Coast and countryside
+716|Hostels
+717|A good base for walking.
+718|Ask for a high floor.
+719|Book ahead.
+720|Ideal for a rainy day.
+721|Go at midday.
+722|ceramics
+723|Shopping malls
+724|Carry small bills.
+725|Book the court.
+726|Bring water.
+727|Check whether they accept visitors.
+728|Check the conditions for visitors.
+729|Check what's on.
+730|Get there early to choose a spot.
+731|Weekends are busier.
+732|A good plan for a rainy day.

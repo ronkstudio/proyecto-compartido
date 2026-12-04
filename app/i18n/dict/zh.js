@@ -2784,7 +2784,7 @@ window.I18N_FULL = {
 "Hoteles de precio medio": "中档酒店",
 "platería": "银器",
 "Confirmá antes de ir.": "出发前请先确认。",
-"Montevideo": "Montevideo",
+"Montevideo": "蒙得维的亚",
 "Ómnibus": "公交车",
 "Viento": "风",
 "Parrillas": "烤肉店",

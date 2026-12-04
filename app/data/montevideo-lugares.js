@@ -94,6 +94,7 @@
     ["comer", "Cafés, dulces y heladerías", "Las Delicias", "Carrasco y Malvín", "Alejandro Schroeder", 1, "Heladería de Carrasco.", "Va bien después de la playa.", ["helado"]],
     ["comer", "Cafés, dulces y heladerías", "Café Salvo", "Centro y Cordón", "Plaza Independencia", 1, "Café en el Palacio Salvo.", "Buena parada frente a la plaza.", ["café"]],
     /* ───────────── NOCHE ───────────── */
+    ["noche", "Bares y cervecerías", "Nueva York", "Ciudad Vieja", "Piedras 292", 1, "Bar de la Ciudad Vieja para picar algo y tomar una cerveza.", "Abre de día y de noche: confirmá antes de ir.", ["bar","chivito"]],
     ["noche", "Bares y cervecerías", "Bar Facal", "Centro y Cordón", "18 de Julio 1249", 2, "Café y bar clásico de 18 de Julio, junto a la fuente de los candados.", "A veces hay tango.", ["bar","tango"]],
     ["noche", "Bares y cervecerías", "Bluzz Bar", "Centro y Cordón", "Canelones", 2, "Bar con música en vivo.", "Mirá la programación antes.", ["bar","música"]],
     ["noche", "Bares y cervecerías", "Oso Pardo", "Centro y Cordón", "Joaquín de Salterain", 2, "Cervecería artesanal en un galpón.", "Pedí una degustación.", ["cerveza"]],
@@ -104,6 +105,7 @@
     ["noche", "Bares y cervecerías", "Bar Arocena", "Carrasco y Malvín", "Avenida Arocena", 1, "Bar tradicional de Carrasco.", "Probá el chivito.", ["bar","clásico"]],
     ["noche", "Bares y cervecerías", "Tierra de Osos", "Pocitos y Buceo", "Obligado", 2, "Bar cerca de Tres Cruces.", "Buena previa.", ["bar"]],
     ["noche", "Bares y cervecerías", "Ennis Irish Pub", "Centro y Cordón", "Tristán Narvaja", 2, "Pub en Tristán Narvaja.", "Queda en la zona de la feria.", ["pub"]],
+    ["noche", "Tango, candombe y música en vivo", "Primuseum", "Ciudad Vieja", "Pérez Castellano 1389", 4, "Cena con show de tango en una casona antigua de la Ciudad Vieja.", "Reservá antes.", ["cena","show","tango"]],
     ["noche", "Tango, candombe y música en vivo", "Baar Fun Fun", "Centro y Cordón", "Soriano 922", 3, "Un bar histórico del tango, cerca del Teatro Solís.", "Reservá mesa el fin de semana.", ["tango","imperdible"], 1],
     ["noche", "Tango, candombe y música en vivo", "El Milongón", "Centro y Cordón", "Gaboto 1810", 4, "Cena show con tango y candombe.", "Reservá antes.", ["show","tango","candombe"]],
     ["noche", "Tango, candombe y música en vivo", "La Casa de Becho", "Prado y norte", "Nueva York 1415", 2, "La casa del autor de La Cumparsita, con música.", "Confirmá qué noche hay función.", ["candombe","tango"]],
@@ -116,6 +118,7 @@
     ["noche", "Boliches, baile y casinos", "La Bodeguita del Sur", "Centro y Cordón", "Soriano 840", 2, "Bar y escuela de baile con salsa.", "Podés tomar una clase antes de bailar.", ["salsa","baile"]],
     ["noche", "Boliches, baile y casinos", "Bar Valentín Pub Rock", "Ciudad Vieja", "Bartolomé Mitre 1322", 2, "De día es bar y más tarde se baila.", "Andá tarde si querés bailar.", ["rock","baile"]],
     /* ───────────── TOURS ───────────── */
+    ["tours", "Paseos por la ciudad", "Visita guiada al Palacio Salvo", "Centro y Cordón", "Plaza Independencia", 1, "Recorrido corto por el edificio con subida a su mirador.", "Confirmá los horarios en la entrada.", ["visita guiada","mirador"]],
     ["tours", "Paseos por la ciudad", "Caminata libre por la Ciudad Vieja", "Ciudad Vieja", "Plaza Independencia", 0, "Recorridos a pie a la gorra que salen desde el centro histórico.", "Dejá propina al guía.", ["caminata","imperdible"], 1],
     ["tours", "Paseos por la ciudad", "Visita guiada al Palacio Legislativo", "Prado y norte", "Avenida de las Leyes", 2, "Recorrido por los salones del Parlamento.", "Confirmá días en su web.", ["visita guiada"]],
     ["tours", "Paseos por la ciudad", "Visita guiada al Teatro Solís", "Ciudad Vieja", "Reconquista y Bartolomé Mitre", 1, "Recorrido por la sala principal del teatro.", "Sacá la entrada en la boletería.", ["visita guiada","teatro"]],
@@ -229,6 +232,7 @@
     ["ocio", "Teatros y cines", "Life Cinemas Punta Carretas", "Parque Rodó y Punta Carretas", "21 de Setiembre", 1, "Cine en Punta Carretas.", "Mirá la cartelera.", ["cine"]],
     ["ocio", "Teatros y cines", "Movie Montevideo Shopping", "Pocitos y Buceo", "Luis Alberto de Herrera", 1, "Salas de cine junto al shopping.", "Mirá la cartelera.", ["cine"]],
     ["ocio", "Teatros y cines", "Teatro de Verano", "Parque Rodó y Punta Carretas", "Rambla Presidente Wilson", 3, "El teatro al aire libre donde compiten las murgas.", "Llevá abrigo.", ["carnaval","recitales"]],
+    ["ocio", "Parques, juegos y planes", "Letrero de Montevideo", "Pocitos y Buceo", "Rambla República del Perú", 0, "Las letras gigantes con el nombre de la ciudad, al final de la playa de Pocitos.", "Al atardecer suele haber fila para la foto.", ["fotos","rambla"]],
     ["ocio", "Parques, juegos y planes", "Juegos del Parque Rodó", "Parque Rodó y Punta Carretas", "Parque Rodó", 1, "Juegos mecánicos junto a la rambla.", "Los fines de semana hay más movimiento.", ["juegos","chicos"]],
     ["ocio", "Parques, juegos y planes", "Planetario de Montevideo", "Pocitos y Buceo", "Avenida Rivera", 0, "El planetario municipal.", "Confirmá los días de función.", ["ciencia","chicos"]],
     ["ocio", "Parques, juegos y planes", "Hipódromo de Maroñas", "Prado y norte", "José María Guerra", 0, "Carreras de caballos en un hipódromo histórico.", "Andá en taxi.", ["carreras"]],

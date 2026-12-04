@@ -2791,7 +2791,7 @@ window.I18N_FULL = {
 "Hoteles de precio medio": "Hotéis de preço médio",
 "platería": "prataria",
 "Confirmá antes de ir.": "Confirme antes de ir.",
-"Montevideo": "Montevideo",
+"Montevideo": "Montevidéu",
 "Ómnibus": "Ônibus",
 "Viento": "Vento",
 "Parrillas": "Parrillas",
