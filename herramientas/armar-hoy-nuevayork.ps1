@@ -22,6 +22,8 @@ $ahora = [DateTime]::UtcNow
 $hoyLocal = [TimeZoneInfo]::ConvertTimeFromUtc($ahora, $tz).Date
 $desde = $ahora.AddHours(-3)
 $inv = [Globalization.CultureInfo]::InvariantCulture
+# PowerShell 7 (GitHub Actions) ya convierte las fechas al leer el JSON; PowerShell 5.1 las deja como texto.
+function Hora($v) { if ($v -is [DateTime]) { return [DateTime]::SpecifyKind($v, [DateTimeKind]::Unspecified) }; return [DateTime]::ParseExact(([string]$v).Substring(0, 16), "yyyy-MM-ddTHH:mm", $inv) }
 
 $sirven = @("Art", "Arts & Crafts", "History", "Tours", "Waterfront", "Nature", "Best for Kids", "Urban Park Rangers", "Winter Holidays", "Wildlife",
   "Markets", "Arts, Culture & Fun Series", "Talks", "Birding", "Festivals", "Food", "Theater", "Film", "Concerts", "Music", "Dance", "Holiday Events",
@@ -43,14 +45,14 @@ foreach ($e in $eventos) {
   $titulo = ([string]$e.title).Trim()
   if (-not $titulo -or -not $e.starttime) { continue }
   if ($titulo -match "(?i)open call|registration|meeting|volunteer|audition|hearing") { continue }   # convocatorias y reuniones
-  $local = [DateTime]::ParseExact(([string]$e.starttime).Substring(0, 16), "yyyy-MM-ddTHH:mm", $inv)
+  $local = Hora $e.starttime
   if ($local.Date -gt $hoyLocal.AddDays($dias)) { continue }
   if ($local.Hour -eq 0 -and $local.Minute -eq 0) { continue }   # sin horario
   $utc = [TimeZoneInfo]::ConvertTimeToUtc([DateTime]::SpecifyKind($local, [DateTimeKind]::Unspecified), $tz)
   if ($utc -lt $desde) { continue }
   $fin = ""
   if ($e.endtime) {
-    $finLocal = [DateTime]::ParseExact(([string]$e.endtime).Substring(0, 16), "yyyy-MM-ddTHH:mm", $inv)
+    $finLocal = Hora $e.endtime
     if ($finLocal -gt $local -and ($finLocal - $local).TotalMinutes -le 720) { $fin = [TimeZoneInfo]::ConvertTimeToUtc([DateTime]::SpecifyKind($finLocal, [DateTimeKind]::Unspecified), $tz).ToString("yyyy-MM-ddTHH:mm:ssZ") }
   }
   $clave = $web + "|" + $utc.ToString("o")
