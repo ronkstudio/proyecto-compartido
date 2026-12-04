@@ -865,177 +865,178 @@
 865|An old cinema devoted to films from other eras.
 866|It's a real time capsule.
 867|classic cinema
-868|Tours and experiences
-869|On foot, by boat, by tram and guided
-870|Markets, shops, convenience stores and supermarkets
-871|Everything on foot; it's the most expensive area.
-872|Other neighbourhoods
-873|For a day trip or an overnight stay.
-874|The essentials if you only have one day.
-875|Day 1 · morning
-876|Day 1 · afternoon
-877|Day 1 · evening
-878|Day 2 · morning
-879|Day 2 · afternoon
-880|Day 3 · morning
-881|Day 3 · afternoon
-882|Day 3 · evening
-883|The best without paying for tickets.
-884|A day designed for kids.
-885|Tickets and passes
-886|Validate
-887|Metro
-888|Five lines
-889|Trams and buses
-890|Airport
-891|Taxi ranks and apps
-892|Cycle paths
-893|Emergencies (single European number)
-894|Police
-895|Ambulance
-896|Out-of-hours doctor
-897|Most common: pickpockets
-898|Carry only what you need for the day; leave your passport at your accommodation.
-899|If you're robbed, report it to the police: you'll need it for insurance.
-900|Travel with insurance that covers medical care.
-901|Euro (EUR).
-902|ATMs
-903|Use bank ATMs. If they offer to charge you in your own currency, choose to pay in euros.
-904|Coffee
-905|City specialities
-906|Tickets and bookings
-907|Opera and concerts
-908|Sundays
-909|Climate and water
-910|Summer
-911|Winter
-912|Tap water is safe to drink and very good.
-913|Driving is on the right
-914|As in Argentina.
-915|No station nearby: better on foot, by bus or by tram
-916|Café
-917|Official airport website
-918|Withdraw money at bank ATMs: stand-alone ATMs in tourist areas charge more.
-919|If the ATM or card reader offers to charge you in your own currency, choose to pay in euros.
-920|Tickets, passes and getting around
-921|Metro lines
-922|Tickets, metro, taxis
-923|Sixt
-924|Europcar
-925|Hertz
-926|Avis
-927|If your licence isn't from the European Union, also bring an International Driving Permit.
-928|The official transit app: routes, tickets and service alerts.
-929|Taxis and chauffeured cars. You see the price before ordering.
-930|For eating out
-931|Restaurant bookings, sometimes with a discount.
-932|Food delivery.
-933|To translate
-934|To talk with people who don't speak your language: it translates what you say, texts and signs with the camera.
-935|⭐ Highlights of the week. Check their page before going.
-936|To ask for the bill
-937|Tourist information
-938|Hospitals
-939|Consulates
-940|Airports and stations
-941|Embassy of Argentina
-942|Embassy of Brazil
-943|Embassy of Chile
-944|Embassy of Colombia
-945|Embassy of Uruguay
-946|Embassy of Peru
-947|Embassy of Mexico
-948|Embassy of Spain
-949|Embassy of France
-950|Embassy of Germany
-951|Embassy of Italy
-952|Embassy of the United States
-953|British Embassy
-954|Embassy of Canada
-955|Embassy of Japan
-956|Embassy of Portugal
-957|Emergencies: 112
-958|Single European number.
-959|Pharmacies on the map
-960|Grocery
-961|Kiosk
-962|3 palaces
-963|Palaces
-964|Museum buff
-965|Type F plug adapter (230 V)
-966|Buy a travel eSIM or activate roaming
-967|Download this guide before leaving
-968|City classics
-969|Day trips
-970|grocery store
-971|1 January
-972|May and June
-973|July and August
-974|October
-975|Christmas markets
-976|Words you will see
-977|Entrance and exit.
-978|Open and closed.
-979|Platform.
-980|Pharmacy.
-981|Travel with insurance that covers medical care abroad.
-982|The guide includes verified places, each one located on the map.
-983|We use levels ($ to $$$$) instead of amounts because prices change often. In many places the level is an estimate, and this is stated.
-984|Churches
-985|gothic
-986|dome
-987|neo-Gothic
-988|Romanesque
-989|modern art
-990|contemporary art
-991|Mozart
-992|Parks and gardens
-993|Viewpoints
-994|vineyards
-995|cellar
-996|Try the seasonal flavors.
-997|Middle East
-998|Book for dinner.
-999|Michelin
-1000|Book ahead.
-1001|Bars
-1002|Adolf Loos
-1003|cocktail bar
-1004|Beer halls
-1005|craft beer
-1006|brewery
-1007|electronic
-1008|Bring ID.
-1009|Night walks
-1010|It gets packed on weekends.
-1011|Book a window table.
-1012|Dress smartly.
-1013|Opera
-1014|tram
-1015|Guided tours
-1016|film
-1017|guide
-1018|Castles and palaces
-1019|Towns and cities
-1020|Leave early.
-1021|abbey
-1022|archaeology
-1023|cable car
-1024|mountain
-1025|Hostels
-1026|Book ahead in high season.
-1027|Hotels
-1028|Luxury hotels
-1029|Markets and streets
-1030|shopping street
-1031|Traditional shops
-1032|art deco
-1033|Stadiums
-1034|wind tunnel
-1035|Philharmonic
-1036|show
-1037|national theatre
-1038|Cinemas
-1039|Look for original-version screenings.
-1040|art-house cinema
-1041|amusement park
+868|Wine taverns and nightlife
+869|Tours and experiences
+870|On foot, by boat, by tram and guided
+871|Markets, shops, convenience stores and supermarkets
+872|Everything on foot; it's the most expensive area.
+873|Other neighbourhoods
+874|For a day trip or an overnight stay.
+875|The essentials if you only have one day.
+876|Day 1 · morning
+877|Day 1 · afternoon
+878|Day 1 · evening
+879|Day 2 · morning
+880|Day 2 · afternoon
+881|Day 3 · morning
+882|Day 3 · afternoon
+883|Day 3 · evening
+884|The best without paying for tickets.
+885|A day designed for kids.
+886|Tickets and passes
+887|Validate
+888|Metro
+889|Five lines
+890|Trams and buses
+891|Airport
+892|Taxi ranks and apps
+893|Cycle paths
+894|Emergencies (single European number)
+895|Police
+896|Ambulance
+897|Out-of-hours doctor
+898|Most common: pickpockets
+899|Carry only what you need for the day; leave your passport at your accommodation.
+900|If you're robbed, report it to the police: you'll need it for insurance.
+901|Travel with insurance that covers medical care.
+902|Euro (EUR).
+903|ATMs
+904|Use bank ATMs. If they offer to charge you in your own currency, choose to pay in euros.
+905|Coffee
+906|City specialities
+907|Tickets and bookings
+908|Opera and concerts
+909|Sundays
+910|Climate and water
+911|Summer
+912|Winter
+913|Tap water is safe to drink and very good.
+914|Driving is on the right
+915|As in Argentina.
+916|No station nearby: better on foot, by bus or by tram
+917|Café
+918|Official airport website
+919|Withdraw money at bank ATMs: stand-alone ATMs in tourist areas charge more.
+920|If the ATM or card reader offers to charge you in your own currency, choose to pay in euros.
+921|Tickets, passes and getting around
+922|Metro lines
+923|Tickets, metro, taxis
+924|Sixt
+925|Europcar
+926|Hertz
+927|Avis
+928|If your licence isn't from the European Union, also bring an International Driving Permit.
+929|The official transit app: routes, tickets and service alerts.
+930|Taxis and chauffeured cars. You see the price before ordering.
+931|For eating out
+932|Restaurant bookings, sometimes with a discount.
+933|Food delivery.
+934|To translate
+935|To talk with people who don't speak your language: it translates what you say, texts and signs with the camera.
+936|⭐ Highlights of the week. Check their page before going.
+937|To ask for the bill
+938|Tourist information
+939|Hospitals
+940|Consulates
+941|Airports and stations
+942|Embassy of Argentina
+943|Embassy of Brazil
+944|Embassy of Chile
+945|Embassy of Colombia
+946|Embassy of Uruguay
+947|Embassy of Peru
+948|Embassy of Mexico
+949|Embassy of Spain
+950|Embassy of France
+951|Embassy of Germany
+952|Embassy of Italy
+953|Embassy of the United States
+954|British Embassy
+955|Embassy of Canada
+956|Embassy of Japan
+957|Embassy of Portugal
+958|Emergencies: 112
+959|Single European number.
+960|Pharmacies on the map
+961|Grocery
+962|Kiosk
+963|3 palaces
+964|Palaces
+965|Museum buff
+966|Type F plug adapter (230 V)
+967|Buy a travel eSIM or activate roaming
+968|Download this guide before leaving
+969|City classics
+970|Day trips
+971|grocery store
+972|1 January
+973|May and June
+974|July and August
+975|October
+976|Christmas markets
+977|Words you will see
+978|Entrance and exit.
+979|Open and closed.
+980|Platform.
+981|Pharmacy.
+982|Travel with insurance that covers medical care abroad.
+983|The guide includes verified places, each one located on the map.
+984|We use levels ($ to $$$$) instead of amounts because prices change often. In many places the level is an estimate, and this is stated.
+985|Churches
+986|gothic
+987|dome
+988|neo-Gothic
+989|Romanesque
+990|modern art
+991|contemporary art
+992|Mozart
+993|Parks and gardens
+994|Viewpoints
+995|vineyards
+996|cellar
+997|Try the seasonal flavors.
+998|Middle East
+999|Book for dinner.
+1000|Michelin
+1001|Book ahead.
+1002|Bars
+1003|Adolf Loos
+1004|cocktail bar
+1005|Beer halls
+1006|craft beer
+1007|brewery
+1008|electronic
+1009|Bring ID.
+1010|Night walks
+1011|It gets packed on weekends.
+1012|Book a window table.
+1013|Dress smartly.
+1014|Opera
+1015|tram
+1016|Guided tours
+1017|film
+1018|guide
+1019|Castles and palaces
+1020|Towns and cities
+1021|Leave early.
+1022|abbey
+1023|archaeology
+1024|cable car
+1025|mountain
+1026|Hostels
+1027|Book ahead in high season.
+1028|Hotels
+1029|Luxury hotels
+1030|Markets and streets
+1031|shopping street
+1032|Traditional shops
+1033|art deco
+1034|Stadiums
+1035|wind tunnel
+1036|Philharmonic
+1037|show
+1038|national theatre
+1039|Cinemas
+1040|Look for original-version screenings.
+1041|art-house cinema
+1042|amusement park

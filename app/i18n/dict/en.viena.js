@@ -794,5 +794,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "La programación es alternativa.": "The program is alternative.",
 "Un cine antiguo dedicado a películas de otras épocas.": "An old cinema devoted to films from other eras.",
 "Es toda una cápsula del tiempo.": "It's a real time capsule.",
-"cine clásico": "classic cinema"
+"cine clásico": "classic cinema",
+"Tabernas de vino y noche": "Wine taverns and nightlife"
 });

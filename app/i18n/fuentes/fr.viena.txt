@@ -865,177 +865,178 @@
 865|Un vieux cinéma consacré aux films d'autres époques.
 866|C'est une véritable capsule temporelle.
 867|cinéma classique
-868|Visites et expériences
-869|À pied, en bateau, en tram et en visite guidée
-870|Marchés, boutiques, supérettes et supermarchés
-871|Tout à pied ; c'est le quartier le plus cher.
-872|Autres quartiers
-873|Pour la journée ou avec une nuit sur place.
-874|L'essentiel si vous n'avez qu'une journée.
-875|Jour 1 · matin
-876|Jour 1 · après-midi
-877|Jour 1 · soir
-878|Jour 2 · matin
-879|Jour 2 · après-midi
-880|Jour 3 · matin
-881|Jour 3 · après-midi
-882|Jour 3 · soir
-883|Le meilleur sans payer d'entrées.
-884|Une journée pensée pour les enfants.
-885|Billets et pass
-886|Composter
-887|Métro
-888|Cinq lignes
-889|Trams et bus
-890|Aéroport
-891|Stations et applis
-892|Pistes cyclables
-893|Urgences (numéro unique européen)
-894|Police
-895|Ambulance
-896|Médecin de garde
-897|Le plus courant : les pickpockets
-898|N'emportez que le nécessaire pour la journée ; laissez le passeport à l'hébergement.
-899|En cas de vol, portez plainte à la police : l'assurance l'exigera.
-900|Voyagez avec une assurance couvrant les soins médicaux.
-901|Euro (EUR).
-902|Distributeurs
-903|Utilisez ceux des banques. Si l'on propose de débiter dans votre devise, choisissez de payer en euros.
-904|Le café
-905|Spécialités de la ville
-906|Billets et réservations
-907|Opéra et concerts
-908|Dimanches
-909|Climat et eau
-910|Été
-911|Hiver
-912|L'eau du robinet est potable et très bonne.
-913|On roule à droite
-914|Comme en Argentine.
-915|Pas de station à proximité : mieux vaut aller à pied, en bus ou en tram
-916|Café
-917|Site officiel de l'aéroport
-918|Retirez de l'argent aux distributeurs des banques : les distributeurs isolés des zones touristiques facturent plus.
-919|Si le distributeur ou le terminal de paiement propose de vous débiter dans votre devise, choisissez de payer en euros.
-920|Tickets, forfaits et comment se déplacer
-921|Lignes de métro
-922|Tickets, métro, taxis
-923|Sixt
-924|Europcar
-925|Hertz
-926|Avis
-927|Si votre permis n'est pas de l'Union européenne, emportez aussi le permis de conduire international.
-928|L'appli officielle des transports : itinéraires, tickets et infos trafic.
-929|Taxis et voitures avec chauffeur. Vous voyez le prix avant de commander.
-930|Pour manger
-931|Réservations au restaurant, parfois avec réduction.
-932|Livraison de repas.
-933|Pour traduire
-934|Pour parler avec ceux qui ne parlent pas votre langue : traduit ce que vous dites, les textes et les panneaux avec l'appareil photo.
-935|⭐ Les temps forts de la semaine. Vérifiez sur leur page avant d'y aller.
-936|Pour demander l'addition
-937|Information touristique
-938|Hôpitaux
-939|Consulats
-940|Aéroports et gares
-941|Ambassade d'Argentine
-942|Ambassade du Brésil
-943|Ambassade du Chili
-944|Ambassade de Colombie
-945|Ambassade d'Uruguay
-946|Ambassade du Pérou
-947|Ambassade du Mexique
-948|Ambassade d'Espagne
-949|Ambassade de France
-950|Ambassade d'Allemagne
-951|Ambassade d'Italie
-952|Ambassade des États-Unis
-953|Ambassade du Royaume-Uni
-954|Ambassade du Canada
-955|Ambassade du Japon
-956|Ambassade du Portugal
-957|Urgences : 112
-958|Numéro d'urgence européen unique.
-959|Pharmacies sur la carte
-960|Épicerie
-961|Kiosque
-962|3 palais
-963|Palais
-964|Rat de musée
-965|Adaptateur de prise de type F (230 V)
-966|Acheter une eSIM de voyage ou activer l'itinérance
-967|Télécharger ce guide avant de partir
-968|Les classiques de la ville
-969|Excursions d'une journée
-970|épicerie
-971|1er janvier
-972|Mai et juin
-973|Juillet et août
-974|Octobre
-975|Marchés de Noël
-976|Mots que vous allez voir
-977|Entrée et sortie.
-978|Ouvert et fermé.
-979|Quai.
-980|Pharmacie.
-981|Voyagez avec une assurance qui couvre les soins médicaux à l'étranger.
-982|Le guide comprend des lieux vérifiés, chacun situé sur la carte.
-983|Nous utilisons des niveaux ($ à $$$$) plutôt que des montants, car les prix changent souvent. Dans beaucoup d'endroits, le niveau est une estimation, et c'est indiqué.
-984|Églises
-985|gothique
-986|coupole
-987|néogothique
-988|roman
-989|art moderne
-990|art contemporain
-991|Mozart
-992|Parcs et jardins
-993|Points de vue
-994|vignobles
-995|cave
-996|Goûtez les parfums de saison.
-997|Moyen-Orient
-998|Réservez pour le dîner.
-999|Michelin
-1000|Réserve à l'avance.
-1001|Bars
-1002|Adolf Loos
-1003|bar à cocktails
-1004|Brasseries
-1005|bière artisanale
-1006|brasserie
-1007|électro
-1008|Apporte une pièce d'identité.
-1009|Balades nocturnes
-1010|Le week-end, c'est bondé.
-1011|Réserve une table près de la fenêtre.
-1012|Venez en tenue soignée.
-1013|Opéra
-1014|tramway
-1015|Visites guidées
-1016|film
-1017|guide
-1018|Châteaux et palais
-1019|Villages et villes
-1020|Partez tôt.
-1021|abbaye
-1022|archéologie
-1023|téléphérique
-1024|montagne
-1025|Auberges de jeunesse
-1026|Réserve à l'avance en haute saison.
-1027|Hôtels
-1028|Hôtels de luxe
-1029|Marchés et rues
-1030|rue commerçante
-1031|Boutiques traditionnelles
-1032|Art déco
-1033|Stades
-1034|soufflerie
-1035|Philharmonie
-1036|spectacle
-1037|théâtre national
-1038|Cinémas
-1039|Cherchez les séances en version originale.
-1040|cinéma d'art et d'essai
-1041|parc d'attractions
+868|Guinguettes à vin et soirées
+869|Visites et expériences
+870|À pied, en bateau, en tram et en visite guidée
+871|Marchés, boutiques, supérettes et supermarchés
+872|Tout à pied ; c'est le quartier le plus cher.
+873|Autres quartiers
+874|Pour la journée ou avec une nuit sur place.
+875|L'essentiel si vous n'avez qu'une journée.
+876|Jour 1 · matin
+877|Jour 1 · après-midi
+878|Jour 1 · soir
+879|Jour 2 · matin
+880|Jour 2 · après-midi
+881|Jour 3 · matin
+882|Jour 3 · après-midi
+883|Jour 3 · soir
+884|Le meilleur sans payer d'entrées.
+885|Une journée pensée pour les enfants.
+886|Billets et pass
+887|Composter
+888|Métro
+889|Cinq lignes
+890|Trams et bus
+891|Aéroport
+892|Stations et applis
+893|Pistes cyclables
+894|Urgences (numéro unique européen)
+895|Police
+896|Ambulance
+897|Médecin de garde
+898|Le plus courant : les pickpockets
+899|N'emportez que le nécessaire pour la journée ; laissez le passeport à l'hébergement.
+900|En cas de vol, portez plainte à la police : l'assurance l'exigera.
+901|Voyagez avec une assurance couvrant les soins médicaux.
+902|Euro (EUR).
+903|Distributeurs
+904|Utilisez ceux des banques. Si l'on propose de débiter dans votre devise, choisissez de payer en euros.
+905|Le café
+906|Spécialités de la ville
+907|Billets et réservations
+908|Opéra et concerts
+909|Dimanches
+910|Climat et eau
+911|Été
+912|Hiver
+913|L'eau du robinet est potable et très bonne.
+914|On roule à droite
+915|Comme en Argentine.
+916|Pas de station à proximité : mieux vaut aller à pied, en bus ou en tram
+917|Café
+918|Site officiel de l'aéroport
+919|Retirez de l'argent aux distributeurs des banques : les distributeurs isolés des zones touristiques facturent plus.
+920|Si le distributeur ou le terminal de paiement propose de vous débiter dans votre devise, choisissez de payer en euros.
+921|Tickets, forfaits et comment se déplacer
+922|Lignes de métro
+923|Tickets, métro, taxis
+924|Sixt
+925|Europcar
+926|Hertz
+927|Avis
+928|Si votre permis n'est pas de l'Union européenne, emportez aussi le permis de conduire international.
+929|L'appli officielle des transports : itinéraires, tickets et infos trafic.
+930|Taxis et voitures avec chauffeur. Vous voyez le prix avant de commander.
+931|Pour manger
+932|Réservations au restaurant, parfois avec réduction.
+933|Livraison de repas.
+934|Pour traduire
+935|Pour parler avec ceux qui ne parlent pas votre langue : traduit ce que vous dites, les textes et les panneaux avec l'appareil photo.
+936|⭐ Les temps forts de la semaine. Vérifiez sur leur page avant d'y aller.
+937|Pour demander l'addition
+938|Information touristique
+939|Hôpitaux
+940|Consulats
+941|Aéroports et gares
+942|Ambassade d'Argentine
+943|Ambassade du Brésil
+944|Ambassade du Chili
+945|Ambassade de Colombie
+946|Ambassade d'Uruguay
+947|Ambassade du Pérou
+948|Ambassade du Mexique
+949|Ambassade d'Espagne
+950|Ambassade de France
+951|Ambassade d'Allemagne
+952|Ambassade d'Italie
+953|Ambassade des États-Unis
+954|Ambassade du Royaume-Uni
+955|Ambassade du Canada
+956|Ambassade du Japon
+957|Ambassade du Portugal
+958|Urgences : 112
+959|Numéro d'urgence européen unique.
+960|Pharmacies sur la carte
+961|Épicerie
+962|Kiosque
+963|3 palais
+964|Palais
+965|Rat de musée
+966|Adaptateur de prise de type F (230 V)
+967|Acheter une eSIM de voyage ou activer l'itinérance
+968|Télécharger ce guide avant de partir
+969|Les classiques de la ville
+970|Excursions d'une journée
+971|épicerie
+972|1er janvier
+973|Mai et juin
+974|Juillet et août
+975|Octobre
+976|Marchés de Noël
+977|Mots que vous allez voir
+978|Entrée et sortie.
+979|Ouvert et fermé.
+980|Quai.
+981|Pharmacie.
+982|Voyagez avec une assurance qui couvre les soins médicaux à l'étranger.
+983|Le guide comprend des lieux vérifiés, chacun situé sur la carte.
+984|Nous utilisons des niveaux ($ à $$$$) plutôt que des montants, car les prix changent souvent. Dans beaucoup d'endroits, le niveau est une estimation, et c'est indiqué.
+985|Églises
+986|gothique
+987|coupole
+988|néogothique
+989|roman
+990|art moderne
+991|art contemporain
+992|Mozart
+993|Parcs et jardins
+994|Points de vue
+995|vignobles
+996|cave
+997|Goûtez les parfums de saison.
+998|Moyen-Orient
+999|Réservez pour le dîner.
+1000|Michelin
+1001|Réserve à l'avance.
+1002|Bars
+1003|Adolf Loos
+1004|bar à cocktails
+1005|Brasseries
+1006|bière artisanale
+1007|brasserie
+1008|électro
+1009|Apporte une pièce d'identité.
+1010|Balades nocturnes
+1011|Le week-end, c'est bondé.
+1012|Réserve une table près de la fenêtre.
+1013|Venez en tenue soignée.
+1014|Opéra
+1015|tramway
+1016|Visites guidées
+1017|film
+1018|guide
+1019|Châteaux et palais
+1020|Villages et villes
+1021|Partez tôt.
+1022|abbaye
+1023|archéologie
+1024|téléphérique
+1025|montagne
+1026|Auberges de jeunesse
+1027|Réserve à l'avance en haute saison.
+1028|Hôtels
+1029|Hôtels de luxe
+1030|Marchés et rues
+1031|rue commerçante
+1032|Boutiques traditionnelles
+1033|Art déco
+1034|Stades
+1035|soufflerie
+1036|Philharmonie
+1037|spectacle
+1038|théâtre national
+1039|Cinémas
+1040|Cherchez les séances en version originale.
+1041|cinéma d'art et d'essai
+1042|parc d'attractions

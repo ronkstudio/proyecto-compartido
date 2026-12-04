@@ -794,5 +794,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "La programación es alternativa.": "オルタナティブ系の上映内容。",
 "Un cine antiguo dedicado a películas de otras épocas.": "昔の映画を専門に上映する古い映画館。",
 "Es toda una cápsula del tiempo.": "まさにタイムカプセル。",
-"cine clásico": "クラシック映画館"
+"cine clásico": "クラシック映画館",
+"Tabernas de vino y noche": "ワイン居酒屋とナイトライフ"
 });
