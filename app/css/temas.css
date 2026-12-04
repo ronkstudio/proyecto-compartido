@@ -1069,3 +1069,47 @@
   }
 }
 :root[data-ciudad="santiago"] { font-synthesis: none; }
+
+/* Lima (tarjeta #318): el gris azulado del Pacífico, la madera de los balcones y el rojo de la cantuta. */
+:root[data-ciudad="lima"] {
+  --accent: #a32c45;
+  --accent-ink: #ffffff;
+  --bg: #f6f8f8;
+  --brand: #163c45;
+  --hero-bg: linear-gradient(170deg, #11323b 0%, #24565f 46%, #5b5f6c 74%, #93495a 100%);
+  --hero-glow: radial-gradient(circle, rgba(250, 218, 205, .30), rgba(250, 218, 205, 0) 64%);
+  --hero-motif: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='32' viewBox='0 0 64 32' fill='none' stroke='%23fff' stroke-width='1.2'%3E%3Cpath d='M0 4h64M0 16h64M0 28h64M12 4v12M44 4v12M28 16v12M60 16v12'/%3E%3C/svg%3E");
+  --hero-motif-op: .12;
+  --hero-motif-size: 64px 32px;
+  --hero-shadow: rgba(22, 60, 69, .30);
+  --ink: #152326;
+  --ink-2: #3f5054;
+  --ink-3: #5b6b70;
+  --line: #dde6e7;
+  --radius: 9px;
+  --serif: "Vollkorn", Georgia, serif;
+  --shadow: 0 1px 2px rgba(22, 60, 69, .10), 0 6px 18px rgba(22, 60, 69, .08);
+  --sun: #f7cfc8;
+  --sun-ink: #431a24;
+  --surface: #ffffff;
+  --surface-2: #eaf0f1;
+}
+@media (prefers-color-scheme: dark) {
+  :root[data-ciudad="lima"] {
+    --accent: #f291a6;
+    --accent-ink: #3a0915;
+    --bg: #0b1315;
+    --brand: #081518;
+    --hero-bg: linear-gradient(170deg, #05100f 0%, #102a30 46%, #2a2d37 74%, #48222c 100%);
+    --hero-glow: radial-gradient(circle, rgba(250, 218, 205, .22), rgba(250, 218, 205, 0) 64%);
+    --hero-shadow: rgba(0, 0, 0, .5);
+    --ink: #e8f0f1;
+    --ink-2: #c0cdd0;
+    --ink-3: #94a4a8;
+    --line: #25383c;
+    --shadow: 0 1px 2px rgba(0, 0, 0, .4), 0 8px 22px rgba(0, 0, 0, .35);
+    --surface: #131e21;
+    --surface-2: #1c2a2e;
+  }
+}
+:root[data-ciudad="lima"] { font-synthesis: none; }
