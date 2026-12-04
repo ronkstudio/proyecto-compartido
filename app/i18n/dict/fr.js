@@ -1860,6 +1860,7 @@ window.I18N_FULL = {
 "Artesanías": "Artisanat",
 "Mirá la cartelera.": "Consultez la programmation.",
 "Pasaporte vigente y una copia en el celular": "Passeport valide et une copie sur le téléphone",
+"Antes de reservar, mirá en el mapa a qué distancia queda de lo que querés visitar.": "Avant de réserver, vérifiez sur la carte la distance jusqu'à ce que vous voulez visiter.",
 "Graça": "Graça",
 "Alcântara": "Alcântara",
 "Día 3 · todo el día": "Jour 3 · toute la journée",

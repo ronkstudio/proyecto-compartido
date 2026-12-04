@@ -531,6 +531,5 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Está cerca de Tunja: conviene verlos el mismo día.": "トゥンハの近くなので、同じ日に回るのがおすすめです。",
 "Una casa enorme hecha a mano con arcilla cocida al sol, obra del arquitecto Octavio Mendoza.": "建築家オクタビオ・メンドーサが、天日で焼いた粘土を使い手作業で造った大きな家です。",
 "Sumala a un día en Villa de Leyva.": "ビジャ・デ・レイバを訪れる日に加えましょう。",
-"Un hotel con habitaciones con cocina, comedor y minibar, en la zona de Quinta Paredes.": "キッチン、食事スペース、ミニバー付きの客室があるホテルで、キンタ・パレデス地区にあります。",
-"Antes de reservar, mirá en el mapa a qué distancia queda de lo que querés visitar.": "予約の前に、行きたい場所までの距離を地図で確認しましょう。"
+"Un hotel con habitaciones con cocina, comedor y minibar, en la zona de Quinta Paredes.": "キッチン、食事スペース、ミニバー付きの客室があるホテルで、キンタ・パレデス地区にあります。"
 });

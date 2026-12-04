@@ -1860,6 +1860,7 @@ window.I18N_FULL = {
 "Artesanías": "工芸品",
 "Mirá la cartelera.": "上演作品を確認して。",
 "Pasaporte vigente y una copia en el celular": "有効なパスポートとスマホにコピー",
+"Antes de reservar, mirá en el mapa a qué distancia queda de lo que querés visitar.": "予約の前に、行きたい場所までの距離を地図で確認しましょう。",
 "Graça": "Graça",
 "Alcântara": "Alcântara",
 "Día 3 · todo el día": "3日目・終日",

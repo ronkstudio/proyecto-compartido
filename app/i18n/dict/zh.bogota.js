@@ -531,6 +531,5 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Está cerca de Tunja: conviene verlos el mismo día.": "离通哈很近，建议同一天游览。",
 "Una casa enorme hecha a mano con arcilla cocida al sol, obra del arquitecto Octavio Mendoza.": "建筑师奥克塔维奥·门多萨的作品：一座用日晒黏土手工建成的大房子。",
 "Sumala a un día en Villa de Leyva.": "可以安排在游览莱瓦镇的那一天。",
-"Un hotel con habitaciones con cocina, comedor y minibar, en la zona de Quinta Paredes.": "酒店客房配有厨房、用餐区和迷你吧，位于金塔帕雷德斯一带。",
-"Antes de reservar, mirá en el mapa a qué distancia queda de lo que querés visitar.": "预订前，请在地图上查看它离您想去的地方有多远。"
+"Un hotel con habitaciones con cocina, comedor y minibar, en la zona de Quinta Paredes.": "酒店客房配有厨房、用餐区和迷你吧，位于金塔帕雷德斯一带。"
 });

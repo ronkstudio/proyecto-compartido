@@ -766,5 +766,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Casa de diamantes que funciona desde 1840, con joyas y relojes, al lado de los museos.": "Ein Diamantenhaus seit 1840 mit Schmuck und Uhren, direkt bei den Museen.",
 "Mirá y compará antes de comprar: son compras grandes.": "Vor dem Kauf vergleichen: Das sind große Anschaffungen.",
 "Un cine de barrio con películas de autor de todo el mundo.": "Ein Stadtteilkino mit Arthouse-Filmen aus aller Welt.",
-"Los subtítulos suelen ser en holandés: fijate el idioma de cada función.": "Untertitel sind meist auf Niederländisch: Sprache der Vorstellung prüfen."
+"Los subtítulos suelen ser en holandés: fijate el idioma de cada función.": "Untertitel sind meist auf Niederländisch: Sprache der Vorstellung prüfen.",
+"Un hotel de la cadena citizenM en la zona sur, con cama grande y ducha tipo lluvia en las habitaciones.": "Ein Hotel der Kette citizenM im Süden, mit großem Bett und Regendusche in den Zimmern."
 });

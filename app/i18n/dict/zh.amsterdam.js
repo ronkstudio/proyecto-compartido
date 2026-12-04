@@ -766,5 +766,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Casa de diamantes que funciona desde 1840, con joyas y relojes, al lado de los museos.": "自1840年经营至今的钻石世家，出售珠宝和腕表，就在博物馆旁。",
 "Mirá y compará antes de comprar: son compras grandes.": "购买前多看多比较，这可是大额消费。",
 "Un cine de barrio con películas de autor de todo el mundo.": "放映世界各地艺术电影的社区影院。",
-"Los subtítulos suelen ser en holandés: fijate el idioma de cada función.": "字幕通常为荷兰语，请留意每场的语言。"
+"Los subtítulos suelen ser en holandés: fijate el idioma de cada función.": "字幕通常为荷兰语，请留意每场的语言。",
+"Un hotel de la cadena citizenM en la zona sur, con cama grande y ducha tipo lluvia en las habitaciones.": "位于城南的citizenM连锁酒店，客房配有大床和雨淋式花洒。"
 });

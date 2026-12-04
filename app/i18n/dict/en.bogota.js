@@ -531,6 +531,5 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Está cerca de Tunja: conviene verlos el mismo día.": "It is near Tunja: best seen on the same day.",
 "Una casa enorme hecha a mano con arcilla cocida al sol, obra del arquitecto Octavio Mendoza.": "A huge house built by hand from sun-baked clay, the work of architect Octavio Mendoza.",
 "Sumala a un día en Villa de Leyva.": "Add it to a day in Villa de Leyva.",
-"Un hotel con habitaciones con cocina, comedor y minibar, en la zona de Quinta Paredes.": "A hotel with rooms that have a kitchen, dining area and minibar, in the Quinta Paredes area.",
-"Antes de reservar, mirá en el mapa a qué distancia queda de lo que querés visitar.": "Before booking, check on the map how far it is from what you want to visit."
+"Un hotel con habitaciones con cocina, comedor y minibar, en la zona de Quinta Paredes.": "A hotel with rooms that have a kitchen, dining area and minibar, in the Quinta Paredes area."
 });

@@ -766,5 +766,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Casa de diamantes que funciona desde 1840, con joyas y relojes, al lado de los museos.": "1840年から続くダイヤモンドの老舗で、宝飾品や時計を扱います。美術館のすぐそばです。",
 "Mirá y compará antes de comprar: son compras grandes.": "高額な買い物なので、よく見比べてから決めましょう。",
 "Un cine de barrio con películas de autor de todo el mundo.": "世界各国のアート系映画を上映する街の映画館です。",
-"Los subtítulos suelen ser en holandés: fijate el idioma de cada función.": "字幕はたいていオランダ語です。上映ごとの言語を確認しましょう。"
+"Los subtítulos suelen ser en holandés: fijate el idioma de cada función.": "字幕はたいていオランダ語です。上映ごとの言語を確認しましょう。",
+"Un hotel de la cadena citizenM en la zona sur, con cama grande y ducha tipo lluvia en las habitaciones.": "市の南部にあるcitizenMチェーンのホテル。客室には大きなベッドとレインシャワーがあります。"
 });

@@ -1867,6 +1867,7 @@ window.I18N_FULL = {
 "Artesanías": "Artesanato",
 "Mirá la cartelera.": "Veja a programação.",
 "Pasaporte vigente y una copia en el celular": "Passaporte válido e uma cópia no celular",
+"Antes de reservar, mirá en el mapa a qué distancia queda de lo que querés visitar.": "Antes de reservar, veja no mapa a que distância fica do que você quer visitar.",
 "Graça": "Graça",
 "Alcântara": "Alcântara",
 "Día 3 · todo el día": "Dia 3 · todo o dia",
