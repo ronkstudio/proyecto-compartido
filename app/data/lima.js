@@ -34,7 +34,7 @@ window.CITY_DATA.lima = {
     { name: "Barranco", vibe: "Bohemia y arte", desc: "Casonas, galerías, bares y el Puente de los Suspiros junto al mar.", stay: "Lindo para caminar y con vida de noche." },
     { name: "San Isidro", vibe: "Verde y elegante", desc: "El bosque de olivos, embajadas, hoteles grandes y buenos restaurantes.", stay: "Tranquilo y de nivel alto." },
     { name: "Pueblo Libre y Jesús María", vibe: "Museos y barrio", desc: "El Museo Larco, el museo de arqueología y la vida de barrio.", stay: "Más tranquilo y económico." },
-    { name: "San Borja y Surco", vibe: "Museos y centros comerciales", desc: "Distritos residenciales con el Museo de la Nación, el Gran Teatro Nacional y centros comerciales.", stay: "Queda lejos del mar: conviene ir en auto por app." },
+    { name: "San Borja y Surco", vibe: "Museos y centros comerciales", desc: "Distritos residenciales con el Gran Teatro Nacional y centros comerciales.", stay: "Queda lejos del mar: conviene ir en auto por app." },
     { name: "Callao", vibe: "Puerto e historia", desc: "La fortaleza del Real Felipe, el puerto, La Punta y el aeropuerto.", stay: "Andá de puerta a puerta y con atención." },
     { name: "Fuera de Lima", vibe: "Desierto, mar y ruinas", desc: "Pachacámac, Caral, Paracas, Huacachina y las playas del sur.", stay: "Para visitar en el día o pasar una noche." }
   ],
