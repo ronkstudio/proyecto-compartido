@@ -387,7 +387,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un café vegano con desayunos y tortas.": "Um café vegano com cafés da manhã e bolos.",
 "Comida vegana casera y barata.": "Comida vegana caseira e barata.",
 "Una salsoteca clásica con salsa en vivo y pista llena.": "Uma salsoteca clássica com salsa ao vivo e pista cheia.",
-"Andá con ganas de bailar.": "Vá com vontade de dançar.",
 "Un bar de salsa en La Candelaria, con música en vivo y ambiente universitario.": "Um bar de salsa em La Candelaria, com música ao vivo e ambiente universitário.",
 "Volvé en app.": "Volte de aplicativo.",
 "Un clásico de la salsa brava en Bogotá desde los años 70.": "Um clássico da salsa brava em Bogotá desde os anos 70.",

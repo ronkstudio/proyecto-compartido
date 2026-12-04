@@ -387,7 +387,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un café vegano con desayunos y tortas.": "纯素咖啡馆，有早餐和蛋糕。",
 "Comida vegana casera y barata.": "便宜的家常纯素菜。",
 "Una salsoteca clásica con salsa en vivo y pista llena.": "经典萨尔萨舞厅，现场萨尔萨，舞池满满。",
-"Andá con ganas de bailar.": "带着跳舞的心情去。",
 "Un bar de salsa en La Candelaria, con música en vivo y ambiente universitario.": "坎德拉里亚的萨尔萨酒吧，有现场音乐，学生氛围。",
 "Volvé en app.": "回程叫车。",
 "Un clásico de la salsa brava en Bogotá desde los años 70.": "自70年代起波哥大的硬派萨尔萨经典酒吧。",

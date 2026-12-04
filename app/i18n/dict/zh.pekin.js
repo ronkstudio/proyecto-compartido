@@ -647,7 +647,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Perlas, jades, electrónica y recuerdos, frente a la puerta este del Templo del Cielo.": "珍珠、玉器、电子产品和纪念品，就在天坛东门对面。",
 "Los pisos de arriba tienen las perlas; regateá.": "珍珠在楼上；记得砍价。",
 "Más de un kilómetro de tiendas de té, teteras y tazas, donde compran los que saben.": "一公里多的茶叶、茶壶和茶杯店，行家都来这里买。",
-"Pedí probar antes de comprar.": "买之前先请店家泡来尝尝。",
 "Calles y centros comerciales": "商业街和商场",
 "La avenida peatonal de compras más conocida, con grandes tiendas, librerías y la Catedral de San José.": "最有名的步行商业街，有大商场、书店和王府井天主堂。",
 "La librería Foreign Languages Bookstore tiene libros en inglés sobre China.": "外文书店有关于中国的英文书。",

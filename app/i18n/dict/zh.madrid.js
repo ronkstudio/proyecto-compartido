@@ -298,7 +298,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Una de las celebraciones del Orgullo más grandes de Europa, con fiestas en Chueca y un gran desfile.": "欧洲规模最大的骄傲节之一，丘埃卡有派对，还有盛大游行。",
 "Veranos de la Villa": "城市之夏艺术节",
 "El festival de verano de la ciudad: conciertos, teatro y cine al aire libre.": "城市夏季艺术节：露天音乐会、戏剧和电影。",
-"Primera quincena de agosto": "八月上半月",
 "Verbenas de agosto": "八月街头庙会",
 "Las fiestas de San Cayetano, San Lorenzo y La Paloma en Lavapiés y La Latina, con farolillos, música y chotis.": "在拉瓦皮耶斯和拉丁区举行的圣卡耶塔诺、圣洛伦索和鸽子圣母节，有灯笼、音乐和传统舞蹈。",
 "Fiesta de la Trashumancia": "牧羊迁徙节",

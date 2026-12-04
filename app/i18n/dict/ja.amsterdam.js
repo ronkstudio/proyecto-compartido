@@ -98,7 +98,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "No se paga en efectivo": "現金は使えない",
 "En tranvías y colectivos no se acepta efectivo.": "トラムとバスでは現金は使えない。",
 "18 de noviembre de 2026, con los sitios de GVB, Schiphol y OVpay. Si algo no coincide, valen los carteles del transporte.": "2026年11月18日、GVB、スキポール、OVpayのサイトで確認。違いがあれば現地の表示を優先。",
-"El más útil": "いちばん便利",
 "Los tranvías llegan a casi todo lo que vas a visitar: el centro, los canales, el Museumplein, el Vondelpark y De Pijp.": "トラムで観光地のほとんどへ行ける：中心部、運河、ミュージアム広場、フォンデル公園、デ・パイプ。",
 "Cómo subir": "乗り方",
 "Se sube por las puertas marcadas y se apoya la tarjeta en el lector al subir y al bajar.": "表示のあるドアから乗り、乗降時にカードを読み取り機にかざす。",

@@ -647,7 +647,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Perlas, jades, electrónica y recuerdos, frente a la puerta este del Templo del Cielo.": "Pearls, jades, electronics and souvenirs, opposite the east gate of the Temple of Heaven.",
 "Los pisos de arriba tienen las perlas; regateá.": "The upper floors have the pearls; haggle.",
 "Más de un kilómetro de tiendas de té, teteras y tazas, donde compran los que saben.": "Over a kilometer of shops selling tea, teapots and cups, where those in the know buy.",
-"Pedí probar antes de comprar.": "Ask to taste before you buy.",
 "Calles y centros comerciales": "Streets and malls",
 "La avenida peatonal de compras más conocida, con grandes tiendas, librerías y la Catedral de San José.": "The best-known pedestrian shopping avenue, with department stores, bookshops and St Joseph's Cathedral.",
 "La librería Foreign Languages Bookstore tiene libros en inglés sobre China.": "The Foreign Languages Bookstore has English books about China.",

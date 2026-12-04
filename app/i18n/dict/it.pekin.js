@@ -647,7 +647,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Perlas, jades, electrónica y recuerdos, frente a la puerta este del Templo del Cielo.": "Perle, giade, elettronica e souvenir, di fronte alla porta est del Tempio del Cielo.",
 "Los pisos de arriba tienen las perlas; regateá.": "Ai piani superiori ci sono le perle; contratta.",
 "Más de un kilómetro de tiendas de té, teteras y tazas, donde compran los que saben.": "Più di un chilometro di negozi di tè, teiere e tazze, dove comprano gli esperti.",
-"Pedí probar antes de comprar.": "Chiedi di assaggiare prima di comprare.",
 "Calles y centros comerciales": "Vie e centri commerciali",
 "La avenida peatonal de compras más conocida, con grandes tiendas, librerías y la Catedral de San José.": "Il viale pedonale dello shopping più famoso, con grandi magazzini, librerie e la Cattedrale di San Giuseppe.",
 "La librería Foreign Languages Bookstore tiene libros en inglés sobre China.": "La libreria Foreign Languages Bookstore ha libri in inglese sulla Cina.",

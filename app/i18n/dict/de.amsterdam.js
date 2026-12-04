@@ -98,7 +98,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "No se paga en efectivo": "Keine Barzahlung",
 "En tranvías y colectivos no se acepta efectivo.": "In Straßenbahnen und Bussen wird kein Bargeld angenommen.",
 "18 de noviembre de 2026, con los sitios de GVB, Schiphol y OVpay. Si algo no coincide, valen los carteles del transporte.": "18. November 2026, anhand der Websites von GVB, Schiphol und OVpay. Bei Abweichungen gelten die Schilder vor Ort.",
-"El más útil": "Am praktischsten",
 "Los tranvías llegan a casi todo lo que vas a visitar: el centro, los canales, el Museumplein, el Vondelpark y De Pijp.": "Die Straßenbahnen fahren fast überall hin: ins Zentrum, zu den Grachten, zum Museumplein, Vondelpark und nach De Pijp.",
 "Cómo subir": "So steigen Sie ein",
 "Se sube por las puertas marcadas y se apoya la tarjeta en el lector al subir y al bajar.": "Steigen Sie durch die markierten Türen ein und halten Sie die Karte beim Ein- und Aussteigen an das Lesegerät.",

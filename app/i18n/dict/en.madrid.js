@@ -298,7 +298,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Una de las celebraciones del Orgullo más grandes de Europa, con fiestas en Chueca y un gran desfile.": "One of the biggest Pride celebrations in Europe, with parties in Chueca and a huge parade.",
 "Veranos de la Villa": "Veranos de la Villa summer festival",
 "El festival de verano de la ciudad: conciertos, teatro y cine al aire libre.": "The city's summer festival: open-air concerts, theatre and cinema.",
-"Primera quincena de agosto": "First half of August",
 "Verbenas de agosto": "August street festivals",
 "Las fiestas de San Cayetano, San Lorenzo y La Paloma en Lavapiés y La Latina, con farolillos, música y chotis.": "The San Cayetano, San Lorenzo and La Paloma festivals in Lavapiés and La Latina, with paper lanterns, music and chotis dancing.",
 "Fiesta de la Trashumancia": "Transhumance Festival",
