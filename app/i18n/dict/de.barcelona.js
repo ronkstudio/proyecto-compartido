@@ -798,5 +798,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Club de golf cerca de Barcelona que recibe jugadores no socios.": "Golfclub nahe Barcelona, der auch Nichtmitglieder spielen lässt.",
 "Suele cerrar los lunes y piden licencia federativa y hándicap.": "Montags meist geschlossen; Verbandslizenz und Handicap sind nötig.",
 "Escuela náutica en un puerto de la costa del Maresme, con cursos para sacar el carnet de barco.": "Segel- und Bootsschule in einem Hafen an der Maresme-Küste, mit Kursen für den Bootsführerschein.",
-"Los cursos llevan varios días: sirve si te quedás un tiempo.": "Die Kurse dauern mehrere Tage: sinnvoll bei längerem Aufenthalt."
+"Los cursos llevan varios días: sirve si te quedás un tiempo.": "Die Kurse dauern mehrere Tage: sinnvoll bei längerem Aufenthalt.",
+"Hotel de cadena, sencillo y funcional, en la zona de Poblenou y la plaza de las Glòries.": "Schlichtes, funktionales Kettenhotel im Viertel Poblenou bei der Plaça de les Glòries.",
+"Para el centro vas en metro o tranvía.": "Ins Zentrum kommt man mit Metro oder Straßenbahn."
 });

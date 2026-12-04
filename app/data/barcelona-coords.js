@@ -231,5 +231,6 @@ window.CITY_COORDS.barcelona = {
   "sharma-climbing-bcn": [41.41573, 2.21056],
   "golf-montanya": [41.81943, 2.28119],
   "golf-sant-cugat": [41.46286, 2.07699],
-  "escola-nautica-port-balis": [41.55814, 2.50645]
+  "escola-nautica-port-balis": [41.55814, 2.50645],
+  "ibis-barcelona-plaza-glories-22": [41.40102, 2.19422]
 };

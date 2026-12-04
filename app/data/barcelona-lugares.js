@@ -285,7 +285,8 @@
     ["deporte", "Para practicar", "Sharma Climbing BCN", "Poblenou", "Carrer del Marroc 204", 2, "Gimnasio de escalada con paredes con cuerda y sin cuerda, para principiantes y avanzados.", "Preguntá por la entrada de día. Llevá ropa cómoda.", ["escalada","lluvia"]],
     ["deporte", "Para practicar", "Golf Montanyà", F, "El Brull (Osona)", 4, "Campo de golf de montaña en Osona que recibe visitantes.", "Los fines de semana sale más caro. Reservá tu horario de salida.", ["golf","naturaleza","reservar"]],
     ["deporte", "Para practicar", "Golf Sant Cugat", F, "Carrer Villà 79, Sant Cugat del Vallès", 4, "Club de golf cerca de Barcelona que recibe jugadores no socios.", "Suele cerrar los lunes y piden licencia federativa y hándicap.", ["golf","reservar"]],
-    ["deporte", "Para practicar", "Escola Nàutica (Port Balís)", F, "Port Balís, Sant Andreu de Llavaneres", 4, "Escuela náutica en un puerto de la costa del Maresme, con cursos para sacar el carnet de barco.", "Los cursos llevan varios días: sirve si te quedás un tiempo.", ["mar","reservar"]]
+    ["deporte", "Para practicar", "Escola Nàutica (Port Balís)", F, "Port Balís, Sant Andreu de Llavaneres", 4, "Escuela náutica en un puerto de la costa del Maresme, con cursos para sacar el carnet de barco.", "Los cursos llevan varios días: sirve si te quedás un tiempo.", ["mar","reservar"]],
+    ["dormir", "Hotel", "ibis Barcelona Plaza Glòries 22", "Poblenou", "Carrer de la Ciutat de Granada 99", 2, "Hotel de cadena, sencillo y funcional, en la zona de Poblenou y la plaza de las Glòries.", "Para el centro vas en metro o tranvía.", ["moderno"]]
   ];
 
   /* Barrios que se ofrecen en el filtro de Explorar. Los lugares de otros barrios se encuentran con el buscador y en el mapa. */

@@ -798,5 +798,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Club de golf cerca de Barcelona que recibe jugadores no socios.": "会員以外もプレーできる、バルセロナ近郊のゴルフクラブ。",
 "Suele cerrar los lunes y piden licencia federativa y hándicap.": "月曜はたいてい休み。協会の登録証とハンディキャップが必要です。",
 "Escuela náutica en un puerto de la costa del Maresme, con cursos para sacar el carnet de barco.": "マレスマ海岸の港にあるマリンスクール。船舶免許の講習があります。",
-"Los cursos llevan varios días: sirve si te quedás un tiempo.": "講習は数日間。長めに滞在する人向けです。"
+"Los cursos llevan varios días: sirve si te quedás un tiempo.": "講習は数日間。長めに滞在する人向けです。",
+"Hotel de cadena, sencillo y funcional, en la zona de Poblenou y la plaza de las Glòries.": "ポブレノウ地区、グロリアス広場周辺にあるシンプルで実用的なチェーンホテル。",
+"Para el centro vas en metro o tranvía.": "中心部へは地下鉄かトラムで。"
 });

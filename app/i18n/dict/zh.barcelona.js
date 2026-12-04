@@ -798,5 +798,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Club de golf cerca de Barcelona que recibe jugadores no socios.": "巴塞罗那附近的高尔夫俱乐部，接待非会员。",
 "Suele cerrar los lunes y piden licencia federativa y hándicap.": "通常周一休场，需持协会证件和差点证明。",
 "Escuela náutica en un puerto de la costa del Maresme, con cursos para sacar el carnet de barco.": "马雷斯梅海岸港口的航海学校，开设船舶驾照课程。",
-"Los cursos llevan varios días: sirve si te quedás un tiempo.": "课程需要数天：适合停留较久的人。"
+"Los cursos llevan varios días: sirve si te quedás un tiempo.": "课程需要数天：适合停留较久的人。",
+"Hotel de cadena, sencillo y funcional, en la zona de Poblenou y la plaza de las Glòries.": "连锁酒店，简洁实用，位于新村区和荣耀广场一带。",
+"Para el centro vas en metro o tranvía.": "去市中心可乘地铁或有轨电车。"
 });
