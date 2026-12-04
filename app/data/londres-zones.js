@@ -83,7 +83,7 @@ window.CITY_ZONES.londres = {
     { icon: "👮", name: "Denunciar un robo", desc: "Denuncias online a la Policía Metropolitana, para lo que no es urgente.", href: "https://www.met.police.uk/ro/report/" },
     { icon: "🛂", name: "Encontrar mi consulado", desc: "Busca embajadas y consulados en el mapa.", href: "https://www.google.com/maps/search/?api=1&query=embassy+London" }
   ],
-  nearby: [["💊", "Farmacia", "Pharmacy"], ["🏧", "Cajero", "ATM"], ["🛒", "Supermercado", "Supermarket"], ["🧺", "Lavandería", "Launderette"], ["🧳", "Guardaequipaje", "Luggage storage"], ["☕", "Café", "Café"], ["🚻", "Baño público", "Public toilet"]],
+  nearby: [["💊", "Farmacia", "Pharmacy"], ["🏧", "Cajero", "ATM"], ["🏪", "Almacén", "Corner shop"], ["🛒", "Supermercado", "Supermarket"], ["🧺", "Lavandería", "Launderette"], ["🧳", "Guardaequipaje", "Luggage storage"], ["☕", "Café", "Café"], ["🚻", "Baño público", "Public toilet"]],
 
   barrios: {}
 };

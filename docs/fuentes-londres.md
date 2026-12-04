@@ -81,3 +81,11 @@ De dónde sale cada dato de Londres en la guía. Revisado entre el 25 y el 29/11
 - Tours y paseos sin punto fijo, con una foto de lo que se ve: turistas en Parliament Square (free tour de Westminster), un mural de Shoreditch, el mercado de Brick Lane (tour de comida), un colectivo rojo de dos pisos en Trafalgar Square, la calle de los teatros del West End (Shaftesbury Avenue) y el Waterbus del Regent's Canal junto al zoológico.
 - Descartadas: fotos de otro lugar con el mismo nombre (un Tofu Vegan de Brighton, un avión "Kricket", hornos, carreras "gymkhana"), la calle Pavilion Road (Wulf & Lamb), un detalle de las macetas de Tayēr + Elementary, edificios vecinos de Albemarle Street, Brewer Street y Lexington Street, y fotos de restaurantes sin nada que las una con el lugar.
 - Siguen sin foto 10 locales (Gymkhana, Kricket, Core by Clare Smyth, Brat, Bao Soho, Kiln, Unity Diner, Wulf & Lamb, Tofu Vegan y Tayēr + Elementary): no hay fotos libres en Commons. Las que tienen en sus webs tienen derechos de autor.
+
+## Opciones por precio y kioscos (#326, 4/12/2026)
+
+Niveles de precio (sin montos): salen de la web oficial de cada lugar cuando se pudo leer (Thames Rockets, The London Helicopter, Warner Bros., Royal Parks, Better para London Fields Lido, Coram's Fields, Mudchute, Hackney City Farm, Vauxhall City Farm, Prince Charles Cinema, London Greeters) y, si no, de las fichas de Wikivoyage en inglés (barrios de Londres, St Albans, Bletchley, Eton, Portsmouth), que pueden estar desactualizadas. Belmond (British Pullman) no publica el precio en su portada: se puso en el nivel más alto por ser un tren de lujo.
+Almacenes y supermercados: fichas de OpenStreetMap, con la sucursal exacta. Ubicaciones: OpenStreetMap y, para Coram's Fields, Hackney City Farm, Serpentine, The D-Day Story y el zoo de Battersea (centro del parque), coordenadas de Wikipedia.
+
+Huecos que quedan por falta de fuente leída: noche $$$ (1) y $$$$ (2); tours gratis (1), $$$ (2) y $$$$ (1); excursiones $$$$ (2); hospedaje $$ (1); compras $$ (1) y $$$$ (3); deportes gratis (1), $ (1), $$$ (3) y $$$$ (3); entretenimiento $$$$ (2).
+No entraron por no tener ubicación o web legible: estación Aldwych, Lincoln House Hotel, Mudchute; English Heritage y Southbank Centre piden verificación.
