@@ -2400,6 +2400,7 @@ window.I18N_FULL = {
 "Tiendas, artesanías y centros comerciales": "Lojas, artesanato e shoppings",
 "Llevá billetes chicos.": "Leve notas pequenas.",
 "Estadios y espectáculos deportivos": "Estádios e espetáculos esportivos",
+"lucha libre": "lucha libre (luta livre mexicana)",
 "olímpico": "olímpico",
 "Deporte para practicar": "Esporte para praticar",
 "Los fines de semana conviene reservar.": "Nos fins de semana convém reservar.",

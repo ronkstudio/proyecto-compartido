@@ -2393,6 +2393,7 @@ window.I18N_FULL = {
 "Tiendas, artesanías y centros comerciales": "商店、手工艺品与购物中心",
 "Llevá billetes chicos.": "带小面额纸币。",
 "Estadios y espectáculos deportivos": "体育场与体育赛事",
+"lucha libre": "墨西哥自由摔角",
 "olímpico": "奥林匹克",
 "Deporte para practicar": "运动健身",
 "Los fines de semana conviene reservar.": "周末最好提前预订。",

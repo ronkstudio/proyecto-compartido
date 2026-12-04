@@ -409,7 +409,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Comprá las entradas solo en canales oficiales.": "只通过官方渠道购票。",
 "El gran recinto de la lucha libre mexicana, en la colonia Doctores.": "墨西哥自由摔角（lucha libre）的著名场馆，位于 Doctores 区。",
 "Andá y volvé en taxi de app; preguntá qué se puede ingresar.": "往返使用打车软件叫车；询问哪些物品可以带入。",
-"lucha libre": "墨西哥自由摔角",
 "El parque de béisbol de los Diablos Rojos, inaugurado en 2019.": "Diablos Rojos 队的棒球场，2019年启用。",
 "Mirá el calendario de la temporada.": "查看赛季赛程。",
 "Autódromo del oriente de la ciudad, construido en 1959.": "城东的赛车场，建于1959年。",

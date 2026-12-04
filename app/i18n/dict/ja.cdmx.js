@@ -409,7 +409,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Comprá las entradas solo en canales oficiales.": "チケットは公式の販売窓口だけで購入しましょう。",
 "El gran recinto de la lucha libre mexicana, en la colonia Doctores.": "Doctores地区にある、メキシカンプロレス（lucha libre）の殿堂。",
 "Andá y volvé en taxi de app; preguntá qué se puede ingresar.": "往復は配車アプリを使い、持ち込める物を確認しましょう。",
-"lucha libre": "ルチャリブレ",
 "El parque de béisbol de los Diablos Rojos, inaugurado en 2019.": "2019年に開場したDiablos Rojosの野球場。",
 "Mirá el calendario de la temporada.": "シーズンの日程を確認しましょう。",
 "Autódromo del oriente de la ciudad, construido en 1959.": "1959年建設の市東部にあるサーキット。",

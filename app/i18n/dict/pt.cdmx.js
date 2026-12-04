@@ -409,7 +409,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Comprá las entradas solo en canales oficiales.": "Compre os ingressos apenas em canais oficiais.",
 "El gran recinto de la lucha libre mexicana, en la colonia Doctores.": "O grande palco da lucha libre mexicana, no bairro Doctores.",
 "Andá y volvé en taxi de app; preguntá qué se puede ingresar.": "Vá e volte de carro por aplicativo; pergunte o que pode levar para dentro.",
-"lucha libre": "lucha libre (luta livre mexicana)",
 "El parque de béisbol de los Diablos Rojos, inaugurado en 2019.": "O estádio de beisebol dos Diablos Rojos, inaugurado em 2019.",
 "Mirá el calendario de la temporada.": "Veja o calendário da temporada.",
 "Autódromo del oriente de la ciudad, construido en 1959.": "Autódromo na zona leste da cidade, construído em 1959.",

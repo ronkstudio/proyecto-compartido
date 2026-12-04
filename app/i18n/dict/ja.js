@@ -2393,6 +2393,7 @@ window.I18N_FULL = {
 "Tiendas, artesanías y centros comerciales": "ショップ、民芸品、ショッピングモール",
 "Llevá billetes chicos.": "小額紙幣を持って行きましょう。",
 "Estadios y espectáculos deportivos": "スタジアムとスポーツ観戦",
+"lucha libre": "ルチャリブレ",
 "olímpico": "オリンピック",
 "Deporte para practicar": "するスポーツ",
 "Los fines de semana conviene reservar.": "週末は予約がおすすめです。",

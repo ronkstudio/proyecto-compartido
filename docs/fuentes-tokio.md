@@ -92,3 +92,10 @@ De dónde sale cada dato de Tokio en la guía. Revisado el 19/11/2026.
 ## Kioscos, almacenes y supermercados (tarjeta #265, 4/12/2026)
 
 Salen de OpenStreetMap (buscador Nominatim, comercios con shop=convenience, kiosk y supermarket) alrededor de las zonas turísticas de la guía. Se eligieron los que tienen nombre y dirección, se dejaron afuera puestos de diarios, mayoristas y comercios especializados (carnicerías, vinotecas, dietéticas). No se escriben horarios: los que en OpenStreetMap figuran abiertos hasta tarde llevan el consejo de confirmar el horario en Google Maps.
+
+## Opciones por precio (tarjeta #331, 4/12/2026)
+
+- Webs abiertas el 4/12/2026: izuei.co.jp, tokyuhotels.co.jp/cerulean-h, antique-market.jp (dice que la entrada es gratis), togoshiginza.jp, sugamo.or.jp, wako.co.jp, mikimoto.com, sankan.kunaicho.go.jp, boj.or.jp (visita gratis, con reserva, en japonés), restaurants.tokyo.park.hyatt.co.jp, fujiq.jp.
+- Wikivoyage en inglés (páginas de Chiyoda, Shibuya, Roppongi y Shinjuku), leída el 4/12/2026: visita gratis al Palacio Imperial, Center Gai, Keyakizaka y New York Bar. Korakuen Hall: Wikipedia en inglés.
+- Ubicación: OpenStreetMap (Nominatim).
+- Los niveles de Izuei, Cerulean Tower, Wako, Mikimoto, Fuji-Q Highland, Korakuen Hall y New York Bar son una estimación sin montos a partir del tipo de lugar y de la guía.
