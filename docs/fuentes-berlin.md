@@ -433,3 +433,16 @@ Se cruzaron los 193 lugares de comida, noche y hospedaje de Berlín con OpenStre
 ## Kioscos, almacenes y supermercados (tarjeta #265, 4/12/2026)
 
 Salen de OpenStreetMap (buscador Nominatim, comercios con shop=convenience, kiosk y supermarket) alrededor de las zonas turísticas de la guía. Se eligieron los que tienen nombre y dirección, se dejaron afuera puestos de diarios, mayoristas y comercios especializados (carnicerías, vinotecas, dietéticas). No se escriben horarios: los que en OpenStreetMap figuran abiertos hasta tarde llevan el consejo de confirmar el horario en Google Maps.
+
+## Opciones por precio (tarjeta #357, 4/12/2026)
+
+Se sumaron 10 lugares. La ciudad ya pasaba de 200 (tope orientativo).
+
+- Calles de noche: Wikivoyage en inglés (Berlin, zonas de bares: Oranienstraße, Oderberger Straße, Helmholtzplatz, Warschauer Straße) y Wikipedia en alemán (Oranienstraße, Oderberger Straße, Helmholtzplatz).
+- Visita guiada gratis: gdw-berlin.de/en/visit (sin costo ni inscripción).
+- Conciertos con entrada libre: hfm-berlin.de/veranstaltungen.
+- KPM: kpm-berlin.com (nivel por tratarse de porcelana hecha a mano).
+- Weltballon y vuelo en helicóptero: air-service-berlin.de (niveles según sus tarifas).
+- Tour en Segway: Wikivoyage en inglés y robot-city.de (nivel según sus tarifas).
+- Ubicaciones: OpenStreetMap (Nominatim).
+- Sin fuente suficiente quedan: tours gratis y $$$$; noche $$$$; excursiones $$$ y $$$$; deporte $$$$; entretenimiento gratis y $$$$.
