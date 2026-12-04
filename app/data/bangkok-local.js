@@ -86,7 +86,7 @@
       ]],
       ["🗣️", "Para traducir", [
         ["Google Traductor", "Para hablar con quien no habla tu idioma: traduce lo que decís, textos y carteles con la cámara.", 414706506, "com.google.android.apps.translate"]
-      ]]
+      ]],
       ["🛟", "Para estar tranquilo", [
         ["IQAir AirVisual", "La calidad del aire, para saber si conviene usar barbijo.", 1048912974, "com.airvisual"]
       ]]
