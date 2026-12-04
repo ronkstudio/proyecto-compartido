@@ -733,5 +733,8 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Llevá una manta.": "敷物を持参しましょう。",
 "El festival de música clásica más famoso del país, en grandes salas.": "大ホールで開かれる国内随一のクラシック音楽祭。",
 "Los conciertos principales se agotan rápido.": "主要公演はすぐに売り切れます。",
-"Cervecerías y noche": "ビアホールとナイトライフ"
+"Cervecerías y noche": "ビアホールとナイトライフ",
+"Un bar con terraza en altura cerca del metro Křižíkova.": "地下鉄クシジーコヴァ駅近くの屋上テラスがあるバー。",
+"Llegá temprano los viernes: se llena.": "金曜は混むので早めに。",
+"El bar de un hotel de lujo con ambientación oriental y música.": "東洋風の内装と音楽がある高級ホテルのバー。"
 });

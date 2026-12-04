@@ -733,5 +733,8 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Llevá una manta.": "请带条毯子。",
 "El festival de música clásica más famoso del país, en grandes salas.": "全国最著名的古典音乐节，在大型音乐厅举行。",
 "Los conciertos principales se agotan rápido.": "主要场次很快售罄。",
-"Cervecerías y noche": "啤酒馆与夜生活"
+"Cervecerías y noche": "啤酒馆与夜生活",
+"Un bar con terraza en altura cerca del metro Křižíkova.": "靠近Křižíkova地铁站的露台酒吧。",
+"Llegá temprano los viernes: se llena.": "周五要早到，很快会坐满。",
+"El bar de un hotel de lujo con ambientación oriental y música.": "豪华酒店里的酒吧，东方风格装饰，配有音乐。"
 });

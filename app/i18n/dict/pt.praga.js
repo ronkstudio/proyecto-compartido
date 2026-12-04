@@ -733,5 +733,8 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Llevá una manta.": "Leve uma manta.",
 "El festival de música clásica más famoso del país, en grandes salas.": "O festival de música clássica mais famoso do país, em grandes salas.",
 "Los conciertos principales se agotan rápido.": "Os principais concertos esgotam rápido.",
-"Cervecerías y noche": "Cervejarias e noite"
+"Cervecerías y noche": "Cervejarias e noite",
+"Un bar con terraza en altura cerca del metro Křižíkova.": "Um bar com terraço no alto perto do metrô Křižíkova.",
+"Llegá temprano los viernes: se llena.": "Chegue cedo às sextas: lota.",
+"El bar de un hotel de lujo con ambientación oriental y música.": "O bar de um hotel de luxo com ambientação oriental e música."
 });

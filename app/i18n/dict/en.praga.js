@@ -733,5 +733,8 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Llevá una manta.": "Bring a blanket.",
 "El festival de música clásica más famoso del país, en grandes salas.": "The country's most famous classical music festival, in grand halls.",
 "Los conciertos principales se agotan rápido.": "The main concerts sell out quickly.",
-"Cervecerías y noche": "Breweries and nightlife"
+"Cervecerías y noche": "Breweries and nightlife",
+"Un bar con terraza en altura cerca del metro Křižíkova.": "A bar with a rooftop terrace near Křižíkova metro.",
+"Llegá temprano los viernes: se llena.": "Come early on Fridays: it fills up.",
+"El bar de un hotel de lujo con ambientación oriental y música.": "The bar of a luxury hotel with an oriental setting and music."
 });
