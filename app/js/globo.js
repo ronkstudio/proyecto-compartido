@@ -73,6 +73,27 @@
   const t = s => (TXT[idioma()] && TXT[idioma()][s]) || s;
   /* Nombres de ciudades y países: los traduce el traductor general si los conoce. */
   const nombre = s => { try { return (window.I18N && window.I18N.tr && window.I18N.tr(s)) || s; } catch (e) { return s; } };
+  /* Textos del panel de destinos (buscador y continentes, tarjeta #321). */
+  const MAS = {
+    en: { "Buscá una ciudad o un país": "Search for a city or country", "Todas": "All", "América del Sur": "South America", "América del Norte": "North America", "Europa": "Europe", "África": "Africa", "Asia": "Asia", "Oceanía": "Oceania", "Continentes": "Continents", "Borrar": "Clear", "No encontramos esa ciudad. Probá con otro nombre o buscala en el globo.": "We couldn't find that city. Try another name or look for it on the globe." },
+    pt: { "Buscá una ciudad o un país": "Busque uma cidade ou um país", "Todas": "Todas", "América del Sur": "América do Sul", "América del Norte": "América do Norte", "Europa": "Europa", "África": "África", "Asia": "Ásia", "Oceanía": "Oceania", "Continentes": "Continentes", "Borrar": "Apagar", "No encontramos esa ciudad. Probá con otro nombre o buscala en el globo.": "Não encontramos essa cidade. Tente outro nome ou procure no globo." },
+    fr: { "Buscá una ciudad o un país": "Cherchez une ville ou un pays", "Todas": "Toutes", "América del Sur": "Amérique du Sud", "América del Norte": "Amérique du Nord", "Europa": "Europe", "África": "Afrique", "Asia": "Asie", "Oceanía": "Océanie", "Continentes": "Continents", "Borrar": "Effacer", "No encontramos esa ciudad. Probá con otro nombre o buscala en el globo.": "Ville introuvable. Essayez un autre nom ou cherchez-la sur le globe." },
+    it: { "Buscá una ciudad o un país": "Cerca una città o un paese", "Todas": "Tutte", "América del Sur": "America del Sud", "América del Norte": "America del Nord", "Europa": "Europa", "África": "Africa", "Asia": "Asia", "Oceanía": "Oceania", "Continentes": "Continenti", "Borrar": "Cancella", "No encontramos esa ciudad. Probá con otro nombre o buscala en el globo.": "Non troviamo questa città. Prova con un altro nome o cercala sul globo." },
+    de: { "Buscá una ciudad o un país": "Stadt oder Land suchen", "Todas": "Alle", "América del Sur": "Südamerika", "América del Norte": "Nordamerika", "Europa": "Europa", "África": "Afrika", "Asia": "Asien", "Oceanía": "Ozeanien", "Continentes": "Kontinente", "Borrar": "Löschen", "No encontramos esa ciudad. Probá con otro nombre o buscala en el globo.": "Diese Stadt haben wir nicht gefunden. Versuch einen anderen Namen oder such sie auf dem Globus." },
+    zh: { "Buscá una ciudad o un país": "搜索城市或国家", "Todas": "全部", "América del Sur": "南美洲", "América del Norte": "北美洲", "Europa": "欧洲", "África": "非洲", "Asia": "亚洲", "Oceanía": "大洋洲", "Continentes": "大洲", "Borrar": "清除", "No encontramos esa ciudad. Probá con otro nombre o buscala en el globo.": "没有找到这个城市。换个名字试试，或在地球上找找。" },
+    ja: { "Buscá una ciudad o un país": "都市名または国名で検索", "Todas": "すべて", "América del Sur": "南アメリカ", "América del Norte": "北アメリカ", "Europa": "ヨーロッパ", "África": "アフリカ", "Asia": "アジア", "Oceanía": "オセアニア", "Continentes": "大陸", "Borrar": "消去", "No encontramos esa ciudad. Probá con otro nombre o buscala en el globo.": "その都市は見つかりませんでした。別の名前で試すか、地球儀で探してください。" }
+  };
+  for (const k in MAS) TXT[k] = Object.assign(TXT[k] || {}, MAS[k]);
+  /* ¿El dispositivo dibuja banderas? (Windows muestra solo dos letras: en ese caso va un punto rojo.) */
+  const hayBanderas = (() => {
+    try {
+      const c = document.createElement("canvas"); c.width = c.height = 24;
+      const x = c.getContext("2d"); x.font = "20px sans-serif"; x.textBaseline = "top"; x.fillText("\u{1F1E6}\u{1F1F7}", 0, 0);
+      const d = x.getImageData(0, 0, 24, 24).data;
+      for (let i = 0; i < d.length; i += 4) if (d[i + 3] > 40 && (Math.abs(d[i] - d[i + 1]) > 30 || Math.abs(d[i + 1] - d[i + 2]) > 30)) return true;
+    } catch (e) { /* sin canvas */ }
+    return false;
+  })();
 
   /* ── Llegada después de recargar: un fundido azul que se abre (css/globo.css, "globo-llega") ── */
   const LLEGA = "guia.globoLlega";
@@ -149,7 +170,7 @@
       return c || null;
     };
 
-    const CITIES = C.lista.map(c => ({ id: c.id, name: c.name, country: c.country, p: GEO[c.id], live: true }))
+    const CITIES = C.lista.map(c => ({ id: c.id, name: c.name, country: c.country, flag: c.flag, p: GEO[c.id], live: true }))
       .concat(PRONTO.filter(x => !C.lista.some(c => c.id === x.id)).map(x => ({ id: x.id, name: x.name, country: x.country, p: GEO[x.id], live: false })));
     CITIES.forEach(c => { c.cont = c.p ? contDe(c.p) : null; });
     ORIGINS.forEach(o => { o.cont = contDe(o.p); });
@@ -192,19 +213,28 @@
     root.innerHTML =
       '<div class="globo-stage"><canvas class="globo-sky" aria-hidden="true"></canvas><canvas class="globo-map" tabindex="0" role="img"></canvas></div>' +
       '<div class="globo-scrim" aria-hidden="true"></div>' +
-      '<section class="globo-hero out" hidden aria-live="polite"><h2 class="globo-title" id="globo-t"></h2><p class="globo-sub"></p>' +
+      '<section class="globo-hero out" hidden><h2 class="globo-title" id="globo-t"></h2><p class="globo-sub"></p></section>' +
+      '<section class="globo-panel out" hidden>' +
+        '<div class="globo-buscar"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>' +
+          '<input type="search" id="globo-q" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="go"><button type="button" class="globo-borrar" hidden>✕</button></div>' +
+        '<div class="globo-reg" role="group"></div>' +
         '<div class="globo-dest" role="group"></div>' +
+        '<p class="globo-vacio" hidden role="status"></p>' +
         '<p class="globo-origin"><label for="globo-origen"></label><select id="globo-origen"></select><span class="globo-note"></span></p></section>' +
       (modo === "cambiar" ? '<button type="button" class="globo-x">✕</button>' : "") +
       '<div class="globo-flash" aria-hidden="true"></div>';
     const $ = s => root.querySelector(s);
-    const stage = $(".globo-stage"), sky = $(".globo-sky"), map = $(".globo-map"), hero = $(".globo-hero");
+    const stage = $(".globo-stage"), sky = $(".globo-sky"), map = $(".globo-map"), hero = $(".globo-hero"), panel = $(".globo-panel");
+    const qIn = $("#globo-q"), borrar = $(".globo-borrar"), regBox = $(".globo-reg"), vacio = $(".globo-vacio");
     const sctx = sky.getContext("2d"), ctx = map.getContext("2d");
     const heroTitle = $(".globo-title"), heroSub = $(".globo-sub"), destBox = $(".globo-dest");
     const originSel = $("#globo-origen"), originNote = $(".globo-note"), flash = $(".globo-flash");
     map.setAttribute("aria-label", t("Globo terráqueo. Arrastrá para girarlo."));
     destBox.setAttribute("aria-label", t("Destinos"));
     $(".globo-origin label").textContent = t("Salís desde");
+    qIn.placeholder = t("Buscá una ciudad o un país"); qIn.setAttribute("aria-label", t("Buscá una ciudad o un país"));
+    borrar.setAttribute("aria-label", t("Borrar")); regBox.setAttribute("aria-label", t("Continentes"));
+    vacio.textContent = t("No encontramos esa ciudad. Probá con otro nombre o buscala en el globo.");
     const cerrarBtn = $(".globo-x");
     if (cerrarBtn) cerrarBtn.setAttribute("aria-label", t("Cerrar"));
     const antes = document.activeElement;
@@ -311,7 +341,7 @@
           cand = bd < 32 * RAD ? best : null;
         }
       }
-      if (cand !== focus) { focus = cand; dirty = true; }
+      if (cand !== focus) { focus = cand; dirty = true; if (tocado) alFoco(); }
     }
 
     /* ── Dibujo ── */
@@ -514,6 +544,7 @@
       if (intro && trip.phase === "elegir") finishIntro();
       if (trip.phase !== "elegir") return;
       map.setPointerCapture(e.pointerId);
+      tocado = true;
       pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
       glide = null; zoomAnim = null;
       if (pointers.size === 1) { drag = { x0: e.clientX, y0: e.clientY, last: e.timeStamp, moved: false, multi: false }; vLon = vLat = 0; map.classList.add("dragging"); }
@@ -594,8 +625,8 @@
 
     /* ── El viaje ── */
     const CLOSE = 5;  // cuánto se acerca al llegar (veces el zoom de arranque)
-    function showHero() { hero.hidden = false; requestAnimationFrame(() => hero.classList.remove("out")); dirty = true; }
-    function hideHero() { hero.classList.add("out"); dirty = true; }
+    function showHero() { hero.hidden = panel.hidden = false; requestAnimationFrame(() => { hero.classList.remove("out"); panel.classList.remove("out"); }); dirty = true; }
+    function hideHero() { hero.classList.add("out"); panel.classList.add("out"); if (root.contains(document.activeElement) && document.activeElement === qIn) qIn.blur(); dirty = true; }
     function renderHero() {
       heroTitle.textContent = t("¿A dónde viajás?");
       heroSub.textContent = t(modo === "cambiar" ? "Elegí tu próximo destino." : "Tocá un destino y te llevamos.");
@@ -603,7 +634,7 @@
       for (const b of destBox.children) {
         const aca = b._city.id === C.id && modo === "cambiar";
         b.classList.toggle("aca", aca);
-        b.querySelector("small").textContent = !b._city.live ? t("pronto") : aca ? t("Estás acá") : "";
+        b.querySelector(".globo-tag").textContent = !b._city.live ? t("pronto") : aca ? t("Estás acá") : "";
       }
     }
 
@@ -721,16 +752,90 @@
       try { (antes && antes.isConnected ? antes : vuelta || document.body).focus({ preventScroll: true }); } catch (e) { /* nada */ }
     }
 
-    // Botones de destino
-    for (const c of CITIES) {
+    /* ── Panel de destinos (tarjeta #321): buscador, continentes y tarjetas que se deslizan ──
+       Tocar un continente gira el globo hasta ahí; girar el globo con el dedo cambia el continente elegido. */
+    const REG = [["SA", "América del Sur"], ["NA", "América del Norte"], ["EU", "Europa"], ["AF", "África"], ["AS", "Asia"], ["OC", "Oceanía"]];
+    const sinTilde = s => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+    let region = "", tocado = false;
+    const chips = [];
+    const chip = (id, txt) => {
+      const b = document.createElement("button");
+      b.type = "button"; b.className = "globo-chip"; b.textContent = txt; b._reg = id;
+      b.addEventListener("click", () => { qIn.value = ""; ponerRegion(id, true); modoBusca(); });
+      regBox.appendChild(b); chips.push(b);
+    };
+    chip("", t("Todas"));
+    REG.forEach(([id, txt]) => { if (CITIES.some(c => c.cont && c.cont.id === id)) chip(id, t(txt)); });
+
+    const orden = CITIES.slice().sort((a, b) => nombre(a.name).localeCompare(nombre(b.name), idioma()));
+    for (const c of orden) {
       const b = document.createElement("button");
       b.type = "button"; b.className = "globo-btn" + (c.live ? "" : " soon"); b._city = c;
-      b.innerHTML = '<i class="globo-dot" aria-hidden="true"></i><span></span><small></small>';
-      b.querySelector("span").textContent = nombre(c.name);
+      b.innerHTML = '<span class="globo-flag" aria-hidden="true"></span><span class="globo-nom"><b></b><small></small></span><em class="globo-tag"></em>';
+      const fl = b.querySelector(".globo-flag");
+      if (hayBanderas && c.flag) fl.textContent = c.flag; else fl.classList.add("sin");
+      b.querySelector("b").textContent = nombre(c.name);
+      b.querySelector("small").textContent = nombre(c.country || "");
+      b._busca = sinTilde([c.name, nombre(c.name), c.country, nombre(c.country || "")].join(" "));
       if (!c.live) b.disabled = true;
       b.addEventListener("click", () => flyTo(c));
+      const brillo = () => { if (trip.phase === "elegir" && c.p && visible(c.p)) addPulse(c); };
+      b.addEventListener("pointerenter", e => { if (e.pointerType === "mouse") brillo(); });
+      b.addEventListener("focus", brillo);
       destBox.appendChild(b);
     }
+    function filtrar() {
+      const q = sinTilde(qIn.value.trim());
+      let n = 0;
+      for (const b of destBox.children) {
+        const ok = q ? b._busca.indexOf(q) > -1 : (!region || (b._city.cont && b._city.cont.id === region));
+        b.hidden = !ok; if (ok) n++;
+      }
+      vacio.hidden = n > 0; destBox.hidden = n === 0;
+      borrar.hidden = !qIn.value;
+      chips.forEach(ch => ch.setAttribute("aria-pressed", String(!q && ch._reg === region)));
+      destBox.scrollLeft = 0;
+      return n;
+    }
+    function ponerRegion(id, girar) {
+      region = id; filtrar();
+      const ch = chips.find(x => x._reg === id);
+      if (ch) regBox.scrollTo({ left: ch.offsetLeft - (regBox.clientWidth - ch.offsetWidth) / 2, behavior: reduced ? "auto" : "smooth" });
+      if (girar && id && trip.phase === "elegir") {
+        const c = CONTS.find(x => x.id === id);
+        if (c) { if (intro) finishIntro(); glideTo(c.a[0], c.a[1] - centerOffset(), 950); zoomAnim = { z0: zoom, z1: cover, t0: performance.now(), dur: reduced ? 1 : 950 }; }
+      }
+    }
+    function alFoco() { if (!qIn.value && focus && focus.id !== region && chips.some(x => x._reg === focus.id)) ponerRegion(focus.id, false); }
+    const modoBusca = () => root.classList.toggle("buscando", document.activeElement === qIn || !!qIn.value);
+    // Al buscar, el globo gira hasta la primera ciudad que aparece
+    let giro = 0;
+    qIn.addEventListener("input", () => {
+      const n = filtrar(); modoBusca();
+      clearTimeout(giro);
+      if (!qIn.value.trim() || n === 0 || n > 4) return;
+      giro = setTimeout(() => {
+        const b = [...destBox.children].find(x => !x.hidden), c = b && b._city;
+        if (!c || !c.p || trip.phase !== "elegir") return;
+        if (intro) finishIntro();
+        const v = viewOf(c.p); glideTo(v.lon, v.lat, 900);
+        zoomAnim = { z0: zoom, z1: cover, t0: performance.now(), dur: reduced ? 1 : 900 };
+        addPulse(c);
+      }, 300);
+    });
+    qIn.addEventListener("focus", modoBusca);
+    qIn.addEventListener("blur", modoBusca);
+    qIn.addEventListener("keydown", e => {
+      if (e.key === "Enter") { const vis = [...destBox.children].filter(b => !b.hidden); if (vis.length === 1) { e.preventDefault(); flyTo(vis[0]._city); } }
+      else if (e.key === "Escape" && qIn.value) { e.preventDefault(); e.stopPropagation(); qIn.value = ""; filtrar(); modoBusca(); }
+    });
+    borrar.addEventListener("click", () => { qIn.value = ""; filtrar(); qIn.focus(); modoBusca(); });
+    // Con la ruedita del mouse, las tarjetas se deslizan de costado
+    root.addEventListener("scroll", () => { if (root.scrollLeft || root.scrollTop) root.scrollLeft = root.scrollTop = 0; });   // la pantalla del globo nunca se corre
+    destBox.addEventListener("wheel", e => {
+      if (Math.abs(e.deltaY) > Math.abs(e.deltaX) && destBox.scrollWidth > destBox.clientWidth) { destBox.scrollLeft += e.deltaY * (e.deltaMode === 1 ? 16 : 1); e.preventDefault(); }
+    }, { passive: false });
+    filtrar();
 
     // Desde dónde salís
     ORIGINS.forEach((o, i) => { const opt = document.createElement("option"); opt.value = i; opt.textContent = nombre(o.name); originSel.appendChild(opt); });
