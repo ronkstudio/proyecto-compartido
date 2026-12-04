@@ -53,3 +53,4 @@ Pas aujourd'hui ({1}) : ferme généralement le {2}.
 1 $1 ≈ $2 wons sud-coréens
 1 $1 ≈ $2 pesos mexicains
 1 $1 ≈ $2 dollars de Hong Kong
+1 $1 ≈ $2 ringgits

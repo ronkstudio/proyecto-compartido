@@ -53,3 +53,4 @@ Oggi ({1}) no: di solito chiude il {2}.
 1 $1 ≈ $2 won sudcoreani
 1 $1 ≈ $2 pesos messicani
 1 $1 ≈ $2 dollari di Hong Kong
+1 $1 ≈ $2 ringgit
