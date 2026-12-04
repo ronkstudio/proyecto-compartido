@@ -1113,3 +1113,47 @@
   }
 }
 :root[data-ciudad="lima"] { font-synthesis: none; }
+
+/* Montevideo (tarjeta #324): el celeste, el río color plata y el granito rosado de la rambla. */
+:root[data-ciudad="montevideo"] {
+  --accent: #1b5c8f;
+  --accent-ink: #ffffff;
+  --bg: #f5f8fa;
+  --brand: #123a56;
+  --hero-bg: linear-gradient(165deg, #0f3250 0%, #1f5f8b 48%, #5c6678 76%, #8a5563 100%);
+  --hero-glow: radial-gradient(circle, rgba(200, 228, 250, .32), rgba(200, 228, 250, 0) 64%);
+  --hero-motif: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='24' viewBox='0 0 48 24' fill='none' stroke='%23fff' stroke-width='1.3'%3E%3Cpath d='M0 8q12-8 24 0t24 0M0 20q12-8 24 0t24 0'/%3E%3C/svg%3E");
+  --hero-motif-op: .13;
+  --hero-motif-size: 48px 24px;
+  --hero-shadow: rgba(18, 58, 86, .30);
+  --ink: #14222e;
+  --ink-2: #3d4e5c;
+  --ink-3: #586a78;
+  --line: #dce5ec;
+  --radius: 18px;
+  --serif: "Bitter", Georgia, serif;
+  --shadow: 0 2px 4px rgba(18, 58, 86, .08), 0 10px 26px rgba(18, 58, 86, .09);
+  --sun: #cfe6f7;
+  --sun-ink: #0d3453;
+  --surface: #ffffff;
+  --surface-2: #e9f0f5;
+}
+@media (prefers-color-scheme: dark) {
+  :root[data-ciudad="montevideo"] {
+    --accent: #8cc7f0;
+    --accent-ink: #062338;
+    --bg: #0b1219;
+    --brand: #07131d;
+    --hero-bg: linear-gradient(165deg, #051220 0%, #0e2f47 48%, #272d39 76%, #422831 100%);
+    --hero-glow: radial-gradient(circle, rgba(200, 228, 250, .22), rgba(200, 228, 250, 0) 64%);
+    --hero-shadow: rgba(0, 0, 0, .5);
+    --ink: #e7eff6;
+    --ink-2: #bfccd8;
+    --ink-3: #92a3b2;
+    --line: #243442;
+    --shadow: 0 1px 2px rgba(0, 0, 0, .4), 0 8px 22px rgba(0, 0, 0, .35);
+    --surface: #121c25;
+    --surface-2: #1b2833;
+  }
+}
+:root[data-ciudad="montevideo"] { font-synthesis: none; }
