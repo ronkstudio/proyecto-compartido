@@ -257,7 +257,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Perdón (se dice todo el tiempo)": "对不起（英国人随时都在说）",
 "Disculpe, para pasar o para llamar la atención": "劳驾，用来借过或引起别人注意",
 "Una pinta de cerveza ale, por favor": "请来一品脱艾尔啤酒",
-"¿Me trae la cuenta, por favor?": "请给我账单好吗？",
 "Cuidado con el espacio entre el tren y el andén (lo vas a escuchar en el metro)": "注意列车与站台之间的空隙（在地铁里会听到）",
 "🛂 La autorización de viaje (ETA) que hay que sacar antes de llegar": "🛂 抵达前需要申请的旅行许可（ETA）",
 "💳 Cómo pagar el metro y los colectivos con tu tarjeta": "💳 如何用银行卡付地铁和公交费",

@@ -497,7 +497,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El gran teatro de la ciudad, con orquestas, ópera y danza internacional.": "Das große Theater der Stadt mit Orchestern, Oper und internationalem Tanz.",
 "Queda en el norte: volvé en app.": "Es liegt im Norden: Fahr per App zurück.",
 "Un teatro independiente con obras colombianas e internacionales.": "Ein unabhängiges Theater mit kolumbianischen und internationalen Stücken.",
-"Mirá la cartelera.": "Schau ins Programm.",
 "Un teatro con comedias y musicales populares.": "Ein Theater mit beliebten Komödien und Musicals.",
 "El centro de cine de la ciudad, con películas de autor y muestras.": "Das Filmzentrum der Stadt mit Autorenfilmen und Filmreihen.",
 "Las funciones son baratas.": "Die Vorstellungen sind günstig.",

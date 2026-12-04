@@ -497,7 +497,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El gran teatro de la ciudad, con orquestas, ópera y danza internacional.": "オーケストラ、オペラ、国際的なダンス公演が行われる街の大劇場。",
 "Queda en el norte: volvé en app.": "北部にあるので帰りは配車アプリで。",
 "Un teatro independiente con obras colombianas e internacionales.": "コロンビアと海外の作品を上演するインディペンデント劇場。",
-"Mirá la cartelera.": "上演作品を確認して。",
 "Un teatro con comedias y musicales populares.": "人気のコメディやミュージカルを上演する劇場。",
 "El centro de cine de la ciudad, con películas de autor y muestras.": "アート系映画や映画祭のある街の映画センター。",
 "Las funciones son baratas.": "料金は安め。",

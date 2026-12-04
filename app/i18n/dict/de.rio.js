@@ -110,7 +110,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Ojo con las distancias": "Achtung, Entfernungen",
 "La ciudad es larga: entre el Centro e Ipanema conviene ir en metro.": "Die Stadt ist lang: Zwischen Centro und Ipanema nimmt man besser die U-Bahn.",
 "Policía Militar (emergencias)": "Militärpolizei (Notfälle)",
-"Ambulancia (SAMU)": "Rettungswagen (SAMU)",
 "Bomberos y rescate en el mar": "Feuerwehr und Seenotrettung",
 "DEAT: comisaría de apoyo al turista, en Leblon": "DEAT: Touristenpolizeiwache in Leblon",
 "BPTUR: policía de zonas turísticas, en Copacabana": "BPTUR: Polizei der Touristengebiete in Copacabana",

@@ -1104,7 +1104,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Porciones grandes: se puede compartir.": "Große Portionen: Man kann teilen.",
 "Los domingos suele haber asado al mediodía.": "Sonntags gibt es mittags meist Asado.",
 "Para una comida larga y tranquila.": "Für ein langes, entspanntes Essen.",
-"Avisá cuánto picante querés.": "Sag, wie scharf du es willst.",
 "Suele haber espera a la noche.": "Abends muss man meist warten.",
 "Está a pasos del Cementerio de la Recoleta.": "Wenige Schritte vom Friedhof Recoleta.",
 "Se puede tomar el helado sentado en el salón.": "Du kannst dein Eis drinnen im Sitzen essen.",

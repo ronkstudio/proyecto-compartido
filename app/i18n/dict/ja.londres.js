@@ -257,7 +257,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Perdón (se dice todo el tiempo)": "ごめんなさい（しょっちゅう使う）",
 "Disculpe, para pasar o para llamar la atención": "すみません（通るときや呼びかけるとき）",
 "Una pinta de cerveza ale, por favor": "エールを1パイントください",
-"¿Me trae la cuenta, por favor?": "お会計をお願いします",
 "Cuidado con el espacio entre el tren y el andén (lo vas a escuchar en el metro)": "電車とホームのすき間に注意（地下鉄で耳にする）",
 "🛂 La autorización de viaje (ETA) que hay que sacar antes de llegar": "🛂 到着前に必要な渡航認証（ETA）",
 "💳 Cómo pagar el metro y los colectivos con tu tarjeta": "💳 地下鉄とバスをカードで払う方法",

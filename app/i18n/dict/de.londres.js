@@ -257,7 +257,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Perdón (se dice todo el tiempo)": "Entschuldigung (sagt man ständig)",
 "Disculpe, para pasar o para llamar la atención": "Entschuldigung, um vorbeizukommen oder um jemanden anzusprechen",
 "Una pinta de cerveza ale, por favor": "Ein Pint Ale, bitte",
-"¿Me trae la cuenta, por favor?": "Kann ich bitte die Rechnung haben?",
 "Cuidado con el espacio entre el tren y el andén (lo vas a escuchar en el metro)": "Vorsicht beim Spalt zwischen Zug und Bahnsteig (hörst du in der U-Bahn)",
 "🛂 La autorización de viaje (ETA) que hay que sacar antes de llegar": "🛂 Die Reisegenehmigung (ETA), die du vor der Ankunft brauchst",
 "💳 Cómo pagar el metro y los colectivos con tu tarjeta": "💳 Wie du U-Bahn und Bus mit deiner Karte bezahlst",

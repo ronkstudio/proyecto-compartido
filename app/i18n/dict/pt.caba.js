@@ -1104,7 +1104,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Porciones grandes: se puede compartir.": "Porções grandes: dá para compartilhar.",
 "Los domingos suele haber asado al mediodía.": "Aos domingos costuma haver churrasco ao meio-dia.",
 "Para una comida larga y tranquila.": "Para uma refeição longa e tranquila.",
-"Avisá cuánto picante querés.": "Avise quanta pimenta você quer.",
 "Suele haber espera a la noche.": "Costuma haver espera à noite.",
 "Está a pasos del Cementerio de la Recoleta.": "Fica a passos do Cemitério da Recoleta.",
 "Se puede tomar el helado sentado en el salón.": "Dá para tomar o sorvete sentado no salão.",

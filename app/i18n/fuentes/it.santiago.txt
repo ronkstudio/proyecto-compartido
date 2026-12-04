@@ -1,0 +1,815 @@
+1|Santiago del Cile
+2|Colline in città, cordigliera innevata e il mare a due passi
+3|Centro storico, musei, quartieri e colline
+4|Empanadas, frutti di mare, cucina cilena e caffè
+5|Bar, terrazze e club
+6|Funicolare, funivia, cantine e itinerari
+7|Valparaíso, cantine, cordigliera e neve
+8|Mercati, artigianato, almacenes (botteghe di quartiere) e supermercati
+9|Calcio, ippica, sentieri e neve
+10|Parchi, musei per bambini, cinema e spettacoli
+11|Plaza de Armas e governo
+12|Il cuore della città: la cattedrale, La Moneda, musei e vie pedonali.
+13|Molto ben collegato; molto affollato di giorno e più vuoto di notte.
+14|Lastarria e Bellas Artes
+15|Caffè, cultura e passeggiate
+16|Stradine accanto al Parque Forestal e al colle Santa Lucía, con caffè, cinema e musei.
+17|Molto apprezzato da girare a piedi.
+18|Bellavista e colle San Cristóbal
+19|Vita bohémienne e belvedere
+20|Il quartiere di bar e murales ai piedi del colle, con La Chascona e la funicolare.
+21|Molta vita notturna: può esserci rumore.
+22|Negozi e buona cucina
+23|Un comune ordinato e alberato, con ristoranti, bar e il Costanera Center.
+24|Comodo e tra i più sicuri.
+25|Las Condes e Vitacura
+26|Il moderno e il costoso
+27|Grattacieli, grandi hotel, parchi e ristoranti di alto livello.
+28|Barrio Italia e Ñuñoa
+29|Design e vita di quartiere
+30|Case d'epoca con negozi e caffè a Barrio Italia e la vita di quartiere di Ñuñoa.
+31|Tranquillo e con buon cibo.
+32|Yungay e Brasil
+33|Patrimonio e musei
+34|Quartieri antichi con case d'epoca, il Museo della Memoria e il parco Quinta Normal.
+35|Opzioni economiche; di notte, attenzione.
+36|Estación Central e sud
+37|Terminal e grandi parchi
+38|La stazione, i terminal degli autobus e il parco O'Higgins.
+39|Pratico per partire presto in autobus.
+40|Fuori Santiago
+41|Mare, vigneti e cordigliera
+42|Valparaíso, Viña del Mar, le cantine, il Cajón del Maipo e le località sciistiche.
+43|Da visitare in giornata o con un pernottamento.
+44|Santiago in 1 giorno
+45|Santiago gratis
+46|Da ovest a est lungo l'Alameda e Providencia
+47|Estación Central, La Moneda, Baquedano, Tobalaba
+48|Da nord a sud
+49|Cimiteri, Puente Cal y Canto, Franklin
+50|Dal nord a La Reina passando per il centro
+51|Plaza de Armas, Ñuñoa
+52|Da ovest a sud passando per il centro
+53|Quinta Normal, Plaza de Armas, Bellas Artes
+54|Attraversa il sud e arriva a Providencia
+55|Franklin, Ñuñoa, Los Leones
+56|Carta bip!
+57|È la carta contactless del trasporto pubblico: si ricarica prima di viaggiare e vale in metro e sugli autobus.
+58|Si compra e si ricarica nelle stazioni della metro.
+59|Sette linee
+60|Ogni linea ha il suo numero e colore. È la rete più estesa del Sud America.
+61|Si affolla molto e d'estate fa caldo: porta lo zaino davanti.
+62|Autobus Red
+63|Si paga con bip!
+64|Sul bus la carta non si vende: comprala e ricaricala prima.
+65|Arturo Merino Benítez (SCL)
+66|Si trova a Pudahuel, a nord-ovest. Ci sono autobus per il centro, transfer e taxi ufficiali.
+67|Si usano le app di trasporto. Controlla la targa prima di salire.
+68|In aeroporto
+69|Prendi il transfer ai banchi ufficiali.
+70|Autostrade
+71|Pedaggio elettronico
+72|Le autostrade urbane addebitano tramite un dispositivo nell'auto o un pass. Chiedi all'agenzia prima di partire.
+73|Carabineros: polizia
+74|CONAF: incendi boschivi
+75|Borseggiatori
+76|Attenzione a cellulare e portafoglio in centro, in metro e tra la folla.
+77|Evita di mostrare gioielli o orologi costosi per strada.
+78|Una città abbastanza sicura
+79|Per la regione è una città sicura; Providencia e Vitacura sono tra le zone più tranquille.
+80|Di notte evita parchi e strade deserte.
+81|Cambio valuta
+82|Cambia solo in uffici di cambio o banche, mai con chi te lo propone per strada.
+83|Terremoti e aria
+84|Il Cile è una zona sismica: in caso di forte scossa mantieni la calma e segui le indicazioni del posto.
+85|In inverno l'aria può essere molto inquinata.
+86|Per entrare in Cile
+87|Requisiti in base al tuo passaporto
+88|Controlla sul sito ufficiale del consolato quale documento o visto ti serve prima di comprare i biglietti.
+89|Controllo degli alimenti
+90|Non si possono introdurre frutta, verdura né prodotti di origine animale senza dichiararli.
+91|Documento d'ingresso
+92|Conserva la ricevuta che ti danno all'ingresso: potrebbero chiedertela all'uscita.
+93|Peso cileno (CLP), con il simbolo $.
+94|Carta e contanti
+95|In molti posti si paga con carta; nei mercati e alle bancarelle conviene avere contanti.
+96|Nei ristoranti si usa lasciare la mancia; di solito chiedono se vuoi includerla.
+97|Empanadas
+98|Quella "de pino" ha carne e cipolla, e si mangia molto durante le feste di settembre.
+99|Almacenes (botteghe di quartiere)
+100|Gli almacenes di quartiere vendono pane, bevande e l'essenziale.
+101|Il Mercado Central è il classico posto dove assaggiare pesce e frutti di mare.
+102|Stagioni invertite rispetto al nord
+103|Estate da dicembre a marzo, secca e calda; inverno da giugno a settembre, fresco e piovoso.
+104|Usa la protezione solare, soprattutto in montagna.
+105|Si parla spagnolo, veloce e con molte parole tipiche del Cile.
+106|Estate in metro
+107|Porta dell'acqua quando fa caldo.
+108|Passaporto di Santiago
+109|Segna i posti che conosci e guadagna timbri: musei, mercati, cantine, colline, quartieri…
+110|Notte fonda a Santiago
+111|🌃 Bar, terrazze e club
+112|Nessuna stazione metro vicina: meglio in autobus o auto tramite app
+113|Cosa cerchi? Musei, mercati, empanadas, cantine…
+114|Es.: Plaza de Armas, Lastarria, Bellavista…
+115|Es.: Providencia, Barrio Italia, Vitacura…
+116|Es.: LATAM, Sky, JetSMART…
+117|Cantine
+118|pesos cileni
+119|Importo in pesos cileni
+120|Fino al centro (Plaza de Armas)
+121|Dall'aeroporto di Santiago (SCL)
+122|Aeroporto Arturo Merino Benítez (SCL)
+123|Transvip
+124|Transfer condivisi e privati
+125|Prendi il transfer o il taxi ai banchi ufficiali: non accettare chi ti offre un passaggio nel terminal.
+126|Ci sono autobus dall'aeroporto alle stazioni della metro, l'opzione più economica.
+127|Nelle ore di punta parti per l'aeroporto con anticipo.
+128|Puoi anche comprare una SIM prepagata nei negozi degli operatori.
+129|Cambia in banche o uffici di cambio, mai per strada.
+130|Se il POS ti propone l'addebito nella tua valuta, scegli di pagare in pesos cileni.
+131|Metro di Santiago
+132|Sito ufficiale
+133|La carta bip! vale in metro e sugli autobus.
+134|Controlla sempre il sito ufficiale: percorsi e tariffe cambiano.
+135|In città convengono la metro e le corse tramite app. L'auto serve per le cantine, la costa o la cordigliera.
+136|Avis Chile
+137|Hertz Chile
+138|Europcar Chile
+139|Econorent
+140|In Cile si guida a destra.
+141|Le autostrade urbane hanno il pedaggio elettronico: chiedi all'agenzia come si paga.
+142|Per andare in montagna in inverno, informati se servono le catene.
+143|Percorsi in metro e autobus, con orari in tempo reale.
+144|Chile Travel: eventi
+145|Sernatur: turismo del Cile
+146|Santiago ha un aeroporto principale, l'Arturo Merino Benítez (SCL), a nord-ovest della città.
+147|Capisci?
+148|Subito
+149|Noioso
+150|L'autobus
+151|Mille pesos
+152|La merenda, che a volte sostituisce la cena
+153|Un hot dog con avocado, pomodoro e maionese
+154|Una birra
+155|💳 Come pagare i trasporti con la carta bip!
+156|☀️ Le stagioni sono invertite rispetto all'emisfero nord
+157|Ufficio informazioni turistiche (centro)
+158|1º Commissariato Santiago Central
+159|Per un'emergenza chiama il 133.
+160|19º Commissariato Providencia
+161|Hospital de Urgencia Asistencia Pública
+162|Per un'emergenza chiama il 131.
+163|Hospital del Salvador
+164|Clínica Santa María
+165|Clínica Alemana
+166|Clínica Las Condes
+167|Il principale aeroporto del Cile.
+168|Treni verso il sud.
+169|Terminal degli autobus di Santiago
+170|Autobus a lunga percorrenza.
+171|Carabineros: 133
+172|Polizia, per le emergenze.
+173|Ambulanza: 131
+174|Emergenze mediche.
+175|Botillería (negozio di alcolici)
+176|Verso la cordigliera
+177|2 uscite sulla neve
+178|Santiaguino onorario
+179|Passaporto o documento valido e una copia sul cellulare
+180|Controllare sul sito ufficiale cosa serve per entrare in base al tuo passaporto
+181|Dichiarare frutta, verdura e alimenti in dogana
+182|Comprare e ricaricare la tessera bip! (trasporti)
+183|Conservare la ricevuta d'ingresso fino all'uscita dal paese
+184|Vigneti e vino
+185|Neve e cordigliera
+186|Lastarria e Bellavista
+187|Centro, Lastarria e Bellavista
+188|Providencia, Yungay e Las Condes
+189|Santiago a Mil
+190|Un grande festival di teatro e arti sceniche, con spettacoli in sala e per strada.
+191|Festival di Viña del Mar
+192|Il festival della canzone più famoso della regione, nella vicina Viña del Mar.
+193|Lollapalooza Chile
+194|Festival musicale di più giorni. I biglietti vanno comprati per tempo.
+195|Maratona di Santiago
+196|La domenica dopo Pasqua
+197|Festa di Cuasimodo
+198|Processioni a cavallo nelle località della valle centrale.
+199|We Tripantu
+200|Il capodanno mapuche, intorno al solstizio d'inverno.
+201|18 e 19 settembre
+202|Fiestas Patrias (feste nazionali)
+203|Il Dieciocho (il “Diciotto”): fondas (stand di festa), empanadas, grigliate e cueca. Molti negozi chiudono e i viaggi si riempiono.
+204|Il 131 chiama un'ambulanza e il 133 i Carabineros (polizia).
+205|La piazza principale e il cuore del centro storico, circondata dalla cattedrale e da edifici antichi.
+206|Attenzione alle tue cose: è una zona molto affollata.
+207|Il principale tempio cattolico di Santiago, di fronte alla Plaza de Armas.
+208|È una chiesa in uso: rispetta le messe.
+209|La sede del Governo del Cile, con i suoi cortili e la Plaza de la Constitución.
+210|Informati prima sulle visite guidate e porta un documento.
+211|Un museo dedicato all'arte dei popoli d'America prima dell'arrivo degli europei.
+212|Prenditi tempo: la collezione è ricchissima.
+213|arte precolombiana
+214|Il museo statale che ripercorre la storia del Cile, in un edificio della Plaza de Armas.
+215|Abbinalo alla cattedrale, che è accanto.
+216|Uno dei principali centri di arti visive del paese, nel Parque Forestal.
+217|Già l'edificio vale la visita.
+218|Il museo che ricorda le violazioni dei diritti umani durante la dittatura.
+219|È una visita intensa: vacci con calma.
+220|Uno dei musei statali del Cile, nel Parque Quinta Normal.
+221|Va bene per andarci con i bambini.
+222|Locomotive e vagoni antichi all'aperto nel Parque Quinta Normal.
+223|Aggiungilo alla passeggiata nel parco.
+224|Un centro culturale sotto la piazza, a sud del palazzo, con mostre che cambiano.
+225|Controlla quale mostra c'è prima di andare.
+226|centro culturale
+227|Il GAM, un grande centro culturale con sale, mostre e cortili aperti sull'Alameda.
+228|I cortili sono un buon posto per riposare.
+229|GAM
+230|Una delle case di Pablo Neruda, oggi casa museo ai piedi del cerro San Cristóbal.
+231|Neruda
+232|La chiesa coloniale sull'Alameda, con il suo museo accanto.
+233|Dai un'occhiata ai chiostri.
+234|Una chiesa cattolica in pietra a pochi passi dalla Plaza de Armas.
+235|Entra se la trovi aperta.
+236|L'edificio che ospita la Corte Suprema, con una facciata monumentale.
+237|Si apprezza bene dal marciapiede di fronte.
+238|La principale biblioteca del Cile, in un maestoso edificio sull'Alameda.
+239|Chiedi ai bambini di fare silenzio nelle sale.
+240|Un'antica casona dall'aspetto coloniale in un angolo tranquillo del centro.
+241|Passaci andando al Mercado Central.
+242|Una casa che fu centro di detenzione della dittatura, oggi luogo della memoria.
+243|Chiedi delle visite guidate.
+244|Un parco della memoria nel luogo di un ex centro di detenzione.
+245|È fuori mano: calcola il tragitto.
+246|L'ex stazione ferroviaria trasformata in centro culturale.
+247|Guarda la grande struttura in ferro all'interno.
+248|La storica stazione ferroviaria, con la sua grande navata metallica.
+249|È una zona molto affollata: attenzione alla borsa.
+250|Una residenza signorile dell'Ottocento nel quartiere Dieciocho.
+251|Verifica prima se è aperta alle visite.
+252|Una collina-parco in pieno centro, con scalinate, fontane e belvedere.
+253|Sali con calma e porta acqua in estate.
+254|Il parco allungato lungo il fiume Mapocho, di fronte al Museo delle Belle Arti.
+255|Ideale per camminare tra Lastarria e il centro.
+256|Un grande parco storico con diversi musei all'interno.
+257|Nel fine settimana si riempie di famiglie.
+258|L'enorme parco del cerro San Cristóbal, con belvedere su tutta la città.
+259|Nelle giornate limpide si vede la cordigliera.
+260|cerro San Cristóbal
+261|La cima della collina, con la statua della Vergine e viste su Santiago.
+262|Si raggiunge a piedi, in funicolare o in funivia.
+263|Un parco moderno con laghetti e ampi prati a Vitacura.
+264|Bello al tramonto.
+265|Una delle principali aree verdi di Las Condes, accanto a un grande centro commerciale.
+266|Va bene dopo lo shopping.
+267|Il grattacielo del Costanera Center, con un belvedere in cima.
+268|Scegli una giornata limpida.
+269|Il cimitero storico di Recoleta, con mausolei e tombe di personaggi del paese.
+270|Vacci di giorno e con rispetto.
+271|Un quartiere di stradine con caffè, librerie e mercatini, accanto al Parque Forestal.
+272|Vacci di pomeriggio.
+273|Il quartiere bohémien ai piedi della collina, con murales, ristoranti e bar.
+274|Di sera vai in gruppo e tieni d'occhio le tue cose.
+275|Vecchie dimore con laboratori, antiquari, negozi di design e caffè.
+276|Nel fine settimana è più vivace che mai.
+277|Un antico quartiere con case storiche, passaggi e osterie tradizionali.
+278|Giralo a piedi di giorno.
+279|Un angolo di strade acciottolate e case signorili vicino all'Alameda.
+280|Si percorre in pochi minuti.
+281|Due stradine curve acciottolate con facciate in stile europeo.
+282|È alle spalle della chiesa di San Francisco.
+283|Un barbiere tradizionale del quartiere Yungay, diventato un luogo simbolo.
+284|Passa a respirare l'atmosfera di un'altra epoca.
+285|Yungay
+286|Collezione d'arte donata dagli artisti, in una vecchia dimora.
+287|Guarda la mostra temporanea.
+288|Arte di epoca coloniale accanto alla chiesa di San Francisco.
+289|Visita il cortile.
+290|Museo dedicato alla figura di Benjamín Vicuña Mackenna.
+291|Una visita breve e tranquilla.
+292|Collezione di arte popolare d'America.
+293|Piccolo e appagante.
+294|La storia dei pompieri del Cile.
+295|Ai bambini di solito piace tantissimo.
+296|Museo d'arte privato, soprattutto latinoamericana.
+297|arte latinoamericana
+298|Museo d'arte contemporanea in una piazza nascosta di Lastarria.
+299|Abbinalo a un caffè in piazza.
+300|Il planetario della città, con spettacoli sul cielo.
+301|Controlla gli orari degli spettacoli prima di andare.
+302|Empanadas e cibo veloce
+303|Fuente de soda (tavola calda) classica, famosa per i suoi grandi panini cileni.
+304|Si mangia al banco: abbi pazienza.
+305|Un classico bancone del centro per mangiare empanadas al volo.
+306|Ideale per un pranzo veloce.
+307|Catena locale nota per i completos, l'hot dog cileno.
+308|Ordina l'italiano: avocado, pomodoro e maionese.
+309|Panini al volo in una zona di gran movimento.
+310|Buona scelta per qualcosa di veloce.
+311|Panetteria che vende anche empanadas, vicino alla zona dei terminal.
+312|Utile per portare cibo sull'autobus.
+313|Cucina cilena e frutti di mare
+314|Ristorante di pesce dentro il Mercado Central, un classico per assaggiare il pesce.
+315|Un altro banco di pesce e frutti di mare del Mercado Central.
+316|A mezzogiorno si riempie.
+317|Ristorante tradizionale di Bellavista con piatti cileni casalinghi.
+318|Prova il pastel de choclo (pasticcio di mais) in stagione.
+319|Cucina in una vecchia dimora del centro.
+320|Un grande salone di cucina cilena e carni, con un clima di festa.
+321|Alcune sere c'è musica: chiedi prima.
+322|Griglieria molto nota del barrio Brasil.
+323|Condividete i piatti: sono abbondanti.
+324|Ristorante di pesce con arredamento marinaro.
+325|Divertente da visitare con i bambini.
+326|Cucina regionale cilena in una casa di quartiere.
+327|Chiedi il piatto del giorno.
+328|Locale dedicato a ostriche e frutti di mare.
+329|Chiedi cosa è arrivato fresco.
+330|Un classico di Providencia per pesce e frutti di mare.
+331|Pasta in pieno centro.
+332|Buona scelta per il pranzo.
+333|Sushi vicino a Bellas Artes.
+334|Condividete i vassoi misti.
+335|Ramen e cucina giapponese in via Monjitas.
+336|Nelle ore di punta può esserci la fila.
+337|Cucina peruviana in Manuel Montt.
+338|Prova il ceviche.
+339|Ristorante peruviano a Bellavista.
+340|Le porzioni di solito sono abbondanti.
+341|Cucina indiana.
+342|Cucina vietnamita.
+343|Una bella pausa dalla cucina locale.
+344|Cucina basca e spagnola.
+345|Pensato per mangiare con calma.
+346|Cucina italiana a Ñuñoa.
+347|Tacos nel quartiere Brasil.
+348|Economico e veloce.
+349|Cucina cinese semplice.
+350|I piatti bastano da condividere.
+351|Caffè e gelaterie
+352|Caffè di quartiere in centro.
+353|Ottimo per una pausa.
+354|Piccola caffetteria vicino a Santo Domingo.
+355|Ordinalo da asporto.
+356|Gelateria molto conosciuta, con gusti alla frutta e della casa.
+357|Prova qualche gusto insolito.
+358|Caffetteria e gelateria in via Merced.
+359|Una bella sosta al ritorno dalla collina.
+360|Caffè con biblioteca all'interno del Parque Bustamante.
+361|Per leggere un po' con calma.
+362|Caffè e biblioteca nel parco lungo il fiume.
+363|Ha tavoli tranquilli.
+364|Caffè dove sedersi in pieno Barrio Italia.
+365|Abbinalo ai negozi.
+366|Panetteria francese con tavoli.
+367|Buona colazione.
+368|Alta cucina e locali speciali
+369|Ristorante di alta cucina che lavora con prodotti di tutto il Cile.
+370|Cebichería peruviana di alto livello in Nueva Costanera.
+371|Ristorante di carne di alto livello.
+372|Cucina giapponese di alto livello.
+373|Cucina criolla peruviana.
+374|Porzioni da condividere.
+375|Bistrot francese con molti vini al calice.
+376|Chiedi il vino cileno del giorno.
+377|Bar e cantinas
+378|La cantina popolare dove si beve il terremoto, il cocktail cileno con gelato.
+379|Picchia forte: vacci piano.
+380|Bar e ristorante tradizionale del centro.
+381|Ottimo per uno spuntino.
+382|Un classico di Providencia con atmosfera da vecchia osteria.
+383|Si riempie all'uscita dal lavoro.
+384|Bar su avenida Providencia.
+385|Buon punto d'incontro.
+386|Pub con birre.
+387|Controlla se c'è musica.
+388|Pub irlandese in una via piena di bar.
+389|Nei giorni di partita si riempie.
+390|irlandese
+391|Grande bar nella zona di Tobalaba.
+392|Va bene per i gruppi.
+393|Pub in via Merced, vicino a Lastarria.
+394|Perfetto per iniziare la serata.
+395|Bar in quota a Bellavista, con vista.
+396|Sali nel tardo pomeriggio.
+397|Birreria con cortile vicino a Plaza Ñuñoa.
+398|Piacevole d'estate.
+399|Storico locale di salsa di Bellavista.
+400|Non serve saper ballare.
+401|Sala di musica dal vivo a Ñuñoa.
+402|Guarda chi suona prima di andare.
+403|Il jazz club con più storia della città.
+404|Consulta il programma.
+405|Discoteca molto conosciuta, con feste a tema.
+406|Vai e torna in auto prenotata con app.
+407|Club musicale a Bellavista.
+408|La via più animata di Bellavista, piena di bar.
+409|Attento al cellulare e non lasciare cose sul tavolo.
+410|Di sera Lastarria si riempie di gente sui marciapiedi e nei dehors.
+411|Fai un giro prima di scegliere dove sederti.
+412|Piazza circondata da bar e ristoranti, con atmosfera di quartiere.
+413|Più tranquilla di Bellavista.
+414|Il viale dei ristoranti e dei bar di El Golf.
+415|È la zona di chi lavora negli uffici.
+416|Bar in cima, nella zona del Costanera Center.
+417|Prenota e controlla se ci sono requisiti per entrare.
+418|Bar in quota all'interno dell'hotel W.
+419|Bar elegante dell'hotel Ritz-Carlton.
+420|Per un drink tranquillo.
+421|Terrazza in alto accanto a La Chascona.
+422|Terrazza a Tobalaba.
+423|Di sera porta qualcosa di pesante.
+424|Tour a piedi con guida che di solito funzionano a offerta libera.
+425|Lascia una mancia se ti è piaciuto.
+426|La cerimonia dei Carabineros davanti al palazzo del governo.
+427|Non è tutti i giorni: informati prima.
+428|Carabineros (polizia cilena)
+429|La storica funicolare che sale sul Cerro San Cristóbal da Bellavista.
+430|Cabine che attraversano la collina con vista sulla cordigliera.
+431|Abbinala alla funicolare per non tornare dallo stesso lato.
+432|Bus a due piani per salire e scendere nei punti principali.
+433|Utile se hai un solo giorno.
+434|Una cantina fondata nel 1856, dentro la città, con visite e degustazione.
+435|Cantina storica in città, con visite guidate e degustazioni.
+436|Informati sulle opzioni di degustazione e prenota.
+437|Murales dipinti sugli edifici del comune di San Miguel.
+438|Bus che percorrono la collina e i suoi belvedere.
+439|Chiedi il percorso all'ingresso.
+440|Visite guidate tra le tombe storiche.
+441|Informati su come iscriverti.
+442|Visita degli interni del teatro.
+443|Visita dei saloni della residenza.
+444|Verifica che ci siano visite.
+445|Una piccola cantina dentro la città, ai piedi della cordigliera.
+446|Si visita su prenotazione.
+447|Cantina di un vino cileno di alta gamma.
+448|Solo con prenotazione anticipata.
+449|Cantina a Pirque accanto a un allevamento di cavalli.
+450|Prenota e calcola il viaggio.
+451|Vigneti e case di Neruda
+452|Una cantina tradizionale della valle del Maipo, con parco e visite.
+453|Prenota e calcola il viaggio di andata e ritorno.
+454|La cantina di Pirque, con visita a vigneti e bottaie.
+455|Prenota prima: si riempie.
+456|Il porto dalle colline colorate, ascensori e murales.
+457|Sali con gli ascensori e tieni d'occhio le tue cose.
+458|La città balneare vicina a Valparaíso, con spiagge e giardini.
+459|Il mare è freddo anche d'estate.
+460|Un paese di vasai famoso per la terracotta e la cucina tipica.
+461|Il fine settimana è il momento più animato.
+462|ceramica
+463|Un paese costiero molto legato a Pablo Neruda.
+464|Abbinalo alla casa museo.
+465|Una località balneare della costa centrale.
+466|D'estate prenota in anticipo.
+467|La casa di Neruda su una collina di Valparaíso, con vista sulla baia.
+468|In alta stagione compra il biglietto in anticipo.
+469|La casa di Neruda di fronte al mare, con le sue collezioni.
+470|Prenota: i gruppi sono limitati.
+471|Cordigliera e natura
+472|Il canyon andino a sud-est della città, con fiumi, montagne e paesi.
+473|Il tempo cambia in fretta: porta qualcosa di caldo.
+474|Uno specchio d'acqua turchese in piena cordigliera.
+475|La strada può chiudere: informati prima.
+476|Un'area protetta di alta montagna con un sentiero verso un ghiacciaio.
+477|Porta scarpe da montagna.
+478|Terme rustiche nella parte alta del Cajón del Maipo.
+479|Vai in stagione e con abiti pesanti.
+480|Un parco nazionale vicino, con sentieri lungo il fiume.
+481|Prenota l'ingresso prima di partire.
+482|La città mineraria disabitata sulla cordigliera, Patrimonio dell'Umanità.
+483|Si visita solo con un operatore autorizzato.
+484|Patrimonio Unesco
+485|miniere
+486|Un paese di montagna con attività sulla neve vicino a Santiago.
+487|In inverno ci sono curve e possono essere richieste le catene.
+488|Uno dei più grandi comprensori sciistici del Sudamerica.
+489|Compra lo skipass prima e parti presto.
+490|Un centro sciistico in quota, vicino a Farellones.
+491|Controlla lo stato di piste e strada.
+492|Centro sciistico accanto a Farellones.
+493|Fuori stagione non c'è neve.
+494|Il centro sciistico accanto alla laguna del Inca, sulla strada per l'Argentina.
+495|È un viaggio lungo: valuta di pernottare.
+496|laguna del Inca
+497|Un santuario naturale privato nel Cajón del Maipo.
+498|Prenota l'attività in anticipo.
+499|Ostello a Bellavista, vicino ai bar.
+500|Di notte può esserci rumore.
+501|Ostello semplice a Bellavista.
+502|Chiedi delle camere private.
+503|Ostello in un'antica casa signorile del quartiere Brasil.
+504|Ostello nel quartiere Brasil.
+505|Près du métro de l'Alameda.
+506|Auberge de jeunesse sur la Plaza de Armas.
+507|Idéal pour parcourir le centre.
+508|Auberge de jeunesse entre le centre et Barrio Italia.
+509|Renseignez-vous sur la cuisine commune.
+510|Petite auberge de jeunesse près de Barrio Italia.
+511|Quartier calme pour dormir.
+512|Pension à deux pas de la Plaza Baquedano.
+513|Bien desservi par le métro.
+514|Hôtel face à la colline Santa Lucía.
+515|Demandez une chambre en étage élevé.
+516|Hôtel-boutique en plein Lastarria.
+517|Hôtel dans le quartier París-Londres.
+518|Près du métro Universidad de Chile.
+519|París-Londres
+520|Hôtel central près de La Moneda.
+521|Le centre se calme la nuit.
+522|Hôtel de chaîne sur l'Alameda.
+523|Face à la colline Santa Lucía.
+524|Hôtel dans un quartier commerçant de Providencia.
+525|À deux pas du métro.
+526|Hôtel-boutique dans une rue calme.
+527|Bon point de départ pour marcher.
+528|Hôtel à côté des bars de la Plaza Ñuñoa.
+529|Pour séjourner dans un quartier local.
+530|ñuñoa
+531|Hôtel de chaîne à Vitacura.
+532|Près du Parque Bicentenario.
+533|Hôtel de chaîne près de Parque Arauco.
+534|Pratique pour les voyages d'affaires.
+535|Hôtel de luxe à El Golf.
+536|Renseignez-vous sur les vues sur la cordillère.
+537|Hôtel de luxe et design sur Isidora Goyenechea.
+538|Quartier avec de nombreux restaurants.
+539|Hôtel de luxe avec de grands jardins.
+540|Il est à côté de Parque Arauco.
+541|Hôtel en hauteur avec vues sur Kennedy.
+542|Mieux vaut se déplacer en VTC.
+543|Almacén (épicerie) de quartier : eau, pain, boissons et l'essentiel.
+544|Prévoyez un peu d'espèces.
+545|produits de base
+546|Petit almacén (épicerie) à Bellavista pour les achats de dernière minute.
+547|Vérifiez les prix avant.
+548|Almacén (épicerie) à Matucana, près des musées de l'ouest.
+549|Bon endroit pour acheter de l'eau.
+550|Almacén (épicerie) du quartier Yungay.
+551|Demandez le pain du jour.
+552|Supérette, semblable à un grand almacén (épicerie).
+553|Pratique pour un achat rapide.
+554|Supérette, comme un almacén (épicerie) de passage.
+555|Pour un achat rapide.
+556|Supermarché de la chaîne Líder dans le centre.
+557|Achetez eau et nourriture à meilleur prix.
+558|Supermarché Santa Isabel en plein centre.
+559|Aux heures de pointe, il y a la queue.
+560|Supermarché Unimarc près de Lastarria.
+561|Supermarché Tottus dans le secteur de Barrio Italia.
+562|Supermarché Líder à Ñuñoa.
+563|Pratique pour préparer un pique-nique.
+564|Un grand supermarché de la chaîne Jumbo.
+565|Il propose un grand choix de vins.
+566|Le marché historique aux poissons et fruits de mer, avec une grande structure en fer.
+567|Regardez le toit avant de choisir où manger.
+568|Le grand marché de fruits et légumes de l'autre côté du Mapocho.
+569|Allez-y le matin et surveillez vos affaires.
+570|Immense marché d'objets d'occasion, d'antiquités et de tout.
+571|C'est le week-end : prévoyez des espèces.
+572|Petit marché de quartier à Providencia.
+573|Pour acheter des produits frais.
+574|Étals à côté du Parque Bustamante.
+575|Passez-y en traversant le parc à pied.
+576|Étals d'artisanat et de souvenirs face à la colline.
+577|Comparez avant d'acheter.
+578|Un petit village d'ateliers et d'artisans près d'une église ancienne.
+579|C'est au terminus de la ligne 1.
+580|Le grand centre commercial au pied de la tour.
+581|Il est bondé les jours de pluie.
+582|Vaste centre commercial à Las Condes.
+583|Il a une sortie vers le Parque Araucano.
+584|Centre commercial sur les hauteurs de la ville.
+585|La rue des marques de luxe et des galeries de Vitacura.
+586|Vaut le coup d'œil même sans acheter.
+587|Caviste avec une grande sélection de vins chiliens, y compris haut de gamme.
+588|Demandez comment transporter des bouteilles en avion.
+589|Centre commercial traditionnel de Las Condes.
+590|Plus petit et facile à parcourir.
+591|Magasins d'usine de marques au nord-ouest.
+592|Mieux vaut y aller en voiture.
+593|Centre commercial de marques haut de gamme sur Nueva Costanera.
+594|Combinez avec un restaurant du quartier.
+595|L'hippodrome traditionnel, aux tribunes historiques.
+596|Vérifiez les jours de courses.
+597|La piste en sable du nord de la ville.
+598|Consultez le calendrier des courses.
+599|La principale enceinte sportive du pays, à Ñuñoa.
+600|Pour les matchs de la sélection, achetez à l'avance.
+601|Le stade de Colo-Colo, l'un des clubs les plus populaires du Chili.
+602|Les jours de derby, soyez prudent.
+603|Colo-Colo
+604|Monter la colline à pied ou à vélo est l'exercice classique de la ville.
+605|En été, partez tôt.
+606|Sentiers de montagne à la lisière est de la ville.
+607|Emportez de l'eau, des vêtements chauds et signalez votre itinéraire.
+608|La colline la plus reconnaissable de l'est, avec une montée exigeante.
+609|C'est pour ceux qui randonnent déjà en montagne.
+610|Un grand parc à La Reina, idéal pour courir et faire du vélo.
+611|Il y a beaucoup de monde le dimanche.
+612|Piscine publique au sommet de la colline San Cristóbal.
+613|Ouverte pendant la saison chaude.
+614|Centre municipal avec piscine et activités.
+615|Demandez le pass à la journée.
+616|Mur d'escalade de type bloc.
+617|Prévoyez des vêtements confortables.
+618|Terrains de padel près de Bellavista.
+619|Réservez le terrain.
+620|padel
+621|Club de golf traditionnel.
+622|Skier à peu de distance de la ville, en saison hivernale.
+623|Louez le matériel et réservez le transport.
+624|Pistes de ski dans la cordillère.
+625|Seulement en hiver, avec de la neige.
+626|Club de polo et d'équitation à Vitacura.
+627|Vérifiez quelles activités acceptent les visiteurs.
+628|équitation
+629|Le stade de l'Universidad Católica, au pied de la cordillère.
+630|Prévoyez le retour : c'est en hauteur.
+631|Universidad Católica
+632|Des rues fermées aux voitures pour faire du vélo, du roller ou courir.
+633|C'est le dimanche : confirmez le parcours.
+634|Descentes en raft sur le fleuve Maipo avec des guides.
+635|Choisissez un opérateur agréé et emportez des vêtements de rechange.
+636|Le grand théâtre de la ville pour l'opéra, le ballet et les concerts.
+637|Les meilleures places de parterre partent vite : achetez à l'avance.
+638|Un musée des sciences conçu pour toucher et expérimenter.
+639|Pendant les vacances, allez-y tôt.
+640|Le parc d'attractions du Parque O'Higgins, avec des manèges pour tous les âges.
+641|Consultez le calendrier : il n'ouvre pas tous les jours.
+642|Le zoo sur les flancs de la colline San Cristóbal.
+643|Il y a des pentes : portez des chaussures confortables.
+644|Un grand parc populaire avec des espaces pour courir, jouer et pique-niquer.
+645|Pendant les Fiestas Patrias (fêtes nationales), il se remplit de fondas (guinguettes).
+646|La salle couverte du Parque O'Higgins où jouent les grands artistes.
+647|Partez en avance : il y a foule.
+648|salle couverte
+649|Foires, expositions et spectacles dans l'ancienne gare.
+650|Consultez la programmation avant d'y aller.
+651|Salle de cinéma d'auteur.
+652|La cinémathèque, sous La Moneda, avec du cinéma chilien et des cycles.
+653|Combinez avec les expositions.
+654|Petit cinéma très apprécié de Lastarria.
+655|Prenez ensuite un verre dans le quartier.
+656|Théâtre avec concerts et pièces.
+657|Achetez à l'avance.
+658|Théâtre de Providencia avec des concerts.
+659|Consultez le programme.
+660|Centre culturel avec théâtre et expositions.
+661|Il est près du Museo de la Memoria.
+662|Une grande salle de concerts populaire.
+663|Partez en avance.
+664|La salle de l'orchestre national.
+665|Les représentations affichent complet.
+666|symphonique
+667|Salles d'illusions d'optique pour jouer et prendre des photos.
+668|Amusant par temps de pluie.
+669|Sculptures sur la pelouse au bord de la rivière.
+670|Pour que les enfants courent un moment.
+671|Parc de quartier avec aire de jeux.
+672|Pause tranquille avec les enfants.
+673|Tour ed esperienze
+674|Ostelli e hotel
+675|Centro storico
+676|Hotel di fascia alta.
+677|L'essenziale se hai una sola giornata.
+678|Giorno 1 · mattina
+679|Giorno 1 · mezzogiorno
+680|Giorno 1 · pomeriggio
+681|Giorno 2 · mattina
+682|Giorno 2 · pomeriggio
+683|Giorno 2 · tramonto
+684|Giorno 3 · mattina
+685|Giorno 3 · pomeriggio
+686|Il meglio senza spendere in biglietti.
+687|Una giornata pensata per i bambini.
+688|Dove trovarla
+689|Metro
+690|Ora di punta
+691|Aeroporto
+692|Ambulanza (SAMU)
+693|Mangiare come la gente del posto
+694|Frutti di mare
+695|Clima
+696|Sole forte
+697|Sito ufficiale dell'aeroporto
+698|Uno degli operatori di telefonia mobile del Paese
+699|Un altro degli operatori di telefonia mobile
+700|La cosa più facile è una eSIM da viaggio comprata prima di partire: sei connesso appena atterri.
+701|C'è il wifi in molti caffè e hotel.
+702|Metro, autobus, aeroporto e app
+703|Nell'ora di punta la metro è affollatissima: se puoi, viaggia in un altro momento.
+704|Metro, autobus, aeroporto e taxi
+705|Taxi e auto con conducente. Vedi il prezzo prima di ordinare.
+706|Auto con conducente e taxi, con prezzo chiuso prima di ordinare.
+707|Auto con autista e taxi, di solito la più economica.
+708|Percorsi in metro, autobus e a piedi.
+709|Per comunicare
+710|Chiusure, cortei e forti piogge nelle notizie del giorno.
+711|⭐ In evidenza della settimana. Per altre idee, guarda le agende ufficiali: conferma prima di andare.
+712|Che bello!
+713|Per chiedere il conto
+714|🛬 Come arrivare dall'aeroporto al tuo alloggio
+715|🛂 Ingresso: cosa ti serve in base al passaporto
+716|Aiuto ai turisti
+717|Polizia
+718|Ospedali
+719|Consolati
+720|Aeroporti e stazioni
+721|Ambasciata d'Argentina
+722|Ambasciata del Brasile
+723|Ambasciata dell'Uruguay
+724|Ambasciata di Spagna
+725|Ambasciata d'Italia
+726|Ambasciata di Francia
+727|Ambasciata di Germania
+728|Controlla l'indirizzo sul sito ufficiale prima di andare.
+729|Ambasciata del Portogallo
+730|Ambasciata degli Stati Uniti
+731|Ambasciata del Regno Unito
+732|Ambasciata di Cina
+733|Ambasciata del Giappone
+734|Ambasciata del Canada
+735|Ambasciata della Colombia
+736|Ambasciata del Perù
+737|Ambasciata del Messico
+738|Farmacie vicine, sulla mappa.
+739|Cerca le ambasciate sulla mappa.
+740|Alimentari
+741|Bagno
+742|Topo da museo
+743|Musei e arte
+744|Di quartiere in quartiere
+745|3 quartieri o strade
+746|Quartieri e strade
+747|Di mercato in mercato
+748|2 mercati
+749|Mercati e fiere
+750|Comprare una eSIM da viaggio o attivare il roaming
+751|Scaricare questa guida prima di partire
+752|I classici della città
+753|Quartieri da girare a piedi
+754|Mercati
+755|Gite di un giorno
+756|sci
+757|centro commerciale
+758|La gara chiude le strade per buona parte della mattina.
+759|Fine giugno
+760|Emergenze
+761|Medicinali
+762|Prima di viaggiare con dei farmaci, consulta il sito ufficiale del governo e della tua ambasciata.
+763|Viaggia con un'assicurazione che copra le cure mediche all'estero.
+764|La guida include luoghi verificati, ognuno indicato sulla mappa.
+765|Usiamo livelli ($ - $$$$) invece di importi perché i prezzi cambiano spesso. In molti luoghi il livello è una stima, e viene indicato.
+766|Piazze, chiese e monumenti
+767|Prenota in alta stagione.
+768|casa museo
+769|stazione
+770|Ottocento
+771|Parchi e natura
+772|caffè
+773|arte contemporanea
+774|artigianato
+775|Verifica i giorni di apertura.
+776|Guarda il menù prima di sederti.
+777|Prenotate se siete in gruppo.
+778|Conviene prenotare.
+779|Prenota con molto anticipo.
+780|Prenota prima.
+781|Vestitevi in modo curato.
+782|Prenotate, soprattutto la sera.
+783|Club e musica dal vivo
+784|dal vivo
+785|Controlla il programma.
+786|Strade e piazze di notte
+787|Terrazze e bar d'albergo
+788|Ideale per il tramonto.
+789|Passeggiate e tour
+790|guida
+791|Nel fine settimana c'è fila: vai presto.
+792|funivia
+793|Prenotate la visita.
+794|Vacci di giorno.
+795|arte urbana
+796|Città e borghi
+797|montagna
+798|parco nazionale
+799|Ostelli
+800|In estate prenota.
+801|Hotel
+802|Hotel di lusso
+803|Porta la tua borsa.
+804|Negozi, artigianato e centri commerciali
+805|Calcola il tempo per arrivarci.
+806|Stadi ed eventi sportivi
+807|ippodromo
+808|Sport da praticare
+809|Chiedi se accettano ospiti esterni.
+810|Cinema e spettacoli
+811|Parchi e musei per bambini
+812|parco divertimenti
+813|zoo
+814|spettacoli
+815|Guarda il cartellone.

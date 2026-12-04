@@ -55,3 +55,4 @@ Oggi ({1}) no: di solito chiude il {2}.
 1 $1 ≈ $2 dollari di Hong Kong
 1 $1 ≈ $2 ringgit
 1 $1 ≈ $2 corone ceche
+1 $1 ≈ $2 pesos cileni

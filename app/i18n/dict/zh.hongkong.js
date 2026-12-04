@@ -378,7 +378,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Bar en la terraza del edificio H Zentre, con vista al puerto.": "H Zentre大厦天台酒吧，可观海港景色。",
 "bar en altura": "高空酒吧",
 "La coctelería del hotel Four Seasons, muy reconocida en las listas de bares de Asia.": "四季酒店的鸡尾酒吧，在亚洲酒吧榜单上备受认可。",
-"Reservá si vas en grupo.": "结伴前往请提前订位。",
 "El bar de jazz del hotel Rosewood, con música en vivo.": "瑰丽酒店的爵士酒吧，有现场演奏。",
 "Es solo para mayores de 18.": "仅限18岁以上人士。",
 "Un bar en Central y Sheung Wan, sobre Wing Wah Lane para tomar algo de noche.": "位于中环及上环荣华里的酒吧，适合晚上小酌。",
