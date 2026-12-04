@@ -8,6 +8,7 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 
 ## Últimos cambios
 
+- 04/12 · #321 · Selector de destino del globo rediseñado para muchas ciudades: abajo un panel con buscador (ciudad o país), pestañas por continente que giran el globo y tarjetas con bandera que se deslizan de costado. Al buscar o girar el globo con el dedo, la lista acompaña.
 - 04/12 · #316 · Santiago de Chile, ciudad 26: 232 lugares con los niveles de precio completos, kioscos y supermercados, ayuda y consulados, 111 fotos, identidad visual e intro y los 8 idiomas.
 - 04/12 · #314 · Viena, ciudad 25: 264 lugares con los niveles de precio completos, kioscos y supermercados, ayuda y consulados, 64 fotos, identidad visual e intro y los 8 idiomas.
 - 04/12 · #312 · Praga, ciudad 24: 239 lugares con los niveles de precio completos, kioscos y supermercados, ayuda y consulados, 95 fotos, identidad visual e intro y los 8 idiomas.
@@ -17,7 +18,6 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 - 03/12 · #304 · Hoy en Nueva York suma los eventos públicos de los parques de la Ciudad (NYC Parks, datos abiertos: arte, historia, recorridos, naturaleza, fiestas), y los avisos automáticos suman los desfiles y carreras del día que cortan calles en Manhattan o Brooklyn. Todo se actualiza cada hora al publicar.
 - 03/12 · #302 · Avisos automáticos: al publicar (ahora cada hora) se arman solos avisos de clima fuerte para todas las ciudades (Open-Meteo), alertas oficiales naranja y roja (MeteoAlarm en 8 ciudades de Europa, servicio meteorológico de EE. UU. en Nueva York) y cortes o demoras graves del metro de Londres (TfL) y Nueva York (MTA). Salen como cartel en Inicio e Info, traducidos, y vencen solos. Script: herramientas/armar-avisos.ps1.
 - 03/12 · #296 · Hong Kong, ciudad 21: 221 lugares (imperdibles, comer, noche, hoteles, mercados, kioscos, supermercados, islas, senderos), niveles de precio completos, ayuda y consulados, 124 fotos, diseño e intro propios y los 8 idiomas.
-- 03/12 · #297 · Apps útiles: los traductores (Google Traductor, Papago, Pleco, DeepL) quedan en su propio grupo "Para traducir", separados de WhatsApp y LINE; Google Traductor se suma en Ámsterdam, Lisboa, Londres, París, Río y Roma y explica que sirve para hablar con quien no habla tu idioma.
 
 ## Decidido
 
