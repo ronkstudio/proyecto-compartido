@@ -77,3 +77,14 @@ De dónde sale cada dato de Madrid en la guía. Revisado entre el 17 y el 18/11/
 ## Kioscos, almacenes y supermercados (tarjeta #265, 4/12/2026)
 
 Salen de OpenStreetMap (buscador Nominatim, comercios con shop=convenience, kiosk y supermarket) alrededor de las zonas turísticas de la guía. Se eligieron los que tienen nombre y dirección, se dejaron afuera puestos de diarios, mayoristas y comercios especializados (carnicerías, vinotecas, dietéticas). No se escriben horarios: los que en OpenStreetMap figuran abiertos hasta tarde llevan el consejo de confirmar el horario en Google Maps.
+
+## Opciones por precio (tarjeta #349, 4/12/2026)
+
+Se sumaron 19 lugares. La ciudad pasa de 220 (tope orientativo); no se borró ninguno.
+
+- Webs leídas el 4/12/2026: mercadodemotores.es, guitarrasramirez.com/es/contacto, preciadoshotel.com, golfnegralejo.com, madridfly.com, globosboreal.com, safarimadrid.com, puydufouespana.com, madridcitytourism.com (Parque Juan Carlos I y Parque Lineal del Manzanares).
+- Wikivoyage en inglés (Madrid y sus distritos): Casa Loewe, Fundación Juan March.
+- Wikipedia en español: plazas de Chueca, de la Paja, de Olavide y de las Comendadoras, Embalse de San Juan, Hayedo de Montejo, La Pedriza.
+- Ubicaciones: OpenStreetMap (Nominatim) y, para La Pedriza y el embalse, las coordenadas de Wikipedia; el globo usa el punto de Segovia ya cargado.
+- Sin fuente suficiente quedan: imperdibles $$$; noche $$$$; tours gratis, $, $$$ y $$$$; excursiones $$$ y $$$$; compras $$$; deporte $$$ y $$$$; entretenimiento gratis y $$$$.
+- Las visitas al Congreso y al Senado no se cargaron: sus páginas no dejaron leerse.
