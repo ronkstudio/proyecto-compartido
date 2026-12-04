@@ -33,3 +33,7 @@ Todas leídas el 3/12/2026.
 - Embajada del Perú: OpenStreetMap. Módulo turístico del Templo Mayor (Plaza Seminario): folleto de mexicocity.cdmx.gob.mx, visto en el buscador.
 - Rappi: App Store 984044296 y Google Play com.grability.rappi.
 - Autos: avis.mx, sixt.com.mx, alamo.com.mx (abren).
+
+## Estaciones (#337)
+
+- OpenStreetMap (Overpass, relaciones de metro, tren y tranvía y sus paradas), consultado el 4/12/2026.

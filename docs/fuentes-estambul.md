@@ -23,3 +23,7 @@ Pendiente: webs oficiales (istanbul.goturkiye.com, IBB, Metro Istanbul, evisa.go
 
 - Estados Unidos: no se pudo verificar la dirección (tr.usembassy.gov rechaza programas y las búsquedas dan dos direcciones distintas). Va como búsqueda en Canales.
 - Perú ya estaba como consulado honorario; el control no lo reconocía.
+
+## Estaciones (#337)
+
+- OpenStreetMap (Overpass, relaciones de metro, tren y tranvía y sus paradas), consultado el 4/12/2026.

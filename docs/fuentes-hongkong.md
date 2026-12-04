@@ -22,3 +22,7 @@ Todo leído el 3/12/2026. Sin precios ni horarios exactos; el nivel de precio es
 - Apps: búsqueda de iTunes (tienda de Hong Kong) y Google Play (paquete confirmado).
 - Aerolíneas, aeropuerto, metro, operadoras y agencias de auto: webs oficiales.
 - hksevens.com (Sevens: abril de 2027), Wiktionary 士多 (si-do, tienda chica), Wikipedia "Module:Adjacent_stations/MTR" (colores de las líneas).
+
+## Estaciones (#337)
+
+- OpenStreetMap (Overpass, relaciones de metro, tren y tranvía y sus paradas), consultado el 4/12/2026.

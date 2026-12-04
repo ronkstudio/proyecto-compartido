@@ -18,3 +18,7 @@ Todas leídas el 2/12/2026.
 - Webs oficiales: Argentina (eearb.cancilleria.gob.ar), Chile (chile.gob.cl/emiratos-arabes-unidos), España (exteriores.gob.es/Embajadas/AbuDhabi), Italia (consdubai.esteri.it: consulado en Dubái).
 - Colombia y Perú: la lista oficial no muestra la dirección y sus webs no se pudieron leer. Van como búsqueda en Canales. Perú figura con embajada en Abu Dabi y consulado en Dubái.
 - Ubicaciones: OpenStreetMap, por calle o barrio (aproximadas). La del consulado de Italia es la de la torre.
+
+## Estaciones (#337)
+
+- OpenStreetMap (Overpass, relaciones de metro, tren y tranvía y sus paradas), consultado el 4/12/2026.
