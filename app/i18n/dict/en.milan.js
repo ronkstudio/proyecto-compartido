@@ -412,7 +412,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Recorrido por el estadio y su museo del Milan y el Inter.": "A tour of the stadium and its AC Milan and Inter museum.",
 "No hay visitas igual los días de partido.": "Tours don't run the same way on match days.",
 "Una cena arriba de un tranvía histórico que recorre la ciudad.": "Dinner aboard a historic tram that travels around the city.",
-"Reservá con anticipación en su web.": "Book in advance on their website.",
 "Salidas privadas por el lago de Como en lanchas clásicas o eléctricas.": "Private outings on Lake Como in classic or electric boats.",
 "Reservá antes y confirmá el punto de embarque.": "Book ahead and confirm the boarding point.",
 "El aeroclub de Como ofrece un vuelo de prueba sobre el lago.": "The Como Aero Club offers a trial flight over the lake.",

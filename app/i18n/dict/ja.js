@@ -2492,6 +2492,7 @@ window.I18N_FULL = {
 "pub irlandés": "アイリッシュパブ",
 "en vivo": "生演奏",
 "Vestite bien.": "きちんとした服装で。",
+"Reservá con anticipación en su web.": "公式サイトで早めに予約しましょう。",
 "clásicos": "定番",
 "Lagos": "湖",
 "Ciudades y pueblos": "都市と町",
