@@ -192,5 +192,12 @@ window.CITY_COORDS.amsterdam = {
   "ekoplaza-weteringschans": [52.36013, 4.88923],
   "dirk-tweede-nassaustraat": [52.38256, 4.87787],
   "lidl-hemonylaan": [52.35791, 4.90151],
-  "albert-heijn-van-baerlestraat": [52.35721, 4.87978]
+  "albert-heijn-van-baerlestraat": [52.35721, 4.87978],
+  "museo-de-la-pianola-pianola-museum": [52.37862, 4.88363],
+  "ciel-bleu": [52.34862, 4.89320],
+  "gassan-diamonds-visita-a-la-fabrica": [52.36956, 4.90401],
+  "amsterdam-jewel-cruises": [52.37295, 4.88829],
+  "citizenm-amsterdam-south": [52.34191, 4.87596],
+  "royal-coster-diamonds": [52.35947, 4.88279],
+  "rialto-de-pijp": [52.35299, 4.89394]
 };

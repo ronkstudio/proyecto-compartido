@@ -2524,6 +2524,7 @@ window.I18N_FULL = {
 "Calculá el viaje.": "Allow for travel time.",
 "Cines": "Cinemas",
 "cine de autor": "art-house cinema",
+"cine de barrio": "neighborhood cinema",
 "Milan": "Milan",
 "Inter": "Inter",
 "astronomía": "astronomy",

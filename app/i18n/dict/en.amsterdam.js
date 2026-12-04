@@ -752,5 +752,19 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Siguiendo el río Amstel hacia el sur, en pocos minutos pasás de la ciudad al campo: molinos, vacas y el pueblo de Ouderkerk aan de Amstel.": "Following the Amstel river south, in a few minutes you go from city to countryside: windmills, cows and the village of Ouderkerk aan de Amstel.",
 "Es plano y tiene bicisenda todo el camino. Llevá agua y algo de abrigo por el viento.": "It's flat with a bike lane all the way. Bring water and something warm against the wind.",
 "Tienda chica o avondwinkel (almacén de noche): bebidas, snacks y lo básico hasta tarde.": "Small shop or avondwinkel (late-night store): drinks, snacks and the basics until late.",
-"Albert Heijn y Jumbo tienen comida lista para llevar, ideal para un almuerzo rápido.": "Albert Heijn and Jumbo have ready-to-eat food, great for a quick lunch."
+"Albert Heijn y Jumbo tienen comida lista para llevar, ideal para un almuerzo rápido.": "Albert Heijn and Jumbo have ready-to-eat food, great for a quick lunch.",
+"Un museo chico dedicado a las pianolas, los pianos que tocan solos, con visitas en las que se las escucha funcionar.": "A small museum devoted to pianolas, pianos that play by themselves, with visits where you hear them working.",
+"Abre pocos días por semana: mirá su web antes de ir.": "It opens only a few days a week: check its website before going.",
+"Alta cocina en el piso 23 del Hotel Okura, con menús de varios pasos y vista a la ciudad.": "Fine dining on the 23rd floor of Hotel Okura, with multi-course menus and views over the city.",
+"Reservá con tiempo. Suele cerrar domingos y lunes.": "Book well ahead. It is usually closed on Sundays and Mondays.",
+"Visita guiada sin cargo a una fábrica de diamantes, donde explican cómo se cortan y qué se mira en cada piedra.": "A free guided tour of a diamond factory, where they explain how stones are cut and what to look for in each one.",
+"Conviene reservar online. La visita es gratis, las joyas no.": "It is best to book online. The tour is free; the jewellery is not.",
+"Cena a la carta a bordo de un barco antiguo mientras recorre los canales, con mesa propia junto a la ventana.": "An à la carte dinner aboard a historic boat cruising the canals, with your own table by the window.",
+"Reservá antes. No admiten menores de 16 y se sube por escaleras.": "Book ahead. Under-16s are not admitted and you board via stairs.",
+"Hotel de diseño de habitaciones compactas en la zona sur, cerca de los negocios del barrio Zuid.": "A design hotel with compact rooms in the south of the city, near the Zuid business district.",
+"Para el centro vas en tranvía o en metro.": "You get to the centre by tram or metro.",
+"Casa de diamantes que funciona desde 1840, con joyas y relojes, al lado de los museos.": "A diamond house operating since 1840, with jewellery and watches, next to the museums.",
+"Mirá y compará antes de comprar: son compras grandes.": "Look and compare before buying: these are big purchases.",
+"Un cine de barrio con películas de autor de todo el mundo.": "A neighbourhood cinema showing arthouse films from all over the world.",
+"Los subtítulos suelen ser en holandés: fijate el idioma de cada función.": "Subtitles are usually in Dutch: check the language of each screening."
 });

@@ -752,5 +752,19 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Siguiendo el río Amstel hacia el sur, en pocos minutos pasás de la ciudad al campo: molinos, vacas y el pueblo de Ouderkerk aan de Amstel.": "沿阿姆斯特尔河向南，几分钟就从城市到了乡间：风车、奶牛和阿姆斯特尔河畔奥德凯尔克村。",
 "Es plano y tiene bicisenda todo el camino. Llevá agua y algo de abrigo por el viento.": "路是平的，全程有自行车道。带上水和防风的衣服。",
 "Tienda chica o avondwinkel (almacén de noche): bebidas, snacks y lo básico hasta tarde.": "小商店或夜间杂货店（avondwinkel）：营业到很晚，有饮料、零食和日用品。",
-"Albert Heijn y Jumbo tienen comida lista para llevar, ideal para un almuerzo rápido.": "Albert Heijn 和 Jumbo 有现成的外带食品，适合快速吃个午餐。"
+"Albert Heijn y Jumbo tienen comida lista para llevar, ideal para un almuerzo rápido.": "Albert Heijn 和 Jumbo 有现成的外带食品，适合快速吃个午餐。",
+"Un museo chico dedicado a las pianolas, los pianos que tocan solos, con visitas en las que se las escucha funcionar.": "一座专门收藏自动钢琴的小博物馆，参观时可以听到它们自动演奏。",
+"Abre pocos días por semana: mirá su web antes de ir.": "每周只开放几天，去之前请查看官网。",
+"Alta cocina en el piso 23 del Hotel Okura, con menús de varios pasos y vista a la ciudad.": "位于大仓酒店23层的高级餐厅，提供多道式套餐，可俯瞰城市。",
+"Reservá con tiempo. Suele cerrar domingos y lunes.": "请提前预订。周日和周一通常休息。",
+"Visita guiada sin cargo a una fábrica de diamantes, donde explican cómo se cortan y qué se mira en cada piedra.": "免费导览参观钻石工厂，讲解钻石如何切割以及怎样鉴赏每一颗。",
+"Conviene reservar online. La visita es gratis, las joyas no.": "建议网上预订。参观免费，珠宝可不免费。",
+"Cena a la carta a bordo de un barco antiguo mientras recorre los canales, con mesa propia junto a la ventana.": "在古董游船上边游运河边享用单点晚餐，每桌靠窗。",
+"Reservá antes. No admiten menores de 16 y se sube por escaleras.": "请提前预订。不接待16岁以下，上下船需走楼梯。",
+"Hotel de diseño de habitaciones compactas en la zona sur, cerca de los negocios del barrio Zuid.": "位于城南的设计酒店，客房紧凑，靠近南区商务区。",
+"Para el centro vas en tranvía o en metro.": "去市中心可乘有轨电车或地铁。",
+"Casa de diamantes que funciona desde 1840, con joyas y relojes, al lado de los museos.": "自1840年经营至今的钻石世家，出售珠宝和腕表，就在博物馆旁。",
+"Mirá y compará antes de comprar: son compras grandes.": "购买前多看多比较，这可是大额消费。",
+"Un cine de barrio con películas de autor de todo el mundo.": "放映世界各地艺术电影的社区影院。",
+"Los subtítulos suelen ser en holandés: fijate el idioma de cada función.": "字幕通常为荷兰语，请留意每场的语言。"
 });

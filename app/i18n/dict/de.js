@@ -2524,6 +2524,7 @@ window.I18N_FULL = {
 "Calculá el viaje.": "Plan die Anfahrt ein.",
 "Cines": "Kinos",
 "cine de autor": "Arthouse-Kino",
+"cine de barrio": "Kiezkino",
 "Milan": "Milan",
 "Inter": "Inter",
 "astronomía": "Astronomie",

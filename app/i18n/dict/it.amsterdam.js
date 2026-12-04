@@ -752,5 +752,19 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Siguiendo el río Amstel hacia el sur, en pocos minutos pasás de la ciudad al campo: molinos, vacas y el pueblo de Ouderkerk aan de Amstel.": "Seguendo l'Amstel verso sud, in pochi minuti passi dalla città alla campagna: mulini, mucche e il paese di Ouderkerk aan de Amstel.",
 "Es plano y tiene bicisenda todo el camino. Llevá agua y algo de abrigo por el viento.": "È pianeggiante e c'è la ciclabile per tutto il percorso. Porta acqua e qualcosa di caldo per il vento.",
 "Tienda chica o avondwinkel (almacén de noche): bebidas, snacks y lo básico hasta tarde.": "Negozietto o avondwinkel (alimentari serale): bevande, snack e il necessario fino a tardi.",
-"Albert Heijn y Jumbo tienen comida lista para llevar, ideal para un almuerzo rápido.": "Albert Heijn e Jumbo hanno cibo pronto da portare via, ideale per un pranzo veloce."
+"Albert Heijn y Jumbo tienen comida lista para llevar, ideal para un almuerzo rápido.": "Albert Heijn e Jumbo hanno cibo pronto da portare via, ideale per un pranzo veloce.",
+"Un museo chico dedicado a las pianolas, los pianos que tocan solos, con visitas en las que se las escucha funcionar.": "Un piccolo museo dedicato alle pianole, pianoforti che suonano da soli, con visite in cui si sentono in funzione.",
+"Abre pocos días por semana: mirá su web antes de ir.": "Apre pochi giorni alla settimana: controllate il sito prima di andare.",
+"Alta cocina en el piso 23 del Hotel Okura, con menús de varios pasos y vista a la ciudad.": "Alta cucina al 23º piano dell'Hotel Okura, con menu a più portate e vista sulla città.",
+"Reservá con tiempo. Suele cerrar domingos y lunes.": "Prenotate con anticipo. Di solito è chiuso la domenica e il lunedì.",
+"Visita guiada sin cargo a una fábrica de diamantes, donde explican cómo se cortan y qué se mira en cada piedra.": "Visita guidata gratuita a una fabbrica di diamanti, dove spiegano come si tagliano e cosa osservare in ogni pietra.",
+"Conviene reservar online. La visita es gratis, las joyas no.": "Conviene prenotare online. La visita è gratuita, i gioielli no.",
+"Cena a la carta a bordo de un barco antiguo mientras recorre los canales, con mesa propia junto a la ventana.": "Cena alla carta a bordo di un battello d'epoca lungo i canali, con un tavolo riservato accanto al finestrino.",
+"Reservá antes. No admiten menores de 16 y se sube por escaleras.": "Prenotate. Non sono ammessi i minori di 16 anni e si sale per delle scale.",
+"Hotel de diseño de habitaciones compactas en la zona sur, cerca de los negocios del barrio Zuid.": "Un hotel di design con camere compatte nella zona sud, vicino al quartiere d'affari di Zuid.",
+"Para el centro vas en tranvía o en metro.": "Per il centro si va in tram o in metropolitana.",
+"Casa de diamantes que funciona desde 1840, con joyas y relojes, al lado de los museos.": "Una casa di diamanti attiva dal 1840, con gioielli e orologi, accanto ai musei.",
+"Mirá y compará antes de comprar: son compras grandes.": "Guardate e confrontate prima di comprare: sono acquisti importanti.",
+"Un cine de barrio con películas de autor de todo el mundo.": "Un cinema di quartiere con film d'autore da tutto il mondo.",
+"Los subtítulos suelen ser en holandés: fijate el idioma de cada función.": "I sottotitoli sono di solito in olandese: controllate la lingua di ogni spettacolo."
 });

@@ -752,5 +752,19 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Siguiendo el río Amstel hacia el sur, en pocos minutos pasás de la ciudad al campo: molinos, vacas y el pueblo de Ouderkerk aan de Amstel.": "アムステル川を南へたどれば、数分で街から田園へ。風車、牛、アウダーケルク・アーン・デ・アムステルの村。",
 "Es plano y tiene bicisenda todo el camino. Llevá agua y algo de abrigo por el viento.": "平坦で、ずっと自転車道がある。水と風よけの上着を持って。",
 "Tienda chica o avondwinkel (almacén de noche): bebidas, snacks y lo básico hasta tarde.": "小さな店やアーフォントウィンケル（夜間営業の食料品店）：夜遅くまで飲み物、お菓子、日用品がそろう。",
-"Albert Heijn y Jumbo tienen comida lista para llevar, ideal para un almuerzo rápido.": "Albert Heijn や Jumbo には持ち帰りの総菜があり、手早い昼食にぴったり。"
+"Albert Heijn y Jumbo tienen comida lista para llevar, ideal para un almuerzo rápido.": "Albert Heijn や Jumbo には持ち帰りの総菜があり、手早い昼食にぴったり。",
+"Un museo chico dedicado a las pianolas, los pianos que tocan solos, con visitas en las que se las escucha funcionar.": "自動で演奏するピアノ「ピアノラ」の小さな博物館で、実際の演奏を聴きながら見学できます。",
+"Abre pocos días por semana: mirá su web antes de ir.": "開館は週に数日だけなので、行く前に公式サイトで確認しましょう。",
+"Alta cocina en el piso 23 del Hotel Okura, con menús de varios pasos y vista a la ciudad.": "ホテルオークラ23階の高級レストランで、コース料理と街の眺めを楽しめます。",
+"Reservá con tiempo. Suele cerrar domingos y lunes.": "早めに予約を。日曜と月曜はたいてい休みです。",
+"Visita guiada sin cargo a una fábrica de diamantes, donde explican cómo se cortan y qué se mira en cada piedra.": "ダイヤモンド工場の無料ガイドツアーで、カットの方法や石の見方を教えてもらえます。",
+"Conviene reservar online. La visita es gratis, las joyas no.": "オンライン予約がおすすめです。見学は無料ですが、宝石は有料です。",
+"Cena a la carta a bordo de un barco antiguo mientras recorre los canales, con mesa propia junto a la ventana.": "運河を巡るアンティーク船でアラカルトの夕食を。窓際の専用テーブルが用意されます。",
+"Reservá antes. No admiten menores de 16 y se sube por escaleras.": "事前に予約を。16歳未満は乗船できず、乗り降りは階段です。",
+"Hotel de diseño de habitaciones compactas en la zona sur, cerca de los negocios del barrio Zuid.": "市の南部にあるデザインホテル。コンパクトな客室で、ビジネス街のザウド地区に近い立地です。",
+"Para el centro vas en tranvía o en metro.": "中心部へはトラムか地下鉄で行けます。",
+"Casa de diamantes que funciona desde 1840, con joyas y relojes, al lado de los museos.": "1840年から続くダイヤモンドの老舗で、宝飾品や時計を扱います。美術館のすぐそばです。",
+"Mirá y compará antes de comprar: son compras grandes.": "高額な買い物なので、よく見比べてから決めましょう。",
+"Un cine de barrio con películas de autor de todo el mundo.": "世界各国のアート系映画を上映する街の映画館です。",
+"Los subtítulos suelen ser en holandés: fijate el idioma de cada función.": "字幕はたいていオランダ語です。上映ごとの言語を確認しましょう。"
 });

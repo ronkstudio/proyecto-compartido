@@ -2524,6 +2524,7 @@ window.I18N_FULL = {
 "Calculá el viaje.": "移動時間を見込んで。",
 "Cines": "映画館",
 "cine de autor": "アート系映画",
+"cine de barrio": "街の映画館",
 "Milan": "ACミラン",
 "Inter": "インテル",
 "astronomía": "天文学",
