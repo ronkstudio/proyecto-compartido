@@ -2393,6 +2393,7 @@ window.I18N_FULL = {
 "Tiendas, artesanías y centros comerciales": "Geschäfte, Kunsthandwerk und Einkaufszentren",
 "Llevá billetes chicos.": "Nehmen Sie kleine Scheine mit.",
 "Estadios y espectáculos deportivos": "Stadien und Sportveranstaltungen",
+"lucha libre": "Lucha Libre (mexikanisches Wrestling)",
 "olímpico": "olympisch",
 "Deporte para practicar": "Sport zum Mitmachen",
 "Los fines de semana conviene reservar.": "Am Wochenende sollte man reservieren.",

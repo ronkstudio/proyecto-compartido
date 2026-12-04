@@ -2393,6 +2393,7 @@ window.I18N_FULL = {
 "Tiendas, artesanías y centros comerciales": "Shops, handicrafts and shopping malls",
 "Llevá billetes chicos.": "Carry small bills.",
 "Estadios y espectáculos deportivos": "Stadiums and sporting events",
+"lucha libre": "lucha libre (Mexican wrestling)",
 "olímpico": "Olympic",
 "Deporte para practicar": "Sports to practice",
 "Los fines de semana conviene reservar.": "On weekends it's best to book.",
