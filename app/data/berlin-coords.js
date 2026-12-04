@@ -363,5 +363,14 @@ window.CITY_COORDS.berlin = {
   "lidl-prenzlauer-allee": [52.53629, 13.42293],
   "hit-ullrich": [52.50601, 13.33103],
   "aldi-rudersdorfer-stra-e": [52.51109, 13.44555],
-
+  "oranienstra-e": [52.50091, 13.42065],
+  "oderberger-stra-e": [52.53819, 13.41071],
+  "helmholtzplatz": [52.54302, 13.41903],
+  "warschauer-stra-e": [52.51031, 13.45141],
+  "memorial-de-la-resistencia-visita-guiada": [52.50760, 13.36299],
+  "conciertos-de-la-escuela-de-musica-hanns-eisler": [52.51351, 13.39086],
+  "kpm-la-manufactura-real-de-porcelana": [52.51503, 13.33296],
+  "weltballon-el-globo-mirador": [52.50793, 13.38612],
+  "tour-en-segway-por-berlin": [52.52496, 13.38650],
+  "vuelo-en-helicoptero-sobre-berlin": [52.58862, 13.91081]
 };
