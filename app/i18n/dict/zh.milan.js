@@ -234,7 +234,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Pintura y escultura, sobre todo del siglo XIX, en una villa con jardín.": "带花园的别墅内陈列绘画与雕塑，以19世纪作品为主。",
 "El jardín es un buen descanso.": "花园是歇脚的好地方。",
 "Una villa de los años treinta con jardín y pileta.": "一座带花园和泳池的1930年代别墅。",
-"Plazas y calles": "广场与街道",
 "El pasaje techado con cúpula de vidrio que une el Duomo con la Scala.": "带玻璃穹顶的拱廊，连接米兰大教堂与斯卡拉歌剧院。",
 "Pasá temprano para verla sin tanta gente.": "趁早前往，人少好观赏。",
 "La plaza central de la ciudad, frente a la catedral.": "大教堂前的城市中心广场。",

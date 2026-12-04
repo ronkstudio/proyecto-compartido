@@ -636,7 +636,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Reservá con anticipación desde su web y preguntá si alquilan equipo.": "Book in advance on its website and ask whether they rent equipment.",
 "Un puerto deportivo (marina) en la costa asiática del Mármara, para embarcaciones deportivas.": "A marina on the Asian coast of the Marmara, for pleasure boats.",
 "Si querés navegar, buscá en su web los servicios que ofrecen a visitantes.": "If you want to sail, look on its website for the services it offers visitors.",
-"náutica": "boating",
 "Un puerto deportivo (marina) sobre el Bósforo, en el barrio de Tarabya.": "A marina on the Bosphorus, in the Tarabya neighborhood.",
 "Mirá en su web si ofrecen paseos o alquiler de embarcaciones.": "Check on its website whether they offer boat rides or boat rentals.",
 "Una de las grandes marinas deportivas de la costa asiática, en la bahía de Kalamış, con amarras para yates y veleros.": "One of the big marinas on the Asian coast, in the Kalamış bay, with moorings for yachts and sailboats.",

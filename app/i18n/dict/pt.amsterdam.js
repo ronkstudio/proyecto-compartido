@@ -764,7 +764,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Hotel de diseño de habitaciones compactas en la zona sur, cerca de los negocios del barrio Zuid.": "Hotel de design com quartos compactos na zona sul, perto do bairro de negócios Zuid.",
 "Para el centro vas en tranvía o en metro.": "Para o centro, vai-se de bonde ou metrô.",
 "Casa de diamantes que funciona desde 1840, con joyas y relojes, al lado de los museos.": "Casa de diamantes em atividade desde 1840, com joias e relógios, ao lado dos museus.",
-"Mirá y compará antes de comprar: son compras grandes.": "Olhe e compare antes de comprar: são compras altas.",
 "Un cine de barrio con películas de autor de todo el mundo.": "Um cinema de bairro com filmes de autor do mundo todo.",
 "Los subtítulos suelen ser en holandés: fijate el idioma de cada función.": "As legendas costumam ser em holandês: confira o idioma de cada sessão.",
 "Un hotel de la cadena citizenM en la zona sur, con cama grande y ducha tipo lluvia en las habitaciones.": "Um hotel da rede citizenM na zona sul, com cama grande e chuveiro tipo chuva nos quartos."

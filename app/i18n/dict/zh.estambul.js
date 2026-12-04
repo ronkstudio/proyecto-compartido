@@ -636,7 +636,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Reservá con anticipación desde su web y preguntá si alquilan equipo.": "请提前在其网站上预订，并询问是否出租装备。",
 "Un puerto deportivo (marina) en la costa asiática del Mármara, para embarcaciones deportivas.": "马尔马拉海亚洲沿岸的一座游艇码头（marina），供休闲船只停靠。",
 "Si querés navegar, buscá en su web los servicios que ofrecen a visitantes.": "如果想出海，请在其网站上查看为游客提供的服务。",
-"náutica": "航海",
 "Un puerto deportivo (marina) sobre el Bósforo, en el barrio de Tarabya.": "博斯普鲁斯海峡塔拉比亚街区的一座游艇码头（marina）。",
 "Mirá en su web si ofrecen paseos o alquiler de embarcaciones.": "请在其网站上查看是否提供乘船游览或租船服务。",
 "Una de las grandes marinas deportivas de la costa asiática, en la bahía de Kalamış, con amarras para yates y veleros.": "亚洲沿岸的大型游艇码头之一，位于卡拉穆什湾，设有游艇和帆船泊位。",

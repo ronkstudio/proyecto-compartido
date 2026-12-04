@@ -234,7 +234,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Pintura y escultura, sobre todo del siglo XIX, en una villa con jardín.": "Pintura e escultura, sobretudo do século XIX, em uma villa com jardim.",
 "El jardín es un buen descanso.": "O jardim é uma boa pausa.",
 "Una villa de los años treinta con jardín y pileta.": "Uma villa dos anos 30 com jardim e piscina.",
-"Plazas y calles": "Praças e ruas",
 "El pasaje techado con cúpula de vidrio que une el Duomo con la Scala.": "A galeria coberta com cúpula de vidro que liga o Duomo ao Scala.",
 "Pasá temprano para verla sin tanta gente.": "Passe cedo para vê-la com menos gente.",
 "La plaza central de la ciudad, frente a la catedral.": "A praça central da cidade, em frente à catedral.",

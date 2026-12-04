@@ -580,7 +580,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Centro municipal con piscina y actividades.": "プールとアクティビティのある公営センター。",
 "Preguntá por el pase por el día.": "1日利用券について聞いてみよう。",
 "Muro de escalada tipo boulder.": "ボルダリングのクライミングウォール。",
-"Llevá ropa cómoda.": "動きやすい服装で。",
 "Canchas de pádel cerca de Bellavista.": "Bellavista近くのパデルコート。",
 "pádel": "パデル",
 "Club de golf tradicional.": "伝統あるゴルフクラブ。",

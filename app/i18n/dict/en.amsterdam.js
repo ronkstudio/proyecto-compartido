@@ -764,7 +764,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Hotel de diseño de habitaciones compactas en la zona sur, cerca de los negocios del barrio Zuid.": "A design hotel with compact rooms in the south of the city, near the Zuid business district.",
 "Para el centro vas en tranvía o en metro.": "You get to the centre by tram or metro.",
 "Casa de diamantes que funciona desde 1840, con joyas y relojes, al lado de los museos.": "A diamond house operating since 1840, with jewellery and watches, next to the museums.",
-"Mirá y compará antes de comprar: son compras grandes.": "Look and compare before buying: these are big purchases.",
 "Un cine de barrio con películas de autor de todo el mundo.": "A neighbourhood cinema showing arthouse films from all over the world.",
 "Los subtítulos suelen ser en holandés: fijate el idioma de cada función.": "Subtitles are usually in Dutch: check the language of each screening.",
 "Un hotel de la cadena citizenM en la zona sur, con cama grande y ducha tipo lluvia en las habitaciones.": "A citizenM chain hotel in the south of the city, with a large bed and a rain shower in the rooms."

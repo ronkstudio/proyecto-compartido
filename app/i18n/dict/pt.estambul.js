@@ -636,7 +636,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Reservá con anticipación desde su web y preguntá si alquilan equipo.": "Reserve com antecedência pelo site e pergunte se alugam equipamento.",
 "Un puerto deportivo (marina) en la costa asiática del Mármara, para embarcaciones deportivas.": "Um porto esportivo (marina) na costa asiática do Mármara, para embarcações esportivas.",
 "Si querés navegar, buscá en su web los servicios que ofrecen a visitantes.": "Se quiser navegar, procure no site os serviços que oferecem a visitantes.",
-"náutica": "náutica",
 "Un puerto deportivo (marina) sobre el Bósforo, en el barrio de Tarabya.": "Um porto esportivo (marina) no Bósforo, no bairro de Tarabya.",
 "Mirá en su web si ofrecen paseos o alquiler de embarcaciones.": "Veja no site se oferecem passeios ou aluguel de embarcações.",
 "Una de las grandes marinas deportivas de la costa asiática, en la bahía de Kalamış, con amarras para yates y veleros.": "Uma das grandes marinas esportivas da costa asiática, na baía de Kalamış, com atracadouros para iates e veleiros.",

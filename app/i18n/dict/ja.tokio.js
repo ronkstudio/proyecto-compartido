@@ -867,7 +867,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Visita gratis por los jardines del recinto imperial, organizada por la Agencia de la Casa Imperial.": "宮内庁が行う皇居内の庭園の無料参観です。",
 "Anotate antes en la web de la Agencia.": "事前に宮内庁のサイトで申し込みましょう。",
 "Recorrido gratis por la sede central del banco, en un edificio histórico. Las explicaciones son en japonés.": "歴史ある建物の日銀本店を無料で見学できます。説明は日本語です。",
-"Hay que reservar antes en su web.": "公式サイトで事前予約が必要です。",
 "Parque de diversiones al pie del monte Fuji, conocido por sus montañas rusas.": "富士山のふもとの遊園地。ジェットコースターで有名です。",
 "Con buen tiempo, el Fuji se ve desde los juegos.": "天気が良ければ乗り物から富士山が見えます。",
 "Pequeño estadio cubierto de Tokyo Dome City, clásico para ver boxeo y lucha libre.": "東京ドームシティの小さな屋内会場。ボクシングやプロレス観戦の定番です。",

@@ -580,7 +580,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Centro municipal con piscina y actividades.": "设有泳池和各类活动的市政中心。",
 "Preguntá por el pase por el día.": "可询问单日通行票。",
 "Muro de escalada tipo boulder.": "抱石攀岩墙。",
-"Llevá ropa cómoda.": "请穿舒适的衣服。",
 "Canchas de pádel cerca de Bellavista.": "Bellavista附近的板式网球场。",
 "pádel": "板式网球",
 "Club de golf tradicional.": "传统高尔夫俱乐部。",
