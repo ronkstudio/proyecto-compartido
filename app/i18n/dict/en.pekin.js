@@ -872,5 +872,10 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Museo sobre la historia del campo en China, de entrada gratis.": "Museum on the history of farming in China, free to enter.",
 "Llevá el pasaporte. Suele cerrar los lunes.": "Bring your passport. Usually closed on Mondays.",
 "Una de las bibliotecas más grandes del mundo, de entrada gratis y con una biblioteca para chicos.": "One of the largest libraries in the world, free to enter and with a children's library.",
-"Llevá el pasaporte: se pide para registrarse.": "Bring your passport: it is required to register."
+"Llevá el pasaporte: se pide para registrarse.": "Bring your passport: it is required to register.",
+"Olla caliente de cordero en el barrio musulmán, con una fila larga de pekineses en la puerta.": "Lamb hotpot in the Muslim quarter, with a long line of Beijingers at the door.",
+"La calle del barrio musulmán, con panaderías, carnicerías y puestos de dulces y bocaditos.": "The main street of the Muslim quarter, with bakeries, butchers and stalls selling sweets and snacks.",
+"Avisá antes si hay algo que no querés comer.": "Say beforehand if there is anything you don't want to eat.",
+"Tiendas y librerías": "Shops and bookshops",
+"Mirar los cajones de hierbas ya vale la visita. No hace falta comprar nada para recorrerla.": "Just seeing the herb drawers is worth the visit. You don't need to buy anything to look around."
 });

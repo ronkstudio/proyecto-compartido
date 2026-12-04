@@ -785,5 +785,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un supermercado Lotus's del lado de Thonburi, sobre la avenida Charoen Nakhon, cerca del shopping Iconsiam.": "トンブリー側、チャルンナコン通りにあるロータスのスーパー。アイコンサイアムの近くです。",
 "Sirve para comprar de todo si te alojás de este lado del río.": "川のこちら側に泊まっているなら、何でも買えて便利です。",
 "Un Lotus's en pleno Chinatown, para comprar agua, frutas y lo básico entre un puesto de comida y otro.": "チャイナタウンのど真ん中にあるロータス。屋台の合間に水や果物、基本の品を買えます。",
-"Útil para comprar algo fresco sin salir del barrio.": "街を出ずに新鮮なものが買えて便利です。"
+"Útil para comprar algo fresco sin salir del barrio.": "街を出ずに新鮮なものが買えて便利です。",
+"En el Año Nuevo chino y en otras fiestas chinas se llena: es cuando más vida tiene.": "旧正月やほかの中国の祭りの時期は混み合い、いちばん活気があります。"
 });

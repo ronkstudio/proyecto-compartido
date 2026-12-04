@@ -36,9 +36,9 @@ window.CITY_EXTRA.barcelona = {
      (revisadas el 18/11/2026, tarjeta #198). Detalle en docs/fuentes-barcelona.md. */
   diet: {
     "umami-plant-based": ["vegano", "vegetariano"], "potstot": ["vegano", "vegetariano", "sin TACC"], "mundo-vegan": ["vegano", "vegetariano"], "veganashi": ["vegano", "vegetariano"],
-    "messie-pizza-sin-gluten": ["sin TACC"], "aruku-sin-gluten": ["sin TACC"], "gluten-tag": ["sin TACC"]
+    "messie-pizza-sin-gluten": ["sin TACC"], "aruku-sin-gluten": ["sin TACC"], "gluten-tag": ["sin TACC"], "teresa-carles": ["vegetariano"]
   },
-  dietFull: ["umami-plant-based", "potstot", "mundo-vegan", "veganashi", "messie-pizza-sin-gluten", "aruku-sin-gluten", "gluten-tag"],
+  dietFull: ["umami-plant-based", "potstot", "mundo-vegan", "veganashi", "messie-pizza-sin-gluten", "aruku-sin-gluten", "gluten-tag", "teresa-carles"],
 
   /* Días que abren o cierran (0 = domingo … 6 = sábado). Solo los días fijos y conocidos; pueden cambiar en feriados. */
   only: {
@@ -225,7 +225,7 @@ window.CITY_EXTRA.barcelona = {
     "mandarin-oriental-barcelona": "d/d1/Mandarin_Oriental_Barcelona_Blanc.jpg",
     "el-born-tiendas-de-diseno": "7/78/Passeig_del_Born_Barcelona_Catalonia.JPG",
     "rcde-stadium": "9/9f/Stage_Front_Stadium.jpg",
-    "l-auditori": "0/0a/050529_Barcelona_031.jpg",
+    "l-auditori": "2/22/L'Auditori_050529_Barcelona_031.jpg",
     "teatre-poliorama": "c/cb/050529_Barcelona_120b.jpg",
     "cines-verdi": "2/23/Cinemes_Verdi_Parc_-_20190817_190455.jpg",
     "museu-blau": "2/2f/Roqual_comú_al_Museu_Blau_20190410_173314-EFFECTS.jpg",

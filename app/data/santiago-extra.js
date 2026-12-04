@@ -108,7 +108,7 @@ window.CITY_EXTRA.santiago = {
   /* Fotos: se cargan con meterfotos. */
   photos: {
     "plaza-de-armas": "3/3e/Plaza_de_Armas.JPG",
-    "catedral-metropolitana": "8/8a/Catedral_de_Santiago.tif",
+    "catedral-metropolitana": "3/37/Catedral_Metropolitana_de_Santiago_I.jpg",
     "palacio-de-la-moneda": "2/21/Palacio_de_La_Moneda_-_miguelreflex.jpg",
     "museo-chileno-de-arte-precolombino": "c/cc/Palacio_de_la_Real_Aduana,_Santiago_20231109.jpg",
     "museo-historico-nacional": "1/1e/Palacio_de_la_Real_Audiencia,_Santiago_20230521.jpg",

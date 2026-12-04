@@ -872,5 +872,10 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Museo sobre la historia del campo en China, de entrada gratis.": "中国の農業の歴史を紹介する博物館。入場無料です。",
 "Llevá el pasaporte. Suele cerrar los lunes.": "パスポートを持参しましょう。月曜はたいてい休館です。",
 "Una de las bibliotecas más grandes del mundo, de entrada gratis y con una biblioteca para chicos.": "世界有数の規模の図書館。入館無料で、子ども図書館もあります。",
-"Llevá el pasaporte: se pide para registrarse.": "登録に必要なので、パスポートを持参しましょう。"
+"Llevá el pasaporte: se pide para registrarse.": "登録に必要なので、パスポートを持参しましょう。",
+"Olla caliente de cordero en el barrio musulmán, con una fila larga de pekineses en la puerta.": "ムスリム地区の羊肉の火鍋で、入口には北京っ子の長い行列ができます。",
+"La calle del barrio musulmán, con panaderías, carnicerías y puestos de dulces y bocaditos.": "ムスリム地区の通りで、パン屋や精肉店、甘味や軽食の屋台が並びます。",
+"Avisá antes si hay algo que no querés comer.": "食べたくないものがあれば、事前に伝えましょう。",
+"Tiendas y librerías": "店と書店",
+"Mirar los cajones de hierbas ya vale la visita. No hace falta comprar nada para recorrerla.": "生薬の引き出しを眺めるだけでも訪れる価値があります。何も買わずに見て回れます。"
 });

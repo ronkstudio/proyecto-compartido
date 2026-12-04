@@ -872,5 +872,10 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Museo sobre la historia del campo en China, de entrada gratis.": "Museo sulla storia dell'agricoltura in Cina, a ingresso gratuito.",
 "Llevá el pasaporte. Suele cerrar los lunes.": "Portate il passaporto. Di solito chiude il lunedì.",
 "Una de las bibliotecas más grandes del mundo, de entrada gratis y con una biblioteca para chicos.": "Una delle biblioteche più grandi del mondo, a ingresso gratuito e con una biblioteca per bambini.",
-"Llevá el pasaporte: se pide para registrarse.": "Portate il passaporto: serve per registrarsi."
+"Llevá el pasaporte: se pide para registrarse.": "Portate il passaporto: serve per registrarsi.",
+"Olla caliente de cordero en el barrio musulmán, con una fila larga de pekineses en la puerta.": "Hotpot di agnello nel quartiere musulmano, con una lunga fila di pechinesi alla porta.",
+"La calle del barrio musulmán, con panaderías, carnicerías y puestos de dulces y bocaditos.": "La via del quartiere musulmano, con panetterie, macellerie e banchi di dolci e spuntini.",
+"Avisá antes si hay algo que no querés comer.": "Avvisa prima se c'è qualcosa che non vuoi mangiare.",
+"Tiendas y librerías": "Negozi e librerie",
+"Mirar los cajones de hierbas ya vale la visita. No hace falta comprar nada para recorrerla.": "Già i cassetti delle erbe valgono la visita. Non serve comprare nulla per girarla."
 });

@@ -61,11 +61,11 @@ window.CITY_EXTRA.caba = {
     "agus-kitchen": ["kosher"], "forno-fettuccine": ["kosher"], "yum": ["kosher"], "l-harmonie": ["kosher"], "bambina-pizza": ["kosher"],
     "al-rawshe": ["halal"],   // en reseñas figura como halal; sin certificado confirmado, por eso no va en dietFull
     "narda-comedor": ["vegetariano"], "gran-dabbang": ["vegetariano"], "sarkis": ["vegetariano"], "proper": ["vegetariano"], "la-alacena-trattoria": ["vegetariano"],
-    "mercat-villa-crespo": ["vegetariano"], "mercado-de-belgrano": ["vegetariano"],
+    "mercat-villa-crespo": ["vegetariano"], "los-sabios": ["vegetariano"], "hierbabuena": ["vegetariano"], "artemisia": ["vegetariano"], "mercado-de-belgrano": ["vegetariano"],
     "siamo-nel-forno": ["vegetariano"], "pizzeria-guerrin": ["vegetariano"], "el-cuartito": ["vegetariano"], "las-cuartetas": ["vegetariano"], "la-mezzetta": ["vegetariano"], "banchero": ["vegetariano"]
   },
   dietFull: ["sacro", "donnet", "la-reverde-parrillita-vegana", "sintaxis", "mcdonald-s-kosher-del-abasto", "al-galope",
-    "taccoff", "dulce-seminare-gf", "agus-kitchen", "forno-fettuccine", "yum", "l-harmonie", "bambina-pizza"],
+    "taccoff", "dulce-seminare-gf", "agus-kitchen", "forno-fettuccine", "yum", "l-harmonie", "bambina-pizza", "los-sabios"],
 
   /* Reconocimientos verificables. Michelin y 50 Best Bars: ediciones 2026. */
   awards: {

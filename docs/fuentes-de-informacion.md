@@ -159,3 +159,7 @@ Pedido de Bautista: sumar su barrio con todo lo que hay.
 - Plaza Jamaica (tarjeta #268): no figura en OpenStreetMap; ubicación y foto de Wikidata (Q111685551), Burela al 1200.
 - Sin horarios: las notas dan horarios de La Vuelta y MalaTesta que no coinciden entre sí; la guía remite a sus redes.
 - Quedaron afuera: Club Saber y Bar El Faro (fuera del límite del barrio), Gamarra (bar), Biblioteca El Resplandor, Masala y Cafeses (sin dirección en las fuentes).
+
+## Revisión del 4/12 (#337)
+
+- Hierbabuena: ambito.com, nota "5 restaurantes vegetarianos para disfrutar este finde". Artemisia y Hierbabuena: c5n.com, "Los mejores 2 restaurantes de Buenos Aires para comer platos originales y vegetarianos". Los Sabios: OpenStreetMap, diet:vegetarian=only. (Leídas el 4/12/2026.)
