@@ -780,5 +780,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Trenes regionales, también al aeropuerto de Fiumicino (FL1), y la línea B del metro (Piramide).": "Trens regionais, inclusive para o aeroporto de Fiumicino (FL1), e a linha B do metrô (Piramide).",
 "Estación de trenes regionales a pocas cuadras del Vaticano.": "Estação de trens regionais a poucas quadras do Vaticano.",
 "Para moverte por Roma no hace falta, y al centro no se puede entrar con auto. Sirve para salir de la ciudad, por ejemplo a la Toscana, a Tívoli o a la costa.": "Para circular por Roma não precisa, e no centro não se pode entrar de carro. Serve para sair da cidade, por exemplo à Toscana, a Tivoli ou ao litoral.",
-"No entres al centro histórico: es zona de tránsito limitado (ZTL), con cámaras, y las multas llegan después a tu tarjeta. Retirá el auto en el aeropuerto o en Termini.": "Não entre no centro histórico: é zona de trânsito limitado (ZTL), com câmeras, e as multas chegam depois no seu cartão. Retire o carro no aeroporto ou em Termini."
+"No entres al centro histórico: es zona de tránsito limitado (ZTL), con cámaras, y las multas llegan después a tu tarjeta. Retirá el auto en el aeropuerto o en Termini.": "Não entre no centro histórico: é zona de trânsito limitado (ZTL), com câmeras, e as multas chegam depois no seu cartão. Retire o carro no aeroporto ou em Termini.",
+"Minimarket o alimentari de barrio: bebidas, snacks y lo básico, muchos abiertos hasta tarde.": "Minimercado ou alimentari de bairro: bebidas, lanches e o básico, muitos abertos até tarde.",
+"Para un picnic: pan, fiambres, quesos y fruta a buen precio.": "Para um piquenique: pão, frios, queijos e frutas a bom preço."
 });

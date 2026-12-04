@@ -759,5 +759,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Una avenida peatonal con terrazas que une la Sagrada Família con el Recinte Modernista de Sant Pau.": "连接圣家堂和圣保罗现代主义建筑群的步行大道，两旁有露台。",
 "Ideal para almorzar entre las dos visitas.": "两个景点之间吃午饭的好地方。",
 "La sierra que rodea la ciudad, con senderos para caminar, correr y andar en bici entre bosques.": "环绕城市的山脉，林间步道可散步、跑步和骑车。",
-"Hay mapas de senderos en el centro de visitantes.": "游客中心有步道地图。"
+"Hay mapas de senderos en el centro de visitantes.": "游客中心有步道地图。",
+"Colmado o tienda de alimentación de barrio: bebidas, snacks y lo básico, muchos abiertos hasta tarde.": "街区杂货店（colmado）：有饮料、零食和日用品，很多营业到很晚。",
+"Para la playa o una cena en tu alojamiento: fruta, pan, embutidos y bebidas a buen precio.": "去海滩或在住处吃晚餐：水果、面包、腌肉和饮料都很实惠。"
 });

@@ -120,5 +120,16 @@ window.CITY_COORDS.bogota = {
   "museo-de-los-ninos": [4.65539, -74.08955],
   "divercity": [4.76224, -74.04641],
   /* Tarjeta #225 (20/11/2026), de OpenStreetMap (Nominatim): el local de Chía. */
-  "chia-y-andres-carne-de-res": [4.85402, -74.06518]
+  "chia-y-andres-carne-de-res": [4.85402, -74.06518],
+  "calera-express": [4.66431, -74.04712],
+  "tienda-d-todo": [4.69566, -74.03904],
+  "tienda-don-lucho-g": [4.60913, -74.07842],
+  "oxxo-carrera-6": [4.60117, -74.07254],
+  "autoservicio-el-castillo": [4.63880, -74.05808],
+  "el-retiro": [4.66723, -74.05009],
+  "carulla-avenida-calle-85": [4.66964, -74.05585],
+  "carulla-calle-110": [4.69120, -74.03811],
+  "ara-avenida-calle-19": [4.60325, -74.06701],
+  "olimpica-avenida-jimenez": [4.60080, -74.07149],
+  "olimpica-calle-63": [4.64981, -74.06701]
 };

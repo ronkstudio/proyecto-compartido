@@ -780,5 +780,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Trenes regionales, también al aeropuerto de Fiumicino (FL1), y la línea B del metro (Piramide).": "区域火车（包括前往菲乌米奇诺机场的 FL1），以及地铁 B 线（Piramide 站）。",
 "Estación de trenes regionales a pocas cuadras del Vaticano.": "区域火车站，距梵蒂冈仅几个街区。",
 "Para moverte por Roma no hace falta, y al centro no se puede entrar con auto. Sirve para salir de la ciudad, por ejemplo a la Toscana, a Tívoli o a la costa.": "在罗马市内出行不需要租车，而且汽车不能进入市中心。适合出城，比如去托斯卡纳、蒂沃利或海边。",
-"No entres al centro histórico: es zona de tránsito limitado (ZTL), con cámaras, y las multas llegan después a tu tarjeta. Retirá el auto en el aeropuerto o en Termini.": "不要开进历史中心：那是有摄像头的限行区（ZTL），罚款之后会从你的信用卡扣除。请在机场或特米尼站取车。"
+"No entres al centro histórico: es zona de tránsito limitado (ZTL), con cámaras, y las multas llegan después a tu tarjeta. Retirá el auto en el aeropuerto o en Termini.": "不要开进历史中心：那是有摄像头的限行区（ZTL），罚款之后会从你的信用卡扣除。请在机场或特米尼站取车。",
+"Minimarket o alimentari de barrio: bebidas, snacks y lo básico, muchos abiertos hasta tarde.": "街区小超市或食品店（alimentari）：有饮料、零食和日用品，很多营业到很晚。",
+"Para un picnic: pan, fiambres, quesos y fruta a buen precio.": "野餐好去处：面包、冷切肉、奶酪和水果都很实惠。"
 });

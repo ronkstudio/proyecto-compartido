@@ -626,5 +626,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Tranvía 28": "Tram 28",
 "Colombia · Embajada (sección consular)": "Colombia · Embassy (consular section)",
 "Perú · Embajada (sección consular)": "Peru · Embassy (consular section)",
-"Fado y noche": "Fado and nightlife"
+"Fado y noche": "Fado and nightlife",
+"Mercearia o minimercado: almacén chico con bebidas, snacks y lo básico, muchos abiertos hasta tarde.": "Mercearia or minimarket: a small grocery with drinks, snacks and the basics, many open late.",
+"Pingo Doce y Continente tienen comida lista y pastéis de nata a buen precio.": "Pingo Doce and Continente have ready meals and pastéis de nata at good prices."
 });

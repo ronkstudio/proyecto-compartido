@@ -826,5 +826,8 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Para moverte por París no hace falta: el transporte llega a todos lados y estacionar es caro. Sirve para salir de la ciudad, por ejemplo al valle del Loira, a Normandía o a Giverny.": "Pas besoin pour se déplacer dans Paris : les transports vont partout et se garer coûte cher. C'est utile pour sortir de la ville, par exemple vers la vallée de la Loire, la Normandie ou Giverny.",
 "Si tu licencia no es de la Unión Europea y no está en francés, la ley pide que la acompañes con el Permiso Internacional de Conducir o una traducción oficial.": "Si votre permis n'est pas de l'Union européenne et n'est pas en français, la loi exige qu'il soit accompagné d'un permis international ou d'une traduction officielle.",
 "París es zona de bajas emisiones: los autos necesitan la etiqueta Crit'Air. Los de alquiler ya la traen.": "Paris est une zone à faibles émissions : les voitures ont besoin de la vignette Crit'Air. Les voitures de location l'ont déjà.",
-"Las autopistas de Francia tienen peaje: se paga con tarjeta en las cabinas.": "Les autoroutes françaises sont à péage : on paie par carte aux barrières."
+"Las autopistas de Francia tienen peaje: se paga con tarjeta en las cabinas.": "Les autoroutes françaises sont à péage : on paie par carte aux barrières.",
+"Épicerie de barrio: almacén chico con bebidas, snacks y lo básico, muchas abiertas hasta tarde.": "Épicerie de quartier : boissons, en-cas et l'essentiel, souvent ouverte tard.",
+"Es más cara que el súper, pero te salva a la noche. Confirmá el horario en Google Maps.": "Plus chère que le supermarché, mais elle vous dépanne le soir. Vérifiez les horaires sur Google Maps.",
+"Los domingos muchos súper abren solo a la mañana: comprá antes.": "Le dimanche, beaucoup de supermarchés n'ouvrent que le matin : faites vos courses avant."
 });

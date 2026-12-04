@@ -249,5 +249,16 @@ window.CITY_COORDS.paris = {
   "piscina-josephine-baker": [48.83428, 2.37713],
   "piscina-pontoise": [48.84909, 2.35175],
   "piscina-molitor": [48.84485, 2.25247],
-  "piscina-georges-vallerey": [48.87550, 2.40719]
+  "piscina-georges-vallerey": [48.87550, 2.40719],
+  "u-express-rue-des-petits-carreaux": [48.86690, 2.34710],
+  "carrefour-express-rue-des-archives": [48.85916, 2.35576],
+  "carrefour-city-rue-de-vaugirard": [48.84800, 2.33047],
+  "monop-rue-bergere": [48.87281, 2.34340],
+  "le-marche-d-a-cote": [48.85692, 2.37439],
+  "intermarche-express-rue-etienne-marcel": [48.86407, 2.34871],
+  "g20-rue-reaumur": [48.86699, 2.34789],
+  "biocoop-rue-de-turbigo": [48.86409, 2.34942],
+  "monoprix-rue-de-rennes": [48.85341, 2.33253],
+  "naturalia-rue-du-faubourg-montmartre": [48.87187, 2.34332],
+  "auchan-supermarche": [48.85848, 2.38055]
 };

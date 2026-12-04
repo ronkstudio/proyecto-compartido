@@ -750,5 +750,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Sala de música contemporánea y clásica sobre el agua, al lado del Bimhuis.": "比姆爵士乐厅旁的水上当代与古典音乐厅。",
 "La terraza tiene una linda vista.": "露台风景很美。",
 "Siguiendo el río Amstel hacia el sur, en pocos minutos pasás de la ciudad al campo: molinos, vacas y el pueblo de Ouderkerk aan de Amstel.": "沿阿姆斯特尔河向南，几分钟就从城市到了乡间：风车、奶牛和阿姆斯特尔河畔奥德凯尔克村。",
-"Es plano y tiene bicisenda todo el camino. Llevá agua y algo de abrigo por el viento.": "路是平的，全程有自行车道。带上水和防风的衣服。"
+"Es plano y tiene bicisenda todo el camino. Llevá agua y algo de abrigo por el viento.": "路是平的，全程有自行车道。带上水和防风的衣服。",
+"Tienda chica o avondwinkel (almacén de noche): bebidas, snacks y lo básico hasta tarde.": "小商店或夜间杂货店（avondwinkel）：营业到很晚，有饮料、零食和日用品。",
+"Albert Heijn y Jumbo tienen comida lista para llevar, ideal para un almuerzo rápido.": "Albert Heijn 和 Jumbo 有现成的外带食品，适合快速吃个午餐。"
 });

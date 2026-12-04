@@ -244,5 +244,16 @@ window.CITY_COORDS.roma = {
   "explora": [41.9151, 12.47467],
   "luneur-park": [41.83648, 12.47615],
   "technotown": [41.9132, 12.51084],
-  "cinecitta-world": [41.7129, 12.44975]
+  "cinecitta-world": [41.7129, 12.44975],
+  "carrefour-express-via-monterone": [41.89688, 12.47584],
+  "pam-local-via-delle-quattro-fontane": [41.90092, 12.49274],
+  "alimentari-f-lli-longhi": [41.88801, 12.47135],
+  "carrefour-express-via-vittoria": [41.90694, 12.47951],
+  "carrefour-express-via-sebastiano-veniero": [41.90791, 12.45504],
+  "pam-local-via-dei-funari": [41.89374, 12.47836],
+  "tigre-amico-piazza-dei-calcarari": [41.89500, 12.47755],
+  "conad-city-piazza-dell-indipendenza": [41.90452, 12.50194],
+  "todis-via-natale-del-grande": [41.88714, 12.47020],
+  "tigre-via-in-arcione": [41.90218, 12.48614],
+  "in-s-mercato": [41.90860, 12.45187]
 };

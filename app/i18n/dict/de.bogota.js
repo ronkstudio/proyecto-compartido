@@ -520,5 +520,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "La Candelaria y Monserrate": "La Candelaria und Monserrate",
 "Chapinero, Zona Rosa y Usaquén": "Chapinero, Zona Rosa und Usaquén",
 "Salsa y noche": "Salsa und Nachtleben",
-"Estación de policía": "Polizeistation"
+"Estación de policía": "Polizeistation",
+"Tienda de barrio o minimercado: bebidas, snacks y lo básico, casi en cada esquina.": "Laden im Viertel oder Minimarkt: Getränke, Snacks und das Nötigste, fast an jeder Ecke.",
+"Probá las frutas colombianas que no conocés: lulo, granadilla, maracuyá, pitahaya.": "Probier kolumbianische Früchte, die du nicht kennst: Lulo, Granadilla, Maracuja, Pitahaya."
 });

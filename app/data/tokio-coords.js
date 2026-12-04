@@ -211,5 +211,16 @@ window.CITY_COORDS.tokio = {
   "karaoke-kan-shibuya": [35.66088, 139.69818],
   "tokyo-joypolis": [35.62872, 139.77530],
   "taito-station-akihabara": [35.69815, 139.77312],
-  "tokyo-dome-city-attractions": [35.70439, 139.75422]
+  "tokyo-dome-city-attractions": [35.70439, 139.75422],
+  "ministop-asakusa-y-sumida": [35.70838, 139.80457],
+  "7-eleven-ginza-y-tsukiji": [35.66706, 139.75711],
+  "familymart-harajuku-y-omotesando": [35.66756, 139.71110],
+  "newdays-shinjuku": [35.69144, 139.70117],
+  "lawson-shibuya": [35.66031, 139.70877],
+  "yamazaki-shop-asakusa-y-sumida": [35.70559, 139.78742],
+  "my-basket-asakusa-y-sumida": [35.71423, 139.78963],
+  "ok-store-ginza-y-tsukiji": [35.67359, 139.76520],
+  "tokyu-store-harajuku-y-omotesando": [35.66269, 139.70289],
+  "don-quijote-uny-shinjuku": [35.69005, 139.70201],
+  "life-shibuya": [35.65476, 139.70747]
 };

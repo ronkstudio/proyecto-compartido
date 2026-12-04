@@ -104,3 +104,7 @@ La ubicación en el mapa sale de OpenStreetMap (office=diplomatic), 26/11/2026.
   - carteles informativos;
   - una muralla que era Jinshanling y no Jiankou.
 - Las 133 fotos de Pekín se probaron a 960 px el 30/11/2026: cargan todas.
+
+## Kioscos, almacenes y supermercados (tarjeta #265, 4/12/2026)
+
+Salen de OpenStreetMap (buscador Nominatim, comercios con shop=convenience, kiosk y supermarket) alrededor de las zonas turísticas de la guía. Se eligieron los que tienen nombre y dirección, se dejaron afuera puestos de diarios, mayoristas y comercios especializados (carnicerías, vinotecas, dietéticas). No se escriben horarios: los que en OpenStreetMap figuran abiertos hasta tarde llevan el consejo de confirmar el horario en Google Maps.

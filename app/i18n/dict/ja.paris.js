@@ -826,5 +826,8 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Para moverte por París no hace falta: el transporte llega a todos lados y estacionar es caro. Sirve para salir de la ciudad, por ejemplo al valle del Loira, a Normandía o a Giverny.": "パリ市内の移動には必要ありません。公共交通でどこへでも行けて、駐車料金も高いです。ロワール渓谷、ノルマンディー、ジヴェルニーなど、市外へ出るときに便利です。",
 "Si tu licencia no es de la Unión Europea y no está en francés, la ley pide que la acompañes con el Permiso Internacional de Conducir o una traducción oficial.": "EU以外の免許証でフランス語表記がない場合、国際運転免許証か公式翻訳を一緒に携帯することが法律で求められます。",
 "París es zona de bajas emisiones: los autos necesitan la etiqueta Crit'Air. Los de alquiler ya la traen.": "パリは低排出ゾーンで、車にはCrit'Airステッカーが必要です。レンタカーには最初から付いています。",
-"Las autopistas de Francia tienen peaje: se paga con tarjeta en las cabinas.": "フランスの高速道路は有料で、料金所でカード払いができます。"
+"Las autopistas de Francia tienen peaje: se paga con tarjeta en las cabinas.": "フランスの高速道路は有料で、料金所でカード払いができます。",
+"Épicerie de barrio: almacén chico con bebidas, snacks y lo básico, muchas abiertas hasta tarde.": "街角のエピスリー：飲み物、お菓子、日用品がそろう小さな食料品店で、遅くまで開いている店が多い。",
+"Es más cara que el súper, pero te salva a la noche. Confirmá el horario en Google Maps.": "スーパーより高めですが、夜には助かります。営業時間は Google マップで確認を。",
+"Los domingos muchos súper abren solo a la mañana: comprá antes.": "日曜日は午前中だけ営業のスーパーが多いので、早めに買い物を。"
 });

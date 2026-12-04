@@ -841,5 +841,8 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Narusawa, Prefectura de Yamanashi": "山梨县鸣泽村",
 "Urayasu, Prefectura de Chiba": "千叶县浦安市",
 "Salida Hachiko, Shibuya": "涩谷站八公口",
-"Local 100 % vegano, vegetariano": "100%纯素、素食餐厅"
+"Local 100 % vegano, vegetariano": "100%纯素、素食餐厅",
+"Konbini: la tienda de conveniencia japonesa, abierta día y noche, con comida lista muy rica, bebidas y cajero.": "便利店（konbini）：日本的便利店，日夜营业，有很好吃的熟食、饮料和提款机。",
+"Probá los onigiri y el pollo frito de la caja: si comprás algo para calentar, te lo calientan ahí.": "试试饭团和收银台旁的炸鸡；买了需要加热的食物，店员会帮你加热。",
+"A la noche la comida preparada tiene descuento: buscá las etiquetas de rebaja.": "晚上熟食会打折，留意贴着折扣标签的商品。"
 });

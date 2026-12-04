@@ -80,3 +80,7 @@ De dónde sale cada dato de Ámsterdam en la guía. Revisado el 18/11/2026.
   3. Una categoría de Commons con su nombre.
 - En restaurantes, bares y hoteles se exige además que el local de OpenStreetMap sea un restaurante, bar u hotel. Si el nombre del local es también el de su calle o su plaza, se exige el nombre completo.
 - Cada foto se revisó a ojo en el navegador. Las que mostraban otra cosa se sacaron.
+
+## Kioscos, almacenes y supermercados (tarjeta #265, 4/12/2026)
+
+Salen de OpenStreetMap (buscador Nominatim, comercios con shop=convenience, kiosk y supermarket) alrededor de las zonas turísticas de la guía. Se eligieron los que tienen nombre y dirección, se dejaron afuera puestos de diarios, mayoristas y comercios especializados (carnicerías, vinotecas, dietéticas). No se escriben horarios: los que en OpenStreetMap figuran abiertos hasta tarde llevan el consejo de confirmar el horario en Google Maps.

@@ -759,5 +759,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Una avenida peatonal con terrazas que une la Sagrada Família con el Recinte Modernista de Sant Pau.": "サグラダ・ファミリアとサン・パウ・モデルニスモ建築群を結ぶテラスの並ぶ歩行者通り。",
 "Ideal para almorzar entre las dos visitas.": "2つの見学の間の昼食に最適。",
 "La sierra que rodea la ciudad, con senderos para caminar, correr y andar en bici entre bosques.": "街を囲む山地。森の中の小道で散歩、ランニング、サイクリングができる。",
-"Hay mapas de senderos en el centro de visitantes.": "ビジターセンターに散策路の地図がある。"
+"Hay mapas de senderos en el centro de visitantes.": "ビジターセンターに散策路の地図がある。",
+"Colmado o tienda de alimentación de barrio: bebidas, snacks y lo básico, muchos abiertos hasta tarde.": "街角のコルマードや食料品店：飲み物、お菓子、日用品がそろい、遅くまで開いている店が多い。",
+"Para la playa o una cena en tu alojamiento: fruta, pan, embutidos y bebidas a buen precio.": "ビーチや宿での夕食に：果物、パン、腸詰め、飲み物が手ごろな値段で買えます。"
 });

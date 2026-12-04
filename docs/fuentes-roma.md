@@ -45,3 +45,7 @@ Los 104 lugares de comida, noche y hospedaje se cruzaron otra vez con OpenStreet
 - **The Beehive**: se sacó "café vegetariano" porque no se encontró fuente.
 
 - **Fatamorgana**: leído en la página de Turismo Roma el 20/11/2026 ("tutti i gusti e i coni privi di glutine"); se sumó a la lista de dietas, con el aviso de confirmar en el local (tarjeta #233).
+
+## Kioscos, almacenes y supermercados (tarjeta #265, 4/12/2026)
+
+Salen de OpenStreetMap (buscador Nominatim, comercios con shop=convenience, kiosk y supermarket) alrededor de las zonas turísticas de la guía. Se eligieron los que tienen nombre y dirección, se dejaron afuera puestos de diarios, mayoristas y comercios especializados (carnicerías, vinotecas, dietéticas). No se escriben horarios: los que en OpenStreetMap figuran abiertos hasta tarde llevan el consejo de confirmar el horario en Google Maps.

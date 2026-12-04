@@ -51,3 +51,7 @@ De dónde sale cada dato de Río de Janeiro en la guía. Revisado el 18/11/2026.
 - **Bar Lagoa** (Avenida Epitácio Pessoa 1674): abierto en 1934, salón art déco frente a la laguna, kassler con ensalada de papas, según Riotur (portal oficial de turismo de Río, leído en la página). [fuente](https://riotur.rio/es/onde_comer/bar-lagoa-3/)
 - **Cobal do Leblon** (Rua Gilberto Cardoso): mercado de frutas y verduras (Diário do Rio, leído en la página) que de noche se llena por sus bares (guía Lonely Planet, leída con el buscador). [fuente](https://diariodorio.com/cobal-do-leblon-pode-ser-transformada-em-polo-gastronomico-do-rio-de-janeiro/)
 - **Academia da Cachaça**: el local de Leblon (Rua Conde de Bernadotte 26) no aparece en OpenStreetMap ni buscándolo por nombre ni por dirección; el de Barra da Tijuca (Avenida Nuta James 65) sí, y es el que quedó en la ficha.
+
+## Kioscos, almacenes y supermercados (tarjeta #265, 4/12/2026)
+
+Salen de OpenStreetMap (buscador Nominatim, comercios con shop=convenience, kiosk y supermarket) alrededor de las zonas turísticas de la guía. Se eligieron los que tienen nombre y dirección, se dejaron afuera puestos de diarios, mayoristas y comercios especializados (carnicerías, vinotecas, dietéticas). No se escriben horarios: los que en OpenStreetMap figuran abiertos hasta tarde llevan el consejo de confirmar el horario en Google Maps.

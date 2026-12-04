@@ -351,5 +351,16 @@ window.CITY_COORDS.berlin = {
   "labyrinth-kindermuseum": [52.55611, 13.38599],
   "machmit-museo-para-chicos": [52.54059, 13.42251],
   "fez-berlin": [52.46136, 13.54909],
-  "madame-tussauds-berlin": [52.51684, 13.38167]
+  "madame-tussauds-berlin": [52.51684, 13.38167],
+  "24-seven-market-rosenthaler-stra-e": [52.52873, 13.40220],
+  "rewe-to-go-prinzenstra-e": [52.50204, 13.40985],
+  "we-love-spati": [52.53971, 13.41926],
+  "servicestore-db": [52.50517, 13.32028],
+  "day-night-dhl-paketshop": [52.51196, 13.45634],
+  "rosen-kiosk": [52.52535, 13.40364],
+  "kaufland": [52.52242, 13.40759],
+  "netto-marken-discount-gitschiner-stra-e": [52.49866, 13.40586],
+  "lidl-prenzlauer-allee": [52.53629, 13.42293],
+  "hit-ullrich": [52.50601, 13.33103],
+  "aldi-rudersdorfer-stra-e": [52.51109, 13.44555]
 };

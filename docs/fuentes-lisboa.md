@@ -64,3 +64,7 @@ Ubicación: OpenStreetMap (office=diplomatic o la dirección en Nominatim).
 
 - Uruguay: R. Marquês de Fronteira 111, 4.º Esq., según la lista del cuerpo diplomático de Portugal de octubre de 2026 (https://portaldiplomatico.mne.gov.pt/politica-externa/protocolo-do-estado-e-corpo-diplomatico-acreditado-em-portugal). Ubicación aproximada: la calle en OpenStreetMap.
 - Esto reemplaza lo anotado antes sobre que Uruguay no se había cargado.
+
+## Kioscos, almacenes y supermercados (tarjeta #265, 4/12/2026)
+
+Salen de OpenStreetMap (buscador Nominatim, comercios con shop=convenience, kiosk y supermarket) alrededor de las zonas turísticas de la guía. Se eligieron los que tienen nombre y dirección, se dejaron afuera puestos de diarios, mayoristas y comercios especializados (carnicerías, vinotecas, dietéticas). No se escriben horarios: los que en OpenStreetMap figuran abiertos hasta tarde llevan el consejo de confirmar el horario en Google Maps.

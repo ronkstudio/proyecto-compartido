@@ -1113,5 +1113,8 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Si tu licencia no es de la Unión Europea, llevá también el Permiso Internacional de Conducir o una traducción al alemán: algunas agencias y la policía lo piden.": "EU以外の免許証の場合は、国際運転免許証かドイツ語の翻訳も持参しましょう。求めるレンタカー会社や警察もあります。",
 "El centro, dentro del anillo de la S-Bahn, es zona ambiental: los autos necesitan la etiqueta verde. Los de alquiler ya la traen.": "Sバーンの環状線の内側は環境ゾーンで、車には緑のステッカーが必要です。レンタカーには最初から付いています。",
 "Con MILES alquilás un auto por un rato desde la app y lo dejás en la calle, dentro de la zona de la ciudad.": "MILESならアプリで短時間だけ車を借りて、市内のエリア内なら路上に乗り捨てできます。",
-"MILES (auto compartido)": "MILES（カーシェア）"
+"MILES (auto compartido)": "MILES（カーシェア）",
+"Späti: el kiosco de Berlín que abre hasta tarde, con bebidas, snacks y lo básico. Muchos tienen mesitas afuera.": "シュペーティ：夜遅くまで開いているベルリンの売店。飲み物、お菓子、日用品がそろい、店の外に小さなテーブルがあることも多い。",
+"Los domingos casi todos los súper cierran: ahí te salva el Späti. Confirmá el horario en Google Maps.": "日曜日はほとんどのスーパーが休みなので、シュペーティが頼りになります。営業時間は Google マップで確認を。",
+"Los domingos casi todos los súper cierran: comprá el sábado. Devolvé las botellas con depósito (Pfand) en la máquina de la entrada.": "日曜日はほとんどのスーパーが休みなので土曜日に買い物を。デポジット付きの瓶（Pfand）は入口の機械で返却できます。"
 });

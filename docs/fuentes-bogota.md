@@ -52,3 +52,7 @@ De dónde sale cada dato de Bogotá en la guía. Revisado el 18 y 19/11/2026.
 
 - **Perú**: Consulado General, Calle 90 # 14-26. La dirección y la ubicación salen de OpenStreetMap (office=diplomatic, "Consulado General del Perú", consultado el 20/11/2026), y la oficina 417 del directorio de consulados del Perú de 2025, que se leyó con el buscador porque el PDF tiene la letra codificada y gob.pe no abre en el navegador. [directorio](https://www.ipcc.ch/site/assets/uploads/2025/09/Peru-Directory-Consulates-and-Consular-Sections.pdf)
 Ubicación: OpenStreetMap (office=diplomatic o la dirección en Nominatim).
+
+## Kioscos, almacenes y supermercados (tarjeta #265, 4/12/2026)
+
+Salen de OpenStreetMap (buscador Nominatim, comercios con shop=convenience, kiosk y supermarket) alrededor de las zonas turísticas de la guía. Se eligieron los que tienen nombre y dirección, se dejaron afuera puestos de diarios, mayoristas y comercios especializados (carnicerías, vinotecas, dietéticas). No se escriben horarios: los que en OpenStreetMap figuran abiertos hasta tarde llevan el consejo de confirmar el horario en Google Maps.

@@ -609,5 +609,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El planetario con cúpulas de proyección y un museo interactivo del universo.": "Il planetario con cupole di proiezione e un museo interattivo dell'universo.",
 "Mirá los horarios de las funciones.": "Controlla gli orari degli spettacoli.",
 "Una vuelta al mundo gigante en el puerto con vista a la bahía y el puente a Niterói.": "Una ruota panoramica gigante nel porto con vista sulla baia e il ponte per Niterói.",
-"Samba y noche": "Samba e vita notturna"
+"Samba y noche": "Samba e vita notturna",
+"Mercadinho o tienda de conveniencia: bebidas, snacks y lo básico, muchos abiertos hasta tarde.": "Mercadinho o minimarket: bevande, snack e il necessario, molti aperti fino a tardi.",
+"Para la playa: agua, fruta, protector solar y snacks, más baratos que en la arena.": "Per la spiaggia: acqua, frutta, crema solare e snack, più economici che sulla sabbia."
 });

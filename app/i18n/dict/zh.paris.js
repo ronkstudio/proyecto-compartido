@@ -826,5 +826,8 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Para moverte por París no hace falta: el transporte llega a todos lados y estacionar es caro. Sirve para salir de la ciudad, por ejemplo al valle del Loira, a Normandía o a Giverny.": "在巴黎市内出行不需要租车：公共交通四通八达，停车很贵。适合出城，比如去卢瓦尔河谷、诺曼底或吉维尼。",
 "Si tu licencia no es de la Unión Europea y no está en francés, la ley pide que la acompañes con el Permiso Internacional de Conducir o una traducción oficial.": "如果你的驾照不是欧盟签发且不是法语的，法律要求同时携带国际驾照或官方翻译件。",
 "París es zona de bajas emisiones: los autos necesitan la etiqueta Crit'Air. Los de alquiler ya la traen.": "巴黎是低排放区：汽车需要贴 Crit'Air 环保标签。租来的车已经贴好了。",
-"Las autopistas de Francia tienen peaje: se paga con tarjeta en las cabinas.": "法国高速公路收费：在收费站用银行卡付款。"
+"Las autopistas de Francia tienen peaje: se paga con tarjeta en las cabinas.": "法国高速公路收费：在收费站用银行卡付款。",
+"Épicerie de barrio: almacén chico con bebidas, snacks y lo básico, muchas abiertas hasta tarde.": "街区小杂货店（épicerie）：有饮料、零食和日用品，很多营业到很晚。",
+"Es más cara que el súper, pero te salva a la noche. Confirmá el horario en Google Maps.": "比超市贵一些，但晚上很救急。请在 Google 地图上确认营业时间。",
+"Los domingos muchos súper abren solo a la mañana: comprá antes.": "周日很多超市只在上午营业，记得提前采购。"
 });
