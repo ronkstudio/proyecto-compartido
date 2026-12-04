@@ -1860,6 +1860,7 @@ window.I18N_FULL = {
 "Artesanías": "手工艺品",
 "Mirá la cartelera.": "看看演出单。",
 "Pasaporte vigente y una copia en el celular": "有效护照，手机里存一份副本",
+"Antes de reservar, mirá en el mapa a qué distancia queda de lo que querés visitar.": "预订前，请在地图上查看它离您想去的地方有多远。",
 "Graça": "Graça",
 "Alcântara": "Alcântara",
 "Día 3 · todo el día": "第3天 · 全天",

@@ -87,7 +87,7 @@ Salen de OpenStreetMap (buscador Nominatim, comercios con shop=convenience, kios
 
 ## Opciones por precio (tarjeta #344, 4/12/2026)
 
-Se sumaron 7 lugares y tres pasaron a gratis (Volendam, Marken y Noordermarkt: pasear por el pueblo o el mercado no cuesta).
+Se sumaron 7 lugares y cuatro pasaron a gratis (Volendam, Marken, Edam y Noordermarkt: pasear por el pueblo o el mercado no cuesta).
 
 - Datos y funcionamiento (webs leídas el 4/12/2026): pianolamuseum.online, okura.nl/ciel-bleu, gassan.com/tours (visita gratis), amsterdamjewelcruises.com, royalcoster.com, rialtofilm.nl. Wikivoyage (fichas de Ámsterdam) para los montos de referencia de la pianola, el cine y el hotel.
 - Ubicación: OpenStreetMap (Nominatim).
