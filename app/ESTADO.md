@@ -8,6 +8,7 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 
 ## Últimos cambios
 
+- 04/12 · #329 · Lisboa: 12 lugares más para completar niveles de precio (comida de alta cocina, calles de noche gratis, tours, un hotel, compras y golf). Quedan niveles sin completar por falta de fuente.
 - 04/12 · #265 · Kioscos, almacenes y supermercados en Berlín, París, Roma, Madrid, Barcelona, Ámsterdam, Río, Bogotá, Lisboa, Tokio, Pekín y Buenos Aires (Centro, San Telmo, Palermo, Recoleta, Puerto Madero): 6 y 5 por ciudad en las zonas turísticas, de OpenStreetMap, para comprar algo a la noche o cosas para cocinar. Con esto las 29 ciudades los tienen.
 - 04/12 · #326 · Londres: opciones en más niveles de precio (excursiones, tours, noche, deportes, planes con chicos), 6 almacenes y 5 supermercados; de 167 a 208 lugares. Quedan algunos niveles sin completar por falta de fuente.
 - 04/12 · #324 · Montevideo, ciudad 28 y última del lote de #271: 226 lugares con los niveles de precio completos, almacenes, kioscos y supermercados, ayuda y consulados, 79 fotos, identidad visual e intro y los 8 idiomas.
@@ -17,7 +18,6 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 - 04/12 · #314 · Viena, ciudad 25: 264 lugares con los niveles de precio completos, kioscos y supermercados, ayuda y consulados, 64 fotos, identidad visual e intro y los 8 idiomas.
 - 04/12 · #312 · Praga, ciudad 24: 239 lugares con los niveles de precio completos, kioscos y supermercados, ayuda y consulados, 95 fotos, identidad visual e intro y los 8 idiomas.
 - 04/12 · #310 · Kuala Lumpur, ciudad 23: 214 lugares (imperdibles, comer, noche, hoteles, mercados, kioscos, supermercados, excursiones y deportes), niveles de precio completos, ayuda y consulados, 85 fotos, identidad visual e intro y los 8 idiomas.
-- 04/12 · #301 · Milán, ciudad 22: 222 lugares (imperdibles, comer, noche, hoteles, mercados, kioscos, supermercados, lagos y excursiones), niveles de precio completos, ayuda y consulados, 88 fotos, alertas de MeteoAlarm, diseño e intro propios y los 8 idiomas.
 
 ## Decidido
 
@@ -55,7 +55,7 @@ Todas tienen la misma estructura: lugares en 9 categorías, mapa con puntos de a
 | Ámsterdam | 186 | Agenda fija (la oficial terminó en 2022) | `docs/fuentes-amsterdam.md` | Fotos; confirmar que los restaurantes sigan abiertos; dirección del servicio de ayuda al turista (ATAS) |
 | Río de Janeiro | 152 | Agenda fija | `docs/fuentes-rio.md` | Fotos; fuente oficial de los días de samba de la Pedra do Sal |
 | Bogotá | 121 | Agenda fija | `docs/fuentes-bogota.md` | Fotos (casi no hay libres); ubicaciones por grilla aproximadas (~200 m); más embajadas |
-| Lisboa | 170 | Agenda fija | `docs/fuentes-lisboa.md` | Fotos; consulado de Uruguay (sin fuente oficial legible) |
+| Lisboa | 193 | Agenda fija | `docs/fuentes-lisboa.md` | Fotos; consulado de Uruguay (sin fuente oficial legible) |
 | Tokio | 217 | Agenda fija (torneos de sumo y cerezos) | `docs/fuentes-tokio.md` | Fotos de 53 lugares; ubicación aproximada de la embajada de Uruguay (se mudó en 2023) |
 | Pekín | 222 | Agenda fija (bandera, flores del Día Nacional y acrobacia) | `docs/fuentes-pekin.md` | Fotos de 89 lugares (sobre todo restaurantes, bares y tours); límites de barrios y capas de zonas; revisar la regla de ingreso sin visa (vence el 31/12/2026) |
 | Londres | 208 | Agenda fija (mercados de Columbia Road y Maltby Street) | `docs/fuentes-londres.md` | Confirmar a mano en tfl.gov.uk lo de pagar el transporte (la web bloquea a los robots); fotos de 10 restaurantes y bares (no hay libres); capas de zonas |

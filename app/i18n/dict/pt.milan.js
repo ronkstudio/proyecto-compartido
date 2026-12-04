@@ -412,7 +412,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Recorrido por el estadio y su museo del Milan y el Inter.": "Visita ao estádio e ao seu museu do Milan e da Inter.",
 "No hay visitas igual los días de partido.": "As visitas não funcionam igual em dias de jogo.",
 "Una cena arriba de un tranvía histórico que recorre la ciudad.": "Um jantar a bordo de um bonde histórico que percorre a cidade.",
-"Reservá con anticipación en su web.": "Reserve com antecedência no site deles.",
 "Salidas privadas por el lago de Como en lanchas clásicas o eléctricas.": "Passeios privados pelo lago de Como em lanchas clássicas ou elétricas.",
 "Reservá antes y confirmá el punto de embarque.": "Reserve antes e confirme o ponto de embarque.",
 "El aeroclub de Como ofrece un vuelo de prueba sobre el lago.": "O aeroclube de Como oferece um voo experimental sobre o lago.",

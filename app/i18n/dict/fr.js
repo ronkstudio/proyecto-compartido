@@ -2492,6 +2492,7 @@ window.I18N_FULL = {
 "pub irlandés": "pub irlandais",
 "en vivo": "en direct",
 "Vestite bien.": "Soignez votre tenue.",
+"Reservá con anticipación en su web.": "Réservez à l'avance sur leur site.",
 "clásicos": "incontournables",
 "Lagos": "Lacs",
 "Ciudades y pueblos": "Villes et villages",

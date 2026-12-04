@@ -412,7 +412,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Recorrido por el estadio y su museo del Milan y el Inter.": "スタジアムとミラン・インテルの博物館の見学。",
 "No hay visitas igual los días de partido.": "試合日は通常通りの見学はできません。",
 "Una cena arriba de un tranvía histórico que recorre la ciudad.": "街を巡る歴史的な路面電車でのディナー。",
-"Reservá con anticipación en su web.": "公式サイトで早めに予約しましょう。",
 "Salidas privadas por el lago de Como en lanchas clásicas o eléctricas.": "クラシックボートや電動ボートで楽しむコモ湖のプライベートクルーズ。",
 "Reservá antes y confirmá el punto de embarque.": "事前に予約し、乗船場所を確認しましょう。",
 "El aeroclub de Como ofrece un vuelo de prueba sobre el lago.": "コモのエアロクラブでは湖上の体験飛行ができます。",

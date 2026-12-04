@@ -2492,6 +2492,7 @@ window.I18N_FULL = {
 "pub irlandés": "爱尔兰酒吧",
 "en vivo": "现场演出",
 "Vestite bien.": "请注意着装得体。",
+"Reservá con anticipación en su web.": "请提前在其官网预订。",
 "clásicos": "经典",
 "Lagos": "湖泊",
 "Ciudades y pueblos": "城市与小镇",

@@ -68,3 +68,10 @@ Ubicación: OpenStreetMap (office=diplomatic o la dirección en Nominatim).
 ## Kioscos, almacenes y supermercados (tarjeta #265, 4/12/2026)
 
 Salen de OpenStreetMap (buscador Nominatim, comercios con shop=convenience, kiosk y supermarket) alrededor de las zonas turísticas de la guía. Se eligieron los que tienen nombre y dirección, se dejaron afuera puestos de diarios, mayoristas y comercios especializados (carnicerías, vinotecas, dietéticas). No se escriben horarios: los que en OpenStreetMap figuran abiertos hasta tarde llevan el consejo de confirmar el horario en Google Maps.
+
+## Opciones por precio (tarjeta #329, 4/12/2026)
+
+- Lugares, descripciones y niveles: guía de Wikivoyage en inglés (páginas de Lisboa, sus barrios y Cascais), leída el 4/12/2026. Ubicación: OpenStreetMap (Nominatim).
+- Abrieron sus webs el 4/12/2026: 100maneiras.com, restauranteleven.com, lisboncharters.com, hoteltravelpark.com, vistaalegre.com, oitavosdunes.com, penhalonga.com, lisbonclub.com.
+- Los niveles de golf son una estimación: las webs no muestran el valor de la salida.
+- Quedaron afuera por pedir verificación o no abrir: Fifty Seconds, Chafariz do Vinho, Casino Lisboa y el Mercado de Campo de Ourique.

@@ -178,5 +178,17 @@ window.CITY_COORDS.lisboa = {
   "supermercado-chiado": [38.71097, -9.14837],
   "continente-bom-dia-rua-da-palma": [38.71955, -9.13582],
   "lidl-avenida-ressano-garcia": [38.73438, -9.15462],
-  "amanhecer-supermercado-oriental": [38.71598, -9.13695]
+  "amanhecer-supermercado-oriental": [38.71598, -9.13695],
+  "100-maneiras": [38.71466, -9.14486],
+  "eleven": [38.73078, -9.15580],
+  "rua-da-atalaia": [38.71277, -9.14503],
+  "docas-de-santo-amaro": [38.69937, -9.17754],
+  "audioguia-autoguiada-de-cascais": [38.69760, -9.42150],
+  "lisbon-charters": [38.70199, -9.16998],
+  "hotel-travel-park-lisboa": [38.72714, -9.13459],
+  "vista-alegre": [38.71071, -9.14248],
+  "claus-porto": [38.71268, -9.14329],
+  "oitavos-dunes": [38.70851, -9.46717],
+  "penha-longa-golf": [38.75488, -9.39493],
+  "lisbon-sports-club": [38.79684, -9.27644],
 };
