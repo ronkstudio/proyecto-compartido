@@ -50,5 +50,7 @@ window.GUIA_CIUDADES = [
   { id: "hongkong", name: "Hong Kong", country: "China", flag: "🇭🇰", letra: "Zilla+Slab:wght@600;700",
     files: ["hongkong", "hongkong-coords", "hongkong-extra", "hongkong-zones", "hongkong-lugares", "hongkong-hoy", "hongkong-local"] },
   { id: "milan", name: "Milán", country: "Italia", flag: "🇮🇹", letra: "Josefin+Sans:wght@600;700",
-    files: ["milan", "milan-coords", "milan-extra", "milan-zones", "milan-lugares", "milan-hoy", "milan-local"] }
+    files: ["milan", "milan-coords", "milan-extra", "milan-zones", "milan-lugares", "milan-hoy", "milan-local"] },
+  { id: "kualalumpur", name: "Kuala Lumpur", country: "Malasia", flag: "🇲🇾", letra: "Outfit:wght@600;700",
+    files: ["kualalumpur", "kualalumpur-coords", "kualalumpur-extra", "kualalumpur-zones", "kualalumpur-lugares", "kualalumpur-hoy", "kualalumpur-local"] }
 ];
