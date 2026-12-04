@@ -34,6 +34,7 @@ foreach ($f in Get-ChildItem (Join-Path $datos "*-local.js")) {
 }
 $avisos = [ordered]@{}
 foreach ($c in $ciudades) { $avisos[$c.id] = New-Object System.Collections.ArrayList }
+function Fecha($v) { if ($v -is [DateTime]) { return $v.ToUniversalTime() }; return ([DateTime]::Parse([string]$v, [Globalization.CultureInfo]::InvariantCulture)).ToUniversalTime() }
 function Dia($dt) { return $dt.ToString("yyyy-MM-dd") }
 function Sumar($id, $a) { if ($avisos.Contains($id)) { [void]$avisos[$id].Add($a) } }
 
@@ -104,8 +105,8 @@ foreach ($z in $zonasMA) {
       $area = [regex]::Match($e, "<cap:areaDesc>([^<]+)").Groups[1].Value
       if (-not (($z.cod -contains $cod) -or ($area -match $z.nom))) { continue }
       $tipo = $tiposMA[($tit[2].Value.ToLower() -replace "[ /]+", "-")]; if (-not $tipo) { continue }
-      $onset = [DateTime]::Parse([regex]::Match($e, "<cap:onset>([^<]+)").Groups[1].Value).ToUniversalTime()
-      $exp = [DateTime]::Parse([regex]::Match($e, "<cap:expires>([^<]+)").Groups[1].Value).ToUniversalTime()
+      $onset = (Fecha ([regex]::Match($e, "<cap:onset>([^<]+)").Groups[1].Value))
+      $exp = (Fecha ([regex]::Match($e, "<cap:expires>([^<]+)").Groups[1].Value))
       $loc = Local $z.id
       if ($exp -lt $ahora -or $onset.AddSeconds(($loc - $ahora).TotalSeconds).Date -gt $loc.Date.AddDays(1)) { continue }
       $nivel = $tit[1].Value.ToLower() -replace "orange", "naranja" -replace "red", "roja" -replace "yellow", "amarilla"
@@ -131,7 +132,7 @@ if ($avisos.Contains("nuevayork")) {
       $tipo = $null; foreach ($x in $tiposNWS) { if ($p.event -match $x[0]) { $tipo = $x[1]; break } }
       if (-not $tipo -or $vistos[$tipo]) { continue }; $vistos[$tipo] = 1
       $loc = Local "nuevayork"; $fin = $null
-      foreach ($k in @("ends", "expires")) { if ($p.$k) { $fin = ([DateTime]::Parse($p.$k)).ToUniversalTime().AddSeconds(($loc - [DateTime]::UtcNow).TotalSeconds).Date; break } }
+      foreach ($k in @("ends", "expires")) { if ($p.$k) { $fin = (Fecha $p.$k).AddSeconds(($loc - [DateTime]::UtcNow).TotalSeconds).Date; break } }
       Sumar "nuevayork" ([ordered]@{ tipo = "clima"; t = "oficial-eeuu"; x = $tipo; desde = Dia $loc.Date; hasta = Hasta "nuevayork" $fin; fuente = "National Weather Service"; link = "https://forecast.weather.gov/MapClick.php?lat=40.758&lon=-73.9855" })
     }
     Write-Host "NWS: listo."
