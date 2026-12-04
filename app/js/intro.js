@@ -287,6 +287,18 @@
       s += '<g class="a-agua" style="' + D(.35) + '" fill="none" stroke="#8fb4d6" stroke-width="4" stroke-linecap="round"><path d="M-40 278q20-10 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0"/><path d="M-20 294q20-10 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0"/></g>';
       return s;
     },
+    /* Santiago (tarjeta #316): la cordillera nevada, la Gran Torre, el funicular del San Cristóbal y el Mapocho. */
+    santiago: () => {
+      let s = '<circle class="a-amanece" style="' + D(0) + '" cx="84" cy="68" r="22" fill="#f6b59c" opacity=".95"/>';
+      s += '<g class="a-sube" style="' + D(.08) + '"><path d="M-10 214L60 108L104 158L170 70L236 150L296 92L410 214Z" fill="#6d7fa6"/><path d="M60 108l18 20-10-3-8 8-7-9-9 6ZM170 70l24 29-12-4-11 12-10-13-14 8ZM296 92l22 23-12-3-10 10-8-9-11 5Z" fill="#fff"/></g>';
+      s += '<g class="a-sube" style="' + D(.2) + '"><path d="M236 230L242 70H266L272 230Z" fill="#bfe0ee"/><path d="M242 70V56M266 70V56" stroke="#bfe0ee" stroke-width="3"/><path d="M241 96h26M240 120h28M239 144h30M238 168h32M237 192h34" stroke="#3c5a82" stroke-width="2"/></g>';
+      s += '<g class="a-sube" style="' + D(.3) + '"><path d="M-10 236Q70 130 190 236Z" fill="#2f6b55"/><path d="M88 150v-14M82 140h12" stroke="#fff" stroke-width="3" stroke-linecap="round"/></g>';
+      s += '<path class="a-draw" style="' + D(.45) + '" pathLength="1" d="M20 230L88 162" fill="none" stroke="#f4d489" stroke-width="3"/>';
+      s += '<g class="a-pop" style="' + D(.7) + '"><rect x="44" y="190" width="20" height="16" rx="3" fill="#c23b4e" stroke="#fff" stroke-width="1.5"/></g>';
+      s += '<g class="a-sube" style="' + D(.38) + '" fill="#d9c9b4">' + [150, 176, 202, 318, 346].map((x, i) => '<path d="M' + x + ' 240v-' + (34 + (i % 3) * 14) + 'h20v' + (34 + (i % 3) * 14) + 'Z"/>').join("") + '</g>';
+      s += '<g class="a-agua" style="' + D(.4) + '" fill="none" stroke="#8fb4d6" stroke-width="4" stroke-linecap="round"><path d="M-40 264q20-10 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0"/></g>';
+      return s;
+    },
     viena: () => {
       let s = '<circle class="a-amanece" style="' + D(0) + '" cx="80" cy="66" r="20" fill="#f6dcd2" opacity=".9"/>';
       s += '<g class="a-sube" style="' + D(.1) + '" stroke="#e8d3cb" stroke-width="5" stroke-linecap="round"><path d="M200 150L160 262M200 150L240 262"/></g>';
@@ -344,10 +356,12 @@
     kualalumpur: '<g fill="#e8486a" stroke="#fff" stroke-width=".6"><ellipse cx="10" cy="5.2" rx="3.4" ry="4.6"/><ellipse cx="14.6" cy="8.5" rx="3.4" ry="4.6" transform="rotate(72 14.6 8.5)"/><ellipse cx="12.8" cy="13.9" rx="3.4" ry="4.6" transform="rotate(144 12.8 13.9)"/><ellipse cx="7.2" cy="13.9" rx="3.4" ry="4.6" transform="rotate(216 7.2 13.9)"/><ellipse cx="5.4" cy="8.5" rx="3.4" ry="4.6" transform="rotate(288 5.4 8.5)"/></g><circle cx="10" cy="10" r="2.4" fill="#ffd1da"/>',
     /* Praga: jarras de cerveza con espuma */
     praga: '<path d="M4 6H14V18Q14 19.5 12.5 19.5H5.5Q4 19.5 4 18Z" fill="#e8a92c" stroke="#fff" stroke-width=".8"/><path d="M14 9Q18.5 9 18.5 12.5Q18.5 16 14 16" fill="none" stroke="#fff" stroke-width="1.6"/><path d="M3 6Q2 3 5 3Q6 .8 8.5 2.4Q11 .6 12.5 2.8Q16 2.4 15 6Q13 7.5 11 6.4Q9 8 7 6.6Q5 7.8 3 6Z" fill="#fff"/><path d="M7 10v6M11 10v6" stroke="#fff3c4" stroke-width="1"/>',
-    viena: '<ellipse cx="7" cy="18" rx="4.2" ry="3.2" fill="#fff"/><path d="M11 18V3Q17 5 18 10" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/>'
+    viena: '<ellipse cx="7" cy="18" rx="4.2" ry="3.2" fill="#fff"/><path d="M11 18V3Q17 5 18 10" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/>',
+    /* Santiago: copihues, la flor de Chile */
+    santiago: '<path d="M10 2Q16 7 15 17Q12.5 14.5 10 18Q7.5 14.5 5 17Q4 7 10 2Z" fill="#d6234a" stroke="#fff" stroke-width=".8"/><path d="M10 2V0M10 7v8" stroke="#fff" stroke-width="1"/>'
   };
   /* Cómo se mueven: "cae" (con gravedad, como monedas tiradas), "sube" (como burbujas) o "explota" (para todos lados). */
-  const MOV = { roma: "cae", rio: "sube", amsterdam: "cae", paris: "explota", madrid: "explota", berlin: "explota", caba: "explota", barcelona: "explota", bogota: "explota", lisboa: "cae", tokio: "cae", pekin: "sube", londres: "sube", bangkok: "explota", nuevayork: "cae", estambul: "cae", dubai: "explota", singapur: "explota", seul: "sube", cdmx: "cae", hongkong: "cae", milan: "sube", kualalumpur: "cae", praga: "sube", viena: "sube" };
+  const MOV = { roma: "cae", rio: "sube", amsterdam: "cae", paris: "explota", madrid: "explota", berlin: "explota", caba: "explota", barcelona: "explota", bogota: "explota", lisboa: "cae", tokio: "cae", pekin: "sube", londres: "sube", bangkok: "explota", nuevayork: "cae", estambul: "cae", dubai: "explota", singapur: "explota", seul: "sube", cdmx: "cae", hongkong: "cae", milan: "sube", kualalumpur: "cae", praga: "sube", viena: "sube", santiago: "cae" };
 
   const nombreCiudad = id => {
     const c = (window.GUIA_CIUDADES || []).find(x => x.id === id);
