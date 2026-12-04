@@ -691,5 +691,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Una ciudad en miniatura donde los chicos juegan a trabajar.": "Une ville miniature où les enfants jouent à travailler.",
 "Pensado para chicos en edad escolar.": "Pensé pour les enfants d'âge scolaire.",
 "Pista de patinaje sobre hielo dentro del centro comercial Sunway Pyramid.": "Patinoire dans le centre commercial Sunway Pyramid.",
-"Llevá medias largas y algo de abrigo.": "Prends des chaussettes hautes et un vêtement chaud."
+"Llevá medias largas y algo de abrigo.": "Prends des chaussettes hautes et un vêtement chaud.",
+"Línea Ampang y Sri Petaling (LRT)": "Ligne Ampang et Sri Petaling (LRT)",
+"Ampang y Sri Petaling": "Ampang et Sri Petaling"
 });

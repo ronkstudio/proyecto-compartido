@@ -745,124 +745,126 @@
 745|Designed for school-age children.
 746|Ice skating rink inside the Sunway Pyramid mall.
 747|Bring long socks and something warm.
-748|Malaysia
-749|Tours and experiences
-750|Hostels and hotels
-751|Other neighbourhoods
-752|Farther from the centre
-753|For a day trip or an overnight stay.
-754|The essentials if you only have one day.
-755|Day 1 · morning
-756|Day 1 · afternoon
-757|Day 1 · evening
-758|Day 2 · morning
-759|Day 2 · afternoon
-760|Day 3 · morning
-761|Day 3 · afternoon
-762|Day 3 · evening
-763|The best without paying for tickets.
-764|A day designed for kids.
-765|Contactless bank card
-766|Travel with insurance that covers medical care.
-767|ATMs
-768|Eating like a local
-769|Shoes
-770|Climate and water
-771|Traffic drives on the left
-772|Metro
-773|Street food
-774|Temples
-775|Official transport website
-776|Metro lines
-777|Avis
-778|Europcar
-779|For eating out
-780|Food delivery.
-781|To translate
-782|To talk with people who don't speak your language: it translates what you say, texts and signs with the camera.
-783|⭐ Highlights of the week. Check their page before going.
-784|Thank you
-785|Goodbye
-786|Tourist information
-787|Hospitals
-788|Consulates
-789|Airports and stations
-790|In an emergency, call 999.
-791|Embassy of Argentina
-792|Embassy of Brazil
-793|Embassy of Chile
-794|Embassy of Spain
-795|Embassy of France
-796|Embassy of Germany
-797|Embassy of Italy
-798|Embassy of the United States
-799|British High Commission
-800|Embassy of Japan
-801|Embassy of Peru
-802|Embassy of Mexico
-803|Embassy of Colombia
-804|Embassy of Uruguay
-805|Emergencies: 999
-806|Grocery
-807|Kiosk
-808|Temples and mosques
-809|Museum buff
-810|Buy a travel eSIM or activate roaming
-811|Download this guide before leaving
-812|City classics
-813|Street eats
-814|Markets and fairs
-815|Day trips
-816|cafés
-817|January or February
-818|Chinese New Year
-819|Deepavali
-820|Words you will see
-821|Entrance and exit.
-822|Open and closed.
-823|Travel with insurance that covers medical care abroad.
-824|The guide includes verified places, each one located on the map.
-825|We use levels ($ to $$$$) instead of amounts because prices change often. In many places the level is an estimate, and this is stated.
-826|Viewpoints and skyscrapers
-827|Hindu temple
-828|modern art
-829|station
-830|art deco
-831|Parks and gardens
-832|Chinatown
-833|wooden houses
-834|Book well in advance.
-835|Michelin
-836|Order several dishes to share.
-837|On weekends it's best to book.
-838|Book for dinner.
-839|Indian cuisine
-840|Chinese cuisine
-841|Usually closed on Mondays.
-842|street food
-843|Bars and pubs
-844|Irish pub
-845|It's small: book ahead.
-846|cocktail bar
-847|brewery
-848|on foot
-849|sightseeing bus
-850|Book the workshop in advance.
-851|Cities and towns
-852|mountain
-853|cable car
-854|Hostels
-855|Hotels
-856|Ask for a room with a view.
-857|Luxury hotels
-858|Shopping malls
-859|electronic
-860|convenience store
-861|7-Eleven
-862|swimming
-863|Bring water and insect repellent.
-864|Amusement parks
-865|zoo
-866|indoors
-867|theme park
-868|Bring insect repellent.
+748|Ampang and Sri Petaling Line (LRT)
+749|Ampang and Sri Petaling
+750|Malaysia
+751|Tours and experiences
+752|Hostels and hotels
+753|Other neighbourhoods
+754|Farther from the centre
+755|For a day trip or an overnight stay.
+756|The essentials if you only have one day.
+757|Day 1 · morning
+758|Day 1 · afternoon
+759|Day 1 · evening
+760|Day 2 · morning
+761|Day 2 · afternoon
+762|Day 3 · morning
+763|Day 3 · afternoon
+764|Day 3 · evening
+765|The best without paying for tickets.
+766|A day designed for kids.
+767|Contactless bank card
+768|Travel with insurance that covers medical care.
+769|ATMs
+770|Eating like a local
+771|Shoes
+772|Climate and water
+773|Traffic drives on the left
+774|Metro
+775|Street food
+776|Temples
+777|Official transport website
+778|Metro lines
+779|Avis
+780|Europcar
+781|For eating out
+782|Food delivery.
+783|To translate
+784|To talk with people who don't speak your language: it translates what you say, texts and signs with the camera.
+785|⭐ Highlights of the week. Check their page before going.
+786|Thank you
+787|Goodbye
+788|Tourist information
+789|Hospitals
+790|Consulates
+791|Airports and stations
+792|In an emergency, call 999.
+793|Embassy of Argentina
+794|Embassy of Brazil
+795|Embassy of Chile
+796|Embassy of Spain
+797|Embassy of France
+798|Embassy of Germany
+799|Embassy of Italy
+800|Embassy of the United States
+801|British High Commission
+802|Embassy of Japan
+803|Embassy of Peru
+804|Embassy of Mexico
+805|Embassy of Colombia
+806|Embassy of Uruguay
+807|Emergencies: 999
+808|Grocery
+809|Kiosk
+810|Temples and mosques
+811|Museum buff
+812|Buy a travel eSIM or activate roaming
+813|Download this guide before leaving
+814|City classics
+815|Street eats
+816|Markets and fairs
+817|Day trips
+818|cafés
+819|January or February
+820|Chinese New Year
+821|Deepavali
+822|Words you will see
+823|Entrance and exit.
+824|Open and closed.
+825|Travel with insurance that covers medical care abroad.
+826|The guide includes verified places, each one located on the map.
+827|We use levels ($ to $$$$) instead of amounts because prices change often. In many places the level is an estimate, and this is stated.
+828|Viewpoints and skyscrapers
+829|Hindu temple
+830|modern art
+831|station
+832|art deco
+833|Parks and gardens
+834|Chinatown
+835|wooden houses
+836|Book well in advance.
+837|Michelin
+838|Order several dishes to share.
+839|On weekends it's best to book.
+840|Book for dinner.
+841|Indian cuisine
+842|Chinese cuisine
+843|Usually closed on Mondays.
+844|street food
+845|Bars and pubs
+846|Irish pub
+847|It's small: book ahead.
+848|cocktail bar
+849|brewery
+850|on foot
+851|sightseeing bus
+852|Book the workshop in advance.
+853|Cities and towns
+854|mountain
+855|cable car
+856|Hostels
+857|Hotels
+858|Ask for a room with a view.
+859|Luxury hotels
+860|Shopping malls
+861|electronic
+862|convenience store
+863|7-Eleven
+864|swimming
+865|Bring water and insect repellent.
+866|Amusement parks
+867|zoo
+868|indoors
+869|theme park
+870|Bring insect repellent.

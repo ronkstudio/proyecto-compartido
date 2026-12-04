@@ -691,5 +691,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Una ciudad en miniatura donde los chicos juegan a trabajar.": "让孩子体验各种职业的迷你城市。",
 "Pensado para chicos en edad escolar.": "适合学龄儿童。",
 "Pista de patinaje sobre hielo dentro del centro comercial Sunway Pyramid.": "双威金字塔（Sunway Pyramid）购物中心内的溜冰场。",
-"Llevá medias largas y algo de abrigo.": "带上长袜和保暖衣物。"
+"Llevá medias largas y algo de abrigo.": "带上长袜和保暖衣物。",
+"Línea Ampang y Sri Petaling (LRT)": "安邦线和大城堡线（LRT）",
+"Ampang y Sri Petaling": "安邦和大城堡"
 });

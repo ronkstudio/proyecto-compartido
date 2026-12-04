@@ -691,5 +691,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Una ciudad en miniatura donde los chicos juegan a trabajar.": "子どもが仕事体験をして遊べるミニチュアの街。",
 "Pensado para chicos en edad escolar.": "学齢期の子ども向けです。",
 "Pista de patinaje sobre hielo dentro del centro comercial Sunway Pyramid.": "サンウェイ・ピラミッド内のアイススケートリンク。",
-"Llevá medias largas y algo de abrigo.": "長い靴下と羽織るものを持参しよう。"
+"Llevá medias largas y algo de abrigo.": "長い靴下と羽織るものを持参しよう。",
+"Línea Ampang y Sri Petaling (LRT)": "アンパン線・スリペタリン線（LRT）",
+"Ampang y Sri Petaling": "アンパンとスリペタリン"
 });

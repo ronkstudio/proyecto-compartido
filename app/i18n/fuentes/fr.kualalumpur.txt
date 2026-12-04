@@ -745,124 +745,126 @@
 745|Pensé pour les enfants d'âge scolaire.
 746|Patinoire dans le centre commercial Sunway Pyramid.
 747|Prends des chaussettes hautes et un vêtement chaud.
-748|Malaisie
-749|Visites et expériences
-750|Auberges de jeunesse et hôtels
-751|Autres quartiers
-752|Plus loin du centre
-753|Pour la journée ou avec une nuit sur place.
-754|L'essentiel si vous n'avez qu'une journée.
-755|Jour 1 · matin
-756|Jour 1 · après-midi
-757|Jour 1 · soir
-758|Jour 2 · matin
-759|Jour 2 · après-midi
-760|Jour 3 · matin
-761|Jour 3 · après-midi
-762|Jour 3 · soir
-763|Le meilleur sans payer d'entrées.
-764|Une journée pensée pour les enfants.
-765|Carte bancaire sans contact
-766|Voyagez avec une assurance couvrant les soins médicaux.
-767|Distributeurs
-768|Manger comme les locaux
-769|Chaussures
-770|Climat et eau
-771|On roule à gauche
-772|Métro
-773|Cuisine de rue
-774|Temples
-775|Site officiel des transports
-776|Lignes de métro
-777|Avis
-778|Europcar
-779|Pour manger
-780|Livraison de repas.
-781|Pour traduire
-782|Pour parler avec ceux qui ne parlent pas votre langue : traduit ce que vous dites, les textes et les panneaux avec l'appareil photo.
-783|⭐ Les temps forts de la semaine. Vérifiez sur leur page avant d'y aller.
-784|Merci
-785|Au revoir
-786|Information touristique
-787|Hôpitaux
-788|Consulats
-789|Aéroports et gares
-790|En cas d'urgence, appelez le 999.
-791|Ambassade d'Argentine
-792|Ambassade du Brésil
-793|Ambassade du Chili
-794|Ambassade d'Espagne
-795|Ambassade de France
-796|Ambassade d'Allemagne
-797|Ambassade d'Italie
-798|Ambassade des États-Unis
-799|Haut-commissariat du Royaume-Uni
-800|Ambassade du Japon
-801|Ambassade du Pérou
-802|Ambassade du Mexique
-803|Ambassade de Colombie
-804|Ambassade d'Uruguay
-805|Urgences : 999
-806|Épicerie
-807|Kiosque
-808|Temples et mosquées
-809|Rat de musée
-810|Acheter une eSIM de voyage ou activer l'itinérance
-811|Télécharger ce guide avant de partir
-812|Les classiques de la ville
-813|Cuisine de la rue
-814|Marchés et foires
-815|Excursions d'une journée
-816|cafés
-817|Janvier ou février
-818|Nouvel An chinois
-819|Deepavali
-820|Mots que vous allez voir
-821|Entrée et sortie.
-822|Ouvert et fermé.
-823|Voyagez avec une assurance qui couvre les soins médicaux à l'étranger.
-824|Le guide comprend des lieux vérifiés, chacun situé sur la carte.
-825|Nous utilisons des niveaux ($ à $$$$) plutôt que des montants, car les prix changent souvent. Dans beaucoup d'endroits, le niveau est une estimation, et c'est indiqué.
-826|Points de vue et gratte-ciel
-827|temple hindou
-828|art moderne
-829|gare
-830|Art déco
-831|Parcs et jardins
-832|Chinatown
-833|maisons en bois
-834|Réservez longtemps à l'avance.
-835|Michelin
-836|Commandez plusieurs plats à partager.
-837|Le week-end, mieux vaut réserver.
-838|Réservez pour le dîner.
-839|Cuisine indienne
-840|Cuisine chinoise
-841|Généralement fermé le lundi.
-842|cuisine de rue
-843|Bars et pubs
-844|pub irlandais
-845|C'est petit : réserve.
-846|bar à cocktails
-847|brasserie
-848|à pied
-849|bus touristique
-850|Réservez l'atelier à l'avance.
-851|Villes et villages
-852|montagne
-853|téléphérique
-854|Auberges de jeunesse
-855|Hôtels
-856|Demandez une chambre avec vue.
-857|Hôtels de luxe
-858|Centres commerciaux
-859|électro
-860|supérette
-861|7-Eleven
-862|natation
-863|Prévoyez de l'eau et un répulsif.
-864|Parcs d'attractions
-865|zoo
-866|à l'intérieur
-867|parc à thème
-868|Emportez un répulsif.
+748|Ligne Ampang et Sri Petaling (LRT)
+749|Ampang et Sri Petaling
+750|Malaisie
+751|Visites et expériences
+752|Auberges de jeunesse et hôtels
+753|Autres quartiers
+754|Plus loin du centre
+755|Pour la journée ou avec une nuit sur place.
+756|L'essentiel si vous n'avez qu'une journée.
+757|Jour 1 · matin
+758|Jour 1 · après-midi
+759|Jour 1 · soir
+760|Jour 2 · matin
+761|Jour 2 · après-midi
+762|Jour 3 · matin
+763|Jour 3 · après-midi
+764|Jour 3 · soir
+765|Le meilleur sans payer d'entrées.
+766|Une journée pensée pour les enfants.
+767|Carte bancaire sans contact
+768|Voyagez avec une assurance couvrant les soins médicaux.
+769|Distributeurs
+770|Manger comme les locaux
+771|Chaussures
+772|Climat et eau
+773|On roule à gauche
+774|Métro
+775|Cuisine de rue
+776|Temples
+777|Site officiel des transports
+778|Lignes de métro
+779|Avis
+780|Europcar
+781|Pour manger
+782|Livraison de repas.
+783|Pour traduire
+784|Pour parler avec ceux qui ne parlent pas votre langue : traduit ce que vous dites, les textes et les panneaux avec l'appareil photo.
+785|⭐ Les temps forts de la semaine. Vérifiez sur leur page avant d'y aller.
+786|Merci
+787|Au revoir
+788|Information touristique
+789|Hôpitaux
+790|Consulats
+791|Aéroports et gares
+792|En cas d'urgence, appelez le 999.
+793|Ambassade d'Argentine
+794|Ambassade du Brésil
+795|Ambassade du Chili
+796|Ambassade d'Espagne
+797|Ambassade de France
+798|Ambassade d'Allemagne
+799|Ambassade d'Italie
+800|Ambassade des États-Unis
+801|Haut-commissariat du Royaume-Uni
+802|Ambassade du Japon
+803|Ambassade du Pérou
+804|Ambassade du Mexique
+805|Ambassade de Colombie
+806|Ambassade d'Uruguay
+807|Urgences : 999
+808|Épicerie
+809|Kiosque
+810|Temples et mosquées
+811|Rat de musée
+812|Acheter une eSIM de voyage ou activer l'itinérance
+813|Télécharger ce guide avant de partir
+814|Les classiques de la ville
+815|Cuisine de la rue
+816|Marchés et foires
+817|Excursions d'une journée
+818|cafés
+819|Janvier ou février
+820|Nouvel An chinois
+821|Deepavali
+822|Mots que vous allez voir
+823|Entrée et sortie.
+824|Ouvert et fermé.
+825|Voyagez avec une assurance qui couvre les soins médicaux à l'étranger.
+826|Le guide comprend des lieux vérifiés, chacun situé sur la carte.
+827|Nous utilisons des niveaux ($ à $$$$) plutôt que des montants, car les prix changent souvent. Dans beaucoup d'endroits, le niveau est une estimation, et c'est indiqué.
+828|Points de vue et gratte-ciel
+829|temple hindou
+830|art moderne
+831|gare
+832|Art déco
+833|Parcs et jardins
+834|Chinatown
+835|maisons en bois
+836|Réservez longtemps à l'avance.
+837|Michelin
+838|Commandez plusieurs plats à partager.
+839|Le week-end, mieux vaut réserver.
+840|Réservez pour le dîner.
+841|Cuisine indienne
+842|Cuisine chinoise
+843|Généralement fermé le lundi.
+844|cuisine de rue
+845|Bars et pubs
+846|pub irlandais
+847|C'est petit : réserve.
+848|bar à cocktails
+849|brasserie
+850|à pied
+851|bus touristique
+852|Réservez l'atelier à l'avance.
+853|Villes et villages
+854|montagne
+855|téléphérique
+856|Auberges de jeunesse
+857|Hôtels
+858|Demandez une chambre avec vue.
+859|Hôtels de luxe
+860|Centres commerciaux
+861|électro
+862|supérette
+863|7-Eleven
+864|natation
+865|Prévoyez de l'eau et un répulsif.
+866|Parcs d'attractions
+867|zoo
+868|à l'intérieur
+869|parc à thème
+870|Emportez un répulsif.
