@@ -53,4 +53,4 @@
 ^1 ([A-Z]{3}) ≈ ([\d.,]+) wones$
 ^1 ([A-Z]{3}) ≈ ([\d.,]+) pesos mexicanos$
 ^1 ([A-Z]{3}) ≈ ([\d.,]+) dólares de Hong Kong$
-^1 ([A-Z]{3}) ≈ ([d.,]+) ringgits$
+^1 ([A-Z]{3}) ≈ ([\d.,]+) ringgits$
