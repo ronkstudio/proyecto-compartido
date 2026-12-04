@@ -659,5 +659,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Aperitivo y noche": "开胃酒与夜生活",
 "De Amicis": "De Amicis",
 "De Angeli": "De Angeli",
-"Es un consulado honorario.": "这是名誉领事馆。"
+"Es un consulado honorario.": "这是名誉领事馆。",
+"Almacén de barrio (alimentari) al sur de los canales.": "运河以南的社区食品杂货店（alimentari）。",
+"Bueno para agua y algo de comer.": "适合买水和一点吃的。"
 });

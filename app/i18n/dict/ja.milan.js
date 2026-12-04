@@ -659,5 +659,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Aperitivo y noche": "アペリティーボと夜遊び",
 "De Amicis": "De Amicis",
 "De Angeli": "De Angeli",
-"Es un consulado honorario.": "名誉領事館です。"
+"Es un consulado honorario.": "名誉領事館です。",
+"Almacén de barrio (alimentari) al sur de los canales.": "運河の南にある地元の食料品店（alimentari）。",
+"Bueno para agua y algo de comer.": "水や軽食を買うのに便利。"
 });

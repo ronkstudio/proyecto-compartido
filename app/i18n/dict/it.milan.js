@@ -659,5 +659,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Aperitivo y noche": "Aperitivo e notte",
 "De Amicis": "De Amicis",
 "De Angeli": "De Angeli",
-"Es un consulado honorario.": "È un consolato onorario."
+"Es un consulado honorario.": "È un consolato onorario.",
+"Almacén de barrio (alimentari) al sur de los canales.": "Alimentari di quartiere a sud dei Navigli.",
+"Bueno para agua y algo de comer.": "Comodo per acqua e qualcosa da mangiare."
 });
