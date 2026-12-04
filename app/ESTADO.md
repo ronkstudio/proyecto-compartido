@@ -8,6 +8,7 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 
 ## Últimos cambios
 
+- 04/12 · #336 · Río de Janeiro: 16 lugares más para completar niveles de precio (paseos gratis, senderos, tranvía, lancha, ferias y centros comerciales). Quedan niveles sin completar por falta de fuente.
 - 04/12 · #333 · Pekín: 18 lugares más para completar niveles de precio (centros comerciales, bares de hotel, paseos gratis, Tianjin, museos gratis y tenis). Quedan niveles sin completar por falta de fuente.
 - 04/12 · #331 · Tokio: 14 lugares más para completar niveles de precio (anguila, un hotel, mercados y calles gratis, joyerías, un bar en altura, visitas guiadas gratis, un parque de diversiones y boxeo). Quedan niveles sin completar por falta de fuente.
 - 04/12 · #329 · Lisboa: 12 lugares más para completar niveles de precio (comida de alta cocina, calles de noche gratis, tours, un hotel, compras y golf). Quedan niveles sin completar por falta de fuente.
@@ -17,7 +18,6 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 - 04/12 · #318 · Lima, ciudad 27: 202 lugares con los niveles de precio completos, bodegas y supermercados, ayuda y consulados, 74 fotos, identidad visual e intro y los 8 idiomas.
 - 04/12 · #321 · Selector de destino del globo rediseñado para muchas ciudades: abajo un panel con buscador (ciudad o país), pestañas por continente que giran el globo y tarjetas con bandera que se deslizan de costado. Al buscar o girar el globo con el dedo, la lista acompaña.
 - 04/12 · #316 · Santiago de Chile, ciudad 26: 232 lugares con los niveles de precio completos, kioscos y supermercados, ayuda y consulados, 111 fotos, identidad visual e intro y los 8 idiomas.
-- 04/12 · #314 · Viena, ciudad 25: 264 lugares con los niveles de precio completos, kioscos y supermercados, ayuda y consulados, 64 fotos, identidad visual e intro y los 8 idiomas.
 
 ## Decidido
 
@@ -53,7 +53,7 @@ Todas tienen la misma estructura: lugares en 9 categorías, mapa con puntos de a
 | Madrid | 208 | Agenda oficial automática + agenda fija | `docs/fuentes-madrid.md` | Fotos; pocos sin TACC con fuente; revisar las horas gratis de los museos cada temporada |
 | Barcelona | 214 | Agenda oficial automática + agenda fija | `docs/fuentes-barcelona.md` | Fotos; revisar las horas gratis de los museos cada temporada |
 | Ámsterdam | 186 | Agenda fija (la oficial terminó en 2022) | `docs/fuentes-amsterdam.md` | Fotos; confirmar que los restaurantes sigan abiertos; dirección del servicio de ayuda al turista (ATAS) |
-| Río de Janeiro | 152 | Agenda fija | `docs/fuentes-rio.md` | Fotos; fuente oficial de los días de samba de la Pedra do Sal |
+| Río de Janeiro | 179 | Agenda fija | `docs/fuentes-rio.md` | Fotos; fuente oficial de los días de samba de la Pedra do Sal |
 | Bogotá | 121 | Agenda fija | `docs/fuentes-bogota.md` | Fotos (casi no hay libres); ubicaciones por grilla aproximadas (~200 m); más embajadas |
 | Lisboa | 193 | Agenda fija | `docs/fuentes-lisboa.md` | Fotos; consulado de Uruguay (sin fuente oficial legible) |
 | Tokio | 242 | Agenda fija (torneos de sumo y cerezos) | `docs/fuentes-tokio.md` | Fotos de 53 lugares; ubicación aproximada de la embajada de Uruguay (se mudó en 2023) |
