@@ -1,0 +1,856 @@
+1|Mailand
+2|Mode, Design, der Duomo und Aperitivo an den Kanälen
+3|Der Duomo, Kirchen, Museen, Plätze und Parks
+4|Mailänder Küche, Pizza, Eis und Cafés
+5|Aperitivo, Bars und Clubs
+6|Straßenbahnen, Kanäle und Touren
+7|Seen und nahe Städte
+8|Mode, Märkte, Kioske und Supermärkte
+9|Stadien, Schwimmbäder und Parks
+10|Oper, Theater, Kinos und Spaziergänge
+11|Der Duomo, die Galleria und die Mode
+12|Der Dom, die Scala, das Castello und die Straßen der großen Marken.
+13|Alles zu Fuß; die teuerste Gegend.
+14|Brera
+15|Boheme-Gassen und Kunst
+16|Kopfsteinpflaster, die Pinacoteca, Galerien und Terrassen.
+17|Sehr hübsch und zentral; hohe Preise.
+18|Isola und Porta Nuova
+19|Neue Türme und junges Viertel
+20|Hochhäuser, der Bosco Verticale, Corso Como und das Viertel Isola.
+21|Modern und gut angebunden.
+22|Centrale und Porta Venezia
+23|Der Bahnhof und lange Einkaufsmeilen
+24|Die Stazione Centrale, der Corso Buenos Aires und die Gärten an der Porta Venezia.
+25|Viele Mittelklassehotels; nachts am Bahnhof aufpassen.
+26|Navigli und Ticinese
+27|Kanäle und Aperitivo
+28|Die Kanäle, Bars, Antiquitätenmärkte und die Säulen von San Lorenzo.
+29|Ideal zum Ausgehen; es kann laut sein.
+30|Porta Romana
+31|Ruhiges Viertel mit gutem Essen
+32|Wohnstraßen mit Trattorien, die Fondazione Prada und die Rotonda della Besana.
+33|Ruhig und mit Metro.
+34|Sempione und Chinatown
+35|Park, Bogen und Via Paolo Sarpi
+36|Der Parco Sempione, der Arco della Pace, der Cimitero Monumentale und Chinatown.
+37|Zentrumsnah, mit Kiezatmosphäre.
+38|Magenta und CityLife
+39|Das Abendmahl und neue Türme
+40|Santa Maria delle Grazie, Sant'Ambrogio und die Türme von CityLife.
+41|Elegante, ruhige Gegend.
+42|Weitere Viertel
+43|Weiter vom Zentrum entfernt
+44|San Siro, Bicocca, Città Studi und Abteien am Stadtrand.
+45|Günstiger; auf eine nahe Metrostation achten.
+46|Außerhalb von Mailand
+47|Ausflüge mit dem Zug
+48|Comer See und Lago Maggiore, Bergamo, Monza und Pavia.
+49|Als Tagesausflug oder mit einer Übernachtung.
+50|Mailand in 1 Tag
+51|Mailand gratis
+52|Von Sesto nach Rho Fiera und Bisceglie über das Zentrum
+53|Duomo, Cadorna, Porta Venezia, Loreto
+54|Vom östlichen Stadtrand nach Südwesten über die Bahnhöfe
+55|Centrale, Garibaldi, Lanza, Porta Genova
+56|Von Nord nach Süd durchs Zentrum
+57|Centrale, Montenapoleone, Duomo, Porta Romana
+58|Vom Flughafen Linate nach Westen über das Zentrum
+59|Linate, San Babila, Sant'Ambrogio
+60|Vom Norden nach San Siro
+61|Garibaldi, Isola, Monumentale, San Siro
+62|Kontaktlose Karte
+63|In Metro, Bus und Tram kann man Karte oder Handy ans Lesegerät halten. In der Metro beim Ein- und auch beim Ausgang.
+64|Erhältlich an Automaten, in tabaccherie (großes T), an Zeitungskiosken und in der ATM-App. Es gibt Tages- und Dreitageskarten.
+65|Fünf Linien
+66|Die schnellste Art, sich fortzubewegen. Mit einem Ticket kann man innerhalb der Zone auf Tram, Bus und S-Bahn umsteigen.
+67|S-Bahnen
+68|Die S-Bahnen (S) durchqueren die Stadt und fahren ins Umland. An der Sperre keine Zahlung mit Bankkarte: Ticket kaufen.
+69|Straßenbahnen und Busse
+70|Historische Straßenbahnen
+71|Einige Linien fahren mit historischen Holzwagen, ein Erlebnis für sich.
+72|Entwerten
+73|Beim Einsteigen das Ticket am Automaten entwerten. An Bord gibt es keinen Verkauf.
+74|Malpensa (MXP)
+75|Der wichtigste. Ins Zentrum mit dem Zug Malpensa Express, per Bus oder Taxi.
+76|Linate (LIN)
+77|Der nächstgelegene: Die Metrolinie M4 verbindet ihn zum normalen Fahrpreis mit dem Zentrum.
+78|Orio al Serio (BGY)
+79|Liegt bei Bergamo und wird von Billigfliegern genutzt; es gibt Busse nach Milano Centrale.
+80|Taxistände und Apps
+81|Am Taxistand, telefonisch oder per App. Von Malpensa ins Zentrum gilt ein amtlicher Festpreis.
+82|Rad und Auto
+83|BikeMi
+84|Das öffentliche Leihrad der Stadt, mit Tages- oder Wochenabos.
+85|Area C
+86|Die Einfahrt ins Zentrum mit dem Auto kostet Gebühr und wird per Kamera kontrolliert. Besser nicht im Zentrum fahren.
+87|Passiert vor allem in der Metro, in vollen Straßenbahnen, auf der Piazza del Duomo und an der Stazione Centrale.
+88|Rucksack vorne tragen und das Handy nicht auf Terrassentischen liegen lassen.
+89|Am Duomo und am Castello bietet man "geschenkte" Armbändchen an und verlangt dann Geld: nicht die Hand hinhalten.
+90|Man drückt einem auch Mais für die Tauben in die Hand und kassiert dann.
+91|Am Bahnhof keine Hilfe von Fremden an Fahrkarten- oder Geldautomaten annehmen.
+92|Straßenhändler mit Markenware verkaufen meist Fälschungen, und deren Kauf ist illegal.
+93|Die Stadt ist recht sicher, aber rund um Loreto, die Stazione Centrale und Porto di Mare sollte man aufpassen.
+94|Beim Überqueren der Straße nicht davon ausgehen, dass Autos am Zebrastreifen halten.
+95|Nur das Nötigste für den Tag mitnehmen; den Pass in der Unterkunft lassen.
+96|Bei Diebstahl Anzeige bei der Polizei oder den Carabinieri erstatten: Man braucht sie für die Versicherung.
+97|Mit einer Versicherung reisen, die ärztliche Behandlung abdeckt.
+98|Karten werden fast überall akzeptiert, auch kontaktlos. Etwas Bargeld ist ratsam.
+99|Viele Restaurants berechnen ein "coperto" pro Person. Zulässig, wenn es auf der Karte steht.
+100|Trinkgeld ist nicht üblich. Bei gutem Service kann man aufrunden.
+101|Automaten von Banken nutzen. Wird die Abrechnung in der Heimatwährung angeboten, Euro wählen.
+102|Essen wie die Mailänder
+103|Am frühen Abend servieren viele Bars einen Drink mit Häppchen. Das ist nicht das Abendessen.
+104|Kaffee an der Theke
+105|Im Stehen an der Theke ist er meist günstiger als im Sitzen.
+106|Gerichte der Stadt
+107|Risotto alla milanese, Cotoletta, Ossobuco und zu Weihnachten Panettone.
+108|In der Nähe der Touristengegenden
+109|Rund um Duomo und Bahnhof gibt es oft teure, schwache Lokale: vor dem Hinsetzen die Karte mit Preisen ansehen.
+110|Tickets und Reservierungen
+111|Das Abendmahl
+112|Weit im Voraus auf der offiziellen Website reservieren: Die Zeitfenster sind schnell ausgebucht.
+113|Für den Duomo und andere Kirchen Schultern und Knie bedecken.
+114|Viele Museen haben montags geschlossen.
+115|Heiß und schwül. Im August machen viele Geschäfte Betriebsferien.
+116|Kalt, neblig und feucht.
+117|Leitungs- und Brunnenwasser ist trinkbar.
+118|230 V, Stecker Typ F und L.
+119|Rechtsverkehr
+120|Wie in Argentinien.
+121|Italienisch. In Touristengegenden sprechen viele Englisch.
+122|Mailänder Pass
+123|Markiere bekannte Orte und sammle Stempel: Kirchen, Museen, Risotto, Viertel-Entdecker…
+124|Mailänder Nachtleben
+125|🍸 Aperitivo und Nachtleben
+126|Was suchst du? Risotto, Aperitivo, Museum, Navigli…
+127|Z. B.: Duomo, Castello, Navigli…
+128|Z. B.: Duomo, Brera, Centrale…
+129|Ins Zentrum (Duomo)
+130|Vom Flughafen Malpensa (MXP)
+131|Vom Flughafen Linate (LIN)
+132|Vom Flughafen Bergamo (BGY)
+133|Flughäfen Mailands: Malpensa und Linate
+134|Offizielle Website der Flughäfen
+135|Malpensa: Zug Malpensa Express
+136|Linate: Metro M4
+137|Offizielle Website von ATM
+138|Bergamo (Orio al Serio)
+139|Von Linate bringt dich die Metro M4 zum normalen Fahrpreis ins Zentrum.
+140|Von Malpensa fährt der Malpensa Express nach Cadorna, Garibaldi und Centrale.
+141|Von Bergamo fahren Direktbusse nach Milano Centrale.
+142|Taxis von Malpensa ins Zentrum haben einen Festpreis. Die offizielle Warteschlange nutzen.
+143|In der Metro die Karte beim Ein- und auch beim Ausgang anhalten.
+144|In Mailand braucht man keins, und die Einfahrt ins Zentrum kostet Gebühr. Nützlich für Fahrten aus der Stadt, etwa zu den Seen oder in die Berge.
+145|Maggiore
+146|Locauto
+147|Das Zentrum ist Area C: Die Einfahrt kostet und wird per Kamera überwacht. Den Wagen am Flughafen oder außerhalb des Zentrums abholen.
+148|Die offizielle Nahverkehrs-App: Routen, Tickets und Störungsmeldungen.
+149|it.ud.microtek.ITTaxi
+150|Für Fahrten außerhalb Mailands
+151|Regionalzüge der Lombardei, einschließlich Malpensa Express.
+152|ATM: Metro, Busse und Straßenbahnen
+153|Trenord: Regionalzüge
+154|Zugstatus und Streiks. Auf Italienisch und Englisch.
+155|YesMilano: Veranstaltungen
+156|Teatro alla Scala: Spielplan
+157|Mailand nutzt drei Flughäfen: Malpensa (MXP), den wichtigsten; Linate (LIN), ganz nah am Zentrum; und Orio al Serio (BGY) bei Bergamo für Billigflieger. Genau prüfen, welcher es ist und von welchem Terminal der Flug geht.
+158|YesMilano Tourism Space
+159|Questura di Milano
+160|Im Notfall die 112 anrufen.
+161|Carabinieri (Via della Moscova)
+162|Ospedale Maggiore Policlinico
+163|Ospedale Fatebenefratelli
+164|Ospedale Niguarda
+165|Ospedale San Raffaele
+166|Ospedale San Paolo
+167|Ospedale Sacco
+168|Konsulat von Portugal
+169|Flughafen Malpensa (MXP)
+170|Ins Zentrum mit dem Zug Malpensa Express.
+171|Flughafen Linate (LIN)
+172|Mit der Metro M4 ans Zentrum angebunden.
+173|Milano Centrale
+174|Milano Porta Garibaldi
+175|Europaweite Notrufnummer.
+176|Heute geöffnete Apotheken in Mailand (auf Italienisch).
+177|Lebensmittelladen
+178|Kiosk
+179|Zwischen Kirchen
+180|3 Kirchen oder Basiliken
+181|Mailänder Tafel
+182|2 Lokale mit Mailänder Küche
+183|Mailänder Küche
+184|Eisdielen
+185|Ehrenmailänder
+186|Den Besuch des Letzten Abendmahls lange im Voraus buchen
+187|Wählen, wie man vom Flughafen wegkommt: Metro, Zug, Bus oder Taxi
+188|Den Nahverkehr kontaktlos mit Karte zahlen oder einen Pass kaufen
+189|Mode und Shopping
+190|Mode und Design
+191|Zentrum und Brera
+192|Magenta, Navigli und Sempione
+193|Letztes Abendmahl
+194|Dreikönigsumzug
+195|Der Corteo dei Re Magi zieht am Dreikönigstag durch das Zentrum.
+196|Ambrosianischer Karneval
+197|Der Mailänder Karneval endet einige Tage später als im übrigen Italien.
+198|Februar und September
+199|Modenschauen und viel Trubel; die Hotelpreise steigen stark.
+200|Salone del Mobile und Fuorisalone
+201|Die große Designwoche: Ausstellungen in der ganzen Stadt. Unterkunft früh buchen.
+202|Milano Pride
+203|Pride-Parade und Festival.
+204|Großer Preis von Italien
+205|Die Formel 1 fährt auf der Rennstrecke von Monza bei Mailand.
+206|7. Dezember
+207|Sant'Ambrogio
+208|Das Fest des Stadtpatrons mit dem Markt Oh Bej! Oh Bej! und der Saisoneröffnung der Scala.
+209|Tabaccheria · Alimentari
+210|Die tabaccheria mit dem T (Tickets und Karten) und der alimentari, der Lebensmittelladen im Viertel.
+211|Wählen Sie 112 oder 118. Große Krankenhäuser haben eine Notaufnahme (Pronto Soccorso).
+212|Erkennbar am grünen Kreuz. Nachts und sonntags gibt es Notdienstapotheken.
+213|Die riesige gotische Kathedrale der Stadt mit begehbaren Dachterrassen.
+214|Ticket im Voraus kaufen und auf die Terrassen steigen.
+215|Leonardos Letztes Abendmahl, gemalt im Refektorium von Santa Maria delle Grazie.
+216|Lange im Voraus buchen: Die Zeitfenster sind schnell ausverkauft.
+217|Leonardo
+218|Letztes Abendmahl
+219|Die Dominikanerkirche, neben der sich das Letzte Abendmahl befindet.
+220|Die Kirche wird getrennt vom Cenacolo besichtigt.
+221|Die große romanische Basilika, dem Stadtpatron geweiht.
+222|Schultern und Knie bedecken.
+223|Basilika
+224|Romanik
+225|Eine der ältesten Basiliken der Stadt.
+226|Mit den römischen Säulen gegenüber kombinieren.
+227|Eine vollständig mit Fresken bedeckte Renaissancekirche.
+228|Nicht beim ersten Raum stehen bleiben: Dahinter liegt ein Chor.
+229|Eine mit der Tradition der Heiligen Drei Könige verbundene Basilika.
+230|Ganz in der Nähe der Darsena.
+231|Heilige Drei Könige
+232|Eine kleine Kirche mit einem berühmten Perspektiveffekt, der Tiefe vortäuscht.
+233|Die Apsis erst vom Eingang und dann von der Seite ansehen.
+234|optische Täuschung
+235|Bramante
+236|Kirche mit einer mit Gebeinen geschmückten Kapelle.
+237|Ein kurzer, eindrucksvoller Besuch.
+238|Eine gut erhaltene mittelalterliche Abtei, noch immer in Mönchshand.
+239|Sie liegt am Stadtrand: vorab die Rückfahrt prüfen.
+240|Abtei
+241|Eine der bedeutendsten Gemäldesammlungen Italiens.
+242|Mindestens zwei Stunden einplanen.
+243|Museum und historische Bibliothek mit Werken großer Meister.
+244|Nur wenige Schritte vom Duomo.
+245|Italienische Kunst des 20. Jahrhunderts mit Blick auf die Piazza del Duomo.
+246|Die oberen Fenster bieten ein schönes Fotomotiv des Duomo.
+247|moderne Kunst
+248|Hausmuseum mit vielfältiger Kunstsammlung.
+249|Mit dem Bagatti Valsecchi kombinieren.
+250|Hausmuseum
+251|Ein Adelshaus des 19. Jahrhunderts mit Renaissanceflair.
+252|Im Modeviertel Quadrilatero della moda.
+253|Kunstsammlungen in Palazzi an der Piazza della Scala.
+254|Auf die aktuelle Sonderausstellung achten.
+255|Das große Museum für Wissenschaft und Technik mit Sälen zu Leonardo.
+256|Ideal mit Kindern; dauert mehrere Stunden.
+257|Design- und Architekturmuseum im Parco Sempione.
+258|Mit Café und Garten.
+259|Zentrum für zeitgenössische Kunst in einer ehemaligen Brennerei.
+260|Ticket reservieren und das hauseigene Café mitnehmen.
+261|Ausstellungen zeitgenössischer Kunst in einer riesigen Industriehalle.
+262|Öffnungstage auf der Website prüfen.
+263|Das Naturkundemuseum in den Gärten von Porta Venezia.
+264|Noch etwas Zeit in den Gärten einplanen.
+265|Malerei und Skulptur, vor allem 19. Jahrhundert, in einer Villa mit Garten.
+266|Der Garten lädt zur Erholung ein.
+267|19. Jahrhundert
+268|Eine Villa der 1930er Jahre mit Garten und Pool.
+269|Besuch reservieren.
+270|30er Jahre
+271|Plätze und Straßen
+272|Die Passage mit Glaskuppel, die den Duomo mit der Scala verbindet.
+273|Früh kommen, um sie ohne große Menschenmengen zu sehen.
+274|Galerie
+275|Der zentrale Platz der Stadt vor der Kathedrale.
+276|Vorsicht vor Leuten, die Mais oder Armbändchen anbieten.
+277|Ein kleiner mittelalterlicher Platz, versteckt zwischen Palazzi.
+278|Eine Minute vom Duomo entfernt.
+279|Der Theaterplatz mit der Leonardo-Statue.
+280|Von der Galleria aus kommen.
+281|Römische Säulen vor der Basilika, abendlicher Treffpunkt.
+282|Abends füllt es sich mit jungen Leuten.
+283|Der berühmteste Kanal, gesäumt von Bars und Werkstätten.
+284|Bei Sonnenuntergang ist er am schönsten.
+285|Das alte Waschhaus am Naviglio Grande.
+286|Ein Stopp von wenigen Minuten.
+287|Winkel
+288|Eine der vornehmsten Straßen, voller Palazzi.
+289|Zu Fuß von San Babila bis Porta Venezia gehen.
+290|Die große Burg der Stadt; die Höfe sind frei zugänglich.
+291|Die Museen im Inneren kosten extra.
+292|Der große Park hinter dem Castello.
+293|Ideal zum Ausruhen zwischen den Besichtigungen.
+294|Der klassizistische Bogen am Ende des Parks, umgeben von Bars.
+295|Zum aperitivo in der Gegend bleiben.
+296|Ein Friedhof, der zugleich Freilichtmuseum ist.
+297|Am Eingang nach dem Plan fragen.
+298|Die öffentlichen Gärten von Porta Venezia.
+299|Ein guter Ort für Kinder.
+300|Zwei von Bäumen bewachsene Wohntürme.
+301|Von außen, vom Park aus, zu sehen.
+302|Der erhöhte Platz zwischen den neuen Türmen von Porta Nuova.
+303|Abends kommen die Lichter schön zur Geltung.
+304|Ein Stahlturm im Park mit Aufzug und Blick über die Stadt.
+305|Bei schlechtem Wetter geschlossen: vorher prüfen.
+306|Das klassizistische Tor am Eingang zum Kanalviertel.
+307|Direkt neben der Darsena.
+308|Eine Anlage aus dem 18. Jahrhundert mit Garten, heute für Veranstaltungen genutzt.
+309|Es gibt Angebote für Kinder.
+310|Das neue Viertel mit Türmen berühmter Architekten und Park.
+311|Mit Einkaufszentrum und eigener Metrostation.
+312|Römische Altertümer aus Stadt und Region.
+313|Direkt neben San Maurizio.
+314|Zentrale Viertel-Trattoria mit regionaler Küche.
+315|Reservieren, vor allem abends.
+316|Eine alte Trattoria mit regionaler Küche nahe Corso Como.
+317|Risotto oder cotoletta bestellen.
+318|Familien-Trattoria mit traditioneller italienischer Küche.
+319|Mailänder Küche in einer der schönsten Straßen Breras.
+320|Die Tische draußen sind schnell weg.
+321|Bekannt für Gerichte wie Ossobuco mit Risotto.
+322|Italienische und Mailänder Küche im Viertelstil.
+323|Gute Wahl abseits der Touristengegenden.
+324|Klassische Mailänder Küche am Naviglio.
+325|Um einen Tisch am Kanal bitten.
+326|Neapolitanische Pizza einer sehr bekannten Familie.
+327|Früh kommen, um nicht anzustehen.
+328|Der Mailänder Ableger der berühmten Pizzeria aus Neapel.
+329|Wartezeiten möglich.
+330|Dicke Pizzastücke auf die Hand nahe dem Duomo.
+331|Ideal für ein schnelles Mittagessen.
+332|vom Blech
+333|schnell
+334|Neapolitanische Pizzeria nahe dem Park.
+335|Pizzeria mit leichtem Teig und eigenen Kreationen.
+336|Ein paar Sorten teilen.
+337|Pizzeria neapolitanischer Art mit mehreren Filialen.
+338|Praktisch in der Nähe des Corso Buenos Aires.
+339|Pizzen zu fairen Preisen, zum Hieressen oder Mitnehmen.
+340|Gut für ein einfaches Abendessen.
+341|Trattorien und italienische Küche
+342|Trattoria mit regionaler Küche nahe dem Bahnhof.
+343|Das Mittagsmenü probieren.
+344|Regionale Hausmannskost in schlichtem Gastraum.
+345|Abends reservieren.
+346|Italienische Küche im Viertel Isola.
+347|Mit einem Bummel durch Isola verbinden.
+348|Isola
+349|Italienische Küche in der Gegend Tortona.
+350|Gut zur Designwoche: reservieren.
+351|Tortona
+352|Fisch und Meeresfrüchte nahe Brera.
+353|Nach dem Fang des Tages fragen.
+354|Günstiges Lokal nahe Sant'Ambrogio.
+355|Mittags besonders günstig.
+356|Üppige Sandwiches auf die Hand.
+357|Eine gute günstige Option in Brera.
+358|Sandwiches
+359|Das Restaurant von Küchenchef Carlo Cracco im Zentrum.
+360|Galleria
+361|Traditionsreiches, elegantes Restaurant in der Galleria.
+362|Japanische Küche mit südamerikanischem Einschlag im Modeviertel.
+363|Fusion
+364|Ein Klassiker der italienischen Spitzenküche.
+365|Reservieren Sie und nehmen Sie sich Zeit.
+366|Cafés und Konditoreien
+367|Im 19. Jahrhundert gegründete Konditorei in der Via Monte Napoleone.
+368|Der Kaffee an der Theke ist günstiger.
+369|Eine alteingesessene Konditorei mit liebevoll gestalteten Schaufenstern.
+370|Gut fürs Frühstück.
+371|Klassische Konditorei zum Frühstücken oder für einen Imbiss.
+372|Probieren Sie im Dezember den Panettone.
+373|Traditionelle Konditorei am Corso Magenta.
+374|Ganz in der Nähe des Letzten Abendmahls.
+375|Konditorei, die für ihre Torten bekannt ist.
+376|Nehmen Sie etwas für den Park mit.
+377|Konditorei im Viertel für ein einfaches Frühstück.
+378|Bestellen Sie einen Cappuccino mit Brioche.
+379|Eisdiele im Herzen von Brera.
+380|Ideal für einen Spaziergang mit der Eiswaffel.
+381|Sehr beliebte Eisdiele in der Via Marghera.
+382|Im Sommer kann es Schlangen geben.
+383|Eis am Kanal.
+384|Ein gutes Dessert nach dem Aperitivo.
+385|Eisdiele im traditionellen Stil.
+386|Probieren Sie die Sorten der Saison.
+387|Eisdiele in der Via Solferino.
+388|Bestellen Sie zwei Sorten.
+389|Chinesische Teigtaschen auf die Hand, mitten in Chinatown.
+390|Gegessen wird auf dem Gehweg.
+391|Chinesische Küche in der Via Paolo Sarpi.
+392|Teilen Sie mehrere Gerichte.
+393|Vietnamesische Küche in gepflegtem Ambiente.
+394|Libanesische Küche zum Teilen.
+395|Bestellen Sie eine gemischte Vorspeisenplatte.
+396|libanesisch
+397|Ramen-Gerichte in Chinatown.
+398|Gut für kalte Tage.
+399|Bars und Aperitivo
+400|Die historische Bar am Eingang der Galleria, ein Symbol des Aperitivo.
+401|Trinken Sie etwas an der Theke und fühlen Sie sich wie ein Einheimischer.
+402|Eine klassische Bar, zur Aperitivo-Zeit sehr gefragt.
+403|Am besten mit Freunden und ohne Eile.
+404|Kleine, künstlerische Bar in Brera mit viel Geschichte.
+405|Setzen Sie sich nach draußen, wenn Platz ist.
+406|Cocktailbars
+407|Cocktailbar mit nostalgischem Ambiente nahe dem Kanal.
+408|Kommen Sie früh: Es ist klein.
+409|Cocktailbar, bekannt für ihre Drinks und ihren Barkeeper.
+410|Lassen Sie sich etwas empfehlen.
+411|Cocktailbar in einer Seitenstraße der Navigli.
+412|Etwas abseits vom Trubel am Kanal.
+413|Bar mit Gin-Schwerpunkt im Tortona-Viertel.
+414|Probieren Sie einen Gin des Hauses.
+415|Open-Air-Bar mitten im Parco Sempione.
+416|Bringen Sie Bargeld mit.
+417|Aperitivo-Bar in der Gegend von Porta Volta.
+418|Ein guter Start in den Abend.
+419|Zwangloser Aperitivo am Kanal.
+420|Im Vergleich schont es den Geldbeutel.
+421|Pubs und Brauereien
+422|Brauhaus mit eigenen Bieren, ein Klassiker im Viertel Lambrate.
+423|Es wird früh voll.
+424|Craft-Bier
+425|Craft-Bierlokal in Chinatown.
+426|Bestellen Sie eine Verkostung.
+427|Pub mit Burgern in der Via Brera.
+428|Zum Spieleschauen.
+429|Irish Pub
+430|Irish Pub in Porta Romana.
+431|An Spieltagen ist viel los.
+432|Musik und Clubs
+433|Der bekannteste Jazzclub der Stadt, mit Dinner und Shows.
+434|live
+435|Große Halle für Konzerte und Partys.
+436|Ein Club mit langer Geschichte im Mailänder Nachtleben.
+437|Hier geht es erst spät richtig los.
+438|Die Fußgängermeile mit Bars und Clubs bei Garibaldi.
+439|Im Sommer ist es voller Menschen.
+440|Abendspaziergang
+441|Der Abendspaziergang am anderen großen Kanal, ruhiger als am Grande.
+442|Gehen Sie ihn erst ab, bevor Sie sich irgendwo hinsetzen.
+443|Bohemien-Pub mit Komikern und Musikern.
+444|Prüfen Sie, an welchem Abend eine Show läuft.
+445|Zwanglose Bar nahe den Säulen von San Lorenzo.
+446|Für einen unkomplizierten Drink.
+447|Die Bar des Grandhotels an der Piazza della Repubblica.
+448|Ziehen Sie sich schick an.
+449|Die Gartenbar des Bulgari Hotels.
+450|Fragen Sie im Sommer nach einem Tisch draußen.
+451|Der alte Kanalhafen, ein Ort zum Flanieren und Treffen bei Sonnenuntergang.
+452|Setzen Sie sich ans Wasser, bevor Sie eine Bar wählen.
+453|Ein Spaziergang auf eigene Faust durch die Straßen der großen Marken.
+454|Starten Sie in der Montenapoleone und gehen Sie weiter durch die Via della Spiga.
+455|Eigene Route von der Darsena entlang der beiden Kanäle.
+456|Am besten bei Sonnenuntergang.
+457|Spaziergang zwischen Wolkenkratzern, Bosco Verticale und dem Viertel Isola.
+458|Zum Abschluss in eine Bar in Isola.
+459|Eine Fahrt in den alten Holzwagen, die noch im Einsatz sind.
+460|Achten Sie an den Haltestellen darauf, welcher Wagen kommt.
+461|Der Rundgang über das Domdach zwischen Fialen und Statuen.
+462|Meiden Sie im Sommer die Mittagszeit.
+463|Im Theatermuseum kann man von den Logen aus in den Saal blicken.
+464|Bei Proben kann der Blick in den Saal gesperrt sein.
+465|Rundgang durch das Stadion und sein Museum über Milan und Inter.
+466|An Spieltagen finden die Führungen nicht wie gewohnt statt.
+467|Ein Abendessen in einer historischen Straßenbahn, die durch die Stadt fährt.
+468|Reservieren Sie frühzeitig auf der Website.
+469|Private Ausfahrten auf dem Comer See in klassischen oder elektrischen Booten.
+470|Buchen Sie vorab und klären Sie den Einstiegsort.
+471|Der Aeroclub Como bietet einen Schnupperflug über den See an.
+472|Vorab zu buchen und wetterabhängig.
+473|Wasserflugzeug
+474|Bootsfahrt auf den Kanälen, angeboten von der Agentur Zani Viaggi.
+475|Abhängig von Saison und Wasserstand.
+476|Führung zu den wichtigsten Sehenswürdigkeiten, mit Scala und Castello.
+477|Prüfen Sie vor dem Bezahlen, welche Eintritte inbegriffen sind.
+478|Klassiker
+479|Ein Erlebnis im Kanalviertel, bei dem man Cocktails mixen lernt.
+480|Nur für Volljährige.
+481|Die Standseilbahnfahrt von Como zum Aussichtspunkt Brunate.
+482|Meiden Sie im Sommer die Zeiten mit den längsten Schlangen.
+483|Die historische Standseilbahn hinauf in die Altstadt von Bergamo.
+484|Fahren Sie hinauf und gehen Sie zu Fuß hinunter.
+485|Seen
+486|Die Stadt am Seeufer, nur eine kurze Zugfahrt entfernt.
+487|Fahren Sie mit der Standseilbahn nach Brunate hinauf.
+488|Der berühmte Ort an der Landspitze, die den Comer See teilt.
+489|Kombinieren Sie Zug und Schiff.
+490|Ort mit bunten Häusern am See und eigenem Bahnhof.
+491|Von dort fahren Schiffe nach Bellagio.
+492|Die Inseln im Lago Maggiore mit Palästen und Gärten, ab Stresa.
+493|Brechen Sie früh auf, um mehr als eine Insel zu sehen.
+494|Lago Maggiore
+495|Stadt am anderen Arm des Comer Sees, von Bergen umgeben.
+496|Weniger touristisch als Como.
+497|Eine Halbinsel im Gardasee mit Burg und Thermalquellen.
+498|Ein langer Tag: Prüfen Sie die Rückfahrzeiten.
+499|Gardasee
+500|Städte und Orte
+501|Die ummauerte Oberstadt, erreichbar per Standseilbahn.
+502|Probieren Sie die Polenta.
+503|Die Nachbarstadt mit ihrem Dom und einem angenehmen Zentrum.
+504|Kombinieren Sie sie mit der Villa Reale und dem Park.
+505|Ein klassizistisches Schloss mit riesigem Park.
+506|Mieten Sie ein Fahrrad für den Park.
+507|Universitätsstadt mit mittelalterlichem Flair am Fluss Ticino.
+508|Überqueren Sie die überdachte Brücke.
+509|Ein Kloster mit spektakulärer Fassade mitten auf dem Land.
+510|Montags meist geschlossen.
+511|Eine mustergültige Arbeitersiedlung, die zum Welterbe zählt.
+512|Mit öffentlichen Verkehrsmitteln dauert es eine Weile.
+513|Bekannt für den Renaissanceplatz und die Burg.
+514|Ein Halbtagesausflug.
+515|Die Hügelregion mit ihren Schaumweinkellereien.
+516|Reservieren Sie die Kellerbesichtigung und fahren Sie nicht, wenn Sie trinken.
+517|Weinberge
+518|Die Hauptstadt des Piemont, nur eine kurze Fahrt mit dem Schnellzug entfernt.
+519|Kaufen Sie die Fahrkarte im Voraus.
+520|Schnellzug
+521|Die Stadt der römischen Arena, bequem mit dem Zug erreichbar.
+522|Wenn in der Arena Oper gespielt wird, reservieren Sie.
+523|Arena
+524|Julia
+525|Ein langer Tag in Venedig mit dem Schnellzug.
+526|Nehmen Sie den ersten Zug.
+527|Die Gebirgsbahn, die in Tirano startet und über die Alpen in die Schweiz fährt.
+528|Nehmen Sie den Reisepass mit: Es geht über die Grenze.
+529|Schweiz
+530|Panoramazug
+531|Das Dörfchen an der ligurischen Küste für einen Tag am Meer.
+532|Es ist weit: Überlegen Sie, dort zu übernachten.
+533|Ligurien
+534|Ein sehr bekanntes Hostel mit Bar und viel Leben.
+535|Hostel mit Aktivitäten und junger Atmosphäre.
+536|Frag nach einem Bett im Schlafsaal oder einem Privatzimmer.
+537|Design-Hostel am Naviglio Grande.
+538|Ideal, wenn du abends ausgehen willst.
+539|Einfaches Hostel an einer Allee nahe dem Zentrum.
+540|Prüf, ob das Zimmer zur Straße liegt.
+541|Hostel mit Bistro im Süden der Stadt.
+542|Etwas abgelegen: prüf die Verkehrsanbindung.
+543|Hostel nahe San Babila.
+544|Zentral und praktisch.
+545|Schlichtes Hotel nahe der Darsena.
+546|Frag, was inbegriffen ist.
+547|Drei-Sterne-Hotel nahe Porta Genova.
+548|Gut, um mit der Metro unterwegs zu sein.
+549|3 Sterne
+550|Drei-Sterne-Hotel an der Porta Romana.
+551|Ruhige Gegend.
+552|Drei-Sterne-Hotel nahe dem Hauptbahnhof.
+553|Bequem, wenn du mit dem Zug anreist.
+554|Bahnhof
+555|Vier-Sterne-Hotel direkt an der Centrale.
+556|Bitte um ein Zimmer nach innen, wenn dich Lärm stört.
+557|4 Sterne
+558|Vier-Sterne-Hotel nur wenige Schritte vom Bahnhof.
+559|Praktisch für frühe Flüge.
+560|Vier-Sterne-Hotel nahe Porta Garibaldi.
+561|Sehr gut angebunden.
+562|Hotel zwischen Hauptbahnhof und Porta Nuova.
+563|Frag nach der Terrasse.
+564|Luxushotel mit eigenem Garten in Brera.
+565|Reservier auch für einen Drink im Garten.
+566|Das klassische Grandhotel an der Piazza della Repubblica.
+567|Die Bar ist ein guter Ort für den Aperitivo.
+568|Historisches Luxushotel in der Via Manzoni.
+569|Schon lange vor der Fashion Week ausgebucht.
+570|Fünf-Sterne-Hotel direkt an der Galleria.
+571|Die Lage ist kaum zu übertreffen.
+572|Das große Kaufhaus neben dem Dom.
+573|Vom obersten Stock sieht man die Turmspitzen des Doms aus der Nähe.
+574|Kaufhäuser
+575|Laden für Mode, Bücher und Design mit Café.
+576|Geh rein, auch nur zum Schauen.
+577|Concept Store
+578|Eine der längsten Einkaufsstraßen, mit Läden für jedes Budget.
+579|Samstags wird es voll.
+580|Einkaufsstraße
+581|Die gepflasterte Straße der großen Modehäuser.
+582|Schaufensterbummeln ist kostenlos.
+583|Haute Couture
+584|Straße mit erschwinglichen Läden zwischen Dom und Ticinese.
+585|Gut für Alltagskleidung.
+586|Ruhigere Einkaufsstraße als die im Zentrum.
+587|Ideal zum Einkaufen ohne Gedränge.
+588|Großer Straßenmarkt für Kleidung und Lebensmittel.
+589|Findet nur an bestimmten Wochentagen statt: vorher prüfen.
+590|Der traditionelle Flohmarkt am Samstag.
+591|Pass auf deine Sachen auf.
+592|Antiquitätenmarkt am Kanal, am letzten Sonntag im Monat.
+593|Geh früh hin. Schauen kostet nichts.
+594|Städtische Markthalle im Viertel mit Essensständen.
+595|Gute Adresse für Käse und Wurstwaren.
+596|Bauernmarkt auf einem ehemaligen städtischen Gutshof.
+597|Prüf, an welchem Tag er stattfindet.
+598|Food-Markt in einem ehemaligen Theater.
+599|Gut für Mitbringsel.
+600|italienische Produkte
+601|Das traditionsreiche Feinkostgeschäft im Zentrum (Luxus-alimentari).
+602|Ideal für kulinarische Geschenke.
+603|Kiosk mit dem T (tabaccheria): Fahrkarten und Kleinartikel.
+604|Dort gibt es die ATM-Fahrkarte.
+605|Eine tabaccheria nahe dem Corso Buenos Aires.
+606|Nützlich für Aufladungen und Fahrkarten.
+607|Tabaccheria im Viertel nahe Porta Volta.
+608|Frag nach Fahrkarten.
+609|Tante-Emma-Laden (alimentari) für kleine Einkäufe.
+610|Praktisch für Wasser und einen Snack.
+611|Laden für italienische Lebensmittel (alimentari).
+612|Gut, um ein Picknick zusammenzustellen.
+613|Supermarkt der Kette Esselunga nahe Brera.
+614|Auf Italienisch: supermercato.
+615|Kleiner Supermarkt wenige Schritte von der Via Torino.
+616|Praktisch für Wasser und schnelles Essen.
+617|Nahversorger-Supermarkt.
+618|Für schnelle Einkäufe.
+619|Das kleine Format von Esselunga, mit Fertiggerichten.
+620|Gut vor einem Besuch der Kanäle.
+621|Supermarkt der Kette Coop.
+622|Bring deine eigene Tasche mit.
+623|Mittelgroßer Supermarkt an der Porta Romana.
+624|Vergleich die Preise mit denen im Zentrum.
+625|Die Einkaufs-Fußgängerzone zwischen Dom und San Babila; Schauen ist kostenlos.
+626|Die Arkaden sind bei Regen praktisch.
+627|Elegante Fußgängerzone zwischen Cordusio und Castello, ideal zum Schaufensterbummel.
+628|Spazier sie in Richtung Castello entlang.
+629|Sport im Freien
+630|Der künstliche See neben Linate, zum Sonnen, Laufen und Rudern.
+631|Im Sommer lieber früh hingehen.
+632|Schwimmbäder und Clubs
+633|Historisches städtisches Hallenbad.
+634|Meist ist eine Badekappe Pflicht.
+635|Restaurierte Freibecken neben einem Theater.
+636|Im Sommer reservieren.
+637|Großes Sportgelände im Westen der Stadt.
+638|Prüf vorab, ob geöffnet ist.
+639|City-Spa mit Pools an der Porta Romana.
+640|Buch einen Termin.
+641|Weitläufiger Park zum Laufen und Radfahren.
+642|Ein großer Park am Stadtrand mit Wegen.
+643|Ideal für eine Radtour.
+644|Park mit Teichen im Westen.
+645|Geh tagsüber hin.
+646|Das historische Stadion im Parco Sempione.
+647|Rundherum wird gelaufen und spaziert.
+648|Das öffentliche Leihrad, um Parks und Alleen zu erkunden.
+649|Vorsicht vor den Straßenbahnschienen.
+650|öffentlich
+651|Kletterhalle.
+652|Schau auf der Website, was du mitbringen musst.
+653|Golfclub im Park von Monza.
+654|Reservier und frag, ob ein Handicap verlangt wird.
+655|Städtisches Hallenbad im Milanosport-Netz.
+656|Zeiten auf der Website von Milanosport nachsehen.
+657|Ruderclub am Naviglio Grande.
+658|Frag nach Probestunden.
+659|Windkanal, um den freien Fall indoor zu erleben.
+660|Auf der Website reservieren.
+661|freier Fall
+662|Windkanal
+663|Golfclub mit Driving Range südlich der Stadt.
+664|Reservier und frag nach den Voraussetzungen.
+665|Country Club mit Golfplatz nördlich von Mailand.
+666|Frag nach, ob Gäste zugelassen sind.
+667|Theater und Musik
+668|Eines der berühmtesten Opernhäuser der Welt.
+669|Lange im Voraus auf der offiziellen Website kaufen.
+670|Italiens erstes ständiges Theater.
+671|Die Stücke sind meist auf Italienisch.
+672|Historischer Konzertsaal.
+673|Sieh dir das Programm an.
+674|Heimat des Sinfonieorchesters der Stadt.
+675|Es gibt Saisonkonzerte.
+676|Großes Theater für Musicals und Shows in Bicocca.
+677|Plan die Anfahrt ein.
+678|Das Konservatorium mit Konzerten seiner Studierenden.
+679|Schau in den Kalender: Manche sind kostenlos.
+680|Kinos
+681|Programmkino mit mehreren Sälen.
+682|Arthouse-Kino
+683|Kino neben dem Dom.
+684|Frag nach der Sprache der Vorstellung.
+685|Unabhängiges Kiezkino.
+686|Sehr lokale Atmosphäre.
+687|Kiezkino
+688|Der Kinosaal der Cineteca im Zentrum.
+689|Filmreihen und Klassiker.
+690|Parks und Stadien
+691|Ein Spiel von Milan oder Inter sehen.
+692|Über offizielle Kanäle kaufen und Ausweis mitbringen.
+693|Milan
+694|Inter
+695|Die große Arena für Konzerte und Sport.
+696|Mit der Metro bis Assago erreichbar.
+697|Italiens traditionsreiche Formel-1-Rennstrecke.
+698|Zum Grand Prix sind die Tickets ausverkauft.
+699|Der große Freizeitpark am Gardasee.
+700|Plan einen ganzen Tag ein.
+701|Freizeitpark speziell für kleine Kinder.
+702|Liegt auf dem Weg nach Bergamo.
+703|Das städtische Aquarium neben dem Park.
+704|Kurzer Besuch, ideal mit Kindern.
+705|Das Planetarium in den Gärten der Porta Venezia.
+706|Reservier die Vorführung.
+707|Astronomie
+708|Ein moderner Park in Porta Nuova mit Outdoor-Aktivitäten.
+709|Schau in den Kalender auf der Website.
+710|Die große Bronzeskulptur nach einem Entwurf Leonardos auf der Pferderennbahn.
+711|Mit San Siro kombinieren.
+712|Aperitivo & Nachtleben
+713|De Amicis
+714|De Angeli
+715|Es ist ein Honorarkonsulat.
+716|Lebensmittelladen im Viertel (alimentari) südlich der Kanäle.
+717|Gut für Wasser und eine Kleinigkeit zu essen.
+718|Touren und Erlebnisse
+719|Hostels und Hotels
+720|Altstadt
+721|Das Wichtigste, wenn du nur einen Tag hast.
+722|Tag 1 · Vormittag
+723|Tag 1 · Nachmittag
+724|Tag 1 · Abend
+725|Tag 2 · Vormittag
+726|Tag 2 · Nachmittag
+727|Tag 3 · Vormittag
+728|Tag 3 · Nachmittag
+729|Tag 3 · Abend
+730|Das Beste, ohne für Eintritte zu zahlen.
+731|Ein Tag für Kinder.
+732|Tickets und Pässe
+733|Metro
+734|Notruf (europaweite Nummer)
+735|Polizei
+736|Rettungsdienst
+737|Gewalt gegen Frauen
+738|Am häufigsten: Taschendiebe
+739|Euro (EUR).
+740|Das Gedeck
+741|Geldautomaten
+742|Aperitivo
+743|Kirchen
+744|Montags
+745|Klima und Wasser
+746|Sommer
+747|Winter
+748|Keine Station in der Nähe: besser zu Fuß, mit Bus oder Straßenbahn
+749|Z. B.: ITA Airways, Iberia, Ryanair…
+750|Eis
+751|Züge ins Zentrum
+752|Offizielle Website des Flughafens
+753|Prepaid-SIM, wird an Automaten in den Läden aktiviert
+754|In Italien braucht man zum Aktivieren einer SIM den Reisepass.
+755|Viele Bars und Museen haben kostenloses WLAN.
+756|Mit Karte kannst du fast alles bezahlen, auch kontaktlos.
+757|Heb Geld an Bankautomaten (Bancomat) ab: Einzelautomaten in Touristengegenden sind teurer.
+758|Wenn der Automat oder das Kartenlesegerät anbietet, in deiner Währung abzurechnen, wähle die Zahlung in Euro.
+759|Tickets, Pässe und wie du dich bewegst
+760|Metrolinien
+761|In Metro, Bus und Straßenbahn kannst du kontaktlos mit Karte zahlen: Ein Ticket brauchst du nicht.
+762|Tickets, Metro, Taxis
+763|Hertz
+764|Avis
+765|Europcar
+766|Sixt
+767|Wenn dein Führerschein nicht aus der EU ist, musst du in Italien auch den Internationalen Führerschein oder eine amtliche Übersetzung dabeihaben.
+768|Die Autobahnen sind mautpflichtig: Bezahlt wird bei der Ausfahrt, mit Karte oder bar.
+769|Verbindungen mit Metro, Bus und Straßenbahn, mit Echtzeitdaten.
+770|Zum Bestellen offizieller Taxis.
+771|Taxis und Mietwagen mit Fahrer, mit geschätztem Preis.
+772|Taxis und Mietwagen mit Fahrer. Du siehst den Preis vor der Bestellung.
+773|Schnell- und Regionalzüge in ganz Italien: Fahrpläne, Tickets und Verspätungen.
+774|Schnellzüge in die großen Städte Italiens: Fahrpläne und Tickets.
+775|Zum Essen
+776|Restaurantreservierungen, manchmal mit Rabatt.
+777|Essenslieferung.
+778|Zum Übersetzen
+779|Um mit Menschen zu sprechen, die deine Sprache nicht sprechen: übersetzt, was du sagst, Texte und Schilder mit der Kamera.
+780|Betriebsmeldungen, Bauarbeiten und Streiks (Sciopero). Auf Italienisch und Englisch.
+781|Streiks (Sciopero) und Demonstrationen (Manifestazione) in den Nachrichten des Tages.
+782|⭐ Highlights der Woche. Prüf vor dem Hingehen die Seite.
+783|Gruß beim Betreten eines Geschäfts (nachmittags „Buonasera“)
+784|An der Theke: Das ist ein Espresso
+785|💳 Wie man zahlt und was das Gedeck ist
+786|🎫 Metro und Bus mit Karte bezahlen
+787|Touristeninformation
+788|Krankenhäuser
+789|Konsulate
+790|Flughäfen und Bahnhöfe
+791|Konsulat von Argentinien
+792|Konsulat von Brasilien
+793|Konsulat von Chile
+794|Konsulat von Spanien
+795|Konsulat von Frankreich
+796|Konsulat von Deutschland
+797|Konsulat des Vereinigten Königreichs
+798|Konsulat von Kanada
+799|Konsulat von Japan
+800|Konsulat von Peru
+801|Konsulat von Mexiko
+802|Konsulat von Kolumbien
+803|Konsulat von Uruguay
+804|Notruf: 112
+805|Notdienst-Apotheken
+806|Museumsfan
+807|Gelato
+808|2 Eisdielen
+809|Steckeradapter Typ F oder L (230 V)
+810|Eine Reise-eSIM kaufen oder Roaming aktivieren
+811|Diesen Guide vor der Abreise herunterladen
+812|Ein Tuch mitnehmen, um Kirchen mit bedeckten Schultern zu betreten
+813|Klassiker der Stadt
+814|Tagesausflüge
+815|6. Januar
+816|Februar oder März
+817|Fashion Week
+818|Ende Juni
+819|Wörter, die du sehen wirst
+820|Entrata · Uscita
+821|Eingang und Ausgang.
+822|Aperto · Chiuso
+823|Geöffnet und geschlossen.
+824|Binario
+825|Gleis, an Bahnhöfen.
+826|Sciopero
+827|Streik: Wenn du das im Nahverkehr siehst, prüf, wie du an dem Tag unterwegs bist.
+828|Reise mit einer Versicherung, die ärztliche Behandlung im Ausland abdeckt.
+829|Der Führer enthält geprüfte Orte, jeder auf der Karte verortet.
+830|Wir verwenden Stufen ($ bis $$$$) statt Beträge, weil sich die Preise oft ändern. An vielen Orten ist die Stufe eine Schätzung, und das wird angegeben.
+831|Gotik
+832|zeitgenössische Kunst
+833|Parks und Denkmäler
+834|Archäologie
+835|Reservieren.
+836|Pizza
+837|Lange im Voraus reservieren.
+838|Zieh dich schick an.
+839|Kaufen Sie das Ticket vorab.
+840|Schau dir das Programm auf der Website an.
+841|Spaziergänge und Touren
+842|zu Fuß
+843|Straßenbahn
+844|Führung
+845|Berg
+846|Hostels
+847|Hotels
+848|Märkte und Messen
+849|Lebensmittelladen
+850|Wassersport
+851|historisch
+852|Nimm Wasser mit.
+853|klassische Musik
+854|Such nach Vorstellungen in Originalfassung.
+855|Formel 1
+856|Freizeitpark

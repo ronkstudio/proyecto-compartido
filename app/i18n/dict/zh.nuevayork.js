@@ -187,6 +187,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Tené algo de efectivo para las propinas y los puestos chicos.": "备一些现金用于小费和小摊。",
 "Si el lector de tarjetas te ofrece cobrarte en tu moneda, elegí pagar en dólares.": "如果刷卡机提供以你的本国货币结算，请选择用美元支付。",
 "Subte, ferries, aeropuertos y apps": "地铁、渡轮、机场和应用",
+"MTA": "MTA",
 "Recorridos y cambios del día, en la web oficial": "官网查看线路和当日变动",
 "Recorridos de los ferries": "渡轮航线",
 "Pasás el molinete apoyando tu tarjeta sin contacto o el celular: usá siempre la misma para llegar al tope semanal.": "刷非接触卡或手机过闸：始终用同一张，才能达到每周封顶。",

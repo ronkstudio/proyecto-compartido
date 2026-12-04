@@ -8,6 +8,7 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 
 ## Últimos cambios
 
+- 04/12 · #301 · Milán, ciudad 22: 222 lugares (imperdibles, comer, noche, hoteles, mercados, kioscos, supermercados, lagos y excursiones), niveles de precio completos, ayuda y consulados, 88 fotos, alertas de MeteoAlarm, diseño e intro propios y los 8 idiomas.
 - 03/12 · #306 · Bangkok: arreglada la pestaña Apps útiles, que daba error por una coma que faltaba.
 - 03/12 · #304 · Hoy en Nueva York suma los eventos públicos de los parques de la Ciudad (NYC Parks, datos abiertos: arte, historia, recorridos, naturaleza, fiestas), y los avisos automáticos suman los desfiles y carreras del día que cortan calles en Manhattan o Brooklyn. Todo se actualiza cada hora al publicar.
 - 03/12 · #302 · Avisos automáticos: al publicar (ahora cada hora) se arman solos avisos de clima fuerte para todas las ciudades (Open-Meteo), alertas oficiales naranja y roja (MeteoAlarm en 8 ciudades de Europa, servicio meteorológico de EE. UU. en Nueva York) y cortes o demoras graves del metro de Londres (TfL) y Nueva York (MTA). Salen como cartel en Inicio e Info, traducidos, y vencen solos. Script: herramientas/armar-avisos.ps1.
@@ -17,7 +18,6 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 - 03/12 · #291 · Consulados que faltaban en Info > Ayuda: Dubái (embajadas en Abu Dabi y consulado de Italia), Nueva York, Singapur y Lisboa. Donde no se pudo verificar la dirección queda una búsqueda en el mapa.
 - 03/12 · #288 · Info completa en Seúl, Singapur, Dubái, Estambul y Nueva York: apps locales (Naver Map, Kakao T, Grab, Careem, BiTaksi, Curb…), agencias de alquiler y consejos para manejar, más aerolíneas y frases, teléfonos de emergencia revisados en webs oficiales (Estambul: el 112 es el número único), consejos contra estafas y calendario con 6 a 8 fiestas por ciudad. Todo en los 8 idiomas.
 - 03/12 · #287 · Las fichas de lugares ya no nombran la fuente: se sacó "Ubicación tomada de OpenStreetMap" y "(Wikipedia)" de 689 textos de Estambul, Dubái, Singapur, Seúl, Roma y Berlín, también en las traducciones. Los 27 que decían algo más se reescribieron a mano.
-- 03/12 · #285 · Info revisada en las 19 ciudades: los nombres de línea largos (Seúl, Pekín, Londres, Tokio, Bangkok…) ya no se pisan con el recorrido, el conversor y los botones de Recién llegado entran en celulares chicos, se ven las líneas de metro en Estambul, Dubái y Singapur, y ningún texto de Info nombra la fuente (Wikipedia, OpenStreetMap). zz-revisar avisa si vuelve a pasar y si a una ciudad le falta contenido en Info.
 
 ## Decidido
 
@@ -67,6 +67,7 @@ Todas tienen la misma estructura: lugares en 9 categorías, mapa con puntos de a
 | Seúl | 204 | Sin agenda cargada | `docs/fuentes-seul.md` | Pocos lugares en imperdibles $$$ y tours $$$ y $$$$; fotos de 144 lugares; estaciones de metro; embajadas de Francia y Alemania; celular real |
 | Ciudad de México (`cdmx`) | 236 | Agenda fija | `docs/fuentes-cdmx.md` | Fotos de 134 lugares; estaciones de metro; menos de 3 tours en $$, $$$ y $$$$; precios de varios locales estimados; celular real |
 | Hong Kong (`hongkong`) | 221 | Agenda fija | `docs/fuentes-hongkong.md` | Fotos de 97 lugares; estaciones de metro; precios estimados (varios bares y deportes salen solo del mapa); celular real |
+| Milán (`milan`) | 222 | Agenda fija | `docs/fuentes-milan.md` | Fotos de 88 lugares; precios estimados; consulados sin confirmar en sus webs; celular real |
 
 La cantidad de lugares se contó el 19/11/2026 desde `data/` (lista `places` de cada ciudad). Las agendas automáticas las baja `.github/workflows/publicar-guia.yml` dos veces por día con los scripts de `herramientas/`. Solo Buenos Aires tiene las 6 capas de zonas del mapa.
 

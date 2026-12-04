@@ -1,0 +1,856 @@
+1|Milano
+2|Moda, design, il Duomo e l'aperitivo lungo i Navigli
+3|Il Duomo, chiese, musei, piazze e parchi
+4|Cucina milanese, pizza, gelati e caffè
+5|Aperitivo, bar e discoteche
+6|Tram, canali e itinerari
+7|Laghi e città vicine
+8|Moda, mercati, edicole e supermercati
+9|Stadi, piscine e parchi
+10|Opera, teatri, cinema e passeggiate
+11|Il Duomo, la Galleria e la moda
+12|La cattedrale, la Scala, il Castello e le vie delle grandi firme.
+13|Tutto a piedi; è la zona più cara.
+14|Brera
+15|Vie bohémien e arte
+16|Vie acciottolate, la Pinacoteca, gallerie e dehors.
+17|Molto bello e centrale; prezzi alti.
+18|Isola e Porta Nuova
+19|Nuovi grattacieli e quartiere giovane
+20|Grattacieli, il Bosco Verticale, Corso Como e il quartiere Isola.
+21|Moderno e ben collegato.
+22|Centrale e Porta Venezia
+23|La stazione e lo shopping senza fine
+24|La Stazione Centrale, Corso Buenos Aires e i giardini di Porta Venezia.
+25|Molti hotel di fascia media; attenzione di notte vicino alla stazione.
+26|Navigli e Ticinese
+27|Canali e aperitivo
+28|I Navigli, i bar, i mercatini dell'antiquariato e le colonne di San Lorenzo.
+29|Ideale per uscire la sera; può esserci rumore.
+30|Porta Romana
+31|Quartiere tranquillo e di buona cucina
+32|Vie residenziali con trattorie, la Fondazione Prada e la Rotonda della Besana.
+33|Tranquillo e con la metro.
+34|Sempione e Chinatown
+35|Parco, arco e Via Paolo Sarpi
+36|Il Parco Sempione, l'Arco della Pace, il Cimitero Monumentale e il quartiere cinese.
+37|Vicino al centro, con aria di quartiere.
+38|Magenta e CityLife
+39|L'Ultima Cena e nuovi grattacieli
+40|Santa Maria delle Grazie, Sant'Ambrogio e le torri di CityLife.
+41|Zona elegante e tranquilla.
+42|Altri quartieri
+43|Più lontano dal centro
+44|San Siro, Bicocca, Città Studi e abbazie in periferia.
+45|Più economico; controlla che ci sia la metro vicino.
+46|Fuori Milano
+47|Gite in treno
+48|I laghi di Como e Maggiore, Bergamo, Monza e Pavia.
+49|In giornata o fermandosi una notte.
+50|Milano in 1 giorno
+51|Milano gratis
+52|Da Sesto a Rho Fiera e Bisceglie, passando per il centro
+53|Duomo, Cadorna, Porta Venezia, Loreto
+54|Dalla periferia est a sud-ovest, passando per le stazioni ferroviarie
+55|Centrale, Garibaldi, Lanza, Porta Genova
+56|Da nord a sud attraverso il centro
+57|Centrale, Montenapoleone, Duomo, Porta Romana
+58|Dall'aeroporto di Linate a ovest, passando per il centro
+59|Linate, San Babila, Sant'Ambrogio
+60|Da nord a San Siro
+61|Garibaldi, Isola, Monumentale, San Siro
+62|Carta contactless
+63|In metro, autobus e tram si può appoggiare la carta o il cellulare. In metro va appoggiata sia all'entrata sia all'uscita.
+64|Si comprano alle macchinette, nelle tabaccherie (la grande T), in edicola e sull'app ATM. Ci sono abbonamenti di uno e tre giorni.
+65|Cinque linee
+66|È il modo più veloce per muoversi. Con un biglietto si può cambiare con tram, autobus e treni suburbani nella zona.
+67|Treni S
+68|I treni suburbani (S) attraversano la città e raggiungono i dintorni. Non accettano il pagamento con carta ai tornelli: fai il biglietto.
+69|Tram e autobus
+70|Tram storici
+71|Alcune linee usano vetture storiche in legno, una gita di per sé.
+72|Convalidare
+73|Salendo, convalida il biglietto nella macchinetta. A bordo non si vendono.
+74|Malpensa (MXP)
+75|Il principale. Si arriva in centro con il treno Malpensa Express, in autobus o in taxi.
+76|Linate (LIN)
+77|Il più vicino: la linea M4 della metro lo collega al centro al prezzo di una corsa normale.
+78|Orio al Serio (BGY)
+79|È accanto a Bergamo ed è usato dalle compagnie low cost; ci sono autobus per Milano Centrale.
+80|Posteggi e app
+81|Si prendono ai posteggi, per telefono o con un'app. Da Malpensa al centro c'è una tariffa fissa ufficiale.
+82|Bici e auto
+83|BikeMi
+84|La bici pubblica della città, con abbonamenti giornalieri o settimanali.
+85|Area C
+86|Per entrare in centro in auto si paga, con controllo tramite telecamere. Meglio non guidare in centro.
+87|Succede soprattutto in metro, sui tram affollati, in Piazza del Duomo e in Stazione Centrale.
+88|Porta lo zaino davanti e non lasciare il cellulare sui tavolini all'aperto.
+89|Al Duomo e al Castello ti offrono braccialetti "in regalo" e poi pretendono soldi: non porgere la mano.
+90|Ti mettono anche del mais in mano per i piccioni e poi si fanno pagare.
+91|In stazione non accettare aiuto da sconosciuti alle biglietterie automatiche né ai bancomat.
+92|I venditori ambulanti di articoli firmati offrono spesso falsi, e comprarli è illegale.
+93|È una città abbastanza sicura, ma conviene stare attenti vicino a Loreto, alla Stazione Centrale e a Porto di Mare.
+94|Attraversando la strada, non dare per scontato che le auto si fermino alle strisce.
+95|Porta solo il necessario per la giornata; il passaporto lascialo in alloggio.
+96|In caso di furto, fai denuncia alla Polizia o ai Carabinieri: ti servirà per l'assicurazione.
+97|Viaggia con un'assicurazione che copra le cure mediche.
+98|Accettate quasi ovunque, anche contactless. Conviene avere un po' di contanti.
+99|Molti ristoranti fanno pagare un "coperto" a persona. È legale se è indicato nel menu.
+100|Non è consuetudine. Si può arrotondare se il servizio è stato buono.
+101|Usa quelli delle banche. Se ti propongono l'addebito nella tua valuta, scegli di pagare in euro.
+102|Mangiare da milanesi
+103|Verso sera molti bar servono un drink con qualcosa da stuzzicare. Non è la cena.
+104|Caffè al banco
+105|Preso in piedi al banco di solito costa meno che seduti.
+106|Piatti della città
+107|Risotto alla milanese, cotoletta, ossobuco e, a Natale, panettone.
+108|Vicino alle zone turistiche
+109|Intorno al Duomo e alla stazione ci sono spesso locali cari e scadenti: guarda il menu con i prezzi prima di sederti.
+110|Biglietti e prenotazioni
+111|L'Ultima Cena
+112|Bisogna prenotare con largo anticipo sul sito ufficiale: i turni si esauriscono.
+113|Per entrare in Duomo e in altre chiese, spalle e ginocchia coperte.
+114|Molti musei di solito chiudono il lunedì.
+115|Caldo e umido. Ad agosto molti negozi chiudono per ferie.
+116|Freddo, con nebbia e umidità.
+117|L'acqua del rubinetto e delle fontanelle è potabile.
+118|230 V, prese di tipo F e L.
+119|Si guida a destra
+120|Come in Argentina.
+121|Italiano. Nelle zone turistiche molti parlano inglese.
+122|Passaporto milanese
+123|Segna i luoghi che conosci e guadagna timbri: chiese, musei, risotto, esploratore di quartieri…
+124|Nottambuli a Milano
+125|🍸 Aperitivo e serata
+126|Cosa cerchi? Risotto, aperitivo, museo, Navigli…
+127|Es.: Duomo, Castello, Navigli…
+128|Es.: Duomo, Brera, Centrale…
+129|Fino al centro (Duomo)
+130|Dall'aeroporto di Malpensa (MXP)
+131|Dall'aeroporto di Linate (LIN)
+132|Dall'aeroporto di Bergamo (BGY)
+133|Aeroporti di Milano: Malpensa e Linate
+134|Sito ufficiale degli aeroporti
+135|Malpensa: treno Malpensa Express
+136|Linate: metro M4
+137|Sito ufficiale ATM
+138|Bergamo (Orio al Serio)
+139|Da Linate la metro M4 ti porta in centro al prezzo di una corsa normale.
+140|Da Malpensa il treno Malpensa Express arriva a Cadorna, Garibaldi e Centrale.
+141|Da Bergamo ci sono autobus diretti per Milano Centrale.
+142|I taxi da Malpensa al centro hanno una tariffa fissa. Usa la fila ufficiale.
+143|In metro, appoggia la carta sia all'entrata sia all'uscita.
+144|Per muoversi a Milano non serve, ed entrare in centro in auto si paga. È utile per uscire dalla città, per esempio verso i laghi o la montagna.
+145|Maggiore
+146|Locauto
+147|Il centro è Area C: entrare in auto si paga e ci sono le telecamere. Ritira l'auto in aeroporto o fuori dal centro.
+148|L'app ufficiale dei trasporti: percorsi, biglietti e avvisi sul servizio.
+149|it.ud.microtek.ITTaxi
+150|Per viaggiare fuori Milano
+151|Treni regionali della Lombardia, incluso il Malpensa Express.
+152|ATM: metro, autobus e tram
+153|Trenord: treni regionali
+154|Stato dei treni e scioperi. In italiano e inglese.
+155|YesMilano: eventi
+156|Teatro alla Scala: programmazione
+157|Milano usa tre aeroporti: Malpensa (MXP), il principale; Linate (LIN), vicinissimo al centro; e Orio al Serio (BGY), accanto a Bergamo, per le compagnie low cost. Controlla bene qual è il tuo e da quale terminal parte il volo.
+158|YesMilano Tourism Space
+159|Questura di Milano
+160|Per un'emergenza chiama il 112.
+161|Carabinieri (Via della Moscova)
+162|Ospedale Maggiore Policlinico
+163|Ospedale Fatebenefratelli
+164|Ospedale Niguarda
+165|Ospedale San Raffaele
+166|Ospedale San Paolo
+167|Ospedale Sacco
+168|Consolato del Portogallo
+169|Aeroporto di Malpensa (MXP)
+170|Si arriva in centro con il treno Malpensa Express.
+171|Aeroporto di Linate (LIN)
+172|Collegato al centro dalla metro M4.
+173|Milano Centrale
+174|Milano Porta Garibaldi
+175|Numero unico europeo.
+176|Farmacie aperte oggi a Milano (in italiano).
+177|Alimentari
+178|Chiosco
+179|Tra le chiese
+180|3 chiese o basiliche
+181|Tavola milanese
+182|2 locali di cucina milanese
+183|Cucina milanese
+184|Gelaterie
+185|Milanese onorario
+186|Prenotare la visita all'Ultima Cena con largo anticipo
+187|Scegliere come lasciare l'aeroporto: metro, treno, autobus o taxi
+188|Pagare i trasporti con la carta contactless o fare un abbonamento
+189|Moda e shopping
+190|Moda e design
+191|Centro e Brera
+192|Magenta, Navigli e Sempione
+193|Ultima Cena
+194|Corteo dei Re Magi
+195|Il Corteo dei Re Magi attraversa il centro il giorno dell'Epifania.
+196|Carnevale Ambrosiano
+197|Il carnevale di Milano finisce qualche giorno dopo rispetto al resto d'Italia.
+198|Febbraio e settembre
+199|Sfilate e grande movimento; i prezzi degli hotel salgono molto.
+200|Salone del Mobile e Fuorisalone
+201|La grande settimana del design: mostre in tutta la città. Prenotate l'alloggio per tempo.
+202|Milano Pride
+203|Parata e festival del Pride.
+204|Gran Premio d'Italia
+205|La Formula 1 corre all'autodromo di Monza, vicino a Milano.
+206|7 dicembre
+207|Sant'Ambrogio
+208|La festa del patrono della città, con la fiera Oh Bej! Oh Bej! e l'apertura della stagione della Scala.
+209|Tabaccheria · Alimentari
+210|La tabaccheria con la T (biglietti e tessere) e l'alimentari di quartiere.
+211|Chiamate il 112 o il 118. I grandi ospedali hanno il Pronto Soccorso.
+212|Hanno una croce verde. Di notte e la domenica ci sono le farmacie di turno.
+213|L'enorme cattedrale gotica della città, con terrazze su cui si può salire.
+214|Comprate il biglietto in anticipo e salite sulle terrazze.
+215|L'Ultima Cena di Leonardo, dipinta nel refettorio di Santa Maria delle Grazie.
+216|Prenotate con largo anticipo: i turni si esauriscono.
+217|Leonardo
+218|Ultima Cena
+219|La chiesa domenicana accanto alla quale si trova l'Ultima Cena.
+220|La chiesa si visita separatamente dal Cenacolo.
+221|La grande basilica romanica dedicata al patrono della città.
+222|Andate con spalle e ginocchia coperte.
+223|basilica
+224|romanico
+225|Una delle basiliche più antiche della città.
+226|Abbinatela alle colonne romane di fronte.
+227|Una chiesa rinascimentale interamente ricoperta di affreschi.
+228|Non fermatevi alla prima sala: dietro c'è un coro.
+229|Basilica legata alla tradizione dei Re Magi.
+230|È molto vicina alla Darsena.
+231|Re Magi
+232|Una piccola chiesa con un famoso effetto prospettico che finge profondità.
+233|Guardate l'abside dall'ingresso e poi di lato.
+234|illusione ottica
+235|Bramante
+236|Chiesa con una cappella decorata con ossa.
+237|È una visita breve e d'effetto.
+238|Un'abbazia medievale ben conservata, ancora gestita dai monaci.
+239|È in periferia: controllate come tornare prima di andare.
+240|abbazia
+241|Una delle collezioni di pittura più importanti d'Italia.
+242|Mettete in conto almeno due ore.
+243|Museo e biblioteca storica con opere di grandi maestri.
+244|È a due passi dal Duomo.
+245|Arte italiana del Novecento, con vista su Piazza del Duomo.
+246|Le vetrate in alto regalano una bella foto del Duomo.
+247|arte moderna
+248|Casa museo con una collezione d'arte variegata.
+249|Abbinatela al Bagatti Valsecchi.
+250|casa museo
+251|Una dimora aristocratica dell'Ottocento dal sapore rinascimentale.
+252|Si trova nel Quadrilatero della moda.
+253|Collezioni d'arte nei palazzi di Piazza della Scala.
+254|Date un'occhiata alla mostra temporanea in corso.
+255|Il grande museo della scienza e della tecnica, con sale su Leonardo.
+256|Ideale con i bambini; richiede diverse ore.
+257|Museo del design e dell'architettura nel Parco Sempione.
+258|Ha un caffè e un giardino.
+259|Centro d'arte contemporanea in un'ex distilleria.
+260|Prenotate il biglietto e aggiungete una sosta al caffè interno.
+261|Mostre d'arte contemporanea in un enorme hangar industriale.
+262|Controllate sul sito i giorni di apertura.
+263|Il museo di storia naturale, nei giardini di Porta Venezia.
+264|Aggiungete un po' di tempo nei giardini.
+265|Pittura e scultura, soprattutto dell'Ottocento, in una villa con giardino.
+266|Il giardino è una bella pausa.
+267|Ottocento
+268|Una villa degli anni Trenta con giardino e piscina.
+269|Prenotate la visita.
+270|anni Trenta
+271|Piazze e vie
+272|La galleria coperta con cupola di vetro che unisce il Duomo alla Scala.
+273|Passate presto per vederla con meno folla.
+274|galleria
+275|La piazza centrale della città, di fronte alla cattedrale.
+276|Attenzione a chi vi offre mais o braccialetti.
+277|Una piazzetta medievale nascosta tra i palazzi.
+278|È a un minuto dal Duomo.
+279|La piazza del teatro, con la statua di Leonardo.
+280|Entrate dalla Galleria.
+281|Colonne romane di fronte alla basilica, punto di ritrovo serale.
+282|La sera si riempie di giovani.
+283|Il canale più famoso, costeggiato da bar e botteghe.
+284|È al tramonto che dà il meglio.
+285|Il vecchio lavatoio accanto al Naviglio Grande.
+286|È una sosta di pochi minuti.
+287|angolo
+288|Uno dei viali più signorili, pieno di palazzi.
+289|Percorretelo da San Babila a Porta Venezia.
+290|Il grande castello della città; i cortili si visitano liberamente.
+291|I musei interni si pagano a parte.
+292|Il grande parco dietro il Castello.
+293|Ideale per riposare tra una visita e l'altra.
+294|L'arco neoclassico in fondo al parco, circondato da bar.
+295|Fermatevi per l'aperitivo in zona.
+296|Un cimitero che è un museo a cielo aperto.
+297|Chiedete la mappa all'ingresso.
+298|I giardini pubblici di Porta Venezia.
+299|Un buon posto dove andare con i bambini.
+300|Due torri residenziali ricoperte di alberi.
+301|Si vedono da fuori, dal parco.
+302|La piazza sopraelevata tra le nuove torri di Porta Nuova.
+303|La sera le luci danno spettacolo.
+304|Una torre d'acciaio nel parco, con ascensore e vista sulla città.
+305|Non apre con il maltempo: controllate prima.
+306|La porta neoclassica che segna l'ingresso alla zona dei Navigli.
+307|È accanto alla Darsena.
+308|Un recinto settecentesco con giardino, oggi usato per attività.
+309|Ci sono proposte per bambini.
+310|Il nuovo quartiere di torri firmate da famosi architetti, con parco.
+311|Ha un centro commerciale e una fermata metro propria.
+312|Antichità romane della città e della regione.
+313|È accanto a San Maurizio.
+314|Trattoria di quartiere in centro con cucina del territorio.
+315|Prenotate, soprattutto la sera.
+316|Un'antica trattoria di cucina regionale, vicino a Corso Como.
+317|Ordinate il risotto o la cotoletta.
+318|Trattoria a conduzione familiare di cucina italiana tradizionale.
+319|Cucina milanese in una delle vie più belle di Brera.
+320|I tavoli all'aperto vanno a ruba.
+321|Noto per piatti come l'ossobuco con risotto.
+322|Cucina italiana e milanese di quartiere.
+323|Una buona scelta lontano dalle zone turistiche.
+324|Cucina milanese classica sul Naviglio.
+325|Chiedete un tavolo vicino al canale.
+326|Pizza napoletana di una famiglia molto nota.
+327|Andate presto per evitare la coda.
+328|La sede milanese della celebre pizzeria di Napoli.
+329|Può esserci attesa.
+330|Tranci di pizza alta da mangiare al volo vicino al Duomo.
+331|Ideale per un pranzo veloce.
+332|al taglio
+333|veloce
+334|Pizzeria napoletana vicino al parco.
+335|Pizzeria dall'impasto leggero e con proposte d'autore.
+336|Condividete un paio di varietà.
+337|Pizzeria in stile napoletano con diverse sedi.
+338|Comoda se siete vicino a Corso Buenos Aires.
+339|Pizze a prezzi ragionevoli, da mangiare lì o d'asporto.
+340|Ottima per una cena semplice.
+341|Trattorie e cucina italiana
+342|Trattoria di cucina regionale vicino alla stazione.
+343|Provate il menù di mezzogiorno.
+344|Cucina casalinga regionale in una sala semplice.
+345|Prenotate la sera.
+346|Cucina italiana nel quartiere Isola.
+347|Abbinatelo a una passeggiata per Isola.
+348|Isola
+349|Cucina italiana in zona Tortona.
+350|Ottimo per la settimana del design: prenotate.
+351|Tortona
+352|Pesce e frutti di mare vicino a Brera.
+353|Chiedete il pescato del giorno.
+354|Tavola economica vicino a Sant'Ambrogio.
+355|Conviene a mezzogiorno.
+356|Panini abbondanti da mangiare al volo.
+357|Una buona opzione economica a Brera.
+358|panini
+359|Il ristorante dello chef Carlo Cracco, in centro.
+360|Galleria
+361|Ristorante storico ed elegante all'interno della Galleria.
+362|Cucina giapponese con tocchi sudamericani, nella zona della moda.
+363|fusion
+364|Un classico dell'alta cucina italiana.
+365|Prenota e vai senza fretta.
+366|Caffè e pasticcerie
+367|Pasticceria fondata nell'Ottocento, in Via Monte Napoleone.
+368|Il caffè al banco costa meno.
+369|Una pasticceria storica dalle vetrine molto curate.
+370|Buona per la colazione.
+371|Pasticceria classica per la colazione o uno spuntino.
+372|A dicembre prova il panettone.
+373|Pasticceria tradizionale di Corso Magenta.
+374|È vicina al Cenacolo.
+375|Pasticceria rinomata per le sue torte.
+376|Porta via qualcosa per il parco.
+377|Pasticceria di quartiere per una colazione semplice.
+378|Ordina un cappuccino con brioche.
+379|Gelateria nel cuore di Brera.
+380|Ideale per passeggiare con il cono.
+381|Gelateria molto frequentata di Via Marghera.
+382|In estate può esserci coda.
+383|Gelati lungo il canale.
+384|Un buon dessert dopo l'aperitivo.
+385|Gelateria in stile tradizionale.
+386|Prova i gusti di stagione.
+387|Gelateria di Via Solferino.
+388|Prendi due gusti.
+389|Ravioli cinesi da asporto nel cuore di Chinatown.
+390|Si mangia sul marciapiede.
+391|Cucina cinese in Via Paolo Sarpi.
+392|Condividete diversi piatti.
+393|Cucina vietnamita in un ambiente curato.
+394|Cucina libanese da condividere.
+395|Ordina un misto di assaggi.
+396|libanese
+397|Piatti di ramen a Chinatown.
+398|Ottimo per una giornata fredda.
+399|Bar e aperitivo
+400|Il bar storico all'ingresso della Galleria, un simbolo dell'aperitivo.
+401|Bevi qualcosa al banco per sentirti del posto.
+402|Un bar classico, molto ricercato all'ora dell'aperitivo.
+403|Meglio con gli amici e senza fretta.
+404|Piccolo bar artistico di Brera, ricco di storia.
+405|Siediti fuori se c'è posto.
+406|Cocktail bar
+407|Cocktail bar dall'atmosfera d'altri tempi vicino al canale.
+408|Arriva presto: è piccolo.
+409|Cocktail bar noto per i suoi drink e il suo barman.
+410|Chiedi un consiglio.
+411|Cocktail bar in una via laterale dei Navigli.
+412|Un po' al riparo dalla folla del canale.
+413|Bar specializzato in gin, in zona Tortona.
+414|Prova un gin della casa.
+415|Bar all'aperto in mezzo al Parco Sempione.
+416|Porta contanti.
+417|Bar da aperitivo in zona Porta Volta.
+418|Un buon modo per iniziare la serata.
+419|Aperitivo informale lungo il canale.
+420|Rispetto ad altri, è più leggero per il portafoglio.
+421|Pub e birrerie
+422|Birrificio con birre proprie, un classico del quartiere Lambrate.
+423|Si riempie presto.
+424|birra artigianale
+425|Birreria artigianale a Chinatown.
+426|Ordina una degustazione.
+427|Pub con hamburger in Via Brera.
+428|Per vedere le partite.
+429|pub irlandese
+430|Pub irlandese a Porta Romana.
+431|C'è molto movimento nei giorni di partita.
+432|Musica e discoteche
+433|Il jazz club più noto della città, con cena e spettacoli.
+434|dal vivo
+435|Grande sala per concerti e feste.
+436|Un club con una lunga storia nella notte milanese.
+437|È di quelli che si animano tardi.
+438|La via pedonale di bar e locali vicino a Garibaldi.
+439|In estate si riempie di gente.
+440|passeggiata serale
+441|La passeggiata serale lungo l'altro grande canale, più tranquillo del Grande.
+442|Percorrilo prima di scegliere dove sederti.
+443|Pub bohémien con comici e musicisti.
+444|Controlla in quali serate c'è spettacolo.
+445|Bar informale vicino alle colonne di San Lorenzo.
+446|Per un drink senza fronzoli.
+447|Il bar del grand hotel di Piazza della Repubblica.
+448|Vestiti bene.
+449|Il bar con giardino dell'hotel Bulgari.
+450|In estate chiedi un tavolo fuori.
+451|L'antico porto dei canali, luogo di passeggio e di ritrovo al tramonto.
+452|Siediti vicino all'acqua prima di scegliere il bar.
+453|Una passeggiata in autonomia per le vie delle grandi firme.
+454|Parti da Montenapoleone e prosegui per Via della Spiga.
+455|Itinerario autonomo dalla Darsena lungo i due canali.
+456|Fallo al tramonto.
+457|Passeggiata tra grattacieli, il Bosco Verticale e il quartiere Isola.
+458|Concludi in un bar di Isola.
+459|Un viaggio sulle antiche vetture in legno ancora in servizio.
+460|Controlla alle fermate quale vettura arriva.
+461|Il percorso sul tetto del Duomo, tra guglie e statue.
+462|In estate evita le ore di mezzogiorno.
+463|Il museo del teatro permette di affacciarsi sulla sala dai palchi.
+464|Se ci sono prove, la vista sulla sala può essere chiusa.
+465|Visita allo stadio e al suo museo di Milan e Inter.
+466|Nei giorni di partita le visite non sono come al solito.
+467|Una cena a bordo di un tram storico che gira per la città.
+468|Prenota in anticipo sul loro sito.
+469|Uscite private sul lago di Como su motoscafi classici o elettrici.
+470|Prenota prima e conferma il punto d'imbarco.
+471|L'Aero Club di Como offre un volo di prova sul lago.
+472|Si prenota in anticipo e dipende dal meteo.
+473|idrovolante
+474|Gita in barca sui canali, proposta dall'agenzia Zani Viaggi.
+475|Dipende dalla stagione e dal livello dell'acqua.
+476|Tour guidato dei luoghi principali della città, con la Scala e il Castello.
+477|Controlla quali biglietti sono inclusi prima di pagare.
+478|classici
+479|Un'esperienza nella zona dei canali per imparare a preparare cocktail.
+480|Solo per maggiorenni.
+481|La salita in funicolare da Como al belvedere di Brunate.
+482|In estate evita gli orari con più coda.
+483|La storica funicolare che sale a Bergamo Alta.
+484|Usala per salire e scendi a piedi.
+485|Laghi
+486|La città in riva al lago, a breve distanza in treno.
+487|Sali in funicolare a Brunate.
+488|Il celebre borgo sulla punta che divide il lago di Como.
+489|Combina treno e battello.
+490|Borgo di case colorate sul lago, con una propria stazione.
+491|Da lì partono i battelli per Bellagio.
+492|Le isole del lago Maggiore con palazzi e giardini, da Stresa.
+493|Parti presto per vedere più di un'isola.
+494|lago Maggiore
+495|Città sull'altro ramo del lago di Como, circondata dalle montagne.
+496|Meno turistica di Como.
+497|Una penisola del lago di Garda con castello e acque termali.
+498|È una giornata lunga: controlla gli orari di ritorno.
+499|lago di Garda
+500|Città e borghi
+501|La città alta cinta da mura, raggiungibile in funicolare.
+502|Prova la polenta.
+503|La città vicina, con il suo duomo e un centro piacevole.
+504|Abbinala alla Villa Reale e al parco.
+505|Un palazzo neoclassico con un parco enorme.
+506|Noleggia una bici per il parco.
+507|Città universitaria dal sapore medievale sul fiume Ticino.
+508|Attraversa il ponte coperto.
+509|Un monastero con una facciata spettacolare, in campagna.
+510|Di solito chiude il lunedì.
+511|Un villaggio operaio modello, dichiarato Patrimonio dell'Umanità.
+512|Con i mezzi pubblici ci vuole un po'.
+513|Nota per la sua piazza rinascimentale e il castello.
+514|È una gita di mezza giornata.
+515|La zona di colline e cantine di spumante.
+516|Prenota la visita in cantina e non guidare se bevi.
+517|vigneti
+518|Il capoluogo del Piemonte, a breve distanza con il treno veloce.
+519|Compra il biglietto in anticipo.
+520|treno veloce
+521|La città dell'Arena romana, raggiungibile in treno.
+522|Se c'è l'opera in Arena, prenota.
+523|Arena
+524|Giulietta
+525|Una lunga giornata a Venezia con il treno veloce.
+526|Parti con il primo treno.
+527|Il treno di montagna che parte da Tirano e attraversa le Alpi verso la Svizzera.
+528|Porta il passaporto: si attraversa il confine.
+529|Svizzera
+530|treno panoramico
+531|Il paesino sulla costa ligure, per una giornata al mare.
+532|È lontano: valuta di dormire una notte.
+533|Liguria
+534|Un ostello molto conosciuto, con bar e tanta vita.
+535|Ostello con attività e ambiente giovane.
+536|Chiedi un letto in camerata o una camera privata.
+537|Ostello di design accanto al Naviglio Grande.
+538|Ideale se vuoi uscire la sera.
+539|Ostello semplice su un viale vicino al centro.
+540|Controlla se la camera dà sulla strada.
+541|Ostello con bistrot nella zona sud.
+542|È un po' fuori mano: controlla i mezzi.
+543|Ostello vicino a San Babila.
+544|Centrale e pratico.
+545|Hotel semplice vicino alla Darsena.
+546|Chiedi cosa è incluso.
+547|Hotel a tre stelle vicino a Porta Genova.
+548|Comodo per muoversi in metro.
+549|3 stelle
+550|Hotel a tre stelle in Porta Romana.
+551|Zona tranquilla.
+552|Hotel a tre stelle vicino alla Stazione Centrale.
+553|Comodo se arrivi in treno.
+554|stazione
+555|Hotel a quattro stelle accanto a Centrale.
+556|Chiedi una camera interna se il rumore ti dà fastidio.
+557|4 stelle
+558|Hotel a quattro stelle a due passi dalla stazione.
+559|Pratico per i voli di prima mattina.
+560|Hotel a quattro stelle vicino a Porta Garibaldi.
+561|Molto ben collegato.
+562|Hotel tra la Stazione Centrale e Porta Nuova.
+563|Chiedi della terrazza.
+564|Hotel di lusso con giardino privato a Brera.
+565|Prenota anche per bere qualcosa in giardino.
+566|Il classico grand hotel di Piazza della Repubblica.
+567|Il suo bar è un buon posto per l'aperitivo.
+568|Storico hotel di lusso in Via Manzoni.
+569|È al completo molto prima della Settimana della Moda.
+570|Hotel a cinque stelle accanto alla Galleria.
+571|La posizione è difficile da battere.
+572|Il grande magazzino accanto al Duomo.
+573|Dall'ultimo piano si vedono da vicino le guglie del Duomo.
+574|grandi magazzini
+575|Negozio di moda, libri e design con caffè.
+576|Entra, anche solo per dare un'occhiata.
+577|concept store
+578|Una delle vie dello shopping più lunghe, con negozi per tutte le tasche.
+579|Il sabato si riempie.
+580|via dello shopping
+581|La via acciottolata delle grandi firme.
+582|Guardare le vetrine è gratis.
+583|alta moda
+584|Via di negozi accessibili tra il Duomo e il Ticinese.
+585|Ottima per l'abbigliamento di tutti i giorni.
+586|Via commerciale più tranquilla di quelle del centro.
+587|Ideale per fare acquisti senza folla.
+588|Grande mercato all'aperto di abbigliamento e alimentari.
+589|Si tiene solo in alcuni giorni della settimana: verifica prima.
+590|Il tradizionale mercato delle pulci del sabato.
+591|Tieni d'occhio le tue cose.
+592|Mercatino dell'antiquariato lungo il canale, l'ultima domenica del mese.
+593|Vai presto. Guardare è gratis.
+594|Mercato comunale di quartiere con banchi gastronomici.
+595|Buon posto per comprare formaggi e salumi.
+596|Mercato dei produttori in un'antica cascina urbana.
+597|Controlla in che giorno si tiene.
+598|Mercato gastronomico in un ex teatro.
+599|Ottimo per portare via prodotti da regalare.
+600|prodotti italiani
+601|La storica gastronomia del centro (alimentari di lusso).
+602|Ideale per regali gastronomici.
+603|Edicola con la T (tabaccheria): biglietti dei mezzi e piccoli articoli.
+604|Chiedi lì il biglietto ATM.
+605|Una tabaccheria vicino a Corso Buenos Aires.
+606|Utile per ricariche e biglietti.
+607|Tabaccheria di quartiere vicino a Porta Volta.
+608|Chiedi dei biglietti.
+609|Alimentari di quartiere per piccole spese.
+610|Utile per acqua e qualcosa da mangiare.
+611|Alimentari di prodotti italiani.
+612|Ottimo per preparare un picnic.
+613|Supermercato Esselunga vicino a Brera.
+614|In italiano: supermercato.
+615|Piccolo supermercato a due passi da Via Torino.
+616|Pratico per acqua e cibo veloce.
+617|Supermercato di vicinato.
+618|Per spese veloci.
+619|Il formato piccolo di Esselunga, con piatti pronti.
+620|Utile prima di andare ai Navigli.
+621|Supermercato della catena Coop.
+622|Porta la tua borsa.
+623|Supermercato di medie dimensioni in Porta Romana.
+624|Confronta i prezzi con quelli del centro.
+625|L'isola pedonale dello shopping tra il Duomo e San Babila; guardare è gratis.
+626|I portici sono utili se piove.
+627|Elegante via pedonale tra Cordusio e il Castello, per guardare le vetrine.
+628|Percorrila in direzione del Castello.
+629|Sport all'aria aperta
+630|Il lago artificiale vicino a Linate, per prendere il sole, correre e remare.
+631|In estate conviene andare presto.
+632|Piscine e club
+633|Storica piscina comunale coperta.
+634|Di solito è richiesta la cuffia.
+635|Piscine all'aperto recuperate accanto a un teatro.
+636|In estate prenota.
+637|Grande area sportiva a ovest della città.
+638|Verifica che sia aperto prima di andare.
+639|Spa urbana con vasche accanto a Porta Romana.
+640|Prenota un turno.
+641|Ampio parco per correre e andare in bici.
+642|Un grande parco periurbano con sentieri.
+643|Ideale per un giro in bici.
+644|Parco con laghetti nella zona ovest.
+645|Vacci di giorno.
+646|Lo storico stadio dentro il Parco Sempione.
+647|Intorno si corre e si cammina.
+648|La bici pubblica, per girare tra parchi e viali.
+649|Attenzione alle rotaie del tram.
+650|pubblica
+651|Palestra di arrampicata.
+652|Controlla sul sito cosa portare.
+653|Golf club all'interno del Parco di Monza.
+654|Prenota e chiedi se è richiesto l'handicap.
+655|Piscina comunale coperta della rete Milanosport.
+656|Consulta i turni sul sito di Milanosport.
+657|Società di canottaggio sul Naviglio Grande.
+658|Chiedi delle lezioni di prova.
+659|Galleria del vento per provare la caduta libera al coperto.
+660|Prenota sul sito.
+661|caduta libera
+662|galleria del vento
+663|Golf club con campo pratica a sud della città.
+664|Prenota e chiedi i requisiti.
+665|Country club con golf a nord di Milano.
+666|Chiedi se accettano ospiti esterni.
+667|Teatri e musica
+668|Uno dei teatri d'opera più famosi al mondo.
+669|Compra sul sito ufficiale con largo anticipo.
+670|Il primo teatro stabile d'Italia.
+671|Gli spettacoli sono di solito in italiano.
+672|Storica sala da concerto.
+673|Controlla il programma.
+674|La sede dell'orchestra sinfonica della città.
+675|Ci sono concerti in stagione.
+676|Grande teatro per musical e spettacoli in Bicocca.
+677|Calcola il tempo per arrivarci.
+678|Il conservatorio, con concerti degli allievi.
+679|Guarda il calendario: alcuni sono gratuiti.
+680|Cinema
+681|Cinema d'essai con più sale.
+682|cinema d'autore
+683|Cinema accanto al Duomo.
+684|Chiedi in che lingua è lo spettacolo.
+685|Cinema indipendente di quartiere.
+686|Atmosfera molto locale.
+687|cinema di quartiere
+688|La sala della cineteca in centro.
+689|Rassegne e classici.
+690|Parchi e stadi
+691|Vedere una partita del Milan o dell'Inter.
+692|Compra sui canali ufficiali e porta un documento.
+693|Milan
+694|Inter
+695|Il grande palazzetto per concerti e sport.
+696|Si arriva in metro fino ad Assago.
+697|Lo storico circuito di Formula 1 in Italia.
+698|Per il Gran Premio i biglietti vanno esauriti.
+699|Il grande parco divertimenti sul lago di Garda.
+700|Richiede un giorno intero.
+701|Parco divertimenti pensato per i più piccoli.
+702|È sulla strada per Bergamo.
+703|L'acquario civico, accanto al parco.
+704|Visita breve, ideale con i bambini.
+705|Il planetario nei giardini di Porta Venezia.
+706|Prenota lo spettacolo.
+707|astronomia
+708|Un parco moderno di Porta Nuova con attività all'aperto.
+709|Guarda il calendario sul sito.
+710|La grande scultura in bronzo realizzata da un progetto di Leonardo, all'ippodromo.
+711|Abbinalo a San Siro.
+712|Aperitivo e notte
+713|De Amicis
+714|De Angeli
+715|È un consolato onorario.
+716|Alimentari di quartiere a sud dei Navigli.
+717|Comodo per acqua e qualcosa da mangiare.
+718|Tour ed esperienze
+719|Ostelli e hotel
+720|Centro storico
+721|L'essenziale se hai una sola giornata.
+722|Giorno 1 · mattina
+723|Giorno 1 · pomeriggio
+724|Giorno 1 · sera
+725|Giorno 2 · mattina
+726|Giorno 2 · pomeriggio
+727|Giorno 3 · mattina
+728|Giorno 3 · pomeriggio
+729|Giorno 3 · sera
+730|Il meglio senza spendere in biglietti.
+731|Una giornata pensata per i bambini.
+732|Biglietti e abbonamenti
+733|Metro
+734|Emergenze (numero unico europeo)
+735|Polizia
+736|Ambulanza
+737|Violenza contro le donne
+738|La cosa più comune: i borseggiatori
+739|Euro (EUR).
+740|Il coperto
+741|Sportelli bancomat
+742|Aperitivo
+743|Chiese
+744|Lunedì
+745|Clima e acqua
+746|Estate
+747|Inverno
+748|Nessuna stazione vicina: meglio a piedi, in autobus o in tram
+749|Es.: ITA Airways, Iberia, Ryanair…
+750|Gelato
+751|Treni per il centro
+752|Sito ufficiale dell'aeroporto
+753|SIM prepagata, si attiva alle macchinette nei negozi
+754|In Italia, per attivare una SIM chiedono il passaporto.
+755|Molti bar e musei hanno il Wi-Fi gratuito.
+756|Con la carta puoi pagare quasi tutto, anche contactless.
+757|Preleva agli sportelli delle banche (Bancomat): gli sportelli isolati nelle zone turistiche costano di più.
+758|Se lo sportello o il POS ti propone l'addebito nella tua valuta, scegli di pagare in euro.
+759|Biglietti, abbonamenti e come muoversi
+760|Linee della metro
+761|In metro, sugli autobus e sui tram puoi pagare avvicinando la carta contactless: non serve comprare il biglietto.
+762|Biglietti, metro, taxi
+763|Hertz
+764|Avis
+765|Europcar
+766|Sixt
+767|Se la tua patente non è dell'Unione Europea, in Italia devi avere anche il permesso internazionale di guida o una traduzione ufficiale.
+768|Le autostrade sono a pedaggio: si paga all'uscita, con carta o in contanti.
+769|Percorsi in metro, autobus e tram, con orari in tempo reale.
+770|Per chiamare taxi ufficiali.
+771|Taxi e auto con conducente, con prezzo stimato.
+772|Taxi e auto con conducente. Vedi il prezzo prima di ordinare.
+773|Treni veloci e regionali in tutta Italia: orari, biglietti e ritardi.
+774|Treni veloci per le grandi città italiane: orari e biglietti.
+775|Per mangiare
+776|Prenotazioni al ristorante, a volte con sconto.
+777|Cibo a domicilio.
+778|Per tradurre
+779|Per parlare con chi non parla la tua lingua: traduce quello che dici, testi e cartelli con la fotocamera.
+780|Notizie sul servizio, lavori e scioperi. In italiano e inglese.
+781|Scioperi e manifestazioni nelle notizie del giorno.
+782|⭐ In evidenza questa settimana. Verifica sulla loro pagina prima di andare.
+783|Saluto entrando in qualsiasi negozio (il pomeriggio, "Buonasera")
+784|Al banco: è un espresso
+785|💳 Come pagare e cos'è il coperto
+786|🎫 Come pagare metro e autobus con la carta
+787|Informazioni turistiche
+788|Ospedali
+789|Consolati
+790|Aeroporti e stazioni
+791|Consolato dell'Argentina
+792|Consolato del Brasile
+793|Consolato del Cile
+794|Consolato di Spagna
+795|Consolato di Francia
+796|Consolato di Germania
+797|Consolato del Regno Unito
+798|Consolato del Canada
+799|Consolato del Giappone
+800|Consolato del Perù
+801|Consolato del Messico
+802|Consolato della Colombia
+803|Consolato dell'Uruguay
+804|Emergenze: 112
+805|Farmacie di turno
+806|Topo da museo
+807|Gelato
+808|2 gelaterie
+809|Adattatore per prese tipo F o L (230 V)
+810|Comprare una eSIM da viaggio o attivare il roaming
+811|Scaricare questa guida prima di partire
+812|Portare un foulard per entrare in chiesa con le spalle coperte
+813|I classici della città
+814|Gite di un giorno
+815|6 gennaio
+816|Febbraio o marzo
+817|Settimana della Moda
+818|Fine giugno
+819|Parole che vedrai
+820|Entrata · Uscita
+821|Entrata e uscita.
+822|Aperto · Chiuso
+823|Aperto e chiuso.
+824|Binario
+825|Binario, nelle stazioni ferroviarie.
+826|Sciopero
+827|Sciopero: se lo vedi sui mezzi, controlla come spostarti quel giorno.
+828|Viaggia con un'assicurazione che copra le cure mediche all'estero.
+829|La guida include luoghi verificati, ognuno indicato sulla mappa.
+830|Usiamo livelli ($ - $$$$) invece di importi perché i prezzi cambiano spesso. In molti luoghi il livello è una stima, e viene indicato.
+831|gotico
+832|arte contemporanea
+833|Parchi e monumenti
+834|archeologia
+835|Prenota.
+836|Pizza
+837|Prenota con molto anticipo.
+838|Vestiti bene.
+839|Compra il biglietto in anticipo.
+840|Guarda il programma sul suo sito.
+841|Passeggiate e tour
+842|a piedi
+843|tram
+844|visita guidata
+845|montagna
+846|Ostelli
+847|Hotel
+848|Mercati e fiere
+849|alimentari
+850|sport acquatici
+851|storico
+852|Porta dell'acqua.
+853|musica classica
+854|Cerca le proiezioni in versione originale.
+855|Formula 1
+856|parco divertimenti

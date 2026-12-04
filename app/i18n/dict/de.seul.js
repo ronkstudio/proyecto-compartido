@@ -219,7 +219,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Está junto a Deoksugung.": "Liegt neben Deoksugung.",
 "Antigua cárcel de la época de la ocupación japonesa, abierta en 1908 y hoy museo.": "Ehemaliges Gefängnis aus der Zeit der japanischen Besatzung, 1908 eröffnet und heute Museum.",
 "Es una visita dura: pensalo antes de ir con chicos chicos.": "Der Besuch ist bedrückend: Überleg es dir, bevor du mit kleinen Kindern hingehst.",
-"Parques y monumentos": "Parks und Denkmäler",
 "Gran plaza pública frente a Gyeongbokgung.": "Großer öffentlicher Platz vor Gyeongbokgung.",
 "Es el punto de partida natural del recorrido histórico.": "Der natürliche Ausgangspunkt für den historischen Rundgang.",
 "Arroyo de casi 11 km y espacio público en el centro de Seúl.": "Fast 11 km langer Bach und öffentlicher Raum im Zentrum von Seoul.",

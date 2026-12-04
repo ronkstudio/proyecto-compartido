@@ -835,6 +835,45 @@
   }
 }
 
+/* Milán (tarjeta #301): naranja de aperitivo y gris mármol, con los arcos de la Galleria. */
+:root[data-ciudad="milan"] {
+  --accent: #a8430c;
+  --accent-ink: #ffffff;
+  --bg: #f7f5f4;
+  --brand: #26232b;
+  --hero-bg: linear-gradient(165deg, #1d2233 0%, #3a3346 48%, #7a4152 74%, #a8481c 100%);
+  --hero-glow: radial-gradient(circle, rgba(255, 150, 90, .38), rgba(255, 150, 90, 0) 66%);
+  --hero-motif: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='32' viewBox='0 0 24 32' fill='none' stroke='%23fff' stroke-width='1.2'%3E%3Cpath d='M3 30V14Q3 5 12 2Q21 5 21 14V30M8 30V16Q8 11 12 9Q16 11 16 16V30'/%3E%3C/svg%3E");
+  --hero-motif-op: .12;
+  --hero-motif-size: 24px 32px;
+  --hero-shadow: rgba(38, 35, 43, .3);
+  --ink: #201c24;
+  --ink-2: #47414d;
+  --ink-3: #675f6d;
+  --line: #e3dedd;
+  --radius: 6px;
+  --serif: "Josefin Sans", "Trebuchet MS", sans-serif;
+  --shadow: 0 4px 14px rgba(38, 35, 43, .12);
+  --sun: #ff9d66;
+  --sun-ink: #3a1503;
+  --surface: #ffffff;
+  --surface-2: #efe9e7;
+}
+@media (prefers-color-scheme: dark) {
+  :root[data-ciudad="milan"] {
+    --accent: #ffa26b;
+    --accent-ink: #3a1503;
+    --bg: #131217;
+    --brand: #0d0c10;
+    --ink: #f1eef2;
+    --ink-2: #cfc9d2;
+    --ink-3: #a199a6;
+    --line: #37333e;
+    --surface: #1c1a21;
+    --surface-2: #28252f;
+  }
+}
+
 /* Detalles propios de algunas ciudades */
 /* Buenos Aires: la letra fileteada viene en un solo grosor; no se inventa negrita. */
 :root[data-ciudad="caba"] { font-synthesis: none; }

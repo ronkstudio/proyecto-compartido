@@ -212,7 +212,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Puente peatonal sobre Henderson Road, parte de los Southern Ridges.": "Pedestrian bridge over Henderson Road, part of the Southern Ridges.",
 "Se ve mejor combinándolo con la caminata de los Southern Ridges.": "It is best combined with the Southern Ridges walk.",
 "Reserva en el sur de la isla principal, conocida también como Labrador Park.": "Reserve in the south of the main island, also known as Labrador Park.",
-"Llevá agua.": "Bring water.",
 "Barrera de marea en el sur de Singapur, en el cruce de cinco ríos, entre Marina East y Marina South.": "Tidal barrier in southern Singapore, where five rivers meet, between Marina East and Marina South.",
 "Fijate en el clima: no tiene mucha sombra.": "Check the weather: there is not much shade.",
 "Antigua batería costera en Sentosa, una de las que formaban la \"Fortaleza de Singapur\" al comienzo de la Segunda Guerra Mundial; hoy es un museo militar. El precio es una estimación.": "Former coastal battery on Sentosa, one of those that made up \"Fortress Singapore\" at the start of the Second World War; today a military museum. The price is an estimate.",
