@@ -362,5 +362,6 @@ window.CITY_COORDS.berlin = {
   "netto-marken-discount-gitschiner-stra-e": [52.49866, 13.40586],
   "lidl-prenzlauer-allee": [52.53629, 13.42293],
   "hit-ullrich": [52.50601, 13.33103],
-  "aldi-rudersdorfer-stra-e": [52.51109, 13.44555]
+  "aldi-rudersdorfer-stra-e": [52.51109, 13.44555],
+
 };
