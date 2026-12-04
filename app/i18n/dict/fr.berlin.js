@@ -125,7 +125,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Sitio de la Policía de Berlín (en alemán).": "Site de la police de Berlin (en allemand).",
 "Buscador de farmacias abiertas ahora (en alemán).": "Recherche de pharmacies ouvertes maintenant (en allemand).",
 "Dónde están y cuándo abren, en el sitio de visitBerlin.": "Où ils se trouvent et quand ils ouvrent, sur le site de visitBerlin.",
-"Estación central": "Gare centrale",
 "En la planta baja, por la entrada de Europaplatz. Información, mapas y venta de la Berlin WelcomeCard.": "Au rez-de-chaussée, par l'entrée Europaplatz. Informations, plans et vente de la Berlin WelcomeCard.",
 "Puerta de Brandeburgo": "Porte de Brandebourg",
 "En el edificio sur de la puerta. Información y mapas en persona.": "Dans le bâtiment sud de la porte. Informations et plans sur place.",
