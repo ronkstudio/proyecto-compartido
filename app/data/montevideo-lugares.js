@@ -148,7 +148,7 @@
     ["escapadas", "Costa y campo", "Atlántida", "Fuera de Montevideo", "Canelones", 0, "Balneario cercano a la ciudad.", "Buscá la casa con forma de barco, el Águila.", ["playa"]],
     ["escapadas", "Costa y campo", "Cabo Polonio", "Fuera de Montevideo", "Rocha", 2, "Pueblo sin calles con faro y lobos marinos.", "Se entra en camiones desde la ruta.", ["naturaleza","faro"]],
     ["escapadas", "Costa y campo", "Punta del Diablo", "Fuera de Montevideo", "Rocha", 1, "Pueblo de pescadores y surfistas.", "Es un viaje largo: quedate unos días.", ["playa"]],
-    ["escapadas", "Costa y campo", "Estancia turística con día de campo", "Fuera de Montevideo", "Interior del país", 4, "Día en una estancia con asado y caballos.", "Reservá con una agencia habilitada.", ["campo","asado"]],
+    ["escapadas", "Costa y campo", "Bodega Garzón", "Fuera de Montevideo", "Garzón", 4, "Una bodega entre sierras con visitas y restaurante.", "Reservá antes: queda lejos.", ["vino","especial"]],
     ["escapadas", "Costa y campo", "Excursión privada a Punta del Este", "Fuera de Montevideo", "A confirmar con la agencia", 4, "Salida con chofer por la costa de Maldonado.", "Contratá una agencia habilitada.", ["privado"]],
     /* ───────────── DORMIR ───────────── */
     ["dormir", "Hostels", "Viajero Montevideo Hostel", "Ciudad Vieja", "Bartolomé Mitre", 1, "Hostel en plena Ciudad Vieja.", "Buena base para caminar.", ["hostel","imperdible"], 1],

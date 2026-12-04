@@ -122,6 +122,7 @@ window.CITY_COORDS.montevideo = {
   "minas": [-34.37740, -55.23821],
   "villa-serrana": [-34.32237, -54.98936],
   "la-barra": [-34.91459, -54.86141],
+  "isla-de-flores": [-34.94470, -55.93110],
   "punta-del-este": [-34.95574, -54.93812],
   "casapueblo": [-34.90876, -55.04459],
   "piriapolis": [-34.86611, -55.27472],
@@ -129,6 +130,8 @@ window.CITY_COORDS.montevideo = {
   "atlantida": [-34.77010, -55.76128],
   "cabo-polonio": [-34.39750, -53.78917],
   "punta-del-diablo": [-34.04491, -53.53981],
+  "bodega-garzon": [-34.56972, -54.62930],
+  "excursion-privada-a-punta-del-este": [-34.95570, -54.93810],
   "viajero-montevideo-hostel": [-34.90642, -56.20219],
   "tazu-hostel": [-34.90545, -56.17322],
   "che-lagarto": [-34.89881, -56.17137],
@@ -211,5 +214,7 @@ window.CITY_COORDS.montevideo = {
   "parque-lecocq": [-34.79158, -56.33364],
   "bowling-center": [-34.90546, -56.18728],
   "sala-de-juegos-maronas-18-de-julio": [-34.90552, -56.18822],
-  "concierto-desde-un-palco-del-solis": [-34.90787, -56.20100]
+  "gala-de-ballet-desde-un-palco": [-34.90428, -56.19870],
+  "concierto-desde-un-palco-del-solis": [-34.90787, -56.20100],
+  "noche-de-casino-y-cena-en-carrasco": [-34.89049, -56.05542]
 };
