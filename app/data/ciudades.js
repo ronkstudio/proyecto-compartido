@@ -58,5 +58,7 @@ window.GUIA_CIUDADES = [
   { id: "viena", name: "Viena", country: "Austria", flag: "🇦🇹", letra: "Spectral:wght@600;700",
     files: ["viena", "viena-coords", "viena-extra", "viena-zones", "viena-lugares", "viena-hoy", "viena-local"] },
   { id: "santiago", name: "Santiago de Chile", country: "Chile", flag: "🇨🇱", letra: "Domine:wght@600;700",
-    files: ["santiago", "santiago-coords", "santiago-extra", "santiago-zones", "santiago-lugares", "santiago-hoy", "santiago-local"] }
+    files: ["santiago", "santiago-coords", "santiago-extra", "santiago-zones", "santiago-lugares", "santiago-hoy", "santiago-local"] },
+  { id: "lima", name: "Lima", country: "Perú", flag: "🇵🇪", letra: "Vollkorn:wght@600;700",
+    files: ["lima", "lima-coords", "lima-extra", "lima-zones", "lima-lugares", "lima-hoy", "lima-local"] }
 ];
