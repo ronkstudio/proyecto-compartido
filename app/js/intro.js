@@ -264,6 +264,17 @@
       s += '<g class="a-tren" style="' + D(.3) + '"><path d="M142 232Q142 226 150 226H250Q258 226 258 232V262H142Z" fill="#d8581c"/><path d="M142 248H258" stroke="#f1ece8" stroke-width="3"/><path d="M152 232h18v12h-18zM178 232h18v12h-18zM204 232h18v12h-18zM230 232h18v12h-18z" fill="#fff3e6"/><circle cx="164" cy="263" r="7" fill="#1d2233"/><circle cx="236" cy="263" r="7" fill="#1d2233"/></g>';
       s += '<g class="a-agua" style="' + D(.35) + '" fill="none" stroke="#8fc3d6" stroke-width="4" stroke-linecap="round"><path d="M-40 278q20-10 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0"/><path d="M-20 294q20-10 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0"/></g>';
       return s;
+    },
+    /* Kuala Lumpur (tarjeta #310): las torres gemelas con su puente, palmeras y un hibisco. */
+    kualalumpur: () => {
+      let s = '<circle class="a-amanece" style="' + D(0) + '" cx="322" cy="62" r="22" fill="#e8f6f6" opacity=".9"/>';
+      const torre = (x, n) => '<g class="a-sube" style="' + D(n) + '"><path d="M' + (x - 26) + ' 250V128H' + (x - 20) + 'V100H' + (x - 14) + 'V78H' + (x - 8) + 'V60L' + x + ' 46L' + (x + 8) + ' 60V78H' + (x + 14) + 'V100H' + (x + 20) + 'V128H' + (x + 26) + 'V250Z" fill="#cfe0e3"/><path d="M' + x + ' 46V22" stroke="#cfe0e3" stroke-width="3"/><path d="M' + (x - 22) + ' 150h44M' + (x - 22) + ' 172h44M' + (x - 22) + ' 194h44M' + (x - 22) + ' 216h44" stroke="#4d7d88" stroke-width="3"/></g>';
+      s += torre(160, .12) + torre(240, .2);
+      s += '<path class="a-draw" style="' + D(.55) + '" pathLength="1" d="M186 150H214M186 160H214M188 160L200 182L212 160" fill="none" stroke="#f2768f" stroke-width="4"/>';
+      const palma = (x, n) => '<g class="a-sube" style="' + D(n) + '" fill="none" stroke="#3fae8c" stroke-width="5" stroke-linecap="round"><path d="M' + x + ' 262Q' + (x + 4) + ' 232 ' + x + ' 204"/><path d="M' + x + ' 204q-18-14-34 0M' + x + ' 204q18-14 34 0M' + x + ' 204q-14-24-30-18M' + x + ' 204q14-24 30-18"/></g>';
+      s += palma(70, .34) + palma(330, .4);
+      s += '<g class="a-sube" style="' + D(.5) + '" fill="#e8486a">' + [0, 72, 144, 216, 288].map(g => '<ellipse cx="200" cy="258" rx="11" ry="17" transform="rotate(' + g + ' 200 274)"/>').join('') + '<circle cx="200" cy="274" r="7" fill="#ffd1da"/></g>';
+      return s;
     }
   };
 
@@ -303,10 +314,12 @@
     /* Hong Kong: flores de bauhinia, el símbolo de la ciudad */
     hongkong: '<g fill="#e0559a" stroke="#fff" stroke-width=".7">' + [0, 72, 144, 216, 288].map(a => '<ellipse cx="10" cy="5" rx="2.8" ry="5" transform="rotate(' + a + ' 10 10)"/>').join("") + '</g><circle cx="10" cy="10" r="1.8" fill="#fff"/>',
     /* Milán: rodajas de naranja, las del aperitivo */
-    milan: '<circle cx="10" cy="10" r="9" fill="#f08a24" stroke="#fff" stroke-width=".8"/><circle cx="10" cy="10" r="6.8" fill="#ffc07a"/><path d="M10 3.5V16.5M3.5 10H16.5M5.4 5.4L14.6 14.6M14.6 5.4L5.4 14.6" stroke="#fff" stroke-width="1.1"/><circle cx="10" cy="10" r="1.6" fill="#fff"/>'
+    milan: '<circle cx="10" cy="10" r="9" fill="#f08a24" stroke="#fff" stroke-width=".8"/><circle cx="10" cy="10" r="6.8" fill="#ffc07a"/><path d="M10 3.5V16.5M3.5 10H16.5M5.4 5.4L14.6 14.6M14.6 5.4L5.4 14.6" stroke="#fff" stroke-width="1.1"/><circle cx="10" cy="10" r="1.6" fill="#fff"/>',
+    /* Kuala Lumpur: flores de hibisco */
+    kualalumpur: '<g fill="#e8486a" stroke="#fff" stroke-width=".6"><ellipse cx="10" cy="5.2" rx="3.4" ry="4.6"/><ellipse cx="14.6" cy="8.5" rx="3.4" ry="4.6" transform="rotate(72 14.6 8.5)"/><ellipse cx="12.8" cy="13.9" rx="3.4" ry="4.6" transform="rotate(144 12.8 13.9)"/><ellipse cx="7.2" cy="13.9" rx="3.4" ry="4.6" transform="rotate(216 7.2 13.9)"/><ellipse cx="5.4" cy="8.5" rx="3.4" ry="4.6" transform="rotate(288 5.4 8.5)"/></g><circle cx="10" cy="10" r="2.4" fill="#ffd1da"/>'
   };
   /* Cómo se mueven: "cae" (con gravedad, como monedas tiradas), "sube" (como burbujas) o "explota" (para todos lados). */
-  const MOV = { roma: "cae", rio: "sube", amsterdam: "cae", paris: "explota", madrid: "explota", berlin: "explota", caba: "explota", barcelona: "explota", bogota: "explota", lisboa: "cae", tokio: "cae", pekin: "sube", londres: "sube", bangkok: "explota", nuevayork: "cae", estambul: "cae", dubai: "explota", singapur: "explota", seul: "sube", cdmx: "cae", hongkong: "cae", milan: "sube" };
+  const MOV = { roma: "cae", rio: "sube", amsterdam: "cae", paris: "explota", madrid: "explota", berlin: "explota", caba: "explota", barcelona: "explota", bogota: "explota", lisboa: "cae", tokio: "cae", pekin: "sube", londres: "sube", bangkok: "explota", nuevayork: "cae", estambul: "cae", dubai: "explota", singapur: "explota", seul: "sube", cdmx: "cae", hongkong: "cae", milan: "sube", kualalumpur: "cae" };
 
   const nombreCiudad = id => {
     const c = (window.GUIA_CIUDADES || []).find(x => x.id === id);
