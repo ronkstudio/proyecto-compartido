@@ -522,5 +522,19 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Salsa y noche": "萨尔萨与夜生活",
 "Estación de policía": "警察局",
 "Tienda de barrio o minimercado: bebidas, snacks y lo básico, casi en cada esquina.": "街区小店或小超市：有饮料、零食和日用品，几乎每个街角都有。",
-"Probá las frutas colombianas que no conocés: lulo, granadilla, maracuyá, pitahaya.": "尝尝没吃过的哥伦比亚水果：露露果、甜百香果、百香果、火龙果。"
+"Probá las frutas colombianas que no conocés: lulo, granadilla, maracuyá, pitahaya.": "尝尝没吃过的哥伦比亚水果：露露果、甜百香果、百香果、火龙果。",
+"Visitas guiadas sin costo en el museo de la policía; las salas más buscadas cuentan la persecución de Pablo Escobar.": "警察博物馆提供免费导览；最受欢迎的展厅讲述追捕巴勃罗·埃斯科瓦尔的经过。",
+"Queda a pocas cuadras de la Plaza de Bolívar.": "距离玻利瓦尔广场仅几个街区。",
+"La capital de Boyacá, fundada en 1539, con una plaza grande y muchas iglesias coloniales. Es la capital de departamento más alta del país.": "博亚卡省首府，建于1539年，有宽阔的广场和众多殖民时期教堂。它是全国海拔最高的省会。",
+"Llevá abrigo: está más alta que Bogotá.": "请带上保暖衣物：这里海拔比波哥大还高。",
+"El pueblo de Boyacá conocido como la capital artesanal de Colombia, por su cerámica y sus objetos de barro.": "博亚卡省的小镇，以陶瓷和陶土制品闻名，被称为哥伦比亚的手工艺之都。",
+"Se puede combinar con Villa de Leyva.": "可与莱瓦镇一起游览。",
+"El puente y los monumentos del campo donde la batalla del 7 de agosto de 1819 marcó la independencia.": "桥梁与纪念碑所在的战场，1819年8月7日的战役在此奠定了独立。",
+"Está cerca de Tunja: conviene verlos el mismo día.": "离通哈很近，建议同一天游览。",
+"Una casa enorme hecha a mano con arcilla cocida al sol, obra del arquitecto Octavio Mendoza.": "建筑师奥克塔维奥·门多萨的作品：一座用日晒黏土手工建成的大房子。",
+"Sumala a un día en Villa de Leyva.": "可以安排在游览莱瓦镇的那一天。",
+"Un hotel con habitaciones con cocina, comedor y minibar, en la zona de la avenida a El Dorado.": "酒店客房配有厨房、用餐区和迷你吧，位于通往埃尔多拉多机场的大道一带。",
+"Práctico para eventos y para el aeropuerto.": "参加活动和去机场都很方便。",
+"La tienda de la marca francesa de lujo, en plena zona de compras caras.": "法国奢侈品牌门店，位于高端购物区中心。",
+"Está a pasos del Centro Andino y la Zona T.": "距离安第诺购物中心和T区仅几步之遥。"
 });

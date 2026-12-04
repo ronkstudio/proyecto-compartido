@@ -522,5 +522,19 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Salsa y noche": "Salsa e vita notturna",
 "Estación de policía": "Stazione di polizia",
 "Tienda de barrio o minimercado: bebidas, snacks y lo básico, casi en cada esquina.": "Negozietto di quartiere o minimarket: bevande, snack e il necessario, quasi a ogni angolo.",
-"Probá las frutas colombianas que no conocés: lulo, granadilla, maracuyá, pitahaya.": "Assaggia i frutti colombiani che non conosci: lulo, granadilla, maracuja, pitaya."
+"Probá las frutas colombianas que no conocés: lulo, granadilla, maracuyá, pitahaya.": "Assaggia i frutti colombiani che non conosci: lulo, granadilla, maracuja, pitaya.",
+"Visitas guiadas sin costo en el museo de la policía; las salas más buscadas cuentan la persecución de Pablo Escobar.": "Visite guidate gratuite al museo della polizia; le sale più richieste raccontano la caccia a Pablo Escobar.",
+"Queda a pocas cuadras de la Plaza de Bolívar.": "È a pochi isolati da Plaza de Bolívar.",
+"La capital de Boyacá, fundada en 1539, con una plaza grande y muchas iglesias coloniales. Es la capital de departamento más alta del país.": "Il capoluogo del Boyacá, fondato nel 1539, con una grande piazza e molte chiese coloniali. È il capoluogo di dipartimento più alto del paese.",
+"Llevá abrigo: está más alta que Bogotá.": "Portate qualcosa di pesante: è più in alto di Bogotá.",
+"El pueblo de Boyacá conocido como la capital artesanal de Colombia, por su cerámica y sus objetos de barro.": "Il paese del Boyacá noto come la capitale dell'artigianato della Colombia, per la ceramica e gli oggetti in terracotta.",
+"Se puede combinar con Villa de Leyva.": "Si può abbinare a Villa de Leyva.",
+"El puente y los monumentos del campo donde la batalla del 7 de agosto de 1819 marcó la independencia.": "Il ponte e i monumenti del campo dove la battaglia del 7 agosto 1819 segnò l'indipendenza.",
+"Está cerca de Tunja: conviene verlos el mismo día.": "È vicino a Tunja: conviene vederli lo stesso giorno.",
+"Una casa enorme hecha a mano con arcilla cocida al sol, obra del arquitecto Octavio Mendoza.": "Un'enorme casa fatta a mano in argilla cotta al sole, opera dell'architetto Octavio Mendoza.",
+"Sumala a un día en Villa de Leyva.": "Aggiungetela a una giornata a Villa de Leyva.",
+"Un hotel con habitaciones con cocina, comedor y minibar, en la zona de la avenida a El Dorado.": "Un hotel con camere dotate di cucina, zona pranzo e minibar, nella zona del viale per El Dorado.",
+"Práctico para eventos y para el aeropuerto.": "Comodo per gli eventi e per l'aeroporto.",
+"La tienda de la marca francesa de lujo, en plena zona de compras caras.": "Il negozio del marchio di lusso francese, nel cuore della zona dello shopping costoso.",
+"Está a pasos del Centro Andino y la Zona T.": "È a due passi dal Centro Andino e dalla Zona T."
 });
