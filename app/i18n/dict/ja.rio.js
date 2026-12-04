@@ -128,7 +128,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "En la playa, alguien te ofrece algo \"de regalo\" y después cobra caro: preguntá siempre el precio antes.": "ビーチで「プレゼント」と言って何かを渡し、あとで高額を請求する手口も。必ず先に値段を聞いて。",
 "Taxis truchos en el aeropuerto: usá la app o la cooperativa oficial.": "空港の白タク：アプリか公式タクシー組合を使って。",
 "En las discotecas, no dejes el vaso sin mirar.": "クラブでは、グラスから目を離さないで。",
-"En el mar": "海では",
 "Hay corrientes fuertes: metete donde haya guardavidas y respetá las banderas rojas.": "強い潮の流れがあります。ライフガードのいる場所で泳ぎ、赤い旗に従って。",
 "El sol es muy fuerte: protector solar, sombrero y mucha agua.": "日差しがとても強いので、日焼け止め、帽子、たっぷりの水を。",
 "Si te roban, no te resistas. Después hacé la denuncia en la DEAT (comisaría del turista, en Leblon) o en línea en la web de la Policía Civil.": "強盗にあったら抵抗しないで。その後、DEAT（レブロンの観光客向け警察署）か文民警察のサイトでオンライン届け出を。",

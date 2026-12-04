@@ -98,7 +98,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "No se paga en efectivo": "Niente contanti",
 "En tranvías y colectivos no se acepta efectivo.": "Tram e autobus non accettano contanti.",
 "18 de noviembre de 2026, con los sitios de GVB, Schiphol y OVpay. Si algo no coincide, valen los carteles del transporte.": "18 novembre 2026, con i siti di GVB, Schiphol e OVpay. Se qualcosa non coincide, valgono i cartelli dei trasporti.",
-"El más útil": "Il più utile",
 "Los tranvías llegan a casi todo lo que vas a visitar: el centro, los canales, el Museumplein, el Vondelpark y De Pijp.": "I tram arrivano quasi ovunque: il centro, i canali, il Museumplein, il Vondelpark e De Pijp.",
 "Cómo subir": "Come salire",
 "Se sube por las puertas marcadas y se apoya la tarjeta en el lector al subir y al bajar.": "Si sale dalle porte indicate e si avvicina la carta al lettore quando sali e quando scendi.",

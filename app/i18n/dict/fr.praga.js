@@ -369,7 +369,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Cocina checa a la entrada del castillo, donde se elige mirando las ollas. Figura en la Guía Michelin.": "Cuisine tchèque à l'entrée du château, où l'on choisit en regardant dans les marmites. Figure au Guide Michelin.",
 "La terraza tiene una vista enorme.": "La terrasse offre une vue immense.",
 "Una casa de cocina checa incluida en la Guía Michelin.": "Une table tchèque citée au Guide Michelin.",
-"Reservá antes de ir.": "Réservez avant d'y aller.",
 "Cocina checa moderna en un hotel de Malá Strana, en la Guía Michelin.": "Cuisine tchèque moderne dans un hôtel de Malá Strana, au Guide Michelin.",
 "La terraza mira a los techos del barrio.": "La terrasse donne sur les toits du quartier.",
 "Un menú de pasos inspirado en recetas bohemias antiguas.": "Un menu dégustation inspiré d'anciennes recettes de Bohême.",

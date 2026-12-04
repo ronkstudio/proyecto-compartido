@@ -369,7 +369,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Cocina checa a la entrada del castillo, donde se elige mirando las ollas. Figura en la Guía Michelin.": "位于城堡入口的捷克餐馆，可看着锅里的菜点餐。入选米其林指南。",
 "La terraza tiene una vista enorme.": "露台视野极为开阔。",
 "Una casa de cocina checa incluida en la Guía Michelin.": "入选米其林指南的捷克餐厅。",
-"Reservá antes de ir.": "前往前请订位。",
 "Cocina checa moderna en un hotel de Malá Strana, en la Guía Michelin.": "小城区一家酒店内的现代捷克料理，入选米其林指南。",
 "La terraza mira a los techos del barrio.": "露台可眺望街区的屋顶。",
 "Un menú de pasos inspirado en recetas bohemias antiguas.": "灵感源自古老波希米亚食谱的品鉴套餐。",

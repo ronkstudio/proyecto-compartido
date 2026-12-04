@@ -98,7 +98,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "No se paga en efectivo": "No cash payments",
 "En tranvías y colectivos no se acepta efectivo.": "Trams and buses don't accept cash.",
 "18 de noviembre de 2026, con los sitios de GVB, Schiphol y OVpay. Si algo no coincide, valen los carteles del transporte.": "18 November 2026, using the GVB, Schiphol and OVpay websites. If anything differs, the signs on the transport system take precedence.",
-"El más útil": "The most useful",
 "Los tranvías llegan a casi todo lo que vas a visitar: el centro, los canales, el Museumplein, el Vondelpark y De Pijp.": "Trams reach almost everything you'll visit: the centre, the canals, Museumplein, the Vondelpark and De Pijp.",
 "Cómo subir": "How to board",
 "Se sube por las puertas marcadas y se apoya la tarjeta en el lector al subir y al bajar.": "Board through the marked doors and tap your card on the reader when you get on and off.",

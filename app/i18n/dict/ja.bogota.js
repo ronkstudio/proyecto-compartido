@@ -387,7 +387,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un café vegano con desayunos y tortas.": "朝食とケーキのあるヴィーガンカフェ。",
 "Comida vegana casera y barata.": "安くて家庭的なヴィーガン料理。",
 "Una salsoteca clásica con salsa en vivo y pista llena.": "生演奏のサルサで満員のフロア。定番のサルソテカ。",
-"Andá con ganas de bailar.": "踊る気満々で行きましょう。",
 "Un bar de salsa en La Candelaria, con música en vivo y ambiente universitario.": "ラ・カンデラリアのサルサバー。生演奏と学生の雰囲気。",
 "Volvé en app.": "帰りは配車アプリで。",
 "Un clásico de la salsa brava en Bogotá desde los años 70.": "70年代から続くボゴタのサルサ・ブラバの名店。",

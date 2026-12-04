@@ -128,7 +128,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "En la playa, alguien te ofrece algo \"de regalo\" y después cobra caro: preguntá siempre el precio antes.": "In spiaggia qualcuno ti offre qualcosa \"in regalo\" e poi lo fa pagare caro: chiedi sempre prima il prezzo.",
 "Taxis truchos en el aeropuerto: usá la app o la cooperativa oficial.": "Taxi abusivi in aeroporto: usa l'app o la cooperativa ufficiale.",
 "En las discotecas, no dejes el vaso sin mirar.": "In discoteca, non lasciare il bicchiere incustodito.",
-"En el mar": "In mare",
 "Hay corrientes fuertes: metete donde haya guardavidas y respetá las banderas rojas.": "Ci sono correnti forti: fai il bagno dove ci sono bagnini e rispetta le bandiere rosse.",
 "El sol es muy fuerte: protector solar, sombrero y mucha agua.": "Il sole è molto forte: crema solare, cappello e tanta acqua.",
 "Si te roban, no te resistas. Después hacé la denuncia en la DEAT (comisaría del turista, en Leblon) o en línea en la web de la Policía Civil.": "Se ti derubano, non opporre resistenza. Poi fai denuncia alla DEAT (commissariato per turisti, a Leblon) o online sul sito della Polizia Civile.",

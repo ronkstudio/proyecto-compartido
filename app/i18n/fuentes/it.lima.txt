@@ -1,0 +1,747 @@
+1|Lima
+2|Balconi coloniali, huacas e cibo di fronte al Pacifico
+3|Centro storico, huacas, musei e lungomare
+4|Cebiche, cucina creola, chifa, nikkei e caffè
+5|Bar, peñas e discoteche
+6|Passeggiate, cibo, parapendio e mare
+7|Pachacámac, Caral, Paracas e la costa
+8|Mercati, artigianato, bodegas e supermercati
+9|Surf, calcio, bicicletta e parapendio
+10|Fontane, parchi, cinema e teatri
+11|Plaza Mayor e balconi
+12|Il nucleo coloniale: la cattedrale, il Palazzo del Governo, conventi e antiche dimore.
+13|Molto movimento di giorno; di notte è meglio fare attenzione.
+14|Lungomare e cibo
+15|Il distretto più visitato, sulle scogliere, con parchi, ristoranti e la huaca Pucllana.
+16|Molto richiesto e piuttosto sorvegliato.
+17|Bohème e arte
+18|Antiche dimore, gallerie, bar e il Puente de los Suspiros vicino al mare.
+19|Bello da girare a piedi e con vita notturna.
+20|Verde ed elegante
+21|Il bosco di ulivi, ambasciate, grandi hotel e buoni ristoranti.
+22|Tranquillo e di alto livello.
+23|Pueblo Libre e Jesús María
+24|Musei e quartiere
+25|Il Museo Larco, il museo di archeologia e la vita di quartiere.
+26|Più tranquillo ed economico.
+27|San Borja e Surco
+28|Musei e centri commerciali
+29|Distretti residenziali con il Gran Teatro Nacional e centri commerciali.
+30|È lontano dal mare: meglio andarci in auto tramite app.
+31|Porto e storia
+32|La fortezza del Real Felipe, il porto, La Punta e l'aeroporto.
+33|Spostatevi da porta a porta e fate attenzione.
+34|Fuori Lima
+35|Deserto, mare e rovine
+36|Pachacámac, Caral, Paracas, Huacachina e le spiagge del sud.
+37|Lima in 1 giorno
+38|Lima gratis
+39|Treno sopraelevato da sud a nord nella parte est della città
+40|San Borja Sur, La Cultura, Gamarra
+41|Autobus rapidi su corsia riservata tra il nord e Chorrillos
+42|Estación Central, Javier Prado, Ricardo Palma, Bulevar
+43|Tessera ricaricabile
+44|Il Metropolitano e la metro usano tessere da ricaricare prima di viaggiare.
+45|Contanti di piccolo taglio
+46|Su molti piccoli autobus si paga a mano: portate monete.
+47|Metropolitano
+48|Il più utile per i turisti
+49|Collega Miraflores, Barranco e San Isidro al centro su corsia riservata.
+50|Si riempie tantissimo: tenete lo zaino davanti.
+51|Linea 1
+52|È un treno sopraelevato che passa lontano dalle zone più visitate.
+53|Jorge Chávez (LIM)
+54|Si trova nel Callao. C'è un autobus per Miraflores, autobus AeroDirecto e taxi con banco dentro il terminal.
+55|Prenotate la corsa tramite app e controllate la targa prima di salire.
+56|Se prendete un taxi senza app, concordate il prezzo prima di salire e chiedete in quale valuta è.
+57|Autobus a lunga percorrenza
+58|Terminal secondo la compagnia
+59|Ogni compagnia ha il suo terminal: controllate bene da quale parte il vostro autobus.
+60|Salute: informazioni
+61|Scippi
+62|Fate attenzione a cellulare, fotocamera e zaino in centro, sugli autobus e tra la folla.
+63|Dove muoversi
+64|Miraflores e San Isidro sono piuttosto sorvegliati.
+65|Evitate La Victoria e i quartieri che non conoscete, soprattutto di notte.
+66|Bancomat e cambio
+67|Usate i bancomat dentro banche o negozi e controllate che nessuno vi segua all'uscita.
+68|Cambiate in banca o negli uffici di cambio e controllate le banconote.
+69|Terremoti e mare
+70|Il Perù è una zona sismica: in caso di forte scossa sulla costa, allontanatevi dal mare e salite in alto.
+71|Il mare è freddo e può avere correnti: fate il bagno dove ci sono persone e bagnini.
+72|Per entrare in Perù
+73|Controllate quanti giorni vi hanno concesso all'ingresso e conservate la ricevuta se ve la consegnano.
+74|Sol peruviano (PEN), con il simbolo S/.
+75|Nei grandi esercizi si paga con carta; nei mercati e nelle bodegas conviene avere contanti.
+76|Non è obbligatoria; nei ristoranti si lascia di solito qualcosa se il servizio è stato buono.
+77|Cebiche
+78|Pesce fresco marinato nel lime: un classico del pranzo.
+79|Chifa e nikkei
+80|La cucina cinese e quella giapponese si sono fuse con quella peruviana.
+81|Le bodegas di quartiere vendono bevande, pane e beni di prima necessità.
+82|Non piove quasi mai
+83|L'estate, da dicembre a marzo, è soleggiata e calda. Il resto dell'anno è di solito nuvoloso e umido.
+84|In estate il sole è fortissimo: usate la protezione solare.
+85|Si parla spagnolo.
+86|Si guida a destra e il traffico è intenso: calcolate tempo in più.
+87|Passaporto di Lima
+88|Segnate i luoghi che conoscete e guadagnate timbri: musei, huacas, mercati, cebicherías, quartieri…
+89|Notte fonda a Lima
+90|🌃 Bar, peñas e musica
+91|Metropolitano e metro
+92|Nessuna stazione vicina: meglio in auto tramite app
+93|Cosa cercate? Musei, huacas, cebiche, mercati…
+94|Es.: Plaza Mayor, Miraflores, Barranco…
+95|Es.: Miraflores, Barranco, San Isidro…
+96|Sol peruviano
+97|Importo in soles
+98|Fino al centro (Plaza Mayor)
+99|Dall'aeroporto di Lima (LIM)
+100|Aeroporto Jorge Chávez (LIM)
+101|Airport Express Lima
+102|Autobus tra l'aeroporto e Miraflores
+103|Prendete il taxi o il transfer ai banchi del terminal: non accettate chi vi offre un passaggio mentre passate.
+104|Il traffico da e per il Callao può essere molto lento: partite con ampio anticipo.
+105|C'è un autobus diretto per Miraflores, più economico del taxi.
+106|Un'altra opzione per la SIM prepagata
+107|Potete anche comprare una SIM prepagata nei negozi degli operatori: portate il passaporto.
+108|Controllate le banconote: a volte ne circolano di false.
+109|Se il POS vi propone di addebitare nella vostra valuta, scegliete di pagare in soles.
+110|Metropolitano, metro, aeroporto e app
+111|Linea 1 della metro
+112|Il Metropolitano usa una tessera ricaricabile.
+113|Nelle ore di punta è tutto pienissimo: se potete, viaggiate in un altro momento.
+114|Metropolitano, metro, aeroporto e taxi
+115|In città conviene muoversi con le app: il traffico è difficile. L'auto serve per gite lungo la costa.
+116|Avis Perú
+117|Hertz Perú
+118|Budget Perú
+119|In Perù si guida a destra.
+120|Non lasciate oggetti in vista nell'auto parcheggiata.
+121|Per la sierra, informatevi sullo stato della strada prima di partire.
+122|Blocchi, cortei e scioperi nelle notizie del giorno.
+123|Perú Travel
+124|Y tú qué planes
+125|Lima ha un aeroporto principale, il Jorge Chávez (LIM), nel Callao.
+126|Molto buono
+127|Amico
+128|Lavoro
+129|Furgone o piccolo autobus di trasporto
+130|Una moneta da cinquanta centesimi
+131|La merenda
+132|Che vergogna!
+133|🚌 Come pagare il Metropolitano e la metro
+134|Dipartimento del Turismo della Polizia
+135|Per un'emergenza chiamate il 105.
+136|Commissariato di Miraflores
+137|Commissariato di Barranco
+138|Ospedale di emergenza José Casimiro Ulloa
+139|Per un'emergenza chiamate il 106.
+140|Ospedale Nazionale Arzobispo Loayza
+141|Ospedale Nazionale Dos de Mayo
+142|Clínica Internacional
+143|Aeroporto Internazionale Jorge Chávez (LIM)
+144|Il principale aeroporto del Perù.
+145|Polizia: 105
+146|Ambulanza: 106
+147|Bodega
+148|Tra le huacas
+149|2 siti archeologici
+150|Siti archeologici
+151|Palato di mare
+152|2 cevicherie
+153|Cevicherie e pesce
+154|Limegno onorario
+155|Controllare quanti giorni ti hanno concesso all'ingresso
+156|Prendere il taxi o il transfer a un banco dentro l'aeroporto
+157|Procurarsi monete e banconote di piccolo taglio
+158|Huacas e archeologia
+159|Belvedere sul mare
+160|Cebiche e pesce
+161|Pueblo Libre e Callao
+162|Centro, Pueblo Libre e Callao
+163|Miraflores, Barranco e San Isidro
+164|archeologici
+165|18 gennaio
+166|Anniversario di Lima
+167|La città celebra la sua fondazione con attività in centro.
+168|Processioni e visite alle chiese del centro storico.
+169|La grande fiera del libro, con incontri e presentazioni.
+170|28 e 29 luglio
+171|Si celebra l'indipendenza, con parata militare. I viaggi si riempiono.
+172|Festival del Cinema di Lima
+173|Rassegna di cinema latinoamericano in diverse sale.
+174|Santa Rosa da Lima
+175|Molti fedeli visitano il suo santuario in centro.
+176|Signore dei Miracoli
+177|Processioni oceaniche, con fedeli vestiti di viola. Ci sono strade chiuse.
+178|Giornata della canzone criolla
+179|Musica criolla e afroperuviana nelle peñas e nelle piazze.
+180|Il 106 per chiedere un'ambulanza e il 105 per chiamare la polizia.
+181|La piazza principale del centro storico, circondata dal Palazzo del Governo, dalla cattedrale e dal municipio.
+182|La cattedrale della città, sulla Plaza Mayor, dedicata a San Giovanni Apostolo.
+183|Un grande complesso coloniale famoso per l'architettura, la biblioteca e le catacombe.
+184|La visita è guidata: unisciti al gruppo all'ingresso.
+185|Convento coloniale con chiostri tranquilli, a pochi passi dalla Plaza Mayor.
+186|Verifica se si può salire sul campanile.
+187|Il santuario dedicato a Santa Rosa, patrona della città.
+188|A fine agosto si riempie di fedeli.
+189|Un convento francescano nel Rímac, visitabile come museo.
+190|Vacci in taxi e di giorno.
+191|rímac
+192|Una chiesa coloniale sul Jirón de la Unión, con una facciata in pietra finemente lavorata.
+193|Entra un momento mentre percorri la via pedonale.
+194|Una chiesa gesuita del centro, nota per i suoi altari dorati.
+195|È piccola fuori e sorprende dentro.
+196|Una grande piazza signorile collegata alla Plaza Mayor dal Jirón de la Unión.
+197|Percorri a piedi la via pedonale da una piazza all'altra.
+198|Natura e parchi
+199|Il parco delle fontane, con giochi d'acqua e luci: il Circuito Magico dell'Acqua.
+200|Lo spettacolo rende di più la sera: porta qualcosa per coprirti.
+201|Un parco centrale con fontane, giardino giapponese e il teatro La Cabaña.
+202|Si abbina al museo d'arte, che si trova al suo interno.
+203|La sede del Congresso, di fronte a Plaza Bolívar.
+204|Informati prima sulle visite e porta un documento.
+205|La sede della Presidenza, sulla Plaza Mayor.
+206|Il cambio della guardia si vede dalla piazza: chiedi a che ora è.
+207|Una casa signorile dei primi tempi della città, ancora in mano alla stessa famiglia.
+208|Una fortezza coloniale del Callao, eretta per difendere la città dai pirati.
+209|Vacci in taxi da porta a porta.
+210|Calle Capón e dintorni, il cuore della comunità cino-peruviana.
+211|Un buon posto per pranzare in un chifa.
+212|quartiere cinese
+213|calle capón
+214|La collina al di là del Rímac, con vista su tutta la città.
+215|Sali con un tour o con il bus turistico, non a piedi.
+216|La passeggiata sulle scogliere, con parchi e vista sul Pacifico.
+217|Vacci al tramonto se il cielo è sereno.
+218|malecón
+219|Un parco sul malecón con la scultura di una coppia e panchine a mosaico.
+220|Continua a camminare lungo il malecón verso gli altri parchi.
+221|Il faro bianco del malecón di Miraflores, circondato da giardini.
+222|Da lì si vedono i parapendio quando c'è vento.
+223|Il ponte di legno più famoso di Barranco, sopra la discesa verso la spiaggia.
+224|Percorri anche la Bajada de Baños.
+225|La piazza centrale di Miraflores, nota per i tanti gatti che ci vivono.
+226|Non dare da mangiare ai gatti.
+227|L'antica cappella accanto al Ponte dei Sospiri.
+228|La piazza principale di Barranco, con la biblioteca e le case signorili.
+229|È il punto migliore per iniziare a girare il distretto a piedi.
+230|Una grande piramide di adobe nel mezzo di Miraflores, risalente al periodo tra il 200 e il 700.
+231|La visita è guidata: porta un cappellino.
+232|Una huaca restaurata con un museo di sito, in pieno San Isidro.
+233|Dall'alto si vede il quartiere.
+234|Un sito archeologico accanto al centro culturale di San Borja.
+235|Si vede bene dall'esterno.
+236|Museo e sito archeologico ad Ate, con ceramiche, quipu e tessuti.
+237|È lontano: vacci in taxi.
+238|Un museo con migliaia di anni di storia dell'antico Perù, in una casa signorile con giardini.
+239|Lasciati del tempo per il deposito visitabile e i giardini.
+240|Il MALI, con arte peruviana dall'epoca preispanica a oggi.
+241|Si trova dentro il Parque de la Exposición.
+242|Il museo d'arte contemporanea, a Barranco.
+243|Abbinalo a una passeggiata lungo l'avenida Grau.
+244|Arte del vicereame in una casa signorile di Barranco.
+245|Visita anche il giardino.
+246|arte coloniale
+247|Il centro dedicato all'opera del fotografo Mario Testino.
+248|È accanto al Museo Pedro de Osma.
+249|Il grande museo statale di archeologia e storia, a Pueblo Libre.
+250|Chiedi prima quali sale sono aperte.
+251|Una collezione privata di oggetti d'oro e armi di tutto il mondo.
+252|Si trova a Monterrico: vacci in taxi.
+253|Il LUM, che ricorda gli anni di violenza in Perù, sulla scogliera.
+254|La casa dell'autore delle Tradiciones peruanas.
+255|Visita breve, ideale insieme al parco centrale.
+256|Un museo specializzato in tessuti dell'antico Perù.
+257|Archeologia, oro, pittura e arte popolare nel centro storico.
+258|Una buona sosta a metà passeggiata.
+259|La storia della marina peruviana, al Callao.
+260|Aggiungilo alla visita della fortezza.
+261|Un vecchio sottomarino che si può visitare all'interno.
+262|I corridoi sono stretti.
+263|Un museo insolito dedicato al cervello, in un ospedale del centro.
+264|Non è per chi è impressionabile.
+265|Un parco con ulivi secolari nel mezzo di San Isidro.
+266|Ideale per una tranquilla passeggiata mattutina.
+267|Una zona umida protetta a Chorrillos con molte specie di uccelli.
+268|Porta il binocolo e vai con una guida del posto.
+269|Panini e cibo veloce
+270|Una paninoteca molto nota, ottima per provare i panini limegni e i succhi.
+271|Ordina quello con chicharrón e un succo della frutta del giorno.
+272|Paninoteca di Barranco per uno spuntino veloce.
+273|Una buona sosta prima di proseguire verso il ponte.
+274|La catena peruviana di hamburger.
+275|Prova le salse locali.
+276|Panetteria e cibo veloce a Miraflores.
+277|Va bene per una colazione veloce.
+278|Nota cevicheria di Miraflores.
+279|Il cebiche è un piatto da pranzo: vacci presto.
+280|Cevicheria semplice del centro.
+281|Chiedi del menù del giorno.
+282|Ristorante di pesce e frutti di mare di Barranco.
+283|Condividi i piatti: di solito sono abbondanti.
+284|Cevicheria di San Isidro.
+285|Va bene per il pranzo.
+286|Locale di pesce con un ampio menù.
+287|Ordina la leche de tigre per assaggiarla.
+288|Un ristorante costruito su un molo, sopra il mare.
+289|Prenota un tavolo vicino alla finestra.
+290|Cucina peruviana e criolla
+291|Una taverna nota per la cucina casalinga peruviana.
+292|Le porzioni sono grandi: ordinate da condividere.
+293|Ristorante e caffè di cucina peruviana.
+294|Va bene a qualsiasi ora del giorno.
+295|Un classico della cucina peruviana tradizionale.
+296|Prenota se vai di sera.
+297|Cucina peruviana con un tocco mediterraneo.
+298|Un buon posto per una cena tranquilla.
+299|mediterraneo
+300|Un ristorante criollo molto amato a Pueblo Libre.
+301|Abbinalo al Museo Larco.
+302|pueblo libre
+303|Il ristorante del Museo Larco, tra i giardini.
+304|Visita il museo prima di sederti a tavola.
+305|Un ristorante di cucina d'autore famoso in tutto il mondo, con prodotti da tutto il Perù.
+306|Si prenota con largo anticipo.
+307|Il ristorante più famoso dello chef Gastón Acurio, in una villa d'epoca a San Isidro.
+308|Prenota prima di partire.
+309|Cucina peruviana d'autore a Miraflores.
+310|Cucina d'autore con un mix di sapori.
+311|Prova il lomo saltado della casa.
+312|Chifa e cucina nikkei
+313|Chifa storico di calle Capón.
+314|Andate a mezzogiorno e ordinate piatti da condividere.
+315|Noto chifa del quartiere cinese.
+316|Prova i bocconcini al vapore.
+317|Chifa moderno a Miraflores.
+318|L'arroz chaufa (riso saltato) è il classico per iniziare.
+319|Cucina giapponese e nikkei.
+320|Un buon posto per provare il tiradito.
+321|Cucine del mondo e pizze
+322|Cucina italiana in un passaggio del centro.
+323|Una bella pausa tra una visita e l'altra.
+324|Trattoria che unisce l'italiano al peruviano.
+325|Prova la pasta.
+326|Cucina mediorientale a Miraflores.
+327|Utile per cambiare, un giorno.
+328|medio oriente
+329|Griglia e vini a San Isidro.
+330|Condividi un taglio di carne grande.
+331|Caffè di fronte al parco Kennedy.
+332|Un buon posto per guardare la gente che passa.
+333|Caffetteria di caffè peruviano.
+334|Chiedi da quale regione viene il chicco.
+335|Caffè tranquillo a Barranco.
+336|Ideale dopo un giro per le gallerie.
+337|Locale dedicato al cacao peruviano.
+338|Prova la cioccolata calda.
+339|Bar e taverne
+340|Un'antica taverna di Pueblo Libre, famosa per il suo pisco.
+341|Ordina un chilcano.
+342|Antico bar del centro.
+343|Vai in taxi se è tardi.
+344|Bar dedicato al pisco.
+345|Un buon posto per assaggiare diverse varietà.
+346|Il bar del Country Club, in stile classico.
+347|pisco sour
+348|Il bar di un hotel storico, celebre per il suo pisco sour.
+349|Quello più grande è molto forte: bevilo con calma.
+350|Un bar in una villa d'epoca di Barranco, con varie sale.
+351|Arriva presto per scegliere il posto.
+352|Pub irlandese a Miraflores.
+353|Di solito ci sono partite sullo schermo.
+354|Birrificio artigianale peruviano.
+355|Ordina un tagliere di degustazione per provarne diverse.
+356|Musica dal vivo e ballo
+357|Un locale noto per la musica dal vivo.
+358|Controlla il programma prima di andare.
+359|Bar rock dove si balla, a Barranco.
+360|Nei fine settimana si riempie sul tardi.
+361|Locale con musica e balli peruviani.
+362|Chiedi se bisogna prenotare.
+363|peña
+364|musica creola
+365|Una peña con musica creola e afroperuviana.
+366|La discesa accanto al Puente de los Suspiros, circondata da bar.
+367|Vai in compagnia e resta nella zona illuminata.
+368|Un passaggio pedonale pieno di bar e ristoranti.
+369|Controlla i prezzi prima di sederti.
+370|Le terrazze del centro commerciale sul mare.
+371|Porta qualcosa di caldo: la brezza è fresca.
+372|Drink in un grande hotel di fronte al malecón.
+373|È l'opzione cara della zona.
+374|Il bar di un hotel di lusso con vista sul mare.
+375|Vai al tramonto.
+376|Un bar storico del centro, a due passi dal Palazzo del Governo.
+377|Prova il panino con il jamón del país (prosciutto locale).
+378|Un bar semplice e molto di quartiere di fronte alla piazza di Barranco.
+379|È piccolo: vai presto.
+380|Passeggiate e itinerari
+381|Itinerario a piedi tra la Plaza Mayor, i conventi e la piazza San Martín, in autonomia.
+382|Vai di mattina e tieni lo zaino davanti.
+383|Tour della città in autobus con partenza dal parco Kennedy.
+384|Compra il biglietto al chiosco nel parco.
+385|Giri in bicicletta per Miraflores, Barranco e San Isidro.
+386|Un breve giro in trenino dal parco di Barranco.
+387|Va bene con i bambini.
+388|trenino turistico
+389|Passeggiata libera nei parchi sopra la scogliera.
+390|Da Miraflores si può proseguire fino a Barranco.
+391|Cibo e cultura
+392|Passeggiata alla scoperta della cucina peruviana.
+393|Visita a un mercato e lezione di cucina.
+394|Avvisa se non mangi qualche ingrediente.
+395|Spettacolo di danze peruviane con cena o pranzo.
+396|C'è lo spettacolo a pranzo e di sera.
+397|La visita guidata alle cripte sotto il convento.
+398|Non è adatta a chi soffre gli spazi chiusi.
+399|Aria e mare
+400|Voli in tandem sopra le scogliere di Miraflores.
+401|Dipendono dal vento: abbi pazienza.
+402|Uscita in barca dal Callao per vedere i leoni marini.
+403|Porta qualcosa di caldo: in mare fa freddo.
+404|leoni marini
+405|Scuole di surf sulla spiaggia, ai piedi di Miraflores.
+406|L'acqua è fredda: si usa la muta in neoprene.
+407|Brevi giri in motoscafo davanti a La Punta.
+408|Vai di giorno e chiedi prima di salire.
+409|Passeggiata libera tra la piazza, il Puente de los Suspiros e le strade con i murales.
+410|Falla nel pomeriggio e prosegui fino a vedere il mare.
+411|Uscita in autobus da Miraflores per vedere le fontane illuminate.
+412|Porta una giacca leggera.
+413|Un laboratorio per scoprire come si passa dal cacao al cioccolato.
+414|Prenota il turno in anticipo.
+415|Vicino alla città
+416|Un enorme sito archeologico a sud di Lima, con templi preincaici e incaici e un museo.
+417|Prenota un tour o un taxi andata e ritorno e porta dell'acqua.
+418|Escursione in barca dal Callao alle isole dove riposano i leoni marini.
+419|Porta qualcosa di caldo e valuta se soffri il mal di mare.
+420|L'antica città di Caral, a nord di Lima, nella valle di Supe.
+421|È una giornata lunga: vai con un'escursione organizzata.
+422|Più lontano
+423|La baia di Paracas e le isole Ballestas, con uccelli e leoni marini.
+424|Meglio fermarsi una notte che andare e tornare in giornata.
+425|Un'oasi circondata da dune vicino a Ica, per giri in dune buggy.
+426|Porta crema solare e occhiali.
+427|Località balneare a sud di Lima, molto ricercata dai surfisti.
+428|In estate c'è molto traffico nei fine settimana.
+429|Una località balneare a nord, con baia e isole vicine.
+430|Più bello d'estate.
+431|Una tranquilla penisola del Callao, con ville d'epoca e lungomare.
+432|Vai in taxi e pranza con del pesce.
+433|Località balneare a sud di Lima.
+434|In estate ci vuole tempo per arrivare a causa del traffico.
+435|Località a est, con il sole quando Lima è grigia.
+436|Controlla lo stato della strada nella stagione delle piogge.
+437|Paese a sud noto per il fiume e le bodegas.
+438|Conviene fermarsi una notte.
+439|Un altopiano con formazioni rocciose, sulle Ande.
+440|Sali con una guida: l'altitudine è elevata.
+441|Le gigantesche figure nel deserto, che si vedono da un piccolo aereo.
+442|È un viaggio lungo da Lima.
+443|La gita più famosa del Perù, in volo da Lima.
+444|Richiede diversi giorni e una prenotazione per tempo.
+445|aereo
+446|Volo verso la più grande città della selva, per partire verso il fiume.
+447|Richiede diversi giorni; porta il repellente.
+448|Ostelli ed economici
+449|Ostello di fronte al parco centrale di Miraflores.
+450|È animato: non è per chi va a dormire presto.
+451|Ostello noto tra i viaggiatori zaino in spalla.
+452|Ostello a Barranco.
+453|È vicino alle gallerie.
+454|Alloggio semplice in una casona (antica dimora), di fronte a San Francisco.
+455|Prendi un taxi se arrivi di notte.
+456|Hotel di fascia media
+457|Una casona con giardino vicino al mare a Barranco.
+458|Poche camere: prenota.
+459|Hotel in posizione centrale a Miraflores.
+460|È a due passi da avenida Larco.
+461|Hotel vicino al malecón (lungomare).
+462|Chiedi camere silenziose.
+463|Hotel in una zona tranquilla di San Isidro.
+464|Comodo per spostarsi in auto.
+465|Un hotel storico di fronte a piazza San Martín.
+466|Guarda la cupola del salone.
+467|Hotel di categoria superiore
+468|Hotel di categoria a Miraflores.
+469|Hotel di catena a Miraflores.
+470|Grande hotel accanto al centro storico.
+471|Per chi vuole stare vicino ai musei.
+472|Hotel accanto al bosco di ulivi.
+473|Esci a fare una passeggiata nel parco.
+474|Hotel di lusso con vista sul Pacifico.
+475|Un hotel classico ed elegante di San Isidro.
+476|Anche se non alloggi lì, dai un'occhiata al salone.
+477|Torre sul malecón, accanto a Larcomar.
+478|Molto pratico per andare a passeggio.
+479|Boutique hotel in una casona di Barranco.
+480|Ha opere d'arte nei suoi saloni.
+481|Grande hotel nella zona degli affari.
+482|Comodo per chi viaggia per lavoro.
+483|Il grande mercato del centro, accanto al quartiere cinese.
+484|Non portare nulla di valore in vista.
+485|Il mercato dove provare la frutta peruviana, accanto a Miraflores.
+486|Il mercato dei fiori lungo il fiume.
+487|Mercato di Jesús María.
+488|Dai un'occhiata ai banchi dei succhi.
+489|Artigianato e design
+490|Galleria di bancarelle di artigianato in avenida Petit Thouars.
+491|Confronta le bancarelle prima di comprare.
+492|Mercato coperto di artigianato.
+493|Si può contrattare, con rispetto.
+494|Negozio di design in una casona di Barranco, con caffè.
+495|Visita anche il patio.
+496|Marca di capi in alpaca.
+497|Controlla l'etichetta per conoscere la composizione.
+498|Negozio di abbigliamento in alpaca.
+499|Chiedi che ti spieghino i tipi di fibra.
+500|Gallerie di artigianato su avenida La Marina.
+501|Buona varietà per i regali.
+502|Un centro commerciale all'aperto sulla scogliera, con vista sul mare.
+503|Anche se non compri, merita per la vista.
+504|Uno dei centri commerciali più grandi.
+505|Vacci in auto prenotata tramite app.
+506|Centro commerciale a Jesús María.
+507|Ha un supermercato e un'area ristorazione.
+508|Centro commerciale accanto al centro storico.
+509|Va bene per un acquisto veloce.
+510|Enorme galleria di bancarelle economiche.
+511|Fai molta attenzione alle tue cose.
+512|Una bodega di quartiere: così si chiama il negozio di alimentari.
+513|Porta delle monete.
+514|Bodega per bevande e beni essenziali a Miraflores.
+515|Ordina al banco.
+516|Negozio di vicinato della catena Tambo, in centro.
+517|Va bene per acqua e uno spuntino.
+518|Bodega tradizionale di Barranco.
+519|Si beve qualcosa in piedi al banco.
+520|Minimarket in centro.
+521|Pratico per acquisti veloci.
+522|Supermercato peruviano alla rotonda (óvalo) Gutiérrez.
+523|Ha un reparto di prodotti locali.
+524|Supermercato vicino al parco Kennedy.
+525|Pratico se alloggi a Miraflores.
+526|Supermercato della catena Plaza Vea.
+527|Porta una borsa.
+528|Wong a San Isidro.
+529|Ha cibo pronto da asporto.
+530|Negozio del marchio peruviano di argenteria e gioielli.
+531|È un buon regalo e sta in qualsiasi valigia.
+532|argenteria
+533|Surf e mare
+534|Un surf club storico sulla Costa Verde.
+535|È un club privato: chiedi prima.
+536|Spiaggia di ciottoli dove si fa surf.
+537|Entra con una scuola se sei alle prime armi.
+538|Una spiaggia di Barranco per guardare il mare.
+539|Scendi di giorno.
+540|Nota zona di onde a sud di Lima.
+541|Ci sono surf camp.
+542|Calcio e stadi
+543|Lo stadio principale del paese, dove gioca la nazionale.
+544|Evita i dintorni durante le partite più accese.
+545|Lo stadio dell'Universitario, molto grande.
+546|Vai e torna con un mezzo di trasporto sicuro.
+547|Lo stadio dell'Alianza Lima.
+548|Il quartiere richiede prudenza: vai con qualcuno che lo conosca.
+549|Stadio più piccolo vicino al fiume.
+550|Controlla il calendario del campionato locale.
+551|Golf, ippica e club
+552|Campo da golf nel pieno centro di San Isidro.
+553|È un club privato: si entra su invito o tramite accordo.
+554|Campo da golf a Monterrico.
+555|Informati prima se ammettono visitatori.
+556|Le corse di cavalli di Lima.
+557|Controlla in quali giorni ci sono le corse.
+558|Bicicletta, camminate e nuoto
+559|La domenica di solito è chiusa alle auto per lasciare spazio alle bici.
+560|Verifica prima di andare.
+561|Percorso lungo il mare ai piedi delle scogliere.
+562|Attenzione alle auto.
+563|Un parco di ulivi ideale per fare jogging.
+564|Rispetta gli alberi antichi.
+565|Piscina comunale al Callao.
+566|Informati sui requisiti d'ingresso.
+567|Club sportivo sul malecón.
+568|È riservato a soci e ospiti.
+569|Club con campo da golf in periferia, verso est.
+570|Parchi e attrazioni
+571|Zoo e giardino botanico a San Miguel, con resti archeologici all'interno.
+572|Con i bambini, calcola mezza giornata.
+573|Lo spettacolo di fontane illuminate del Parque de la Reserva.
+574|I bambini escono bagnati: porta un cambio.
+575|La piazza dove vivono decine di gatti.
+576|Non dar loro da mangiare.
+577|Skate park sulla Costa Verde.
+578|Porta le protezioni.
+579|Parco del malecón con figure ispirate alle linee di Nazca.
+580|È bello al tramonto.
+581|Teatri e spettacoli
+582|La grande sala da spettacolo del paese.
+583|Compra i biglietti in anticipo.
+584|Compagnia circense con spettacoli per tutta la famiglia.
+585|Controlla dove si trova il tendone in quella stagione.
+586|Sala teatrale a Miraflores.
+587|Le opere sono in spagnolo.
+588|Sala di un istituto culturale.
+589|Opere brevi in sale piccolissime.
+590|Se ne possono vedere diverse in una sera.
+591|teatro breve
+592|Cinema e giochi
+593|Cinema nella strada pedonale del centro.
+594|Molti film sono doppiati.
+595|Sale all'interno di Larcomar.
+596|Cerca uno spettacolo sottotitolato se vuoi la lingua originale.
+597|Piste da bowling in un centro commerciale.
+598|Porta i calzini.
+599|Casinò nel centro di Miraflores, solo per adulti.
+600|Grande casinò a Miraflores, solo per adulti.
+601|Sale da gioco accanto all'omonimo hotel, solo per adulti.
+602|Stabilisci un tetto di spesa prima di entrare.
+603|Bar, peñas e musica
+604|Centro di Lima
+605|Perù
+606|Tour ed esperienze
+607|Ostelli e hotel
+608|Centro storico
+609|Da visitare in giornata o con un pernottamento.
+610|L'essenziale se hai una sola giornata.
+611|Giorno 1 · mattina
+612|Giorno 1 · mezzogiorno
+613|Giorno 1 · pomeriggio
+614|Giorno 2 · mattina
+615|Giorno 2 · pomeriggio
+616|Giorno 2 · tramonto
+617|Giorno 3 · mattina
+618|Giorno 3 · pomeriggio
+619|Il meglio senza spendere in biglietti.
+620|Una giornata pensata per i bambini.
+621|Ora di punta
+622|Metro
+623|Aeroporto
+624|Per strada
+625|Polizia
+626|Ambulanza (SAMU)
+627|Evita di mostrare gioielli o orologi costosi per strada.
+628|Requisiti in base al tuo passaporto
+629|Controlla sul sito ufficiale del consolato quale documento o visto ti serve prima di comprare i biglietti.
+630|Documento d'ingresso
+631|Carta e contanti
+632|Mangiare come la gente del posto
+633|Bodegas
+634|Clima
+635|Sole forte
+636|Traffico
+637|Es.: LATAM, Sky, JetSMART…
+638|Sito ufficiale dell'aeroporto
+639|Uno degli operatori di telefonia mobile del Paese
+640|Un altro degli operatori di telefonia mobile
+641|La cosa più facile è una eSIM da viaggio comprata prima di partire: sei connesso appena atterri.
+642|C'è il wifi in molti caffè e hotel.
+643|Sito ufficiale
+644|Controlla sempre il sito ufficiale: percorsi e tariffe cambiano.
+645|Taxi e auto con conducente. Vedi il prezzo prima di ordinare.
+646|Auto con conducente e taxi, con prezzo chiuso prima di ordinare.
+647|Auto con autista e taxi, di solito la più economica.
+648|Percorsi in metro e autobus, con orari in tempo reale.
+649|Percorsi in metro, autobus e a piedi.
+650|Per comunicare
+651|⭐ In evidenza della settimana. Per altre idee, guarda le agende ufficiali: conferma prima di andare.
+652|Subito
+653|Una birra
+654|Per chiedere il conto
+655|🛬 Come arrivare dall'aeroporto al tuo alloggio
+656|🛂 Ingresso: cosa ti serve in base al passaporto
+657|☀️ Le stagioni sono invertite rispetto all'emisfero nord
+658|Aiuto ai turisti
+659|Ospedali
+660|Consolati
+661|Aeroporti e stazioni
+662|Ufficio informazioni turistiche (centro)
+663|Ambasciata d'Argentina
+664|Ambasciata del Brasile
+665|Ambasciata dell'Uruguay
+666|Ambasciata del Cile
+667|Consolato della Colombia
+668|Ambasciata del Messico
+669|Ambasciata di Spagna
+670|Ambasciata d'Italia
+671|Ambasciata di Francia
+672|Ambasciata di Germania
+673|Ambasciata del Portogallo
+674|Ambasciata degli Stati Uniti
+675|Ambasciata del Regno Unito
+676|Ambasciata di Cina
+677|Ambasciata del Giappone
+678|Ambasciata del Canada
+679|Polizia, per le emergenze.
+680|Emergenze mediche.
+681|Farmacie vicine, sulla mappa.
+682|Cerca le ambasciate sulla mappa.
+683|Bagno
+684|Topo da museo
+685|Musei e arte
+686|Di mercato in mercato
+687|2 mercati
+688|Mercati e fiere
+689|Passaporto o documento valido e una copia sul cellulare
+690|Controllare sul sito ufficiale cosa serve per entrare in base al tuo passaporto
+691|Comprare una eSIM da viaggio o attivare il roaming
+692|Scaricare questa guida prima di partire
+693|I classici della città
+694|Belvedere
+695|Mercati
+696|centro commerciale
+697|Settimana Santa
+698|Fine luglio
+699|Fiestas Patrias (feste nazionali)
+700|Prima metà di agosto
+701|Fine agosto
+702|Ottobre
+703|31 ottobre
+704|Emergenze
+705|Medicinali
+706|Prima di viaggiare con dei farmaci, consulta il sito ufficiale del governo e della tua ambasciata.
+707|Viaggia con un'assicurazione che copra le cure mediche all'estero.
+708|La guida include luoghi verificati, ognuno indicato sulla mappa.
+709|Usiamo livelli ($ - $$$$) invece di importi perché i prezzi cambiano spesso. In molti luoghi il livello è una stima, e viene indicato.
+710|Piazze, chiese e monumenti
+711|Attenzione alle tue cose: è una zona molto affollata.
+712|È una chiesa in uso: rispetta le messe.
+713|Si visita su prenotazione.
+714|Si vede da fuori.
+715|archeologia
+716|arte contemporanea
+717|fotografia
+718|È una visita intensa: vacci con calma.
+719|casa museo
+720|Prenotate prima di andare.
+721|fusion
+722|Caffè
+723|Vestitevi in modo curato.
+724|birra artigianale
+725|musica dal vivo
+726|Vai con la voglia di ballare.
+727|bus turistico
+728|Prenota prima.
+729|Vai a stomaco vuoto.
+730|visita guidata
+731|In mare
+732|giornata intera
+733|baia
+734|montagna
+735|In estate prenota.
+736|Buona posizione per girare a piedi.
+737|Chiedi un piano alto.
+738|Hotel di lusso
+739|Chiedi una camera con vista.
+740|Chiedi di assaggiare prima di comprare.
+741|Vacci di giorno.
+742|Centri commerciali
+743|alimentari
+744|nuoto
+745|zoo
+746|Controlla la programmazione.
+747|Porta un documento.

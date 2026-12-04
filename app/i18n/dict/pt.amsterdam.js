@@ -98,7 +98,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "No se paga en efectivo": "Não se paga em dinheiro",
 "En tranvías y colectivos no se acepta efectivo.": "Bondes e ônibus não aceitam dinheiro.",
 "18 de noviembre de 2026, con los sitios de GVB, Schiphol y OVpay. Si algo no coincide, valen los carteles del transporte.": "18 de novembro de 2026, com os sites da GVB, de Schiphol e da OVpay. Se algo não coincidir, valem os avisos do transporte.",
-"El más útil": "O mais útil",
 "Los tranvías llegan a casi todo lo que vas a visitar: el centro, los canales, el Museumplein, el Vondelpark y De Pijp.": "Os bondes chegam a quase tudo o que você vai visitar: o centro, os canais, o Museumplein, o Vondelpark e De Pijp.",
 "Cómo subir": "Como embarcar",
 "Se sube por las puertas marcadas y se apoya la tarjeta en el lector al subir y al bajar.": "Suba pelas portas indicadas e aproxime o cartão do leitor ao subir e ao descer.",

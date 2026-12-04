@@ -98,7 +98,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "No se paga en efectivo": "不收现金",
 "En tranvías y colectivos no se acepta efectivo.": "有轨电车和公交不收现金。",
 "18 de noviembre de 2026, con los sitios de GVB, Schiphol y OVpay. Si algo no coincide, valen los carteles del transporte.": "2026年11月18日，依据GVB、史基浦机场和OVpay网站。如有出入，以交通现场标示为准。",
-"El más útil": "最实用",
 "Los tranvías llegan a casi todo lo que vas a visitar: el centro, los canales, el Museumplein, el Vondelpark y De Pijp.": "有轨电车几乎能到所有景点：市中心、运河、博物馆广场、冯德尔公园和德派普。",
 "Cómo subir": "如何上车",
 "Se sube por las puertas marcadas y se apoya la tarjeta en el lector al subir y al bajar.": "从标示的车门上车，上下车时都要刷卡。",

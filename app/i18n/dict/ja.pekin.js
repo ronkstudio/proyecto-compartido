@@ -647,7 +647,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Perlas, jades, electrónica y recuerdos, frente a la puerta este del Templo del Cielo.": "天壇東門の向かいで、真珠、玉、電子機器、お土産を販売。",
 "Los pisos de arriba tienen las perlas; regateá.": "真珠は上の階にあります。値切りましょう。",
 "Más de un kilómetro de tiendas de té, teteras y tazas, donde compran los que saben.": "1キロ以上も続くお茶、急須、茶碗の店。通が買いに来る場所です。",
-"Pedí probar antes de comprar.": "買う前に試飲させてもらいましょう。",
 "Calles y centros comerciales": "商店街とショッピングモール",
 "La avenida peatonal de compras más conocida, con grandes tiendas, librerías y la Catedral de San José.": "最も有名な歩行者天国の商店街。デパート、書店、聖ヨセフ教会があります。",
 "La librería Foreign Languages Bookstore tiene libros en inglés sobre China.": "外文書店には中国に関する英語の本があります。",

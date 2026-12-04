@@ -128,7 +128,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "En la playa, alguien te ofrece algo \"de regalo\" y después cobra caro: preguntá siempre el precio antes.": "在海滩上，有人说\"送你的\"，然后收高价：一定先问价钱。",
 "Taxis truchos en el aeropuerto: usá la app o la cooperativa oficial.": "机场的黑车：用叫车软件或正规出租车合作社。",
 "En las discotecas, no dejes el vaso sin mirar.": "在夜店里，别让饮料离开视线。",
-"En el mar": "在海里",
 "Hay corrientes fuertes: metete donde haya guardavidas y respetá las banderas rojas.": "有强劲的离岸流：在有救生员的地方下水，遵守红旗警示。",
 "El sol es muy fuerte: protector solar, sombrero y mucha agua.": "阳光很强：防晒霜、帽子和多喝水。",
 "Si te roban, no te resistas. Después hacé la denuncia en la DEAT (comisaría del turista, en Leblon) o en línea en la web de la Policía Civil.": "如果被抢，不要反抗。之后到 DEAT（游客警察局，在莱布伦）报案，或在民警网站上在线报案。",

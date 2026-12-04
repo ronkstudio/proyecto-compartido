@@ -298,7 +298,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Una de las celebraciones del Orgullo más grandes de Europa, con fiestas en Chueca y un gran desfile.": "ヨーロッパ最大級のプライドイベント。チュエカでパーティー、大パレードも。",
 "Veranos de la Villa": "ベラーノス・デ・ラ・ビジャ",
 "El festival de verano de la ciudad: conciertos, teatro y cine al aire libre.": "市の夏のフェスティバル。野外コンサート、演劇、映画。",
-"Primera quincena de agosto": "8月前半",
 "Verbenas de agosto": "8月の下町祭り",
 "Las fiestas de San Cayetano, San Lorenzo y La Paloma en Lavapiés y La Latina, con farolillos, música y chotis.": "ラバピエスとラ・ラティーナのサン・カジェタノ、サン・ロレンソ、ラ・パロマの祭り。提灯、音楽、チョティスの踊り。",
 "Fiesta de la Trashumancia": "羊の移牧祭",

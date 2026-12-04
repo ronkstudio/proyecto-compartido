@@ -56,3 +56,4 @@
 ^1 ([A-Z]{3}) ≈ ([\d.,]+) ringgits$
 ^1 ([A-Z]{3}) ≈ ([\d.,]+) coronas checas$
 ^1 ([A-Z]{3}) ≈ ([\d.,]+) pesos chilenos$
+^1 ([A-Z]{3}) ≈ ([\d.,]+) soles$
