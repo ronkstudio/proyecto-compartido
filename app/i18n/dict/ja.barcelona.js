@@ -790,7 +790,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Joyería y relojería de alta gama sobre el Passeig de Gràcia.": "グラシア通りにある高級宝飾・時計店。",
 "La casa española de artículos de cuero y moda de lujo, en la planta baja de la Casa Lleó Morera.": "スペインの高級レザー製品とファッションの店。カサ・リェオ・モレラの1階にあります。",
 "Aprovechá para mirar la fachada modernista del edificio.": "ついでに建物のモデルニスモ様式の外観も見ましょう。",
-"Para practicar": "体を動かす",
 "Gimnasio de escalada con paredes con cuerda y sin cuerda, para principiantes y avanzados.": "ロープクライミングとボルダリングの施設。初心者から上級者まで。",
 "Preguntá por la entrada de día. Llevá ropa cómoda.": "1日利用券を尋ねましょう。動きやすい服装で。",
 "Campo de golf de montaña en Osona que recibe visitantes.": "ビジターも利用できる、オソナの山岳ゴルフ場。",

@@ -176,7 +176,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Es pequeña por fuera y sorprende por dentro.": "外観は小さいですが、中に入ると驚かされます。",
 "Una gran plaza señorial unida a la Plaza Mayor por el Jirón de la Unión.": "Jirón de la UniónでPlaza Mayorと結ばれた、風格ある大きな広場。",
 "Caminá la peatonal de una plaza a la otra.": "歩行者通りを一方の広場からもう一方へ歩きましょう。",
-"Naturaleza y parques": "自然と公園",
 "El parque de las fuentes, con juegos de agua y luces: el Circuito Mágico del Agua.": "水と光の演出がある噴水公園「水の魔法サーキット」。",
 "El espectáculo luce más de noche: llevá algo para taparte.": "ショーは夜がいちばん映えます。羽織るものを持参しましょう。",
 "Un parque céntrico con fuentes, jardín japonés y el teatro La Cabaña.": "噴水、日本庭園、La Cabaña劇場がある中心部の公園。",
