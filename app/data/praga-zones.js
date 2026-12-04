@@ -40,6 +40,7 @@ window.CITY_ZONES.praga = {
     { id: "c-pe", type: "consul", name: "Embajada del Perú", address: "Muchova 9", ll: [50.09824, 14.40628] },
     { id: "c-mx", type: "consul", name: "Embajada de México", address: "V Jirchářích 10", ll: [50.08010, 14.41686] },
     { id: "c-pt", type: "consul", name: "Embajada de Portugal", address: "Na Zátorce 10", ll: [50.09989, 14.41043] },
+    { id: "c-it", type: "consul", name: "Embajada de Italia", address: "Nerudova 20", ll: [50.08860, 14.40042] },
     { id: "c-uy", type: "consul", name: "Consulado de Uruguay", address: "Praha 1", ll: [50.08513, 14.42760],
       note: "Es un consulado honorario." },
     { id: "t-prg", type: "transporte", name: "Aeropuerto Václav Havel (PRG)", address: "Aviatická, Praha 6", ll: [50.10620, 14.26750],

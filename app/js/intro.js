@@ -275,6 +275,17 @@
       s += palma(70, .34) + palma(330, .4);
       s += '<g class="a-sube" style="' + D(.5) + '" fill="#e8486a">' + [0, 72, 144, 216, 288].map(g => '<ellipse cx="200" cy="258" rx="11" ry="17" transform="rotate(' + g + ' 200 274)"/>').join('') + '<circle cx="200" cy="274" r="7" fill="#ffd1da"/></g>';
       return s;
+    },
+    /* Praga (tarjeta #312): las torres de Týn, el reloj astronómico, los arcos del Puente de Carlos y el Moldava. */
+    praga: () => {
+      let s = '<circle class="a-amanece" style="' + D(0) + '" cx="318" cy="60" r="22" fill="#f4d489" opacity=".95"/>';
+      const torre = (x, y, n) => '<g class="a-sube" style="' + D(n) + '"><path d="M' + (x - 16) + ' 214V' + (y + 48) + 'H' + (x + 16) + 'V214Z" fill="#d9c9b4"/><path d="M' + (x - 18) + ' ' + (y + 50) + 'L' + x + ' ' + y + 'L' + (x + 18) + ' ' + (y + 50) + 'Z" fill="#9a3b22"/><path d="M' + (x - 18) + ' ' + (y + 50) + 'l4-22 4 18M' + (x + 18) + ' ' + (y + 50) + 'l-4-22-4 18" fill="#9a3b22"/><circle cx="' + x + '" cy="' + (y - 4) + '" r="3" fill="#e8b854"/></g>';
+      s += torre(96, 72, .14) + torre(144, 72, .22);
+      s += '<g class="a-sube" style="' + D(.32) + '"><path d="M262 214V108H318V214Z" fill="#d9c9b4"/><path d="M258 110L290 66L322 110Z" fill="#2b3560"/><circle cx="290" cy="140" r="20" fill="#1f2a44" stroke="#e8b854" stroke-width="4"/><circle cx="290" cy="140" r="9" fill="none" stroke="#e8b854" stroke-width="2"/><path d="M290 140V126M290 140L300 146" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/><circle cx="290" cy="182" r="12" fill="#6a3448" stroke="#e8b854" stroke-width="3"/></g>';
+      s += '<path class="a-sube" style="' + D(.4) + '" d="M20 262V222H380V262H350Q350 236 320 236Q290 236 290 262H260Q260 236 230 236Q200 236 200 262H170Q170 236 140 236Q110 236 110 262H80Q80 236 50 236Q26 236 26 262Z" fill="#b99f82"/>';
+      s += '<g class="a-sube" style="' + D(.5) + '" fill="#1f2a44">' + [50, 110, 170, 230, 290, 350].map(x => '<path d="M' + (x - 3) + ' 222v-14h6v14Z"/><circle cx="' + x + '" cy="204" r="4"/>').join("") + '</g>';
+      s += '<g class="a-agua" style="' + D(.35) + '" fill="none" stroke="#8fb4d6" stroke-width="4" stroke-linecap="round"><path d="M-40 278q20-10 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0"/><path d="M-20 294q20-10 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0"/></g>';
+      return s;
     }
   };
 
@@ -316,10 +327,12 @@
     /* Milán: rodajas de naranja, las del aperitivo */
     milan: '<circle cx="10" cy="10" r="9" fill="#f08a24" stroke="#fff" stroke-width=".8"/><circle cx="10" cy="10" r="6.8" fill="#ffc07a"/><path d="M10 3.5V16.5M3.5 10H16.5M5.4 5.4L14.6 14.6M14.6 5.4L5.4 14.6" stroke="#fff" stroke-width="1.1"/><circle cx="10" cy="10" r="1.6" fill="#fff"/>',
     /* Kuala Lumpur: flores de hibisco */
-    kualalumpur: '<g fill="#e8486a" stroke="#fff" stroke-width=".6"><ellipse cx="10" cy="5.2" rx="3.4" ry="4.6"/><ellipse cx="14.6" cy="8.5" rx="3.4" ry="4.6" transform="rotate(72 14.6 8.5)"/><ellipse cx="12.8" cy="13.9" rx="3.4" ry="4.6" transform="rotate(144 12.8 13.9)"/><ellipse cx="7.2" cy="13.9" rx="3.4" ry="4.6" transform="rotate(216 7.2 13.9)"/><ellipse cx="5.4" cy="8.5" rx="3.4" ry="4.6" transform="rotate(288 5.4 8.5)"/></g><circle cx="10" cy="10" r="2.4" fill="#ffd1da"/>'
+    kualalumpur: '<g fill="#e8486a" stroke="#fff" stroke-width=".6"><ellipse cx="10" cy="5.2" rx="3.4" ry="4.6"/><ellipse cx="14.6" cy="8.5" rx="3.4" ry="4.6" transform="rotate(72 14.6 8.5)"/><ellipse cx="12.8" cy="13.9" rx="3.4" ry="4.6" transform="rotate(144 12.8 13.9)"/><ellipse cx="7.2" cy="13.9" rx="3.4" ry="4.6" transform="rotate(216 7.2 13.9)"/><ellipse cx="5.4" cy="8.5" rx="3.4" ry="4.6" transform="rotate(288 5.4 8.5)"/></g><circle cx="10" cy="10" r="2.4" fill="#ffd1da"/>',
+    /* Praga: jarras de cerveza con espuma */
+    praga: '<path d="M4 6H14V18Q14 19.5 12.5 19.5H5.5Q4 19.5 4 18Z" fill="#e8a92c" stroke="#fff" stroke-width=".8"/><path d="M14 9Q18.5 9 18.5 12.5Q18.5 16 14 16" fill="none" stroke="#fff" stroke-width="1.6"/><path d="M3 6Q2 3 5 3Q6 .8 8.5 2.4Q11 .6 12.5 2.8Q16 2.4 15 6Q13 7.5 11 6.4Q9 8 7 6.6Q5 7.8 3 6Z" fill="#fff"/><path d="M7 10v6M11 10v6" stroke="#fff3c4" stroke-width="1"/>'
   };
   /* Cómo se mueven: "cae" (con gravedad, como monedas tiradas), "sube" (como burbujas) o "explota" (para todos lados). */
-  const MOV = { roma: "cae", rio: "sube", amsterdam: "cae", paris: "explota", madrid: "explota", berlin: "explota", caba: "explota", barcelona: "explota", bogota: "explota", lisboa: "cae", tokio: "cae", pekin: "sube", londres: "sube", bangkok: "explota", nuevayork: "cae", estambul: "cae", dubai: "explota", singapur: "explota", seul: "sube", cdmx: "cae", hongkong: "cae", milan: "sube", kualalumpur: "cae" };
+  const MOV = { roma: "cae", rio: "sube", amsterdam: "cae", paris: "explota", madrid: "explota", berlin: "explota", caba: "explota", barcelona: "explota", bogota: "explota", lisboa: "cae", tokio: "cae", pekin: "sube", londres: "sube", bangkok: "explota", nuevayork: "cae", estambul: "cae", dubai: "explota", singapur: "explota", seul: "sube", cdmx: "cae", hongkong: "cae", milan: "sube", kualalumpur: "cae", praga: "sube" };
 
   const nombreCiudad = id => {
     const c = (window.GUIA_CIUDADES || []).find(x => x.id === id);
