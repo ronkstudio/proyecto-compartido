@@ -1,4 +1,4 @@
-/* Lugares de Kuala Lumpur (tarjeta #310): datos verificados en Wikivoyage, Wikipedia y OpenStreetMap (ver docs/fuentes-milan.md).
+/* Lugares de Kuala Lumpur (tarjeta #310): datos verificados en Wikivoyage, Wikipedia y OpenStreetMap (ver docs/fuentes-kualalumpur.md).
    Cada fila: [categoría, tipo, nombre, barrio, dirección, precio, descripción, consejo, etiquetas, destacado (1 = imperdible, opcional)]
    precio: 0 = gratis, 1 = $, 2 = $$, 3 = $$$, 4 = $$$$, null = no aplica.
    Sin precios ni horarios exactos. */
@@ -45,6 +45,7 @@
     ["ver", "Calles con historia", "Kwai Chai Hong", "Chinatown y centro histórico", "Lorong Panggung", 0, "Un callejón restaurado con murales sobre la vida de antes en Chinatown.", "Es chico: andá temprano para sacar fotos sin gente.", ["murales","callejón","fotos"]],
     ["ver", "Calles con historia", "Little India Brickfields", "Brickfields y KL Sentral", "Jalan Tun Sambanthan", 0, "La calle principal del barrio indio, con arcos de colores, telas, flores y especias.", "Está a pasos de KL Sentral.", ["India","colores"]],
     ["ver", "Calles con historia", "Kampung Baru", "Chow Kit y Kampung Baru", "Jalan Raja Muda Musa", 0, "Un barrio malayo de casas de madera en medio de los rascacielos.", "Es una zona residencial: caminá con respeto y ropa discreta.", ["aldea malaya","casas de madera"]],
+    ["ver", "Museos", "Petrosains", "KLCC y Ampang", "Suria KLCC", 2, "Un centro de ciencia interactivo dentro del complejo de las Petronas.", "Dejá dos o tres horas.", ["ciencia","chicos"]],
     /* ───────────── COMER ───────────── */
     ["comer", "Cocina malaya", "Dewakan", "KLCC y Ampang", "Naza Tower, Jalan Ampang", 4, "Cocina de Malasia reinventada con productos del país, con dos estrellas Michelin.", "Reservá con mucha anticipación.", ["Michelin","dos estrellas","cocina malaya moderna"], 1],
     ["comer", "Cocinas del mundo", "Molina", "KLCC y Ampang", "Kuala Lumpur", 4, "Cocina de autor con estrella Michelin y vista a la ciudad.", "Reservá antes.", ["Michelin","autor"]],
@@ -118,6 +119,8 @@
     ["tours", "Experiencias y aventura", "Food Tour Malaysia", "Bukit Bintang", "Bukit Bintang", 3, "Recorrido guiado para probar la comida callejera con alguien que explica.", "Contá al reservar si hay algo que no comés.", ["comida","guía"]],
     ["tours", "Experiencias y aventura", "Karting en Sepang", "Fuera de Kuala Lumpur", "Sepang", 4, "Manejo en la pista del autódromo de Sepang, cerca del aeropuerto.", "Consultá antes las fechas abiertas al público.", ["autódromo","velocidad"]],
     ["tours", "A pie por la ciudad", "Caminata por Little India", "Brickfields y KL Sentral", "Jalan Tun Sambanthan", 0, "Paseo por tu cuenta entre arcos de colores, templos y puestos de Brickfields.", "Combinalo con una comida sobre hoja de banana.", ["a pie","India","gratis"]],
+    ["tours", "Experiencias y aventura", "Taller artesanal en Kompleks Kraf", "Bukit Bintang", "Jalan Conlay", 2, "Complejo de artesanías del gobierno donde podés crear tu propia pieza de arte malayo.", "Consultá antes qué talleres hay ese día.", ["artesanía","taller","batik"]],
+    ["tours", "En bus, tren o barco", "Recorrido en el tren LRT Kelana Jaya", "KLCC y Ampang", "Estación KLCC", 1, "Tren automático, sin conductor, que cruza la ciudad en altura y bajo tierra.", "Sentate adelante o atrás para mirar las vías.", ["tren","vistas"]],
     /* ───────────── ESCAPADAS ───────────── */
     ["escapadas", "Ciudades y pueblos", "Putrajaya", "Fuera de Kuala Lumpur", "Putrajaya", 0, "La capital administrativa, con su mezquita rosada, puentes y un gran lago.", "Se llega en el tren KLIA Transit o en el metro.", ["ciudad","mezquita rosa","lago"]],
     ["escapadas", "Ciudades y pueblos", "Klang", "Fuera de Kuala Lumpur", "Klang, Selangor", 0, "La antigua ciudad real de Selangor, con calles viejas y comida local.", "Se llega con el tren KTM.", ["ciudad real","mezquitas"]],
@@ -211,7 +214,6 @@
     ["ocio", "Paseos y shows gratis", "Pavilion Crystal Fountain", "Bukit Bintang", "Jalan Bukit Bintang", 0, "La fuente de la entrada de Pavilion, con decoración que cambia en cada fiesta.", "En Año Nuevo chino y Navidad se llena para las fotos.", ["fuente","decoración"]],
     ["ocio", "Paseos y shows gratis", "River of Life en Masjid Jamek", "Chinatown y centro histórico", "Jalan Tun Perak", 0, "El paseo ribereño iluminado de noche donde se juntan los ríos.", "Mejor después del atardecer.", ["luces","río"]],
     ["ocio", "Para chicos", "National Planetarium", "Jardines del Lago", "Jalan Perdana", 1, "El planetario, con muestra sobre el espacio y funciones en el domo.", "Confirmá los horarios de las funciones.", ["planetario","ciencia","chicos"]],
-    ["ocio", "Para chicos", "Petrosains", "KLCC y Ampang", "Suria KLCC", 2, "Un centro de ciencia interactivo dentro del complejo de las Petronas.", "Dejá dos o tres horas.", ["ciencia","chicos"]],
     ["ocio", "Para chicos", "Aquaria KLCC", "KLCC y Ampang", "Kuala Lumpur Convention Centre", 3, "Un acuario con miles de animales y un túnel bajo el agua.", "Fijate a qué hora alimentan a los animales.", ["acuario","tiburones","chicos","imperdible"], 1],
     ["ocio", "Para chicos", "National Science Centre", "Otros barrios", "Bukit Kiara", 1, "Un museo de ciencia con juegos para experimentar.", "Queda alejado: andá en auto por aplicación.", ["ciencia","chicos"]],
     ["ocio", "Parques de diversiones", "Zoo Negara", "Otros barrios", "Ulu Klang, Selangor", 3, "El zoológico nacional, en las afueras.", "Es grande y hace calor: andá temprano.", ["zoológico","pandas","chicos"]],
@@ -227,7 +229,8 @@
     ["ocio", "Spa y relax", "Pamper Zone Starhill", "Bukit Bintang", "Jalan Bukit Bintang", 3, "Un grupo de spas dentro de la galería Starhill.", "Reservá el fin de semana.", ["spa","Starhill"]],
     ["ocio", "Spa y relax", "The Majestic Spa", "Jardines del Lago", "Jalan Sultan Hishamuddin", 4, "El spa del histórico hotel Majestic.", "Reservá antes.", ["spa","lujo"]],
     ["ocio", "Spa y relax", "Banyan Tree Spa Kuala Lumpur", "Bukit Bintang", "Jalan Conlay", 4, "Spa de lujo en altura.", "Llegá con tiempo para aprovechar las instalaciones.", ["spa","lujo"]],
-    ["ocio", "Para chicos", "KidZania Kuala Lumpur", "Otros barrios", "Mutiara Damansara", 3, "Una ciudad en miniatura donde los chicos juegan a trabajar.", "Pensado para chicos en edad escolar.", ["chicos","oficios"]]
+    ["ocio", "Para chicos", "KidZania Kuala Lumpur", "Otros barrios", "Mutiara Damansara", 3, "Una ciudad en miniatura donde los chicos juegan a trabajar.", "Pensado para chicos en edad escolar.", ["chicos","oficios"]],
+    ["ocio", "Para chicos", "Pista de hielo Sunway Pyramid Ice", "Fuera de Kuala Lumpur", "Sunway Pyramid, Bandar Sunway", 2, "Pista de patinaje sobre hielo dentro del centro comercial Sunway Pyramid.", "Llevá medias largas y algo de abrigo.", ["patinaje","hielo"]]
   ];
 
   /* Barrios que se ofrecen en el filtro de Explorar. */

@@ -38,6 +38,7 @@ window.CITY_COORDS.kualalumpur = {
   "kwai-chai-hong": [3.14152, 101.69762],
   "little-india-brickfields": [3.12937, 101.68413],
   "kampung-baru": [3.16547, 101.70979],
+  "petrosains": [3.15845, 101.71269],
   "dewakan": [3.15472, 101.71850],
   "molina": [3.15840, 101.70466],
   "marini-s-on-57": [3.15641, 101.71147],
@@ -108,6 +109,8 @@ window.CITY_COORDS.kualalumpur = {
   "food-tour-malaysia": [3.14565, 101.70857],
   "karting-en-sepang": [2.76056, 101.73750],
   "caminata-por-little-india": [3.12937, 101.68413],
+  "taller-artesanal-en-kompleks-kraf": [3.14932, 101.71850],
+  "recorrido-en-el-tren-lrt-kelana-jaya": [3.15890, 101.71320],
   "putrajaya": [2.93000, 101.69000],
   "klang": [3.03333, 101.45000],
   "sekinchan": [3.50000, 101.10000],
@@ -196,7 +199,6 @@ window.CITY_COORDS.kualalumpur = {
   "pavilion-crystal-fountain": [3.14910, 101.71350],
   "river-of-life-en-masjid-jamek": [3.14930, 101.69550],
   "national-planetarium": [3.13947, 101.68937],
-  "petrosains": [3.15845, 101.71269],
   "aquaria-klcc": [3.15339, 101.71308],
   "national-science-centre": [3.14887, 101.64485],
   "zoo-negara": [3.20972, 101.75778],
@@ -212,5 +214,6 @@ window.CITY_COORDS.kualalumpur = {
   "pamper-zone-starhill": [3.14720, 101.71396],
   "the-majestic-spa": [3.13870, 101.69230],
   "banyan-tree-spa-kuala-lumpur": [3.15023, 101.71384],
-  "kidzania-kuala-lumpur": [3.15777, 101.61180]
+  "kidzania-kuala-lumpur": [3.15777, 101.61180],
+  "pista-de-hielo-sunway-pyramid-ice": [3.07250, 101.60722]
 };
