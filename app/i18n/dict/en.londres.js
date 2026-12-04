@@ -654,7 +654,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "En Navidad las vidrieras son un espectáculo.": "At Christmas the window displays are a real show.",
 "La juguetería más antigua del mundo, de 1760, con siete pisos de juguetes y demostraciones.": "The oldest toy shop in the world, from 1760, with seven floors of toys and demonstrations.",
 "Con chicos, calculá un buen rato.": "With kids, allow plenty of time.",
-"Calle comercial": "Shopping street",
 "La calle comercial más concurrida de Europa, con grandes tiendas y marcas de todo tipo.": "The busiest shopping street in Europe, with department stores and brands of every kind.",
 "Los sábados es un hormiguero: mejor un día de semana, temprano.": "On Saturdays it's packed: better on a weekday, early.",
 "Una avenida curva y elegante, de Piccadilly Circus a Oxford Circus, con tiendas de marcas.": "A curving, elegant avenue from Piccadilly Circus to Oxford Circus, with brand-name shops.",

@@ -654,7 +654,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "En Navidad las vidrieras son un espectáculo.": "No Natal as vitrines são um espetáculo.",
 "La juguetería más antigua del mundo, de 1760, con siete pisos de juguetes y demostraciones.": "A loja de brinquedos mais antiga do mundo, de 1760, com sete andares de brinquedos e demonstrações.",
 "Con chicos, calculá un buen rato.": "Com crianças, calcule um bom tempo.",
-"Calle comercial": "Rua comercial",
 "La calle comercial más concurrida de Europa, con grandes tiendas y marcas de todo tipo.": "A rua comercial mais movimentada da Europa, com grandes lojas e marcas de todo tipo.",
 "Los sábados es un hormiguero: mejor un día de semana, temprano.": "Aos sábados é um formigueiro: melhor em dia de semana, cedo.",
 "Una avenida curva y elegante, de Piccadilly Circus a Oxford Circus, con tiendas de marcas.": "Uma avenida curva e elegante, de Piccadilly Circus a Oxford Circus, com lojas de grife.",

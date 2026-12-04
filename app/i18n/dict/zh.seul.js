@@ -219,7 +219,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Está junto a Deoksugung.": "紧邻德寿宫。",
 "Antigua cárcel de la época de la ocupación japonesa, abierta en 1908 y hoy museo.": "日本占领时期的旧监狱，1908年启用，现为博物馆。",
 "Es una visita dura: pensalo antes de ir con chicos chicos.": "参观内容沉重：带幼儿前往前请三思。",
-"Parques y monumentos": "公园与古迹",
 "Gran plaza pública frente a Gyeongbokgung.": "景福宫前的大型公共广场。",
 "Es el punto de partida natural del recorrido histórico.": "历史路线的理想起点。",
 "Arroyo de casi 11 km y espacio público en el centro de Seúl.": "首尔市中心全长近11公里的溪流和公共空间。",

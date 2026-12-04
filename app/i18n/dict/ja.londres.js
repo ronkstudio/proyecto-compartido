@@ -654,7 +654,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "En Navidad las vidrieras son un espectáculo.": "クリスマスのショーウィンドウは見ものだ。",
 "La juguetería más antigua del mundo, de 1760, con siete pisos de juguetes y demostraciones.": "1760年創業の世界最古のおもちゃ店。7フロアにおもちゃが並び、実演もある。",
 "Con chicos, calculá un buen rato.": "子ども連れなら時間に余裕を。",
-"Calle comercial": "ショッピング街",
 "La calle comercial más concurrida de Europa, con grandes tiendas y marcas de todo tipo.": "ヨーロッパで最もにぎわうショッピング街。デパートやあらゆるブランドがそろう。",
 "Los sábados es un hormiguero: mejor un día de semana, temprano.": "土曜は人でごった返す。平日の早い時間がおすすめ。",
 "Una avenida curva y elegante, de Piccadilly Circus a Oxford Circus, con tiendas de marcas.": "ピカデリー・サーカスからオックスフォード・サーカスまで弧を描く優雅な大通り。ブランド店が並ぶ。",

@@ -212,7 +212,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Puente peatonal sobre Henderson Road, parte de los Southern Ridges.": "横跨亨德申路的人行天桥，是南部山脊的一部分。",
 "Se ve mejor combinándolo con la caminata de los Southern Ridges.": "最好结合南部山脊步道一起游览。",
 "Reserva en el sur de la isla principal, conocida también como Labrador Park.": "位于本岛南部的保护区，又称拉柏多公园。",
-"Llevá agua.": "请带水。",
 "Barrera de marea en el sur de Singapur, en el cruce de cinco ríos, entre Marina East y Marina South.": "位于新加坡南部的挡潮堤坝，处于五条河流交汇处，在滨海东与滨海南之间。",
 "Fijate en el clima: no tiene mucha sombra.": "请留意天气：遮阴处不多。",
 "Antigua batería costera en Sentosa, una de las que formaban la \"Fortaleza de Singapur\" al comienzo de la Segunda Guerra Mundial; hoy es un museo militar. El precio es una estimación.": "圣淘沙的昔日海岸炮台，是第二次世界大战初期构成“新加坡要塞”的炮台之一；如今是军事博物馆。价格为估计值。",

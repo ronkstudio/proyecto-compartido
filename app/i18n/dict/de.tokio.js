@@ -604,7 +604,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Terraza y restaurante en lo alto de un centro comercial, sobre Shibuya.": "Terrasse und Restaurant auf einem Einkaufszentrum über Shibuya.",
 "Mejor al atardecer.": "Am schönsten bei Sonnenuntergang.",
 "El bar del piso 24 del Peninsula, con vista al Palacio Imperial y Hibiya.": "Die Bar im 24. Stock des Peninsula mit Blick auf den Kaiserpalast und Hibiya.",
-"Andá bien vestido.": "Zieh dich schick an.",
 "Bar y parrilla con una terraza grande sobre Aoyama.": "Bar und Grill mit großer Terrasse über Aoyama.",
 "La terraza es lo mejor en las noches lindas.": "An schönen Abenden ist die Terrasse das Beste.",
 "Cerveza y sake": "Bier und Sake",
