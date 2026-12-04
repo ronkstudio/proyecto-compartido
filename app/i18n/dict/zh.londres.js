@@ -603,7 +603,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Combinalo con Oxford, que está cerca.": "可以和附近的牛津一起游览。",
 "Un castillo sobre un lago en Kent, rodeado de jardines, con laberinto y juegos.": "肯特郡湖上的城堡，被花园环绕，有迷宫和游乐设施。",
 "No queda en la ciudad de Leeds: está en Kent, al sudeste de Londres.": "它不在利兹市：在伦敦东南方的肯特郡。",
-"Costa y campo": "海岸与乡村",
 "La playa más famosa de Inglaterra, de piedras, con un muelle de juegos, el Royal Pavilion de estilo indio y callecitas llenas de tiendas.": "英格兰最著名的卵石海滩，有满是游乐设施的码头、印度风格的皇家行宫和遍布小店的小巷。",
 "Tren directo desde Victoria o London Bridge.": "从维多利亚或伦敦桥坐直达火车。",
 "Acantilados blancos que caen al Canal de la Mancha, con caminatas por la costa.": "白色悬崖直落英吉利海峡，可沿海岸步行。",

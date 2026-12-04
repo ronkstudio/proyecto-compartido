@@ -539,7 +539,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Llegá con el ferry gratis hasta NDSM.": "無料フェリーでNDSMまで。",
 "Un restaurante enorme dentro de una vieja estación de bombeo de agua, con techos altísimos.": "天井がとても高い、古い揚水場の中の巨大なレストラン。",
 "Buen lugar para grupos y familias.": "グループや家族連れに。",
-"Cocina de mercado": "季節の市場料理",
 "Cocina de estación con productos holandeses, en un barrio fuera del circuito turístico.": "観光ルートから外れた地区で、オランダ産食材の季節料理。",
 "Probá el menú de varios pasos.": "コース料理を試してみて。",
 "Pescados y mariscos frescos, cerca del Museumplein, con mostrador a la vista.": "ミュージアム広場近くで新鮮な魚介類。オープンカウンター。",

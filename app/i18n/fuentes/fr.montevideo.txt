@@ -1,0 +1,732 @@
+1|Montevideo
+2|Rambla, maté, candombe et grillades au bord du fleuve
+3|Ciudad Vieja, la rambla, musées et parcs
+4|Grillades, chivitos, pizzas, pâtes et cafés
+5|Bars, tango, candombe et boîtes de nuit
+6|Balades, domaines viticoles, vélo et fleuve
+7|Colonia, Punta del Este, Piriápolis et la côte
+8|Foires, marchés, articles en cuir, épiceries et supermarchés
+9|Football, rambla, golf et voile
+10|Théâtres, cinémas, parcs et jeux
+11|Vieille ville et port
+12|Le centre historique : la rue piétonne Sarandí, des places, des musées et le Mercado del Puerto.
+13|Très agréable de jour ; la nuit, mieux vaut rester dans les rues animées.
+14|Centro et Cordón
+15|L'avenue principale, avec commerces, théâtres, galeries et la foire de Tristán Narvaja.
+16|Pratique et bien desservi.
+17|Parque Rodó et Punta Carretas
+18|Verdure et rambla
+19|Le parc, le musée des arts visuels, le phare et de nombreuses adresses où manger.
+20|L'un des quartiers les plus calmes et les plus prisés.
+21|Pocitos et Buceo
+22|Plage et vie de quartier
+23|La plage de Pocitos, la rambla, le port du Buceo et des tours avec vue sur le fleuve.
+24|Très prisé pour se loger.
+25|Carrasco et Malvín
+26|Résidentiel au bord du fleuve
+27|Maisons avec jardins, larges plages et restaurants, sur la route de l'aéroport.
+28|Calme et huppé, loin du centre.
+29|Prado et le nord
+30|Parcs et belles demeures
+31|Le parc du Prado, le Museo Blanes, le Palacio Legislativo et le Mercado Agrícola.
+32|Mieux de jour.
+33|Hors de Montevideo
+34|Côte, campagne et vignobles
+35|Colonia del Sacramento, Punta del Este, Piriápolis et les domaines viticoles.
+36|Pour une excursion d'une journée ou une nuit sur place.
+37|Montevideo en 1 jour
+38|Montevideo gratuit
+39|Carte STM
+40|La carte de transport est gratuite et réduit le prix du trajet ; on l'obtient dans des points de paiement comme ceux du terminal Tres Cruces.
+41|On peut aussi payer en montant ; prévoyez de petites coupures.
+42|Bus
+43|Les transports de la ville
+44|Pas de métro : on se déplace en bus. On monte à l'avant.
+45|Les arrêts
+46|Beaucoup n'indiquent pas l'itinéraire : consultez une appli avant de partir.
+47|1er janvier et 1er mai
+48|Ces jours-là, il n'y a presque ni bus ni taxis : organisez-vous à l'avance.
+49|Carrasco (MVD)
+50|Des bus urbains et interurbains rejoignent la ville, ainsi que des taxis et des navettes.
+51|Depuis Buenos Aires
+52|Bateau direct
+53|Buquebús relie les deux villes en traversant le Río de la Plata.
+54|Par Colonia
+55|Autre option : le bateau jusqu'à Colonia puis le bus.
+56|Il existe des applis de VTC ; vérifiez la plaque avant de monter.
+57|Ils ont un compteur : vérifiez qu'il est en marche.
+58|Terminal Tres Cruces
+59|C'est de là que partent les bus vers l'intérieur et les pays voisins.
+60|Ambulance (SAME)
+61|Urgences sur la côte
+62|Urgences en mer
+63|Surveillez votre sac à dos et votre téléphone dans le centre et dans les bus.
+64|Ne laissez rien de visible dans la voiture : on peut briser la vitre.
+65|Dans la Ciudad Vieja, hors des rues piétonnes, mieux vaut éviter de marcher la nuit.
+66|Évitez la zone du port et les plages désertes à la nuit tombée.
+67|Pocitos, Punta Carretas, Parque Rodó et Buceo comptent parmi les quartiers les plus tranquilles.
+68|Mieux vaut éviter les quartiers périphériques que vous ne connaissez pas.
+69|Rambla, fleuve et rue
+70|Sur la rambla, les voitures roulent vite : traversez aux feux et aux passages piétons.
+71|Baignez-vous sur les plages autorisées et surveillées, et regardez les drapeaux.
+72|Pour entrer en Uruguay
+73|Pays voisins
+74|Beaucoup de voyageurs de la région entrent avec leur carte d'identité : vérifiez avant.
+75|Peso uruguayen (UYU).
+76|Dollars et réaux
+77|Beaucoup de commerces acceptent les dollars ou les réaux, mais le taux est souvent moins avantageux.
+78|À l'aéroport, le change est moins avantageux que dans les bureaux du centre.
+79|Couvert et pourboire
+80|Beaucoup de restaurants facturent un couvert ; le pourboire se laisse en plus si le service était bon.
+81|Chivito
+82|Le sandwich uruguayen au bœuf, aussi servi à l'assiette.
+83|La viande grillée est le grand classique.
+84|Pizza et fainá
+85|La pizza se mange avec de la fainá, à base de farine de pois chiche.
+86|On en trouve dans presque tous les desserts.
+87|Les saisons inversées
+88|L'été va de décembre à mars et c'est la meilleure saison pour la plage.
+89|Vent
+90|Le vent souffle fort sur la rambla : prenez un vêtement chaud même par soleil.
+91|Alcool au volant
+92|Il est interdit de conduire avec la moindre trace d'alcool dans le sang.
+93|Tabac
+94|Il est interdit de fumer dans les lieux publics fermés.
+95|Passeport de Montevideo
+96|Cochez les lieux que vous connaissez et gagnez des tampons : musées, parcs, marchés, grillades, quartiers…
+97|Nuits blanches à Montevideo
+98|🌃 Tango, candombe, bars et boîtes de nuit
+99|Se déplacer en bus, taxi ou VTC
+100|Que cherchez-vous ? Musées, rambla, grillades, foires…
+101|Ex. : Ciudad Vieja, Parque Rodó, Pocitos…
+102|Ex. : Pocitos, Punta Carretas, Carrasco…
+103|Ex. : Aerolíneas Argentinas, LATAM, Paranair…
+104|Grillades
+105|pesos uruguayens
+106|Montant en pesos uruguayens
+107|Jusqu'au centre (Plaza Independencia)
+108|Depuis l'aéroport de Montevideo (MVD)
+109|Buquebús
+110|Bateaux depuis et vers Buenos Aires
+111|Le bus est le moyen le plus économique de rejoindre la ville.
+112|Changez peu d'argent à l'aéroport : c'est plus avantageux en centre-ville.
+113|L'entreprise publique de téléphonie
+114|Vous pouvez aussi acheter une carte SIM prépayée en boutique d'opérateur : munissez-vous d'une pièce d'identité.
+115|Il y a du wifi à l'aéroport, au terminal Tres Cruces, dans de nombreux cafés et hôtels.
+116|La carte est acceptée presque partout ; sur les foires, mieux vaut avoir des espèces.
+117|Si vous payez au restaurant avec une carte étrangère, demandez s'il y a une réduction de taxes.
+118|Si le terminal propose de débiter dans votre devise, choisissez de payer en pesos uruguayens.
+119|Bus, aéroport, bateau et applis
+120|Cutcsa
+121|Site de la principale compagnie de bus
+122|La carte STM réduit le prix du trajet.
+123|Pas de métro : on se déplace en bus, en taxi ou en VTC.
+124|Bus, aéroport, bateau et taxis
+125|Pas besoin de voiture en ville ; elle sert pour parcourir la côte et les domaines viticoles.
+126|Avis Uruguay
+127|Hertz Uruguay
+128|Europcar Uruguay
+129|En Uruguay, on roule à droite.
+130|Itinéraires en bus avec horaires en direct.
+131|Itinéraires en bus et à pied.
+132|Découvrez Montevideo
+133|Municipalité de Montevideo
+134|Montevideo a un aéroport principal, Carrasco (MVD), à Canelones, à l'est de la ville.
+135|D'accord, entendu
+136|Hé, pour attirer l'attention de quelqu'un
+137|Baskets
+138|Le trottoir
+139|Mélange de vin blanc et de mousseux
+140|Viennoiseries salées et sucrées pour accompagner le maté
+141|La promenade littorale de la ville
+142|🚌 Comment payer le bus
+143|Centre d'information touristique
+144|Préfecture de police de Montevideo
+145|Hospital Maciel
+146|En cas d'urgence, appelez le 911 ou le 105.
+147|Hospital Pasteur
+148|Ambassade du Paraguay
+149|Aéroport international de Carrasco (MVD)
+150|Le principal aéroport du pays.
+151|Pour toute urgence.
+152|Ambulance : 105
+153|3 parcs ou plages
+154|Parcs et plages
+155|De marché en marché
+156|2 foires ou marchés
+157|Grilladin dans l'âme
+158|Montévidéen d'honneur
+159|Se procurer la carte STM pour le bus
+160|Avoir quelques petites coupures
+161|Foires et marchés
+162|Ciudad Vieja, Centro et Prado
+163|Rambla, Pocitos et Carrasco
+164|De fin janvier à début mars
+165|L'un des carnavals les plus longs du monde, avec des murgas et des scènes dans les quartiers.
+166|Défilé de Llamadas
+167|Les troupes de candombe parcourent les rues avec leurs tambours.
+168|Semaine du Tourisme (Semaine sainte)
+169|Semana Criolla du Prado
+170|Rodéos, musique et cuisine de campagne à la Rural del Prado.
+171|Nuit du 24 août
+172|Nuit de la Nostalgie
+173|Des fêtes avec la musique d'autrefois dans toute la ville. Réservez à l'avance.
+174|Expo Prado
+175|La grande exposition agricole et commerciale du Prado.
+176|Journée du Patrimoine
+177|Édifices, musées et maisons historiques ouvrent leurs portes gratuitement.
+178|La Nuit des musées
+179|Les musées ouvrent en soirée, avec des animations spéciales.
+180|Le 911 répond à toute urgence et le 105 est le service d'ambulance.
+181|Places, édifices et monuments
+182|La place qui relie la Ciudad Vieja au Centro, avec le monument à Artigas.
+183|C'est le meilleur point de départ pour une promenade.
+184|L'immeuble Art déco qui domine la Plaza Independencia.
+185|Renseignez-vous sur la visite guidée du belvédère.
+186|Art déco
+187|Le mausolée sous la statue du héros national, au centre de la place.
+188|On y descend par des escaliers depuis la place.
+189|Ce qui reste de l'ancienne citadelle, à l'entrée de la rue piétonne Sarandí.
+190|Franchissez-la pour commencer la balade dans la Ciudad Vieja.
+191|La place Matriz, la plus ancienne, face à la cathédrale et au Cabildo.
+192|Le samedi, il y a généralement une brocante.
+193|La cathédrale catholique de la ville, sur la place Matriz.
+194|L'édifice de l'ancien gouvernement colonial, aujourd'hui musée.
+195|À combiner avec la cathédrale, en face.
+196|Le siège du Parlement, avec ses salons de marbre.
+197|Renseignez-vous sur les visites guidées et apportez une pièce d'identité.
+198|L'obélisque qui commémore la première Constitution, à l'angle de 18 de Julio et Bulevar Artigas.
+199|Il jouxte le Parque Batlle.
+200|Une fontaine couverte de cadenas d'amoureux, sur 18 de Julio.
+201|Elle se trouve à côté du bar Facal.
+202|Un excentrique château de briques face au fleuve.
+203|On le visite uniquement avec un guide.
+204|Un mémorial à ciel ouvert sur la côte de Punta Carretas.
+205|Il se parcourt à pied d'un bout à l'autre.
+206|Le cimetière historique, aux sculptures remarquables.
+207|De préférence le matin et avec respect.
+208|Demeure néogothique du XIXe siècle, au nord.
+209|Elle s'admire de l'extérieur.
+210|L'œuvre de Joaquín Torres García, l'un des grands artistes uruguayens.
+211|Il se trouve dans la rue piétonne Sarandí.
+212|Costumes et masques du carnaval de Montevideo.
+213|Il est situé à côté du Mercado del Puerto.
+214|Pièces indigènes de toutes les Amériques.
+215|Vérifiez les jours d'ouverture avant d'y aller.
+216|L'histoire du pays répartie dans d'anciennes demeures.
+217|La maison de Rivera est une bonne entrée en matière.
+218|Un musée consacré à l'accident des Andes et à ses survivants.
+219|La visite est éprouvante : prenez votre temps.
+220|Un palais avec mobilier et arts décoratifs.
+221|Voyez aussi les jardins.
+222|Consacré au peintre José Gurvich.
+223|Il se combine bien avec le Torres García.
+224|Œuvres de Pedro Figari et expositions.
+225|Il est petit et se visite vite.
+226|La collection nationale d'art, dans le Parque Rodó.
+227|À combiner avec une promenade dans le parc.
+228|La maison restaurée de l'architecte Julio Vilamajó.
+229|Vérifiez les jours de visite avant d'y aller.
+230|Art uruguayen dans une belle demeure, avec jardin japonais.
+231|Allez-y de jour et ajoutez le parc du Prado.
+232|Dans l'Estadio Centenario, avec des souvenirs de la première Coupe du monde.
+233|Demandez si l'on peut monter à la tour.
+234|L'histoire navale, face au port du Buceo.
+235|Il se trouve sur la rambla.
+236|Pièces et répliques de l'histoire de l'art, à l'Intendencia (hôtel de ville).
+237|Renseignez-vous sur le belvédère de l'immeuble.
+238|La promenade côtière de plus de vingt kilomètres, où l'on marche et boit du maté.
+239|Le coucher du soleil est le meilleur moment.
+240|Le parc le plus aimé du sud de la ville.
+241|Le dimanche, il y a un marché.
+242|La plage urbaine la plus connue, avec les lettres de Montevideo à proximité.
+243|Regardez le drapeau des sauveteurs avant de vous baigner.
+244|Un phare à la pointe sud, avec vue sur la ville.
+245|On y arrive après un bout de marche : prenez un vêtement chaud.
+246|Le grand parc du nord, avec la roseraie et de belles demeures.
+247|Le jardin botanique, à côté du parc du Prado.
+248|À combiner avec le Museo Blanes.
+249|Un vaste parc où se trouvent le stade et le monument La Carreta.
+250|Idéal pour marcher parmi les arbres.
+251|Le fort au sommet du Cerro, avec vue sur toute la baie.
+252|Une large plage face au quartier de Carrasco.
+253|Emportez de l'eau et de la crème solaire.
+254|Plage de quartier au bon sable.
+255|Elle est plus calme que Pocitos.
+256|La halle en fer pleine de grils.
+257|C'est une sortie du midi : allez-y tôt.
+258|Grill à Carrasco.
+259|Grill de quartier.
+260|Commandez de l'asado de tira (travers de bœuf) à partager.
+261|Grillades près de Cordón.
+262|Le grill du club Trouville, à Pocitos.
+263|Bien pour dîner près de la rambla.
+264|Restaurant connu de Carrasco.
+265|Grill du Centro avec viandes, légumes et fruits de mer.
+266|Idéal pour un long dîner.
+267|Grill classique du Centro.
+268|Demandez les abats grillés.
+269|Grill dans le secteur de l'Avenida Bolivia.
+270|Convient bien aux familles.
+271|Chivitos et restauration sur le pouce
+272|Une chaîne classique de la ville pour hot-dogs, pizzas et chivitos.
+273|Commandez le chivito à partager.
+274|Chivitos et pizza à Punta Carretas.
+275|Bonne option avant le cinéma.
+276|Hamburgers de quartier.
+277|Pratique pour un déjeuner rapide.
+278|Pizzeria et petits plats près du Parque Rodó.
+279|Commandez une pizza avec de la fainá (galette de pois chiches).
+280|Café et hamburgers près de Tres Cruces.
+281|Pratique avant de prendre le bus.
+282|Cuisine maison et empanadas dans le Centro.
+283|Emportez des empanadas pour la rambla.
+284|Pizzerias et pâtes
+285|Pizza au feu de bois dans le Centro.
+286|Goûtez les calzones.
+287|Pizza et pâtes dans la rue San José.
+288|Demandez les pâtes.
+289|Pâtes à Carrasco.
+290|Demandez les pâtes farcies.
+291|Cuisine italienne à Carrasco.
+292|Pizzeria de Pocitos.
+293|Bien pour y aller en groupe.
+294|Pizzeria de quartier près du Parque Rodó.
+295|Commandez la pizza à la mozzarella.
+296|La maison de la communauté italienne, avec restaurant.
+297|Renseignez-vous avant d'y aller.
+298|Cuisine uruguayenne et d'auteur
+299|Cuisine du marché dans la Ciudad Vieja.
+300|Très bien pour le déjeuner.
+301|Poissons à côté du Mercado del Puerto.
+302|Un bar-restaurant à la salle classique.
+303|Un bon choix pour un dîner spécial.
+304|Restaurant haut de gamme à Punta Carretas.
+305|Cuisine d'auteur dans une maison aux allures de château.
+306|Un classique de Punta Carretas.
+307|Souvent complet : réservez.
+308|Restaurant italien de Pocitos.
+309|Restaurant classique de la Ciudad Vieja, joliment décoré.
+310|À midi, il y a généralement un menu.
+311|Self-service aux plats variés dans la Ciudad Vieja.
+312|Pratique pour un déjeuner rapide.
+313|Restaurant sur la rambla.
+314|Allez-y à l'heure du coucher du soleil.
+315|Restaurant chinois à Carrasco.
+316|Cuisine basque dans le Centro.
+317|Commandez des tapas pour goûter.
+318|Sushis près de Pocitos.
+319|Convient aussi à emporter.
+320|Cuisine coréenne à côté de la Plaza Independencia.
+321|Goûtez le plat du jour.
+322|Cuisine russe maison.
+323|Goûtez les vareniki.
+324|Cuisine mexicaine près de la rambla.
+325|Cafés, douceurs et glaciers
+326|Le plus ancien café encore en activité, avec sa salle en bois.
+327|Commandez un café et restez un moment.
+328|Pâtisserie traditionnelle du Centro.
+329|Idéale pour le goûter.
+330|Café-librairie dans une grande demeure ancienne.
+331|Un bon endroit pour lire un moment.
+332|Café avec plusieurs adresses.
+333|Convient pour le petit-déjeuner.
+334|Glacier traditionnel uruguayen.
+335|Goûtez la glace au dulce de leche.
+336|Glacier de Carrasco.
+337|Parfait après la plage.
+338|Café dans le Palacio Salvo.
+339|Une bonne halte face à la place.
+340|Bars et brasseries artisanales
+341|Café-bar classique sur 18 de Julio, près de la fontaine aux cadenas.
+342|Il y a parfois du tango.
+343|Bar avec musique live.
+344|Consultez la programmation avant.
+345|Brasserie artisanale dans un hangar.
+346|Bar à bières avec de nombreuses tireuses et des tables dehors.
+347|C'est plein le week-end.
+348|Pub irlandais dans la Ciudad Vieja.
+349|Demandez s'il y a de la musique.
+350|L'ambiance monte tard.
+351|Bar coopératif de quartier.
+352|Ambiance détendue.
+353|Bar traditionnel de Carrasco.
+354|Goûtez le chivito.
+355|Bar près de Tres Cruces.
+356|Bien pour un verre avant de sortir.
+357|Pub sur Tristán Narvaja.
+358|Il se trouve dans le quartier du marché.
+359|Tango, candombe et musique live
+360|Un bar historique du tango, près du Teatro Solís.
+361|Réservez une table le week-end.
+362|Dîner-spectacle avec tango et candombe.
+363|La maison de l'auteur de La Cumparsita, en musique.
+364|Vérifiez quel soir il y a un spectacle.
+365|Salle de concerts.
+366|Achetez votre billet à l'avance.
+367|La rue piétonne illuminée, pour flâner avant d'entrer dans un bar.
+368|Restez dans les rues animées.
+369|La rambla où les gens se retrouvent avec leur maté au coucher du soleil.
+370|Prévoyez un vêtement chaud.
+371|La Plaza del Entrevero, en plein 18 de Julio.
+372|Regardez s'il y a une milonga en plein air.
+373|Boîtes, danse et casinos
+374|Le casino du grand hôtel de Carrasco.
+375|Réservé aux majeurs : apportez une pièce d'identité.
+376|Salle de jeux au Parque Rodó.
+377|Réservé aux majeurs.
+378|Bar et école de danse avec salsa.
+379|Vous pouvez prendre un cours avant de danser.
+380|Bar en journée, on y danse plus tard.
+381|Allez-y tard si vous voulez danser.
+382|Visites de la ville
+383|Visites à pied à prix libre au départ du centre historique.
+384|Laissez un pourboire au guide.
+385|Visite des salons du Parlement.
+386|Vérifiez les jours sur son site web.
+387|Visite de la grande salle du théâtre.
+388|Prenez votre billet à la billetterie.
+389|Visite du stade de la première Coupe du monde.
+390|Se visite avec le musée.
+391|Bus avec arrêts aux sites les plus visités.
+392|Vérifiez s'il circule et son itinéraire.
+393|Balade à vélo le long du fleuve.
+394|Choisissez un jour sans vent.
+395|Balade en autonomie entre demeures anciennes, roseraie et musée.
+396|Promenade libre de Punta Carretas à Pocitos et Buceo.
+397|Prévoyez de l'eau et un vêtement chaud.
+398|Sortie guidée avec cours et spectacle.
+399|Réservez auprès d'une agence agréée.
+400|Visite sur mesure avec guide et véhicule.
+401|Faites appel à des guides agréés.
+402|Vignobles et saveurs
+403|Domaine familial avec visite, dégustation et déjeuner.
+404|Réservez et allez-y en voiture ou en navette.
+405|Visite et dégustation dans un domaine familial.
+406|Domaine avec cave historique.
+407|Domaine proche de la ville proposant des visites.
+408|Organisez la visite à l'avance.
+409|Goûter le medio y medio et les viandes entre les stands.
+410|À faire à midi.
+411|Goûter les alfajores et le dulce de leche de marques locales.
+412|Vous pouvez l'organiser vous-même.
+413|Le quartier historique classé au patrimoine mondial.
+414|Possible en excursion d'une journée en bus.
+415|Village paisible avec des vignobles au bord du fleuve.
+416|Ville de l'intérieur avec une place et un théâtre ancien.
+417|Idéale pour découvrir l'intérieur du pays.
+418|La ville de la déclaration d'indépendance.
+419|Visitez la Piedra Alta.
+420|Ville entre les collines, aux pâtisseries traditionnelles.
+421|Goûtez les douceurs de la région des collines.
+422|Village dans les collines, propice à la marche.
+423|Portez des chaussures confortables.
+424|Le village au pont ondulé, à côté de Punta del Este.
+425|Se combine bien avec Punta del Este.
+426|Île avec un phare en face de la ville.
+427|Accessible uniquement en excursion en bateau : vérifiez s'il y a des départs.
+428|La station balnéaire la plus célèbre, avec la sculpture Los Dedos.
+429|Bondé en janvier : réservez.
+430|La maison blanche de l'artiste Carlos Páez Vilaró, à Punta Ballena.
+431|Le coucher du soleil y est très prisé.
+432|Station balnéaire avec rambla et collines.
+433|Montez au Cerro San Antonio.
+434|Village balnéaire huppé avec un phare.
+435|C'est cher en haute saison.
+436|Station balnéaire proche de la ville.
+437|Cherchez la maison en forme de bateau, l'Águila.
+438|Village sans rues, avec un phare et des otaries.
+439|On y accède en camion depuis la route.
+440|Village de pêcheurs et de surfeurs.
+441|Le trajet est long : restez quelques jours.
+442|Un domaine entre les collines avec visites et restaurant.
+443|Réservez à l'avance : c'est loin.
+444|Excursion avec chauffeur le long de la côte de Maldonado.
+445|Faites appel à une agence agréée.
+446|Auberge de jeunesse en plein cœur de la Ciudad Vieja.
+447|Auberge de jeunesse à Cordón.
+448|Renseignez-vous sur les dortoirs partagés.
+449|Auberge d'une chaîne sud-américaine.
+450|Situé près de Tres Cruces.
+451|Auberge de jeunesse à Pocitos.
+452|À quelques rues de la plage.
+453|Auberge près du Parque Rodó.
+454|Hébergement avec dortoirs et chambres privées.
+455|Demandez une chambre privée.
+456|Hôtels économiques et de milieu de gamme
+457|Hôtel simple dans le Centro.
+458|Renseignez-vous sur le petit-déjeuner.
+459|Hôtel de chaîne face à la rambla.
+460|Demandez une chambre côté fleuve.
+461|Hôtel ancien et central.
+462|Chambres simples.
+463|Hôtel central.
+464|Bien situé pour se déplacer.
+465|Hôtel de milieu de gamme dans le Centro.
+466|Près de 18 de Julio.
+467|Hôtel face au fleuve à Carrasco.
+468|Idéal si vous cherchez le calme.
+469|Hôtel moderne dans le Centro.
+470|Bonne base pour explorer.
+471|Hôtels haut de gamme
+472|Grand hôtel sur la Plaza Independencia.
+473|Hôtel de chaîne à côté de la place.
+474|Pratique pour visiter à pied.
+475|Hôtel de luxe relié au Punta Carretas Shopping.
+476|Demandez une vue sur le fleuve.
+477|L'hôtel historique de Carrasco, restauré.
+478|Il vaut la peine d'entrer même sans y loger.
+479|Hôtel moderne sur la rambla.
+480|Hôtel sur la rambla.
+481|Idéal pour se reposer au bord du fleuve.
+482|Hôtel-boutique dans une maison historique de la Ciudad Vieja.
+483|Le grand marché du dimanche : antiquités, vêtements, livres et de tout.
+484|Allez-y tôt et surveillez vos affaires.
+485|Marché de vêtements, d'objets décoratifs et de cuisine le samedi.
+486|Associez-le à une balade sur la rambla.
+487|Étals d'antiquités sur la plus ancienne place.
+488|C'est le samedi qu'il y a le plus d'étals.
+489|Un marché historique restauré avec des stands de cuisine et de produits.
+490|Le plus ancien marché de la ville, avec des étals et de la restauration.
+491|Un marché gastronomique moderne.
+492|Pratique pour goûter différentes choses.
+493|Cuir, laine, art et livres
+494|Des artisans uruguayens réunis sur la Plaza Cagancha.
+495|Bon endroit pour les souvenirs.
+496|Tissages et objets réalisés par des artisanes de tout le pays.
+497|Les vêtements en laine sont leur point fort.
+498|Fabrication et vente de vêtements en cuir.
+499|Essayez avant de choisir.
+500|Galerie de céramique et d'art uruguayens.
+501|À deux pas du Mercado del Puerto.
+502|Une librairie dans un très bel édifice de la rue piétonne.
+503|Montez admirer l'intérieur.
+504|Galerie d'art et d'antiquités.
+505|Renseignez-vous sur l'expédition des œuvres.
+506|Un centre commercial dans une ancienne prison.
+507|Il dispose de cinémas et d'un espace restauration.
+508|Grand centre commercial à côté du World Trade Center.
+509|Il est près du port du Buceo.
+510|Boutiques au-dessus de la gare routière.
+511|Pratique avant de voyager.
+512|Centre commercial sur la route de l'aéroport.
+513|C'est sur le chemin.
+514|Petit commerce de quartier à Pocitos.
+515|Demandez s'ils rechargent la carte STM.
+516|Kiosque sur 18 de Julio.
+517|Pratique pour un achat rapide.
+518|Kiosque central, près de la Plaza Cagancha.
+519|Kiosque du Centro.
+520|Bonne halte pour des boissons.
+521|Kiosque de Punta Carretas.
+522|Près du centre commercial.
+523|Épicerie de quartier.
+524|Pour les produits de base du quotidien.
+525|Petit libre-service pour des achats rapides.
+526|Il y en a plusieurs en ville.
+527|Supermarché de la chaîne Ta-Ta en plein Centro.
+528|Apportez votre propre sac.
+529|Supermarché Disco près du Centro.
+530|Pratique pour composer une picada (assortiment apéritif).
+531|Supermarché Devoto à Pocitos.
+532|Pratique si vous logez près de la plage.
+533|Supermarché Devoto à Punta Carretas.
+534|À deux pas du centre commercial.
+535|Grand supermarché Tienda Inglesa.
+536|Idéal pour des courses complètes.
+537|Magasin Tienda Inglesa du centre.
+538|Pratique pour le voyage.
+539|Version réduite de Devoto.
+540|Près de Tres Cruces.
+541|Le stade de la première Coupe du monde, où joue la sélection nationale.
+542|Achetez votre billet par les canaux officiels.
+543|Le stade du Club Nacional de Football.
+544|Arrivez en avance.
+545|Le stade de Peñarol, en périphérie.
+546|Utilisez un transport organisé.
+547|Le terrain de Defensor Sporting, à côté du Parque Rodó.
+548|Il est petit et on y voit très bien.
+549|Le terrain de Liverpool.
+550|Consultez le calendrier des matchs.
+551|Terrains pour organiser un match.
+552|foot à 5
+553|La rambla est la piste naturelle de la ville.
+554|Empruntez le trottoir côté fleuve.
+555|Des tronçons pour faire du vélo au bord de l'eau.
+556|Le vent peut être fort.
+557|Terrain municipal pour faire du sport.
+558|terrain de sport
+559|Sorties sur l'eau depuis le port du Buceo.
+560|Renseignez-vous d'abord sur le vent.
+561|Le club nautique de Carrasco et Punta Gorda.
+562|Clubs et golf
+563|Parcours de golf face au fleuve.
+564|Le yacht-club du port du Buceo.
+565|Renseignez-vous sur les activités ouvertes au public.
+566|Club de tennis de Carrasco.
+567|Renseignez-vous sur l'accès en tant qu'invité.
+568|Salle de sport et piscine.
+569|Demandez le pass journalier.
+570|Club de quartier à côté du Parque Rodó.
+571|Assister à un match de basket est une bonne idée.
+572|Théâtres et cinémas
+573|Le principal théâtre de la ville.
+574|Achetez vos places à l'avance.
+575|La salle du ballet et de l'orchestre nationaux.
+576|Le ballet affiche vite complet.
+577|Un théâtre indépendant historique.
+578|Salle indépendante à scène circulaire.
+579|Salle de musique municipale sur 18 de Julio.
+580|Cinéma d'auteur et cycles.
+581|Renseignez-vous sur le pass.
+582|Cinéma à Punta Carretas.
+583|Salles de cinéma à côté du centre commercial.
+584|Le théâtre en plein air où concourent les murgas.
+585|Parcs, jeux et sorties
+586|Manèges à côté de la rambla.
+587|Le planétarium municipal.
+588|Vérifiez les jours de séance.
+589|Courses de chevaux dans un hippodrome historique.
+590|Allez-y en taxi.
+591|Centre interactif des sciences.
+592|Réserve animalière en périphérie.
+593|Un moyen de transport est nécessaire.
+594|Bowling sur 18 de Julio.
+595|Idéal en cas de pluie.
+596|Salle de jeux dans le Centro.
+597|jeux de hasard
+598|Représentation du ballet national depuis les meilleures places.
+599|Achetez longtemps à l'avance.
+600|Représentation depuis les meilleures places.
+601|Consultez la programmation de la saison.
+602|Dîner et jeu au grand hôtel de Carrasco.
+603|Tango, candombe, bars et boîtes
+604|25 de Mayo, Ciudad Vieja
+605|Hospital de Clínicas
+606|Bar de la vieille ville pour grignoter et boire une bière.
+607|Ouvert de jour comme de nuit : vérifiez avant d'y aller.
+608|Dîner-spectacle de tango dans une maison ancienne de la vieille ville.
+609|Courte visite de l'immeuble avec montée au belvédère.
+610|Vérifiez les horaires à l'entrée.
+611|Les lettres géantes au nom de la ville, au bout de la plage de Pocitos.
+612|Au coucher du soleil, il y a souvent la queue pour la photo.
+613|Uruguay
+614|Visites et expériences
+615|Auberges de jeunesse et hôtels
+616|L'essentiel si vous n'avez qu'une journée.
+617|Jour 1 · matin
+618|Jour 1 · midi
+619|Jour 1 · après-midi
+620|Jour 2 · matin
+621|Jour 2 · après-midi
+622|Jour 2 · coucher du soleil
+623|Jour 3 · matin
+624|Jour 3 · après-midi
+625|Le meilleur sans payer d'entrées.
+626|Une journée pensée pour les enfants.
+627|Aéroport
+628|Taxi
+629|Bus longue distance
+630|Urgences
+631|Vols à l'arraché
+632|Où se déplacer
+633|Conditions selon votre passeport
+634|Vérifiez sur le site officiel du consulat quel document ou visa il vous faut avant d'acheter vos billets.
+635|Manger comme les locaux
+636|Climat
+637|On parle espagnol.
+638|Prenez le taxi ou le transfert aux comptoirs du terminal : n'acceptez pas les propositions de course au passage.
+639|Un autre des opérateurs mobiles
+640|Autre option pour une carte SIM prépayée
+641|Le plus simple, c'est une eSIM de voyage achetée avant de partir : tu es connecté dès l'atterrissage.
+642|Consultez toujours le site officiel : les itinéraires et les tarifs changent.
+643|Ne laissez rien en vue dans la voiture garée.
+644|Taxis et voitures avec chauffeur. Vous voyez le prix avant de commander.
+645|VTC et taxis, avec un prix fixé avant de commander.
+646|Pour communiquer
+647|Coupures, manifestations et grèves dans les actualités du jour.
+648|⭐ À ne pas manquer cette semaine. Pour d'autres idées, consultez les agendas officiels : confirmez avant d'y aller.
+649|Le bus
+650|Pour demander l'addition
+651|🛬 Comment aller de l'aéroport à votre hébergement
+652|🛂 Entrée : ce qu'il vous faut selon votre passeport
+653|☀️ Les saisons sont inversées par rapport à l'hémisphère nord
+654|Aide aux touristes
+655|Police
+656|Hôpitaux
+657|Consulats
+658|Aéroports et gares
+659|En cas d'urgence, appelez le 911.
+660|Ambassade d'Argentine
+661|Ambassade du Brésil
+662|Ambassade du Chili
+663|Ambassade de Colombie
+664|Ambassade d'Espagne
+665|Ambassade d'Italie
+666|Ambassade du Mexique
+667|Ambassade du Pérou
+668|Ambassade des États-Unis
+669|Ambassade du Royaume-Uni
+670|Ambassade de France
+671|Ambassade d'Allemagne
+672|Ambassade du Portugal
+673|Ambassade de Chine
+674|Ambassade du Japon
+675|Ambassade du Canada
+676|Urgences : 911
+677|Urgences médicales.
+678|Pharmacies à proximité, sur la carte.
+679|Cherche les ambassades sur la carte.
+680|Épicerie
+681|Kiosque
+682|Toilettes
+683|Rat de musée
+684|Musées et art
+685|En plein air
+686|Marchés et foires
+687|Passeport ou pièce d'identité en cours de validité et une copie sur le téléphone
+688|Vérifier sur le site officiel ce qu'il vous faut pour entrer selon votre passeport
+689|Acheter une eSIM de voyage ou activer l'itinérance
+690|Télécharger ce guide avant de partir
+691|Prendre le taxi ou la navette à un comptoir à l'intérieur de l'aéroport
+692|Les classiques de la ville
+693|centre commercial
+694|Carnaval
+695|Octobre
+696|Médicaments
+697|Avant de voyager avec des médicaments, consultez le site officiel du gouvernement et celui de votre ambassade.
+698|Voyagez avec une assurance qui couvre les soins médicaux à l'étranger.
+699|Le guide comprend des lieux vérifiés, chacun situé sur la carte.
+700|Nous utilisons des niveaux ($ à $$$$) plutôt que des montants, car les prix changent souvent. Dans beaucoup d'endroits, le niveau est une estimation, et c'est indiqué.
+701|C'est une église en activité : respectez les messes.
+702|archéologie
+703|Allez-y de jour.
+704|Allez-y en taxi et de jour.
+705|Les portions sont généralement généreuses.
+706|Réserve à l'avance.
+707|Demandez la pêche du jour.
+708|Partagez plusieurs plats.
+709|pâtisserie
+710|Commandez une dégustation.
+711|visite guidée
+712|Visite sur réservation.
+713|Villes et villages
+714|Mieux vaut y passer une nuit.
+715|Côte et campagne
+716|Auberges de jeunesse
+717|Una buona base per girare a piedi.
+718|Demandez un étage élevé.
+719|Réservez à l'avance.
+720|Idéal par temps de pluie.
+721|Allez-y à midi.
+722|céramique
+723|Centres commerciaux
+724|Prévoyez des petites coupures.
+725|Prenota il campo.
+726|Emportez de l'eau.
+727|Renseignez-vous pour savoir s'ils accueillent les visiteurs.
+728|Renseignez-vous sur les conditions pour les visiteurs.
+729|Consultez la programmation.
+730|Arrivez tôt pour choisir votre place.
+731|Plus animé le week-end.
+732|Une bonne idée pour un jour de pluie.

@@ -377,7 +377,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "La gran plaza de mercado: frutas exóticas, flores, comida típica y jugos.": "Il grande mercato: frutti esotici, fiori, cibo tipico e succhi.",
 "Andá temprano y probá frutas que no conocés.": "Vai presto e assaggia frutti che non conosci.",
 "Una plaza de barrio famosa por sus cocinas de mujeres que hacen ajiaco y comida del Pacífico.": "Un mercato di quartiere famoso per le sue cucine di donne che preparano ajiaco e cibo del Pacifico.",
-"Andá al mediodía.": "Vai a mezzogiorno.",
 "Un mercado de barrio con cocinas y frutas en Usaquén.": "Un mercato di quartiere con cucine e frutta a Usaquén.",
 "Combinalo con el mercado de pulgas.": "Abbinalo al mercatino delle pulci.",
 "Una plaza de mercado popular con comida barata y frutas.": "Un mercato popolare con cibo economico e frutta.",

@@ -378,7 +378,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un puerto deportivo en Keppel Bay.": "ケッペル・ベイのマリーナ。価格帯は推定です。",
 "Un club náutico en West Coast.": "ウエスト・コーストにあるヨットクラブ。価格帯は推定です。",
 "Consultá si reciben visitantes y qué salidas ofrecen.": "ビジターを受け入れているか、どんなツアーがあるか問い合わせましょう。",
-"club náutico": "ヨットクラブ",
 "Reserva natural cerca del centro geográfico de la isla, en la ladera del cerro Bukit Timah, el punto natural más alto del país.": "島の地理的中心に近い自然保護区で、国内の自然地形で最も高いブキ・ティマ・ヒルの斜面にあります。",
 "Llevá agua, repelente y calzado cerrado: hace calor y humedad.": "水、虫よけ、つま先の覆われた靴を用意しましょう。高温多湿です。",
 "Reserva en el noroeste de la isla, la primera de humedales declarada del país; es escala de aves migratorias.": "島の北西部にある保護区で、国内で初めて指定された湿地保護区です。渡り鳥の中継地になっています。",

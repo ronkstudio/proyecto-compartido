@@ -377,7 +377,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "La gran plaza de mercado: frutas exóticas, flores, comida típica y jugos.": "Le grand marché couvert : fruits exotiques, fleurs, plats typiques et jus.",
 "Andá temprano y probá frutas que no conocés.": "Allez-y tôt et goûtez des fruits que vous ne connaissez pas.",
 "Una plaza de barrio famosa por sus cocinas de mujeres que hacen ajiaco y comida del Pacífico.": "Un marché de quartier célèbre pour ses cuisines tenues par des femmes qui préparent l'ajiaco et la cuisine du Pacifique.",
-"Andá al mediodía.": "Allez-y à midi.",
 "Un mercado de barrio con cocinas y frutas en Usaquén.": "Un marché de quartier avec cuisines et fruits à Usaquén.",
 "Combinalo con el mercado de pulgas.": "Combinez-le avec le marché aux puces.",
 "Una plaza de mercado popular con comida barata y frutas.": "Un marché populaire avec des plats bon marché et des fruits.",

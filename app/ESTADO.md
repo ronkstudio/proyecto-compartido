@@ -8,6 +8,7 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 
 ## Últimos cambios
 
+- 04/12 · #324 · Montevideo, ciudad 28 y última del lote de #271: 226 lugares con los niveles de precio completos, almacenes, kioscos y supermercados, ayuda y consulados, 79 fotos, identidad visual e intro y los 8 idiomas.
 - 04/12 · #318 · Lima, ciudad 27: 202 lugares con los niveles de precio completos, bodegas y supermercados, ayuda y consulados, 74 fotos, identidad visual e intro y los 8 idiomas.
 - 04/12 · #321 · Selector de destino del globo rediseñado para muchas ciudades: abajo un panel con buscador (ciudad o país), pestañas por continente que giran el globo y tarjetas con bandera que se deslizan de costado. Al buscar o girar el globo con el dedo, la lista acompaña.
 - 04/12 · #316 · Santiago de Chile, ciudad 26: 232 lugares con los niveles de precio completos, kioscos y supermercados, ayuda y consulados, 111 fotos, identidad visual e intro y los 8 idiomas.
@@ -17,7 +18,6 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 - 04/12 · #301 · Milán, ciudad 22: 222 lugares (imperdibles, comer, noche, hoteles, mercados, kioscos, supermercados, lagos y excursiones), niveles de precio completos, ayuda y consulados, 88 fotos, alertas de MeteoAlarm, diseño e intro propios y los 8 idiomas.
 - 03/12 · #306 · Bangkok: arreglada la pestaña Apps útiles, que daba error por una coma que faltaba.
 - 03/12 · #304 · Hoy en Nueva York suma los eventos públicos de los parques de la Ciudad (NYC Parks, datos abiertos: arte, historia, recorridos, naturaleza, fiestas), y los avisos automáticos suman los desfiles y carreras del día que cortan calles en Manhattan o Brooklyn. Todo se actualiza cada hora al publicar.
-- 03/12 · #302 · Avisos automáticos: al publicar (ahora cada hora) se arman solos avisos de clima fuerte para todas las ciudades (Open-Meteo), alertas oficiales naranja y roja (MeteoAlarm en 8 ciudades de Europa, servicio meteorológico de EE. UU. en Nueva York) y cortes o demoras graves del metro de Londres (TfL) y Nueva York (MTA). Salen como cartel en Inicio e Info, traducidos, y vencen solos. Script: herramientas/armar-avisos.ps1.
 
 ## Decidido
 
@@ -68,6 +68,7 @@ Todas tienen la misma estructura: lugares en 9 categorías, mapa con puntos de a
 | Ciudad de México (`cdmx`) | 236 | Agenda fija | `docs/fuentes-cdmx.md` | Fotos de 134 lugares; estaciones de metro; menos de 3 tours en $$, $$$ y $$$$; precios de varios locales estimados; celular real |
 | Hong Kong (`hongkong`) | 221 | Agenda fija | `docs/fuentes-hongkong.md` | Fotos de 97 lugares; estaciones de metro; precios estimados (varios bares y deportes salen solo del mapa); celular real |
 | Lima (`lima`) | 202 | Agenda fija | `docs/fuentes-lima.md` | Fotos de 74 lugares; niveles de precio estimados; consulados sin confirmar en sus webs; celular real |
+| Montevideo (`montevideo`) | 226 | Agenda fija | `docs/fuentes-montevideo.md` | Fotos de 147 lugares; niveles de precio estimados; consulados sin confirmar en sus webs; estaciones (no hay metro); celular real |
 | Milán (`milan`) | 222 | Agenda fija | `docs/fuentes-milan.md` | Fotos de 88 lugares; precios estimados; consulados sin confirmar en sus webs; celular real |
 | Kuala Lumpur (`kualalumpur`) | 214 | Agenda fija | `docs/fuentes-kualalumpur.md` | Fotos de 129 lugares; niveles de precio estimados; meses de las fiestas lunares a confirmar cada año; celular real |
 | Santiago de Chile (`santiago`) | 232 | Agenda fija | `docs/fuentes-santiago.md` | Fotos de 111 lugares; niveles de precio estimados; celular real |

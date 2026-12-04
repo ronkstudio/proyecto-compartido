@@ -603,7 +603,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Combinalo con Oxford, que está cerca.": "Kombinier es mit Oxford, das in der Nähe liegt.",
 "Un castillo sobre un lago en Kent, rodeado de jardines, con laberinto y juegos.": "Eine Burg auf einem See in Kent, umgeben von Gärten, mit Labyrinth und Spielplätzen.",
 "No queda en la ciudad de Leeds: está en Kent, al sudeste de Londres.": "Sie liegt nicht in der Stadt Leeds, sondern in Kent, südöstlich von London.",
-"Costa y campo": "Küste und Land",
 "La playa más famosa de Inglaterra, de piedras, con un muelle de juegos, el Royal Pavilion de estilo indio y callecitas llenas de tiendas.": "Englands berühmtester Strand, ein Kiesstrand, mit einem Pier voller Fahrgeschäfte, dem Royal Pavilion im indischen Stil und Gassen voller Läden.",
 "Tren directo desde Victoria o London Bridge.": "Direkter Zug ab Victoria oder London Bridge.",
 "Acantilados blancos que caen al Canal de la Mancha, con caminatas por la costa.": "Weiße Klippen, die in den Ärmelkanal abfallen, mit Wanderungen entlang der Küste.",

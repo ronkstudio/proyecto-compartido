@@ -57,3 +57,4 @@ Pas aujourd'hui ({1}) : ferme généralement le {2}.
 1 $1 ≈ $2 couronnes tchèques
 1 $1 ≈ $2 pesos chiliens
 1 $1 ≈ $2 soles péruviens
+1 $1 ≈ $2 pesos uruguayens

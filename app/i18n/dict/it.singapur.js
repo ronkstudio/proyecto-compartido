@@ -378,7 +378,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un puerto deportivo en Keppel Bay.": "Un porto turistico a Keppel Bay.",
 "Un club náutico en West Coast.": "Un circolo nautico a West Coast.",
 "Consultá si reciben visitantes y qué salidas ofrecen.": "Chiedi se accolgono visitatori e quali uscite offrono.",
-"club náutico": "circolo nautico",
 "Reserva natural cerca del centro geográfico de la isla, en la ladera del cerro Bukit Timah, el punto natural más alto del país.": "Riserva naturale vicino al centro geografico dell'isola, sul pendio della collina Bukit Timah, il punto naturale più alto del paese.",
 "Llevá agua, repelente y calzado cerrado: hace calor y humedad.": "Porta acqua, repellente e scarpe chiuse: fa caldo ed è umido.",
 "Reserva en el noroeste de la isla, la primera de humedales declarada del país; es escala de aves migratorias.": "Riserva nel nord-ovest dell'isola, la prima zona umida protetta del paese; è una tappa per gli uccelli migratori.",

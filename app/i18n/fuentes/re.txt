@@ -57,3 +57,4 @@
 ^1 ([A-Z]{3}) ≈ ([\d.,]+) coronas checas$
 ^1 ([A-Z]{3}) ≈ ([\d.,]+) pesos chilenos$
 ^1 ([A-Z]{3}) ≈ ([\d.,]+) soles$
+^1 ([A-Z]{3}) ≈ ([\d.,]+) pesos uruguayos$

@@ -377,7 +377,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "La gran plaza de mercado: frutas exóticas, flores, comida típica y jugos.": "大型集市：异国水果、鲜花、当地小吃和果汁。",
 "Andá temprano y probá frutas que no conocés.": "早点去，尝尝没见过的水果。",
 "Una plaza de barrio famosa por sus cocinas de mujeres que hacen ajiaco y comida del Pacífico.": "一个社区市场，以女性掌勺的阿希亚科汤和太平洋沿岸菜闻名。",
-"Andá al mediodía.": "中午去。",
 "Un mercado de barrio con cocinas y frutas en Usaquén.": "乌萨肯的社区市场，有小吃摊和水果。",
 "Combinalo con el mercado de pulgas.": "可以和跳蚤市场一起逛。",
 "Una plaza de mercado popular con comida barata y frutas.": "平民集市，有便宜的饭菜和水果。",

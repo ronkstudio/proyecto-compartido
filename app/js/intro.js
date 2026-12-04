@@ -311,6 +311,17 @@
       s += '<g class="a-agua" style="' + D(.4) + '" fill="none" stroke="#8fb4d6" stroke-width="4" stroke-linecap="round"><path d="M-40 278q20-10 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0"/></g>';
       return s;
     },
+    /* Montevideo (tarjeta #324): el sol sobre el río, el Palacio Salvo, la rambla, un tambor de candombe y un mate. */
+    montevideo: () => {
+      let s = '<circle class="a-amanece" style="' + D(0) + '" cx="300" cy="88" r="28" fill="#f4b9a8" opacity=".95"/>';
+      s += '<g class="a-sube" style="' + D(.15) + '" fill="#d9c7b6"><path d="M70 238V130H84V104H92V78H98L104 50L110 78H116V104H124V130H138V238Z"/>' + [140, 160, 180, 200].map(y => '<path d="M76 ' + y + 'h56" stroke="#8d7563" stroke-width="4" stroke-dasharray="6 6"/>').join("") + '</g>';
+      s += '<g class="a-sube" style="' + D(.28) + '" fill="#a9bccb">' + [154, 186, 330, 362].map((x, i) => '<path d="M' + x + ' 238v-' + (40 + (i % 3) * 20) + 'h24v' + (40 + (i % 3) * 20) + 'Z"/>').join("") + '</g>';
+      s += '<g class="a-sube" style="' + D(.4) + '"><path d="M-40 238H440V252H-40Z" fill="#c58f90"/><path d="M-40 234h480" stroke="#fff" stroke-width="2" stroke-dasharray="10 8"/></g>';
+      s += '<g class="a-pop" style="' + D(.55) + '"><path d="M214 176h44l-6 62h-32Z" fill="#8a4b2d"/><ellipse cx="236" cy="176" rx="22" ry="7" fill="#f1e2cc" stroke="#4a2718" stroke-width="2"/><path d="M216 190l18 40 20-40M220 226l16-36 14 36" fill="none" stroke="#f1e2cc" stroke-width="2"/></g>';
+      s += '<g class="a-pop" style="' + D(.75) + '"><path d="M272 204q-4 34 20 34t20-34Z" fill="#6e4a30"/><rect x="270" y="198" width="44" height="9" rx="4" fill="#cdd4da"/><path d="M296 202l18-34h12" fill="none" stroke="#cdd4da" stroke-width="5" stroke-linecap="round"/></g>';
+      s += '<g class="a-agua" style="' + D(.35) + '" fill="none" stroke="#9fc4dc" stroke-width="4" stroke-linecap="round"><path d="M-40 268q20-10 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0"/><path d="M-20 284q20-10 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0"/></g>';
+      return s;
+    },
     viena: () => {
       let s = '<circle class="a-amanece" style="' + D(0) + '" cx="80" cy="66" r="20" fill="#f6dcd2" opacity=".9"/>';
       s += '<g class="a-sube" style="' + D(.1) + '" stroke="#e8d3cb" stroke-width="5" stroke-linecap="round"><path d="M200 150L160 262M200 150L240 262"/></g>';
@@ -372,10 +383,12 @@
     /* Santiago: copihues, la flor de Chile */
     santiago: '<path d="M10 2Q16 7 15 17Q12.5 14.5 10 18Q7.5 14.5 5 17Q4 7 10 2Z" fill="#d6234a" stroke="#fff" stroke-width=".8"/><path d="M10 2V0M10 7v8" stroke="#fff" stroke-width="1"/>',
     /* Lima: cantutas, la flor del Perú */
-    lima: '<path d="M10 0V4" stroke="#3f9b4a" stroke-width="1.6"/><path d="M7 4H13L14 12L18 17L13 16L10 19L7 16L2 17L6 12Z" fill="#d8335c" stroke="#fff" stroke-width=".7"/>'
+    lima: '<path d="M10 0V4" stroke="#3f9b4a" stroke-width="1.6"/><path d="M7 4H13L14 12L18 17L13 16L10 19L7 16L2 17L6 12Z" fill="#d8335c" stroke="#fff" stroke-width=".7"/>',
+    /* Montevideo: mates */
+    montevideo: '<path d="M4 9q-1 10 6 10t6-10Z" fill="#7a4a2c" stroke="#fff" stroke-width=".7"/><rect x="3" y="7" width="14" height="3" rx="1.5" fill="#cdd4da"/><path d="M11 8l4-7h3" fill="none" stroke="#cdd4da" stroke-width="1.6"/>'
   };
   /* Cómo se mueven: "cae" (con gravedad, como monedas tiradas), "sube" (como burbujas) o "explota" (para todos lados). */
-  const MOV = { roma: "cae", rio: "sube", amsterdam: "cae", paris: "explota", madrid: "explota", berlin: "explota", caba: "explota", barcelona: "explota", bogota: "explota", lisboa: "cae", tokio: "cae", pekin: "sube", londres: "sube", bangkok: "explota", nuevayork: "cae", estambul: "cae", dubai: "explota", singapur: "explota", seul: "sube", cdmx: "cae", hongkong: "cae", milan: "sube", kualalumpur: "cae", praga: "sube", viena: "sube", santiago: "cae", lima: "cae" };
+  const MOV = { roma: "cae", rio: "sube", amsterdam: "cae", paris: "explota", madrid: "explota", berlin: "explota", caba: "explota", barcelona: "explota", bogota: "explota", lisboa: "cae", tokio: "cae", pekin: "sube", londres: "sube", bangkok: "explota", nuevayork: "cae", estambul: "cae", dubai: "explota", singapur: "explota", seul: "sube", cdmx: "cae", hongkong: "cae", milan: "sube", kualalumpur: "cae", praga: "sube", viena: "sube", santiago: "cae", lima: "cae", montevideo: "sube" };
 
   const nombreCiudad = id => {
     const c = (window.GUIA_CIUDADES || []).find(x => x.id === id);

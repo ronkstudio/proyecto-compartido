@@ -603,7 +603,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Combinalo con Oxford, que está cerca.": "Combine it with Oxford, which is nearby.",
 "Un castillo sobre un lago en Kent, rodeado de jardines, con laberinto y juegos.": "A castle on a lake in Kent, surrounded by gardens, with a maze and play areas.",
 "No queda en la ciudad de Leeds: está en Kent, al sudeste de Londres.": "It isn't in the city of Leeds: it's in Kent, southeast of London.",
-"Costa y campo": "Coast and countryside",
 "La playa más famosa de Inglaterra, de piedras, con un muelle de juegos, el Royal Pavilion de estilo indio y callecitas llenas de tiendas.": "England's most famous beach, a pebbly one, with a pier full of rides, the Indian-style Royal Pavilion and little streets full of shops.",
 "Tren directo desde Victoria o London Bridge.": "Direct train from Victoria or London Bridge.",
 "Acantilados blancos que caen al Canal de la Mancha, con caminatas por la costa.": "White cliffs dropping into the English Channel, with walks along the coast.",

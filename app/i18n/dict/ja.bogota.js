@@ -377,7 +377,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "La gran plaza de mercado: frutas exóticas, flores, comida típica y jugos.": "大きな市場。珍しい果物、花、郷土料理、ジュース。",
 "Andá temprano y probá frutas que no conocés.": "早めに行って、知らない果物を試して。",
 "Una plaza de barrio famosa por sus cocinas de mujeres que hacen ajiaco y comida del Pacífico.": "女性たちがアヒアコや太平洋岸の料理を作る食堂で有名な地域の市場。",
-"Andá al mediodía.": "お昼どきに。",
 "Un mercado de barrio con cocinas y frutas en Usaquén.": "ウサケンの食堂と果物のある地域の市場。",
 "Combinalo con el mercado de pulgas.": "蚤の市と組み合わせて。",
 "Una plaza de mercado popular con comida barata y frutas.": "安い食事と果物のある庶民的な市場。",

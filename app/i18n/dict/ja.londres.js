@@ -603,7 +603,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Combinalo con Oxford, que está cerca.": "近くのオックスフォードと一緒に。",
 "Un castillo sobre un lago en Kent, rodeado de jardines, con laberinto y juegos.": "ケント州の湖に浮かぶ城。庭園に囲まれ、迷路や遊び場もある。",
 "No queda en la ciudad de Leeds: está en Kent, al sudeste de Londres.": "リーズ市ではなく、ロンドン南東のケント州にある。",
-"Costa y campo": "海岸と田園",
 "La playa más famosa de Inglaterra, de piedras, con un muelle de juegos, el Royal Pavilion de estilo indio y callecitas llenas de tiendas.": "イングランドで最も有名な小石のビーチ。遊具の並ぶ桟橋、インド風のロイヤル・パビリオン、店がひしめく路地。",
 "Tren directo desde Victoria o London Bridge.": "ヴィクトリアかロンドン・ブリッジから直通列車で。",
 "Acantilados blancos que caen al Canal de la Mancha, con caminatas por la costa.": "英仏海峡に落ち込む白い断崖。海岸沿いを歩ける。",
