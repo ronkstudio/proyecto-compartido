@@ -1,13 +1,13 @@
 # Vigila que el trabajo automático de la guía no se corte (tarjeta #275).
 # El trabajo lo hace una tarea programada en la computadora de Bautista, que sube cambios seguido a ramas tarea-*.
-# Cada hora, esta acción mira cuándo fue la última subida a una rama tarea-* o a main. Si pasaron más de 2 horas
+# Cada 15 minutos, esta acción mira cuándo fue la última subida a una rama tarea-* o a main. Si pasaron más de 2 horas
 # y todavía quedan ciudades sin tildar en #271, comenta en #271 mencionando a Bautista: le llega como notificación
 # de GitHub al celular. Avisa una sola vez por corte (no repite si ya avisó después de la última subida).
 name: Vigilar el trabajo automático
 
 on:
   schedule:
-    - cron: "23 * * * *"
+    - cron: "8,23,38,53 * * * *"   # cada 15 minutos: GitHub a veces saltea vueltas de noche (tarjeta #319)
   workflow_dispatch:
 
 permissions:
