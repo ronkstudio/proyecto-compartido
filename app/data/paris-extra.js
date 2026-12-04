@@ -198,7 +198,6 @@ window.CITY_EXTRA.paris = {
     "le-baron-rouge": "7/7a/Le_Baron_Rouge,_1_Rue_Theophile_Roussel.jpg",
     "badaboum": "8/81/Le_Badaboum_Paris_front_sign.jpg",
     "djoon": "c/c2/Eric_Lau_-_So_Miles_Party,_Djoon,_Paris_(13967996400).jpg",
-    "mirador-de-la-torre-montparnasse": "7/7a/Remote_view_of_the_Tour_Montparnasse_&_Eiffel_Tower_in_2005.jpg",
     "terraza-del-instituto-del-mundo-arabe": "9/98/Institut_du_Monde_Arabe_au_bord_de_la_Seine.jpg",
     "iglesia-de-saint-germain-des-pres": "3/39/Abbaye_de_Saint-Germain-des-Prés_140131_1.jpg",
     "los-invalidos-y-la-tumba-de-napoleon": "9/94/Hôtel_des_Invalides_-_20150801_16h09_(10630).jpg",

@@ -259,7 +259,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Dejá al menos dos horas; está al lado de la mezquita nacional.": "最低2時間は確保して。国立モスクの隣です。",
 "El museo nacional: la historia del país desde la prehistoria hasta hoy.": "国立博物館：先史時代から現代までの国の歴史。",
 "Se llega fácil desde la estación Muzium Negara del metro.": "地下鉄ムジウム・ネガラ駅から簡単に行けます。",
-"museo nacional": "国立博物館",
 "Un museo gratuito sobre la historia de la policía, con vehículos y uniformes.": "車両や制服を展示する、警察の歴史の無料博物館。",
 "Está a pocos pasos del museo de arte islámico.": "イスラム美術館から歩いてすぐです。",
 "Una galería sobre la historia y el futuro de la ciudad, con una gran maqueta.": "街の歴史と未来を紹介するギャラリー。大きな模型があります。",

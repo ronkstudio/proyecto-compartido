@@ -2554,6 +2554,7 @@ window.I18N_FULL = {
 "cúpulas": "dômes",
 "templo chino": "temple chinois",
 "arte islámico": "art islamique",
+"museo nacional": "musée national",
 "policía": "police",
 "palacio real": "palais royal",
 "teléfonos": "téléphones",

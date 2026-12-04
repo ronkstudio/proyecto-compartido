@@ -2554,6 +2554,7 @@ window.I18N_FULL = {
 "cúpulas": "ドーム",
 "templo chino": "中国寺院",
 "arte islámico": "イスラム美術",
+"museo nacional": "国立博物館",
 "policía": "警察",
 "palacio real": "王宮",
 "teléfonos": "電話",
