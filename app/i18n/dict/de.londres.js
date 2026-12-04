@@ -231,7 +231,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Si el cajero o el lector de tarjetas te ofrece cobrarte en tu moneda, elegí pagar en libras.": "Wenn Automat oder Kartenleser anbieten, in deiner Währung abzurechnen, wähle die Zahlung in Pfund.",
 "Tarjeta sin contacto, tope diario y Oyster": "Kontaktlose Karte, Tagesobergrenze und Oyster",
 "Transport for London": "Transport for London",
-"Sitio oficial del transporte": "Offizielle Verkehrswebsite",
 "Tarjeta sin contacto y Oyster": "Kontaktlose Karte und Oyster",
 "Lo más fácil es pagar todo con la tarjeta del banco sin contacto o el celular: es lo mismo que la Oyster y tiene tope diario y semanal.": "Am einfachsten zahlst du alles kontaktlos mit Bankkarte oder Handy: Das ist wie die Oyster und hat eine Tages- und Wochenobergrenze.",
 "Usá siempre la misma tarjeta, y una por persona.": "Nimm immer dieselbe Karte, und eine pro Person.",

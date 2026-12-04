@@ -231,7 +231,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Si el cajero o el lector de tarjetas te ofrece cobrarte en tu moneda, elegí pagar en libras.": "ATMやカード端末で自国通貨での支払いを提案されたら、ポンド払いを選ぶこと。",
 "Tarjeta sin contacto, tope diario y Oyster": "タッチ決済のカード、1日の上限、オイスター",
 "Transport for London": "Transport for London",
-"Sitio oficial del transporte": "交通機関の公式サイト",
 "Tarjeta sin contacto y Oyster": "タッチ決済のカードとオイスター",
 "Lo más fácil es pagar todo con la tarjeta del banco sin contacto o el celular: es lo mismo que la Oyster y tiene tope diario y semanal.": "いちばん簡単なのは、すべてタッチ決済の銀行カードかスマホで払うこと。オイスターと同じで、1日と1週間の上限もある。",
 "Usá siempre la misma tarjeta, y una por persona.": "常に同じカードを使い、1人1枚で。",

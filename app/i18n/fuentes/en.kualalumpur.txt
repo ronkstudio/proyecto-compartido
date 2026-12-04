@@ -1,0 +1,870 @@
+1|The Petronas Towers, temples, street food and jungle right downtown
+2|Towers, temples, mosques, museums and parks
+3|Street stalls, kopitiam and Malay, Chinese and Indian cooking
+4|Rooftop bars, clubs and night markets
+5|Walks, trains and workshops
+6|Melaka, mountains, waterfalls and the coast
+7|Shopping malls, markets, kiosks and supermarkets
+8|Parks, pools, climbing and golf
+9|Theme parks, shows, cinema and spas
+10|Shopping, food and nightlife
+11|Shopping malls, the Jalan Alor food street and the Changkat bars.
+12|Very handy for going out on foot; it's noisy at night.
+13|KLCC and Ampang
+14|The towers and the park
+15|The Petronas Towers, KLCC Park, KL Tower and the embassies.
+16|The most modern and expensive area.
+17|Chinatown and the historic centre
+18|The old city
+19|Petaling Street, temples, the Central Market and Merdeka Square.
+20|Cheap and very lively.
+21|Chow Kit and Kampung Baru
+22|Malay neighbourhood and markets
+23|The big wet market, wooden houses and local food.
+24|More local; check there's a train nearby.
+25|Lake Gardens
+26|Greenery and museums
+27|Botanical garden, bird park, National Mosque and museums.
+28|Quiet, with few hotels.
+29|Brickfields and KL Sentral
+30|Little India and the station
+31|The Indian neighbourhood and the central station, with the airport train.
+32|Ideal if you're travelling by train or arriving late.
+33|Bangsar and Mid Valley
+34|Cafés and shopping malls
+35|Streets full of cafés and restaurants, plus two big shopping malls.
+36|A neighbourhood feel, a bit far out.
+37|Batu Caves, Bukit Jalil, Mont Kiara and Cheras.
+38|Get there by train or car.
+39|Outside Kuala Lumpur
+40|Putrajaya, Melaka, the mountains and the coast.
+41|Kuala Lumpur in 1 day
+42|Free Kuala Lumpur
+43|From Gombak to Putra Heights, through the centre
+44|KLCC, Pasar Seni, Masjid Jamek, KL Sentral
+45|From north of the centre to the southeast and south
+46|Masjid Jamek, Plaza Rakyat, Hang Tuah, Titiwangsa
+47|From northwest to southeast, via Bukit Bintang
+48|Muzium Negara, Pasar Seni, Bukit Bintang, Tun Razak Exchange
+49|From the northwest to Putrajaya
+50|Titiwangsa, Tun Razak Exchange
+51|From KL Sentral to Titiwangsa through the Golden Triangle
+52|Bukit Bintang, Bukit Nanas, Hang Tuah
+53|Touch 'n Go card
+54|It's the rechargeable card for all public transport. You can buy it at ticket counters, some convenience stores and KL Sentral.
+55|It works on KTM trains and the airport train, but on the Rapid KL metro and monorail it's best to use Touch 'n Go or a token.
+56|Metro and monorail
+57|Commuter trains
+58|They avoid the heavy traffic. Signs and announcements are in Malay and English.
+59|Women-only carriages
+60|Some lines have women-only carriages: men who board them can be fined.
+61|Free Go KL
+62|Free buses loop around the city centre.
+63|Traffic
+64|Rush hours are very slow: for short hops downtown, walking is sometimes better.
+65|KLIA (KUL), terminals 1 and 2
+66|The international airport is far from the centre. The KLIA Ekspres train goes to KL Sentral; there are also buses and ride-hailing cars.
+67|Subang (SZB)
+68|Closer to the city, with few flights, mostly regional.
+69|Taxis and ride-hailing apps
+70|It's the most common option: you see the price before booking.
+71|Street taxis
+72|Ask them to use the meter before you get in.
+73|Pavements and heat
+74|The old centre is very walkable, but it's hot, it rains hard and some pavements break off.
+75|Emergencies (police, ambulance and fire)
+76|Royal Malaysia Police (headquarters)
+77|Kuala Lumpur Hospital
+78|Kuala Lumpur Civil Defence
+79|Most common: pickpockets and bag snatching
+80|Watch out for motorbike snatchers: carry your bag on the side away from the road.
+81|If they pull your bag, let go: being dragged is worse.
+82|Very friendly strangers who invite you home to play cards: that's how money gets lost.
+83|Fake plain-clothes police asking to see your documents and wallet: insist on going to a police station.
+84|Taxi drivers who don't want to use the meter.
+85|At night and in the rain
+86|Avoid dark, empty alleys and car parks.
+87|In heavy rain the pavements get very slippery.
+88|Carry your passport or a copy: the police may ask for it.
+89|At temples and mosques, cover your shoulders and legs and take off your shoes when asked.
+90|Malaysian ringgit (MYR), written RM.
+91|Accepted at hotels and shopping malls. Street stalls need cash.
+92|It's not customary. Some restaurants already add a service charge.
+93|Use bank ATMs. If they offer to charge you in your own currency, choose to pay in ringgit.
+94|Kopitiam and mamak
+95|A kopitiam is the traditional coffee shop; a mamak is the popular Indian Muslim eatery.
+96|Dishes to try
+97|Nasi lemak, roti canai, satay, Hokkien mee and teh tarik.
+98|The right hand
+99|If you eat with your hand or pass something, use your right.
+100|Clothing
+101|In mosques and temples, shoulders and legs covered. Mosques usually lend clothing.
+102|Shoes come off when entering homes, temples and mosques.
+103|Friday
+104|Friday midday prayers may close mosques to visitors.
+105|Heat and humidity, with heavy rain, especially in the afternoon. Bring an umbrella.
+106|Better to drink bottled or filtered water.
+107|240 V, plugs with three rectangular pins, as in the United Kingdom.
+108|Look carefully both ways before crossing.
+109|The official language is Malay. English is widely understood.
+110|Kuala Lumpur Passport
+111|Tick off the places you've been and earn stamps: towers, temples, street food, neighbourhood explorer…
+112|Late night in KL
+113|No station nearby: better by ride-hailing car or bus
+114|What are you looking for? Nasi lemak, temple, viewpoint, market…
+115|E.g.: Petronas, Chinatown, Batu Caves…
+116|E.g.: KL Sentral, Bukit Bintang, KLCC…
+117|E.g.: Malaysia Airlines, AirAsia, Emirates…
+118|Ringgit
+119|Amount in ringgit
+120|To the centre (Merdeka Square)
+121|From the international airport (KLIA, terminal 1)
+122|From terminal 2 (KLIA2)
+123|From Subang airport (SZB)
+124|KLIA Ekspres train
+125|From the airport to KL Sentral
+126|Airport terminal 2
+127|Terminal guide (in English)
+128|Rapid KL: metro and buses
+129|KTM: trains
+130|Official website
+131|The KLIA Ekspres train runs non-stop from the airport to KL Sentral.
+132|If you're travelling in a group, a ride-hailing car may work out better.
+133|Check whether your flight leaves from terminal 1 or 2: they're separate.
+134|Airport buses are the cheapest option, but they take longer.
+135|You need your passport to activate a SIM card.
+136|Shopping malls and cafés usually have Wi-Fi.
+137|Carry cash for street stalls and markets.
+138|Withdraw money from bank ATMs.
+139|If the ATM or card reader offers to charge you in your own currency, choose to pay in ringgit.
+140|Card, metro and getting around
+141|Metro and buses
+142|Rapid KL official website
+143|Buy a Touch 'n Go card if you'll use public transport a lot.
+144|At rush hour, the train is faster than the car.
+145|Metro, monorail, Grab
+146|You don't need it to get around Kuala Lumpur, and traffic is heavy. It's useful for heading to the mountains or the coast.
+147|Hawk
+148|Local agency
+149|Traffic drives on the left, with the steering wheel on the right.
+150|To rent you'll need a valid driving licence, passport and a credit card for the deposit.
+151|Bring an International Driving Permit along with your licence.
+152|Motorways have tolls: ask the rental company how to pay them.
+153|Before setting off, check the car and take photos of it.
+154|Cars and taxis with the price shown before booking; food delivery too.
+155|The app for Rapid KL metro and buses.
+156|Map with live traffic, widely used for driving.
+157|Payments and transport card top-ups.
+158|For travelling outside Kuala Lumpur
+159|Long-distance train tickets.
+160|Low-cost flights and hotels.
+161|Rapid KL: service alerts
+162|News and disruptions on the metro and buses. In English and Malay.
+163|Train status and news.
+164|Closures and demonstrations in the day's news.
+165|Tourism Malaysia
+166|Malaysian Philharmonic: concerts
+167|The main airport is KLIA (KUL), with two separate terminals (1 and 2, the low-cost one). Subang (SZB) has a few regional flights. Check carefully which terminal your flight leaves from.
+168|Good morning
+169|Good afternoon
+170|You're welcome
+171|Please (to ask for help)
+172|Sorry
+173|To order: "I want this"
+174|To order without chilli
+175|To ask if they speak English
+176|In an emergency: I need a doctor
+177|💳 How to pay and which transport card to use
+178|🚇 How to get around by metro and Grab
+179|Malaysia Tourism Centre (MaTiC)
+180|Dang Wangi Police
+181|Brickfields Police
+182|Tung Shin Hospital
+183|Gleneagles Kuala Lumpur
+184|Prince Court Medical Centre
+185|Pantai Hospital
+186|University of Malaya Medical Centre
+187|High Commission of Canada
+188|International airport (KLIA)
+189|You get to the center on the KLIA Ekspres train.
+190|Central station: metro, monorail, trains and the airport train.
+191|Subang Airport (SZB)
+192|Police, ambulance and fire brigade.
+193|Nearby pharmacies
+194|Find pharmacies on the map.
+195|Food stalls
+196|3 temples or mosques
+197|Street stall food
+198|2 food stalls or food courts
+199|Food stalls and food courts
+200|Kopitiam
+201|2 traditional cafés
+202|Cafés and kopitiams
+203|Honorary KLite
+204|Passport valid for at least six months, plus a copy on your phone
+205|Type G plug adapter (240 V)
+206|Light clothing and something to cover shoulders and legs
+207|Choose how to leave the airport: train, bus or ride-hailing car
+208|Install Grab and get a Touch 'n Go card
+209|Bring an umbrella: afternoon rains are heavy
+210|Rooftop bars
+211|Towers and Bukit Bintang
+212|Historic center and gardens
+213|Thaipusam
+214|The great Hindu procession that ends at Batu Caves. Huge crowds go.
+215|February 2027
+216|Lanterns, lion dances and many shops closed for a few days.
+217|March 2027
+218|Hari Raya Aidilfitri
+219|The end of Ramadan. Many people travel to see family and some places close.
+220|May 2027
+221|Wesak
+222|The Buddhist festival, with processions and candles at the temples.
+223|August 31
+224|National Day (Merdeka)
+225|Parade and fireworks for independence.
+226|September 16
+227|Malaysia Day
+228|Public holiday celebrating the formation of the country.
+229|The festival of lights: Little India fills with color.
+230|Masuk · Keluar
+231|Buka · Tutup
+232|Jalan · Lorong
+233|Street and alley.
+234|Tandas
+235|Toilet.
+236|The neighborhood grocery store.
+237|Call 999. The large hospitals have emergency rooms.
+238|There are chains in almost every shopping mall.
+239|Use repellent, especially in parks and jungle.
+240|The twin towers that are the symbol of the city, with a bridge between them and an observation deck up top.
+241|Buy your ticket in advance on the official website; they're usually closed on Mondays.
+242|twin towers
+243|The communications tower with platforms to see the whole city, including the Petronas.
+244|Check the forecast: in a storm you can barely see.
+245|Menara Kuala Lumpur
+246|The country's tallest skyscraper, next to the independence stadiums.
+247|It's best appreciated from Chinatown and from Petaling Hill.
+248|A lit-up footbridge linking Kampung Baru with the Petronas area.
+249|At night it's one of the best places to photograph the towers.
+250|Petronas
+251|Hindu shrines inside limestone caves, with a huge golden statue and a colorful staircase.
+252|Go early, cover your shoulders and legs, and watch your things around the monkeys. You can get there on the KTM train.
+253|The national mosque, with modern lines and a star-shaped roof.
+254|Non-Muslims can enter outside prayer times; they lend you clothing to cover up at the door.
+255|national mosque
+256|One of the oldest mosques in the city, where the two rivers meet.
+257|It's right next to Masjid Jamek station.
+258|A large blue-domed mosque near the foreign trade complex.
+259|Ask about guided tours for non-Muslims.
+260|domes
+261|A multi-story Chinese temple dedicated to the goddess of the sea, with lanterns and views.
+262|Best reached by ride-hailing car: it's on a hill.
+263|Chinese temple
+264|The oldest Hindu temple in the city, with a tower full of colorful figures.
+265|You have to go in barefoot; you can leave your shoes at the entrance.
+266|The oldest Chinese temple in the city, tucked into a little street next to the central market.
+267|Go in quietly and don't photograph people praying.
+268|A Chinese temple dedicated to Guan Di, with incense coils.
+269|It's across from the Sri Mahamariamman temple.
+270|A Buddhist temple of the Sri Lankan community in the heart of Brickfields.
+271|It's a nice add-on to a stroll through Little India.
+272|One of the best museums of Islamic art in the region, with models of mosques.
+273|Allow at least two hours; it's next to the national mosque.
+274|Islamic art
+275|The national museum: the country's history from prehistory to today.
+276|Easy to reach from Muzium Negara metro station.
+277|national museum
+278|A free museum about the history of the police, with vehicles and uniforms.
+279|It's a few steps from the Islamic art museum.
+280|police
+281|A gallery about the city's history and future, with a large scale model.
+282|It's on Merdeka Square: combine it with the colonial walk.
+283|The former royal palace, open as a museum.
+284|Check the visiting days beforehand.
+285|royal palace
+286|The national gallery, with art from Malaysia and the region.
+287|It's next to the national theater and Titiwangsa Park.
+288|A museum about telecommunications in an old building.
+289|It's small: a short visit is enough.
+290|telephones
+291|The brick building with copper domes that presides over Independence Square.
+292|It looks best at sunset and lit up at night.
+293|The square where independence was declared, with its giant flagpole.
+294|There's little shade: avoid midday.
+295|The old railway station, with Mughal-style arches and little towers.
+296|It's on the way to the museums and gardens.
+297|The bronze national monument honoring those who died in the struggle for freedom.
+298|It's a place of respect: don't climb on it or strike poses.
+299|national monument
+300|The historic Tudor-style club facing Merdeka Square.
+301|It's private: you view it from outside.
+302|An Art Deco clock tower in the old market square.
+303|Pass by on foot between Masjid Jamek and the central market.
+304|The city's great historic park, with a lake, tropical trees and themed gardens.
+305|Go early, before the heat and the afternoon rains.
+306|botanical garden
+307|The park at the foot of the Petronas, with fountains, playgrounds and a kids' pool.
+308|From the lake you can see the towers in full.
+309|A garden with hundreds of orchid varieties.
+310|Combine it with the hibiscus garden next door.
+311|orchids
+312|A garden dedicated to the national flower.
+313|It's small and quick to walk around.
+314|national flower
+315|A huge open-air aviary where birds fly free.
+316|Go in the morning and bring water and repellent.
+317|A covered garden with tropical butterflies.
+318|It's a few steps from the bird park.
+319|Streets with history
+320|The heart of Chinatown: stalls, food and old houses.
+321|Haggle with good humor and watch your backpack.
+322|A restored alley with murals about old-time life in Chinatown.
+323|It's small: go early to take photos without people.
+324|alley
+325|The main street of the Indian quarter, with colorful arches, fabrics, flowers and spices.
+326|It's steps from KL Sentral.
+327|India
+328|A Malay neighborhood of wooden houses amid the skyscrapers.
+329|It's a residential area: walk respectfully and dress modestly.
+330|Malay village
+331|An interactive science center inside the Petronas complex.
+332|Allow two or three hours.
+333|Malay cuisine
+334|Malaysian cuisine reinvented with local produce, with two Michelin stars.
+335|two stars
+336|modern Malay cuisine
+337|Signature cuisine with a Michelin star and city views.
+338|Book ahead.
+339|Italian restaurant up high, facing the Petronas.
+340|Ask for a table with a view when booking.
+341|Classic Malay cooking, recognized by Michelin for good value for money.
+342|There's a wait at mealtimes.
+343|Michelin Bib Gourmand
+344|Traditional Malay recipes, with a Bib Gourmand award.
+345|Buffet of home-style Malay food in a green setting next to the gardens.
+346|A well-known stall for nasi lemak, coconut milk rice.
+347|Go in the morning: it sells out.
+348|nasi lemak
+349|Stalls serving grilled fish wrapped in banana leaf, near the old palace.
+350|You pick your fish and wait at the table.
+351|grilled fish
+352|Refined Malay cooking in a house with a garden.
+353|A nasi kandar classic: rice with whichever curries you choose.
+354|Point at what you want and ask the price of the meats.
+355|nasi kandar
+356|A large branch of the mamak chain, near the Petronas.
+357|Try the roti canai with teh tarik.
+358|South Indian food served on banana leaf.
+359|It's eaten with the right hand, but they'll give you cutlery if you ask.
+360|banana leaf
+361|Bangsar
+362|Chettinad cuisine on banana leaf.
+363|At midday there's a fuller spread.
+364|South Indian restaurant.
+365|Try the dosas.
+366|South India
+367|Sri Lankan cuisine with a Bib Gourmand award.
+368|Sri Lanka
+369|A family-run Chinese café with Hainanese dishes, open for generations.
+370|Usually closed on Mondays; there are lines on weekends.
+371|Hainanese
+372|A traditional Chinatown kopitiam for breakfast.
+373|Go early: the line grows fast.
+374|An old café known for its egg tarts.
+375|Order the local coffee with condensed milk.
+376|egg tarts
+377|A classic old-school neighborhood café with several food stalls inside.
+378|Share a table like the locals do.
+379|A classic spot in the old center for noodles with minced meat.
+380|At lunchtime it fills up with office workers.
+381|noodles with meat
+382|The traditional place for Hokkien noodles stir-fried over a roaring flame.
+383|It's a dish for sharing.
+384|Hokkien mee
+385|Soup and noodles with meat, awarded a Bib Gourmand.
+386|It's small: go outside the lunch rush.
+387|A Chinese restaurant in Chinatown serving Cantonese cuisine.
+388|Order dishes to share.
+389|An old Cantonese dining hall in Pudu, awarded a Bib Gourmand.
+390|The most famous food street: seafood, satay, noodles and fruit.
+391|Check the menu with prices before you sit down.
+392|An air-conditioned food court that brings together famous street stalls.
+393|First grab a table, then order.
+394|food court
+395|The food court on the first floor of the central market.
+396|Good for taking a break from the heat.
+397|A court of Malay food stalls near the museums.
+398|Wrap up your stroll through the gardens with lunch here.
+399|A local food court inside a textile arcade.
+400|It's on an upper floor of the arcade.
+401|Home-style food prepared by volunteers from a monastery.
+402|Some days it only opens at midday: check first.
+403|Indonesian cuisine in Bangsar.
+404|Fried fish is the specialty.
+405|Bib Gourmand
+406|Vietnamese cuisine awarded a Bib Gourmand.
+407|Grill and fusion dishes with a view of the towers.
+408|Book a window table.
+409|A high-rise bar with cocktails and afternoon tea.
+410|There's a dress code.
+411|The bar with the closest view of the Petronas Towers.
+412|Book ahead and go in smart casual.
+413|A poolside bar with the towers in the background, at the Traders hotel.
+414|Sitting by the window may require a minimum spend.
+415|A terrace with a pool at the top of Menara Panglobal.
+416|It loses its charm in the rain: check the forecast.
+417|A bar devoted to whisky on Changkat street.
+418|Ask for guidance with the menu.
+419|Changkat
+420|Irish pub with matches on screen.
+421|Ask about the evening deals.
+422|Bar and grill with a terrace in an old house in the Changkat area.
+423|Early on you can chat; later the volume goes up.
+424|Gin and cocktail bar on Jalan Sin Chew Kee.
+425|German-style beer house.
+426|Good for groups.
+427|The rooftop bar of a backpacker hostel in Chinatown.
+428|It's the place to meet other travelers.
+429|Nightclub in the Changkat area.
+430|Bring ID.
+431|A club in the TREC entertainment district.
+432|Bring ID and wear closed shoes.
+433|TREC
+434|Another of the TREC clubs, for dancing.
+435|On weekends there's a line.
+436|Streets and night markets
+437|The city's liveliest street of bars and restaurants.
+438|Walk it first, then choose.
+439|bar street
+440|The food street with its lanterns and sidewalk tables.
+441|Keep an eye on your belongings at the outdoor tables.
+442|Chinatown with its stalls and lit lanterns.
+443|The stalls set up at dusk.
+444|A long night market next to Tuanku Abdul Rahman street.
+445|It only sets up on certain days: check first.
+446|pasar malam
+447|A simple beer bar next to Jalan Alor.
+448|A good stop before dinner on the street.
+449|Casual bar in Changkat.
+450|Check the deals before ordering.
+451|The cocktail bar of the Four Seasons hotel, using local ingredients.
+452|Book ahead and dress smart casual.
+453|Open-air terrace at the top of the Banyan Tree hotel.
+454|It closes when it rains: check beforehand.
+455|A TREC area club for dancing.
+456|Around the city on foot
+457|Self-guided walk between Merdeka Square, Jamek Mosque and the clock tower.
+458|Do it early or at sunset, because of the heat.
+459|Self-guided stroll between Kwai Chai Hong, temples and old houses on Petaling Street.
+460|Pair it with a meal at a neighborhood stall.
+461|Self-guided walk through the Malay neighborhood of wooden houses.
+462|At sunset the street food adds to the stroll.
+463|By bus, train or boat
+464|The free downtown buses run loops that are good for seeing the city without spending.
+465|At rush hour the traffic is very heavy.
+466|Go KL
+467|free bus
+468|The double-decker tourist bus that passes the main sights, with commentary on headphones.
+469|Avoid rush hour: the wait can be long.
+470|audio guide
+471|Experiences and adventure
+472|Day trips to climb the limestone walls at Batu Caves.
+473|Book ahead and wear clothes that can get dirty.
+474|An experience diving into the aquarium tank among sharks and rays.
+475|Advance booking required; ask about the requirements.
+476|A ride on the elevated monorail to see the shopping mall from above.
+477|Avoid rush hour: it gets extremely crowded.
+478|The train ride from KL Sentral to the caves, an easy outing on your own.
+479|There are women-only cars: watch which one you board.
+480|A boat ride on Putrajaya lake, among bridges and buildings.
+481|At sunset it's prettier and cooler.
+482|The luxury train that travels the peninsula, on special departures.
+483|It's a multi-day journey: book very far in advance.
+484|luxury train
+485|A visit to the pewter factory and a workshop to hammer your own piece.
+486|handicrafts
+487|A guided tour to try street food with someone who explains it.
+488|When booking, mention anything you don't eat.
+489|guide
+490|Driving on the Sepang circuit track, near the airport.
+491|Check the public dates beforehand.
+492|racetrack
+493|Self-guided stroll among colorful arches, temples and stalls in Brickfields.
+494|Pair it with a banana leaf meal.
+495|A government handicraft complex where you can create your own piece of Malaysian art.
+496|Ask beforehand which workshops are on that day.
+497|A driverless automated train that crosses the city, elevated and underground.
+498|Sit at the front or back to watch the tracks.
+499|The administrative capital, with its pink mosque, bridges and a large lake.
+500|Get there on the KLIA Transit train or the metro.
+501|pink mosque
+502|The former royal town of Selangor, with old streets and local food.
+503|Get there on the KTM train.
+504|royal town
+505|Nature and coast
+506|A village of rice fields and fishermen on the Selangor coast.
+507|The color of the fields changes with the harvest season.
+508|fishing village
+509|A jungle reserve with streams and trails north of the city.
+510|In heavy rain, stay out of the water.
+511|A chain of tiered waterfalls where people bathe.
+512|Wear shoes with good grip and don't leave food where monkeys can see it.
+513|A large research forest with trails, a short distance from the city.
+514|Some activities require booking.
+515|A village known for boat rides to see fireflies.
+516|Fireflies are seen at night and when it's not raining.
+517|fireflies
+518|The port city with Portuguese, Dutch, British and Chinese heritage.
+519|It fills up on weekends; it's worth staying a night.
+520|colonial city
+521|A city of old houses, murals, cave temples and good food.
+522|Get there on the ETS train.
+523|old houses
+524|The closest beach to the capital.
+525|It's very crowded on weekends.
+526|A mountain resort with cool air, a cable car and entertainment.
+527|Bring a light jacket: it gets cool up there.
+528|Cool highlands with tea plantations, farms and trails.
+529|It's best to stay at least one night.
+530|tea plantations
+531|A quiet hill town with fresh air and lots of birds.
+532|The road has lots of curves.
+533|The capital of Penang, with an old town, street art and famous food.
+534|It's far: go by plane or train and stay a few days.
+535|street art
+536|A private island with a luxury resort off the Perak coast.
+537|It's for staying one or more nights.
+538|private island
+539|A retreat with hot springs and caves next to Ipoh.
+540|hot springs
+541|A colonial-style hotel among the tea plantations.
+542|Pair it with a visit to a plantation.
+543|A small, family-run hostel right in Bukit Bintang.
+544|Ask whether the room has a window.
+545|Modern hostel in Chinatown.
+546|Near the Pasar Seni metro station.
+547|Lively hostel with a rooftop bar.
+548|If you want an early night, look elsewhere.
+549|Guesthouse in the old center.
+550|It's near the central market.
+551|Hostel steps from KL Sentral, handy for flights.
+552|Ideal if you arrive late or leave early.
+553|capsules
+554|Simple, clean lodging in Brickfields.
+555|Book ahead in high season.
+556|YMCA
+557|A practical hotel next to KL Sentral.
+558|Ask for an interior room if noise bothers you.
+559|three stars
+560|A decent hotel next to the Pasar Seni metro station.
+561|A good base for exploring on foot.
+562|Classic hotel on Jalan Sultan Ismail.
+563|The monorail is close by.
+564|four stars
+565|Simple, functional chain hotel.
+566|To get to the center, book a ride through an app.
+567|Design hotel near Chow Kit.
+568|It's near the Medan Tuanku monorail station.
+569|Hotel with views of the Petronas Towers, next to the convention centre.
+570|tower views
+571|Modern hotel right next to KL Sentral.
+572|Handy for getting to and from the airport.
+573|A historic hotel in Bukit Bintang.
+574|You're just steps from Jalan Alor.
+575|A historic colonial-style hotel across from the old railway station.
+576|Even if you're not staying there, afternoon tea is worth a visit.
+577|Luxury hotel next to the towers and the park.
+578|The park view is the best.
+579|five stars
+580|Luxury hotel next to KL Sentral.
+581|Many rooms look out over the gardens.
+582|Design hotel with touches of local culture.
+583|It's just a few blocks from the towers.
+584|High-rise hotel with a spa and views.
+585|The terrace fills up at sunset.
+586|A luxury classic near KL Tower.
+587|The gardens and pool are large.
+588|The old market turned into a fair of handicrafts, batik and souvenirs.
+589|It's a good air-conditioned spot for souvenirs.
+590|The city's big fresh food market.
+591|Go in the morning, wearing closed shoes.
+592|fresh market
+593|A covered bazaar of fabrics, clothes and ornaments next to downtown's Little India.
+594|Watch your wallet when it's crowded.
+595|The city's most popular night market, long and packed with food.
+596|It only happens one day a week: check beforehand.
+597|night market
+598|The luxury-brand mall in the heart of Bukit Bintang.
+599|It gets packed during the big annual sales.
+600|The mall at the foot of the Petronas Towers.
+601|From the ground floor you walk straight out to the park.
+602|A gallery of watches, jewellery and luxury brands.
+603|It's next to the JW Marriott hotel.
+604|A new mall with a rooftop park.
+605|Get there via Tun Razak Exchange station.
+606|rooftop park
+607|The most elegant mall in Mid Valley.
+608|It's connected to Mid Valley Megamall.
+609|Mid Valley
+610|A small, well-kept mall in the heart of Bangsar.
+611|It makes a good base for exploring the area's cafés.
+612|A quiet mall with food outlets and imported products.
+613|It's far from the train: take an app ride.
+614|A huge mall with hundreds of shops.
+615|The KTM train drops you right at the door.
+616|A twelve-floor giant full of shops, with an amusement park inside.
+617|It's easy to get lost: note which floor you came in on.
+618|An affordable fashion mall in Bukit Bintang.
+619|It's right next to the monorail.
+620|A classic for cheap clothes, shoes and accessories.
+621|Haggle at the small stalls.
+622|A historic mall on the neighbourhood's busiest corner.
+623|The Lot 10 Hutong food court is in the basement.
+624|The building for electronics, phones and computers.
+625|Compare at several shops and ask for a warranty.
+626|A huge department store on the shopping street Tuanku Abdul Rahman.
+627|It gets extremely crowded before the holidays.
+628|department store
+629|Neighbourhood minimarket, the chain version of the kedai runcit.
+630|Good for water, snacks and toiletries.
+631|kedai runcit
+632|99 Speedmart
+633|Convenience store in Chinatown.
+634|Handy for cold water and snacks.
+635|Convenience store in the heart of Bangsar.
+636|Useful at night.
+637|Open kiosk for travellers in the central station area.
+638|You can top up phone credit there.
+639|Neighbourhood minimarket with the basics.
+640|Bring a bag.
+641|Minimarket near KL Sentral.
+642|Good for filling your backpack before a train.
+643|Supermarket with local and imported products.
+644|A good place for pre-cut fruit.
+645|Supermarket in Bangsar Village.
+646|It stocks products from all over the world.
+647|Supermarket near the towers.
+648|Handy if you're staying in KLCC.
+649|A large hypermarket in the centre.
+650|Good for buying spices and edible souvenirs.
+651|The local Mydin chain, with low prices.
+652|It's next to the Masjid India bazaar.
+653|Mydin
+654|Pools and stadiums
+655|A historic sports club next to Chinatown, with a pool and courts.
+656|Bring a swim cap in case they require it.
+657|badminton
+658|The Olympic pool at the national sports complex.
+659|Check the public opening sessions before you go.
+660|Olympic pool
+661|The national stadium, venue for big matches and concerts.
+662|On match day go by train: traffic grinds to a halt.
+663|The stadium where independence was proclaimed.
+664|You can see it from outside; ask whether visits are available.
+665|Parks to get moving
+666|A park with a lake and a loop for running or cycling, with views of the centre.
+667|People go early or at sunset.
+668|Very well-kept jungle trails right next to the centre.
+669|The jungle that survives right downtown, at the foot of the tower, with elevated walkways.
+670|The walkways may close when it rains.
+671|suspension bridges
+672|The favourite hill for mountain biking and walking among the trees.
+673|Go in daylight and with company.
+674|mountain biking
+675|Golf and adventure
+676|The city's historic golf club.
+677|Ask about the conditions for visitors.
+678|A golf and country club in Bukit Kiara.
+679|Book your tee time in advance.
+680|Well-known golf courses near Subang airport.
+681|Go early because of the heat.
+682|Rock climbing with guides for all levels.
+683|Book ahead and wear comfortable clothes.
+684|Indoor climbing wall, ideal for rainy days.
+685|If you've never climbed, sign up for the beginner class.
+686|indoor climbing
+687|Running or cycling sessions on the race circuit on special dates.
+688|Check the circuit's calendar.
+689|The badminton stadium, home of the sport the country is passionate about.
+690|Check beforehand whether there are courts or matches open to the public.
+691|A climb on foot through the forest reserve to the base of the tower.
+692|Wear shoes with good grip and bring repellent.
+693|Watch a match of the city's team at its stadium in Cheras.
+694|Check the league fixtures.
+695|The park's jogging track, with the towers as a backdrop.
+696|It's cooler early on.
+697|Free strolls and shows
+698|The fountain and light show on the lake in front of the towers, at night.
+699|Arrive early to find a spot.
+700|The fountain at Pavilion's entrance, with decorations that change for each festival.
+701|At Chinese New Year and Christmas it fills up with people taking photos.
+702|decorations
+703|The riverside walk lit up at night where the rivers meet.
+704|Best after sunset.
+705|For kids
+706|The planetarium, with a space exhibit and dome shows.
+707|Check the show times.
+708|An aquarium with thousands of animals and an underwater tunnel.
+709|Check when the animals are fed.
+710|A science museum with games for experimenting.
+711|It's out of the way: take an app ride.
+712|The national zoo, on the outskirts.
+713|It's big and hot: go early.
+714|An indoor amusement park inside a shopping mall.
+715|A good outing for a rainy afternoon.
+716|roller coaster
+717|A big water and amusement park in Subang Jaya.
+718|Bring a swimsuit and sunscreen; set aside the whole day.
+719|water park
+720|The open-air theme park in Genting Highlands.
+721|Buy your ticket in advance and check the forecast.
+722|Theatre, music and cinema
+723|The national theatre, with dance, music and plays.
+724|Check the listings first: there isn't a show every day.
+725|national theatre
+726|A performing arts centre on a site in Sentul, next to a park.
+727|Book an app ride for the way back.
+728|KLPac
+729|The Malaysian Philharmonic's concert hall, at the foot of the towers.
+730|There's a dress code: ask about it when booking.
+731|Sunset by the lake with the city skyline in the background.
+732|The local chain's cinemas in Bukit Bintang.
+733|Many films are shown in English with subtitles.
+734|Spa and relaxation
+735|The street is full of foot massage parlours.
+736|Agree on the price before you start.
+737|foot massage
+738|reflexology
+739|A cluster of spas inside the Starhill gallery.
+740|Starhill
+741|The spa of the historic Majestic hotel.
+742|Luxury spa high up.
+743|Arrive early to make the most of the facilities.
+744|A miniature city where kids play at having jobs.
+745|Designed for school-age children.
+746|Ice skating rink inside the Sunway Pyramid mall.
+747|Bring long socks and something warm.
+748|Ampang and Sri Petaling Line (LRT)
+749|Ampang and Sri Petaling
+750|Malaysia
+751|Tours and experiences
+752|Hostels and hotels
+753|Other neighbourhoods
+754|Farther from the centre
+755|For a day trip or an overnight stay.
+756|The essentials if you only have one day.
+757|Day 1 · morning
+758|Day 1 · afternoon
+759|Day 1 · evening
+760|Day 2 · morning
+761|Day 2 · afternoon
+762|Day 3 · morning
+763|Day 3 · afternoon
+764|Day 3 · evening
+765|The best without paying for tickets.
+766|A day designed for kids.
+767|Contactless bank card
+768|Travel with insurance that covers medical care.
+769|ATMs
+770|Eating like a local
+771|Shoes
+772|Climate and water
+773|Traffic drives on the left
+774|Metro
+775|Street food
+776|Temples
+777|Official transport website
+778|Metro lines
+779|Avis
+780|Europcar
+781|For eating out
+782|Food delivery.
+783|To translate
+784|To talk with people who don't speak your language: it translates what you say, texts and signs with the camera.
+785|⭐ Highlights of the week. Check their page before going.
+786|Thank you
+787|Goodbye
+788|Tourist information
+789|Hospitals
+790|Consulates
+791|Airports and stations
+792|In an emergency, call 999.
+793|Embassy of Argentina
+794|Embassy of Brazil
+795|Embassy of Chile
+796|Embassy of Spain
+797|Embassy of France
+798|Embassy of Germany
+799|Embassy of Italy
+800|Embassy of the United States
+801|British High Commission
+802|Embassy of Japan
+803|Embassy of Peru
+804|Embassy of Mexico
+805|Embassy of Colombia
+806|Embassy of Uruguay
+807|Emergencies: 999
+808|Grocery
+809|Kiosk
+810|Temples and mosques
+811|Museum buff
+812|Buy a travel eSIM or activate roaming
+813|Download this guide before leaving
+814|City classics
+815|Street eats
+816|Markets and fairs
+817|Day trips
+818|cafés
+819|January or February
+820|Chinese New Year
+821|Deepavali
+822|Words you will see
+823|Entrance and exit.
+824|Open and closed.
+825|Travel with insurance that covers medical care abroad.
+826|The guide includes verified places, each one located on the map.
+827|We use levels ($ to $$$$) instead of amounts because prices change often. In many places the level is an estimate, and this is stated.
+828|Viewpoints and skyscrapers
+829|Hindu temple
+830|modern art
+831|station
+832|art deco
+833|Parks and gardens
+834|Chinatown
+835|wooden houses
+836|Book well in advance.
+837|Michelin
+838|Order several dishes to share.
+839|On weekends it's best to book.
+840|Book for dinner.
+841|Indian cuisine
+842|Chinese cuisine
+843|Usually closed on Mondays.
+844|street food
+845|Bars and pubs
+846|Irish pub
+847|It's small: book ahead.
+848|cocktail bar
+849|brewery
+850|on foot
+851|sightseeing bus
+852|Book the workshop in advance.
+853|Cities and towns
+854|mountain
+855|cable car
+856|Hostels
+857|Hotels
+858|Ask for a room with a view.
+859|Luxury hotels
+860|Shopping malls
+861|electronic
+862|convenience store
+863|7-Eleven
+864|swimming
+865|Bring water and insect repellent.
+866|Amusement parks
+867|zoo
+868|indoors
+869|theme park
+870|Bring insect repellent.

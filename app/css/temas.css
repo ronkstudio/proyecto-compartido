@@ -874,6 +874,45 @@
   }
 }
 
+/* Kuala Lumpur (tarjeta #310): acero de las Petronas, selva y la estrella de ocho puntas. */
+:root[data-ciudad="kualalumpur"] {
+  --accent: #0c6a5f;
+  --accent-ink: #ffffff;
+  --bg: #f3f7f6;
+  --brand: #10292e;
+  --hero-bg: linear-gradient(165deg, #0a1a2b 0%, #123a4a 46%, #0f5a56 74%, #1c6b4a 100%);
+  --hero-glow: radial-gradient(circle, rgba(190, 235, 240, .34), rgba(190, 235, 240, 0) 66%);
+  --hero-motif: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='28' viewBox='0 0 28 28' fill='none' stroke='%23fff' stroke-width='1.1'%3E%3Cpath d='M7 7H21V21H7ZM14 4L24 14L14 24L4 14Z'/%3E%3C/svg%3E");
+  --hero-motif-op: .12;
+  --hero-motif-size: 28px 28px;
+  --hero-shadow: rgba(16, 41, 46, .3);
+  --ink: #132326;
+  --ink-2: #35494c;
+  --ink-3: #536769;
+  --line: #d8e4e2;
+  --radius: 18px;
+  --serif: "Outfit", "Segoe UI", sans-serif;
+  --shadow: 0 6px 18px rgba(16, 41, 46, .1);
+  --sun: #f2768f;
+  --sun-ink: #3d0612;
+  --surface: #ffffff;
+  --surface-2: #e5efed;
+}
+@media (prefers-color-scheme: dark) {
+  :root[data-ciudad="kualalumpur"] {
+    --accent: #5fd6c4;
+    --accent-ink: #04302a;
+    --bg: #0b1517;
+    --brand: #071012;
+    --ink: #e8f3f2;
+    --ink-2: #bfd2d0;
+    --ink-3: #91a8a7;
+    --line: #26383b;
+    --surface: #122023;
+    --surface-2: #1b2d30;
+  }
+}
+
 /* Detalles propios de algunas ciudades */
 /* Buenos Aires: la letra fileteada viene en un solo grosor; no se inventa negrita. */
 :root[data-ciudad="caba"] { font-synthesis: none; }

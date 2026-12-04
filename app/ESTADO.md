@@ -8,6 +8,7 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 
 ## Últimos cambios
 
+- 04/12 · #310 · Kuala Lumpur, ciudad 23: 214 lugares (imperdibles, comer, noche, hoteles, mercados, kioscos, supermercados, excursiones y deportes), niveles de precio completos, ayuda y consulados, 85 fotos, identidad visual e intro y los 8 idiomas.
 - 04/12 · #301 · Milán, ciudad 22: 222 lugares (imperdibles, comer, noche, hoteles, mercados, kioscos, supermercados, lagos y excursiones), niveles de precio completos, ayuda y consulados, 88 fotos, alertas de MeteoAlarm, diseño e intro propios y los 8 idiomas.
 - 03/12 · #306 · Bangkok: arreglada la pestaña Apps útiles, que daba error por una coma que faltaba.
 - 03/12 · #304 · Hoy en Nueva York suma los eventos públicos de los parques de la Ciudad (NYC Parks, datos abiertos: arte, historia, recorridos, naturaleza, fiestas), y los avisos automáticos suman los desfiles y carreras del día que cortan calles en Manhattan o Brooklyn. Todo se actualiza cada hora al publicar.
@@ -17,7 +18,6 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 - 03/12 · #284 · Ciudad de México, ciudad 20: 236 lugares con ubicación (imperdibles, comer, noche, hoteles, mercados, tiendas de abarrotes, supermercados, excursiones y deportes), 102 fotos revisadas, ayuda, embajadas, Info completa, identidad visual e intro y 8 idiomas.
 - 03/12 · #291 · Consulados que faltaban en Info > Ayuda: Dubái (embajadas en Abu Dabi y consulado de Italia), Nueva York, Singapur y Lisboa. Donde no se pudo verificar la dirección queda una búsqueda en el mapa.
 - 03/12 · #288 · Info completa en Seúl, Singapur, Dubái, Estambul y Nueva York: apps locales (Naver Map, Kakao T, Grab, Careem, BiTaksi, Curb…), agencias de alquiler y consejos para manejar, más aerolíneas y frases, teléfonos de emergencia revisados en webs oficiales (Estambul: el 112 es el número único), consejos contra estafas y calendario con 6 a 8 fiestas por ciudad. Todo en los 8 idiomas.
-- 03/12 · #287 · Las fichas de lugares ya no nombran la fuente: se sacó "Ubicación tomada de OpenStreetMap" y "(Wikipedia)" de 689 textos de Estambul, Dubái, Singapur, Seúl, Roma y Berlín, también en las traducciones. Los 27 que decían algo más se reescribieron a mano.
 
 ## Decidido
 
@@ -68,6 +68,7 @@ Todas tienen la misma estructura: lugares en 9 categorías, mapa con puntos de a
 | Ciudad de México (`cdmx`) | 236 | Agenda fija | `docs/fuentes-cdmx.md` | Fotos de 134 lugares; estaciones de metro; menos de 3 tours en $$, $$$ y $$$$; precios de varios locales estimados; celular real |
 | Hong Kong (`hongkong`) | 221 | Agenda fija | `docs/fuentes-hongkong.md` | Fotos de 97 lugares; estaciones de metro; precios estimados (varios bares y deportes salen solo del mapa); celular real |
 | Milán (`milan`) | 222 | Agenda fija | `docs/fuentes-milan.md` | Fotos de 88 lugares; precios estimados; consulados sin confirmar en sus webs; celular real |
+| Kuala Lumpur (`kualalumpur`) | 214 | Agenda fija | `docs/fuentes-kualalumpur.md` | Fotos de 129 lugares; niveles de precio estimados; meses de las fiestas lunares a confirmar cada año; celular real |
 
 La cantidad de lugares se contó el 19/11/2026 desde `data/` (lista `places` de cada ciudad). Las agendas automáticas las baja `.github/workflows/publicar-guia.yml` dos veces por día con los scripts de `herramientas/`. Solo Buenos Aires tiene las 6 capas de zonas del mapa.
 

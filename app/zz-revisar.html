@@ -30,7 +30,7 @@
   const cargar = src => new Promise(ok => { const s = document.createElement("script"); s.src = src; s.onload = ok; s.onerror = () => { R.global.push("No carga " + src); ok(); }; document.head.appendChild(s); });
   const R = { global: [], ciudades: {} };
   const PAISES = ["Argentina", "Brasil", "Chile", "Colombia", "España", "Italia", "México", "Perú", "Uruguay", "Estados Unidos"];
-  const ANFITRION = { caba: "Argentina", rio: "Brasil", bogota: "Colombia", madrid: "España", barcelona: "España", roma: "Italia", nuevayork: "Estados Unidos", estambul: "Turquía", dubai: "Emiratos Árabes Unidos", singapur: "Singapur", seul: "Corea del Sur", cdmx: "México", hongkong: "China", milan: "Italia" };
+  const ANFITRION = { caba: "Argentina", rio: "Brasil", bogota: "Colombia", madrid: "España", barcelona: "España", roma: "Italia", nuevayork: "Estados Unidos", estambul: "Turquía", dubai: "Emiratos Árabes Unidos", singapur: "Singapur", seul: "Corea del Sur", cdmx: "México", hongkong: "China", milan: "Italia", kualalumpur: "Malasia" };
   const FUENTE = /wikipedia|wikivoyage|wikidata|openstreetmap|según la fuente/i;
   const HORA = /\d{1,2}( ?h\b|:\d\d| de la)|\blas \d{1,2}\b(?! horas)|\bde \d{1,2} a \d{1,2}\b(?! (días|años|horas|°))/;
   const SALUD = /sin tacc|cel[ií]ac|gluten|\bvegan|\bvegetarian|kosher|halal|alerg|lactosa|remedio|medicament/i;

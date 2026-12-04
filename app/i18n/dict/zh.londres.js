@@ -231,7 +231,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Si el cajero o el lector de tarjetas te ofrece cobrarte en tu moneda, elegí pagar en libras.": "如果提款机或刷卡机问你要不要用本国货币结算，请选择用英镑支付。",
 "Tarjeta sin contacto, tope diario y Oyster": "非接触式银行卡、每日封顶和 Oyster 卡",
 "Transport for London": "Transport for London",
-"Sitio oficial del transporte": "交通官方网站",
 "Tarjeta sin contacto y Oyster": "非接触式银行卡和 Oyster 卡",
 "Lo más fácil es pagar todo con la tarjeta del banco sin contacto o el celular: es lo mismo que la Oyster y tiene tope diario y semanal.": "最简单的是全部用非接触式银行卡或手机付款：和 Oyster 卡一样，还有每日和每周封顶。",
 "Usá siempre la misma tarjeta, y una por persona.": "始终用同一张卡，每人一张。",
