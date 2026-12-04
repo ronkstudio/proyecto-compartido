@@ -109,7 +109,7 @@ window.CITY_DATA.santiago = {
     { n: "133", t: "Carabineros: policía" },
     { n: "131", t: "Ambulancia (SAMU)" },
     { n: "132", t: "Bomberos" },
-    { n: "134", t: "PDI: Policía de Investigaciones" }
+    { n: "130", t: "CONAF: incendios forestales" }
   ],
   safety: [
     { icon: "👜", title: "Carteristas", tone: "warn", items: [
