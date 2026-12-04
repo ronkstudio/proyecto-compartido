@@ -84,3 +84,12 @@ De dónde sale cada dato de Ámsterdam en la guía. Revisado el 18/11/2026.
 ## Kioscos, almacenes y supermercados (tarjeta #265, 4/12/2026)
 
 Salen de OpenStreetMap (buscador Nominatim, comercios con shop=convenience, kiosk y supermarket) alrededor de las zonas turísticas de la guía. Se eligieron los que tienen nombre y dirección, se dejaron afuera puestos de diarios, mayoristas y comercios especializados (carnicerías, vinotecas, dietéticas). No se escriben horarios: los que en OpenStreetMap figuran abiertos hasta tarde llevan el consejo de confirmar el horario en Google Maps.
+
+## Opciones por precio (tarjeta #344, 4/12/2026)
+
+Se sumaron 7 lugares y tres pasaron a gratis (Volendam, Marken y Noordermarkt: pasear por el pueblo o el mercado no cuesta).
+
+- Datos y funcionamiento (webs leídas el 4/12/2026): pianolamuseum.online, okura.nl/ciel-bleu, gassan.com/tours (visita gratis), amsterdamjewelcruises.com, royalcoster.com, rialtofilm.nl. Wikivoyage (fichas de Ámsterdam) para los montos de referencia de la pianola, el cine y el hotel.
+- Ubicación: OpenStreetMap (Nominatim).
+- Niveles: gratis, la visita de Gassan; $, pianola y Rialto; $$, citizenM; $$$$, Ciel Bleu (alta cocina), Jewel Cruises (cena a bordo) y Royal Coster (joyas).
+- Siguen con menos de 3 (se buscó en Wikivoyage): noche gratis y $$$$; tours gratis, $ y $$$$; excursiones $$$ y $$$$; compras $$$$; deporte $$, $$$ y $$$$; entretenimiento gratis, $ y $$$$.
