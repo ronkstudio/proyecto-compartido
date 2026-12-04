@@ -8,6 +8,7 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 
 ## Últimos cambios
 
+- 04/12 · #347 · Barcelona: 20 lugares más para completar niveles de precio (plazas y paseos de noche, pueblos, mercados, tiendas de lujo, golf, velero, globo y un hotel). Quedan niveles sin completar por falta de fuente.
 - 04/12 · #344 · Ámsterdam: 7 lugares más para completar niveles de precio (museo de pianolas, visita gratis a una fábrica de diamantes, cena en barco, un restaurante de alta cocina, un cine, un hotel y una joyería). Tres pueblos y un mercado pasan a gratis. Quedan niveles sin completar por falta de fuente.
 - 04/12 · #342 · Bogotá: 5 lugares más para completar niveles de precio (pueblos de Boyacá, Casa Terracota y un hotel). Quedan niveles sin completar; solo se buscó en Wikivoyage.
 - 04/12 · #337 · Estaciones de metro, tren y tranvía en Estambul, Dubái, Singapur, Seúl, Ciudad de México y Hong Kong: la ficha de cada lugar ya muestra la estación más cercana.
@@ -17,7 +18,6 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 - 04/12 · #331 · Tokio: 14 lugares más para completar niveles de precio (anguila, un hotel, mercados y calles gratis, joyerías, un bar en altura, visitas guiadas gratis, un parque de diversiones y boxeo). Quedan niveles sin completar por falta de fuente.
 - 04/12 · #329 · Lisboa: 12 lugares más para completar niveles de precio (comida de alta cocina, calles de noche gratis, tours, un hotel, compras y golf). Quedan niveles sin completar por falta de fuente.
 - 04/12 · #265 · Kioscos, almacenes y supermercados en Berlín, París, Roma, Madrid, Barcelona, Ámsterdam, Río, Bogotá, Lisboa, Tokio, Pekín y Buenos Aires (Centro, San Telmo, Palermo, Recoleta, Puerto Madero): 6 y 5 por ciudad en las zonas turísticas, de OpenStreetMap, para comprar algo a la noche o cosas para cocinar. Con esto las 29 ciudades los tienen.
-- 04/12 · #326 · Londres: opciones en más niveles de precio (excursiones, tours, noche, deportes, planes con chicos), 6 almacenes y 5 supermercados; de 167 a 208 lugares. Quedan algunos niveles sin completar por falta de fuente.
 
 ## Decidido
 
@@ -51,7 +51,7 @@ Todas tienen la misma estructura: lugares en 9 categorías, mapa con puntos de a
 | París | 249 | Agenda oficial automática + agenda fija | — | Capas de zonas; fotos; el pago con tarjeta en el metro sale de la prensa |
 | Roma | 245 | Agenda fija (no hay agenda oficial legible) | `docs/fuentes-roma.md` | Capas de zonas; fotos de comida y noche |
 | Madrid | 208 | Agenda oficial automática + agenda fija | `docs/fuentes-madrid.md` | Fotos; pocos sin TACC con fuente; revisar las horas gratis de los museos cada temporada |
-| Barcelona | 214 | Agenda oficial automática + agenda fija | `docs/fuentes-barcelona.md` | Fotos; revisar las horas gratis de los museos cada temporada |
+| Barcelona | 245 | Agenda oficial automática + agenda fija | `docs/fuentes-barcelona.md` | Fotos; revisar las horas gratis de los museos cada temporada |
 | Ámsterdam | 204 | Agenda fija (la oficial terminó en 2022) | `docs/fuentes-amsterdam.md` | Fotos; confirmar que los restaurantes sigan abiertos; dirección del servicio de ayuda al turista (ATAS) |
 | Río de Janeiro | 177 | Agenda fija | `docs/fuentes-rio.md` | Fotos; fuente oficial de los días de samba de la Pedra do Sal |
 | Bogotá | 137 | Agenda fija | `docs/fuentes-bogota.md` | Fotos (casi no hay libres); ubicaciones por grilla aproximadas (~200 m); más embajadas |
