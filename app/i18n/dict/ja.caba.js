@@ -1104,7 +1104,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Porciones grandes: se puede compartir.": "量が多いのでシェアできます。",
 "Los domingos suele haber asado al mediodía.": "日曜のお昼はたいていアサードがあります。",
 "Para una comida larga y tranquila.": "ゆっくりくつろいで食事したいときに。",
-"Avisá cuánto picante querés.": "辛さの好みを伝えて。",
 "Suele haber espera a la noche.": "夜はたいてい待ち時間あり。",
 "Está a pasos del Cementerio de la Recoleta.": "レコレータ墓地からすぐ。",
 "Se puede tomar el helado sentado en el salón.": "店内に座ってアイスを食べられます。",

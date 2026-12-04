@@ -378,7 +378,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Bar en la terraza del edificio H Zentre, con vista al puerto.": "Bar auf der Dachterrasse des H Zentre mit Blick auf den Hafen.",
 "bar en altura": "Rooftop-Bar",
 "La coctelería del hotel Four Seasons, muy reconocida en las listas de bares de Asia.": "Die Cocktailbar des Hotels Four Seasons, in den asiatischen Barrankings hoch angesehen.",
-"Reservá si vas en grupo.": "Reserviere, wenn ihr als Gruppe kommt.",
 "El bar de jazz del hotel Rosewood, con música en vivo.": "Die Jazzbar des Hotels Rosewood mit Livemusik.",
 "Es solo para mayores de 18.": "Zutritt erst ab 18.",
 "Un bar en Central y Sheung Wan, sobre Wing Wah Lane para tomar algo de noche.": "Eine Bar in Central und Sheung Wan, in der Wing Wah Lane, für einen Drink am Abend.",

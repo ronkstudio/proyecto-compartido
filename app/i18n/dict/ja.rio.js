@@ -110,7 +110,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Ojo con las distancias": "距離に注意",
 "La ciudad es larga: entre el Centro e Ipanema conviene ir en metro.": "街は細長いので、セントロとイパネマの間は地下鉄が便利です。",
 "Policía Militar (emergencias)": "軍警察（緊急）",
-"Ambulancia (SAMU)": "救急車（SAMU）",
 "Bomberos y rescate en el mar": "消防と海難救助",
 "DEAT: comisaría de apoyo al turista, en Leblon": "DEAT：観光客向け警察署（レブロン）",
 "BPTUR: policía de zonas turísticas, en Copacabana": "BPTUR：観光地区警察（コパカバーナ）",

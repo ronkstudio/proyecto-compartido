@@ -1025,3 +1025,47 @@
   }
 }
 :root[data-ciudad="viena"] { font-synthesis: none; }
+
+/* Santiago de Chile (tarjeta #316): azul pizarra de la cordillera, cobre y el rosa del atardecer sobre la nieve. */
+:root[data-ciudad="santiago"] {
+  --accent: #9a4a1c;
+  --accent-ink: #ffffff;
+  --bg: #f7f8fa;
+  --brand: #1d2f4a;
+  --hero-bg: linear-gradient(170deg, #16243b 0%, #2c4468 46%, #5a527a 76%, #8c4f66 100%);
+  --hero-glow: radial-gradient(circle, rgba(250, 214, 200, .30), rgba(250, 214, 200, 0) 64%);
+  --hero-motif: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='40' viewBox='0 0 80 40' fill='none' stroke='%23fff' stroke-width='1.2' stroke-linejoin='round'%3E%3Cpath d='M0 34L18 12L28 24L44 4L62 28L70 18L80 34M38 12l4 4 3-3 5 5'/%3E%3C/svg%3E");
+  --hero-motif-op: .14;
+  --hero-motif-size: 80px 40px;
+  --hero-shadow: rgba(29, 47, 74, .30);
+  --ink: #17202e;
+  --ink-2: #414c5e;
+  --ink-3: #5f6a7c;
+  --line: #e0e4ec;
+  --radius: 10px;
+  --serif: "Domine", Georgia, serif;
+  --shadow: 0 1px 2px rgba(29, 47, 74, .10), 0 6px 18px rgba(29, 47, 74, .08);
+  --sun: #f6cdbd;
+  --sun-ink: #3d1d2a;
+  --surface: #ffffff;
+  --surface-2: #eceff5;
+}
+@media (prefers-color-scheme: dark) {
+  :root[data-ciudad="santiago"] {
+    --accent: #f0a878;
+    --accent-ink: #2e1406;
+    --bg: #0d121c;
+    --brand: #0a111f;
+    --hero-bg: linear-gradient(170deg, #070c16 0%, #152238 46%, #2e2a46 76%, #4a2a3a 100%);
+    --hero-glow: radial-gradient(circle, rgba(250, 214, 200, .22), rgba(250, 214, 200, 0) 64%);
+    --hero-shadow: rgba(0, 0, 0, .5);
+    --ink: #eaeef5;
+    --ink-2: #c3cbd8;
+    --ink-3: #98a2b4;
+    --line: #28324a;
+    --shadow: 0 1px 2px rgba(0, 0, 0, .4), 0 8px 22px rgba(0, 0, 0, .35);
+    --surface: #151c2a;
+    --surface-2: #1e2739;
+  }
+}
+:root[data-ciudad="santiago"] { font-synthesis: none; }

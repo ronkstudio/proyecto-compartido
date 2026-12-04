@@ -497,7 +497,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El gran teatro de la ciudad, con orquestas, ópera y danza internacional.": "城市大剧院，有管弦乐、歌剧和国际舞蹈。",
 "Queda en el norte: volvé en app.": "在北部：回程叫车。",
 "Un teatro independiente con obras colombianas e internacionales.": "独立剧院，上演哥伦比亚和国际剧目。",
-"Mirá la cartelera.": "看看演出单。",
 "Un teatro con comedias y musicales populares.": "上演大众喜剧和音乐剧的剧院。",
 "El centro de cine de la ciudad, con películas de autor y muestras.": "城市电影中心，放映艺术电影，举办影展。",
 "Las funciones son baratas.": "票价便宜。",

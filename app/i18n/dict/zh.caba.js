@@ -1104,7 +1104,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Porciones grandes: se puede compartir.": "分量大：可以分着吃。",
 "Los domingos suele haber asado al mediodía.": "周日中午通常有阿萨多烤肉。",
 "Para una comida larga y tranquila.": "适合慢慢吃一顿悠闲的饭。",
-"Avisá cuánto picante querés.": "说一下你想要多辣。",
 "Suele haber espera a la noche.": "晚上通常要等位。",
 "Está a pasos del Cementerio de la Recoleta.": "离雷科莱塔墓园几步路。",
 "Se puede tomar el helado sentado en el salón.": "可以坐在店里吃冰淇淋。",

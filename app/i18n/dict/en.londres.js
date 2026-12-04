@@ -257,7 +257,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Perdón (se dice todo el tiempo)": "Sorry (people say it all the time)",
 "Disculpe, para pasar o para llamar la atención": "Excuse me, to get past or to get someone's attention",
 "Una pinta de cerveza ale, por favor": "A pint of ale, please",
-"¿Me trae la cuenta, por favor?": "Could I have the bill, please?",
 "Cuidado con el espacio entre el tren y el andén (lo vas a escuchar en el metro)": "Mind the gap between the train and the platform (you'll hear it on the Tube)",
 "🛂 La autorización de viaje (ETA) que hay que sacar antes de llegar": "🛂 The travel authorisation (ETA) you need before arriving",
 "💳 Cómo pagar el metro y los colectivos con tu tarjeta": "💳 How to pay for the Tube and buses with your card",

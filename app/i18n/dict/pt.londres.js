@@ -257,7 +257,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Perdón (se dice todo el tiempo)": "Desculpe (diz-se o tempo todo)",
 "Disculpe, para pasar o para llamar la atención": "Com licença, para passar ou para chamar a atenção",
 "Una pinta de cerveza ale, por favor": "Uma pint de cerveja ale, por favor",
-"¿Me trae la cuenta, por favor?": "A conta, por favor?",
 "Cuidado con el espacio entre el tren y el andén (lo vas a escuchar en el metro)": "Cuidado com o espaço entre o trem e a plataforma (você vai ouvir no metrô)",
 "🛂 La autorización de viaje (ETA) que hay que sacar antes de llegar": "🛂 A autorização de viagem (ETA) que é preciso tirar antes de chegar",
 "💳 Cómo pagar el metro y los colectivos con tu tarjeta": "💳 Como pagar o metrô e os ônibus com seu cartão",

@@ -1104,7 +1104,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Porciones grandes: se puede compartir.": "Large portions: you can share.",
 "Los domingos suele haber asado al mediodía.": "On Sundays there's usually a barbecue at lunchtime.",
 "Para una comida larga y tranquila.": "For a long, relaxed meal.",
-"Avisá cuánto picante querés.": "Say how spicy you want it.",
 "Suele haber espera a la noche.": "There's usually a wait in the evening.",
 "Está a pasos del Cementerio de la Recoleta.": "Steps from the Recoleta Cemetery.",
 "Se puede tomar el helado sentado en el salón.": "You can eat your ice cream sitting inside.",
