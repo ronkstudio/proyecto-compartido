@@ -1936,6 +1936,7 @@ window.I18N_FULL = {
 "comida japonesa": "japanisches Essen",
 "Cocina tradicional": "Traditionelle Küche",
 "neón": "Neon",
+"Llevá el pasaporte.": "Nimm deinen Pass mit.",
 "Andá bien vestido.": "Zieh dich schick an.",
 "Experiencia": "Erlebnis",
 "Reservá el taller antes.": "Reservier den Workshop vorher.",

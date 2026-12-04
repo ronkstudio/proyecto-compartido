@@ -1936,6 +1936,7 @@ window.I18N_FULL = {
 "comida japonesa": "日本料理",
 "Cocina tradicional": "传统料理",
 "neón": "霓虹",
+"Llevá el pasaporte.": "带上护照。",
 "Andá bien vestido.": "注意着装。",
 "Experiencia": "体验",
 "Reservá el taller antes.": "提前预约体验课。",
