@@ -709,142 +709,145 @@
 709|Consultez l'agenda sur leur site.
 710|La grande sculpture en bronze réalisée d'après un projet de Léonard, à l'hippodrome.
 711|À combiner avec San Siro.
-712|Visites et expériences
-713|Auberges de jeunesse et hôtels
-714|Centre historique
-715|L'essentiel si vous n'avez qu'une journée.
-716|Jour 1 · matin
-717|Jour 1 · après-midi
-718|Jour 1 · soir
-719|Jour 2 · matin
-720|Jour 2 · après-midi
-721|Jour 3 · matin
-722|Jour 3 · après-midi
-723|Jour 3 · soir
-724|Le meilleur sans payer d'entrées.
-725|Une journée pensée pour les enfants.
-726|Billets et pass
-727|Métro
-728|Urgences (numéro unique européen)
-729|Police
-730|Ambulance
-731|Violences faites aux femmes
-732|Le plus courant : les pickpockets
-733|Euro (EUR).
-734|Le couvert
-735|Distributeurs
-736|Aperitivo
-737|Églises
-738|Lundis
-739|Climat et eau
-740|Été
-741|Hiver
-742|Pas de station à proximité : mieux vaut aller à pied, en bus ou en tram
-743|Ex. : ITA Airways, Iberia, Ryanair…
-744|Glace
-745|Trains vers le centre
-746|Site officiel de l'aéroport
-747|Carte SIM prépayée, activée aux bornes des boutiques
-748|En Italie, on vous demande votre passeport pour activer une carte SIM.
-749|Beaucoup de bars et de musées ont le Wi-Fi gratuit.
-750|On peut presque tout payer par carte, y compris sans contact.
-751|Retirez de l'argent aux distributeurs des banques (Bancomat) : les distributeurs isolés des zones touristiques prennent plus de frais.
-752|Si le distributeur ou le terminal de paiement propose de vous débiter dans votre devise, choisissez de payer en euros.
-753|Tickets, forfaits et comment se déplacer
-754|Lignes de métro
-755|Dans le métro, les bus et les trams, vous pouvez payer en approchant votre carte sans contact : inutile d'acheter un billet.
-756|Tickets, métro, taxis
-757|Hertz
-758|Avis
-759|Europcar
-760|Sixt
-761|Si votre permis n'est pas de l'Union européenne, en Italie vous devez aussi avoir le permis international ou une traduction officielle.
-762|Les autoroutes sont à péage : on paie à la sortie, par carte ou en espèces.
-763|Itinéraires en métro, bus et tram, avec horaires en temps réel.
-764|Pour commander des taxis officiels.
-765|Taxis et voitures avec chauffeur, avec prix estimé.
-766|Taxis et voitures avec chauffeur. Vous voyez le prix avant de commander.
-767|Trains rapides et régionaux dans toute l'Italie : horaires, billets et retards.
-768|Trains à grande vitesse vers les grandes villes d'Italie : horaires et billets.
-769|Pour manger
-770|Réservations au restaurant, parfois avec réduction.
-771|Livraison de repas.
-772|Pour traduire
-773|Pour parler avec ceux qui ne parlent pas votre langue : traduit ce que vous dites, les textes et les panneaux avec l'appareil photo.
-774|Actualités du service, travaux et grèves (sciopero). En italien et en anglais.
-775|Grèves (sciopero) et manifestations (manifestazione) dans l'actualité du jour.
-776|⭐ Les temps forts de la semaine. Vérifiez sur leur page avant d'y aller.
-777|Salutation en entrant dans un commerce (l'après-midi, « Buonasera »)
-778|Au comptoir : c'est un expresso
-779|💳 Comment payer et ce qu'est le couvert
-780|🎫 Comment payer le métro et le bus par carte
-781|Information touristique
-782|Hôpitaux
-783|Consulats
-784|Aéroports et gares
-785|Consulat d'Argentine
-786|Consulat du Brésil
-787|Consulat du Chili
-788|Consulat d'Espagne
-789|Consulat de France
-790|Consulat d'Allemagne
-791|Consulat du Royaume-Uni
-792|Consulat du Canada
-793|Consulat du Japon
-794|Consulat du Pérou
-795|Consulat du Mexique
-796|Consulat de Colombie
-797|Consulat d'Uruguay
-798|Urgences : 112
-799|Pharmacies de garde
-800|Rat de musée
-801|Gelato
-802|2 glaciers
-803|Adaptateur de prise type F ou L (230 V)
-804|Acheter une eSIM de voyage ou activer l'itinérance
-805|Télécharger ce guide avant de partir
-806|Emporter un foulard pour entrer dans les églises les épaules couvertes
-807|Les classiques de la ville
-808|Excursions d'une journée
-809|6 janvier
-810|Février ou mars
-811|Fashion Week
-812|Fin juin
-813|Mots que vous allez voir
-814|Entrata · Uscita
-815|Entrée et sortie.
-816|Aperto · Chiuso
-817|Ouvert et fermé.
-818|Binario
-819|Quai, dans les gares.
-820|Sciopero
-821|Grève : si vous le voyez dans les transports, vérifiez comment vous déplacer ce jour-là.
-822|Voyagez avec une assurance qui couvre les soins médicaux à l'étranger.
-823|Le guide comprend des lieux vérifiés, chacun situé sur la carte.
-824|Nous utilisons des niveaux ($ à $$$$) plutôt que des montants, car les prix changent souvent. Dans beaucoup d'endroits, le niveau est une estimation, et c'est indiqué.
-825|gothique
-826|art contemporain
-827|Parcs et monuments
-828|archéologie
-829|Réservez.
-830|Pizza
-831|Réservez longtemps à l'avance.
-832|Habillez-vous bien.
-833|Prenez votre billet à l'avance.
-834|Consultez la programmation sur leur site.
-835|Balades et circuits
-836|à pied
-837|tramway
-838|visite guidée
-839|montagne
-840|Auberges de jeunesse
-841|Hôtels
-842|Marchés et foires
-843|épicerie
-844|sports nautiques
-845|historique
-846|Emportez de l'eau.
-847|musique classique
-848|Cherchez les séances en version originale.
-849|Formule 1
-850|parc d'attractions
+712|Apéritif et soirées
+713|De Amicis
+714|De Angeli
+715|Visites et expériences
+716|Auberges de jeunesse et hôtels
+717|Centre historique
+718|L'essentiel si vous n'avez qu'une journée.
+719|Jour 1 · matin
+720|Jour 1 · après-midi
+721|Jour 1 · soir
+722|Jour 2 · matin
+723|Jour 2 · après-midi
+724|Jour 3 · matin
+725|Jour 3 · après-midi
+726|Jour 3 · soir
+727|Le meilleur sans payer d'entrées.
+728|Une journée pensée pour les enfants.
+729|Billets et pass
+730|Métro
+731|Urgences (numéro unique européen)
+732|Police
+733|Ambulance
+734|Violences faites aux femmes
+735|Le plus courant : les pickpockets
+736|Euro (EUR).
+737|Le couvert
+738|Distributeurs
+739|Aperitivo
+740|Églises
+741|Lundis
+742|Climat et eau
+743|Été
+744|Hiver
+745|Pas de station à proximité : mieux vaut aller à pied, en bus ou en tram
+746|Ex. : ITA Airways, Iberia, Ryanair…
+747|Glace
+748|Trains vers le centre
+749|Site officiel de l'aéroport
+750|Carte SIM prépayée, activée aux bornes des boutiques
+751|En Italie, on vous demande votre passeport pour activer une carte SIM.
+752|Beaucoup de bars et de musées ont le Wi-Fi gratuit.
+753|On peut presque tout payer par carte, y compris sans contact.
+754|Retirez de l'argent aux distributeurs des banques (Bancomat) : les distributeurs isolés des zones touristiques prennent plus de frais.
+755|Si le distributeur ou le terminal de paiement propose de vous débiter dans votre devise, choisissez de payer en euros.
+756|Tickets, forfaits et comment se déplacer
+757|Lignes de métro
+758|Dans le métro, les bus et les trams, vous pouvez payer en approchant votre carte sans contact : inutile d'acheter un billet.
+759|Tickets, métro, taxis
+760|Hertz
+761|Avis
+762|Europcar
+763|Sixt
+764|Si votre permis n'est pas de l'Union européenne, en Italie vous devez aussi avoir le permis international ou une traduction officielle.
+765|Les autoroutes sont à péage : on paie à la sortie, par carte ou en espèces.
+766|Itinéraires en métro, bus et tram, avec horaires en temps réel.
+767|Pour commander des taxis officiels.
+768|Taxis et voitures avec chauffeur, avec prix estimé.
+769|Taxis et voitures avec chauffeur. Vous voyez le prix avant de commander.
+770|Trains rapides et régionaux dans toute l'Italie : horaires, billets et retards.
+771|Trains à grande vitesse vers les grandes villes d'Italie : horaires et billets.
+772|Pour manger
+773|Réservations au restaurant, parfois avec réduction.
+774|Livraison de repas.
+775|Pour traduire
+776|Pour parler avec ceux qui ne parlent pas votre langue : traduit ce que vous dites, les textes et les panneaux avec l'appareil photo.
+777|Actualités du service, travaux et grèves (sciopero). En italien et en anglais.
+778|Grèves (sciopero) et manifestations (manifestazione) dans l'actualité du jour.
+779|⭐ Les temps forts de la semaine. Vérifiez sur leur page avant d'y aller.
+780|Salutation en entrant dans un commerce (l'après-midi, « Buonasera »)
+781|Au comptoir : c'est un expresso
+782|💳 Comment payer et ce qu'est le couvert
+783|🎫 Comment payer le métro et le bus par carte
+784|Information touristique
+785|Hôpitaux
+786|Consulats
+787|Aéroports et gares
+788|Consulat d'Argentine
+789|Consulat du Brésil
+790|Consulat du Chili
+791|Consulat d'Espagne
+792|Consulat de France
+793|Consulat d'Allemagne
+794|Consulat du Royaume-Uni
+795|Consulat du Canada
+796|Consulat du Japon
+797|Consulat du Pérou
+798|Consulat du Mexique
+799|Consulat de Colombie
+800|Consulat d'Uruguay
+801|Urgences : 112
+802|Pharmacies de garde
+803|Rat de musée
+804|Gelato
+805|2 glaciers
+806|Adaptateur de prise type F ou L (230 V)
+807|Acheter une eSIM de voyage ou activer l'itinérance
+808|Télécharger ce guide avant de partir
+809|Emporter un foulard pour entrer dans les églises les épaules couvertes
+810|Les classiques de la ville
+811|Excursions d'une journée
+812|6 janvier
+813|Février ou mars
+814|Fashion Week
+815|Fin juin
+816|Mots que vous allez voir
+817|Entrata · Uscita
+818|Entrée et sortie.
+819|Aperto · Chiuso
+820|Ouvert et fermé.
+821|Binario
+822|Quai, dans les gares.
+823|Sciopero
+824|Grève : si vous le voyez dans les transports, vérifiez comment vous déplacer ce jour-là.
+825|Voyagez avec une assurance qui couvre les soins médicaux à l'étranger.
+826|Le guide comprend des lieux vérifiés, chacun situé sur la carte.
+827|Nous utilisons des niveaux ($ à $$$$) plutôt que des montants, car les prix changent souvent. Dans beaucoup d'endroits, le niveau est une estimation, et c'est indiqué.
+828|gothique
+829|art contemporain
+830|Parcs et monuments
+831|archéologie
+832|Réservez.
+833|Pizza
+834|Réservez longtemps à l'avance.
+835|Habillez-vous bien.
+836|Prenez votre billet à l'avance.
+837|Consultez la programmation sur leur site.
+838|Balades et circuits
+839|à pied
+840|tramway
+841|visite guidée
+842|montagne
+843|Auberges de jeunesse
+844|Hôtels
+845|Marchés et foires
+846|épicerie
+847|sports nautiques
+848|historique
+849|Emportez de l'eau.
+850|musique classique
+851|Cherchez les séances en version originale.
+852|Formule 1
+853|parc d'attractions

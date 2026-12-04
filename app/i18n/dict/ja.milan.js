@@ -655,5 +655,8 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un parque moderno de Porta Nuova con actividades al aire libre.": "屋外アクティビティがあるポルタ・ヌオーヴァの現代的な公園。",
 "Mirá la agenda en su web.": "日程は公式サイトで確認を。",
 "La gran escultura de bronce hecha según un proyecto de Leonardo, en el hipódromo.": "競馬場にある、レオナルドの構想に基づく巨大なブロンズ像。",
-"Combinalo con San Siro.": "サン・シーロと合わせて訪れて。"
+"Combinalo con San Siro.": "サン・シーロと合わせて訪れて。",
+"Aperitivo y noche": "アペリティーボと夜遊び",
+"De Amicis": "De Amicis",
+"De Angeli": "De Angeli"
 });

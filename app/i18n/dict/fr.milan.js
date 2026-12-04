@@ -655,5 +655,8 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un parque moderno de Porta Nuova con actividades al aire libre.": "Un parc moderne de Porta Nuova avec des activités en plein air.",
 "Mirá la agenda en su web.": "Consultez l'agenda sur leur site.",
 "La gran escultura de bronce hecha según un proyecto de Leonardo, en el hipódromo.": "La grande sculpture en bronze réalisée d'après un projet de Léonard, à l'hippodrome.",
-"Combinalo con San Siro.": "À combiner avec San Siro."
+"Combinalo con San Siro.": "À combiner avec San Siro.",
+"Aperitivo y noche": "Apéritif et soirées",
+"De Amicis": "De Amicis",
+"De Angeli": "De Angeli"
 });

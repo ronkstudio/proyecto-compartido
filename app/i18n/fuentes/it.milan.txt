@@ -709,142 +709,145 @@
 709|Guarda il calendario sul sito.
 710|La grande scultura in bronzo realizzata da un progetto di Leonardo, all'ippodromo.
 711|Abbinalo a San Siro.
-712|Tour ed esperienze
-713|Ostelli e hotel
-714|Centro storico
-715|L'essenziale se hai una sola giornata.
-716|Giorno 1 · mattina
-717|Giorno 1 · pomeriggio
-718|Giorno 1 · sera
-719|Giorno 2 · mattina
-720|Giorno 2 · pomeriggio
-721|Giorno 3 · mattina
-722|Giorno 3 · pomeriggio
-723|Giorno 3 · sera
-724|Il meglio senza spendere in biglietti.
-725|Una giornata pensata per i bambini.
-726|Biglietti e abbonamenti
-727|Metro
-728|Emergenze (numero unico europeo)
-729|Polizia
-730|Ambulanza
-731|Violenza contro le donne
-732|La cosa più comune: i borseggiatori
-733|Euro (EUR).
-734|Il coperto
-735|Sportelli bancomat
-736|Aperitivo
-737|Chiese
-738|Lunedì
-739|Clima e acqua
-740|Estate
-741|Inverno
-742|Nessuna stazione vicina: meglio a piedi, in autobus o in tram
-743|Es.: ITA Airways, Iberia, Ryanair…
-744|Gelato
-745|Treni per il centro
-746|Sito ufficiale dell'aeroporto
-747|SIM prepagata, si attiva alle macchinette nei negozi
-748|In Italia, per attivare una SIM chiedono il passaporto.
-749|Molti bar e musei hanno il Wi-Fi gratuito.
-750|Con la carta puoi pagare quasi tutto, anche contactless.
-751|Preleva agli sportelli delle banche (Bancomat): gli sportelli isolati nelle zone turistiche costano di più.
-752|Se lo sportello o il POS ti propone l'addebito nella tua valuta, scegli di pagare in euro.
-753|Biglietti, abbonamenti e come muoversi
-754|Linee della metro
-755|In metro, sugli autobus e sui tram puoi pagare avvicinando la carta contactless: non serve comprare il biglietto.
-756|Biglietti, metro, taxi
-757|Hertz
-758|Avis
-759|Europcar
-760|Sixt
-761|Se la tua patente non è dell'Unione Europea, in Italia devi avere anche il permesso internazionale di guida o una traduzione ufficiale.
-762|Le autostrade sono a pedaggio: si paga all'uscita, con carta o in contanti.
-763|Percorsi in metro, autobus e tram, con orari in tempo reale.
-764|Per chiamare taxi ufficiali.
-765|Taxi e auto con conducente, con prezzo stimato.
-766|Taxi e auto con conducente. Vedi il prezzo prima di ordinare.
-767|Treni veloci e regionali in tutta Italia: orari, biglietti e ritardi.
-768|Treni veloci per le grandi città italiane: orari e biglietti.
-769|Per mangiare
-770|Prenotazioni al ristorante, a volte con sconto.
-771|Cibo a domicilio.
-772|Per tradurre
-773|Per parlare con chi non parla la tua lingua: traduce quello che dici, testi e cartelli con la fotocamera.
-774|Notizie sul servizio, lavori e scioperi. In italiano e inglese.
-775|Scioperi e manifestazioni nelle notizie del giorno.
-776|⭐ In evidenza questa settimana. Verifica sulla loro pagina prima di andare.
-777|Saluto entrando in qualsiasi negozio (il pomeriggio, "Buonasera")
-778|Al banco: è un espresso
-779|💳 Come pagare e cos'è il coperto
-780|🎫 Come pagare metro e autobus con la carta
-781|Informazioni turistiche
-782|Ospedali
-783|Consolati
-784|Aeroporti e stazioni
-785|Consolato dell'Argentina
-786|Consolato del Brasile
-787|Consolato del Cile
-788|Consolato di Spagna
-789|Consolato di Francia
-790|Consolato di Germania
-791|Consolato del Regno Unito
-792|Consolato del Canada
-793|Consolato del Giappone
-794|Consolato del Perù
-795|Consolato del Messico
-796|Consolato della Colombia
-797|Consolato dell'Uruguay
-798|Emergenze: 112
-799|Farmacie di turno
-800|Topo da museo
-801|Gelato
-802|2 gelaterie
-803|Adattatore per prese tipo F o L (230 V)
-804|Comprare una eSIM da viaggio o attivare il roaming
-805|Scaricare questa guida prima di partire
-806|Portare un foulard per entrare in chiesa con le spalle coperte
-807|I classici della città
-808|Gite di un giorno
-809|6 gennaio
-810|Febbraio o marzo
-811|Settimana della Moda
-812|Fine giugno
-813|Parole che vedrai
-814|Entrata · Uscita
-815|Entrata e uscita.
-816|Aperto · Chiuso
-817|Aperto e chiuso.
-818|Binario
-819|Binario, nelle stazioni ferroviarie.
-820|Sciopero
-821|Sciopero: se lo vedi sui mezzi, controlla come spostarti quel giorno.
-822|Viaggia con un'assicurazione che copra le cure mediche all'estero.
-823|La guida include luoghi verificati, ognuno indicato sulla mappa.
-824|Usiamo livelli ($ - $$$$) invece di importi perché i prezzi cambiano spesso. In molti luoghi il livello è una stima, e viene indicato.
-825|gotico
-826|arte contemporanea
-827|Parchi e monumenti
-828|archeologia
-829|Prenota.
-830|Pizza
-831|Prenota con molto anticipo.
-832|Vestiti bene.
-833|Compra il biglietto in anticipo.
-834|Guarda il programma sul suo sito.
-835|Passeggiate e tour
-836|a piedi
-837|tram
-838|visita guidata
-839|montagna
-840|Ostelli
-841|Hotel
-842|Mercati e fiere
-843|alimentari
-844|sport acquatici
-845|storico
-846|Porta dell'acqua.
-847|musica classica
-848|Cerca le proiezioni in versione originale.
-849|Formula 1
-850|parco divertimenti
+712|Aperitivo e notte
+713|De Amicis
+714|De Angeli
+715|Tour ed esperienze
+716|Ostelli e hotel
+717|Centro storico
+718|L'essenziale se hai una sola giornata.
+719|Giorno 1 · mattina
+720|Giorno 1 · pomeriggio
+721|Giorno 1 · sera
+722|Giorno 2 · mattina
+723|Giorno 2 · pomeriggio
+724|Giorno 3 · mattina
+725|Giorno 3 · pomeriggio
+726|Giorno 3 · sera
+727|Il meglio senza spendere in biglietti.
+728|Una giornata pensata per i bambini.
+729|Biglietti e abbonamenti
+730|Metro
+731|Emergenze (numero unico europeo)
+732|Polizia
+733|Ambulanza
+734|Violenza contro le donne
+735|La cosa più comune: i borseggiatori
+736|Euro (EUR).
+737|Il coperto
+738|Sportelli bancomat
+739|Aperitivo
+740|Chiese
+741|Lunedì
+742|Clima e acqua
+743|Estate
+744|Inverno
+745|Nessuna stazione vicina: meglio a piedi, in autobus o in tram
+746|Es.: ITA Airways, Iberia, Ryanair…
+747|Gelato
+748|Treni per il centro
+749|Sito ufficiale dell'aeroporto
+750|SIM prepagata, si attiva alle macchinette nei negozi
+751|In Italia, per attivare una SIM chiedono il passaporto.
+752|Molti bar e musei hanno il Wi-Fi gratuito.
+753|Con la carta puoi pagare quasi tutto, anche contactless.
+754|Preleva agli sportelli delle banche (Bancomat): gli sportelli isolati nelle zone turistiche costano di più.
+755|Se lo sportello o il POS ti propone l'addebito nella tua valuta, scegli di pagare in euro.
+756|Biglietti, abbonamenti e come muoversi
+757|Linee della metro
+758|In metro, sugli autobus e sui tram puoi pagare avvicinando la carta contactless: non serve comprare il biglietto.
+759|Biglietti, metro, taxi
+760|Hertz
+761|Avis
+762|Europcar
+763|Sixt
+764|Se la tua patente non è dell'Unione Europea, in Italia devi avere anche il permesso internazionale di guida o una traduzione ufficiale.
+765|Le autostrade sono a pedaggio: si paga all'uscita, con carta o in contanti.
+766|Percorsi in metro, autobus e tram, con orari in tempo reale.
+767|Per chiamare taxi ufficiali.
+768|Taxi e auto con conducente, con prezzo stimato.
+769|Taxi e auto con conducente. Vedi il prezzo prima di ordinare.
+770|Treni veloci e regionali in tutta Italia: orari, biglietti e ritardi.
+771|Treni veloci per le grandi città italiane: orari e biglietti.
+772|Per mangiare
+773|Prenotazioni al ristorante, a volte con sconto.
+774|Cibo a domicilio.
+775|Per tradurre
+776|Per parlare con chi non parla la tua lingua: traduce quello che dici, testi e cartelli con la fotocamera.
+777|Notizie sul servizio, lavori e scioperi. In italiano e inglese.
+778|Scioperi e manifestazioni nelle notizie del giorno.
+779|⭐ In evidenza questa settimana. Verifica sulla loro pagina prima di andare.
+780|Saluto entrando in qualsiasi negozio (il pomeriggio, "Buonasera")
+781|Al banco: è un espresso
+782|💳 Come pagare e cos'è il coperto
+783|🎫 Come pagare metro e autobus con la carta
+784|Informazioni turistiche
+785|Ospedali
+786|Consolati
+787|Aeroporti e stazioni
+788|Consolato dell'Argentina
+789|Consolato del Brasile
+790|Consolato del Cile
+791|Consolato di Spagna
+792|Consolato di Francia
+793|Consolato di Germania
+794|Consolato del Regno Unito
+795|Consolato del Canada
+796|Consolato del Giappone
+797|Consolato del Perù
+798|Consolato del Messico
+799|Consolato della Colombia
+800|Consolato dell'Uruguay
+801|Emergenze: 112
+802|Farmacie di turno
+803|Topo da museo
+804|Gelato
+805|2 gelaterie
+806|Adattatore per prese tipo F o L (230 V)
+807|Comprare una eSIM da viaggio o attivare il roaming
+808|Scaricare questa guida prima di partire
+809|Portare un foulard per entrare in chiesa con le spalle coperte
+810|I classici della città
+811|Gite di un giorno
+812|6 gennaio
+813|Febbraio o marzo
+814|Settimana della Moda
+815|Fine giugno
+816|Parole che vedrai
+817|Entrata · Uscita
+818|Entrata e uscita.
+819|Aperto · Chiuso
+820|Aperto e chiuso.
+821|Binario
+822|Binario, nelle stazioni ferroviarie.
+823|Sciopero
+824|Sciopero: se lo vedi sui mezzi, controlla come spostarti quel giorno.
+825|Viaggia con un'assicurazione che copra le cure mediche all'estero.
+826|La guida include luoghi verificati, ognuno indicato sulla mappa.
+827|Usiamo livelli ($ - $$$$) invece di importi perché i prezzi cambiano spesso. In molti luoghi il livello è una stima, e viene indicato.
+828|gotico
+829|arte contemporanea
+830|Parchi e monumenti
+831|archeologia
+832|Prenota.
+833|Pizza
+834|Prenota con molto anticipo.
+835|Vestiti bene.
+836|Compra il biglietto in anticipo.
+837|Guarda il programma sul suo sito.
+838|Passeggiate e tour
+839|a piedi
+840|tram
+841|visita guidata
+842|montagna
+843|Ostelli
+844|Hotel
+845|Mercati e fiere
+846|alimentari
+847|sport acquatici
+848|storico
+849|Porta dell'acqua.
+850|musica classica
+851|Cerca le proiezioni in versione originale.
+852|Formula 1
+853|parco divertimenti

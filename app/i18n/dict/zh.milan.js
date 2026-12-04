@@ -655,5 +655,8 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un parque moderno de Porta Nuova con actividades al aire libre.": "新门区的现代公园，有户外活动。",
 "Mirá la agenda en su web.": "活动日程请查看官网。",
 "La gran escultura de bronce hecha según un proyecto de Leonardo, en el hipódromo.": "赛马场内依据达·芬奇设计铸造的巨型青铜雕塑。",
-"Combinalo con San Siro.": "可与圣西罗球场一起游览。"
+"Combinalo con San Siro.": "可与圣西罗球场一起游览。",
+"Aperitivo y noche": "开胃酒与夜生活",
+"De Amicis": "De Amicis",
+"De Angeli": "De Angeli"
 });
