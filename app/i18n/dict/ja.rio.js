@@ -453,7 +453,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "La confitería más antigua de Río, de 1860, famosa por sus pasteles portugueses.": "1860年創業のリオ最古の菓子店。ポルトガル菓子で有名。",
 "Probá el pastel de nata.": "パステル・デ・ナタをぜひ。",
 "Una panadería y almacén gourmet con sándwiches y desayunos en la vereda.": "サンドイッチや朝食を歩道席で楽しめるパン屋兼高級食料品店。",
-"Buen lugar para desayunar.": "朝食にぴったりの店。",
 "Un café de barrio con desayunos, tortas y buen café, a una cuadra de la playa.": "ビーチから1ブロックの地元カフェ。朝食、ケーキ、おいしいコーヒー。",
 "Ideal antes de la playa.": "ビーチの前に最適。",
 "Sándwiches de lomo con ananá a la parrilla, abierto hasta la madrugada desde 1955.": "1955年から深夜営業。牛ヒレとパイナップルのグリルサンド。",

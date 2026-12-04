@@ -293,7 +293,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Recuerda el levantamiento de 1808 contra Napoleón, con actos en la Puerta del Sol y en Malasaña.": "Erinnert an den Aufstand von 1808 gegen Napoleon, mit Veranstaltungen an der Puerta del Sol und in Malasaña.",
 "15 de mayo": "15. Mai",
 "La fiesta del patrono de Madrid: gente vestida de chulapo, verbenas, conciertos y romería en la pradera de San Isidro.": "Das Fest des Stadtpatrons: Leute in Chulapo-Tracht, Straßenfeste, Konzerte und Wallfahrt auf die Wiese von San Isidro.",
-"Mayo y junio": "Mai und Juni",
 "Cientos de casetas de librerías y editoriales en el Retiro, con autores firmando libros.": "Hunderte Stände von Buchhandlungen und Verlagen im Retiro, mit Autoren beim Signieren.",
 "Principios de julio": "Anfang Juli",
 "Orgullo Madrid": "Madrid Pride",

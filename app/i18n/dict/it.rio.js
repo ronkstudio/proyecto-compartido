@@ -453,7 +453,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "La confitería más antigua de Río, de 1860, famosa por sus pasteles portugueses.": "La pasticceria più antica di Rio, del 1860, famosa per i dolci portoghesi.",
 "Probá el pastel de nata.": "Assaggia il pastel de nata.",
 "Una panadería y almacén gourmet con sándwiches y desayunos en la vereda.": "Una panetteria e gastronomia gourmet con panini e colazioni sul marciapiede.",
-"Buen lugar para desayunar.": "Un buon posto per la colazione.",
 "Un café de barrio con desayunos, tortas y buen café, a una cuadra de la playa.": "Un caffè di quartiere con colazioni, torte e buon caffè, a un isolato dalla spiaggia.",
 "Ideal antes de la playa.": "Ideale prima della spiaggia.",
 "Sándwiches de lomo con ananá a la parrilla, abierto hasta la madrugada desde 1955.": "Panini di filetto con ananas alla griglia, aperto fino a notte fonda dal 1955.",

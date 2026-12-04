@@ -258,7 +258,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Museo dedicado al poeta Al Oqaili, en su antigua casa construida en 1923 en el borde del Zoco de las Especias. El nivel de precio es una estimación.": "纪念诗人 Al Oqaili 的博物馆,设在他的旧居,房子建于 1923 年,位于香料市集边缘。价格档次为估算。",
 "Se combina con el Zoco de las Especias.": "可以和香料市集一起游览。",
 "Edificio histórico a orillas del Creek, en Al Shindagha, que fue residencia del jeque Saeed bin Maktoum, antiguo gobernante de Dubái. El nivel de precio es una estimación.": "位于 Al Shindagha、Creek 河畔的历史建筑,曾是迪拜前统治者 Saeed bin Maktoum 酋长的住所。价格档次为估算。",
-"casa histórica": "历史故居",
 "Lugar de culto de la comunidad hindú de Dubái, en Jebel Ali. El nivel de precio es una estimación: se visita sin entrada.": "迪拜印度教社群的礼拜场所,位于杰贝阿里。价格档次为估算:参观无需门票。",
 "Vestite con respeto y confirmá en el lugar las normas de visita.": "请穿着得体,并在现场确认参观规定。",
 "Parroquia católica del Vicariato Apostólico del Sur de Arabia, una de las dos iglesias católicas de Dubái. El nivel de precio es una estimación.": "南阿拉伯宗座代牧区的天主教堂区,是迪拜两座天主教堂之一。价格档次为估算。",

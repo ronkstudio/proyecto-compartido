@@ -127,7 +127,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Hospital General de México": "Hospital General de México",
 "Hospital Ángeles del Pedregal": "Hospital Ángeles del Pedregal",
 "Médica Sur": "Médica Sur",
-"Embajada de Canadá": "Ambasciata del Canada",
 "Terminal de Autobuses de Oriente (TAPO)": "Terminal degli autobus Oriente (TAPO)",
 "Autobuses de larga distancia hacia el oriente.": "Autobus a lunga percorrenza verso est.",
 "Tienda de abarrotes": "Negozio di alimentari (tienda de abarrotes)",

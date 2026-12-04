@@ -180,7 +180,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Fiesta de la República": "共和国日",
 "Desfile militar en Via dei Fori Imperiali y la escuadrilla de aviones pintando el cielo de verde, blanco y rojo.": "帝国广场大道上的阅兵式和用绿白红三色彩烟描绘天空的飞行表演。",
 "29 de junio": "6月29日",
-"San Pedro y San Pablo": "圣彼得和圣保罗节",
 "El feriado de los santos patronos de Roma, con misa en San Pedro y fuegos artificiales en el Castillo Sant'Angelo.": "罗马守护圣人的节日，圣彼得大教堂有弥撒，圣天使堡有烟花。",
 "Junio a septiembre": "6月至9月",
 "Verano romano": "罗马之夏",

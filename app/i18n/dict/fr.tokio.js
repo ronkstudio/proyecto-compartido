@@ -514,7 +514,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Sacá número y te avisan cuando sea tu turno.": "Prenez un numéro, on vous prévient quand c'est votre tour.",
 "Soba clásico de Asakusa, con una salsa más fuerte que la de otros lugares.": "Soba classique d'Asakusa, avec une sauce plus corsée qu'ailleurs.",
 "Está a pasos del Kaminarimon.": "C'est à deux pas du Kaminarimon.",
-"Cocina tradicional": "Cuisine traditionnelle",
 "Sukiyaki de wagyu desde 1895: carne finita que se cocina en la mesa en salsa dulce.": "Sukiyaki de wagyu depuis 1895 : de fines tranches de bœuf cuites à table dans une sauce sucrée.",
 "Al mediodía hay menús más accesibles.": "Le midi, il y a des menus plus abordables.",
 "Anguila asada a la brasa (unagi) en una casa tradicional de varias generaciones.": "Anguille grillée au charbon (unagi) dans une maison traditionnelle tenue par la même famille depuis des générations.",

@@ -258,7 +258,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Museo dedicado al poeta Al Oqaili, en su antigua casa construida en 1923 en el borde del Zoco de las Especias. El nivel de precio es una estimación.": "Museo dedicato al poeta Al Oqaili, nella sua antica casa costruita nel 1923 ai margini del Suq delle Spezie. Il livello di prezzo è una stima.",
 "Se combina con el Zoco de las Especias.": "Si abbina bene al Suq delle Spezie.",
 "Edificio histórico a orillas del Creek, en Al Shindagha, que fue residencia del jeque Saeed bin Maktoum, antiguo gobernante de Dubái. El nivel de precio es una estimación.": "Edificio storico sulle rive del Creek, ad Al Shindagha, che fu la residenza dello sceicco Saeed bin Maktoum, antico governante di Dubai. Il livello di prezzo è una stima.",
-"casa histórica": "casa storica",
 "Lugar de culto de la comunidad hindú de Dubái, en Jebel Ali. El nivel de precio es una estimación: se visita sin entrada.": "Luogo di culto della comunità indù di Dubai, a Jebel Ali. Il livello di prezzo è una stima: si visita senza biglietto.",
 "Vestite con respeto y confirmá en el lugar las normas de visita.": "Vestiti in modo rispettoso e controlla sul posto le regole di visita.",
 "Parroquia católica del Vicariato Apostólico del Sur de Arabia, una de las dos iglesias católicas de Dubái. El nivel de precio es una estimación.": "Parrocchia cattolica del Vicariato Apostolico dell'Arabia Meridionale, una delle due chiese cattoliche di Dubai. Il livello di prezzo è una stima.",

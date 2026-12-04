@@ -514,7 +514,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Sacá número y te avisan cuando sea tu turno.": "整理券を取れば順番で呼ばれる。",
 "Soba clásico de Asakusa, con una salsa más fuerte que la de otros lugares.": "浅草の老舗そば。つゆが他より濃いめ。",
 "Está a pasos del Kaminarimon.": "雷門からすぐ。",
-"Cocina tradicional": "伝統料理",
 "Sukiyaki de wagyu desde 1895: carne finita que se cocina en la mesa en salsa dulce.": "1895年創業の和牛すき焼き。薄切り肉を卓上で甘いタレで煮る。",
 "Al mediodía hay menús más accesibles.": "昼はお手頃なメニューがある。",
 "Anguila asada a la brasa (unagi) en una casa tradicional de varias generaciones.": "代々続く老舗で味わう炭火焼きのうなぎ。",
