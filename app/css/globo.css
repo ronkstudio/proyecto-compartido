@@ -15,7 +15,7 @@
   --city: #ff2e4d;           /* ciudades que ya están en la guía */
   --city-rgb: 255 46 77;
   --display: "Unbounded", "Segoe UI", system-ui, sans-serif;
-  position: fixed; inset: 0; z-index: 3000; overflow: hidden;
+  position: fixed; inset: 0; z-index: 3000; overflow: hidden; overflow: clip;
   color: var(--ink); color-scheme: dark; outline: none;
   background:
     radial-gradient(70vmax 50vmax at 16% 10%, rgb(43 92 255 / .3), transparent 62%),
@@ -63,24 +63,86 @@ html.globo-abierto, html.globo-abierto body { overflow: hidden; }
   text-shadow: 0 0 30px rgb(43 92 255 / .9), 0 0 3px var(--space);
 }
 .globo-sub { margin: 0; max-width: 46ch; font-size: clamp(14px, 1.5vw, 17px); line-height: 1.5; text-shadow: 0 0 8px var(--space), 0 0 2px var(--space); text-wrap: balance; }
-.globo-dest { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 8px; margin-top: 6px; }
-.globo-btn {
-  pointer-events: auto; display: inline-flex; align-items: center; gap: 8px;
-  min-height: 44px; padding: 10px 16px; border-radius: 999px; cursor: pointer;
-  border: 1px solid rgb(255 255 255 / .34); background: rgb(3 10 36 / .62);
-  color: var(--ink); font: 600 15px/1 inherit; font-family: inherit;
-  backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
-  transition: border-color .2s ease, background .2s ease, transform .2s ease;
+/* Panel de destinos (tarjeta #321): buscador, continentes y tarjetas que se deslizan de costado.
+   Abajo, como una hoja de vidrio sobre el globo; mientras se busca sube arriba, para que el teclado del celular no lo tape. */
+.globo-panel {
+  position: absolute; z-index: 2; left: 50%; bottom: calc(env(safe-area-inset-bottom, 0px) + 10px);
+  transform: translateX(-50%); width: min(880px, calc(100% - 16px));
+  display: grid; gap: 10px; padding: 12px 0 8px; border-radius: 24px;
+  background: linear-gradient(180deg, rgb(11 32 102 / .55), rgb(3 10 36 / .82));
+  border: 1px solid rgb(255 255 255 / .14);
+  box-shadow: 0 24px 70px rgb(0 0 0 / .5), inset 0 1px 0 rgb(255 255 255 / .1);
+  backdrop-filter: blur(16px) saturate(1.3); -webkit-backdrop-filter: blur(16px) saturate(1.3);
+  transition: opacity .9s ease, transform .9s ease;
 }
-.globo-btn:hover:not(:disabled) { border-color: rgb(255 255 255 / .75); background: rgb(11 32 102 / .8); transform: translateY(-1px); }
-.globo-btn:focus-visible, .globo-origin select:focus-visible, .globo-x:focus-visible { outline: 2px solid var(--line); outline-offset: 3px; }
-.globo-btn small { font: 500 10px/1 ui-monospace, Menlo, Consolas, monospace; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-dim); }
-.globo-btn small:empty { display: none; }
-.globo-btn.soon { cursor: default; color: var(--ink-dim); border-color: rgb(255 255 255 / .18); }
+.globo-panel.out { opacity: 0; transform: translate(-50%, 18px); pointer-events: none; }
+.globo-buscar { position: relative; margin: 0 12px; }
+.globo-buscar svg { position: absolute; left: 14px; top: 50%; width: 18px; height: 18px; transform: translateY(-50%); fill: none; stroke: var(--ink-dim); stroke-width: 2; stroke-linecap: round; pointer-events: none; }
+.globo-buscar input {
+  width: 100%; height: 46px; box-sizing: border-box; padding: 0 46px 0 42px; border-radius: 14px; -webkit-appearance: none; appearance: none;
+  border: 1px solid rgb(255 255 255 / .16); background: rgb(255 255 255 / .07); color: var(--ink);
+  font: 500 16px/1.2 inherit; font-family: inherit; outline: none; transition: border-color .2s ease, background .2s ease;
+}
+.globo-buscar input::placeholder { color: var(--ink-dim); opacity: 1; }
+.globo-buscar input::-webkit-search-cancel-button { -webkit-appearance: none; display: none; }
+.globo-buscar input:focus { border-color: rgb(255 255 255 / .55); background: rgb(255 255 255 / .1); }
+.globo-borrar {
+  position: absolute; right: 5px; top: 50%; transform: translateY(-50%); width: 36px; height: 36px; border-radius: 50%;
+  border: 0; background: transparent; color: var(--ink-dim); font: 400 15px/1 system-ui, sans-serif; cursor: pointer;
+}
+.globo-borrar:hover { color: var(--ink); background: rgb(255 255 255 / .08); }
+.globo-reg, .globo-dest { overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; overscroll-behavior-x: contain; }
+.globo-reg::-webkit-scrollbar, .globo-dest::-webkit-scrollbar { display: none; }
+.globo-reg { display: flex; gap: 6px; padding: 0 12px; }
+.globo-chip {
+  flex: none; height: 34px; padding: 0 14px; border-radius: 999px; cursor: pointer; white-space: nowrap;
+  border: 1px solid rgb(255 255 255 / .18); background: transparent; color: var(--ink-dim);
+  font: 600 13px/1 inherit; font-family: inherit; transition: background .2s ease, color .2s ease, border-color .2s ease;
+}
+.globo-chip:hover { color: var(--ink); border-color: rgb(255 255 255 / .45); }
+.globo-chip[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--space); }
+.globo-dest {
+  display: grid; grid-auto-flow: column; grid-template-rows: repeat(2, auto); grid-auto-columns: minmax(150px, 46%);
+  gap: 8px; padding: 8px 12px 2px; scroll-snap-type: x proximity; scroll-padding: 0 12px;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 12px, #000 calc(100% - 26px), transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 12px, #000 calc(100% - 26px), transparent);
+}
+.globo-btn {
+  position: relative; scroll-snap-align: start; display: flex; align-items: center; gap: 8px; min-width: 0;
+  min-height: 58px; padding: 8px 10px 8px 8px; border-radius: 16px; cursor: pointer; text-align: left;
+  border: 1px solid rgb(255 255 255 / .12); background: rgb(255 255 255 / .05);
+  color: var(--ink); font-family: inherit; transition: border-color .2s ease, background .2s ease, transform .2s ease;
+}
+.globo-btn:hover:not(:disabled) { border-color: rgb(255 255 255 / .5); background: rgb(255 255 255 / .1); }
+.globo-btn:active:not(:disabled) { transform: scale(.97); }
+.globo-btn:focus-visible, .globo-chip:focus-visible, .globo-borrar:focus-visible, .globo-origin select:focus-visible, .globo-x:focus-visible { outline: 2px solid var(--line); outline-offset: 2px; }
+.globo-flag {
+  flex: none; width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center;
+  background: rgb(255 255 255 / .08); font-size: 20px; line-height: 1;
+}
+.globo-flag.sin::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: var(--city); box-shadow: 0 0 10px var(--city), 0 0 2px var(--city); }
+.globo-nom { display: grid; gap: 2px; min-width: 0; }
+.globo-nom small { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.globo-nom b { font: 600 14px/1.15 inherit; font-family: inherit; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.globo-nom small { font: 400 12px/1.2 inherit; font-family: inherit; color: var(--ink-dim); }
+.globo-tag {
+  position: absolute; top: -7px; right: 8px; padding: 2px 6px; border-radius: 6px; background: var(--city); color: #fff;
+  font: 700 9px/1.2 ui-monospace, Menlo, Consolas, monospace; font-style: normal; letter-spacing: .06em; text-transform: uppercase;
+}
+.globo-tag:empty { display: none; }
 .globo-btn.aca { border-color: rgb(255 46 77 / .7); }
-.globo-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--city); box-shadow: 0 0 8px var(--city), 0 0 2px var(--city); }
-.globo-btn.soon .globo-dot { background: transparent; border: 1.4px solid var(--ink-dim); box-shadow: none; width: 6px; height: 6px; }
-.globo-origin { margin: 4px 0 0; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 6px 8px; font-size: 13px; color: var(--ink-dim); text-shadow: 0 0 6px var(--space); }
+.globo-btn.soon { cursor: default; color: var(--ink-dim); }
+.globo-vacio { margin: 0 16px; min-height: 120px; display: grid; place-items: center; text-align: center; font-size: 14px; line-height: 1.45; color: var(--ink-dim); text-wrap: balance; }
+.globo-origin { margin: 0 12px; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 4px 8px; font-size: 13px; color: var(--ink-dim); }
+.globo.buscando .globo-hero { opacity: 0; }
+.globo.buscando .globo-panel { bottom: auto; top: calc(env(safe-area-inset-top, 0px) + 8px); }
+.globo.buscando .globo-origin { display: none; }
+@media (min-width: 720px) {
+  .globo-panel { padding: 16px 0 12px; bottom: calc(env(safe-area-inset-bottom, 0px) + 22px); }
+  .globo-buscar, .globo-origin { margin: 0 18px; }
+  .globo-reg { padding: 0 18px; }
+  .globo-dest { grid-auto-columns: 200px; padding: 2px 18px; scroll-padding: 0 18px; }
+}
 .globo-origin select {
   pointer-events: auto; padding: 6px 10px; border-radius: 8px; cursor: pointer;
   border: 1px solid rgb(255 255 255 / .3); background: rgb(3 10 36 / .75); color: var(--ink); font: 600 14px inherit; font-family: inherit;
@@ -119,9 +181,9 @@ html.globo-llega body::after {
 }
 @keyframes globo-llega { from { opacity: 1; transform: scale(1); } to { opacity: 0; transform: scale(1.4); } }
 
-@media (max-width: 520px) { .globo-btn { padding: 10px 14px; font-size: 14px; } }
+@media (max-height: 640px) { .globo-sub { display: none; } .globo-dest { grid-template-rows: auto; } }
 @media (prefers-reduced-motion: reduce) {
-  .globo, .globo-map, .globo-hero { transition: none; }
+  .globo, .globo-map, .globo-hero, .globo-panel { transition: none; }
   .globo-flash.go, .globo-stage.shake, html.globo-llega body::after { animation: none; }
   html.globo-llega body::after { opacity: 0; }
 }
