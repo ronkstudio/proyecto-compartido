@@ -1,0 +1,760 @@
+1|Florença
+2|A cúpula, os Uffizi, o Arno e as oficinas do Oltrarno
+3|O Duomo, museus, palácios, praças e mirantes
+4|Cozinha toscana, sanduíches, sorvetes e cafés
+5|Roteiros, oficinas e passeios
+6|Vilarejos e cidades da Toscana
+7|Couro, papel, mercados, quiosques e supermercados
+8|Teatros, música, cinemas e passeios
+9|Duomo e Signoria
+10|O coração monumental
+11|A catedral, a Piazza della Signoria, os Uffizi e a Ponte Vecchio.
+12|Tudo a pé; é a área mais cara e mais cheia.
+13|San Lorenzo e San Marco
+14|Mercado, David e estudantes
+15|O Mercato Centrale, a basílica de San Lorenzo, a Accademia e San Marco.
+16|Central e com muitas hospedagens de preço médio.
+17|A estação e as ruas elegantes
+18|A estação central, a basílica e a Via Tornabuoni.
+19|Prático para quem chega de trem; atenção aos batedores de carteira perto da estação.
+20|Santa Croce e Sant'Ambrogio
+21|Trattorias, mercado e vida noturna
+22|A basílica de Santa Croce, o mercado de Sant'Ambrogio e muitos bares.
+23|Boa comida e vida noturna; pode haver barulho.
+24|Artesãos do outro lado do rio
+25|Santo Spirito, San Frediano, o Palazzo Pitti e os jardins de Boboli.
+26|Com clima de bairro e perto de tudo.
+27|San Niccolò e mirantes
+28|As vistas do alto da colina
+29|O Piazzale Michelangelo, San Miniato al Monte e as ruas de San Niccolò.
+30|Tranquilo; há subidas.
+31|Fora das antigas muralhas
+32|Campo di Marte, Rifredi, Novoli, as Cascine e os arredores.
+33|Mais barato; veja se há bonde ou ônibus por perto.
+34|Fora de Florença
+35|A Toscana em um dia
+36|Fiesole, Siena, Pisa, Lucca e San Gimignano.
+37|Florença em 1 dia
+38|Florença de graça
+39|De Villa Costanza e Scandicci até a estação e a área dos hospitais
+40|Santa Maria Novella, Cascine, Careggi
+41|Do aeroporto ao centro, passando por Santa Maria Novella até San Marco
+42|Aeroporto, Santa Maria Novella, San Marco
+43|A pé: a primeira opção
+44|Tudo é perto
+45|Dá para atravessar o centro histórico a pé em pouco tempo, e é a melhor forma de conhecê-lo.
+46|Atenção ao atravessar
+47|Mesmo em ruas fechadas ao trânsito podem passar patinetes e motos elétricas.
+48|Nos ônibus e bondes dá para aproximar o cartão ou o celular do leitor ao embarcar.
+49|Bilhetes de papel
+50|São vendidos em tabaccherie (o T grande), quiosques e máquinas, e devem ser validados ao embarcar.
+51|Ligam o aeroporto, a estação Santa Maria Novella e os bairros do oeste e do norte.
+52|São operados pela Autolinee Toscane. Cuide dos seus pertences quando estiverem cheios.
+53|Florença (FLR)
+54|O aeroporto de Peretola fica muito perto: o bonde T2 o liga ao centro e os táxis têm tarifa fixa.
+55|Pisa e Bolonha
+56|Têm mais voos que Florença e dá para chegar de trem.
+57|A estação principal, junto ao centro, com trens diretos para Roma, Milão, Veneza, Nápoles e a Toscana.
+58|Como pedir
+59|É difícil pará-los na rua: peça por telefone ou app, ou pegue nos pontos, como o da estação.
+60|Carro e bicicleta
+61|Zona de tráfego limitado
+62|Dirigir no centro histórico sem autorização é proibido e as câmeras multam. Deixe o carro em um estacionamento nos arredores.
+63|Bicicletas
+64|Há aluguel e bicicletas compartilhadas; o centro é plano, mas muito movimentado.
+65|Acontece principalmente nos arredores da estação Santa Maria Novella e nos ônibus cheios, às vezes com alguém que distrai.
+66|Ambulantes e falsificações
+67|As bancas de rua com óculos, relógios e bolsas de marca vendem falsificações.
+68|Pergunte o preço antes de se sentar: comer na mesa costuma custar mais do que no balcão.
+69|É uma cidade bastante segura, mas perto da Ponte Vecchio e de outros pontos turísticos podem se aproximar pessoas fingindo estar bêbadas para roubar você.
+70|Comer como um florentino
+71|Ao entardecer, muitos bares servem um drinque com algo para beliscar.
+72|Bistecca alla fiorentina (cobrada por peso), lampredotto, schiacciata, crostini toscanos e cantucci.
+73|Perto do Duomo e do mercado de San Lorenzo costuma haver lugares caros e fracos: olhe o cardápio com preços antes de se sentar.
+74|Uffizi e Accademia
+75|Vale a pena reservar com antecedência no site oficial para evitar filas longas.
+76|Para entrar na catedral e em outras igrejas, ombros e joelhos cobertos.
+77|Muito quente e bastante seco.
+78|Fresco e chuvoso.
+79|A água da torneira é potável, e há uma fonte com água grátis na lateral do Palazzo Vecchio.
+80|Passaporte florentino
+81|Marque os lugares que você já conhece e ganhe selos: museus, mirantes, gelato, explorador de bairros…
+82|Noitada florentina
+83|Sem parada de bonde por perto: melhor a pé ou de ônibus
+84|O que você procura? Bistecca, aperitivo, museu, Oltrarno…
+85|Ex.: Duomo, Uffizi, Ponte Vecchio…
+86|Ex.: Duomo, Santa Croce, estação…
+87|Do aeroporto de Florença (FLR)
+88|Do aeroporto de Pisa (PSA)
+89|Do aeroporto de Bolonha (BLQ)
+90|Aeroportos da Toscana: Florença e Pisa
+91|Florença: bonde T2
+92|Site oficial do bonde
+93|Aeroporto de Bolonha
+94|Site oficial da Trenitalia
+95|Do aeroporto de Florença, o bonde T2 chega ao centro.
+96|Os táxis do aeroporto de Florença para o centro têm tarifa fixa. Use a fila oficial.
+97|De Pisa e Bolonha chega-se a Santa Maria Novella de trem.
+98|Site oficial da Autolinee Toscane
+99|Linhas de bonde
+100|Nos ônibus e bondes você pode pagar aproximando o cartão por aproximação.
+101|Se comprar bilhete de papel, valide-o ao embarcar.
+102|A pé, bondes, táxis
+103|Para se locomover por Florença não é necessário, e o centro é fechado a carros sem autorização. Serve para percorrer a Toscana, por exemplo o Chianti.
+104|O centro histórico é zona de tráfego limitado: sem autorização não se pode entrar e as câmeras multam. Retire o carro no aeroporto ou fora do centro.
+105|O app oficial dos ônibus da Toscana: itinerários, bilhetes e avisos.
+106|Para pedir e pagar táxis oficiais.
+107|it.ud.microtek.AppTaxi
+108|Para viajar fora de Florença
+109|Para explorar
+110|O app oficial de turismo da cidade: lugares, roteiros e eventos.
+111|Autolinee Toscane: ônibus
+112|Notícias do serviço de bondes. Em italiano e inglês.
+113|Turismo de Florença: eventos
+114|Maggio Musicale: programação
+115|Florença tem seu aeroporto (FLR), com poucos voos; muitos viajantes chegam por Pisa (PSA) ou Bolonha (BLQ) e seguem de trem. Confira bem qual é o seu.
+116|🎫 Como pagar o bonde e o ônibus com cartão
+117|Informações turísticas da estação
+118|Informações turísticas da Via Cavour
+119|Questura di Firenze
+120|Carabinieri (área dos Uffizi)
+121|Carabinieri (área do Pitti)
+122|Ospedale di Santa Maria Nuova
+123|Ospedale di Careggi
+124|Ospedale Pediatrico Meyer
+125|É o hospital infantil.
+126|Ospedale San Giovanni di Dio
+127|Fica em Roma. Antes de ir, veja no site se há um escritório mais próximo.
+128|Aeroporto de Florença (FLR)
+129|Ligado ao centro pelo bonde T2.
+130|Firenze Santa Maria Novella
+131|Firenze Campo di Marte
+132|Farmácias abertas hoje em Florença (em italiano).
+133|Mesa toscana
+134|Trattorias
+135|Florentino honorário
+136|Reservar com antecedência os Uffizi, a Accademia e a cúpula
+137|Escolher como sair do aeroporto: bonde ou táxi
+138|Pagar o transporte com cartão por aproximação ou comprar bilhetes
+139|Artesãos e moda
+140|Moda, couro e artesanato
+141|Duomo, San Lorenzo e Santa Maria Novella
+142|Santa Croce e Oltrarno
+143|25 de março
+144|Ano-Novo florentino
+145|A cidade relembra seu antigo começo de ano com um desfile histórico.
+146|Scoppio del Carro
+147|Um carro com fogos de artifício explode entre o Batistério e a catedral.
+148|Mostra de artesanato
+149|Grande feira internacional de artesãos na Fortezza da Basso.
+150|Do fim de abril ao começo de julho
+151|Maggio Musicale Fiorentino
+152|Festival de ópera, concertos e balé.
+153|Calcio storico
+154|Partidas do antigo futebol florentino com trajes de época, em Santa Croce.
+155|7 de setembro
+156|Rificolona
+157|As crianças saem pelas ruas com lanternas coloridas.
+158|Último domingo de novembro
+159|Maratona de Florença
+160|A corrida atravessa o centro; há ruas interditadas.
+161|A catedral de Florença, com sua enorme cúpula de tijolos e a fachada de mármore colorido.
+162|A entrada na nave é gratuita; a cúpula é reservada à parte.
+163|A subida por dentro da cúpula da catedral até a lanterna, com vista de toda a cidade.
+164|Reserve um horário antes; são muitos degraus e corredores estreitos.
+165|O campanário da catedral, com mais de quatrocentos degraus e um terraço no alto.
+166|Daqui se vê a cúpula de frente.
+167|O batistério octogonal, famoso por suas portas de bronze.
+168|As portas podem ser vistas de graça da praça.
+169|Guarda as obras originais da catedral, com peças de Donatello e Michelangelo.
+170|Costuma ser muito mais tranquilo que a catedral.
+171|Praças e passeios
+172|A praça que reúne a catedral, o campanário e o batistério.
+173|Vá cedo para vê-la com menos gente.
+174|A praça do Palazzo Vecchio, com a Loggia dei Lanzi e esculturas ao ar livre.
+175|A cópia do David está em frente ao palácio.
+176|A ponte mais antiga da cidade, com joalherias dos dois lados.
+177|Ao entardecer, veja-a também da ponte ao lado.
+178|Praça ampla com cafés históricos, um arco monumental e um carrossel.
+179|Sentar nas mesas externas sai caro: pergunte antes.
+180|A galeria aberta da Piazza della Signoria, um museu de esculturas sem ingresso.
+181|Procure o Perseu de Cellini.
+182|Um dos grandes museus de pintura do mundo, com obras do Renascimento.
+183|Reserve com antecedência e separe várias horas.
+184|O antigo palácio de governo, com salões pintados e uma torre.
+185|O pátio pode ser visto sem pagar.
+186|Antigo mercado de grãos convertido em igreja, com estátuas nos nichos externos.
+187|Dê a volta para ver as estátuas.
+188|Instrumentos científicos antigos, com peças ligadas a Galileo.
+189|Antigo quartel e prisão com uma grande coleção de esculturas do Renascimento.
+190|Costuma ter menos fila que os Uffizi.
+191|Uma casa antiga com móveis e objetos, para ver como se vivia.
+192|Fica numa rua tranquila do centro.
+193|Grande palácio renascentista onde há exposições temporárias.
+194|O pátio pode ser visitado sem ingresso.
+195|Basílica com fachada de mármore e obras-primas, entre elas a Trindade de Masaccio.
+196|Fica em frente à estação de trem.
+197|Arte dos séculos XX e XXI num palácio da praça.
+198|Combine com a basílica em frente.
+199|As obras do escultor Marino Marini numa antiga igreja.
+200|Dentro está a Capela Rucellai.
+201|Onde está o David original de Michelangelo, junto a seus escravos inacabados.
+202|Reserve um horário para não enfrentar a fila longa.
+203|A igreja da família Medici, com a fachada que nunca foi terminada.
+204|Ao lado fica a Biblioteca Laurenziana.
+205|As capelas funerárias dos Medici, com esculturas de Michelangelo.
+206|A entrada é pela parte de trás da basílica.
+207|A primeira grande casa dos Medici, com uma capela pintada por Benozzo Gozzoli.
+208|A capela tem vagas limitadas.
+209|Antigo convento com os afrescos de Fra Angelico nas celas.
+210|Um cantinho calmo perto da Accademia.
+211|Antiguidades com uma boa coleção etrusca.
+212|Tem jardim.
+213|Praça serena com pórticos e o antigo hospital das crianças.
+214|Veja a cúpula da catedral da rua que sai da praça.
+215|Guarda os túmulos de Galileo, Michelangelo e Machiavelli, entre outros.
+216|O percurso inclui a escola de couro.
+217|A grande praça em frente à basílica, cercada de palácios.
+218|Em junho é montado o campo do futebol histórico.
+219|Sinagoga de estilo mourisco do fim do século XIX com um museu.
+220|Leve documento: há controle na entrada.
+221|A coleção de um estudioso inglês num palácio renascentista.
+222|Pequeno e tranquilo.
+223|O enorme palácio dos grão-duques, com vários museus dentro.
+224|Escolha quais museus quer ver antes de entrar.
+225|Os jardins atrás do Palazzo Pitti, com fontes, esculturas e vistas.
+226|Há subidas e pouca sombra no verão.
+227|Jardim em terraços com uma das melhores vistas do centro.
+228|Na primavera floresce a glicínia.
+229|A capela Brancacci, com os afrescos de Masaccio.
+230|A visita à capela é com horário marcado.
+231|Igreja projetada por Brunelleschi, com interior muito harmonioso.
+232|Depois, fique um pouco na praça.
+233|A praça mais animada do Oltrarno, com barracas de manhã e bares à noite.
+234|É bonita a qualquer hora.
+235|O mirante clássico sobre toda a cidade, com outra cópia do David.
+236|Sobe-se a pé a partir de San Niccolò ou de ônibus.
+237|Igreja românica no alto, com fachada de mármore e ótima vista.
+238|Fica alguns minutos acima do Piazzale.
+239|Jardim gratuito abaixo do Piazzale, com roseiras e vista.
+240|O melhor é em maio.
+241|Uma porta-torre das antigas muralhas que se pode subir na temporada quente.
+242|Consulte os horários antes de ir.
+243|Fortaleza sobre a colina, com exposições e vista ampla.
+244|Abre por temporadas.
+245|Cemitério do século XIX numa ilha verde no meio do trânsito.
+246|É costume deixar uma contribuição.
+247|Uma grande coleção de armas e armaduras numa villa com parque.
+248|Fica longe do centro: vai-se de ônibus.
+249|O maior parque da cidade, comprido e à beira do Arno.
+250|Chega-se com o bonde T1.
+251|Balcão mínimo de sanduíches e copos de vinho tomados na calçada.
+252|Deixe o copo nas prateleiras da parede.
+253|Muito famosa por seus sanduíches de schiacciata recheados.
+254|Costuma ter fila longa; há outras boas por perto.
+255|Trattoria tradicional com pratos toscanos simples.
+256|Fica perto da catedral.
+257|Pequeno restaurante de cozinha toscana ao lado da Piazza della Signoria.
+258|Self-service simples e barato em pleno centro.
+259|Entre direto e escolha na linha de servir.
+260|Restaurante autoral na Piazza della Signoria, da grife de moda.
+261|Sorveteria tradicional a poucos passos da Via dei Calzaiuoli.
+262|Prove os sabores de frutas da estação.
+263|Uma das sorveterias mais antigas e conhecidas, perto de Santa Croce.
+264|O affogato é o clássico.
+265|Muitos sabores, alguns pouco comuns.
+266|Ideal de passagem entre Santa Croce e os Uffizi.
+267|Sorveteria pequenina numa pracinha do Oltrarno.
+268|Sente na praça para saborear.
+269|Almoços em mesas compartilhadas ao lado do mercado, sem reservas.
+270|Chegue cedo e guarde espaço para a carne.
+271|Trattoria decorada e muito movimentada em frente ao Mercato Centrale.
+272|Tem mesas dentro e fora.
+273|Mercados e outras cozinhas
+274|Peixaria que serve frituras e peixe grelhado.
+275|Boa para variar da carne.
+276|Restaurante econômico e caseiro, com pátio.
+277|Pede-se no balcão.
+278|O grande mercado coberto, com bancas embaixo e praça de alimentação em cima.
+279|As bancas de baixo funcionam principalmente de manhã.
+280|Mercado de bairro onde os moradores compram, com lugares para comer.
+281|Vá de manhã.
+282|Banca histórica do mercado, conhecida pelo lampredotto.
+283|O lampredotto é o sanduíche típico da cidade.
+284|Trattoria familiar de longa história, frequentada por moradores.
+285|Pergunte pelo menu fixo.
+286|Salão barulhento de mesas compartilhadas, conhecido pela carne.
+287|Reserve ou vá cedo.
+288|mesas compartilhadas
+289|Jantar num terraço com vista noturna da cidade.
+290|Peça mesa externa ao reservar.
+291|Lugar pequeno e simpático de comida do Sri Lanka.
+292|Para quando quiser algo diferente de massa.
+293|Trattoria clássica do Oltrarno com cozinha toscana caprichada.
+294|Comida toscana a bom preço numa praça pouco turística.
+295|Fica na Piazza Tasso.
+296|Um pouco afastada do circuito e muito querida.
+297|É indispensável reservar.
+298|Um nome histórico da cozinha florentina, ao lado do mercado de Sant'Ambrogio.
+299|Restaurante de altíssimo nível com uma adega célebre.
+300|Pizza, schiacciata e vinho em taça para viagem, perto da ponte.
+301|Útil para comer andando.
+302|Café histórico em frente ao Palazzo Vecchio, famoso pelo chocolate.
+303|No balcão se paga menos que no terraço.
+304|Um dos cafés históricos da Piazza della Repubblica.
+305|Tome algo no balcão para conhecê-lo gastando menos.
+306|Café tradicional com terraço e música na Piazza della Repubblica.
+307|O terraço é dos caros.
+308|Cafeteria de cafés especiais com café da manhã.
+309|Boa opção para trabalhar um pouco.
+310|café especial
+311|O café da casa Cibreo, junto a Sant'Ambrogio.
+312|Boa parada depois do mercado.
+313|Praças e ruas à noite
+314|À noite a praça se enche de gente nas escadarias da igreja e nos terraços.
+315|Respeite os moradores.
+316|Rua com bares um ao lado do outro, perto de Santa Croce.
+317|Percorra a rua antes de escolher.
+318|Pracinha onde os moradores tomam algo em pé ao entardecer.
+319|Clima de bairro.
+320|A rua do Oltrarno com bares e lugares para jantar.
+321|Combine com a beira do Arno.
+322|Café-livraria com ambiente descontraído.
+323|Bons preços.
+324|café-livraria
+325|Enotecas
+326|Pequeno bar de vinhos com bons vinhos em taça e petiscos.
+327|Peça indicação no balcão.
+328|Loja de vinhos e licores com uma curiosa seleção de amargos.
+329|Bar de vinhos com comida.
+330|Zona tranquila da Via dei Serragli.
+331|Bar de vinhos perto de San Marco.
+332|Bom para o aperitivo.
+333|O bar de uma das famílias vinícolas históricas da Toscana.
+334|Experimente uma degustação em taças.
+335|Bar pequeno e acolhedor com cerveja e vinho locais.
+336|Perto da estação.
+337|Pub irlandês muito frequentado por estudantes.
+338|Mesas na pracinha.
+339|Pub cervejeiro em Borgo Pinti.
+340|Pub irlandês na praça de Santa Maria Novella.
+341|Tem mesas do lado de fora.
+342|música ao vivo
+343|Pub com rock.
+344|Fica na Via dell'Agnolo.
+345|Bar com decoração chamativa e drinques.
+346|Bar de coquetéis na Via Giuseppe Verdi.
+347|Peça algo da casa.
+348|Baladas e coquetelarias
+349|O bar de um hotel de luxo num palácio com jardim.
+350|Vá bem arrumado.
+351|O bar e terraço do Savoy na Piazza della Repubblica.
+352|Bom para um drinque especial.
+353|Balada de música eletrônica em dois andares, longe do centro.
+354|Volte de táxi.
+355|Balada pequena na região de Santa Croce.
+356|Costuma atrair um público jovem.
+357|Bar de verão ao ar livre junto ao Piazzale Michelangelo.
+358|Somente na temporada quente.
+359|Bar de aperitivo e drinques em San Niccolò.
+360|Bom encerramento depois do mirante.
+361|Grande discoteca no centro, ativa desde o fim dos anos sessenta.
+362|Veja se há lista de entrada.
+363|Jantar, coquetéis e madrugada nos salões de um palácio antigo.
+364|Caminhadas, visitas e oficinas
+365|Caminhada em grupo pelo centro em que no final se paga quanto quiser.
+366|Reserve vaga e confirme o ponto de encontro.
+367|contribuição livre
+368|Passeio por conta própria pelas oficinas de artesãos do outro lado do rio.
+369|Peça licença antes de fotografar nas oficinas.
+370|Procurar as pequenas janelas por onde antes se vendia vinho, espalhadas pelo centro.
+371|Algumas continuam em uso.
+372|Visita guiada por passagens e salas escondidas do palácio.
+373|Reserve no museu.
+374|Visita guiada aos terraços e partes altas da catedral.
+375|Vagas muito limitadas.
+376|Percurso com guia pelas principais obras do museu.
+377|Contrate com um guia habilitado.
+378|Cursos curtos para trabalhar o couro com artesãos na escola de Santa Croce.
+379|Aula para preparar massas e pratos toscanos, muitas vezes com visita ao mercado.
+380|Avise se você não come algo.
+381|Saída com um fotógrafo para aprender fotografando na rua.
+382|Leve bateria de sobra.
+383|Sobre rodas, água e ar
+384|Passeio num barco tradicional de fundo chato impulsionado por vara.
+385|Ônibus de dois andares que circula pelos principais pontos e pelas colinas.
+386|Serve para subir a Fiesole sem esforço.
+387|Passeio guiado de bicicleta pela cidade e pelas margens do rio.
+388|Use capacete.
+389|Um passeio barato pela cidade moderna, a partir da região da estação.
+390|Valide o bilhete ao embarcar.
+391|O ônibus urbano que sobe a Fiesole entre vilas e vistas da cidade.
+392|Compre o bilhete antes de embarcar.
+393|O trem regional que cruza os Apeninos rumo ao Mugello e a Faenza.
+394|Confira os horários de volta antes de sair.
+395|Voos de balão sobre o campo toscano.
+396|Depende do clima; reserve com folga.
+397|Passeio pelas colinas dirigindo um Fiat 500 clássico.
+398|Pergunte qual habilitação é exigida para dirigir.
+399|carro clássico
+400|Cidadezinhas
+401|Cidadezinha nas colinas, com vista para Florença e vestígios etruscos e romanos.
+402|Chega-se de ônibus urbano a partir do centro.
+403|Cidade medieval com a Piazza del Campo e uma catedral de mármore.
+404|De Florença costuma valer mais o ônibus, que deixa mais perto do centro.
+405|A Piazza dei Miracoli com a torre inclinada, a uma viagem de trem.
+406|Se quiser subir na torre, reserve.
+407|Cidade cercada por muralhas que se percorrem a pé ou de bicicleta.
+408|Alugue uma bicicleta para dar a volta.
+409|A cidadezinha das torres, entre vinhedos.
+410|Chega-se de trem e ônibus.
+411|A cidade dos pórticos e da boa mesa, perto de trem rápido.
+412|Cidade tranquila com a Piazza Grande e afrescos de Piero della Francesca.
+413|No primeiro fim de semana do mês há feira de antiguidades.
+414|Os cinco vilarejos coloridos sobre o mar, na costa da Ligúria.
+415|É um dia longo: saia bem cedo.
+416|Vinho e campo
+417|Colinas de vinhedos e vinícolas entre Florença e Siena.
+418|Se for beber vinho, não dirija: vá de excursão.
+419|Cidadezinha do Chianti com uma praça com pórticos e bares de vinho.
+420|Chega-se de ônibus.
+421|Mosteiro cartuxo sobre uma colina nos arredores.
+422|As visitas são guiadas: consulte antes.
+423|Parque nas colinas com a estátua gigante do Apenino.
+424|Abre sobretudo nos fins de semana da temporada.
+425|Memorial aos soldados americanos mortos na Segunda Guerra Mundial.
+426|Fica na via Cassia.
+427|Vilarejo cercado por uma muralha com torres.
+428|Visita-se rápido: combine com Siena.
+429|Cidade no alto, conhecida pelo alabastro e pelo passado etrusco.
+430|De carro é mais cômodo.
+431|A paisagem de ciprestes e colinas do sul da Toscana, com Pienza e Montalcino.
+432|Convém excursão ou carro.
+433|Cidadezinha do vinho Brunello, com uma fortaleza.
+434|Reserve as degustações.
+435|Cascatas de água termal no sul da Toscana, longe de Florença.
+436|É melhor de carro e com uma noite fora.
+437|Cidade de águas termais com parques e um funicular até a parte alta.
+438|Hostel num antigo convento do Oltrarno.
+439|Reserve com antecedência na alta temporada.
+440|Hostel conhecido perto da estação.
+441|Hostel grande perto de San Marco.
+442|Hostel de clima social na Via Faenza.
+443|Confira as atividades do dia.
+444|Convento do século XIX transformado em hostel, em área tranquila.
+445|Fica em Campo di Marte.
+446|Hostel central na Via Ricasoli.
+447|A poucos passos da Accademia.
+448|Hospedagem simples e limpa, administrada pelos donos.
+449|Pergunte se o banheiro é privativo.
+450|Hotel simples junto à região de San Lorenzo.
+451|Prático para chegar a pé.
+452|Hotel em um antigo claustro, perto da Porta Romana.
+453|Área calma.
+454|Em um convento do século XVI, com poucos quartos.
+455|Hotel em um edifício do século XV.
+456|Perto da catedral.
+457|Palácio restaurado com jardim.
+458|Peça um quarto voltado para o jardim.
+459|Hotel boutique à beira do rio, perto da Ponte Vecchio.
+460|Peça vista para o Arno.
+461|Villa de luxo com vista panorâmica da cidade.
+462|Você vai precisar de táxi.
+463|Palácio com um grande jardim privativo, de categoria máxima.
+464|Reserve direto para ter benefícios.
+465|Hotel de luxo na Piazza della Repubblica.
+466|Localização imbatível.
+467|Clássico hotel de luxo em frente ao Arno.
+468|Perfumes e sabonetes
+469|Perfumaria e farmácia com raízes no século XIII, linda de visitar.
+470|Dá para entrar só para olhar.
+471|Sabonetes, cremes e velas inspirados na Sicília.
+472|Ótimos para presentear.
+473|Ateliê de perfumes artesanais em um palácio.
+474|O perfume sob medida é feito com hora marcada.
+475|perfume sob medida
+476|Farmácia histórica com linha própria de cosméticos.
+477|Pergunte pelos cremes da casa.
+478|Escola e loja onde se veem os artesãos trabalhando o couro.
+479|Fica atrás da basílica de Santa Croce.
+480|Barracas de couro e lembranças ao redor de San Lorenzo.
+481|Veja a qualidade e compare antes de comprar.
+482|Mercado de pulgas com objetos velhos e antiguidades.
+483|Examine bem antes de pagar.
+484|Barracas sob uma galeria junto à fonte do javali.
+485|O costume é tocar o focinho dele.
+486|Feira de bairro de Le Cure, longe do circuito turístico.
+487|Vá de manhã.
+488|A rua das grandes marcas de luxo.
+489|O espaço da Gucci em frente ao Palazzo Vecchio, com loja e exposição.
+490|Tem peças que não são vendidas em outras lojas.
+491|Roupas e acessórios vintage de marcas italianas e europeias.
+492|Cada peça é única.
+493|Colares e peças de contas de vidro de Murano.
+494|São ajustados ao tamanho.
+495|vidro de Murano
+496|Antiguidades e decoração entre as oficinas de Oltrarno.
+497|Lá dentro há roupas vintage.
+498|Papel marmorizado florentino, cadernos e artigos de escritório.
+499|Uma lembrança leve para levar.
+500|papel florentino
+501|Casa especializada em luvas de couro.
+502|Eles medem a sua mão.
+503|Supermercado na região de Sant'Ambrogio.
+504|Supermercado a poucos passos da catedral.
+505|Prático para água e piquenique.
+506|Supermercado perto da Ponte Vecchio, com produtos regionais.
+507|Olhe a prateleira de produtos toscanos.
+508|Supermercado da rede toscana Coop.
+509|Onde os moradores fazem compras.
+510|Supermercado grande em Novoli.
+511|Chega-se de bonde.
+512|Mercearia de comércio justo.
+513|Tem produtos para levar.
+514|comércio justo
+515|Mercearia de produtos de comércio justo perto de San Lorenzo.
+516|Bom para chocolate e café.
+517|Mercearia de produtos orgânicos em Borgo Pinti.
+518|Compre algo para o caminho.
+519|Mercearia de bairro na Via Sant'Antonino.
+520|Perto do mercado central.
+521|Estádios e arenas
+522|O estádio histórico do clube Fiorentina.
+523|Está em obras: confirme onde e como se joga.
+524|Museu da seleção italiana junto ao centro de treinamento.
+525|Consulte os dias de visita.
+526|O futebol histórico florentino, jogado em junho na praça.
+527|Os ingressos esgotam.
+528|Golfe, remo e piscinas
+529|Piscina ao ar livre no parque das Cascine.
+530|Complexo municipal de natação em Campo di Marte.
+531|Leve touca.
+532|O clube de remo que sai de baixo dos Uffizi.
+533|É um clube: pergunte se recebem visitantes.
+534|A arena coberta para esportes e shows.
+535|vôlei
+536|As margens do Arno, boas para correr cedo.
+537|Cuidado nos cruzamentos.
+538|Trilhas planas para pedalar pelo parque.
+539|Aos domingos há mais gente.
+540|Subida entre oliveiras até o povoado de Settignano.
+541|Volta-se de ônibus.
+542|Parque à beira do rio com espaço para se exercitar.
+543|Tranquilo de manhã.
+544|Campo de golfe histórico nas colinas do caminho para o Chianti.
+545|Reserve o horário de saída.
+546|O hipódromo das Cascine, que também recebe festivais.
+547|Veja o que há antes de ir.
+548|Campo de golfe no vale do Mugello.
+549|Chega-se de carro.
+550|A casa de ópera e concertos da cidade.
+551|Veja a programação e reserve.
+552|Um dos teatros mais antigos da Itália.
+553|Teatro para musicais, shows e a orquestra regional.
+554|Pequena igreja do centro conhecida pelos concertos de órgão.
+555|Pode-se deixar uma contribuição.
+556|Cinema e livraria em uma sala histórica, com sessões em idioma original.
+557|Veja os dias de versão original.
+558|Sala dedicada a documentários e festivais.
+559|Bom preço.
+560|Cinema de autor perto de Sant'Ambrogio.
+561|Programação variada.
+562|Espaço cultural com cinema e palestras.
+563|Consulte o calendário.
+564|Cultura e eventos
+565|Biblioteca pública em um convento, com café e vista para a cúpula.
+566|Suba à galeria do último andar.
+567|Antiga prisão transformada em centro cultural com atividades.
+568|Veja o que há na semana.
+569|O carrossel antigo no meio da praça.
+570|Bonito à noite.
+571|Jardim com uma grande estufa de ferro e vidro.
+572|Costuma haver feiras de plantas.
+573|Réplicas das máquinas de Leonardo que se podem tocar.
+574|Atividades para crianças dentro do Palazzo Vecchio.
+575|O museu de história natural, com animais e modelos de cera.
+576|Algumas salas podem impressionar.
+577|ciências naturais
+578|Circuito de corridas de carros e motos nas colinas do Mugello.
+579|Veja o calendário e vá de carro.
+580|A área dos grandes shows ao ar livre nas Cascine.
+581|Veja a programação e os portões de entrada.
+582|Sala dedicada sobretudo a espetáculos de comédia e sátira.
+583|Uruguai · Embaixada e seção consular
+584|Aperitivo, bares e baladas
+585|Passeios e experiências
+586|Hostels e hotéis
+587|Estádios, piscinas e parques
+588|Outros bairros
+589|Para ir e voltar no dia ou passar uma noite.
+590|O essencial se você tem só um dia.
+591|Dia 1 · manhã
+592|Dia 1 · tarde
+593|Dia 1 · noite
+594|Dia 2 · manhã
+595|Dia 2 · tarde
+596|Dia 3 · manhã
+597|Dia 3 · tarde
+598|Dia 3 · noite
+599|O melhor sem gastar com ingressos.
+600|Um dia pensado para crianças.
+601|Como pagar
+602|Cartão por aproximação
+603|Bondes e ônibus
+604|Bondes
+605|Emergências (número único europeu)
+606|Polícia
+607|Ambulância
+608|Violência contra mulheres
+609|O mais comum: batedores de carteira
+610|Leve a mochila na frente e não deixe o celular sobre as mesas ao ar livre.
+611|Leve só o necessário para o dia; o passaporte fica na hospedagem.
+612|Se for roubado, registre a ocorrência na Polícia ou nos Carabinieri: você vai precisar para o seguro.
+613|Viaje com um seguro que cubra atendimento médico.
+614|Euro (EUR).
+615|São aceitos em quase todo lugar, também por aproximação. Convém ter algum dinheiro vivo.
+616|O couvert
+617|Muitos restaurantes cobram um "coperto" por pessoa. É legal se estiver no cardápio.
+618|Não é costume. Dá para arredondar se o atendimento foi bom.
+619|Caixas eletrônicos
+620|Use os de bancos. Se oferecerem cobrar na sua moeda, escolha pagar em euros.
+621|Aperitivo
+622|Café no balcão
+623|Tomado de pé no balcão costuma sair mais barato do que sentado.
+624|Pratos da cidade
+625|Perto das áreas turísticas
+626|Ingressos e reservas
+627|Igrejas
+628|Segundas-feiras
+629|Muitos museus costumam fechar às segundas.
+630|Clima e água
+631|Verão
+632|Inverno
+633|230 V, tomadas tipo F e L.
+634|Dirige-se pela direita
+635|Como na Argentina.
+636|Italiano. Nas áreas turísticas muitos falam inglês.
+637|🍸 Aperitivo e noite
+638|Ex.: ITA Airways, Iberia, Ryanair…
+639|Gelato
+640|Até o centro (Duomo)
+641|Site oficial dos aeroportos
+642|Site oficial do aeroporto
+643|Chip pré-pago, ativado em máquinas nas lojas
+644|Na Itália, para ativar um chip pedem o passaporte.
+645|Muitos bares e museus têm Wi-Fi grátis.
+646|Com cartão você paga quase tudo, também por aproximação.
+647|Saque dinheiro em caixas de bancos (Bancomat): os caixas avulsos das áreas turísticas cobram mais.
+648|Se o caixa eletrônico ou a maquininha oferecer cobrar na sua moeda, escolha pagar em euros.
+649|Bilhetes, passes e como se deslocar
+650|Bilhetes e passes
+651|Maggiore
+652|Locauto
+653|Hertz
+654|Avis
+655|Europcar
+656|Sixt
+657|Se a sua carteira não for da União Europeia, na Itália você precisa levar também a Permissão Internacional para Dirigir ou uma tradução oficial.
+658|As autoestradas têm pedágio: paga-se na saída, com cartão ou em dinheiro.
+659|Trajetos de metrô, ônibus e bonde, com horários ao vivo.
+660|Táxis e carros com motorista, com preço estimado.
+661|Táxis e carros com motorista. Você vê o preço antes de pedir.
+662|Trens rápidos e regionais para toda a Itália: horários, bilhetes e atrasos.
+663|Trens rápidos para as grandes cidades da Itália: horários e passagens.
+664|Para comer
+665|Reservas em restaurantes, às vezes com desconto.
+666|Comida em casa.
+667|Para traduzir
+668|Para falar com quem não fala o seu idioma: traduz o que você diz, textos e placas com a câmera.
+669|Notícias do serviço, obras e greves (sciopero). Em italiano e inglês.
+670|Greves (sciopero) e manifestações (manifestazione) nas notícias do dia.
+671|⭐ Destaques da semana. Confirme na página antes de ir.
+672|Cumprimento ao entrar em qualquer loja (à tarde, "Buonasera")
+673|No balcão: é um espresso
+674|💳 Como pagar e o que é o couvert
+675|Informação turística
+676|Hospitais
+677|Consulados
+678|Aeroportos e estações
+679|Em caso de urgência, ligue 112.
+680|Peru · Consulado-Geral
+681|Emergências: 112
+682|Número único europeu.
+683|Farmácias de plantão
+684|Mercearia
+685|Banca
+686|Entre igrejas
+687|3 igrejas ou basílicas
+688|Rato de museu
+689|2 trattorias
+690|Gelato
+691|2 gelaterias
+692|Sorveterias
+693|Adaptador de tomada tipo F ou L (230 V)
+694|Comprar um eSIM de viagem ou ativar o roaming
+695|Baixar esta guia antes de sair
+696|Levar um lenço para entrar nas igrejas com os ombros cobertos
+697|Clássicos da cidade
+698|Passeios de um dia
+699|Domingo de Páscoa
+700|Junho
+701|Palavras que você vai ver
+702|Entrata · Uscita
+703|Entrada e saída.
+704|Aperto · Chiuso
+705|Aberto e fechado.
+706|Binario
+707|Plataforma, nas estações de trem.
+708|Sciopero
+709|Greve: se vir no transporte, veja como se deslocar nesse dia.
+710|Tabaccheria · Alimentari
+711|A tabaccheria com o T (bilhetes e cartões) e o alimentari, a mercearia de bairro.
+712|Ligue para 112 ou 118. Os grandes hospitais têm pronto-socorro (Pronto Soccorso).
+713|Têm uma cruz verde. À noite e aos domingos há farmácias de plantão.
+714|Viaje com um seguro que cubra atendimento médico no exterior.
+715|O guia inclui lugares verificados, cada um localizado no mapa.
+716|Usamos níveis ($ a $$$$) em vez de valores porque os preços mudam com frequência. Em muitos lugares o nível é uma estimativa, e isso é indicado.
+717|Mirantes
+718|Palácios
+719|Um bom programa para um dia de chuva.
+720|casa-museu
+721|arte moderna
+722|Parques e jardins
+723|Sanduíches e lanches rápidos
+724|Convém reservar.
+725|Reserve com antecedência.
+726|praça de alimentação
+727|Reserve.
+728|Reserve com muita antecedência.
+729|Cafés e confeitarias
+730|Bares
+731|Também serve para levar.
+732|Pubs
+733|Para ver jogos.
+734|Anima tarde.
+735|Reserve antes.
+736|a pé
+737|É de temporada quente.
+738|Cidades
+739|Saia cedo.
+740|Chega-se de trem.
+741|Hostels
+742|Pergunte o que está incluído.
+743|Bom para conhecer gente.
+744|Hotéis
+745|Hotéis de luxo
+746|Peça vista para o rio.
+747|Mercados e ruas
+748|Olhar vitrines é de graça.
+749|Leve sacola.
+750|Só no verão.
+751|Vê a programação.
+752|Ao ar livre
+753|Teatros e música
+754|As peças são em italiano.
+755|Confira a programação.
+756|Cinemas
+757|centro cultural
+758|Para crianças
+759|Ideal com crianças.
+760|Reserve um horário.

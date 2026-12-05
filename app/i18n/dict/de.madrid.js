@@ -43,7 +43,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El Templo de Debod, el Parque del Oeste, el teleférico a la Casa de Campo y la zona universitaria.": "Der Tempel von Debod, der Parque del Oeste, die Seilbahn zur Casa de Campo und das Universitätsviertel.",
 "Tranquilo y verde, a un paseo de la Plaza de España.": "Ruhig und grün, einen Spaziergang von der Plaza de España.",
 "Madrid Río y Matadero": "Madrid Río und Matadero",
-"Parque junto al río": "Park am Fluss",
 "El parque a lo largo del río Manzanares, con puentes, juegos y el Matadero, un viejo frigorífico convertido en centro de arte.": "Der Park am Fluss Manzanares, mit Brücken, Spielplätzen und dem Matadero, einem alten Schlachthof, der heute Kunstzentrum ist.",
 "Castellana y Chamartín": "Castellana und Chamartín",
 "Moderno y futbolero": "Modern und fußballverrückt",

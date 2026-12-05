@@ -532,7 +532,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un hostel familiar famoso por las cenas caseras que cocina la mamá de los dueños.": "オーナーのお母さんが作る家庭料理の夕食で有名な家族経営のホステル。",
 "Reservá la cena.": "夕食は予約を。",
 "Un hostel social y céntrico, con cenas y salidas en grupo.": "中心部にある交流型ホステル。みんなでの夕食や夜遊びも。",
-"Bueno para conocer gente.": "人と知り合うのにいい。",
 "Un hostel de diseño en la Baixa, con living y cocina para usar.": "バイシャのデザインホステル。リビングとキッチンが使えます。",
 "Pegado a todo.": "どこへ行くにも便利。",
 "Un hotel boutique escondido en Alfama, con una pileta con vista al río.": "アルファマに隠れたブティックホテル。川を望むプールつき。",

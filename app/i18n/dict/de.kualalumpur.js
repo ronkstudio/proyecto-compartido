@@ -337,7 +337,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Restaurante de cocina del sur de la India.": "Restaurant mit südindischer Küche.",
 "Probá las dosas.": "Probier die Dosas.",
 "Cocina de Sri Lanka con distinción Bib Gourmand.": "Sri-lankische Küche mit Bib Gourmand.",
-"Sri Lanka": "Sri Lanka",
 "Un café chino de familia con platos de Hainan, abierto desde hace generaciones.": "Ein chinesisches Familiencafé mit Gerichten aus Hainan, seit Generationen geöffnet.",
 "Suele cerrar los lunes; los fines de semana hay fila.": "Montags meist geschlossen; am Wochenende gibt es Schlangen.",
 "hainanés": "hainanesisch",

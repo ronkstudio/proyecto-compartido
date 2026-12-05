@@ -337,7 +337,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Restaurante de cocina del sur de la India.": "南インド料理のレストラン。",
 "Probá las dosas.": "ドーサをぜひ。",
 "Cocina de Sri Lanka con distinción Bib Gourmand.": "ビブグルマンに選ばれたスリランカ料理。",
-"Sri Lanka": "スリランカ",
 "Un café chino de familia con platos de Hainan, abierto desde hace generaciones.": "何世代も続く、海南料理を出す家族経営の中国系カフェ。",
 "Suele cerrar los lunes; los fines de semana hay fila.": "月曜は休みのことが多く、週末は行列ができます。",
 "hainanés": "海南風",

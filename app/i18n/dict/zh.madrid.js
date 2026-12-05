@@ -43,7 +43,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El Templo de Debod, el Parque del Oeste, el teleférico a la Casa de Campo y la zona universitaria.": "德波神庙、西公园、去田园之家的缆车和大学区。",
 "Tranquilo y verde, a un paseo de la Plaza de España.": "安静又绿意盎然，步行可到西班牙广场。",
 "Madrid Río y Matadero": "马德里河公园与屠宰场艺术中心",
-"Parque junto al río": "河畔公园",
 "El parque a lo largo del río Manzanares, con puentes, juegos y el Matadero, un viejo frigorífico convertido en centro de arte.": "沿曼萨纳雷斯河的公园，有桥、游乐设施，以及由旧屠宰场改建的艺术中心。",
 "Castellana y Chamartín": "卡斯特利亚纳与查马丁",
 "Moderno y futbolero": "现代与足球",

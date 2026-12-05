@@ -731,7 +731,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Gran pista de hielo al aire libre.": "大型露天冰场。",
 "Solo en invierno.": "仅限冬季。",
 "Escuela de vela sobre el viejo Danubio, con alquiler de botes.": "老多瑙河上的帆船学校，可租船。",
-"Es de temporada cálida.": "仅在温暖季节开放。",
 "Alte Donau": "Alte Donau",
 "Vuelos en globo organizados por una empresa austríaca.": "由奥地利公司组织的热气球飞行。",
 "El punto de salida y la fecha dependen del clima: confirmalos al reservar.": "起飞地点和日期取决于天气：预订时请确认。",

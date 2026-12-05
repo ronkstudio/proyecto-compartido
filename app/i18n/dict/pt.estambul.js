@@ -72,7 +72,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Mirá los carteles de la estación o la app oficial: los valores cambian seguido por la inflación.": "Veja os cartazes da estação ou o app oficial: os valores mudam com frequência por causa da inflação.",
 "Dos lados sin conexión directa": "Dois lados sem conexão direta",
 "Las líneas del lado europeo y las del asiático no se unen entre sí: se conectan con el Marmaray, que cruza el estrecho por un túnel.": "As linhas do lado europeu e as do asiático não se unem entre si: conectam-se pelo Marmaray, que cruza o estreito por um túnel.",
-"Tranvía T1": "Bonde T1",
 "Es la línea más útil para visitar el casco histórico: Sultanahmet, Eminönü, Karaköy y Kabataş quedan sobre su recorrido.": "É a linha mais útil para visitar o centro histórico: Sultanahmet, Eminönü, Karaköy e Kabataş ficam no seu percurso.",
 "Tünel y funiculares": "Tünel e funiculares",
 "El Tünel, que sube de Karaköy a la zona de İstiklal, abrió en 1875 y es uno de los metros más antiguos del mundo. Hay también funiculares hacia Taksim.": "O Tünel, que sobe de Karaköy até a zona de İstiklal, abriu em 1875 e é um dos metrôs mais antigos do mundo. Há também funiculares para Taksim.",

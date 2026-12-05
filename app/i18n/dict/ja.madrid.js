@@ -43,7 +43,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El Templo de Debod, el Parque del Oeste, el teleférico a la Casa de Campo y la zona universitaria.": "デボー神殿、西公園、カサ・デ・カンポへのロープウェイ、大学地区。",
 "Tranquilo y verde, a un paseo de la Plaza de España.": "静かで緑が多く、スペイン広場まで散歩できる距離。",
 "Madrid Río y Matadero": "マドリード・リオとマタデロ",
-"Parque junto al río": "川沿いの公園",
 "El parque a lo largo del río Manzanares, con puentes, juegos y el Matadero, un viejo frigorífico convertido en centro de arte.": "マンサナレス川沿いの公園。橋や遊具があり、旧食肉処理場を改装したアートセンター「マタデロ」も。",
 "Castellana y Chamartín": "カステジャーナとチャマルティン",
 "Moderno y futbolero": "モダンでサッカー一色",

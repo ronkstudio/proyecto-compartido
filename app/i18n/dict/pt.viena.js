@@ -731,7 +731,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Gran pista de hielo al aire libre.": "Grande pista de gelo ao ar livre.",
 "Solo en invierno.": "Só no inverno.",
 "Escuela de vela sobre el viejo Danubio, con alquiler de botes.": "Escola de vela no Velho Danúbio, com aluguel de barcos.",
-"Es de temporada cálida.": "É de temporada quente.",
 "Alte Donau": "Alte Donau",
 "Vuelos en globo organizados por una empresa austríaca.": "Voos de balão organizados por uma empresa austríaca.",
 "El punto de salida y la fecha dependen del clima: confirmalos al reservar.": "O ponto de partida e a data dependem do clima: confirme ao reservar.",

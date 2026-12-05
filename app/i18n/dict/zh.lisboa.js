@@ -532,7 +532,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un hostel familiar famoso por las cenas caseras que cocina la mamá de los dueños.": "家庭经营的青旅，老板妈妈做的家常晚餐很有名。",
 "Reservá la cena.": "记得预订晚餐。",
 "Un hostel social y céntrico, con cenas y salidas en grupo.": "热闹又位于市中心的青旅，有集体晚餐和夜游。",
-"Bueno para conocer gente.": "适合交朋友。",
 "Un hostel de diseño en la Baixa, con living y cocina para usar.": "下城的设计青旅，有客厅和可用的厨房。",
 "Pegado a todo.": "去哪都近。",
 "Un hotel boutique escondido en Alfama, con una pileta con vista al río.": "藏在阿尔法玛的精品酒店，有可以看河的泳池。",
