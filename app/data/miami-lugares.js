@@ -152,7 +152,7 @@
     ["dormir", "Hoteles de lujo", "Ritz-Carlton Key Biscayne", "Key Biscayne", "455 Grand Bay Drive", 4, "Hotel de lujo frente al mar en Key Biscayne.", "Para un viaje tranquilo, lejos del ruido.", ["playa","lujo"]],
     /* ───────────── COMPRAS ───────────── */
     ["compras", "Almacenes y kioscos", "7-Eleven de Washington Avenue", "South Beach", "890 Washington Avenue", 1, "Convenience store, el kiosco de acá, en plena South Beach.", "Sirve para agua, hielo y algo rápido.", ["7-eleven","kiosco"]],
-    ["compras", "Almacenes y kioscos", "7-Eleven de Biscayne Boulevard", "Downtown y Brickell", "100 Northeast 1st Street", 1, "Convenience store frente a la zona de Bayside.", "Buena para comprar agua antes de caminar.", ["7-eleven","kiosco"]],
+    ["compras", "Almacenes y kioscos", "7-Eleven de Biscayne Boulevard", "Downtown y Brickell", "100 North Biscayne Boulevard", 1, "Convenience store frente a la zona de Bayside.", "Buena para comprar agua antes de caminar.", ["7-eleven","kiosco"]],
     ["compras", "Almacenes y kioscos", "7-Eleven de Lincoln Road", "South Beach", "350 Lincoln Road", 1, "Convenience store a pasos de la peatonal.", "Más barato que comprar en los bares.", ["7-eleven","kiosco"]],
     ["compras", "Almacenes y kioscos", "La Playa Market", "South Beach", "South Beach, zona sur", 1, "Almacén de barrio en el sur de South Beach (convenience store).", "Práctico antes de bajar a la playa.", ["almacén","playa"]],
     ["compras", "Almacenes y kioscos", "Art Deco Market", "South Beach", "1435 Washington Avenue", 1, "Almacén en Washington Avenue (convenience store).", "Acá se les dice convenience store o food market.", ["almacén"]],
@@ -212,13 +212,13 @@
     ["ocio", "Cines", "O Cinema South Beach", "South Beach", "1130 Washington Avenue", 1, "Cine independiente en Miami Beach.", "Confirmá la sede en su web: cambió de lugar varias veces.", ["cine","independiente"]],
     ["ocio", "Cines", "Soundscape Park", "South Beach", "500 17th Street", 0, "El parque junto al New World Center, donde se proyectan conciertos y películas.", "Llevá una lona.", ["aire libre","gratis"]],
     ["ocio", "Con chicos", "Museo de los Chicos de Miami", "Downtown y Brickell", "980 MacArthur Causeway", 3, "Un museo para que los chicos aprendan jugando.", "Está frente a Jungle Island.", ["chicos","museo"]],
-    ["ocio", "Con chicos", "Museo del Tren de la Costa del Oro", "Resto de Miami-Dade", "12450 Southwest 152nd Avenue", 1, "Museo de trenes al lado del zoológico.", "Se combina con Zoo Miami.", ["trenes","chicos"]],
+    ["ocio", "Con chicos", "Museo del Tren de la Costa del Oro", "Resto de Miami-Dade", "12450 Southwest 152nd Street", 1, "Museo de trenes al lado del zoológico.", "Se combina con Zoo Miami.", ["trenes","chicos"]],
     ["ocio", "Con chicos", "Pinecrest Gardens", "Resto de Miami-Dade", "11000 Red Road", 1, "Un parque con jardines y juegos en Pinecrest.", "Buen plan de media mañana.", ["jardín","chicos"]],
     ["ocio", "Con chicos", "Juegos de Bayfront Park", "Downtown y Brickell", "301 Biscayne Boulevard", 0, "Una zona de juegos para chicos dentro del parque del centro.", "Combinalo con un paseo junto a la bahía.", ["juegos","chicos","gratis"]],
     ["ocio", "Teatros y casinos", "Casino Hard Rock de Hollywood", "Fuera de Miami", "1 Seminole Way", 4, "El gran casino y hotel con forma de guitarra, al norte de Miami.", "Solo para mayores: llevá documento.", ["casino","shows"]],
     ["ocio", "Teatros y casinos", "Hipódromo Gulfstream Park", "Fuera de Miami", "901 South Federal Highway", 0, "Hipódromo, casino y paseo en Hallandale Beach.", "Confirmá los días de carreras.", ["caballos","gratis"]],
     ["ocio", "Teatros y casinos", "Magic City Casino", "Resto de Miami-Dade", "450 Northwest 37th Avenue", 2, "Casino cerca del aeropuerto.", "Solo para mayores: llevá documento.", ["casino"]],
-    ["ocio", "Teatros y casinos", "Faena Theater", "Mid y North Beach", "3201 Collins Avenue", 4, "Un teatro íntimo con espectáculos de cabaret, dentro del hotel Faena.", "Reservá con tiempo y mirá cómo hay que ir vestido.", ["cabaret","show","lujo"]]
+    ["ocio", "Teatros y casinos", "Faena Theater", "Mid y North Beach", "3201 Collins Avenue", 4, "Un teatro íntimo con espectáculos en vivo, dentro del hotel Faena.", "Reservá con tiempo y mirá cómo hay que ir vestido.", ["show","música","lujo"]]
   ];
 
   /* Barrios que se ofrecen en el filtro de Explorar. */

@@ -69,7 +69,7 @@ Todas tienen la misma estructura: lugares en 9 categorías, mapa con puntos de a
 | Hong Kong (`hongkong`) | 221 | Agenda fija | `docs/fuentes-hongkong.md` | Fotos de 97 lugares; estaciones de metro; precios estimados (varios bares y deportes salen solo del mapa); celular real |
 | Lima (`lima`) | 202 | Agenda fija | `docs/fuentes-lima.md` | Fotos de 74 lugares; niveles de precio estimados; consulados sin confirmar en sus webs; celular real |
 | Montevideo (`montevideo`) | 226 | Agenda fija | `docs/fuentes-montevideo.md` | Fotos de 147 lugares; niveles de precio estimados; consulados sin confirmar en sus webs; estaciones (no hay metro); celular real |
-| Miami (`miami`) | 202 | Agenda fija | `docs/fuentes-miami.md` | Fotos de 143 lugares; niveles de precio estimados y tres sin completar (noche, entretenimiento y excursiones $$$$); consulados sin confirmar en sus webs; celular real |
+| Miami (`miami`) | 202 | Agenda fija | `docs/fuentes-miami.md` | Fotos de 145 lugares; niveles de precio estimados y tres sin completar (noche, entretenimiento y excursiones $$$$); consulados sin confirmar en sus webs; celular real |
 | Milán (`milan`) | 222 | Agenda fija | `docs/fuentes-milan.md` | Fotos de 88 lugares; precios estimados; consulados sin confirmar en sus webs; celular real |
 | Kuala Lumpur (`kualalumpur`) | 214 | Agenda fija | `docs/fuentes-kualalumpur.md` | Fotos de 129 lugares; niveles de precio estimados; meses de las fiestas lunares a confirmar cada año; celular real |
 | Santiago de Chile (`santiago`) | 232 | Agenda fija | `docs/fuentes-santiago.md` | Fotos de 111 lugares; niveles de precio estimados; celular real |

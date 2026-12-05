@@ -21,12 +21,6 @@ Leídas el 5/12/2026.
 - Inter Miami CF Stadium: Wikipedia (en). Juegos de Bayfront Park: OpenStreetMap.
 - Island Ventures: Wikivoyage (Key Largo) y su web. Faena Theater: su web y OpenStreetMap.
 
-## Revisión de direcciones y niveles (tarjeta #365, 5/12/2026)
-- Las direcciones con número se compararon con OpenStreetMap (Nominatim), las guías de Wikivoyage y Wikipedia. Versailles (3555 SW 8th St), Jungle Island (1111 Parrot Jungle Trail) y The Bass (2100 Collins Avenue) quedan como figuran en el mapa; Wikivoyage trae 3501, 1111 Jungle Island Trail y 2121 Park Avenue.
-- Donde no se pudo confirmar el número quedó solo la calle o la ruta.
-- Inter Miami CF Stadium: Wikipedia (en). Juegos de Bayfront Park: OpenStreetMap.
-- Island Ventures: Wikivoyage (Key Largo) y su web. Faena Theater: su web y OpenStreetMap.
-
 ## Quedó sin completar (no se encontró con fuente suficiente)
 - Opciones por precio: noche $$$$ (hay 2), entretenimiento $$$$ (2) y excursiones $$$$ (2). Se buscó en las guías de Wikivoyage de Miami, Miami Beach, los Cayos (Key Largo, Islamorada, Key West), Fort Lauderdale y Everglades, y en Wikipedia.
 - Sin datos de dieta ni premios.

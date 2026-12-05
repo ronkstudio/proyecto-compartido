@@ -674,7 +674,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El primer equipo se mudó a otro estadio: fijate bien antes de comprar.": "L'équipe première a déménagé dans un autre stade : vérifiez bien avant d'acheter.",
 "Una zona de juegos para chicos dentro del parque del centro.": "Une aire de jeux pour enfants dans le parc du centre-ville.",
 "Combinalo con un paseo junto a la bahía.": "À combiner avec une promenade au bord de la baie.",
-"Un teatro íntimo con espectáculos de cabaret, dentro del hotel Faena.": "Un théâtre intime avec des spectacles de cabaret, dans l'hôtel Faena.",
+"Un teatro íntimo con espectáculos en vivo, dentro del hotel Faena.": "Un théâtre intime avec des spectacles en direct, dans l'hôtel Faena.",
 "Reservá con tiempo y mirá cómo hay que ir vestido.": "Réservez à l'avance et vérifiez la tenue exigée.",
 "Bahía de Biscayne": "Baie de Biscayne",
 "1401 Ponce de Leon Boulevard": "1401 Ponce de Leon Boulevard",
