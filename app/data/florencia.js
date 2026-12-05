@@ -119,7 +119,7 @@ window.CITY_DATA.florencia = {
       "Llevá la mochila adelante y no dejes el celular sobre la mesa de las terrazas."
     ] },
     { icon: "🎭", title: "Vendedores y falsificaciones", tone: "warn", items: [
-      "Los puestos callejeros de anteojos, relojes y carteras de marca venden falsificaciones, y comprarlas se multa.",
+      "Los puestos callejeros de anteojos, relojes y carteras de marca venden falsificaciones.",
       "Preguntá el precio antes de sentarte: comer en la mesa suele costar más que en la barra."
     ] },
     { icon: "🌙", title: "De noche", tone: "warn", items: [
