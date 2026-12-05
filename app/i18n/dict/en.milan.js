@@ -415,7 +415,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Reservá antes y confirmá el punto de embarque.": "Book ahead and confirm the boarding point.",
 "El aeroclub de Como ofrece un vuelo de prueba sobre el lago.": "The Como Aero Club offers a trial flight over the lake.",
 "Se reserva antes y depende del clima.": "Book in advance; it depends on the weather.",
-"hidroavión": "seaplane",
 "Salida en barco por los canales, ofrecida por la agencia Zani Viaggi.": "Boat trip on the canals, offered by the Zani Viaggi agency.",
 "Depende de la temporada y del nivel del agua.": "It depends on the season and the water level.",
 "Recorrido guiado por los puntos principales de la ciudad, con la Scala y el Castello.": "Guided tour of the city's main sights, including La Scala and the Castle.",

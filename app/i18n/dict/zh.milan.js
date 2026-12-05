@@ -415,7 +415,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Reservá antes y confirmá el punto de embarque.": "请提前预订并确认登船地点。",
 "El aeroclub de Como ofrece un vuelo de prueba sobre el lago.": "科莫航空俱乐部提供湖上体验飞行。",
 "Se reserva antes y depende del clima.": "需提前预订，视天气而定。",
-"hidroavión": "水上飞机",
 "Salida en barco por los canales, ofrecida por la agencia Zani Viaggi.": "由 Zani Viaggi 旅行社提供的运河乘船游。",
 "Depende de la temporada y del nivel del agua.": "视季节和水位而定。",
 "Recorrido guiado por los puntos principales de la ciudad, con la Scala y el Castello.": "游览城市主要景点的导览行程，包括斯卡拉剧院和城堡。",

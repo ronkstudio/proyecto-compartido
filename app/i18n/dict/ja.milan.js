@@ -415,7 +415,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Reservá antes y confirmá el punto de embarque.": "事前に予約し、乗船場所を確認しましょう。",
 "El aeroclub de Como ofrece un vuelo de prueba sobre el lago.": "コモのエアロクラブでは湖上の体験飛行ができます。",
 "Se reserva antes y depende del clima.": "要事前予約で、天候に左右されます。",
-"hidroavión": "水上飛行機",
 "Salida en barco por los canales, ofrecida por la agencia Zani Viaggi.": "Zani Viaggi社が催行する運河クルーズ。",
 "Depende de la temporada y del nivel del agua.": "季節と水位によります。",
 "Recorrido guiado por los puntos principales de la ciudad, con la Scala y el Castello.": "スカラ座や城を含む市内の主要スポットを巡るガイドツアー。",

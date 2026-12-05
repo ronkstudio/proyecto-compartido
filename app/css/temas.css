@@ -1157,3 +1157,47 @@
   }
 }
 :root[data-ciudad="montevideo"] { font-synthesis: none; }
+
+/* Miami (tarjeta #363): el agua turquesa, los pasteles art déco y el rosa de los flamencos. */
+:root[data-ciudad="miami"] {
+  --accent: #0a6c74;
+  --accent-ink: #ffffff;
+  --bg: #f4fbfb;
+  --brand: #0b3d4a;
+  --hero-bg: linear-gradient(165deg, #083844 0%, #0b6a72 46%, #7a4a72 78%, #a63d63 100%);
+  --hero-glow: radial-gradient(circle, rgba(255, 196, 214, .34), rgba(255, 196, 214, 0) 64%);
+  --hero-motif: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 40 40' fill='none' stroke='%23fff' stroke-width='1.3'%3E%3Cpath d='M4 40V24a16 16 0 0 1 32 0v16M11 40V26a9 9 0 0 1 18 0v14M18 40V28a2 2 0 0 1 4 0v12'/%3E%3C/svg%3E");
+  --hero-motif-op: .13;
+  --hero-motif-size: 40px 40px;
+  --hero-shadow: rgba(11, 61, 74, .30);
+  --ink: #102a31;
+  --ink-2: #38535b;
+  --ink-3: #54696f;
+  --line: #d6e9ea;
+  --radius: 22px;
+  --serif: "Quicksand", "Trebuchet MS", sans-serif;
+  --shadow: 0 2px 4px rgba(11, 61, 74, .07), 0 12px 28px rgba(166, 61, 99, .10);
+  --sun: #ffd9e4;
+  --sun-ink: #6d1f3c;
+  --surface: #ffffff;
+  --surface-2: #e6f4f4;
+}
+@media (prefers-color-scheme: dark) {
+  :root[data-ciudad="miami"] {
+    --accent: #6fdbe0;
+    --accent-ink: #04262a;
+    --bg: #09161a;
+    --brand: #051216;
+    --hero-bg: linear-gradient(165deg, #03171d 0%, #06383e 46%, #3a233a 78%, #4f1d31 100%);
+    --hero-glow: radial-gradient(circle, rgba(255, 196, 214, .22), rgba(255, 196, 214, 0) 64%);
+    --hero-shadow: rgba(0, 0, 0, .5);
+    --ink: #e6f4f5;
+    --ink-2: #bcd3d6;
+    --ink-3: #8ea8ac;
+    --line: #20383d;
+    --shadow: 0 1px 2px rgba(0, 0, 0, .4), 0 8px 22px rgba(0, 0, 0, .35);
+    --surface: #102126;
+    --surface-2: #193036;
+  }
+}
+:root[data-ciudad="miami"] { font-synthesis: none; }

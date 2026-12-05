@@ -623,7 +623,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Minimercado en pleno centro para agua y algo rápido.": "中心部のミニマーケットで、水や軽食の調達に。",
 "Más barato que los puestos de la plaza.": "広場の屋台より安く済みます。",
 "Una večerka, el almacén de barrio que cierra tarde.": "večerka、つまり夜遅くまで開く近所の食料品店。",
-"Llevá efectivo por las dudas.": "念のため現金を持ちましょう。",
 "večerka": "večerka",
 "Almacén de barrio abierto hasta tarde, cerca del río.": "川の近くにある遅くまで開く食料品店。",
 "Sirve para compras chicas.": "ちょっとした買い物に。",

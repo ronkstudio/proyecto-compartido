@@ -623,7 +623,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Minimercado en pleno centro para agua y algo rápido.": "Supérette en plein centre pour de l'eau et un en-cas.",
 "Más barato que los puestos de la plaza.": "Moins cher que les stands de la place.",
 "Una večerka, el almacén de barrio que cierra tarde.": "Une večerka, l'épicerie de quartier qui ferme tard.",
-"Llevá efectivo por las dudas.": "Ayez des espèces au cas où.",
 "večerka": "večerka",
 "Almacén de barrio abierto hasta tarde, cerca del río.": "Épicerie de quartier ouverte tard, près de la rivière.",
 "Sirve para compras chicas.": "Utile pour de petits achats.",

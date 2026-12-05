@@ -619,7 +619,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "puentes colgantes": "吊り橋",
 "El cerro preferido para andar en bici de montaña y caminar entre árboles.": "マウンテンバイクや森歩きで人気の丘。",
 "Andá de día y con compañía.": "明るいうちに、誰かと一緒に行こう。",
-"bici de montaña": "マウンテンバイク",
 "Golf y aventura": "ゴルフとアドベンチャー",
 "El club de golf histórico de la ciudad.": "街の歴史あるゴルフクラブ。",
 "Preguntá las condiciones para visitantes.": "ビジター利用の条件を確認しよう。",

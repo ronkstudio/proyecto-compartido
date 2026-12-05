@@ -1,0 +1,825 @@
+1|Miami
+2|Beaches, museums, parks and neighborhoods
+3|Cuban cuisine, seafood, cafés and restaurants
+4|Live music, bars, rooftops and nightclubs
+5|Boats, walking tours and flights
+6|Everglades, the Keys and nearby cities
+7|Hostels, art deco hotels and luxury
+8|Shopping malls, outlets, stores and supermarkets
+9|Stadiums, water sports and golf
+10|Theaters, cinemas, casinos and things to do with kids
+11|Downtown and Brickell
+12|Towers, bay and museums
+13|Central Miami: the museums by the bay, Bayside, the free Metromover and the towers of Brickell.
+14|Comfortable without a car, with good transit.
+15|Wynwood and Design District
+16|Murals, galleries and design
+17|The Wynwood murals, design shops, Little Haiti and the new restaurants.
+18|Better for strolling and eating than for staying overnight.
+19|Little Havana
+20|Cuba in Miami
+21|Calle Ocho, the cafecito, dominoes and live music.
+22|Cheaper, though far from the beach.
+23|South Beach
+24|Beach and art deco
+25|Ocean Drive, the art deco buildings, Lincoln Road and the most famous beach.
+26|The most sought-after area for a first visit; noisy at night.
+27|Mid and North Beach
+28|Quieter beach
+29|The big hotels on Collins Avenue, the walkway along the sand and Bal Harbour.
+30|For relaxing by the sea.
+31|Coral Gables and Coconut Grove
+32|Leafy and elegant
+33|The Biltmore hotel, the Venetian pool, the gardens and the Grove's nautical neighborhood.
+34|Quiet; best to have a car or use ride apps.
+35|An island with beaches
+36|Parks, beaches, the lighthouse and water sports a few minutes from downtown.
+37|For a quiet family trip.
+38|Rest of Miami-Dade
+39|Shopping and outings
+40|The big shopping malls, the zoo and the county parks.
+41|Cheaper, but you need a car.
+42|Miami in 1 day
+43|A day in nature
+44|Wetlands, gardens and beach.
+45|Set out early: that's when you see the most animals.
+46|Free Miami
+47|Palmetto – Dadeland South
+48|Government Center, Brickell, Vizcaya, Coconut Grove, University and Dadeland
+49|Airport – Dadeland South
+50|Miami Airport, Civic Center, Government Center and Brickell
+51|Omni – Downtown – Brickell
+52|Free elevated train: Bayside, Kaseya Center, the bayfront museums and Brickell
+53|Tap your card or phone
+54|On the Metrorail and buses you pay by tapping a contactless card or your phone. There is also the reloadable EASY Card and the official transit app.
+55|Metrorail turnstiles don't take cash: buy the EASY Card or EASY Ticket at the station machines.
+56|December 5, 2026, with the official Miami-Dade County website. If anything doesn't match, the station signs prevail.
+57|Metrorail and Metromover
+58|Metrorail
+59|Elevated train linking the airport, downtown, Coral Gables and Kendall. It doesn't run all night.
+60|Metromover
+61|Free elevated train looping around downtown, Omni and Brickell.
+62|Trains to other cities
+63|Tri-Rail and Brightline go to Fort Lauderdale and West Palm Beach.
+64|Getting to the beach
+65|The Metrorail doesn't reach Miami Beach: go by bus, taxi or app.
+66|Frequency
+67|Some lines take quite a while: check the app to see how long the wait is.
+68|Miami (MIA)
+69|The MIA Mover train links the terminals with the airport's central station, where the Metrorail and Tri-Rail depart.
+70|Fort Lauderdale (FLL)
+71|Many cheap flights land at Fort Lauderdale, to the north: check which airport is yours before booking your transfer.
+72|Take taxis only from the official line.
+73|Car, taxis and apps
+74|A car is best for day trips
+75|For the Everglades, the Keys or the outlets, a car is the most practical option. Parking in South Beach is difficult.
+76|They work throughout the area.
+77|Street numbering
+78|Avenues run north to south and streets east to west, with the letters NW, NE, SW and SE depending on the sector.
+79|County information (not for emergencies)
+80|The usual precautions
+81|Tourist areas are very crowded: look after your phone and wallet.
+82|Don't leave bags or suitcases in sight inside the car.
+83|At night, get around by app or taxi if you don't know the area.
+84|Sea and sun
+85|Watch the lifeguard flags: there can be currents that drag you out to sea.
+86|The sun is very strong: sunscreen, cap and water.
+87|In the Everglades, don't approach the alligators or feed them.
+88|June to November is hurricane season: follow official alerts.
+89|In summer there are strong thunderstorms, especially in the afternoon.
+90|Laws and scams
+91|You must be 21 to drink alcohol: bars and clubs ask for ID.
+92|On Ocean Drive, ask the price before ordering and check whether the tip is already added to the bill.
+93|Carry your passport or a copy.
+94|Cards are accepted almost everywhere, contactless too.
+95|Tipping is customary in restaurants and bars, and it is part of your server's wages. Check whether it is already added to the bill.
+96|Daily hotel fee
+97|Many hotels add a daily fee on top of the rate: ask before booking.
+98|Spanish is spoken
+99|In much of Miami, Spanish is spoken as well as English.
+100|Cafecito
+101|Cuban coffee is ordered at the walk-up window; the colada is for sharing.
+102|Air conditioning
+103|In shops and on transit it is usually very strong: bring a light layer.
+104|Winter and spring
+105|From December to April the weather is dry and pleasant: it's high season.
+106|Summer and fall
+107|From June to October it is very hot and humid, it rains often and there can be hurricanes.
+108|Tap water is drinkable.
+109|English, with lots of Spanish and Haitian Creole.
+110|Outside Miami
+111|Miami Passport
+112|Mark the places you know and earn stamps: beach, art deco, Cuban food, murals, parks…
+113|Late night in Miami
+114|💃 Latin music, bars and rooftops
+115|No station nearby: better by bus, app or taxi
+116|What are you looking for? Beach, art deco, Cuban food, murals…
+117|E.g.: Ocean Drive, Calle Ocho, Wynwood…
+118|E.g.: South Beach, Brickell, Coral Gables…
+119|E.g.: Aerolíneas Argentinas, American, LATAM…
+120|Cuban
+121|To downtown (Bayside)
+122|From Miami Airport
+123|From Fort Lauderdale Airport
+124|Miami Airport
+125|Miami-Dade Transit
+126|Tri-Rail
+127|Train between Miami, Fort Lauderdale and West Palm Beach
+128|From Miami Airport, the MIA Mover train takes you to the station where the Metrorail and Tri-Rail depart.
+129|The Metrorail doesn't reach Miami Beach: to get to the beach use a bus, app or taxi.
+130|If you land at Fort Lauderdale, allow more time: it is to the north, in another county.
+131|There is wifi in many cafés, libraries and shopping malls.
+132|Almost everything can be paid by contactless card, transit included.
+133|Metrorail, Metromover, car and apps
+134|Official county website
+135|Train to Fort Lauderdale and West Palm Beach
+136|Lines
+137|Go through the Metrorail turnstile by tapping your contactless card or phone.
+138|The Metromover is free and handy for getting around downtown.
+139|For the Everglades or the Keys, it's best to rent a car or book a tour.
+140|Metrorail, buses, airports, car and taxis
+141|In Miami a car is very useful for trips out: to the Everglades, the Keys and the outlets. In South Beach and downtown, parking is expensive and difficult.
+142|Many highways charge electronic tolls: ask the rental agency how they are billed.
+143|Leave nothing in sight when you park.
+144|The official transit app: routes, arrival times and passes on your phone.
+145|gov.miamidade.MDTTracker
+146|How to get there by train, bus, bike or on foot, step by step.
+147|App-based rides throughout the area.
+148|Routes by transit, by car and on foot.
+149|For booking restaurant tables.
+150|Miami-Dade Transit: alerts
+151|Changes to the Metrorail, the Metromover and buses.
+152|⭐ Highlights of the week. Check each venue's page before going.
+153|Miami tourism: things to do (official website)
+154|Most international flights arrive at Miami Airport (MIA). Others arrive at Fort Lauderdale (FLL), further north. Check which one your flight lands at: it changes how you get to your hotel.
+155|💳 How to pay for transit with a card or phone
+156|🌊 Precautions with the sea, sun and hurricanes
+157|Art Deco Welcome Center
+158|Visitor center of the art deco district.
+159|Miami Beach Visitor Center
+160|Little Havana Visitor Center
+161|Miami Beach Police
+162|Miami Police (headquarters)
+163|Coral Gables Police
+164|Key Biscayne Police
+165|Jackson Memorial Hospital
+166|Mount Sinai Medical Center
+167|Mercy Hospital
+168|Doctors Hospital
+169|Consulate General of Paraguay
+170|Consulate General of Ecuador
+171|Miami International Airport
+172|The MIA Mover train takes you to the Metrorail and Tri-Rail station.
+173|Government Center Station
+174|Connects the Metrorail with the Metromover.
+175|PortMiami
+176|The cruise ship port.
+177|Miami-Dade County: 311
+178|County information (not for emergencies).
+179|Grocery or corner shop
+180|3 Cuban food spots
+181|Cuban food
+182|Starred table
+183|A fine dining restaurant
+184|A night with music
+185|A place with live music
+186|A trip by boat or by air
+187|By boat and by air
+188|Alligator country
+189|An outing into nature
+190|Heading to the Keys
+191|A beach and keys excursion
+192|Beaches and keys
+193|Honorary Miamian
+194|Book a car and hotel, and ask about the hotel's daily fee
+195|In your suitcase
+196|Sunscreen, cap and swimsuit
+197|A light layer for the air conditioning
+198|Insect repellent if you're going to the Everglades
+199|Plug adapter, if needed
+200|Download the transport apps
+201|Check the forecast, especially in hurricane season
+202|Write down your consulate's address
+203|Miami classics
+204|Cuban flavor
+205|Art deco
+206|Art and murals
+207|Downtown, Brickell and Wynwood
+208|Downtown, Wynwood and Little Havana
+209|After Christmas
+210|King Mango Strut
+211|A spoof parade about current events, in Coconut Grove, in the last days of the year.
+212|South Beach Wine and Food Festival
+213|Tastings and well-known chefs, in late February.
+214|Carnaval Miami
+215|Several days of events from the Latino community.
+216|The big Hispanic street party on Calle Ocho, with music and food.
+217|Ultra Music Festival
+218|A huge electronic music festival downtown.
+219|Fireworks over the bay and the beach.
+220|Early December
+221|Art Basel Miami Beach
+222|The great art fair, with exhibitions all over the city. Hotels fill up.
+223|Eating in Miami
+224|Cuban sandwich
+225|Bread, pork, ham, cheese and pickles, pressed and hot: the city's classic.
+226|Tip and tax
+227|Tax and tip are added to the menu price. Check whether the tip is already included on the bill.
+228|Trendy restaurants fill up, especially in high season.
+229|Everyday shopping
+230|Convenience store and food market
+231|That's what small shops and groceries are called: they sell drinks, snacks and basics.
+232|Publix
+233|Florida's best-known supermarket chain, with ready-to-go food.
+234|f/ff/Miami_Freedom_Tower_by_Tom_Schaefer.jpg
+235|9/97/Wolfsonian_FL1.jpg
+236|3/3b/Bass_Museum.jpg
+237|5/5d/Miami_Design_Preservation_League_1001_Ocean_Drive_Miami_Beach_FL_33139_USA.jpg
+238|f/fd/Casa_Casuarina_2019.jpg
+239|0/04/Venetian_pool_coral_gables_florida.jpg
+240|1/12/Coral_Castle_1.jpg
+241|9/99/St_bernard_de_clairvaux_church_yard_2006.jpg
+242|2/2e/CapeFloridaLight.jpg
+243|2/2d/South_Pointe_promenade.jpg
+244|f/ff/Bayfront_Park_C.JPG
+245|c/c9/Crandon_Park_Modified.jpg
+246|6/63/Sunrise_at_Matheson.jpg
+247|2/24/Miami_FL_Oleta_River_SP06.jpg
+248|2/26/Design_District_street_20110216.jpg
+249|a/a7/Pond_at_MBBG.JPG
+250|1/1c/Flamingos_Miami_MetroZoo.jpg
+251|5/59/Monkey-Jungle-Attraction-Miami.jpg
+252|3/39/SPACE_TERRACE.jpg
+253|b/bf/Ocean_drive_day_2009j.JPG
+254|3/3f/Lincoln_Road.jpg
+255|e/e2/Venetian_Causeway_South_Beach.jpg
+256|2/28/Shark_Valley_Tower.jpg
+257|2/2a/Sunset_over_the_River_of_Grass,_NPSphoto,_G.Gardner_(9255157507).jpg
+258|0/0e/Taxodium_ascendens_Big_Cypress_National_Preserve_2.jpg
+259|3/36/Islamorada_Florida.jpg
+260|4/44/BahiaHonda.jpg
+261|5/5f/Fort-Jefferson_Dry-Tortugas.jpg
+262|0/08/Flamingo-gardens.jpg
+263|b/bc/Miami_Beach_-_Beacon_Hotel.jpg
+264|7/72/Miami_Beach_-_Pelican_Hotel_01.jpg
+265|3/3d/Miami_Beach_-_Kent_Hotel.jpg
+266|0/09/Miami_Beach_-_National_Hotel_01.jpg
+267|0/05/Cadillac_Hotel_(1).jpg
+268|5/5c/Hotel_Intercontinental_Miami_20100707.jpg
+269|2/2c/Mutiny-Pool-Area.jpg
+270|a/a4/Coral_Gables_FL_Biltmore01.jpg
+271|b/b4/Miami_Beach_FL_Fontainebleau01.jpg
+272|5/5e/The_Setai_Hotel_&_Residences_Tower,_Miami.jpg
+273|d/d8/Aventura_Mall_exterior_2020.jpg
+274|5/53/2013-0811-DolphinMall.JPG
+275|1/16/Bayside305.jpg
+276|f/f7/Coral_Gables_Miracle_Mile_20100403.jpg
+277|e/e5/VMP_GardenFountain.JPG
+278|4/44/American_Airlines_Arena,_Miami,_FL,_jjron_29.03.2012.jpg
+279|b/b0/Marlins_First_Pitch_at_Marlins_Park,_April_4,_2012.jpg
+280|9/9a/Hard_Rock_Stadium_for_Super_Bowl_LIV_(49606707583).jpg
+281|4/4c/Homestead_Miami_Speedway.jpg
+282|5/52/New_World_Center_main_entrance_and_lobby.jpg
+283|7/7b/Miami_Beach_FL_Lincoln_Mall_Colony_Theatre01.jpg
+284|a/ad/Jackie_Gleason_Theater.jpg
+285|1/14/Miami_Children's_Museum.jpg
+286|5/5e/Pinecrest_Gardens_FL_park_entr02.jpg
+287|b/b7/Seminole_Hard_Rock_Hotel_&_Casino_Hollywood_2_(June_2019).jpg
+288|7/74/Gulfstream_Sunshine_Millions_2006.jpg
+289|9/96/Miami_Beach_-_Clevelander_Hotel.jpg
+290|On the second Saturday of the month there is usually a gallery walk in the Design District
+291|Domino games among neighbors on Calle Ocho
+292|James Deering's Italian-style villa, with gardens facing the bay.
+293|Leave time to explore the gardens too.
+294|Miami's contemporary art museum, by the bay.
+295|The terrace overlooking the water is good for a break.
+296|Science museum with an aquarium and planetarium, downtown.
+297|It's next to the art museum: you can do both on the same day.
+298|The historic downtown tower, closely tied to the arrival of Cuban exiles.
+299|Look at it from a distance too, from the other side of the boulevard.
+300|The great history museum of Miami and South Florida.
+301|Easy to reach by Metrorail to Government Center.
+302|Museum and design research center, right in the art deco district.
+303|Combine it with a walk among the art deco buildings.
+304|Miami Beach's contemporary art museum.
+305|It's near the Botanical Garden and the Holocaust Memorial.
+306|A private contemporary art museum in the Allapattah neighborhood.
+307|Allow plenty of time: the collection is large.
+308|Contemporary art museum in the Design District.
+309|Check its website to see if you need to book in advance.
+310|The University of Miami's art museum, with ceramics, sculptures and ancient pieces.
+311|Take the Metrorail to University station.
+312|The museum of Brigade 2506, about the Bay of Pigs invasion.
+313|Confirm beforehand that it's open: it's a small museum.
+314|Museum about the history and culture of those who left Cuba.
+315|Combine it with a walk along Calle Ocho.
+316|The world's most famous blocks of art deco hotels and buildings.
+317|Walk along Ocean Drive and the side streets.
+318|The 1930 house that Gianni Versace remodeled, on Ocean Drive.
+319|It can be seen from the sidewalk.
+320|Memorial created with the help of Holocaust survivors living in Miami Beach.
+321|It is a place of silence and respect.
+322|Venetian-style public pool, with grottoes and a sunbathing area.
+323|Bring a swimsuit and check its website for opening days.
+324|A structure of large coral stone blocks built by a single person, Edward Leedskalnin.
+325|It's in Homestead: best to go by car.
+326|A medieval cloister brought from Sacramenia, in Segovia, and reassembled in Miami.
+327|Check before going: it sometimes closes for events.
+328|spain
+329|The 1825 lighthouse at the southern tip of Key Biscayne.
+330|It's inside Bill Baggs State Park.
+331|An 1891 house on the edge of the bay that shows old Florida.
+332|The house is visited on a guided tour.
+333|Miami Beach's most famous beach, with Lummus Park between the sand and Ocean Drive.
+334|Look at the lifeguard flags before getting into the water.
+335|The park at the southern tip of Miami Beach, ideal for watching cruise ships go by.
+336|The downtown park facing the bay, with amphitheaters that host shows.
+337|It's next to Bayside Marketplace.
+338|A park on Key Biscayne with a long beach and calm water, a favorite with families.
+339|Parking is paid.
+340|Turquoise-water beaches and trails at the southern end of Key Biscayne.
+341|Bring water and sunscreen.
+342|A coastal park with a natural saltwater pool, walks and picnic areas.
+343|It's a nice, relaxed outing with kids.
+344|A large state park on the bay, in the north of the county.
+345|Kayaks are available to rent.
+346|A county park with a beach, north of Bal Harbour.
+347|Each stretch of the beach has its own style: check the signs.
+348|The main street of Little Havana, with Cuban coffee, music and cigars.
+349|Walk it between 12th and 17th Avenues.
+350|The square at Calle Ocho and 15th Avenue where locals play dominoes, named in tribute to Máximo Gómez.
+351|Watch without interrupting the games.
+352|The boulevard on 13th Avenue, with statues, monuments and an eternal flame.
+353|It's steps from Domino Park.
+354|A pedestrian street inspired by Mediterranean villages.
+355|Lovely for outdoor dining.
+356|The neighborhood of murals, galleries and breweries.
+357|Go during the day for photos.
+358|A design district with galleries, brand-name stores and street art.
+359|Explore the plazas and passageways: there are artworks you can see for free.
+360|Gardens and animals
+361|A great tropical garden with palms, flowering trees and rare plants.
+362|It's best to go early, before the heat.
+363|A small subtropical garden with a Japanese garden and orchids.
+364|General admission is free.
+365|The largest zoo in Florida.
+366|Bring a cap and water: there's a lot of walking in the sun.
+367|An animal park with activities on Watson Island.
+368|It's halfway between downtown and Miami Beach.
+369|A park devoted to monkeys, open since 1933 in the south of the county.
+370|The best-known restaurant and pastry shop of the Cuban community, on Calle Ocho.
+371|Order a cafecito at the walk-up window.
+372|The flagship of a small Cuban food chain, across from Versailles.
+373|Large portions: they can be shared.
+374|Cuban sandwiches, coffee and shakes.
+375|Try the classic Cuban sandwich.
+376|A much-loved fish and seafood house on Flagler Street.
+377|Try the fish sandwich.
+378|A Miami Beach classic since 1913, famous for its stone crabs.
+379|Crab season doesn't last all year: check beforehand.
+380|Greek and Mediterranean cuisine with plenty of fish.
+381|A restaurant inside Bill Baggs park, by the water.
+382|To get there you have to pay the park entrance fee.
+383|American cuisine by chef Michael Beltran, with a Michelin star.
+384|Michelin-starred Mexican cuisine in Coconut Grove.
+385|Michelin-starred American cuisine in South Beach.
+386|A French restaurant with Michelin stars in the Design District.
+387|It's for a special occasion.
+388|Michelin-starred Italian cuisine in Little Haiti.
+389|It's small: book ahead.
+390|A Michelin-starred Japanese restaurant in Little River.
+391|French cuisine with Asian touches and a Michelin star.
+392|It's a small dining room inside a hotel: book.
+393|Peruvian cuisine, chosen by The New York Times among the best in the country in 2023.
+394|Vietnamese cuisine downtown.
+395|Book if you're going as a group.
+396|A creative-cuisine restaurant in Little Haiti, highlighted by The New York Times.
+397|Nicaraguan food, with a takeout counter and a dining room.
+398|Good for a hearty, cheap meal.
+399|Nicaraguan
+400|An Argentine-style restaurant and bar in Brickell.
+401|Works for something casual or a more elaborate meal.
+402|Artisanal ice cream with Cuban and tropical fruit flavors.
+403|Try a flavor you don't know.
+404|The best-known bakery in Wynwood.
+405|Go early for the bread.
+406|A much-loved ice cream shop a stone's throw from Lincoln Road.
+407|A nice reward after walking.
+408|A simple Cuban eatery on Calle Ocho.
+409|Good for a no-fuss lunch.
+410|Artisanal ice cream behind Lincoln Road.
+411|You can ask to taste before choosing.
+412|Cocktails and live Cuban music on Calle Ocho.
+413|Go ready to stay a while: the atmosphere heats up as the night goes on.
+414|A historic Calle Ocho bar with live Latin music.
+415|Check the schedule on their website.
+416|A Cuban bar and cultural center, with a large rum collection and artworks.
+417|Ask which night there's music.
+418|A jazz bar on Collins Avenue.
+419|Book if you want a table.
+420|The oldest bar in Miami Beach, from 1926, unpretentious.
+421|A cocktail bar with a patio, in Mid-Beach.
+422|The patio fills up: go early.
+423|A Wynwood bar with a patio and a lively scene.
+424|A cocktail bar in Brickell.
+425|Good for starting the night.
+426|A neighborhood bar in Coconut Grove, laid-back and with good beer.
+427|You can go just as you are.
+428|The best-known downtown club for electronic music.
+429|Bring ID: entry is from age 21.
+430|A club with shows downtown.
+431|Over 21 only, with ID.
+432|The nightclub of the Fontainebleau hotel.
+433|A terrace on a high floor in Brickell.
+434|The Epic hotel's open-air bar, over the Miami River.
+435|The view is the best part.
+436|An open-air club by the beach, at the southern tip.
+437|Book if you want a daybed or a table.
+438|Streets for a night out
+439|The art deco hotels with their neon lights and music on the sidewalks.
+440|Before sitting down, ask about prices and whether the tip is already included.
+441|Miami Beach's pedestrian mall, with outdoor tables until late.
+442|You can stroll it without spending.
+443|The music bars on Calle Ocho can be heard from the sidewalk.
+444|Go on foot and stay wherever you like the music.
+445|The little pedestrian street lights up with lights and outdoor tables.
+446|Good for a stroll after dinner.
+447|A bar and club with shows of Latin rhythms on Ocean Drive.
+448|Over 21 only at night: bring ID.
+449|A hotel bar with a pool and party on Ocean Drive.
+450|You must be 21 to drink.
+451|Tours from Bayside to see downtown, the islands and celebrity homes.
+452|Sit on the open side for photos.
+453|Crewed yacht rentals to cruise the bay.
+454|Walking tours of the art deco district that leave from the Ocean Drive welcome center.
+455|Book at the welcome center.
+456|Walk Ocean Drive, Collins and Washington looking at the façades.
+457|In the evening the lights look lovely.
+458|A guided walking tour tasting the neighborhood's food.
+459|A crossing over the bay islands between Miami and Miami Beach.
+460|Check beforehand whether any section is under construction.
+461|Flights to see Miami Beach from above, departing from Opa-locka airport.
+462|Confirm the departure point when booking.
+463|Airboat rides through the flooded grasslands of the Everglades.
+464|Bring repellent and something to cover your ears if they give you any.
+465|Guided tours
+466|A road in Everglades National Park to explore by guided tram, by bike or on foot.
+467|More animals can be seen in the dry season.
+468|Guided visits to understand the Wynwood murals.
+469|Wear comfortable shoes.
+470|One night a month there's usually a gallery walk with open doors.
+471|Confirm the date before going.
+472|Put together your own route through the painted streets of Wynwood.
+473|They look better by day and there are more people.
+474|The bike-share system lets you pick up a bike at one station and drop it at another.
+475|Look up the station map before setting out.
+476|The house of the founder of Coral Gables, which can only be visited with a guide.
+477|The great wetland of South Florida, with alligators, birds and mangroves.
+478|Choose a park entrance before setting out: they are far from each other.
+479|A park made up almost entirely of water, with reefs and mangroves, south of Miami.
+480|Boat trips are paid separately.
+481|A preserve of swamps and cypresses on the way west.
+482|Fill up on gas before setting out.
+483|A state park in Key Largo for seeing the coral reef.
+484|Book the snorkeling trip.
+485|A botanical garden of tropical fruit in the Redland area.
+486|It can be combined with Coral Castle.
+487|The city at the far end of the Keys, with wooden houses and famous sunsets.
+488|It's a long trip: better to stay one night.
+489|long trip
+490|A town in the Keys between Miami and Key West, very popular for fishing.
+491|Leave early to avoid traffic.
+492|A state park with beaches in the Lower Keys.
+493|Bring food and water.
+494|A national park on islands west of Key West, reached by boat or seaplane.
+495|The neighboring city to the north, with Las Olas Boulevard, canals and beach.
+496|An island of mansions and elegant streets to the north.
+497|Combines well with West Palm Beach.
+498|A center of Japanese art and culture with gardens, near Delray Beach.
+499|A quiet city on the Gulf of Mexico.
+500|The drive crosses the Everglades.
+501|Parks for a full day
+502|NASA's visitor center, with spacecraft and exhibits.
+503|It's a very long day: leave early.
+504|A drive-through safari, with an amusement park.
+505|You need an enclosed car.
+506|Botanical garden and animal sanctuary west of Fort Lauderdale.
+507|A large butterfly park in Coconut Creek.
+508|When it's sunny the butterflies move around more.
+509|Hostel on Collins Avenue, near the beach.
+510|Check recent reviews before booking.
+511|Hostel in South Beach.
+512|Ask what the rate includes and whether there is a daily fee.
+513|Hostel steps from the beach, with shared rooms.
+514|Hostel on Collins Avenue.
+515|Book ahead in high season.
+516|Design hostel and hotel in Mid-Beach, with a pool and the Broken Shaker bar.
+517|There are shared and private rooms.
+518|Art deco hotels
+519|Art deco hotel on Ocean Drive.
+520|The front is lively at night.
+521|ocean drive
+522|Small hotel on Ocean Drive with rooms each decorated in its own way.
+523|Ask to see the room options.
+524|Art deco boutique hotel on Collins Avenue.
+525|Art deco hotel on Collins Avenue, facing the sea.
+526|Check the hotel's daily fee before booking.
+527|A historic oceanfront hotel in Mid-Beach.
+528|Ask whether it charges a daily fee.
+529|Large downtown hotel with a view of the bay.
+530|Convenient to combine with the Metromover.
+531|Hotel across from Bayside, handy before a cruise.
+532|Ask how to get to the port.
+533|Hotel in the center of Coconut Grove.
+534|The neighborhood is quiet and leafy.
+535|All-suite hotel with bay views in Coconut Grove.
+536|Good for families.
+537|Hotel in southern Brickell.
+538|Check how to get to the Metrorail.
+539|The great historic hotel of Coral Gables.
+540|Even if you don't stay there, it's worth a visit.
+541|The most famous hotel in Mid-Beach, from 1954.
+542|Check the daily fee before booking.
+543|Historic oceanfront hotel, richly decorated.
+544|Asian-style luxury hotel in a rebuilt art deco building.
+545|It has a spa.
+546|Luxury oceanfront hotel on Key Biscayne.
+547|For a peaceful trip, away from the noise.
+548|Convenience store, the local corner shop, right in South Beach.
+549|Good for water, ice and a quick bite or item.
+550|Convenience store across from the Bayside area.
+551|Good for buying water before a walk.
+552|Convenience store steps from the pedestrian street.
+553|Cheaper than buying in the bars.
+554|Neighborhood grocery in southern South Beach.
+555|Handy before heading down to the beach.
+556|Grocery on Washington Avenue.
+557|Here they are called convenience stores or food markets.
+558|Grocery with a food counter downtown.
+559|Good for a quick sandwich.
+560|Corner shop on Calle Ocho.
+561|For a cold drink on your walk.
+562|Latin grocery in Little Havana.
+563|Spanish is spoken here.
+564|Florida's best-known supermarket chain.
+565|The sandwich counter takes care of lunch.
+566|Supermarket near Alton Road.
+567|Buy your beach supplies there.
+568|Supermarket with ready-made food to go.
+569|Supermarket with its own brands in South Beach.
+570|Good for snacks.
+571|Supermarket with Latin products.
+572|You can get Cuban coffee to go.
+573|Supermarket chain closely tied to the Cuban community.
+574|Look for products from the island.
+575|One of the largest shopping malls in the United States.
+576|Set aside half a day.
+577|Outlet mall near the airport.
+578|Ask at the information desk about visitor discounts.
+579|A huge outlet mall in Sunrise, to the north.
+580|Wear comfortable shoes: it is extremely long.
+581|Modern shopping mall in Brickell.
+582|You can get there on the Metromover.
+583|Open-air luxury shopping center.
+584|A large enclosed mall in Kendall.
+585|You can get there on the Metrorail.
+586|Open-air shopping promenade by the bay, with stalls and music.
+587|Boat tours leave from here.
+588|Miami Beach's pedestrian shopping street.
+589|Worth it even if you don't buy anything.
+590|The main shopping street of Coral Gables.
+591|Nice for walking in the shade.
+592|The blocks of clothing and brand stores on Collins Avenue.
+593|Explore it between 6th and 9th streets.
+594|Open-air shopping center in Coconut Grove.
+595|Combine it with dinner in the neighborhood.
+596|Bookstore from a local chain, with a café.
+597|Ask for books about Miami.
+598|Open-air promenade with designer brand stores.
+599|Take the Metrorail to Douglas Road, then a short stretch.
+600|Luxury and designer brands within a few blocks.
+601|You can stroll just window-shopping.
+602|The Italian brand's furniture showroom in the Design District.
+603|For looking at design.
+604|The Miami Heat arena, facing the bay.
+605|Buy only on the official website.
+606|The Miami Marlins' baseball stadium, with a retractable roof.
+607|The season runs from spring to fall.
+608|The Miami Dolphins' stadium, in Miami Gardens.
+609|Leave early: traffic is heavy.
+610|A soccer stadium in Fort Lauderdale that was home to Inter Miami.
+611|Check where Inter Miami plays before buying: it may have changed stadiums.
+612|The Homestead racetrack, south of Miami.
+613|Check the race calendar.
+614|The path along the beach, for running or cycling.
+615|Avoid the sunniest hours.
+616|A large county park with spaces for sports.
+617|Some courts are booked separately.
+618|South Beach park with tennis, basketball and other courts.
+619|Ask how the courts can be used.
+620|Park facing the bay in Edgewater.
+621|Good for an early run.
+622|Trips to the coral reef from Key Largo.
+623|Use sunscreen that doesn't harm coral.
+624|Golf and tennis
+625|Golf course in Miami Beach.
+626|Book your tee time in advance.
+627|Public golf course on Key Biscayne.
+628|The golf course of the Biltmore hotel, in Coral Gables.
+629|Tennis courts for rent in South Beach.
+630|Highly regarded mountain bike trails inside Oleta River park.
+631|Bring a helmet and water.
+632|Kayak rentals for paddling on the bay, inside the park.
+633|Go early, when it's less hot.
+634|A mountain bike circuit in the north of the island.
+635|Confirm on the city's website that it is open.
+636|Kayak or canoe outings next to the lighthouse park.
+637|Check the wind before heading out.
+638|A tennis center with twelve courts inside a large county park.
+639|Find out how to book.
+640|The Crandon Park tennis center, where the Miami Open was played until 2018.
+641|Book a court beforehand.
+642|A golf course inside Haulover park, by the sea.
+643|Theaters and casinos
+644|Miami's great performing arts center.
+645|Check what's on before you travel.
+646|The concert hall designed by Frank Gehry, home of the New World Symphony.
+647|Sometimes concerts are screened outdoors in the park next door.
+648|Historic theater on Lincoln Road.
+649|The historic Jackie Gleason theater, today used for concerts and shows.
+650|An art deco cinema on Calle Ocho, with films subtitled in Spanish.
+651|The façade is worth seeing.
+652|Independent cinema in Coral Gables.
+653|See whether there are screenings with a talk.
+654|Independent cinema in Miami Beach.
+655|Confirm the venue on their website: it has moved several times.
+656|The park next to the New World Center, where concerts and films are screened.
+657|Bring a blanket or tarp.
+658|It is across from Jungle Island.
+659|Train museum next to the zoo.
+660|Pairs well with Zoo Miami.
+661|A park with gardens and play areas in Pinecrest.
+662|A nice mid-morning outing.
+663|Play equipment and green space for kids in the downtown park.
+664|Bring a cap: there is little shade.
+665|The big guitar-shaped casino and hotel, north of Miami.
+666|Adults only: bring ID.
+667|Racetrack, casino and promenade in Hallandale Beach.
+668|Confirm the race days.
+669|Casino near the airport.
+670|Latin music, bars and rooftops
+671|Wetlands, gardens and beach. Tap each stop to see the details.
+672|Everything you need to explore the city
+673|Tours and experiences
+674|Day 1 · morning
+675|Day 1 · midday
+676|Day 1 · afternoon
+677|Day 1 · sunset
+678|Day 2 · morning
+679|Day 2 · midday
+680|Day 2 · afternoon
+681|Day 2 · evening
+682|Day 3 · morning
+683|Day 3 · midday
+684|Day 3 · afternoon
+685|Day 3 · evening
+686|The best without paying for tickets.
+687|A day designed for kids.
+688|Uber and Lyft
+689|Police, ambulance and fire department
+690|Mental health crisis helpline
+691|Poison Control Center: poisonings
+692|Weather
+693|Entering the United States
+694|Visa Waiver Program countries
+695|Spain, Italy, Chile and other program countries can enter without a visa for up to 90 days for tourism, with an ESTA authorization requested online before traveling, on the official US government website.
+696|Tourist visa
+697|Most Latin American countries (including Argentina, Brazil, Colombia, Mexico, Peru and Uruguay) need a tourist visa, applied for by appointment at the US embassy or consulate. Check the requirements on its website before traveling.
+698|Fake websites
+699|Many websites overcharge for the ESTA or for filling out the visa form: use only the official ones, which end in .gov.
+700|US dollar (USD).
+701|Taxes
+702|Prices in shop windows and on menus don't include tax: it's added when you pay.
+703|120 V. Plugs have two flat prongs (and sometimes a round one). Bring an adapter.
+704|Beach
+705|dollars
+706|Amount in dollars
+707|Official airport website
+708|Routes, changes and how to pay
+709|Only take a taxi from the official line: never accept rides offered inside the terminal.
+710|One of the big mobile carriers
+711|Another big carrier, with prepaid plans
+712|The easiest option is a travel eSIM bought before you leave: it keeps you connected as soon as you land.
+713|Prepaid SIM cards are sold at carrier stores and some pharmacies.
+714|Keep some cash for tips and small stalls.
+715|If the card reader offers to charge you in your own currency, choose to pay in dollars.
+716|Hertz
+717|Avis
+718|Sixt
+719|In the United States you drive on the right.
+720|Your valid license is enough to drive for a while; many rental agencies also ask for an International Driving Permit.
+721|Another app to request rides.
+722|For eating out
+723|To talk to your accommodation and your travel companions.
+724|To translate
+725|To talk with people who don't speak your language: it translates what you say, texts and signs with the camera.
+726|Closures, storms and shutdowns in today's news.
+727|Hello
+728|Thank you
+729|Sorry, excuse me
+730|Do you speak Spanish?
+731|How much is it?
+732|Can I pay by card?
+733|Where is…?
+734|Where is the toilet?
+735|To go, please
+736|I don't understand
+737|Help!
+738|🛬 How to get from the airport to your accommodation
+739|🛂 Visa or ESTA: what you need to enter
+740|Tourist help
+741|Police
+742|Hospitals
+743|Consulates
+744|Airports and stations
+745|Consulate General of Argentina
+746|Consulate General of Brazil
+747|Consulate General of Chile
+748|Consulate General of Colombia
+749|Consulate General of Spain
+750|Consulate General of Italy
+751|Consulate General of Mexico
+752|Consulate General of Peru
+753|Consulate General of Uruguay
+754|Emergencies: 911
+755|Police, ambulance and fire department, in English with Spanish interpreters.
+756|Pharmacies nearby, on the map.
+757|Find consulates on the map.
+758|Toilet
+759|Museum buff
+760|4 museums
+761|Toes in the sand
+762|3 parks or beaches
+763|Parks and beaches
+764|On the water
+765|Valid passport and a copy on your phone
+766|Tourist visa or ESTA authorization, depending on your passport (only on .gov websites)
+767|Travel insurance with medical coverage: healthcare in the United States is very expensive
+768|Beaches
+769|grocery store
+770|February and March
+771|July 4
+772|Independence Day
+773|Bookings
+774|Architecture and monuments
+775|art deco
+776|Go at sunset.
+777|bay
+778|Neighborhoods and streets
+779|zoo
+780|Best to go by car.
+781|Fish and seafood
+782|Book ahead.
+783|Mediterranean
+784|Booking only.
+785|Order several dishes to share.
+786|Booking is advisable.
+787|Cafés and ice cream shops
+788|Bars
+789|Carry cash just in case.
+790|Check the week's programme.
+791|electronic
+792|There's a dress code.
+793|Terraces
+794|neon
+795|Ask what's included before booking.
+796|On foot and by bike
+797|Go hungry.
+798|helicopter
+799|Confirm the visiting days before going.
+800|Book well in advance.
+801|Towns and cities
+802|You get there by train.
+803|Good plan with kids.
+804|Hostels
+805|Bring a padlock for the locker.
+806|Good location for walking.
+807|Hotels
+808|Luxury hotels
+809|Book ahead.
+810|Good for putting together a picnic.
+811|Shopping malls
+812|You can stroll even if you don't buy anything.
+813|Markets and streets
+814|shopping street
+815|Shops
+816|Stadiums
+817|American football
+818|Outdoors
+819|Bring insect repellent.
+820|Bring sunscreen.
+821|classical music
+822|Check the programme.
+823|Buy on the official website.
+824|Cinemas
+825|A museum where kids learn through play.

@@ -384,7 +384,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Gran tienda departamental de lujo de una empresa fundada en 1891.": "Grande loja de departamentos de luxo de uma empresa fundada em 1891.",
 "Mirá en su web los servicios para visitantes.": "Veja no site os serviços para visitantes.",
 "La avenida de las tiendas caras de Polanco.": "A avenida das lojas caras de Polanco.",
-"Se puede pasear aunque no compres.": "Dá para passear mesmo sem comprar.",
 "El conjunto donde está el Museo Soumaya, con tiendas y lugares para comer.": "O conjunto onde fica o Museo Soumaya, com lojas e lugares para comer.",
 "Combiná las compras con los museos.": "Combine as compras com os museus.",
 "Centro comercial del sur de la ciudad.": "Shopping na zona sul da cidade.",

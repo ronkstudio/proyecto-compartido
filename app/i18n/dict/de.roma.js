@@ -62,7 +62,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Vinos en Monti.": "Wein in Monti.",
 "Reservá en museivaticani.va.": "Reserviere auf museivaticani.va.",
 "Cruzá a Trastevere a cenar.": "Zum Abendessen nach Trastevere hinüber.",
-"Solo con reserva.": "Nur mit Reservierung.",
 "Almuerzo bajo techo en Termini.": "Mittagessen im Trockenen in Termini.",
 "Mirá cómo cae la lluvia por el óculo.": "Schau zu, wie der Regen durch das Oculus fällt.",
 "Roma gratis": "Rom gratis",

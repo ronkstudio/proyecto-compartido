@@ -62,7 +62,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Vinos en Monti.": "モンティでワインを。",
 "Reservá en museivaticani.va.": "museivaticani.vaで予約。",
 "Cruzá a Trastevere a cenar.": "夕食はトラステヴェレへ。",
-"Solo con reserva.": "予約制のみ。",
 "Almuerzo bajo techo en Termini.": "テルミニで屋内ランチ。",
 "Mirá cómo cae la lluvia por el óculo.": "天窓から雨が落ちるのを見てみて。",
 "Roma gratis": "無料で楽しむローマ",

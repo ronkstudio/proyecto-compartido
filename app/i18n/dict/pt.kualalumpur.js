@@ -619,7 +619,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "puentes colgantes": "pontes suspensas",
 "El cerro preferido para andar en bici de montaña y caminar entre árboles.": "O morro preferido para pedalar de mountain bike e caminhar entre as árvores.",
 "Andá de día y con compañía.": "Vá de dia e acompanhado.",
-"bici de montaña": "mountain bike",
 "Golf y aventura": "Golfe e aventura",
 "El club de golf histórico de la ciudad.": "O clube de golfe histórico da cidade.",
 "Preguntá las condiciones para visitantes.": "Pergunte as condições para visitantes.",

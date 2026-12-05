@@ -126,7 +126,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Policía turística, en inglés y otros idiomas": "観光警察（英語など多言語対応）",
 "Ambulancia y emergencias médicas": "救急車・医療緊急",
 "Línea de la Autoridad de Turismo de Tailandia (no es para emergencias)": "タイ国政府観光庁の窓口（緊急用ではありません）",
-"Una ciudad tranquila": "穏やかな街",
 "Bangkok es una ciudad segura para caminar, también de noche, y la gente es muy amable con los turistas.": "バンコクは夜でも歩ける安全な街で、人々は観光客にとても親切です。",
 "Igual, cuidá el celular y la billetera en los mercados, en el tren y en Khao San.": "それでも市場や電車、カオサンでは携帯と財布に気をつけて。",
 "La policía turística (1155) atiende en inglés y está en las zonas más visitadas.": "観光警察（1155）は英語対応で、主要な観光地にいます。",

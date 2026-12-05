@@ -575,7 +575,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Artesanías brasileñas de todo el país, elegidas una por una.": "De l'artisanat brésilien de tout le pays, choisi pièce par pièce.",
 "Lindo para regalos.": "Idéal pour les cadeaux.",
 "El estadio del Botafogo, en el barrio de Engenho de Dentro.": "Le stade de Botafogo, dans le quartier d'Engenho de Dentro.",
-"Se llega en tren.": "On y va en train.",
 "El estadio histórico del Vasco da Gama.": "Le stade historique du Vasco da Gama.",
 "Comprá en la web oficial del club.": "Achetez sur le site officiel du club.",
 "La pasarela del desfile de las escuelas de samba, que se puede visitar fuera de Carnaval.": "La piste du défilé des écoles de samba, visitable en dehors du carnaval.",

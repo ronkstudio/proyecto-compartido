@@ -501,7 +501,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un museo interactivo de ciencia con domo de cine y experimentos para tocar.": "Um museu interativo de ciência com cinema em domo e experimentos para tocar.",
 "El planetario con funciones de cúpula y un museo del espacio.": "O planetário com sessões na cúpula e um museu do espaço.",
 "Mirá los horarios.": "Veja os horários.",
-"Un museo para que los chicos aprendan jugando.": "Um museu para as crianças aprenderem brincando.",
 "Ideal para los más chicos.": "Ideal para os menores.",
 "Una ciudad en miniatura donde los chicos juegan a trabajar, dentro del Centro Comercial Santafé.": "Uma cidade em miniatura onde as crianças brincam de trabalhar, dentro do Shopping Santafé.",
 "Adaptador de enchufe tipo A o B, el de patas planas (110 V)": "Adaptador de tomada tipo A ou B, o de pinos chatos (110 V)",

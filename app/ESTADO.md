@@ -8,6 +8,7 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 
 ## Últimos cambios
 
+- 05/12 · #363 · Miami, ciudad 29: 200 lugares, Metrorail y Metromover, consulados, 57 fotos, identidad e intro propias y 8 idiomas. Quedan niveles de precio sin completar en noche, tours y entretenimiento.
 - 04/12 · #359 · Buenos Aires: 9 lugares más para completar niveles de precio (calles para salir de noche, talabarterías y casas de cuero, una vinería y una casa de huéspedes). Con esto se completa el plan de precios en las 14 ciudades; quedan niveles anotados sin completar por falta de fuente.
 - 04/12 · #357 · Berlín: 10 lugares más para completar niveles de precio (calles con bares, una visita guiada gratis, conciertos de una escuela de música, una manufactura de porcelana, un globo mirador, un tour en Segway y un vuelo en helicóptero). Quedan niveles sin completar por falta de fuente.
 - 04/12 · #355 · París: 15 lugares más para completar niveles de precio (calles con bares, casas de alta costura, dos teatros, un castillo, un barco restaurante y otros). Sale el mirador de la Torre Montparnasse, cerrado por obras. Quedan niveles sin completar por falta de fuente.
@@ -17,7 +18,6 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 - 04/12 · #344 · Ámsterdam: 7 lugares más para completar niveles de precio (museo de pianolas, visita gratis a una fábrica de diamantes, cena en barco, un restaurante de alta cocina, un cine, un hotel y una joyería). Tres pueblos y un mercado pasan a gratis. Quedan niveles sin completar por falta de fuente.
 - 04/12 · #342 · Bogotá: 5 lugares más para completar niveles de precio (pueblos de Boyacá, Casa Terracota y un hotel). Quedan niveles sin completar; solo se buscó en Wikivoyage.
 - 04/12 · #337 · Estaciones de metro, tren y tranvía en Estambul, Dubái, Singapur, Seúl, Ciudad de México y Hong Kong: la ficha de cada lugar ya muestra la estación más cercana.
-- 04/12 · #337 · Arreglos de la revisión general: dos fotos rotas, menciones de dieta con fuente o sacadas, librerías de Pekín agrupadas y un botón que se salía en Bangkok. Faltan las estaciones de metro de seis ciudades.
 
 ## Decidido
 
@@ -69,6 +69,7 @@ Todas tienen la misma estructura: lugares en 9 categorías, mapa con puntos de a
 | Hong Kong (`hongkong`) | 221 | Agenda fija | `docs/fuentes-hongkong.md` | Fotos de 97 lugares; estaciones de metro; precios estimados (varios bares y deportes salen solo del mapa); celular real |
 | Lima (`lima`) | 202 | Agenda fija | `docs/fuentes-lima.md` | Fotos de 74 lugares; niveles de precio estimados; consulados sin confirmar en sus webs; celular real |
 | Montevideo (`montevideo`) | 226 | Agenda fija | `docs/fuentes-montevideo.md` | Fotos de 147 lugares; niveles de precio estimados; consulados sin confirmar en sus webs; estaciones (no hay metro); celular real |
+| Miami (`miami`) | 200 | Agenda fija | `docs/fuentes-miami.md` | Fotos de 143 lugares; niveles de precio estimados y tres sin completar; consulados sin confirmar en sus webs; celular real |
 | Milán (`milan`) | 222 | Agenda fija | `docs/fuentes-milan.md` | Fotos de 88 lugares; precios estimados; consulados sin confirmar en sus webs; celular real |
 | Kuala Lumpur (`kualalumpur`) | 214 | Agenda fija | `docs/fuentes-kualalumpur.md` | Fotos de 129 lugares; niveles de precio estimados; meses de las fiestas lunares a confirmar cada año; celular real |
 | Santiago de Chile (`santiago`) | 232 | Agenda fija | `docs/fuentes-santiago.md` | Fotos de 111 lugares; niveles de precio estimados; celular real |

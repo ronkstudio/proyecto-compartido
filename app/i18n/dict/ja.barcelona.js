@@ -731,7 +731,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El estadio cubierto olímpico de Montjuïc, donde tocan los grandes artistas de gira.": "モンジュイックのオリンピック屋内競技場。大物アーティストのツアー会場。",
 "Fijate la agenda de conciertos.": "コンサート予定を確認して。",
 "La cinemateca de Cataluña, con ciclos de clásicos baratos.": "カタルーニャのフィルムアーカイブ。名作特集を安く観られる。",
-"Fijate la programación.": "上映予定を確認して。",
 "Uno de los grandes acuarios de Europa, con un túnel bajo el agua lleno de tiburones.": "ヨーロッパ有数の水族館。サメが泳ぐ水中トンネルがある。",
 "El zoológico de la ciudad, dentro del Parc de la Ciutadella.": "シウタデリャ公園の中にある市立動物園。",
 "Un parque de diversiones de 1901 en la cima de la montaña, con juegos antiguos y vista a toda la ciudad.": "山頂にある1901年開園の遊園地。昔のアトラクションと街を一望する眺め。",

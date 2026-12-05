@@ -62,5 +62,7 @@ window.GUIA_CIUDADES = [
   { id: "lima", name: "Lima", country: "Perú", flag: "🇵🇪", letra: "Vollkorn:wght@600;700",
     files: ["lima", "lima-coords", "lima-extra", "lima-zones", "lima-lugares", "lima-hoy", "lima-local"] },
   { id: "montevideo", name: "Montevideo", country: "Uruguay", flag: "🇺🇾", letra: "Bitter:wght@600;700",
-    files: ["montevideo", "montevideo-coords", "montevideo-extra", "montevideo-zones", "montevideo-lugares", "montevideo-hoy", "montevideo-local"] }
+    files: ["montevideo", "montevideo-coords", "montevideo-extra", "montevideo-zones", "montevideo-lugares", "montevideo-hoy", "montevideo-local"] },
+  { id: "miami", name: "Miami", country: "Estados Unidos", flag: "🇺🇸", letra: "Quicksand:wght@600;700",
+    files: ["miami", "miami-coords", "miami-extra", "miami-zones", "miami-lugares", "miami-hoy", "miami-local"] }
 ];

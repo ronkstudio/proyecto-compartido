@@ -575,7 +575,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Artesanías brasileñas de todo el país, elegidas una por una.": "全国から一点ずつ選ばれたブラジルの工芸品。",
 "Lindo para regalos.": "プレゼントにぴったり。",
 "El estadio del Botafogo, en el barrio de Engenho de Dentro.": "エンジェーニョ・ジ・デントロ地区にあるボタフォゴのスタジアム。",
-"Se llega en tren.": "電車で行けます。",
 "El estadio histórico del Vasco da Gama.": "ヴァスコ・ダ・ガマの歴史あるスタジアム。",
 "Comprá en la web oficial del club.": "クラブ公式サイトで購入を。",
 "La pasarela del desfile de las escuelas de samba, que se puede visitar fuera de Carnaval.": "サンバチームのパレード会場。カーニバル以外の時期も見学できます。",
