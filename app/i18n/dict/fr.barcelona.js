@@ -731,7 +731,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El estadio cubierto olímpico de Montjuïc, donde tocan los grandes artistas de gira.": "La salle olympique couverte de Montjuïc, où se produisent les grands artistes en tournée.",
 "Fijate la agenda de conciertos.": "Consultez le programme des concerts.",
 "La cinemateca de Cataluña, con ciclos de clásicos baratos.": "La cinémathèque de Catalogne, avec des cycles de classiques bon marché.",
-"Fijate la programación.": "Consultez la programmation.",
 "Uno de los grandes acuarios de Europa, con un túnel bajo el agua lleno de tiburones.": "L'un des grands aquariums d'Europe, avec un tunnel sous l'eau plein de requins.",
 "El zoológico de la ciudad, dentro del Parc de la Ciutadella.": "Le zoo de la ville, dans le parc de la Ciutadella.",
 "Un parque de diversiones de 1901 en la cima de la montaña, con juegos antiguos y vista a toda la ciudad.": "Un parc d'attractions de 1901 au sommet de la montagne, avec des manèges anciens et une vue sur toute la ville.",

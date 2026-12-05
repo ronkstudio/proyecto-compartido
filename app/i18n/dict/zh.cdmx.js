@@ -384,7 +384,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Gran tienda departamental de lujo de una empresa fundada en 1891.": "大型高档百货店，所属公司创立于1891年。",
 "Mirá en su web los servicios para visitantes.": "在其官网查看为游客提供的服务。",
 "La avenida de las tiendas caras de Polanco.": "Polanco 的高价商店大街。",
-"Se puede pasear aunque no compres.": "即使不买东西也可以逛逛。",
 "El conjunto donde está el Museo Soumaya, con tiendas y lugares para comer.": "Museo Soumaya 所在的建筑群，有商店和餐饮场所。",
 "Combiná las compras con los museos.": "可以把购物和参观博物馆结合起来。",
 "Centro comercial del sur de la ciudad.": "位于城南的购物中心。",

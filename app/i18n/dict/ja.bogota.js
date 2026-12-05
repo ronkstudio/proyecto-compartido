@@ -501,7 +501,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un museo interactivo de ciencia con domo de cine y experimentos para tocar.": "ドームシアターと体験型の実験がある科学館。",
 "El planetario con funciones de cúpula y un museo del espacio.": "ドーム上映と宇宙博物館のあるプラネタリウム。",
 "Mirá los horarios.": "時間を確認して。",
-"Un museo para que los chicos aprendan jugando.": "子どもが遊びながら学べる博物館。",
 "Ideal para los más chicos.": "小さな子どもに最適。",
 "Una ciudad en miniatura donde los chicos juegan a trabajar, dentro del Centro Comercial Santafé.": "サンタフェ・ショッピングセンター内の、子どもが仕事体験できるミニチュアの街。",
 "Adaptador de enchufe tipo A o B, el de patas planas (110 V)": "Aタイプ・Bタイプ（平たいピン）の変換プラグ（110V）",

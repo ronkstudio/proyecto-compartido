@@ -62,7 +62,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Vinos en Monti.": "在蒙蒂区品酒。",
 "Reservá en museivaticani.va.": "在museivaticani.va预约。",
 "Cruzá a Trastevere a cenar.": "过河到越台伯河区吃晚饭。",
-"Solo con reserva.": "仅限预约。",
 "Almuerzo bajo techo en Termini.": "在特米尼室内吃午饭。",
 "Mirá cómo cae la lluvia por el óculo.": "看雨水从天窗落下。",
 "Roma gratis": "免费的罗马",

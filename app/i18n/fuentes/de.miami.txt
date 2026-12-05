@@ -1,0 +1,823 @@
+1|Miami
+2|Strände, Museen, Parks und Viertel
+3|Kubanische Küche, Fisch, Cafés und Restaurants
+4|Livemusik, Bars, Dachterrassen und Clubs
+5|Boote, Spaziergänge und Rundflüge
+6|Everglades, die Keys und Städte in der Nähe
+7|Hostels, Art-déco-Hotels und Luxus
+8|Einkaufszentren, Outlets, Geschäfte und Supermärkte
+9|Stadien, Wassersport und Golf
+10|Theater, Kinos, Casinos und Ausflüge mit Kindern
+11|Downtown und Brickell
+12|Türme, Bucht und Museen
+13|Das Zentrum von Miami: die Museen an der Bucht, Bayside, der kostenlose Metromover und die Türme von Brickell.
+14|Bequem ohne Auto und gut angebunden.
+15|Wynwood und Design District
+16|Wandbilder, Galerien und Design
+17|Die Wandbilder von Wynwood, die Designläden, Little Haiti und die neuen Restaurants.
+18|Eher zum Bummeln und Essen als zum Übernachten.
+19|Little Havana
+20|Kuba in Miami
+21|Die Calle Ocho, der Cafecito, Domino und Livemusik.
+22|Günstiger, aber weit vom Strand.
+23|South Beach
+24|Strand und Art déco
+25|Ocean Drive, die Art-déco-Gebäude, Lincoln Road und der berühmteste Strand.
+26|Die beliebteste Gegend für den ersten Besuch; nachts laut.
+27|Mid und North Beach
+28|Ruhigerer Strand
+29|Die großen Hotels an der Collins Avenue, die Promenade am Sand und Bal Harbour.
+30|Zum Erholen direkt am Meer.
+31|Coral Gables und Coconut Grove
+32|Grün und elegant
+33|Das Biltmore Hotel, der venezianische Pool, die Gärten und das maritime Viertel des Grove.
+34|Ruhig; am besten mit Auto oder Fahrdienst-Apps.
+35|Eine Insel mit Stränden
+36|Parks, Strände, der Leuchtturm und Wassersport nur wenige Minuten vom Zentrum.
+37|Für eine ruhige Familienreise.
+38|Übriges Miami-Dade
+39|Einkaufen und Ausflüge
+40|Die großen Einkaufszentren, der Zoo und die Parks des County.
+41|Günstiger, aber man braucht ein Auto.
+42|Miami in 1 Tag
+43|Ein Tag in der Natur
+44|Feuchtgebiete, Gärten und Strand.
+45|Früh losfahren: Dann sieht man die meisten Tiere.
+46|Miami gratis
+47|Palmetto – Dadeland South
+48|Government Center, Brickell, Vizcaya, Coconut Grove, University und Dadeland
+49|Flughafen – Dadeland South
+50|Flughafen Miami, Civic Center, Government Center und Brickell
+51|Omni – Downtown – Brickell
+52|Kostenlose Hochbahn: Bayside, Kaseya Center, die Museen an der Bucht und Brickell
+53|Karte oder Handy anhalten
+54|In Metrorail und Bussen bezahlt man, indem man eine kontaktlose Karte oder das Handy anhält. Es gibt auch die aufladbare EASY Card und die offizielle Verkehrs-App.
+55|Die Drehkreuze der Metrorail nehmen kein Bargeld: Die EASY Card oder das EASY Ticket gibt es an den Automaten in den Stationen.
+56|5. Dezember 2026, mit der offiziellen Website von Miami-Dade County. Bei Abweichungen gelten die Schilder in den Stationen.
+57|Metrorail und Metromover
+58|Metrorail
+59|Hochbahn, die Flughafen, Zentrum, Coral Gables und Kendall verbindet. Sie fährt nicht die ganze Nacht.
+60|Metromover
+61|Kostenlose Hochbahn, die Runden durch Zentrum, Omni und Brickell dreht.
+62|Züge in andere Städte
+63|Tri-Rail und Brightline fahren nach Fort Lauderdale und West Palm Beach.
+64|Zum Strand
+65|Die Metrorail fährt nicht nach Miami Beach: Man nimmt Bus, Taxi oder App.
+66|Takt
+67|Auf manche Linien wartet man lange: In der App nachsehen, wie lange es noch dauert.
+68|Miami (MIA)
+69|Die Bahn MIA Mover verbindet die Terminals mit dem Zentralbahnhof des Flughafens, wo Metrorail und Tri-Rail abfahren.
+70|Fort Lauderdale (FLL)
+71|Viele Billigflüge landen in Fort Lauderdale im Norden: Vor der Transferbuchung prüfen, welcher Flughafen es ist.
+72|Taxis nur am offiziellen Stand nehmen.
+73|Auto, Taxis und Apps
+74|Für Ausflüge besser mit Auto
+75|Für die Everglades, die Keys oder die Outlets ist das Auto am praktischsten. In South Beach ist Parken schwierig.
+76|Sie funktionieren in der ganzen Gegend.
+77|Die Nummerierung
+78|Die Avenues verlaufen von Nord nach Süd und die Streets von Ost nach West, je nach Sektor mit den Buchstaben NW, NE, SW und SE.
+79|Auskunft des County (nicht für Notfälle)
+80|Die üblichen Vorsichtsmaßnahmen
+81|In den Touristengegenden ist viel los: Auf Handy und Geldbörse achten.
+82|Keine Taschen oder Koffer sichtbar im Auto lassen.
+83|Nachts per App oder Taxi fahren, wenn man die Gegend nicht kennt.
+84|Meer und Sonne
+85|Auf die Flaggen der Rettungsschwimmer achten: Strömungen können aufs offene Meer hinausziehen.
+86|Die Sonne ist sehr stark: Sonnenschutz, Kappe und Wasser.
+87|In den Everglades den Alligatoren nicht nähern und sie nicht füttern.
+88|Von Juni bis November ist Hurrikansaison: Die amtlichen Warnungen verfolgen.
+89|Im Sommer gibt es heftige Gewitter, vor allem nachmittags.
+90|Gesetze und Betrugsmaschen
+91|Alkohol erst ab 21 Jahren: In Bars und Clubs wird der Ausweis verlangt.
+92|Am Ocean Drive vor dem Bestellen nach dem Preis fragen und prüfen, ob das Trinkgeld schon auf der Rechnung steht.
+93|Den Reisepass oder eine Kopie mitführen.
+94|Fast überall kann man mit Karte zahlen, auch kontaktlos.
+95|In Restaurants und Bars gibt man Trinkgeld; es ist Teil des Lohns des Personals. Prüfen, ob es schon auf der Rechnung steht.
+96|Tägliche Hotelgebühr
+97|Viele Hotels berechnen zusätzlich zum Preis eine Tagesgebühr: Vor dem Buchen nachfragen.
+98|Man spricht Spanisch
+99|In weiten Teilen Miamis spricht man neben Englisch auch Spanisch.
+100|Cafecito
+101|Kubanischen Kaffee bestellt man am Fensterchen; die Colada ist zum Teilen.
+102|Die Klimaanlage
+103|In Geschäften und Verkehrsmitteln ist sie oft sehr stark: Eine leichte Jacke mitnehmen.
+104|Winter und Frühling
+105|Von Dezember bis April ist das Wetter trocken und angenehm: Hochsaison.
+106|Sommer und Herbst
+107|Von Juni bis Oktober ist es sehr heiß und schwül, es regnet oft und Hurrikane sind möglich.
+108|Das Leitungswasser ist trinkbar.
+109|Englisch, mit viel Spanisch und Haitianisch-Kreolisch.
+110|Außerhalb von Miami
+111|Miami-Pass
+112|Markiere die Orte, die du kennst, und sammle Stempel: Strand, Art déco, kubanisches Essen, Wandbilder, Parks…
+113|Spät nachts in Miami
+114|💃 Latin-Musik, Bars und Dachterrassen
+115|Keine Station in der Nähe: besser Bus, App oder Taxi
+116|Was suchst du? Strand, Art déco, kubanisches Essen, Wandbilder…
+117|Z. B.: Ocean Drive, Calle Ocho, Wynwood…
+118|Z. B.: South Beach, Brickell, Coral Gables…
+119|Z. B.: Aerolíneas Argentinas, American, LATAM…
+120|Kubanisch
+121|Bis ins Zentrum (Bayside)
+122|Vom Flughafen Miami
+123|Vom Flughafen Fort Lauderdale
+124|Flughafen Miami
+125|Nahverkehr Miami-Dade
+126|Tri-Rail
+127|Zug zwischen Miami, Fort Lauderdale und West Palm Beach
+128|Vom Flughafen Miami bringt dich der MIA Mover zur Station, wo Metrorail und Tri-Rail abfahren.
+129|Die Metrorail fährt nicht nach Miami Beach: Zum Strand Bus, App oder Taxi nehmen.
+130|Bei Ankunft in Fort Lauderdale mehr Zeit einplanen: Es liegt im Norden, in einem anderen County.
+131|WLAN gibt es in vielen Cafés, Bibliotheken und Einkaufszentren.
+132|Fast alles lässt sich kontaktlos mit Karte zahlen, auch der Nahverkehr.
+133|Metrorail, Metromover, Auto und Apps
+134|Offizielle Website des County
+135|Zug nach Fort Lauderdale und West Palm Beach
+136|Linien
+137|Durch das Drehkreuz der Metrorail kommt man, indem man die kontaktlose Karte oder das Handy anhält.
+138|Der Metromover ist kostenlos und ideal, um sich im Zentrum zu bewegen.
+139|Für die Everglades oder die Keys empfiehlt sich ein Mietwagen oder eine gebuchte Tour.
+140|Metrorail, Busse, Flughäfen, Auto und Taxis
+141|In Miami ist das Auto für Ausflüge sehr nützlich: in die Everglades, auf die Keys und zu den Outlets. In South Beach und im Zentrum ist Parken teuer und schwierig.
+142|Viele Autobahnen erheben elektronische Maut: Beim Vermieter nach der Abrechnung fragen.
+143|Beim Parken nichts sichtbar liegen lassen.
+144|Die offizielle Verkehrs-App: Routen, Ankunftszeiten und Pässe aufs Handy.
+145|gov.miamidade.MDTTracker
+146|Anreise mit Zug, Bus, Rad oder zu Fuß, Schritt für Schritt.
+147|Fahrdienste per App in der ganzen Gegend.
+148|Routen mit Nahverkehr, Auto und zu Fuß.
+149|Für Tischreservierungen in Restaurants.
+150|Nahverkehr Miami-Dade: Meldungen
+151|Änderungen bei Metrorail, Metromover und Bussen.
+152|⭐ Highlights der Woche. Vor dem Besuch auf der Seite des jeweiligen Ortes prüfen.
+153|Miami Tourismus: Aktivitäten (offizielle Website)
+154|Die meisten internationalen Flüge landen am Flughafen Miami (MIA). Andere in Fort Lauderdale (FLL), weiter nördlich. Prüfe, wo dein Flug ankommt: Davon hängt ab, wie du zum Hotel kommst.
+155|💳 Nahverkehr mit Karte oder Handy bezahlen
+156|🌊 Vorsicht bei Meer, Sonne und Hurrikanen
+157|Art Deco Welcome Center
+158|Besucherzentrum des Art-déco-Viertels.
+159|Besucherzentrum Miami Beach
+160|Besucherzentrum Little Havana
+161|Polizei Miami Beach
+162|Polizei Miami (Hauptwache)
+163|Polizei Coral Gables
+164|Polizei Key Biscayne
+165|Jackson Memorial Hospital
+166|Mount Sinai Medical Center
+167|Mercy Hospital
+168|Doctors Hospital
+169|Generalkonsulat von Paraguay
+170|Generalkonsulat von Ecuador
+171|Internationaler Flughafen Miami
+172|Die Bahn MIA Mover bringt dich zur Station von Metrorail und Tri-Rail.
+173|Station Government Center
+174|Verbindet den Metrorail mit dem Metromover.
+175|PortMiami
+176|Der Kreuzfahrthafen.
+177|Miami-Dade County: 311
+178|Auskünfte des County (nicht für Notfälle).
+179|Laden oder Kiosk
+180|3 Lokale mit kubanischer Küche
+181|Kubanisch
+182|Sternerestaurant
+183|Ein Restaurant der gehobenen Küche
+184|Ein Abend mit Musik
+185|Ein Lokal mit Livemusik
+186|Ein Ausflug per Boot oder in der Luft
+187|Per Boot und aus der Luft
+188|Alligatorenland
+189|Ein Ausflug in die Natur
+190|Auf zu den Keys
+191|Ein Ausflug zu Stränden und Keys
+192|Strände und Keys
+193|Ehren-Miamian
+194|Auto und Hotel buchen und nach der täglichen Hotelgebühr fragen
+195|Im Koffer
+196|Sonnencreme, Kappe und Badesachen
+197|Eine leichte Jacke gegen die Klimaanlage
+198|Mückenschutz, wenn du in die Everglades fährst
+199|Steckdosenadapter, falls nötig
+200|Die Verkehrs-Apps herunterladen
+201|Die Wettervorhersage prüfen, vor allem in der Hurrikansaison
+202|Die Adresse deines Konsulats notieren
+203|Miami-Klassiker
+204|Kubanisches Flair
+205|Art déco
+206|Kunst und Wandbilder
+207|Downtown, Brickell und Wynwood
+208|Downtown, Wynwood und Little Havana
+209|Nach Weihnachten
+210|King Mango Strut
+211|Eine Spaßparade über das Zeitgeschehen in Coconut Grove, in den letzten Tagen des Jahres.
+212|Food- und Weinfestival von South Beach
+213|Verkostungen und bekannte Köche, Ende Februar.
+214|Carnaval Miami
+215|Mehrere Tage mit Veranstaltungen der Latino-Community.
+216|Das große hispanische Straßenfest auf der Calle Ocho mit Musik und Essen.
+217|Ultra Music Festival
+218|Ein riesiges Festival für elektronische Musik in der Innenstadt.
+219|Feuerwerk über der Bucht und dem Strand.
+220|Anfang Dezember
+221|Art Basel Miami Beach
+222|Die große Kunstmesse mit Ausstellungen in der ganzen Stadt. Die Hotels sind voll.
+223|Essen in Miami
+224|Kubanisches Sandwich
+225|Brot, Schweinefleisch, Schinken, Käse und Essiggurken, gepresst und heiß: der Klassiker der Stadt.
+226|Trinkgeld und Steuer
+227|Zum Preis auf der Karte kommen Steuer und Trinkgeld hinzu. Prüf, ob das Trinkgeld schon auf der Rechnung steht.
+228|Angesagte Restaurants sind schnell voll, vor allem in der Hauptsaison.
+229|Alltagseinkäufe
+230|Convenience Store und Food Market
+231|So heißen die kleinen Kioske und Läden: Sie verkaufen Getränke, Snacks und das Nötigste.
+232|Publix
+233|Die bekannteste Supermarktkette Floridas, mit Fertiggerichten zum Mitnehmen.
+234|f/ff/Miami_Freedom_Tower_by_Tom_Schaefer.jpg
+235|9/97/Wolfsonian_FL1.jpg
+236|3/3b/Bass_Museum.jpg
+237|5/5d/Miami_Design_Preservation_League_1001_Ocean_Drive_Miami_Beach_FL_33139_USA.jpg
+238|f/fd/Casa_Casuarina_2019.jpg
+239|0/04/Venetian_pool_coral_gables_florida.jpg
+240|1/12/Coral_Castle_1.jpg
+241|9/99/St_bernard_de_clairvaux_church_yard_2006.jpg
+242|2/2e/CapeFloridaLight.jpg
+243|2/2d/South_Pointe_promenade.jpg
+244|f/ff/Bayfront_Park_C.JPG
+245|c/c9/Crandon_Park_Modified.jpg
+246|6/63/Sunrise_at_Matheson.jpg
+247|2/24/Miami_FL_Oleta_River_SP06.jpg
+248|2/26/Design_District_street_20110216.jpg
+249|a/a7/Pond_at_MBBG.JPG
+250|1/1c/Flamingos_Miami_MetroZoo.jpg
+251|5/59/Monkey-Jungle-Attraction-Miami.jpg
+252|3/39/SPACE_TERRACE.jpg
+253|b/bf/Ocean_drive_day_2009j.JPG
+254|3/3f/Lincoln_Road.jpg
+255|e/e2/Venetian_Causeway_South_Beach.jpg
+256|2/28/Shark_Valley_Tower.jpg
+257|2/2a/Sunset_over_the_River_of_Grass,_NPSphoto,_G.Gardner_(9255157507).jpg
+258|0/0e/Taxodium_ascendens_Big_Cypress_National_Preserve_2.jpg
+259|3/36/Islamorada_Florida.jpg
+260|4/44/BahiaHonda.jpg
+261|5/5f/Fort-Jefferson_Dry-Tortugas.jpg
+262|0/08/Flamingo-gardens.jpg
+263|b/bc/Miami_Beach_-_Beacon_Hotel.jpg
+264|7/72/Miami_Beach_-_Pelican_Hotel_01.jpg
+265|3/3d/Miami_Beach_-_Kent_Hotel.jpg
+266|0/09/Miami_Beach_-_National_Hotel_01.jpg
+267|0/05/Cadillac_Hotel_(1).jpg
+268|5/5c/Hotel_Intercontinental_Miami_20100707.jpg
+269|2/2c/Mutiny-Pool-Area.jpg
+270|a/a4/Coral_Gables_FL_Biltmore01.jpg
+271|b/b4/Miami_Beach_FL_Fontainebleau01.jpg
+272|5/5e/The_Setai_Hotel_&_Residences_Tower,_Miami.jpg
+273|d/d8/Aventura_Mall_exterior_2020.jpg
+274|5/53/2013-0811-DolphinMall.JPG
+275|1/16/Bayside305.jpg
+276|f/f7/Coral_Gables_Miracle_Mile_20100403.jpg
+277|e/e5/VMP_GardenFountain.JPG
+278|4/44/American_Airlines_Arena,_Miami,_FL,_jjron_29.03.2012.jpg
+279|b/b0/Marlins_First_Pitch_at_Marlins_Park,_April_4,_2012.jpg
+280|9/9a/Hard_Rock_Stadium_for_Super_Bowl_LIV_(49606707583).jpg
+281|4/4c/Homestead_Miami_Speedway.jpg
+282|5/52/New_World_Center_main_entrance_and_lobby.jpg
+283|7/7b/Miami_Beach_FL_Lincoln_Mall_Colony_Theatre01.jpg
+284|a/ad/Jackie_Gleason_Theater.jpg
+285|1/14/Miami_Children's_Museum.jpg
+286|5/5e/Pinecrest_Gardens_FL_park_entr02.jpg
+287|b/b7/Seminole_Hard_Rock_Hotel_&_Casino_Hollywood_2_(June_2019).jpg
+288|7/74/Gulfstream_Sunshine_Millions_2006.jpg
+289|9/96/Miami_Beach_-_Clevelander_Hotel.jpg
+290|Am zweiten Samstag im Monat gibt es meist einen Galerienrundgang im Design District
+291|Dominopartien unter Nachbarn auf der Calle Ocho
+292|Die Villa im italienischen Stil von James Deering mit Gärten an der Bucht.
+293|Plane auch Zeit für die Gärten ein.
+294|Miamis Museum für zeitgenössische Kunst an der Bucht.
+295|Die Terrasse mit Blick aufs Wasser eignet sich gut für eine Pause.
+296|Wissenschaftsmuseum mit Aquarium und Planetarium in der Innenstadt.
+297|Es liegt neben dem Kunstmuseum: Beides lässt sich am selben Tag besuchen.
+298|Der historische Turm in der Innenstadt, eng mit der Ankunft der Exilkubaner verbunden.
+299|Sieh ihn dir auch aus der Ferne an, von der anderen Seite des Boulevards.
+300|Das große Geschichtsmuseum von Miami und Südflorida.
+301|Leicht erreichbar mit dem Metrorail bis Government Center.
+302|Museum und Forschungszentrum für Design, mitten im Art-déco-Viertel.
+303|Verbinde es mit einem Spaziergang entlang der Art-déco-Gebäude.
+304|Museum für zeitgenössische Kunst in Miami Beach.
+305|Es liegt nahe dem Botanischen Garten und dem Holocaust-Mahnmal.
+306|Ein privates Museum für zeitgenössische Kunst im Viertel Allapattah.
+307|Nimm dir Zeit: Die Sammlung ist groß.
+308|Museum für zeitgenössische Kunst im Design District.
+309|Prüf auf der Website, ob man vorher reservieren muss.
+310|Das Kunstmuseum der University of Miami mit Keramiken, Skulpturen und antiken Stücken.
+311|Mit dem Metrorail bis zur Station University.
+312|Das Museum der Brigade 2506 über die Invasion in der Schweinebucht.
+313|Erkundige dich vorher, ob geöffnet ist: Es ist ein kleines Museum.
+314|Museum über Geschichte und Kultur derer, die Kuba verlassen haben.
+315|Verbinde es mit einem Spaziergang auf der Calle Ocho.
+316|Die berühmtesten Straßenzüge der Welt mit Art-déco-Hotels und -Gebäuden.
+317|Spazier über den Ocean Drive und durch die Nebenstraßen.
+318|Das Haus von 1930 am Ocean Drive, das Gianni Versace umgestaltete.
+319|Man kann es vom Gehweg aus sehen.
+320|Mahnmal, das mit Hilfe von in Miami Beach lebenden Holocaust-Überlebenden entstand.
+321|Es ist ein Ort der Stille und des Respekts.
+322|Öffentliches Schwimmbad im venezianischen Stil mit Grotten und Liegebereich zum Sonnen.
+323|Nimm Badesachen mit und prüf auf der Website die Öffnungstage.
+324|Ein Bauwerk aus großen Korallensteinblöcken, geschaffen von einem einzigen Menschen, Edward Leedskalnin.
+325|Es liegt in Homestead: am besten mit dem Auto.
+326|Ein mittelalterlicher Kreuzgang, aus Sacramenia in Segovia hergebracht und in Miami wieder aufgebaut.
+327|Vor dem Besuch nachfragen: Manchmal ist wegen Veranstaltungen geschlossen.
+328|spanien
+329|Der Leuchtturm von 1825 an der Südspitze von Key Biscayne.
+330|Er steht im Bill Baggs State Park.
+331|Ein Haus von 1891 am Ufer der Bucht, das das alte Florida zeigt.
+332|Das Haus wird im Rahmen einer Führung besichtigt.
+333|Der berühmteste Strand von Miami Beach, mit dem Lummus Park zwischen Sand und Ocean Drive.
+334|Achte auf die Flaggen der Rettungsschwimmer, bevor du ins Wasser gehst.
+335|Der Park an der Südspitze von Miami Beach, ideal, um die Kreuzfahrtschiffe vorbeifahren zu sehen.
+336|Der Park in der Innenstadt an der Bucht, mit Amphitheatern für Shows.
+337|Es liegt direkt neben dem Bayside Marketplace.
+338|Park auf Key Biscayne mit einem langen Strand und ruhigem Wasser, bei Familien sehr beliebt.
+339|Das Parken ist kostenpflichtig.
+340|Strände mit türkisfarbenem Wasser und Wanderwege im Süden von Key Biscayne.
+341|Nimm Wasser und Sonnencreme mit.
+342|Küstenpark mit einem natürlichen Meerwasserbecken, Spazierwegen und Picknickplätzen.
+343|Ein schöner, entspannter Ausflug mit Kindern.
+344|Ein großer State Park an der Bucht, im Norden des County.
+345|Man kann Kajaks mieten.
+346|County-Park mit Strand, nördlich von Bal Harbour.
+347|Jeder Strandabschnitt hat seinen eigenen Stil: Achte auf die Schilder.
+348|Die Hauptstraße von Little Havana, mit Cafecito, Musik und Zigarren.
+349|Geh sie zu Fuß zwischen der 12. und der 17. Avenue ab.
+350|Der Platz an der Calle Ocho und 15. Avenue, wo die Nachbarn Domino spielen, zu Ehren von Máximo Gómez.
+351|Schau zu, ohne die Partien zu stören.
+352|Der Boulevard an der 13. Avenue mit Statuen, Denkmälern und einer ewigen Flamme.
+353|Nur ein paar Schritte vom Domino Park entfernt.
+354|Eine Fußgängerstraße, inspiriert von den Dörfern am Mittelmeer.
+355|Schön, um im Freien zu essen.
+356|Das Viertel der Wandbilder, Galerien und Brauereien.
+357|Komm für Fotos tagsüber.
+358|Designviertel mit Galerien, Markengeschäften und Kunst im öffentlichen Raum.
+359|Erkunde die Plätze und Passagen: Dort gibt es Werke, die man kostenlos sehen kann.
+360|Gärten und Tiere
+361|Ein großer tropischer Garten mit Palmen, blühenden Bäumen und seltenen Pflanzen.
+362|Am besten früh hingehen, bevor es heiß wird.
+363|Ein kleiner subtropischer Garten mit japanischem Garten und Orchideen.
+364|Der allgemeine Eintritt ist frei.
+365|Der größte Zoo Floridas.
+366|Nimm Kappe und Wasser mit: Man läuft viel in der Sonne.
+367|Tierpark mit Aktivitäten auf Watson Island.
+368|Er liegt auf halbem Weg zwischen Downtown und Miami Beach.
+369|Ein den Affen gewidmeter Park im Süden des County, seit 1933 geöffnet.
+370|Das bekannteste Restaurant mit Konditorei der kubanischen Gemeinde, an der Calle Ocho.
+371|Bestell einen Cafecito am kleinen Fenster.
+372|Das Stammhaus einer kleinen Kette für kubanisches Essen, gegenüber vom Versailles.
+373|Große Portionen: Man kann sie teilen.
+374|Kubanische Sandwiches, Kaffee und Shakes.
+375|Probier das klassische kubanische Sandwich.
+376|Ein sehr beliebtes Fisch- und Meeresfrüchtelokal an der Flagler Street.
+377|Probier das Fischsandwich.
+378|Ein Klassiker in Miami Beach seit 1913, berühmt für seine Steinkrabben.
+379|Die Krabbensaison dauert nicht das ganze Jahr: Frag vorher nach.
+380|Griechische und mediterrane Küche mit viel Fisch.
+381|Restaurant im Bill-Baggs-Park, direkt am Wasser.
+382|Um dorthin zu kommen, muss man den Parkeintritt bezahlen.
+383|Amerikanische Küche von Küchenchef Michael Beltran, mit Michelin-Stern.
+384|Mexikanische Küche mit Michelin-Stern in Coconut Grove.
+385|Amerikanische Küche mit Michelin-Stern in South Beach.
+386|Französisches Restaurant mit Michelin-Sternen im Design District.
+387|Etwas für einen besonderen Anlass.
+388|Italienische Küche mit Michelin-Stern in Little Haiti.
+389|Es ist klein: Reservier im Voraus.
+390|Japanisches Restaurant mit Michelin-Stern in Little River.
+391|Französische Küche mit asiatischen Akzenten und Michelin-Stern.
+392|Ein kleiner Gastraum in einem Hotel: unbedingt reservieren.
+393|Peruanische Küche, 2023 von The New York Times zu den besten des Landes gezählt.
+394|Vietnamesische Küche in Downtown.
+395|Reservier, wenn ihr zu mehreren kommt.
+396|Restaurant mit kreativer Küche in Little Haiti, von The New York Times hervorgehoben.
+397|Nicaraguanisches Essen, mit Theke zum Mitnehmen und Gastraum.
+398|Gut, um reichlich und günstig zu essen.
+399|nicaraguanisch
+400|Restaurant und Bar im argentinischen Stil in Brickell.
+401|Passt für etwas Lockeres oder ein aufwendigeres Essen.
+402|Handwerkliche Eisdiele mit kubanischen Sorten und tropischen Früchten.
+403|Probier eine Sorte, die du noch nicht kennst.
+404|Die bekannteste Bäckerei in Wynwood.
+405|Geh früh hin, wenn du Brot willst.
+406|Sehr beliebte Eisdiele nur einen Katzensprung von der Lincoln Road.
+407|Eine schöne Belohnung nach dem Spaziergang.
+408|Ein schlichtes kubanisches Lokal an der Calle Ocho.
+409|Gut für ein unkompliziertes Mittagessen.
+410|Handwerkliche Eisdiele hinter der Lincoln Road.
+411|Du kannst vor der Wahl um eine Kostprobe bitten.
+412|Cocktails und kubanische Livemusik an der Calle Ocho.
+413|Plan Zeit zum Bleiben ein: Die Stimmung steigt im Laufe der Nacht.
+414|Eine historische Bar an der Calle Ocho mit lateinamerikanischer Livemusik.
+415|Sieh dir das Programm auf der Website an.
+416|Kubanische Bar und Kulturzentrum mit großer Rumsammlung und Kunstwerken.
+417|Frag, an welchem Abend es Musik gibt.
+418|Jazzbar an der Collins Avenue.
+419|Reservier, wenn du einen Tisch willst.
+420|Die älteste Bar von Miami Beach, von 1926, ganz ohne Allüren.
+421|Cocktailbar mit Innenhof in Mid-Beach.
+422|Der Innenhof wird voll: Komm früh.
+423|Bar in Wynwood mit Innenhof und viel Betrieb.
+424|Cocktailbar in Brickell.
+425|Gut, um den Abend zu beginnen.
+426|Entspannte Nachbarschaftsbar in Coconut Grove mit gutem Bier.
+427|Man kann einfach so kommen, wie man ist.
+428|Der bekannteste Club in Downtown für elektronische Musik.
+429|Ausweis mitnehmen: Einlass ab 21.
+430|Club mit Shows in Downtown.
+431|Nur ab 21, mit Ausweis.
+432|Der Club des Hotels Fontainebleau.
+433|Terrasse in einem oberen Stockwerk in Brickell.
+434|Open-Air-Bar des Hotels Epic am Miami River.
+435|Die Aussicht ist das Beste.
+436|Open-Air-Club am Strand an der Südspitze.
+437|Reservier, wenn du ein Daybed oder einen Tisch willst.
+438|Straßen zum Ausgehen
+439|Die Art-déco-Hotels mit ihren Neonlichtern und Musik auf den Gehwegen.
+440|Frag vor dem Hinsetzen nach den Preisen und ob das Trinkgeld schon enthalten ist.
+441|Die Fußgängerzone von Miami Beach mit Tischen im Freien bis spät.
+442|Man kann dort bummeln, ohne Geld auszugeben.
+443|Die Musikbars der Calle Ocho hört man schon vom Gehweg aus.
+444|Geh zu Fuß los und bleib, wo dir die Musik gefällt.
+445|Die kleine Fußgängergasse erstrahlt mit Lichtern und Tischen im Freien.
+446|Gut für einen Spaziergang nach dem Abendessen.
+447|Bar und Club mit Shows lateinamerikanischer Rhythmen am Ocean Drive.
+448|Abends nur ab 21: Ausweis mitnehmen.
+449|Hotelbar mit Pool und Party am Ocean Drive.
+450|Alkohol trinken darf man erst ab 21.
+451|Touren ab Bayside zu Downtown, den Inseln und den Häusern der Prominenten.
+452|Setz dich für Fotos auf die offene Seite.
+453|Yachtcharter mit Crew für Fahrten durch die Bucht.
+454|Führungen zu Fuß durch das Art-déco-Viertel ab dem Welcome Center am Ocean Drive.
+455|Buche im Welcome Center.
+456|Spazier über Ocean Drive, Collins und Washington und schau dir die Fassaden an.
+457|Am Abend sehen die Lichter sehr schön aus.
+458|Geführter Rundgang zu Fuß mit Kostproben aus dem Viertel.
+459|Eine Überquerung über die Inseln der Bucht zwischen Miami und Miami Beach.
+460|Prüf vorher, ob ein Abschnitt Baustelle ist.
+461|Rundflüge über Miami Beach ab dem Flughafen Opa-locka.
+462|Lass dir bei der Buchung den Abflugort bestätigen.
+463|Fahrten mit dem Propellerboot durch das überflutete Grasland der Everglades.
+464|Nimm Mückenschutz mit und nutze den Gehörschutz, falls du welchen bekommst.
+465|Geführte Touren
+466|Ein Weg im Everglades-Nationalpark, den man per geführter Bahn, mit dem Rad oder zu Fuß erkunden kann.
+467|In der Trockenzeit sieht man mehr Tiere.
+468|Führungen, um die Wandbilder von Wynwood zu verstehen.
+469|Trag bequeme Schuhe.
+470|An einem Abend im Monat gibt es meist einen Galerienrundgang mit offenen Türen.
+471|Prüf vor dem Besuch das Datum.
+472|Stell dir deine eigene Route durch die bemalten Straßen von Wynwood zusammen.
+473|Tagsüber sieht man sie besser und es sind mehr Leute unterwegs.
+474|Beim Leihradsystem kann man ein Rad an einer Station nehmen und an einer anderen abgeben.
+475|Schau dir vor dem Start die Stationskarte an.
+476|Das Haus des Gründers von Coral Gables, das nur mit Führung besichtigt werden kann.
+477|Das große Feuchtgebiet Südfloridas mit Alligatoren, Vögeln und Mangroven.
+478|Wähl vor der Abfahrt einen Parkeingang: Sie liegen weit auseinander.
+479|Ein fast ganz aus Wasser bestehender Park mit Riffen und Mangroven südlich von Miami.
+480|Bootsfahrten werden extra bezahlt.
+481|Ein Schutzgebiet mit Sümpfen und Zypressen auf dem Weg nach Westen.
+482|Tank vor der Abfahrt voll.
+483|State Park in Key Largo, um das Korallenriff zu sehen.
+484|Buche den Schnorchelausflug.
+485|Ein botanischer Garten für tropische Früchte in der Gegend von Redland.
+486|Lässt sich mit Coral Castle verbinden.
+487|Die Stadt am Ende der Keys, mit Holzhäusern und berühmten Sonnenuntergängen.
+488|Es ist eine lange Fahrt: besser eine Nacht bleiben.
+489|lange Fahrt
+490|Ein Ort auf den Keys zwischen Miami und Key West, sehr beliebt zum Angeln.
+491|Fahr früh los, um den Verkehr zu vermeiden.
+492|Ein State Park mit Stränden auf den Lower Keys.
+493|Nimm Essen und Wasser mit.
+494|Ein Nationalpark auf Inseln westlich von Key West, erreichbar per Boot oder Wasserflugzeug.
+495|Die Nachbarstadt im Norden mit dem Las Olas Boulevard, Kanälen und Strand.
+496|Eine Insel mit Villen und eleganten Straßen im Norden.
+497|Lässt sich mit West Palm Beach verbinden.
+498|Ein Zentrum für japanische Kunst und Kultur mit Gärten bei Delray Beach.
+499|Eine ruhige Stadt am Golf von Mexiko.
+500|Die Fahrt führt durch die Everglades.
+501|Parks für einen Tag
+502|Das Besucherzentrum der NASA mit Raumfahrzeugen und Ausstellungen.
+503|Es wird ein sehr langer Tag: Fahr früh los.
+504|Eine Safari zum Durchfahren mit dem Auto, mit Freizeitpark.
+505|Du brauchst ein geschlossenes Auto.
+506|Botanischer Garten und Tierschutzstation westlich von Fort Lauderdale.
+507|Ein großer Schmetterlingspark in Coconut Creek.
+508|Bei Sonne sind die Schmetterlinge aktiver.
+509|Hostel an der Collins Avenue, in Strandnähe.
+510|Lies vor der Buchung die aktuellen Bewertungen.
+511|Hostel in South Beach.
+512|Frag, was im Preis enthalten ist und ob eine tägliche Gebühr anfällt.
+513|Hostel nur wenige Schritte vom Strand, mit Mehrbettzimmern.
+514|Hostel an der Collins Avenue.
+515|In der Hochsaison frühzeitig buchen.
+516|Design-Hostel und -Hotel in Mid-Beach mit Pool und der Bar Broken Shaker.
+517|Es gibt Mehrbett- und Privatzimmer.
+518|Art-déco-Hotels
+519|Art-déco-Hotel am Ocean Drive.
+520|An der Vorderseite ist nachts viel los.
+521|ocean drive
+522|Kleines Hotel am Ocean Drive mit individuell gestalteten Zimmern.
+523|Bitte darum, die Zimmeroptionen zu sehen.
+524|Art-déco-Boutiquehotel an der Collins Avenue.
+525|Art-déco-Hotel an der Collins Avenue, direkt am Meer.
+526|Erkundige dich vor der Buchung nach der täglichen Gebühr des Hotels.
+527|Ein historisches Hotel direkt am Meer in Mid-Beach.
+528|Frag nach, ob eine tägliche Gebühr berechnet wird.
+529|Großes Hotel im Zentrum mit Blick auf die Bucht.
+530|Praktisch in Kombination mit dem Metromover.
+531|Hotel gegenüber von Bayside, praktisch vor einer Kreuzfahrt.
+532|Frag, wie man zum Hafen kommt.
+533|Hotel im Zentrum von Coconut Grove.
+534|Das Viertel ist ruhig und grün.
+535|Suitenhotel mit Buchtblick in Coconut Grove.
+536|Geeignet für Familien.
+537|Hotel im Süden von Brickell.
+538|Prüf, wie man zum Metrorail kommt.
+539|Das große historische Hotel von Coral Gables.
+540|Auch wenn du nicht dort übernachtest, lohnt sich ein Besuch.
+541|Das berühmteste Hotel in Mid-Beach, von 1954.
+542|Erkundige dich vor der Buchung nach der täglichen Gebühr.
+543|Historisches Hotel am Meer, üppig dekoriert.
+544|Luxushotel im asiatischen Stil in einem wiederaufgebauten Art-déco-Gebäude.
+545|Es gibt ein Spa.
+546|Luxushotel direkt am Meer auf Key Biscayne.
+547|Für eine ruhige Reise, fern vom Lärm.
+548|Convenience Store, der hiesige Kiosk, mitten in South Beach.
+549|Gut für Wasser, Eis und eine Kleinigkeit zwischendurch.
+550|Convenience Store gegenüber dem Bayside-Areal.
+551|Gut, um vor dem Spaziergang Wasser zu kaufen.
+552|Convenience Store nur wenige Schritte von der Fußgängerzone.
+553|Günstiger als in den Bars zu kaufen.
+554|Lebensmittelladen im Viertel, im Süden von South Beach.
+555|Praktisch, bevor es an den Strand geht.
+556|Lebensmittelladen an der Washington Avenue.
+557|Hier nennt man sie Convenience Store oder Food Market.
+558|Lebensmittelladen mit Imbisstheke im Zentrum.
+559|Gut für ein schnelles Sandwich.
+560|Kiosk an der Calle Ocho.
+561|Für ein kaltes Getränk beim Spaziergang.
+562|Lateinamerikanischer Lebensmittelladen in Little Havana.
+563|Hier wird Spanisch gesprochen.
+564|Die bekannteste Supermarktkette Floridas.
+565|Die Sandwichtheke löst die Mittagsfrage.
+566|Supermarkt nahe der Alton Road.
+567|Kauf dort ein, was du für den Strand brauchst.
+568|Supermarkt mit Fertiggerichten zum Mitnehmen.
+569|Supermarkt mit Eigenmarken in South Beach.
+570|Gut für Snacks.
+571|Supermarkt mit lateinamerikanischen Produkten.
+572|Es gibt kubanischen Kaffee zum Mitnehmen.
+573|Supermarktkette mit enger Bindung zur kubanischen Gemeinschaft.
+574|Achte auf die Produkte von der Insel.
+575|Eines der größten Einkaufszentren der Vereinigten Staaten.
+576|Plane einen halben Tag ein.
+577|Outlet-Center in Flughafennähe.
+578|Frag an der Information nach Rabatten für Besucher.
+579|Ein riesiges Outlet in Sunrise, im Norden.
+580|Trag bequeme Schuhe: Es zieht sich enorm in die Länge.
+581|Modernes Einkaufszentrum in Brickell.
+582|Mit dem Metromover erreichbar.
+583|Luxuriöses Einkaufszentrum unter freiem Himmel.
+584|Ein großes überdachtes Einkaufszentrum in Kendall.
+585|Mit dem Metrorail erreichbar.
+586|Offene Einkaufspromenade an der Bucht mit Ständen und Musik.
+587|Von hier starten Bootstouren.
+588|Die Einkaufs-Fußgängerzone von Miami Beach.
+589|Lohnt sich auch ohne Einkauf.
+590|Die wichtigste Einkaufsstraße von Coral Gables.
+591|Schön zum Spazieren im Schatten.
+592|Die Häuserblocks mit Mode- und Markengeschäften an der Collins Avenue.
+593|Bummle den Abschnitt zwischen der 6 und der 9 Street entlang.
+594|Offenes Einkaufszentrum in Coconut Grove.
+595|Verbinde den Besuch mit einem Abendessen im Viertel.
+596|Buchhandlung einer lokalen Kette mit Café.
+597|Frag nach Büchern über Miami.
+598|Offene Passage mit Läden von Designermarken.
+599|Mit dem Metrorail bis Douglas Road und dann noch ein kurzes Stück.
+600|Luxus- und Designermarken auf wenigen Häuserblocks.
+601|Man kann auch einfach nur einen Schaufensterbummel machen.
+602|Der Möbel-Showroom der italienischen Marke im Design District.
+603|Zum Anschauen von Design.
+604|Die Arena der Miami Heat, direkt an der Bucht.
+605|Kauf nur auf der offiziellen Website.
+606|Das Baseballstadion der Miami Marlins mit verschließbarem Dach.
+607|Die Saison läuft vom Frühling bis zum Herbst.
+608|Das Stadion der Miami Dolphins in Miami Gardens.
+609|Fahr rechtzeitig los: Der Verkehr ist dicht.
+610|Ein Fußballstadion in Fort Lauderdale, das die Heimstätte von Inter Miami war.
+611|Prüf vor dem Kauf, wo Inter Miami spielt: Das Stadion könnte gewechselt haben.
+612|Die Rennstrecke von Homestead, südlich von Miami.
+613|Sieh dir den Rennkalender an.
+614|Der Weg am Strand entlang, zum Joggen oder Radfahren.
+615|Meide die sonnenintensivsten Stunden.
+616|Ein großer Park des County mit Sportflächen.
+617|Manche Plätze müssen separat reserviert werden.
+618|Park in South Beach mit Tennis-, Basketball- und anderen Plätzen.
+619|Frag, wie man die Plätze nutzen kann.
+620|Park an der Bucht in Edgewater.
+621|Gut für eine frühe Laufrunde.
+622|Ausfahrten zum Korallenriff ab Key Largo.
+623|Verwende Sonnenschutz, der die Korallen nicht schädigt.
+624|Golf und Tennis
+625|Golfplatz in Miami Beach.
+626|Reserviere die Startzeit im Voraus.
+627|Öffentlicher Golfplatz auf Key Biscayne.
+628|Der Golfplatz des Hotels Biltmore in Coral Gables.
+629|Tennisplätze zum Mieten in South Beach.
+630|Sehr angesehene Mountainbike-Trails im Oleta River Park.
+631|Nimm Helm und Wasser mit.
+632|Kajakverleih im Park zum Paddeln in der Bucht.
+633|Geh früh, wenn es weniger heiß ist.
+634|Ein Mountainbike-Rundkurs im Norden der Insel.
+635|Prüf auf der Website der Stadt, ob er geöffnet ist.
+636|Kajak- oder Kanutouren beim Leuchtturmpark.
+637|Prüf vor dem Start den Wind.
+638|Ein Tenniszentrum mit zwölf Plätzen in einem großen Park des County.
+639|Erkundige dich, wie man reserviert.
+640|Das Tenniszentrum von Crandon Park, wo bis 2018 die Miami Open gespielt wurden.
+641|Reserviere vorher einen Platz.
+642|Ein Golfplatz im Haulover Park am Meer.
+643|Theater und Casinos
+644|Das große Zentrum für darstellende Künste in Miami.
+645|Sieh dir vor der Reise den Spielplan an.
+646|Der von Frank Gehry entworfene Konzertsaal, Heimat der New World Symphony.
+647|Manchmal werden Konzerte im Park nebenan unter freiem Himmel übertragen.
+648|Historisches Theater an der Lincoln Road.
+649|Das historische Jackie-Gleason-Theater, heute für Konzerte und Shows genutzt.
+650|Ein Art-déco-Kino an der Calle Ocho mit spanisch untertitelten Filmen.
+651|Die Fassade ist sehenswert.
+652|Programmkino in Coral Gables.
+653|Schau, ob es Vorführungen mit Gespräch gibt.
+654|Programmkino in Miami Beach.
+655|Prüf den Spielort auf der Website: Er hat mehrmals gewechselt.
+656|Der Park neben dem New World Center, wo Konzerte und Filme gezeigt werden.
+657|Nimm eine Picknickdecke mit.
+658|Gegenüber von Jungle Island.
+659|Eisenbahnmuseum neben dem Zoo.
+660|Lässt sich mit Zoo Miami kombinieren.
+661|Ein Park mit Gärten und Spielbereichen in Pinecrest.
+662|Ein schönes Programm für den Vormittag.
+663|Spielgeräte und Grünflächen für Kinder im Park im Zentrum.
+664|Nimm eine Kappe mit: Es gibt wenig Schatten.
+665|Das große Casino-Hotel in Gitarrenform, nördlich von Miami.
+666|Nur für Erwachsene: Ausweis mitnehmen.
+667|Pferderennbahn, Casino und Promenade in Hallandale Beach.
+668|Prüf die Renntage.
+669|Casino in Flughafennähe.
+670|Alles, was du brauchst, um die Stadt zu entdecken
+671|Touren und Erlebnisse
+672|Tag 1 · Vormittag
+673|Tag 1 · Mittag
+674|Tag 1 · Nachmittag
+675|Tag 1 · Sonnenuntergang
+676|Tag 2 · Vormittag
+677|Tag 2 · Mittag
+678|Tag 2 · Nachmittag
+679|Tag 2 · Abend
+680|Tag 3 · Vormittag
+681|Tag 3 · Mittag
+682|Tag 3 · Nachmittag
+683|Tag 3 · Abend
+684|Das Beste, ohne für Eintritte zu zahlen.
+685|Ein Tag für Kinder.
+686|Uber und Lyft
+687|Polizei, Rettungsdienst und Feuerwehr
+688|Krisenhotline für psychische Gesundheit
+689|Giftnotruf: Vergiftungen
+690|Wetter
+691|Einreise in die USA
+692|Länder des Visa Waiver Program
+693|Spanien, Italien, Chile und andere Programmländer reisen für bis zu 90 Tage als Touristen ohne Visum ein, mit einer ESTA-Genehmigung, die du vor der Reise online auf der offiziellen Website der US-Regierung beantragst.
+694|Touristenvisum
+695|Die meisten Länder Lateinamerikas (darunter Argentinien, Brasilien, Kolumbien, Mexiko, Peru und Uruguay) brauchen ein Touristenvisum, das mit Termin bei der US-Botschaft oder dem Konsulat beantragt wird. Prüf die Voraussetzungen vor der Reise auf deren Website.
+696|Gefälschte Websites
+697|Viele Websites verlangen zu viel für das ESTA oder das Ausfüllen des Visumformulars: Nutz nur die offiziellen, die auf .gov enden.
+698|US-Dollar (USD).
+699|Steuern
+700|Preise im Schaufenster und auf Speisekarten enthalten keine Steuer: Sie kommt beim Bezahlen dazu.
+701|120 V. Die Stecker haben zwei flache Stifte (und manchmal einen runden). Nimm einen Adapter mit.
+702|Strand
+703|Dollar
+704|Betrag in Dollar
+705|Offizielle Website des Flughafens
+706|Strecken, Änderungen und Bezahlung
+707|Nimm Taxis nur am offiziellen Stand: Nimm nie Fahrten an, die dir im Terminal angeboten werden.
+708|Einer der großen Mobilfunkanbieter
+709|Ein weiterer großer Anbieter, mit Prepaid-Tarifen
+710|Am einfachsten ist eine Reise-eSIM, die du vor der Abreise kaufst: Damit bist du gleich nach der Landung online.
+711|In den Shops der Anbieter und in manchen Drogerien gibt es Prepaid-SIM-Karten.
+712|Hab etwas Bargeld für Trinkgeld und kleine Stände dabei.
+713|Wenn das Kartenterminal anbietet, in deiner Währung abzurechnen, wähl Zahlung in Dollar.
+714|Hertz
+715|Avis
+716|Sixt
+717|In den USA fährt man rechts.
+718|Zum Fahren reicht eine Zeit lang dein gültiger Führerschein; viele Verleiher verlangen auch den Internationalen Führerschein.
+719|Noch eine App, um Fahrten zu bestellen.
+720|Zum Essen
+721|Um mit deiner Unterkunft und deinen Mitreisenden zu sprechen.
+722|Zum Übersetzen
+723|Um mit Menschen zu sprechen, die deine Sprache nicht sprechen: übersetzt, was du sagst, Texte und Schilder mit der Kamera.
+724|Sperrungen, Unwetter und Schließungen in den heutigen Nachrichten.
+725|Hallo
+726|Danke
+727|Entschuldigung
+728|Sprechen Sie Spanisch?
+729|Wie viel kostet das?
+730|Kann ich mit Karte zahlen?
+731|Wo ist…?
+732|Wo ist die Toilette?
+733|Zum Mitnehmen, bitte
+734|Ich verstehe nicht
+735|Hilfe!
+736|🛬 Vom Flughafen zu deiner Unterkunft
+737|🛂 Visum oder ESTA: Was du für die Einreise brauchst
+738|Hilfe für Touristen
+739|Polizei
+740|Krankenhäuser
+741|Konsulate
+742|Flughäfen und Bahnhöfe
+743|Generalkonsulat von Argentinien
+744|Generalkonsulat von Brasilien
+745|Generalkonsulat von Chile
+746|Generalkonsulat von Kolumbien
+747|Generalkonsulat von Spanien
+748|Generalkonsulat von Italien
+749|Generalkonsulat von Mexiko
+750|Generalkonsulat von Peru
+751|Generalkonsulat von Uruguay
+752|Notfälle: 911
+753|Polizei, Rettungsdienst und Feuerwehr, auf Englisch und mit Dolmetschern für Spanisch.
+754|Apotheken in der Nähe, auf der Karte.
+755|Konsulate auf der Karte finden.
+756|Toilette
+757|Museumsfan
+758|4 Museen
+759|Füße im Sand
+760|3 Parks oder Strände
+761|Parks und Strände
+762|Auf dem Wasser
+763|Gültiger Reisepass und eine Kopie auf dem Handy
+764|Touristenvisum oder ESTA-Genehmigung, je nach Reisepass (nur auf .gov-Seiten)
+765|Reiseversicherung mit Krankenschutz: Ärztliche Behandlung ist in den USA sehr teuer
+766|Strände
+767|Lebensmittelladen
+768|Februar und März
+769|4. Juli
+770|Unabhängigkeitstag
+771|Reservierungen
+772|Architektur und Denkmäler
+773|Art déco
+774|Geh zum Sonnenuntergang hin.
+775|Bucht
+776|Viertel und Straßen
+777|Zoo
+778|Am besten mit dem Auto.
+779|Fisch und Meeresfrüchte
+780|Reservier vorher.
+781|mediterran
+782|Nur mit Reservierung.
+783|Bestellt mehrere Gerichte zum Teilen.
+784|Reservierung empfohlen.
+785|Cafés und Eisdielen
+786|Bars
+787|Sicherheitshalber Bargeld mitnehmen.
+788|Sieh dir das Wochenprogramm an.
+789|Elektro
+790|Es gibt einen Dresscode.
+791|Terrassen
+792|Neon
+793|Frag vor der Buchung, was inbegriffen ist.
+794|Zu Fuß und mit dem Rad
+795|Kommen Sie hungrig.
+796|Hubschrauber
+797|Prüf vor dem Besuch die Besichtigungstage.
+798|Lange im Voraus reservieren.
+799|Orte und Städte
+800|Man kommt mit dem Zug hin.
+801|Gut mit Kindern.
+802|Hostels
+803|Bring ein Schloss für den Spind mit.
+804|Gute Lage, um zu Fuß unterwegs zu sein.
+805|Hotels
+806|Luxushotels
+807|Rechtzeitig reservieren.
+808|Gut, um ein Picknick zusammenzustellen.
+809|Einkaufszentren
+810|Man kann bummeln, auch ohne etwas zu kaufen.
+811|Märkte und Straßen
+812|Einkaufsstraße
+813|Läden
+814|Stadien
+815|American Football
+816|Im Freien
+817|Nimm Insektenschutz mit.
+818|Nimm Sonnencreme mit.
+819|klassische Musik
+820|Schau dir das Programm an.
+821|Kauf auf der offiziellen Website.
+822|Kinos
+823|Ein Museum, in dem Kinder spielend lernen.

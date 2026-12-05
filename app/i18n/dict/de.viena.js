@@ -293,7 +293,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Pasqualatihaus": "Pasqualatihaus",
 "La casa del pueblo donde Beethoven escribió su testamento de Heiligenstadt.": "Das Dorfhaus, in dem Beethoven sein Heiligenstädter Testament schrieb.",
 "Combinala con una taberna de vino cercana.": "Mit einem Heurigen in der Nähe kombinieren.",
-"Arquitectura y monumentos": "Architektur und Denkmäler",
 "El edificio de viviendas de colores, con árboles en las ventanas.": "Das bunte Wohnhaus mit Bäumen in den Fenstern.",
 "Es una casa habitada: se mira desde la calle.": "Das Haus ist bewohnt: Man betrachtet es von der Straße aus.",
 "Hundertwasserhaus": "Hundertwasserhaus",

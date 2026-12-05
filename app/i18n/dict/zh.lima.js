@@ -275,7 +275,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Reservá si vas de noche.": "晚上去请预订。",
 "Cocina peruana con aire mediterráneo.": "带有地中海风味的秘鲁菜。",
 "Buen lugar para una cena tranquila.": "适合安静地享用晚餐。",
-"mediterráneo": "地中海",
 "Un restaurante criollo muy querido en Pueblo Libre.": "Pueblo Libre一家深受喜爱的克里奥尔餐厅。",
 "Combinalo con el Museo Larco.": "可与Larco博物馆一起安排。",
 "pueblo libre": "pueblo libre",

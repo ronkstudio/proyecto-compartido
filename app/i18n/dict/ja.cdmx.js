@@ -384,7 +384,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Gran tienda departamental de lujo de una empresa fundada en 1891.": "1891年創業の企業が運営する大型高級百貨店。",
 "Mirá en su web los servicios para visitantes.": "観光客向けサービスは公式サイトで確認しましょう。",
 "La avenida de las tiendas caras de Polanco.": "Polancoの高級店が並ぶ大通り。",
-"Se puede pasear aunque no compres.": "買い物をしなくても散策できます。",
 "El conjunto donde está el Museo Soumaya, con tiendas y lugares para comer.": "Museo Soumayaがある複合施設。ショップや飲食店があります。",
 "Combiná las compras con los museos.": "買い物と美術館巡りを組み合わせましょう。",
 "Centro comercial del sur de la ciudad.": "市南部のショッピングモール。",

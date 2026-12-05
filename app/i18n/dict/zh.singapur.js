@@ -450,7 +450,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un minimart (en Singapur también hay \"provision shops\") en Sentosa, para agua, snacks y lo que te falte.": "圣淘沙的一家迷你超市（新加坡也有“provision shop”杂货店），可买水、零食和所缺物品。",
 "Aire libre y playas": "户外与海滩",
 "Playa en Sentosa, parte de la isla de recreo del sur.": "圣淘沙的海滩，属于南部的度假岛。",
-"Llevá protector solar.": "请带上防晒霜。",
 "Estadio multipropósito en Kallang, inaugurado en 2014. El precio es una estimación según el evento.": "位于加冷的多功能体育场，2014年启用。价格按活动估算。",
 "Mirá su programación.": "请查看活动日程。",
 "Playa y parque en la costa sudeste de Singapur, inaugurado en los años 1970.": "新加坡东南海岸的海滩公园，于20世纪70年代开放。",

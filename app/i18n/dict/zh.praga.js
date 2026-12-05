@@ -623,7 +623,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Minimercado en pleno centro para agua y algo rápido.": "市中心小超市，可买水和快餐。",
 "Más barato que los puestos de la plaza.": "比广场摊位便宜。",
 "Una večerka, el almacén de barrio que cierra tarde.": "一家večerka，即营业到很晚的社区杂货店。",
-"Llevá efectivo por las dudas.": "以防万一请带现金。",
 "večerka": "večerka",
 "Almacén de barrio abierto hasta tarde, cerca del río.": "河边营业到很晚的社区杂货店。",
 "Sirve para compras chicas.": "适合小额采购。",

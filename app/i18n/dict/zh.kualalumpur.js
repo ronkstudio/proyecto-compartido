@@ -619,7 +619,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "puentes colgantes": "吊桥",
 "El cerro preferido para andar en bici de montaña y caminar entre árboles.": "最受欢迎的山地骑行和林间徒步小山。",
 "Andá de día y con compañía.": "请在白天结伴前往。",
-"bici de montaña": "山地自行车",
 "Golf y aventura": "高尔夫与冒险",
 "El club de golf histórico de la ciudad.": "这座城市历史悠久的高尔夫俱乐部。",
 "Preguntá las condiciones para visitantes.": "请咨询访客规定。",

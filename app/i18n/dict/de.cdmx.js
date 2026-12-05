@@ -384,7 +384,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Gran tienda departamental de lujo de una empresa fundada en 1891.": "Großes Luxuskaufhaus eines 1891 gegründeten Unternehmens.",
 "Mirá en su web los servicios para visitantes.": "Auf der Website finden Sie die Services für Besucher.",
 "La avenida de las tiendas caras de Polanco.": "Die Straße der teuren Geschäfte in Polanco.",
-"Se puede pasear aunque no compres.": "Man kann bummeln, auch ohne etwas zu kaufen.",
 "El conjunto donde está el Museo Soumaya, con tiendas y lugares para comer.": "Der Komplex, in dem das Museo Soumaya liegt, mit Geschäften und Lokalen.",
 "Combiná las compras con los museos.": "Verbinden Sie das Einkaufen mit den Museen.",
 "Centro comercial del sur de la ciudad.": "Einkaufszentrum im Süden der Stadt.",

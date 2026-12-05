@@ -450,7 +450,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un minimart (en Singapur también hay \"provision shops\") en Sentosa, para agua, snacks y lo que te falte.": "Um minimart (em Singapura também há \"provision shops\") em Sentosa, para água, lanches e o que estiver faltando.",
 "Aire libre y playas": "Ar livre e praias",
 "Playa en Sentosa, parte de la isla de recreo del sur.": "Praia em Sentosa, parte da ilha de lazer do sul.",
-"Llevá protector solar.": "Leve protetor solar.",
 "Estadio multipropósito en Kallang, inaugurado en 2014. El precio es una estimación según el evento.": "Estádio multiuso em Kallang, inaugurado em 2014. O preço é uma estimativa conforme o evento.",
 "Mirá su programación.": "Veja a programação.",
 "Playa y parque en la costa sudeste de Singapur, inaugurado en los años 1970.": "Praia e parque na costa sudeste de Singapura, inaugurado nos anos 1970.",

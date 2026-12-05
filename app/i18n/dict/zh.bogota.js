@@ -501,7 +501,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un museo interactivo de ciencia con domo de cine y experimentos para tocar.": "互动科学博物馆，有球幕影院和可动手的实验。",
 "El planetario con funciones de cúpula y un museo del espacio.": "有球幕放映和太空博物馆的天文馆。",
 "Mirá los horarios.": "查看时间。",
-"Un museo para que los chicos aprendan jugando.": "让孩子在玩中学的博物馆。",
 "Ideal para los más chicos.": "适合小朋友。",
 "Una ciudad en miniatura donde los chicos juegan a trabajar, dentro del Centro Comercial Santafé.": "圣菲购物中心里的迷你城市，孩子们在这里玩职业体验。",
 "Adaptador de enchufe tipo A o B, el de patas planas (110 V)": "A型或B型扁脚插头转换器（110 V）",

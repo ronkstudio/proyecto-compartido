@@ -275,7 +275,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Reservá si vas de noche.": "夜に行くなら予約しましょう。",
 "Cocina peruana con aire mediterráneo.": "地中海の趣を加えたペルー料理。",
 "Buen lugar para una cena tranquila.": "落ち着いた夕食にいい場所です。",
-"mediterráneo": "地中海料理",
 "Un restaurante criollo muy querido en Pueblo Libre.": "Pueblo Libreで親しまれているクリオーリョ料理店。",
 "Combinalo con el Museo Larco.": "Larco博物館とあわせて訪れましょう。",
 "pueblo libre": "pueblo libre",

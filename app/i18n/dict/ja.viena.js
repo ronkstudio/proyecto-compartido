@@ -293,7 +293,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Pasqualatihaus": "Pasqualatihaus",
 "La casa del pueblo donde Beethoven escribió su testamento de Heiligenstadt.": "ベートーヴェンが「ハイリゲンシュタットの遺書」を書いた村の家。",
 "Combinala con una taberna de vino cercana.": "近くのワイン酒場と合わせてどうぞ。",
-"Arquitectura y monumentos": "建築とモニュメント",
 "El edificio de viviendas de colores, con árboles en las ventanas.": "窓から木が生えるカラフルな集合住宅。",
 "Es una casa habitada: se mira desde la calle.": "人が住んでいるので、通りから眺めます。",
 "Hundertwasserhaus": "Hundertwasserhaus",

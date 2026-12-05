@@ -415,7 +415,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Reservá antes y confirmá el punto de embarque.": "Buchen Sie vorab und klären Sie den Einstiegsort.",
 "El aeroclub de Como ofrece un vuelo de prueba sobre el lago.": "Der Aeroclub Como bietet einen Schnupperflug über den See an.",
 "Se reserva antes y depende del clima.": "Vorab zu buchen und wetterabhängig.",
-"hidroavión": "Wasserflugzeug",
 "Salida en barco por los canales, ofrecida por la agencia Zani Viaggi.": "Bootsfahrt auf den Kanälen, angeboten von der Agentur Zani Viaggi.",
 "Depende de la temporada y del nivel del agua.": "Abhängig von Saison und Wasserstand.",
 "Recorrido guiado por los puntos principales de la ciudad, con la Scala y el Castello.": "Führung zu den wichtigsten Sehenswürdigkeiten, mit Scala und Castello.",

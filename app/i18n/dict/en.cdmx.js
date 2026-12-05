@@ -384,7 +384,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Gran tienda departamental de lujo de una empresa fundada en 1891.": "Large luxury department store of a company founded in 1891.",
 "Mirá en su web los servicios para visitantes.": "Check its website for visitor services.",
 "La avenida de las tiendas caras de Polanco.": "Polanco's avenue of expensive shops.",
-"Se puede pasear aunque no compres.": "You can stroll even if you don't buy anything.",
 "El conjunto donde está el Museo Soumaya, con tiendas y lugares para comer.": "The complex where the Museo Soumaya is, with shops and places to eat.",
 "Combiná las compras con los museos.": "Combine shopping with the museums.",
 "Centro comercial del sur de la ciudad.": "Shopping mall in the south of the city.",

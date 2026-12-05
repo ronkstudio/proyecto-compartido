@@ -275,7 +275,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Reservá si vas de noche.": "Reservier, wenn du abends hingehst.",
 "Cocina peruana con aire mediterráneo.": "Peruanische Küche mit mediterranem Flair.",
 "Buen lugar para una cena tranquila.": "Ein guter Ort für ein ruhiges Abendessen.",
-"mediterráneo": "mediterran",
 "Un restaurante criollo muy querido en Pueblo Libre.": "Ein sehr beliebtes kreolisches Restaurant in Pueblo Libre.",
 "Combinalo con el Museo Larco.": "Verbinde es mit dem Museo Larco.",
 "pueblo libre": "pueblo libre",
