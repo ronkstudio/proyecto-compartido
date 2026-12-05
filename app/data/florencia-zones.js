@@ -19,7 +19,7 @@ window.CITY_ZONES.florencia = {
   help: [
     { id: "i-stazione", type: "info", name: "Información turística de la estación", address: "Piazza della Stazione 4", ll: [43.77520, 11.24898] },
     { id: "i-cavour", type: "info", name: "Información turística de Via Cavour", address: "Via Cavour 1 R", ll: [43.77558, 11.25627] },
-    { id: "p-questura", type: "policia", name: "Questura di Firenze", address: "Via Zara", ll: [43.78008, 11.25045],
+    { id: "p-questura", type: "policia", name: "Questura di Firenze", address: "Via Zara", ll: [43.78143, 11.25888],
       note: "Para una urgencia llamá al 112." },
     { id: "p-uffizi", type: "policia", name: "Carabinieri (zona Uffizi)", address: "Centro histórico", ll: [43.76793, 11.25608] },
     { id: "p-pitti", type: "policia", name: "Carabinieri (zona Pitti)", address: "Oltrarno", ll: [43.76588, 11.25085] },
@@ -46,7 +46,7 @@ window.CITY_ZONES.florencia = {
     { id: "t-flr", type: "transporte", name: "Aeropuerto de Florencia (FLR)", address: "Peretola", ll: [43.80928, 11.19911],
       note: "Unido al centro por el tranvía T2." },
     { id: "t-smn", type: "transporte", name: "Firenze Santa Maria Novella", address: "Piazza della Stazione", ll: [43.77757, 11.24742] },
-    { id: "t-campodimarte", type: "transporte", name: "Firenze Campo di Marte", address: "Via Mannelli", ll: [43.78279, 11.27571] }
+    { id: "t-campodimarte", type: "transporte", name: "Firenze Campo di Marte", address: "Via Mannelli", ll: [43.77759, 11.27629] }
   ],
   channels: [
     { icon: "📞", name: "Emergencias: 112", desc: "Número único europeo.", href: "tel:112" },
