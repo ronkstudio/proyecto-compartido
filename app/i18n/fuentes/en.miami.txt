@@ -667,157 +667,159 @@
 667|Racetrack, casino and promenade in Hallandale Beach.
 668|Confirm the race days.
 669|Casino near the airport.
-670|Everything you need to explore the city
-671|Tours and experiences
-672|Day 1 · morning
-673|Day 1 · midday
-674|Day 1 · afternoon
-675|Day 1 · sunset
-676|Day 2 · morning
-677|Day 2 · midday
-678|Day 2 · afternoon
-679|Day 2 · evening
-680|Day 3 · morning
-681|Day 3 · midday
-682|Day 3 · afternoon
-683|Day 3 · evening
-684|The best without paying for tickets.
-685|A day designed for kids.
-686|Uber and Lyft
-687|Police, ambulance and fire department
-688|Mental health crisis helpline
-689|Poison Control Center: poisonings
-690|Weather
-691|Entering the United States
-692|Visa Waiver Program countries
-693|Spain, Italy, Chile and other program countries can enter without a visa for up to 90 days for tourism, with an ESTA authorization requested online before traveling, on the official US government website.
-694|Tourist visa
-695|Most Latin American countries (including Argentina, Brazil, Colombia, Mexico, Peru and Uruguay) need a tourist visa, applied for by appointment at the US embassy or consulate. Check the requirements on its website before traveling.
-696|Fake websites
-697|Many websites overcharge for the ESTA or for filling out the visa form: use only the official ones, which end in .gov.
-698|US dollar (USD).
-699|Taxes
-700|Prices in shop windows and on menus don't include tax: it's added when you pay.
-701|120 V. Plugs have two flat prongs (and sometimes a round one). Bring an adapter.
-702|Beach
-703|dollars
-704|Amount in dollars
-705|Official airport website
-706|Routes, changes and how to pay
-707|Only take a taxi from the official line: never accept rides offered inside the terminal.
-708|One of the big mobile carriers
-709|Another big carrier, with prepaid plans
-710|The easiest option is a travel eSIM bought before you leave: it keeps you connected as soon as you land.
-711|Prepaid SIM cards are sold at carrier stores and some pharmacies.
-712|Keep some cash for tips and small stalls.
-713|If the card reader offers to charge you in your own currency, choose to pay in dollars.
-714|Hertz
-715|Avis
-716|Sixt
-717|In the United States you drive on the right.
-718|Your valid license is enough to drive for a while; many rental agencies also ask for an International Driving Permit.
-719|Another app to request rides.
-720|For eating out
-721|To talk to your accommodation and your travel companions.
-722|To translate
-723|To talk with people who don't speak your language: it translates what you say, texts and signs with the camera.
-724|Closures, storms and shutdowns in today's news.
-725|Hello
-726|Thank you
-727|Sorry, excuse me
-728|Do you speak Spanish?
-729|How much is it?
-730|Can I pay by card?
-731|Where is…?
-732|Where is the toilet?
-733|To go, please
-734|I don't understand
-735|Help!
-736|🛬 How to get from the airport to your accommodation
-737|🛂 Visa or ESTA: what you need to enter
-738|Tourist help
-739|Police
-740|Hospitals
-741|Consulates
-742|Airports and stations
-743|Consulate General of Argentina
-744|Consulate General of Brazil
-745|Consulate General of Chile
-746|Consulate General of Colombia
-747|Consulate General of Spain
-748|Consulate General of Italy
-749|Consulate General of Mexico
-750|Consulate General of Peru
-751|Consulate General of Uruguay
-752|Emergencies: 911
-753|Police, ambulance and fire department, in English with Spanish interpreters.
-754|Pharmacies nearby, on the map.
-755|Find consulates on the map.
-756|Toilet
-757|Museum buff
-758|4 museums
-759|Toes in the sand
-760|3 parks or beaches
-761|Parks and beaches
-762|On the water
-763|Valid passport and a copy on your phone
-764|Tourist visa or ESTA authorization, depending on your passport (only on .gov websites)
-765|Travel insurance with medical coverage: healthcare in the United States is very expensive
-766|Beaches
-767|grocery store
-768|February and March
-769|July 4
-770|Independence Day
-771|Bookings
-772|Architecture and monuments
-773|art deco
-774|Go at sunset.
-775|bay
-776|Neighborhoods and streets
-777|zoo
-778|Best to go by car.
-779|Fish and seafood
-780|Book ahead.
-781|Mediterranean
-782|Booking only.
-783|Order several dishes to share.
-784|Booking is advisable.
-785|Cafés and ice cream shops
-786|Bars
-787|Carry cash just in case.
-788|Check the week's programme.
-789|electronic
-790|There's a dress code.
-791|Terraces
-792|neon
-793|Ask what's included before booking.
-794|On foot and by bike
-795|Go hungry.
-796|helicopter
-797|Confirm the visiting days before going.
-798|Book well in advance.
-799|Towns and cities
-800|You get there by train.
-801|Good plan with kids.
-802|Hostels
-803|Bring a padlock for the locker.
-804|Good location for walking.
-805|Hotels
-806|Luxury hotels
-807|Book ahead.
-808|Good for putting together a picnic.
-809|Shopping malls
-810|You can stroll even if you don't buy anything.
-811|Markets and streets
-812|shopping street
-813|Shops
-814|Stadiums
-815|American football
-816|Outdoors
-817|Bring insect repellent.
-818|Bring sunscreen.
-819|classical music
-820|Check the programme.
-821|Buy on the official website.
-822|Cinemas
-823|A museum where kids learn through play.
+670|Latin music, bars and rooftops
+671|Wetlands, gardens and beach. Tap each stop to see the details.
+672|Everything you need to explore the city
+673|Tours and experiences
+674|Day 1 · morning
+675|Day 1 · midday
+676|Day 1 · afternoon
+677|Day 1 · sunset
+678|Day 2 · morning
+679|Day 2 · midday
+680|Day 2 · afternoon
+681|Day 2 · evening
+682|Day 3 · morning
+683|Day 3 · midday
+684|Day 3 · afternoon
+685|Day 3 · evening
+686|The best without paying for tickets.
+687|A day designed for kids.
+688|Uber and Lyft
+689|Police, ambulance and fire department
+690|Mental health crisis helpline
+691|Poison Control Center: poisonings
+692|Weather
+693|Entering the United States
+694|Visa Waiver Program countries
+695|Spain, Italy, Chile and other program countries can enter without a visa for up to 90 days for tourism, with an ESTA authorization requested online before traveling, on the official US government website.
+696|Tourist visa
+697|Most Latin American countries (including Argentina, Brazil, Colombia, Mexico, Peru and Uruguay) need a tourist visa, applied for by appointment at the US embassy or consulate. Check the requirements on its website before traveling.
+698|Fake websites
+699|Many websites overcharge for the ESTA or for filling out the visa form: use only the official ones, which end in .gov.
+700|US dollar (USD).
+701|Taxes
+702|Prices in shop windows and on menus don't include tax: it's added when you pay.
+703|120 V. Plugs have two flat prongs (and sometimes a round one). Bring an adapter.
+704|Beach
+705|dollars
+706|Amount in dollars
+707|Official airport website
+708|Routes, changes and how to pay
+709|Only take a taxi from the official line: never accept rides offered inside the terminal.
+710|One of the big mobile carriers
+711|Another big carrier, with prepaid plans
+712|The easiest option is a travel eSIM bought before you leave: it keeps you connected as soon as you land.
+713|Prepaid SIM cards are sold at carrier stores and some pharmacies.
+714|Keep some cash for tips and small stalls.
+715|If the card reader offers to charge you in your own currency, choose to pay in dollars.
+716|Hertz
+717|Avis
+718|Sixt
+719|In the United States you drive on the right.
+720|Your valid license is enough to drive for a while; many rental agencies also ask for an International Driving Permit.
+721|Another app to request rides.
+722|For eating out
+723|To talk to your accommodation and your travel companions.
+724|To translate
+725|To talk with people who don't speak your language: it translates what you say, texts and signs with the camera.
+726|Closures, storms and shutdowns in today's news.
+727|Hello
+728|Thank you
+729|Sorry, excuse me
+730|Do you speak Spanish?
+731|How much is it?
+732|Can I pay by card?
+733|Where is…?
+734|Where is the toilet?
+735|To go, please
+736|I don't understand
+737|Help!
+738|🛬 How to get from the airport to your accommodation
+739|🛂 Visa or ESTA: what you need to enter
+740|Tourist help
+741|Police
+742|Hospitals
+743|Consulates
+744|Airports and stations
+745|Consulate General of Argentina
+746|Consulate General of Brazil
+747|Consulate General of Chile
+748|Consulate General of Colombia
+749|Consulate General of Spain
+750|Consulate General of Italy
+751|Consulate General of Mexico
+752|Consulate General of Peru
+753|Consulate General of Uruguay
+754|Emergencies: 911
+755|Police, ambulance and fire department, in English with Spanish interpreters.
+756|Pharmacies nearby, on the map.
+757|Find consulates on the map.
+758|Toilet
+759|Museum buff
+760|4 museums
+761|Toes in the sand
+762|3 parks or beaches
+763|Parks and beaches
+764|On the water
+765|Valid passport and a copy on your phone
+766|Tourist visa or ESTA authorization, depending on your passport (only on .gov websites)
+767|Travel insurance with medical coverage: healthcare in the United States is very expensive
+768|Beaches
+769|grocery store
+770|February and March
+771|July 4
+772|Independence Day
+773|Bookings
+774|Architecture and monuments
+775|art deco
+776|Go at sunset.
+777|bay
+778|Neighborhoods and streets
+779|zoo
+780|Best to go by car.
+781|Fish and seafood
+782|Book ahead.
+783|Mediterranean
+784|Booking only.
+785|Order several dishes to share.
+786|Booking is advisable.
+787|Cafés and ice cream shops
+788|Bars
+789|Carry cash just in case.
+790|Check the week's programme.
+791|electronic
+792|There's a dress code.
+793|Terraces
+794|neon
+795|Ask what's included before booking.
+796|On foot and by bike
+797|Go hungry.
+798|helicopter
+799|Confirm the visiting days before going.
+800|Book well in advance.
+801|Towns and cities
+802|You get there by train.
+803|Good plan with kids.
+804|Hostels
+805|Bring a padlock for the locker.
+806|Good location for walking.
+807|Hotels
+808|Luxury hotels
+809|Book ahead.
+810|Good for putting together a picnic.
+811|Shopping malls
+812|You can stroll even if you don't buy anything.
+813|Markets and streets
+814|shopping street
+815|Shops
+816|Stadiums
+817|American football
+818|Outdoors
+819|Bring insect repellent.
+820|Bring sunscreen.
+821|classical music
+822|Check the programme.
+823|Buy on the official website.
+824|Cinemas
+825|A museum where kids learn through play.

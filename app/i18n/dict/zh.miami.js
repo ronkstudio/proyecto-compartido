@@ -659,5 +659,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Solo para mayores: llevá documento.": "仅限成年人：请携带证件。",
 "Hipódromo, casino y paseo en Hallandale Beach.": "位于 Hallandale Beach 的赛马场、赌场和商业步行区。",
 "Confirmá los días de carreras.": "请确认赛马日期。",
-"Casino cerca del aeropuerto.": "机场附近的赌场。"
+"Casino cerca del aeropuerto.": "机场附近的赌场。",
+"Música latina, bares y terrazas": "拉丁音乐、酒吧和露台",
+"Humedales, jardines y playa. Tocá cada parada para ver el detalle.": "湿地、花园和海滩。点击每一站查看详情。"
 });

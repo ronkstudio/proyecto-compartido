@@ -659,5 +659,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Solo para mayores: llevá documento.": "大人限定です。身分証を持参してください。",
 "Hipódromo, casino y paseo en Hallandale Beach.": "Hallandale Beach にある競馬場、カジノ、遊歩エリア。",
 "Confirmá los días de carreras.": "レース開催日を確認しましょう。",
-"Casino cerca del aeropuerto.": "空港近くのカジノ。"
+"Casino cerca del aeropuerto.": "空港近くのカジノ。",
+"Música latina, bares y terrazas": "ラテン音楽、バー、テラス",
+"Humedales, jardines y playa. Tocá cada parada para ver el detalle.": "湿地、庭園、ビーチ。各スポットをタップすると詳細が見られます。"
 });

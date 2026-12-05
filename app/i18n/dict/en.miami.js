@@ -659,5 +659,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Solo para mayores: llevá documento.": "Adults only: bring ID.",
 "Hipódromo, casino y paseo en Hallandale Beach.": "Racetrack, casino and promenade in Hallandale Beach.",
 "Confirmá los días de carreras.": "Confirm the race days.",
-"Casino cerca del aeropuerto.": "Casino near the airport."
+"Casino cerca del aeropuerto.": "Casino near the airport.",
+"Música latina, bares y terrazas": "Latin music, bars and rooftops",
+"Humedales, jardines y playa. Tocá cada parada para ver el detalle.": "Wetlands, gardens and beach. Tap each stop to see the details."
 });

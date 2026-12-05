@@ -667,157 +667,159 @@
 667|Ippodromo, casinò e passeggiata a Hallandale Beach.
 668|Verifica i giorni delle corse.
 669|Casinò vicino all'aeroporto.
-670|Tutto quello che ti serve per girare la città
-671|Tour ed esperienze
-672|Giorno 1 · mattina
-673|Giorno 1 · mezzogiorno
-674|Giorno 1 · pomeriggio
-675|Giorno 1 · tramonto
-676|Giorno 2 · mattina
-677|Giorno 2 · mezzogiorno
-678|Giorno 2 · pomeriggio
-679|Giorno 2 · sera
-680|Giorno 3 · mattina
-681|Giorno 3 · mezzogiorno
-682|Giorno 3 · pomeriggio
-683|Giorno 3 · sera
-684|Il meglio senza spendere in biglietti.
-685|Una giornata pensata per i bambini.
-686|Uber e Lyft
-687|Polizia, ambulanza e vigili del fuoco
-688|Linea di aiuto per crisi di salute mentale
-689|Centro antiveleni: intossicazioni e avvelenamenti
-690|Clima
-691|Per entrare negli Stati Uniti
-692|Paesi del Visa Waiver Program
-693|Spagna, Italia, Cile e altri paesi del programma entrano senza visto fino a 90 giorni, per turismo, con un'autorizzazione ESTA da richiedere online prima del viaggio, sul sito ufficiale del governo degli Stati Uniti.
-694|Visto turistico
-695|La maggior parte dei paesi dell'America Latina (tra cui Argentina, Brasile, Colombia, Messico, Perù e Uruguay) ha bisogno del visto turistico, da richiedere su appuntamento all'ambasciata o al consolato degli Stati Uniti. Controlla i requisiti sul loro sito prima di partire.
-696|Siti falsi
-697|Molti siti fanno pagare di più l'ESTA o la compilazione del modulo per il visto: usa solo quelli ufficiali, che finiscono in .gov.
-698|Dollaro statunitense (USD).
-699|Tasse
-700|I prezzi in vetrina e sui menu non includono le tasse: si aggiungono al momento di pagare.
-701|120 V. Le prese hanno due lamelle piatte (e a volte una tonda). Porta un adattatore.
-702|Spiaggia
-703|dollari
-704|Importo in dollari
-705|Sito ufficiale dell'aeroporto
-706|Percorsi, modifiche e come pagare
-707|Prendi il taxi solo alla fila ufficiale: non accettare mai chi ti offre un passaggio dentro il terminal.
-708|Uno dei grandi operatori di telefonia mobile
-709|Un altro grande operatore, con piani prepagati
-710|La cosa più facile è una eSIM da viaggio comprata prima di partire: sei connesso appena atterri.
-711|Nei negozi degli operatori e in alcune farmacie vendono SIM prepagate.
-712|Tieni un po' di contanti per le mance e le bancarelle.
-713|Se il lettore ti propone di addebitare nella tua valuta, scegli di pagare in dollari.
-714|Hertz
-715|Avis
-716|Sixt
-717|Negli Stati Uniti si guida a destra.
-718|Per guidare basta la tua patente valida per un periodo; molte agenzie chiedono anche il Permesso Internazionale di Guida.
-719|Un'altra app per chiamare un'auto.
-720|Per mangiare
-721|Per parlare con il tuo alloggio e con chi viaggia con te.
-722|Per tradurre
-723|Per parlare con chi non parla la tua lingua: traduce quello che dici, testi e cartelli con la fotocamera.
-724|Interruzioni, temporali e chiusure nelle notizie del giorno.
-725|Ciao
-726|Grazie
-727|Scusi, mi scusi
-728|Parla spagnolo?
-729|Quanto costa?
-730|Posso pagare con la carta?
-731|Dove si trova…?
-732|Dov'è il bagno?
-733|Da asporto, per favore
-734|Non capisco
-735|Aiuto!
-736|🛬 Come arrivare dall'aeroporto al tuo alloggio
-737|🛂 Visto o ESTA: cosa ti serve per entrare
-738|Aiuto ai turisti
-739|Polizia
-740|Ospedali
-741|Consolati
-742|Aeroporti e stazioni
-743|Consolato generale d'Argentina
-744|Consolato generale del Brasile
-745|Consolato generale del Cile
-746|Consolato generale di Colombia
-747|Consolato generale di Spagna
-748|Consolato generale d'Italia
-749|Consolato generale del Messico
-750|Consolato generale del Perù
-751|Consolato generale dell'Uruguay
-752|Emergenze: 911
-753|Polizia, ambulanza e vigili del fuoco, in inglese e con interpreti in spagnolo.
-754|Farmacie vicine, sulla mappa.
-755|Trova i consolati sulla mappa.
-756|Bagno
-757|Topo da museo
-758|4 musei
-759|Piedi nella sabbia
-760|3 parchi o spiagge
-761|Parchi e spiagge
-762|Sull'acqua
-763|Passaporto valido e una copia sul telefono
-764|Visto turistico o autorizzazione ESTA, a seconda del passaporto (solo sui siti .gov)
-765|Assicurazione di viaggio con copertura medica: le cure negli Stati Uniti sono molto care
-766|Spiagge
-767|alimentari
-768|Febbraio e marzo
-769|4 luglio
-770|Giorno dell'Indipendenza
-771|Prenotazioni
-772|Architettura e monumenti
-773|art déco
-774|Vai al tramonto.
-775|baia
-776|Quartieri e strade
-777|zoo
-778|Mieux vaut y aller en voiture.
-779|Pesce e frutti di mare
-780|Prenota prima.
-781|mediterraneo
-782|Solo su prenotazione.
-783|Ordina diversi piatti da condividere.
-784|Conviene prenotare.
-785|Caffè e gelaterie
-786|Bar
-787|Porta contanti, non si sa mai.
-788|Guarda il programma della settimana.
-789|elettronica
-790|C'è un codice di abbigliamento.
-791|Dehors
-792|neon
-793|Chiedete cosa è incluso prima di prenotare.
-794|A piedi e in bici
-795|Vai a stomaco vuoto.
-796|elicottero
-797|Verifica i giorni di visita prima di andare.
-798|Prenota con molto anticipo.
-799|Paesi e città
-800|Ci si arriva in treno.
-801|Bel programma con i bambini.
-802|Ostelli
-803|Porta un lucchetto per l'armadietto.
-804|Buona posizione per girare a piedi.
-805|Hotel
-806|Hotel di lusso
-807|Prenota in anticipo.
-808|Pratique pour préparer un pique-nique.
-809|Centri commerciali
-810|Si può passeggiare anche senza comprare.
-811|Mercati e strade
-812|via dello shopping
-813|Negozi
-814|Stadi
-815|football americano
-816|All'aperto
-817|Portate il repellente.
-818|Porta la crema solare.
-819|musica classica
-820|Controlla la programmazione.
-821|Compra sul sito ufficiale.
-822|Cinema
-823|Un museo dove i bambini imparano giocando.
+670|Musica latina, bar e terrazze
+671|Zone umide, giardini e spiaggia. Tocca ogni tappa per vedere i dettagli.
+672|Tutto quello che ti serve per girare la città
+673|Tour ed esperienze
+674|Giorno 1 · mattina
+675|Giorno 1 · mezzogiorno
+676|Giorno 1 · pomeriggio
+677|Giorno 1 · tramonto
+678|Giorno 2 · mattina
+679|Giorno 2 · mezzogiorno
+680|Giorno 2 · pomeriggio
+681|Giorno 2 · sera
+682|Giorno 3 · mattina
+683|Giorno 3 · mezzogiorno
+684|Giorno 3 · pomeriggio
+685|Giorno 3 · sera
+686|Il meglio senza spendere in biglietti.
+687|Una giornata pensata per i bambini.
+688|Uber e Lyft
+689|Polizia, ambulanza e vigili del fuoco
+690|Linea di aiuto per crisi di salute mentale
+691|Centro antiveleni: intossicazioni e avvelenamenti
+692|Clima
+693|Per entrare negli Stati Uniti
+694|Paesi del Visa Waiver Program
+695|Spagna, Italia, Cile e altri paesi del programma entrano senza visto fino a 90 giorni, per turismo, con un'autorizzazione ESTA da richiedere online prima del viaggio, sul sito ufficiale del governo degli Stati Uniti.
+696|Visto turistico
+697|La maggior parte dei paesi dell'America Latina (tra cui Argentina, Brasile, Colombia, Messico, Perù e Uruguay) ha bisogno del visto turistico, da richiedere su appuntamento all'ambasciata o al consolato degli Stati Uniti. Controlla i requisiti sul loro sito prima di partire.
+698|Siti falsi
+699|Molti siti fanno pagare di più l'ESTA o la compilazione del modulo per il visto: usa solo quelli ufficiali, che finiscono in .gov.
+700|Dollaro statunitense (USD).
+701|Tasse
+702|I prezzi in vetrina e sui menu non includono le tasse: si aggiungono al momento di pagare.
+703|120 V. Le prese hanno due lamelle piatte (e a volte una tonda). Porta un adattatore.
+704|Spiaggia
+705|dollari
+706|Importo in dollari
+707|Sito ufficiale dell'aeroporto
+708|Percorsi, modifiche e come pagare
+709|Prendi il taxi solo alla fila ufficiale: non accettare mai chi ti offre un passaggio dentro il terminal.
+710|Uno dei grandi operatori di telefonia mobile
+711|Un altro grande operatore, con piani prepagati
+712|La cosa più facile è una eSIM da viaggio comprata prima di partire: sei connesso appena atterri.
+713|Nei negozi degli operatori e in alcune farmacie vendono SIM prepagate.
+714|Tieni un po' di contanti per le mance e le bancarelle.
+715|Se il lettore ti propone di addebitare nella tua valuta, scegli di pagare in dollari.
+716|Hertz
+717|Avis
+718|Sixt
+719|Negli Stati Uniti si guida a destra.
+720|Per guidare basta la tua patente valida per un periodo; molte agenzie chiedono anche il Permesso Internazionale di Guida.
+721|Un'altra app per chiamare un'auto.
+722|Per mangiare
+723|Per parlare con il tuo alloggio e con chi viaggia con te.
+724|Per tradurre
+725|Per parlare con chi non parla la tua lingua: traduce quello che dici, testi e cartelli con la fotocamera.
+726|Interruzioni, temporali e chiusure nelle notizie del giorno.
+727|Ciao
+728|Grazie
+729|Scusi, mi scusi
+730|Parla spagnolo?
+731|Quanto costa?
+732|Posso pagare con la carta?
+733|Dove si trova…?
+734|Dov'è il bagno?
+735|Da asporto, per favore
+736|Non capisco
+737|Aiuto!
+738|🛬 Come arrivare dall'aeroporto al tuo alloggio
+739|🛂 Visto o ESTA: cosa ti serve per entrare
+740|Aiuto ai turisti
+741|Polizia
+742|Ospedali
+743|Consolati
+744|Aeroporti e stazioni
+745|Consolato generale d'Argentina
+746|Consolato generale del Brasile
+747|Consolato generale del Cile
+748|Consolato generale di Colombia
+749|Consolato generale di Spagna
+750|Consolato generale d'Italia
+751|Consolato generale del Messico
+752|Consolato generale del Perù
+753|Consolato generale dell'Uruguay
+754|Emergenze: 911
+755|Polizia, ambulanza e vigili del fuoco, in inglese e con interpreti in spagnolo.
+756|Farmacie vicine, sulla mappa.
+757|Trova i consolati sulla mappa.
+758|Bagno
+759|Topo da museo
+760|4 musei
+761|Piedi nella sabbia
+762|3 parchi o spiagge
+763|Parchi e spiagge
+764|Sull'acqua
+765|Passaporto valido e una copia sul telefono
+766|Visto turistico o autorizzazione ESTA, a seconda del passaporto (solo sui siti .gov)
+767|Assicurazione di viaggio con copertura medica: le cure negli Stati Uniti sono molto care
+768|Spiagge
+769|alimentari
+770|Febbraio e marzo
+771|4 luglio
+772|Giorno dell'Indipendenza
+773|Prenotazioni
+774|Architettura e monumenti
+775|art déco
+776|Vai al tramonto.
+777|baia
+778|Quartieri e strade
+779|zoo
+780|Mieux vaut y aller en voiture.
+781|Pesce e frutti di mare
+782|Prenota prima.
+783|mediterraneo
+784|Solo su prenotazione.
+785|Ordina diversi piatti da condividere.
+786|Conviene prenotare.
+787|Caffè e gelaterie
+788|Bar
+789|Porta contanti, non si sa mai.
+790|Guarda il programma della settimana.
+791|elettronica
+792|C'è un codice di abbigliamento.
+793|Dehors
+794|neon
+795|Chiedete cosa è incluso prima di prenotare.
+796|A piedi e in bici
+797|Vai a stomaco vuoto.
+798|elicottero
+799|Verifica i giorni di visita prima di andare.
+800|Prenota con molto anticipo.
+801|Paesi e città
+802|Ci si arriva in treno.
+803|Bel programma con i bambini.
+804|Ostelli
+805|Porta un lucchetto per l'armadietto.
+806|Buona posizione per girare a piedi.
+807|Hotel
+808|Hotel di lusso
+809|Prenota in anticipo.
+810|Pratique pour préparer un pique-nique.
+811|Centri commerciali
+812|Si può passeggiare anche senza comprare.
+813|Mercati e strade
+814|via dello shopping
+815|Negozi
+816|Stadi
+817|football americano
+818|All'aperto
+819|Portate il repellente.
+820|Porta la crema solare.
+821|musica classica
+822|Controlla la programmazione.
+823|Compra sul sito ufficiale.
+824|Cinema
+825|Un museo dove i bambini imparano giocando.

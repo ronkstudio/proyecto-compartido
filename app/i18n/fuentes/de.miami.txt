@@ -667,157 +667,159 @@
 667|Pferderennbahn, Casino und Promenade in Hallandale Beach.
 668|Prüf die Renntage.
 669|Casino in Flughafennähe.
-670|Alles, was du brauchst, um die Stadt zu entdecken
-671|Touren und Erlebnisse
-672|Tag 1 · Vormittag
-673|Tag 1 · Mittag
-674|Tag 1 · Nachmittag
-675|Tag 1 · Sonnenuntergang
-676|Tag 2 · Vormittag
-677|Tag 2 · Mittag
-678|Tag 2 · Nachmittag
-679|Tag 2 · Abend
-680|Tag 3 · Vormittag
-681|Tag 3 · Mittag
-682|Tag 3 · Nachmittag
-683|Tag 3 · Abend
-684|Das Beste, ohne für Eintritte zu zahlen.
-685|Ein Tag für Kinder.
-686|Uber und Lyft
-687|Polizei, Rettungsdienst und Feuerwehr
-688|Krisenhotline für psychische Gesundheit
-689|Giftnotruf: Vergiftungen
-690|Wetter
-691|Einreise in die USA
-692|Länder des Visa Waiver Program
-693|Spanien, Italien, Chile und andere Programmländer reisen für bis zu 90 Tage als Touristen ohne Visum ein, mit einer ESTA-Genehmigung, die du vor der Reise online auf der offiziellen Website der US-Regierung beantragst.
-694|Touristenvisum
-695|Die meisten Länder Lateinamerikas (darunter Argentinien, Brasilien, Kolumbien, Mexiko, Peru und Uruguay) brauchen ein Touristenvisum, das mit Termin bei der US-Botschaft oder dem Konsulat beantragt wird. Prüf die Voraussetzungen vor der Reise auf deren Website.
-696|Gefälschte Websites
-697|Viele Websites verlangen zu viel für das ESTA oder das Ausfüllen des Visumformulars: Nutz nur die offiziellen, die auf .gov enden.
-698|US-Dollar (USD).
-699|Steuern
-700|Preise im Schaufenster und auf Speisekarten enthalten keine Steuer: Sie kommt beim Bezahlen dazu.
-701|120 V. Die Stecker haben zwei flache Stifte (und manchmal einen runden). Nimm einen Adapter mit.
-702|Strand
-703|Dollar
-704|Betrag in Dollar
-705|Offizielle Website des Flughafens
-706|Strecken, Änderungen und Bezahlung
-707|Nimm Taxis nur am offiziellen Stand: Nimm nie Fahrten an, die dir im Terminal angeboten werden.
-708|Einer der großen Mobilfunkanbieter
-709|Ein weiterer großer Anbieter, mit Prepaid-Tarifen
-710|Am einfachsten ist eine Reise-eSIM, die du vor der Abreise kaufst: Damit bist du gleich nach der Landung online.
-711|In den Shops der Anbieter und in manchen Drogerien gibt es Prepaid-SIM-Karten.
-712|Hab etwas Bargeld für Trinkgeld und kleine Stände dabei.
-713|Wenn das Kartenterminal anbietet, in deiner Währung abzurechnen, wähl Zahlung in Dollar.
-714|Hertz
-715|Avis
-716|Sixt
-717|In den USA fährt man rechts.
-718|Zum Fahren reicht eine Zeit lang dein gültiger Führerschein; viele Verleiher verlangen auch den Internationalen Führerschein.
-719|Noch eine App, um Fahrten zu bestellen.
-720|Zum Essen
-721|Um mit deiner Unterkunft und deinen Mitreisenden zu sprechen.
-722|Zum Übersetzen
-723|Um mit Menschen zu sprechen, die deine Sprache nicht sprechen: übersetzt, was du sagst, Texte und Schilder mit der Kamera.
-724|Sperrungen, Unwetter und Schließungen in den heutigen Nachrichten.
-725|Hallo
-726|Danke
-727|Entschuldigung
-728|Sprechen Sie Spanisch?
-729|Wie viel kostet das?
-730|Kann ich mit Karte zahlen?
-731|Wo ist…?
-732|Wo ist die Toilette?
-733|Zum Mitnehmen, bitte
-734|Ich verstehe nicht
-735|Hilfe!
-736|🛬 Vom Flughafen zu deiner Unterkunft
-737|🛂 Visum oder ESTA: Was du für die Einreise brauchst
-738|Hilfe für Touristen
-739|Polizei
-740|Krankenhäuser
-741|Konsulate
-742|Flughäfen und Bahnhöfe
-743|Generalkonsulat von Argentinien
-744|Generalkonsulat von Brasilien
-745|Generalkonsulat von Chile
-746|Generalkonsulat von Kolumbien
-747|Generalkonsulat von Spanien
-748|Generalkonsulat von Italien
-749|Generalkonsulat von Mexiko
-750|Generalkonsulat von Peru
-751|Generalkonsulat von Uruguay
-752|Notfälle: 911
-753|Polizei, Rettungsdienst und Feuerwehr, auf Englisch und mit Dolmetschern für Spanisch.
-754|Apotheken in der Nähe, auf der Karte.
-755|Konsulate auf der Karte finden.
-756|Toilette
-757|Museumsfan
-758|4 Museen
-759|Füße im Sand
-760|3 Parks oder Strände
-761|Parks und Strände
-762|Auf dem Wasser
-763|Gültiger Reisepass und eine Kopie auf dem Handy
-764|Touristenvisum oder ESTA-Genehmigung, je nach Reisepass (nur auf .gov-Seiten)
-765|Reiseversicherung mit Krankenschutz: Ärztliche Behandlung ist in den USA sehr teuer
-766|Strände
-767|Lebensmittelladen
-768|Februar und März
-769|4. Juli
-770|Unabhängigkeitstag
-771|Reservierungen
-772|Architektur und Denkmäler
-773|Art déco
-774|Geh zum Sonnenuntergang hin.
-775|Bucht
-776|Viertel und Straßen
-777|Zoo
-778|Am besten mit dem Auto.
-779|Fisch und Meeresfrüchte
-780|Reservier vorher.
-781|mediterran
-782|Nur mit Reservierung.
-783|Bestellt mehrere Gerichte zum Teilen.
-784|Reservierung empfohlen.
-785|Cafés und Eisdielen
-786|Bars
-787|Sicherheitshalber Bargeld mitnehmen.
-788|Sieh dir das Wochenprogramm an.
-789|Elektro
-790|Es gibt einen Dresscode.
-791|Terrassen
-792|Neon
-793|Frag vor der Buchung, was inbegriffen ist.
-794|Zu Fuß und mit dem Rad
-795|Kommen Sie hungrig.
-796|Hubschrauber
-797|Prüf vor dem Besuch die Besichtigungstage.
-798|Lange im Voraus reservieren.
-799|Orte und Städte
-800|Man kommt mit dem Zug hin.
-801|Gut mit Kindern.
-802|Hostels
-803|Bring ein Schloss für den Spind mit.
-804|Gute Lage, um zu Fuß unterwegs zu sein.
-805|Hotels
-806|Luxushotels
-807|Rechtzeitig reservieren.
-808|Gut, um ein Picknick zusammenzustellen.
-809|Einkaufszentren
-810|Man kann bummeln, auch ohne etwas zu kaufen.
-811|Märkte und Straßen
-812|Einkaufsstraße
-813|Läden
-814|Stadien
-815|American Football
-816|Im Freien
-817|Nimm Insektenschutz mit.
-818|Nimm Sonnencreme mit.
-819|klassische Musik
-820|Schau dir das Programm an.
-821|Kauf auf der offiziellen Website.
-822|Kinos
-823|Ein Museum, in dem Kinder spielend lernen.
+670|Latin-Musik, Bars und Dachterrassen
+671|Feuchtgebiete, Gärten und Strand. Tippe auf jede Station, um Details zu sehen.
+672|Alles, was du brauchst, um die Stadt zu entdecken
+673|Touren und Erlebnisse
+674|Tag 1 · Vormittag
+675|Tag 1 · Mittag
+676|Tag 1 · Nachmittag
+677|Tag 1 · Sonnenuntergang
+678|Tag 2 · Vormittag
+679|Tag 2 · Mittag
+680|Tag 2 · Nachmittag
+681|Tag 2 · Abend
+682|Tag 3 · Vormittag
+683|Tag 3 · Mittag
+684|Tag 3 · Nachmittag
+685|Tag 3 · Abend
+686|Das Beste, ohne für Eintritte zu zahlen.
+687|Ein Tag für Kinder.
+688|Uber und Lyft
+689|Polizei, Rettungsdienst und Feuerwehr
+690|Krisenhotline für psychische Gesundheit
+691|Giftnotruf: Vergiftungen
+692|Wetter
+693|Einreise in die USA
+694|Länder des Visa Waiver Program
+695|Spanien, Italien, Chile und andere Programmländer reisen für bis zu 90 Tage als Touristen ohne Visum ein, mit einer ESTA-Genehmigung, die du vor der Reise online auf der offiziellen Website der US-Regierung beantragst.
+696|Touristenvisum
+697|Die meisten Länder Lateinamerikas (darunter Argentinien, Brasilien, Kolumbien, Mexiko, Peru und Uruguay) brauchen ein Touristenvisum, das mit Termin bei der US-Botschaft oder dem Konsulat beantragt wird. Prüf die Voraussetzungen vor der Reise auf deren Website.
+698|Gefälschte Websites
+699|Viele Websites verlangen zu viel für das ESTA oder das Ausfüllen des Visumformulars: Nutz nur die offiziellen, die auf .gov enden.
+700|US-Dollar (USD).
+701|Steuern
+702|Preise im Schaufenster und auf Speisekarten enthalten keine Steuer: Sie kommt beim Bezahlen dazu.
+703|120 V. Die Stecker haben zwei flache Stifte (und manchmal einen runden). Nimm einen Adapter mit.
+704|Strand
+705|Dollar
+706|Betrag in Dollar
+707|Offizielle Website des Flughafens
+708|Strecken, Änderungen und Bezahlung
+709|Nimm Taxis nur am offiziellen Stand: Nimm nie Fahrten an, die dir im Terminal angeboten werden.
+710|Einer der großen Mobilfunkanbieter
+711|Ein weiterer großer Anbieter, mit Prepaid-Tarifen
+712|Am einfachsten ist eine Reise-eSIM, die du vor der Abreise kaufst: Damit bist du gleich nach der Landung online.
+713|In den Shops der Anbieter und in manchen Drogerien gibt es Prepaid-SIM-Karten.
+714|Hab etwas Bargeld für Trinkgeld und kleine Stände dabei.
+715|Wenn das Kartenterminal anbietet, in deiner Währung abzurechnen, wähl Zahlung in Dollar.
+716|Hertz
+717|Avis
+718|Sixt
+719|In den USA fährt man rechts.
+720|Zum Fahren reicht eine Zeit lang dein gültiger Führerschein; viele Verleiher verlangen auch den Internationalen Führerschein.
+721|Noch eine App, um Fahrten zu bestellen.
+722|Zum Essen
+723|Um mit deiner Unterkunft und deinen Mitreisenden zu sprechen.
+724|Zum Übersetzen
+725|Um mit Menschen zu sprechen, die deine Sprache nicht sprechen: übersetzt, was du sagst, Texte und Schilder mit der Kamera.
+726|Sperrungen, Unwetter und Schließungen in den heutigen Nachrichten.
+727|Hallo
+728|Danke
+729|Entschuldigung
+730|Sprechen Sie Spanisch?
+731|Wie viel kostet das?
+732|Kann ich mit Karte zahlen?
+733|Wo ist…?
+734|Wo ist die Toilette?
+735|Zum Mitnehmen, bitte
+736|Ich verstehe nicht
+737|Hilfe!
+738|🛬 Vom Flughafen zu deiner Unterkunft
+739|🛂 Visum oder ESTA: Was du für die Einreise brauchst
+740|Hilfe für Touristen
+741|Polizei
+742|Krankenhäuser
+743|Konsulate
+744|Flughäfen und Bahnhöfe
+745|Generalkonsulat von Argentinien
+746|Generalkonsulat von Brasilien
+747|Generalkonsulat von Chile
+748|Generalkonsulat von Kolumbien
+749|Generalkonsulat von Spanien
+750|Generalkonsulat von Italien
+751|Generalkonsulat von Mexiko
+752|Generalkonsulat von Peru
+753|Generalkonsulat von Uruguay
+754|Notfälle: 911
+755|Polizei, Rettungsdienst und Feuerwehr, auf Englisch und mit Dolmetschern für Spanisch.
+756|Apotheken in der Nähe, auf der Karte.
+757|Konsulate auf der Karte finden.
+758|Toilette
+759|Museumsfan
+760|4 Museen
+761|Füße im Sand
+762|3 Parks oder Strände
+763|Parks und Strände
+764|Auf dem Wasser
+765|Gültiger Reisepass und eine Kopie auf dem Handy
+766|Touristenvisum oder ESTA-Genehmigung, je nach Reisepass (nur auf .gov-Seiten)
+767|Reiseversicherung mit Krankenschutz: Ärztliche Behandlung ist in den USA sehr teuer
+768|Strände
+769|Lebensmittelladen
+770|Februar und März
+771|4. Juli
+772|Unabhängigkeitstag
+773|Reservierungen
+774|Architektur und Denkmäler
+775|Art déco
+776|Geh zum Sonnenuntergang hin.
+777|Bucht
+778|Viertel und Straßen
+779|Zoo
+780|Am besten mit dem Auto.
+781|Fisch und Meeresfrüchte
+782|Reservier vorher.
+783|mediterran
+784|Nur mit Reservierung.
+785|Bestellt mehrere Gerichte zum Teilen.
+786|Reservierung empfohlen.
+787|Cafés und Eisdielen
+788|Bars
+789|Sicherheitshalber Bargeld mitnehmen.
+790|Sieh dir das Wochenprogramm an.
+791|Elektro
+792|Es gibt einen Dresscode.
+793|Terrassen
+794|Neon
+795|Frag vor der Buchung, was inbegriffen ist.
+796|Zu Fuß und mit dem Rad
+797|Kommen Sie hungrig.
+798|Hubschrauber
+799|Prüf vor dem Besuch die Besichtigungstage.
+800|Lange im Voraus reservieren.
+801|Orte und Städte
+802|Man kommt mit dem Zug hin.
+803|Gut mit Kindern.
+804|Hostels
+805|Bring ein Schloss für den Spind mit.
+806|Gute Lage, um zu Fuß unterwegs zu sein.
+807|Hotels
+808|Luxushotels
+809|Rechtzeitig reservieren.
+810|Gut, um ein Picknick zusammenzustellen.
+811|Einkaufszentren
+812|Man kann bummeln, auch ohne etwas zu kaufen.
+813|Märkte und Straßen
+814|Einkaufsstraße
+815|Läden
+816|Stadien
+817|American Football
+818|Im Freien
+819|Nimm Insektenschutz mit.
+820|Nimm Sonnencreme mit.
+821|klassische Musik
+822|Schau dir das Programm an.
+823|Kauf auf der offiziellen Website.
+824|Kinos
+825|Ein Museum, in dem Kinder spielend lernen.
