@@ -8,7 +8,7 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 
 ## Últimos cambios
 
-- 05/12 · #363 · Miami, ciudad 29: 200 lugares, Metrorail y Metromover, consulados, 57 fotos, identidad e intro propias y 8 idiomas. Quedan niveles de precio sin completar en noche, entretenimiento y excursiones (revisado en #365).
+- 05/12 · #363 · Miami, ciudad 29: 200 lugares, Metrorail y Metromover, consulados, 57 fotos, identidad e intro propias y 8 idiomas. Quedan niveles de precio sin completar en noche, entretenimiento y excursiones $$$$).
 - 04/12 · #359 · Buenos Aires: 9 lugares más para completar niveles de precio (calles para salir de noche, talabarterías y casas de cuero, una vinería y una casa de huéspedes). Con esto se completa el plan de precios en las 14 ciudades; quedan niveles anotados sin completar por falta de fuente.
 - 04/12 · #357 · Berlín: 10 lugares más para completar niveles de precio (calles con bares, una visita guiada gratis, conciertos de una escuela de música, una manufactura de porcelana, un globo mirador, un tour en Segway y un vuelo en helicóptero). Quedan niveles sin completar por falta de fuente.
 - 04/12 · #355 · París: 15 lugares más para completar niveles de precio (calles con bares, casas de alta costura, dos teatros, un castillo, un barco restaurante y otros). Sale el mirador de la Torre Montparnasse, cerrado por obras. Quedan niveles sin completar por falta de fuente.
