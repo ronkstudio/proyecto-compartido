@@ -80,7 +80,7 @@ window.CITY_DATA.miami = {
       { when: "Mañana", ref: "Museo de Ciencia Frost" },
       { when: "Mediodía", ref: "Bayside Marketplace" },
       { when: "Tarde", ref: "Crandon Park" },
-      { when: "Atardecer", ref: "Carrusel y juegos de Bayfront Park" }
+      { when: "Atardecer", ref: "Juegos de Bayfront Park" }
     ] }
   ],
 
