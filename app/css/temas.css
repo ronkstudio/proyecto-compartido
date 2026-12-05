@@ -1201,3 +1201,43 @@
   }
 }
 :root[data-ciudad="miami"] { font-synthesis: none; }
+
+/* Florencia (tarjeta #368): terracota de la cúpula, verde ciprés y piedra clara, con arcos y cúpulas. */
+:root[data-ciudad="florencia"] {
+  --accent: #9a3b22;
+  --accent-ink: #ffffff;
+  --bg: #f8f4f1;
+  --brand: #2e3d30;
+  --hero-bg: linear-gradient(165deg, #24324a 0%, #4b4a60 46%, #8b5159 72%, #9a3b22 100%);
+  --hero-glow: radial-gradient(circle, rgba(255, 170, 140, .36), rgba(255, 170, 140, 0) 66%);
+  --hero-motif: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='36' viewBox='0 0 32 36' fill='none' stroke='%23fff' stroke-width='1.2'%3E%3Cpath d='M5 30Q5 14 16 10Q27 14 27 30ZM16 30V10M10 30Q10 17 16 10Q22 17 22 30M14 10V6H18V10M16 6V3'/%3E%3C/svg%3E");
+  --hero-motif-op: .12;
+  --hero-motif-size: 32px 36px;
+  --hero-shadow: rgba(46, 61, 48, .3);
+  --ink: #231c19;
+  --ink-2: #483d38;
+  --ink-3: #6a5c55;
+  --line: #e6dcd5;
+  --radius: 10px;
+  --serif: "Marcellus", Georgia, serif;
+  --shadow: 0 5px 16px rgba(46, 40, 34, .11);
+  --sun: #f0936f;
+  --sun-ink: #3a1206;
+  --surface: #ffffff;
+  --surface-2: #f0e8e2;
+}
+@media (prefers-color-scheme: dark) {
+  :root[data-ciudad="florencia"] {
+    --accent: #f29c7e;
+    --accent-ink: #3a1206;
+    --bg: #161210;
+    --brand: #101711;
+    --ink: #f4eeea;
+    --ink-2: #d5cac3;
+    --ink-3: #a79a92;
+    --line: #3d332e;
+    --surface: #201a17;
+    --surface-2: #2d2521;
+  }
+}
+:root[data-ciudad="florencia"] { font-synthesis: none; }
