@@ -281,3 +281,4 @@ Hasta el 13/11 estuvo en `ronkstudio/menu-3d-publico/guia-buenos-aires/`. Ese re
 - 04/12 · #333 · Pekín: 18 lugares más para completar niveles de precio (centros comerciales, bares de hotel, paseos gratis, Tianjin, museos gratis y tenis). Quedan niveles sin completar por falta de fuente.
 - 04/12 · #336 · Río de Janeiro: 14 lugares más para completar niveles de precio (paseos gratis, senderos, tranvía, ferias y centros comerciales). Quedan niveles sin completar por falta de fuente.
 - 04/12 · #337 · Arreglos de la revisión general: dos fotos rotas, menciones de dieta con fuente o sacadas, librerías de Pekín agrupadas y un botón que se salía en Bangkok. Faltan las estaciones de metro de seis ciudades.
+- 04/12 · #337 · Estaciones de metro, tren y tranvía en Estambul, Dubái, Singapur, Seúl, Ciudad de México y Hong Kong: la ficha de cada lugar ya muestra la estación más cercana.

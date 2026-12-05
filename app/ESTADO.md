@@ -8,6 +8,7 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 
 ## Últimos cambios
 
+- 05/12 · #365 · Miami: direcciones revisadas contra el mapa, el estadio de Fort Lauderdale con su nombre actual, dos lugares más de precio alto y el término local de los kioscos.
 - 05/12 · #363 · Miami, ciudad 29: 200 lugares, Metrorail y Metromover, consulados, 57 fotos, identidad e intro propias y 8 idiomas. Quedan niveles de precio sin completar en noche, entretenimiento y excursiones (revisado en #365).
 - 04/12 · #359 · Buenos Aires: 9 lugares más para completar niveles de precio (calles para salir de noche, talabarterías y casas de cuero, una vinería y una casa de huéspedes). Con esto se completa el plan de precios en las 14 ciudades; quedan niveles anotados sin completar por falta de fuente.
 - 04/12 · #357 · Berlín: 10 lugares más para completar niveles de precio (calles con bares, una visita guiada gratis, conciertos de una escuela de música, una manufactura de porcelana, un globo mirador, un tour en Segway y un vuelo en helicóptero). Quedan niveles sin completar por falta de fuente.
@@ -17,7 +18,6 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 - 04/12 · #347 · Barcelona: 20 lugares más para completar niveles de precio (plazas y paseos de noche, pueblos, mercados, tiendas de lujo, golf, velero, globo y un hotel). Quedan niveles sin completar por falta de fuente.
 - 04/12 · #344 · Ámsterdam: 7 lugares más para completar niveles de precio (museo de pianolas, visita gratis a una fábrica de diamantes, cena en barco, un restaurante de alta cocina, un cine, un hotel y una joyería). Tres pueblos y un mercado pasan a gratis. Quedan niveles sin completar por falta de fuente.
 - 04/12 · #342 · Bogotá: 5 lugares más para completar niveles de precio (pueblos de Boyacá, Casa Terracota y un hotel). Quedan niveles sin completar; solo se buscó en Wikivoyage.
-- 04/12 · #337 · Estaciones de metro, tren y tranvía en Estambul, Dubái, Singapur, Seúl, Ciudad de México y Hong Kong: la ficha de cada lugar ya muestra la estación más cercana.
 
 ## Decidido
 
