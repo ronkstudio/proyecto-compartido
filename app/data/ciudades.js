@@ -64,5 +64,7 @@ window.GUIA_CIUDADES = [
   { id: "montevideo", name: "Montevideo", country: "Uruguay", flag: "🇺🇾", letra: "Bitter:wght@600;700",
     files: ["montevideo", "montevideo-coords", "montevideo-extra", "montevideo-zones", "montevideo-lugares", "montevideo-hoy", "montevideo-local"] },
   { id: "miami", name: "Miami", country: "Estados Unidos", flag: "🇺🇸", letra: "Quicksand:wght@600;700",
-    files: ["miami", "miami-coords", "miami-extra", "miami-zones", "miami-lugares", "miami-hoy", "miami-local"] }
+    files: ["miami", "miami-coords", "miami-extra", "miami-zones", "miami-lugares", "miami-hoy", "miami-local"] },
+  { id: "florencia", name: "Florencia", country: "Italia", flag: "🇮🇹", letra: "Marcellus",
+    files: ["florencia", "florencia-coords", "florencia-extra", "florencia-zones", "florencia-lugares", "florencia-hoy", "florencia-local"] }
 ];
