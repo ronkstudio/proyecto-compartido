@@ -169,7 +169,7 @@ window.CITY_COORDS.miami = {
   "kaseya-center": [25.78139, -80.18806],
   "loandepot-park": [25.77806, -80.21972],
   "hard-rock-stadium": [25.95806, -80.23889],
-  "chase-stadium": [26.19333, -80.16056],
+  "inter-miami-cf-stadium": [26.19333, -80.16056],
   "homestead-miami-speedway": [25.45194, -80.40861],
   "playa-y-paseo-peatonal-de-miami-beach": [25.80000, -80.12400],
   "tropical-park": [25.73200, -80.32300],
@@ -198,8 +198,10 @@ window.CITY_COORDS.miami = {
   "museo-de-los-chicos-de-miami": [25.78478, -80.17649],
   "museo-del-tren-de-la-costa-del-oro": [25.61720, -80.40070],
   "pinecrest-gardens": [25.66944, -80.28583],
-  "carrusel-y-juegos-de-bayfront-park": [25.77500, -80.18600],
+  "juegos-de-bayfront-park": [25.77344, -80.18576],
   "casino-hard-rock-de-hollywood": [26.05132, -80.21003],
   "hipodromo-gulfstream-park": [25.97847, -80.13799],
-  "magic-city-casino": [25.77700, -80.26100]
+  "magic-city-casino": [25.77700, -80.26100],
+  "charter-privado-de-snorkel-y-buceo-en-key-largo": [25.08791, -80.44125],
+  "faena-theater": [25.80754, -80.12334]
 };
