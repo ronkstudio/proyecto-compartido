@@ -1241,3 +1241,43 @@
   }
 }
 :root[data-ciudad="florencia"] { font-synthesis: none; }
+
+/* Venecia (tarjeta #370): verde azulado de la laguna, rojo veneciano y piedra de Istria, con arcos góticos. */
+:root[data-ciudad="venecia"] {
+  --accent: #8e2432;
+  --accent-ink: #ffffff;
+  --bg: #f1f6f6;
+  --brand: #0e3d47;
+  --hero-bg: linear-gradient(170deg, #0b2f3d 0%, #14606a 48%, #4a5f78 74%, #8e2432 100%);
+  --hero-glow: radial-gradient(circle, rgba(150, 225, 220, .34), rgba(150, 225, 220, 0) 66%);
+  --hero-motif: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='40' viewBox='0 0 28 40' fill='none' stroke='%23fff' stroke-width='1.2'%3E%3Cpath d='M6 34V18Q6 10 14 4Q22 10 22 18V34M10 34V20Q10 15 14 11Q18 15 18 20V34M0 38q3.5-4 7 0t7 0 7 0 7 0'/%3E%3C/svg%3E");
+  --hero-motif-op: .12;
+  --hero-motif-size: 28px 40px;
+  --hero-shadow: rgba(14, 61, 71, .3);
+  --ink: #152326;
+  --ink-2: #33474b;
+  --ink-3: #526a6f;
+  --line: #d6e3e3;
+  --radius: 16px;
+  --serif: "Cardo", Georgia, serif;
+  --shadow: 0 6px 18px rgba(14, 55, 65, .12);
+  --sun: #f19a9f;
+  --sun-ink: #3a0a10;
+  --surface: #ffffff;
+  --surface-2: #e5efef;
+}
+@media (prefers-color-scheme: dark) {
+  :root[data-ciudad="venecia"] {
+    --accent: #f2a0a8;
+    --accent-ink: #3a0a10;
+    --bg: #0d1618;
+    --brand: #08161a;
+    --ink: #eaf3f3;
+    --ink-2: #c3d4d6;
+    --ink-3: #93a9ac;
+    --line: #2b3c40;
+    --surface: #152124;
+    --surface-2: #1f2d31;
+  }
+}
+:root[data-ciudad="venecia"] { font-synthesis: none; }

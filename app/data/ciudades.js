@@ -66,5 +66,7 @@ window.GUIA_CIUDADES = [
   { id: "miami", name: "Miami", country: "Estados Unidos", flag: "🇺🇸", letra: "Quicksand:wght@600;700",
     files: ["miami", "miami-coords", "miami-extra", "miami-zones", "miami-lugares", "miami-hoy", "miami-local"] },
   { id: "florencia", name: "Florencia", country: "Italia", flag: "🇮🇹", letra: "Marcellus",
-    files: ["florencia", "florencia-coords", "florencia-extra", "florencia-zones", "florencia-lugares", "florencia-hoy", "florencia-local"] }
+    files: ["florencia", "florencia-coords", "florencia-extra", "florencia-zones", "florencia-lugares", "florencia-hoy", "florencia-local"] },
+  { id: "venecia", name: "Venecia", country: "Italia", flag: "🇮🇹", letra: "Cardo:wght@400;700",
+    files: ["venecia", "venecia-coords", "venecia-extra", "venecia-zones", "venecia-lugares", "venecia-hoy", "venecia-local"] }
 ];
