@@ -581,180 +581,182 @@
 581|Vérifiez la programmation et les portes d'entrée.
 582|Salle consacrée surtout aux spectacles comiques et satiriques.
 583|Uruguay · Ambassade et section consulaire
-584|Aperitivo, bars et boîtes de nuit
-585|Visites et expériences
-586|Auberges de jeunesse et hôtels
-587|Stades, piscines et parcs
-588|Autres quartiers
-589|Pour la journée ou avec une nuit sur place.
-590|L'essentiel si vous n'avez qu'une journée.
-591|Jour 1 · matin
-592|Jour 1 · après-midi
-593|Jour 1 · soir
-594|Jour 2 · matin
-595|Jour 2 · après-midi
-596|Jour 3 · matin
-597|Jour 3 · après-midi
-598|Jour 3 · soir
-599|Le meilleur sans payer d'entrées.
-600|Une journée pensée pour les enfants.
-601|Comment payer
-602|Carte sans contact
-603|Trams et bus
-604|Trams
-605|Urgences (numéro unique européen)
-606|Police
-607|Ambulance
-608|Violences faites aux femmes
-609|Le plus courant : les pickpockets
-610|Portez votre sac à dos devant et ne laissez pas votre téléphone sur les tables en terrasse.
-611|N'emportez que le nécessaire pour la journée ; laissez le passeport à l'hébergement.
-612|En cas de vol, portez plainte à la Police ou aux Carabinieri : vous en aurez besoin pour l'assurance.
-613|Voyagez avec une assurance couvrant les soins médicaux.
-614|Euro (EUR).
-615|Acceptées presque partout, y compris sans contact. Mieux vaut avoir un peu d'espèces.
-616|Le couvert
-617|Beaucoup de restaurants facturent un "coperto" par personne. C'est légal s'il figure sur la carte.
-618|Ce n'est pas l'usage. On peut arrondir si le service a été bon.
-619|Distributeurs
-620|Utilisez ceux des banques. Si l'on propose de débiter dans votre devise, choisissez de payer en euros.
-621|Aperitivo
-622|Café au comptoir
-623|Pris debout au comptoir, il coûte généralement moins cher qu'assis.
-624|Spécialités de la ville
-625|Près des zones touristiques
-626|Billets et réservations
-627|Églises
-628|Lundis
-629|Beaucoup de musées ferment généralement le lundi.
-630|Climat et eau
-631|Été
-632|Hiver
-633|230 V, prises de type F et L.
-634|On roule à droite
-635|Comme en Argentine.
-636|Italien. Dans les zones touristiques, beaucoup parlent anglais.
-637|🍸 Aperitivo et soirée
-638|Ex. : ITA Airways, Iberia, Ryanair…
-639|Glace
-640|Jusqu'au centre (Duomo)
-641|Site officiel des aéroports
-642|Site officiel de l'aéroport
-643|Carte SIM prépayée, activée aux bornes des boutiques
-644|En Italie, on vous demande votre passeport pour activer une carte SIM.
-645|Beaucoup de bars et de musées ont le Wi-Fi gratuit.
-646|On peut presque tout payer par carte, y compris sans contact.
-647|Retirez de l'argent aux distributeurs des banques (Bancomat) : les distributeurs isolés des zones touristiques prennent plus de frais.
-648|Si le distributeur ou le terminal de paiement propose de vous débiter dans votre devise, choisissez de payer en euros.
-649|Tickets, forfaits et comment se déplacer
-650|Billets et pass
-651|Maggiore
-652|Locauto
-653|Hertz
-654|Avis
-655|Europcar
-656|Sixt
-657|Si votre permis n'est pas de l'Union européenne, en Italie vous devez aussi avoir le permis international ou une traduction officielle.
-658|Les autoroutes sont à péage : on paie à la sortie, par carte ou en espèces.
-659|Itinéraires en métro, bus et tram, avec horaires en temps réel.
-660|Taxis et voitures avec chauffeur, avec prix estimé.
-661|Taxis et voitures avec chauffeur. Vous voyez le prix avant de commander.
-662|Trains rapides et régionaux dans toute l'Italie : horaires, billets et retards.
-663|Trains à grande vitesse vers les grandes villes d'Italie : horaires et billets.
-664|Pour manger
-665|Réservations au restaurant, parfois avec réduction.
-666|Livraison de repas.
-667|Pour traduire
-668|Pour parler avec ceux qui ne parlent pas votre langue : traduit ce que vous dites, les textes et les panneaux avec l'appareil photo.
-669|Actualités du service, travaux et grèves (sciopero). En italien et en anglais.
-670|Grèves (sciopero) et manifestations (manifestazione) dans l'actualité du jour.
-671|⭐ Les temps forts de la semaine. Vérifiez sur leur page avant d'y aller.
-672|Salutation en entrant dans un commerce (l'après-midi, « Buonasera »)
-673|Au comptoir : c'est un expresso
-674|💳 Comment payer et ce qu'est le couvert
-675|Information touristique
-676|Hôpitaux
-677|Consulats
-678|Aéroports et gares
-679|En cas d'urgence, appelez le 112.
-680|Pérou · Consulat général
-681|Urgences : 112
-682|Numéro d'urgence européen unique.
-683|Pharmacies de garde
-684|Épicerie
-685|Kiosque
-686|Entre les églises
-687|3 églises ou basiliques
-688|Rat de musée
-689|2 trattorias
-690|Gelato
-691|2 glaciers
-692|Glaciers
-693|Adaptateur de prise type F ou L (230 V)
-694|Acheter une eSIM de voyage ou activer l'itinérance
-695|Télécharger ce guide avant de partir
-696|Emporter un foulard pour entrer dans les églises les épaules couvertes
-697|Les classiques de la ville
-698|Excursions d'une journée
-699|Dimanche de Pâques
-700|Juin
-701|Mots que vous allez voir
-702|Entrata · Uscita
-703|Entrée et sortie.
-704|Aperto · Chiuso
-705|Ouvert et fermé.
-706|Binario
-707|Quai, dans les gares.
-708|Sciopero
-709|Grève : si vous le voyez dans les transports, vérifiez comment vous déplacer ce jour-là.
-710|Tabaccheria · Alimentari
-711|La tabaccheria au T (billets et cartes) et l'alimentari, l'épicerie de quartier.
-712|Appelez le 112 ou le 118. Les grands hôpitaux ont des urgences (Pronto Soccorso).
-713|Elles ont une croix verte. La nuit et le dimanche, il y a des pharmacies de garde.
-714|Voyagez avec une assurance qui couvre les soins médicaux à l'étranger.
-715|Le guide comprend des lieux vérifiés, chacun situé sur la carte.
-716|Nous utilisons des niveaux ($ à $$$$) plutôt que des montants, car les prix changent souvent. Dans beaucoup d'endroits, le niveau est une estimation, et c'est indiqué.
-717|Points de vue
-718|Palais
-719|Une bonne idée pour un jour de pluie.
-720|maison-musée
-721|art moderne
-722|Parcs et jardins
-723|Sandwichs et en-cas sur le pouce
-724|Mieux vaut réserver.
-725|Réservez à l'avance.
-726|aire de restauration
-727|Réservez.
-728|Réservez longtemps à l'avance.
-729|Cafés et pâtisseries
-730|Bars
-731|Convient aussi à emporter.
-732|Pubs
-733|Pour regarder les matchs.
-734|L'ambiance monte tard.
-735|Réserve à l'avance.
-736|à pied
-737|C'est pour la belle saison.
-738|Villes
-739|Partez tôt.
-740|On y va en train.
-741|Auberges de jeunesse
-742|Demandez ce qui est inclus.
-743|Bien pour rencontrer du monde.
-744|Hôtels
-745|Hôtels de luxe
-746|Demandez une vue sur le fleuve.
-747|Marchés et rues
-748|Le lèche-vitrines est gratuit.
-749|Apportez un sac.
-750|Uniquement en été.
-751|Consultez la programmation.
-752|En plein air
-753|Théâtres et musique
-754|Les pièces sont en italien.
-755|Consultez le programme.
-756|Cinémas
-757|centre culturel
-758|Pour les enfants
-759|Idéal avec des enfants.
-760|Réservez un créneau.
+584|Tramway de Florence
+585|La Marmora Orto Botanico
+586|Aperitivo, bars et boîtes de nuit
+587|Visites et expériences
+588|Auberges de jeunesse et hôtels
+589|Stades, piscines et parcs
+590|Autres quartiers
+591|Pour la journée ou avec une nuit sur place.
+592|L'essentiel si vous n'avez qu'une journée.
+593|Jour 1 · matin
+594|Jour 1 · après-midi
+595|Jour 1 · soir
+596|Jour 2 · matin
+597|Jour 2 · après-midi
+598|Jour 3 · matin
+599|Jour 3 · après-midi
+600|Jour 3 · soir
+601|Le meilleur sans payer d'entrées.
+602|Une journée pensée pour les enfants.
+603|Comment payer
+604|Carte sans contact
+605|Trams et bus
+606|Trams
+607|Urgences (numéro unique européen)
+608|Police
+609|Ambulance
+610|Violences faites aux femmes
+611|Le plus courant : les pickpockets
+612|Portez votre sac à dos devant et ne laissez pas votre téléphone sur les tables en terrasse.
+613|N'emportez que le nécessaire pour la journée ; laissez le passeport à l'hébergement.
+614|En cas de vol, portez plainte à la Police ou aux Carabinieri : vous en aurez besoin pour l'assurance.
+615|Voyagez avec une assurance couvrant les soins médicaux.
+616|Euro (EUR).
+617|Acceptées presque partout, y compris sans contact. Mieux vaut avoir un peu d'espèces.
+618|Le couvert
+619|Beaucoup de restaurants facturent un "coperto" par personne. C'est légal s'il figure sur la carte.
+620|Ce n'est pas l'usage. On peut arrondir si le service a été bon.
+621|Distributeurs
+622|Utilisez ceux des banques. Si l'on propose de débiter dans votre devise, choisissez de payer en euros.
+623|Aperitivo
+624|Café au comptoir
+625|Pris debout au comptoir, il coûte généralement moins cher qu'assis.
+626|Spécialités de la ville
+627|Près des zones touristiques
+628|Billets et réservations
+629|Églises
+630|Lundis
+631|Beaucoup de musées ferment généralement le lundi.
+632|Climat et eau
+633|Été
+634|Hiver
+635|230 V, prises de type F et L.
+636|On roule à droite
+637|Comme en Argentine.
+638|Italien. Dans les zones touristiques, beaucoup parlent anglais.
+639|🍸 Aperitivo et soirée
+640|Ex. : ITA Airways, Iberia, Ryanair…
+641|Glace
+642|Jusqu'au centre (Duomo)
+643|Site officiel des aéroports
+644|Site officiel de l'aéroport
+645|Carte SIM prépayée, activée aux bornes des boutiques
+646|En Italie, on vous demande votre passeport pour activer une carte SIM.
+647|Beaucoup de bars et de musées ont le Wi-Fi gratuit.
+648|On peut presque tout payer par carte, y compris sans contact.
+649|Retirez de l'argent aux distributeurs des banques (Bancomat) : les distributeurs isolés des zones touristiques prennent plus de frais.
+650|Si le distributeur ou le terminal de paiement propose de vous débiter dans votre devise, choisissez de payer en euros.
+651|Tickets, forfaits et comment se déplacer
+652|Billets et pass
+653|Maggiore
+654|Locauto
+655|Hertz
+656|Avis
+657|Europcar
+658|Sixt
+659|Si votre permis n'est pas de l'Union européenne, en Italie vous devez aussi avoir le permis international ou une traduction officielle.
+660|Les autoroutes sont à péage : on paie à la sortie, par carte ou en espèces.
+661|Itinéraires en métro, bus et tram, avec horaires en temps réel.
+662|Taxis et voitures avec chauffeur, avec prix estimé.
+663|Taxis et voitures avec chauffeur. Vous voyez le prix avant de commander.
+664|Trains rapides et régionaux dans toute l'Italie : horaires, billets et retards.
+665|Trains à grande vitesse vers les grandes villes d'Italie : horaires et billets.
+666|Pour manger
+667|Réservations au restaurant, parfois avec réduction.
+668|Livraison de repas.
+669|Pour traduire
+670|Pour parler avec ceux qui ne parlent pas votre langue : traduit ce que vous dites, les textes et les panneaux avec l'appareil photo.
+671|Actualités du service, travaux et grèves (sciopero). En italien et en anglais.
+672|Grèves (sciopero) et manifestations (manifestazione) dans l'actualité du jour.
+673|⭐ Les temps forts de la semaine. Vérifiez sur leur page avant d'y aller.
+674|Salutation en entrant dans un commerce (l'après-midi, « Buonasera »)
+675|Au comptoir : c'est un expresso
+676|💳 Comment payer et ce qu'est le couvert
+677|Information touristique
+678|Hôpitaux
+679|Consulats
+680|Aéroports et gares
+681|En cas d'urgence, appelez le 112.
+682|Pérou · Consulat général
+683|Urgences : 112
+684|Numéro d'urgence européen unique.
+685|Pharmacies de garde
+686|Épicerie
+687|Kiosque
+688|Entre les églises
+689|3 églises ou basiliques
+690|Rat de musée
+691|2 trattorias
+692|Gelato
+693|2 glaciers
+694|Glaciers
+695|Adaptateur de prise type F ou L (230 V)
+696|Acheter une eSIM de voyage ou activer l'itinérance
+697|Télécharger ce guide avant de partir
+698|Emporter un foulard pour entrer dans les églises les épaules couvertes
+699|Les classiques de la ville
+700|Excursions d'une journée
+701|Dimanche de Pâques
+702|Juin
+703|Mots que vous allez voir
+704|Entrata · Uscita
+705|Entrée et sortie.
+706|Aperto · Chiuso
+707|Ouvert et fermé.
+708|Binario
+709|Quai, dans les gares.
+710|Sciopero
+711|Grève : si vous le voyez dans les transports, vérifiez comment vous déplacer ce jour-là.
+712|Tabaccheria · Alimentari
+713|La tabaccheria au T (billets et cartes) et l'alimentari, l'épicerie de quartier.
+714|Appelez le 112 ou le 118. Les grands hôpitaux ont des urgences (Pronto Soccorso).
+715|Elles ont une croix verte. La nuit et le dimanche, il y a des pharmacies de garde.
+716|Voyagez avec une assurance qui couvre les soins médicaux à l'étranger.
+717|Le guide comprend des lieux vérifiés, chacun situé sur la carte.
+718|Nous utilisons des niveaux ($ à $$$$) plutôt que des montants, car les prix changent souvent. Dans beaucoup d'endroits, le niveau est une estimation, et c'est indiqué.
+719|Points de vue
+720|Palais
+721|Une bonne idée pour un jour de pluie.
+722|maison-musée
+723|art moderne
+724|Parcs et jardins
+725|Sandwichs et en-cas sur le pouce
+726|Mieux vaut réserver.
+727|Réservez à l'avance.
+728|aire de restauration
+729|Réservez.
+730|Réservez longtemps à l'avance.
+731|Cafés et pâtisseries
+732|Bars
+733|Convient aussi à emporter.
+734|Pubs
+735|Pour regarder les matchs.
+736|L'ambiance monte tard.
+737|Réserve à l'avance.
+738|à pied
+739|C'est pour la belle saison.
+740|Villes
+741|Partez tôt.
+742|On y va en train.
+743|Auberges de jeunesse
+744|Demandez ce qui est inclus.
+745|Bien pour rencontrer du monde.
+746|Hôtels
+747|Hôtels de luxe
+748|Demandez une vue sur le fleuve.
+749|Marchés et rues
+750|Le lèche-vitrines est gratuit.
+751|Apportez un sac.
+752|Uniquement en été.
+753|Consultez la programmation.
+754|En plein air
+755|Théâtres et musique
+756|Les pièces sont en italien.
+757|Consultez le programme.
+758|Cinémas
+759|centre culturel
+760|Pour les enfants
+761|Idéal avec des enfants.
+762|Réservez un créneau.

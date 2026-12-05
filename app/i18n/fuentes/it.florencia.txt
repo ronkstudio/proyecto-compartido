@@ -581,180 +581,182 @@
 581|Guarda il programma e i varchi d'ingresso.
 582|Sala dedicata soprattutto a spettacoli comici e di satira.
 583|Uruguay · Ambasciata e sezione consolare
-584|Aperitivo, bar e discoteche
-585|Tour ed esperienze
-586|Ostelli e hotel
-587|Stadi, piscine e parchi
-588|Altri quartieri
-589|In giornata o fermandosi una notte.
-590|L'essenziale se hai una sola giornata.
-591|Giorno 1 · mattina
-592|Giorno 1 · pomeriggio
-593|Giorno 1 · sera
-594|Giorno 2 · mattina
-595|Giorno 2 · pomeriggio
-596|Giorno 3 · mattina
-597|Giorno 3 · pomeriggio
-598|Giorno 3 · sera
-599|Il meglio senza spendere in biglietti.
-600|Una giornata pensata per i bambini.
-601|Come pagare
-602|Carta contactless
-603|Tram e autobus
-604|Tram
-605|Emergenze (numero unico europeo)
-606|Polizia
-607|Ambulanza
-608|Violenza contro le donne
-609|La cosa più comune: i borseggiatori
-610|Porta lo zaino davanti e non lasciare il cellulare sui tavolini all'aperto.
-611|Porta solo il necessario per la giornata; il passaporto lascialo in alloggio.
-612|In caso di furto, fai denuncia alla Polizia o ai Carabinieri: ti servirà per l'assicurazione.
-613|Viaggia con un'assicurazione che copra le cure mediche.
-614|Euro (EUR).
-615|Accettate quasi ovunque, anche contactless. Conviene avere un po' di contanti.
-616|Il coperto
-617|Molti ristoranti fanno pagare un "coperto" a persona. È legale se è indicato nel menu.
-618|Non è consuetudine. Si può arrotondare se il servizio è stato buono.
-619|Sportelli bancomat
-620|Usa quelli delle banche. Se ti propongono l'addebito nella tua valuta, scegli di pagare in euro.
-621|Aperitivo
-622|Caffè al banco
-623|Preso in piedi al banco di solito costa meno che seduti.
-624|Piatti della città
-625|Vicino alle zone turistiche
-626|Biglietti e prenotazioni
-627|Chiese
-628|Lunedì
-629|Molti musei di solito chiudono il lunedì.
-630|Clima e acqua
-631|Estate
-632|Inverno
-633|230 V, prese di tipo F e L.
-634|Si guida a destra
-635|Come in Argentina.
-636|Italiano. Nelle zone turistiche molti parlano inglese.
-637|🍸 Aperitivo e serata
-638|Es.: ITA Airways, Iberia, Ryanair…
-639|Gelato
-640|Fino al centro (Duomo)
-641|Sito ufficiale degli aeroporti
-642|Sito ufficiale dell'aeroporto
-643|SIM prepagata, si attiva alle macchinette nei negozi
-644|In Italia, per attivare una SIM chiedono il passaporto.
-645|Molti bar e musei hanno il Wi-Fi gratuito.
-646|Con la carta puoi pagare quasi tutto, anche contactless.
-647|Preleva agli sportelli delle banche (Bancomat): gli sportelli isolati nelle zone turistiche costano di più.
-648|Se lo sportello o il POS ti propone l'addebito nella tua valuta, scegli di pagare in euro.
-649|Biglietti, abbonamenti e come muoversi
-650|Biglietti e abbonamenti
-651|Maggiore
-652|Locauto
-653|Hertz
-654|Avis
-655|Europcar
-656|Sixt
-657|Se la tua patente non è dell'Unione Europea, in Italia devi avere anche il permesso internazionale di guida o una traduzione ufficiale.
-658|Le autostrade sono a pedaggio: si paga all'uscita, con carta o in contanti.
-659|Percorsi in metro, autobus e tram, con orari in tempo reale.
-660|Taxi e auto con conducente, con prezzo stimato.
-661|Taxi e auto con conducente. Vedi il prezzo prima di ordinare.
-662|Treni veloci e regionali in tutta Italia: orari, biglietti e ritardi.
-663|Treni veloci per le grandi città italiane: orari e biglietti.
-664|Per mangiare
-665|Prenotazioni al ristorante, a volte con sconto.
-666|Cibo a domicilio.
-667|Per tradurre
-668|Per parlare con chi non parla la tua lingua: traduce quello che dici, testi e cartelli con la fotocamera.
-669|Notizie sul servizio, lavori e scioperi. In italiano e inglese.
-670|Scioperi e manifestazioni nelle notizie del giorno.
-671|⭐ In evidenza questa settimana. Verifica sulla loro pagina prima di andare.
-672|Saluto entrando in qualsiasi negozio (il pomeriggio, "Buonasera")
-673|Al banco: è un espresso
-674|💳 Come pagare e cos'è il coperto
-675|Informazioni turistiche
-676|Ospedali
-677|Consolati
-678|Aeroporti e stazioni
-679|Per un'emergenza chiama il 112.
-680|Perù · Consolato generale
-681|Emergenze: 112
-682|Numero unico europeo.
-683|Farmacie di turno
-684|Minimarket
-685|Chiosco
-686|Tra le chiese
-687|3 chiese o basiliche
-688|Topo da museo
-689|2 trattorie
-690|Gelato
-691|2 gelaterie
-692|Gelaterie
-693|Adattatore per prese tipo F o L (230 V)
-694|Comprare una eSIM da viaggio o attivare il roaming
-695|Scaricare questa guida prima di partire
-696|Portare un foulard per entrare in chiesa con le spalle coperte
-697|I classici della città
-698|Gite di un giorno
-699|Domenica di Pasqua
-700|Giugno
-701|Parole che vedrai
-702|Entrata · Uscita
-703|Entrata e uscita.
-704|Aperto · Chiuso
-705|Aperto e chiuso.
-706|Binario
-707|Binario, nelle stazioni ferroviarie.
-708|Sciopero
-709|Sciopero: se lo vedi sui mezzi, controlla come spostarti quel giorno.
-710|Tabaccheria · Alimentari
-711|La tabaccheria con la T (biglietti e tessere) e l'alimentari di quartiere.
-712|Chiamate il 112 o il 118. I grandi ospedali hanno il Pronto Soccorso.
-713|Hanno una croce verde. Di notte e la domenica ci sono le farmacie di turno.
-714|Viaggia con un'assicurazione che copra le cure mediche all'estero.
-715|La guida include luoghi verificati, ognuno indicato sulla mappa.
-716|Usiamo livelli ($ - $$$$) invece di importi perché i prezzi cambiano spesso. In molti luoghi il livello è una stima, e viene indicato.
-717|Belvedere
-718|Palazzi
-719|Un buon programma per un giorno di pioggia.
-720|casa museo
-721|arte moderna
-722|Parchi e giardini
-723|Panini e cibo veloce
-724|Conviene prenotare.
-725|Prenota in anticipo.
-726|area ristoro
-727|Prenota.
-728|Prenota con molto anticipo.
-729|Caffè e pasticcerie
-730|Bar
-731|Va bene anche da asporto.
-732|Pubs
-733|Per vedere le partite.
-734|Si anima sul tardi.
-735|Prenota prima.
-736|a piedi
-737|È per la stagione calda.
-738|Città
-739|Parti presto.
-740|Ci si arriva in treno.
-741|Ostelli
-742|Chiedi cosa è incluso.
-743|Buono per conoscere gente.
-744|Hotel
-745|Hotel di lusso
-746|Chiedi la vista sul fiume.
-747|Mercati e strade
-748|Guardare le vetrine è gratis.
-749|Porta una borsa.
-750|Solo d'estate.
-751|Guarda la programmazione.
-752|All'aperto
-753|Teatri e musica
-754|Gli spettacoli sono in italiano.
-755|Controlla la programmazione.
-756|Cinema
-757|centro culturale
-758|Per i bambini
-759|Ideale con i bambini.
-760|Prenota un turno.
+584|Tramvia di Firenze
+585|La Marmora Orto Botanico
+586|Aperitivo, bar e discoteche
+587|Tour ed esperienze
+588|Ostelli e hotel
+589|Stadi, piscine e parchi
+590|Altri quartieri
+591|In giornata o fermandosi una notte.
+592|L'essenziale se hai una sola giornata.
+593|Giorno 1 · mattina
+594|Giorno 1 · pomeriggio
+595|Giorno 1 · sera
+596|Giorno 2 · mattina
+597|Giorno 2 · pomeriggio
+598|Giorno 3 · mattina
+599|Giorno 3 · pomeriggio
+600|Giorno 3 · sera
+601|Il meglio senza spendere in biglietti.
+602|Una giornata pensata per i bambini.
+603|Come pagare
+604|Carta contactless
+605|Tram e autobus
+606|Tram
+607|Emergenze (numero unico europeo)
+608|Polizia
+609|Ambulanza
+610|Violenza contro le donne
+611|La cosa più comune: i borseggiatori
+612|Porta lo zaino davanti e non lasciare il cellulare sui tavolini all'aperto.
+613|Porta solo il necessario per la giornata; il passaporto lascialo in alloggio.
+614|In caso di furto, fai denuncia alla Polizia o ai Carabinieri: ti servirà per l'assicurazione.
+615|Viaggia con un'assicurazione che copra le cure mediche.
+616|Euro (EUR).
+617|Accettate quasi ovunque, anche contactless. Conviene avere un po' di contanti.
+618|Il coperto
+619|Molti ristoranti fanno pagare un "coperto" a persona. È legale se è indicato nel menu.
+620|Non è consuetudine. Si può arrotondare se il servizio è stato buono.
+621|Sportelli bancomat
+622|Usa quelli delle banche. Se ti propongono l'addebito nella tua valuta, scegli di pagare in euro.
+623|Aperitivo
+624|Caffè al banco
+625|Preso in piedi al banco di solito costa meno che seduti.
+626|Piatti della città
+627|Vicino alle zone turistiche
+628|Biglietti e prenotazioni
+629|Chiese
+630|Lunedì
+631|Molti musei di solito chiudono il lunedì.
+632|Clima e acqua
+633|Estate
+634|Inverno
+635|230 V, prese di tipo F e L.
+636|Si guida a destra
+637|Come in Argentina.
+638|Italiano. Nelle zone turistiche molti parlano inglese.
+639|🍸 Aperitivo e serata
+640|Es.: ITA Airways, Iberia, Ryanair…
+641|Gelato
+642|Fino al centro (Duomo)
+643|Sito ufficiale degli aeroporti
+644|Sito ufficiale dell'aeroporto
+645|SIM prepagata, si attiva alle macchinette nei negozi
+646|In Italia, per attivare una SIM chiedono il passaporto.
+647|Molti bar e musei hanno il Wi-Fi gratuito.
+648|Con la carta puoi pagare quasi tutto, anche contactless.
+649|Preleva agli sportelli delle banche (Bancomat): gli sportelli isolati nelle zone turistiche costano di più.
+650|Se lo sportello o il POS ti propone l'addebito nella tua valuta, scegli di pagare in euro.
+651|Biglietti, abbonamenti e come muoversi
+652|Biglietti e abbonamenti
+653|Maggiore
+654|Locauto
+655|Hertz
+656|Avis
+657|Europcar
+658|Sixt
+659|Se la tua patente non è dell'Unione Europea, in Italia devi avere anche il permesso internazionale di guida o una traduzione ufficiale.
+660|Le autostrade sono a pedaggio: si paga all'uscita, con carta o in contanti.
+661|Percorsi in metro, autobus e tram, con orari in tempo reale.
+662|Taxi e auto con conducente, con prezzo stimato.
+663|Taxi e auto con conducente. Vedi il prezzo prima di ordinare.
+664|Treni veloci e regionali in tutta Italia: orari, biglietti e ritardi.
+665|Treni veloci per le grandi città italiane: orari e biglietti.
+666|Per mangiare
+667|Prenotazioni al ristorante, a volte con sconto.
+668|Cibo a domicilio.
+669|Per tradurre
+670|Per parlare con chi non parla la tua lingua: traduce quello che dici, testi e cartelli con la fotocamera.
+671|Notizie sul servizio, lavori e scioperi. In italiano e inglese.
+672|Scioperi e manifestazioni nelle notizie del giorno.
+673|⭐ In evidenza questa settimana. Verifica sulla loro pagina prima di andare.
+674|Saluto entrando in qualsiasi negozio (il pomeriggio, "Buonasera")
+675|Al banco: è un espresso
+676|💳 Come pagare e cos'è il coperto
+677|Informazioni turistiche
+678|Ospedali
+679|Consolati
+680|Aeroporti e stazioni
+681|Per un'emergenza chiama il 112.
+682|Perù · Consolato generale
+683|Emergenze: 112
+684|Numero unico europeo.
+685|Farmacie di turno
+686|Minimarket
+687|Chiosco
+688|Tra le chiese
+689|3 chiese o basiliche
+690|Topo da museo
+691|2 trattorie
+692|Gelato
+693|2 gelaterie
+694|Gelaterie
+695|Adattatore per prese tipo F o L (230 V)
+696|Comprare una eSIM da viaggio o attivare il roaming
+697|Scaricare questa guida prima di partire
+698|Portare un foulard per entrare in chiesa con le spalle coperte
+699|I classici della città
+700|Gite di un giorno
+701|Domenica di Pasqua
+702|Giugno
+703|Parole che vedrai
+704|Entrata · Uscita
+705|Entrata e uscita.
+706|Aperto · Chiuso
+707|Aperto e chiuso.
+708|Binario
+709|Binario, nelle stazioni ferroviarie.
+710|Sciopero
+711|Sciopero: se lo vedi sui mezzi, controlla come spostarti quel giorno.
+712|Tabaccheria · Alimentari
+713|La tabaccheria con la T (biglietti e tessere) e l'alimentari di quartiere.
+714|Chiamate il 112 o il 118. I grandi ospedali hanno il Pronto Soccorso.
+715|Hanno una croce verde. Di notte e la domenica ci sono le farmacie di turno.
+716|Viaggia con un'assicurazione che copra le cure mediche all'estero.
+717|La guida include luoghi verificati, ognuno indicato sulla mappa.
+718|Usiamo livelli ($ - $$$$) invece di importi perché i prezzi cambiano spesso. In molti luoghi il livello è una stima, e viene indicato.
+719|Belvedere
+720|Palazzi
+721|Un buon programma per un giorno di pioggia.
+722|casa museo
+723|arte moderna
+724|Parchi e giardini
+725|Panini e cibo veloce
+726|Conviene prenotare.
+727|Prenota in anticipo.
+728|area ristoro
+729|Prenota.
+730|Prenota con molto anticipo.
+731|Caffè e pasticcerie
+732|Bar
+733|Va bene anche da asporto.
+734|Pubs
+735|Per vedere le partite.
+736|Si anima sul tardi.
+737|Prenota prima.
+738|a piedi
+739|È per la stagione calda.
+740|Città
+741|Parti presto.
+742|Ci si arriva in treno.
+743|Ostelli
+744|Chiedi cosa è incluso.
+745|Buono per conoscere gente.
+746|Hotel
+747|Hotel di lusso
+748|Chiedi la vista sul fiume.
+749|Mercati e strade
+750|Guardare le vetrine è gratis.
+751|Porta una borsa.
+752|Solo d'estate.
+753|Guarda la programmazione.
+754|All'aperto
+755|Teatri e musica
+756|Gli spettacoli sono in italiano.
+757|Controlla la programmazione.
+758|Cinema
+759|centro culturale
+760|Per i bambini
+761|Ideale con i bambini.
+762|Prenota un turno.

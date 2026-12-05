@@ -571,5 +571,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Mirá el calendario y andá en auto.": "Veja o calendário e vá de carro.",
 "El predio de los grandes recitales al aire libre en las Cascine.": "A área dos grandes shows ao ar livre nas Cascine.",
 "Mirá la programación y las puertas de entrada.": "Veja a programação e os portões de entrada.",
-"Sala dedicada sobre todo a espectáculos cómicos y de sátira.": "Sala dedicada sobretudo a espetáculos de comédia e sátira."
+"Sala dedicada sobre todo a espectáculos cómicos y de sátira.": "Sala dedicada sobretudo a espetáculos de comédia e sátira.",
+"Tranvía de Florencia": "Bonde de Florença",
+"La Marmora Orto Botanico": "La Marmora Orto Botanico"
 });

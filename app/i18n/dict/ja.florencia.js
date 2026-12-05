@@ -571,5 +571,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Mirá el calendario y andá en auto.": "開催日程を確認し、車で行きましょう。",
 "El predio de los grandes recitales al aire libre en las Cascine.": "Cascineにある大規模野外コンサートの会場。",
 "Mirá la programación y las puertas de entrada.": "プログラムと入場ゲートを確認しましょう。",
-"Sala dedicada sobre todo a espectáculos cómicos y de sátira.": "主にコメディや風刺の公演を行うホール。"
+"Sala dedicada sobre todo a espectáculos cómicos y de sátira.": "主にコメディや風刺の公演を行うホール。",
+"Tranvía de Florencia": "フィレンツェのトラム",
+"La Marmora Orto Botanico": "La Marmora Orto Botanico"
 });
