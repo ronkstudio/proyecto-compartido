@@ -241,7 +241,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "17 de marzo": "17 mars",
 "Desfile de San Patricio": "Défilé de la Saint-Patrick",
 "El desfile más viejo de la ciudad recorre la Quinta Avenida, y los pubs se llenan de verde.": "Le plus vieux défilé de la ville remonte la Cinquième Avenue, et les pubs se remplissent de vert.",
-"Domingo de Pascua": "Dimanche de Pâques",
 "Desfile de los sombreros de Pascua": "Défilé des chapeaux de Pâques",
 "La gente pasea por la Quinta Avenida, frente a San Patricio, con sombreros llamativos.": "Les gens se promènent sur la Cinquième Avenue, devant St. Patrick's, avec des chapeaux extravagants.",
 "Una de las marchas más grandes del mundo, con eventos durante todo el mes.": "L'une des plus grandes marches du monde, avec des événements tout le mois.",

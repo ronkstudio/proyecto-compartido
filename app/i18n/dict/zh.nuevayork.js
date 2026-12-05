@@ -241,7 +241,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "17 de marzo": "3月17日",
 "Desfile de San Patricio": "圣帕特里克节游行",
 "El desfile más viejo de la ciudad recorre la Quinta Avenida, y los pubs se llenan de verde.": "全城历史最悠久的游行沿第五大道前进，酒吧里满是绿色。",
-"Domingo de Pascua": "复活节周日",
 "Desfile de los sombreros de Pascua": "复活节帽子游行",
 "La gente pasea por la Quinta Avenida, frente a San Patricio, con sombreros llamativos.": "人们戴着醒目的帽子，在圣帕特里克大教堂前的第五大道上漫步。",
 "Una de las marchas más grandes del mundo, con eventos durante todo el mes.": "世界上规模最大的游行之一，整个月都有活动。",

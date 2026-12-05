@@ -1,0 +1,762 @@
+1|Firenze
+2|La cupola, gli Uffizi, l'Arno e le botteghe dell'Oltrarno
+3|Il Duomo, musei, palazzi, piazze e belvedere
+4|Cucina toscana, panini, gelati e caffè
+5|Itinerari, laboratori e passeggiate
+6|Borghi e città della Toscana
+7|Pelle, carta, mercati, edicole e supermercati
+8|Teatri, musica, cinema e passeggiate
+9|Duomo e Signoria
+10|Il cuore monumentale
+11|La cattedrale, Piazza della Signoria, gli Uffizi e il Ponte Vecchio.
+12|Tutto a piedi; è la zona più cara e affollata.
+13|San Lorenzo e San Marco
+14|Mercato, David e studenti
+15|Il Mercato Centrale, la basilica di San Lorenzo, l'Accademia e San Marco.
+16|Centrale e con molti alloggi di fascia media.
+17|La stazione e le vie eleganti
+18|La stazione centrale, la basilica e Via Tornabuoni.
+19|Comodo per chi arriva in treno; attenzione ai borseggiatori vicino alla stazione.
+20|Santa Croce e Sant'Ambrogio
+21|Trattorie, mercato e vita notturna
+22|La basilica di Santa Croce, il mercato di Sant'Ambrogio e molti bar.
+23|Buon cibo e uscite serali; può esserci rumore.
+24|Artigiani al di là del fiume
+25|Santo Spirito, San Frediano, Palazzo Pitti e il Giardino di Boboli.
+26|Atmosfera di quartiere e vicino a tutto.
+27|San Niccolò e belvedere
+28|Il panorama dalla collina
+29|Piazzale Michelangelo, San Miniato al Monte e le vie di San Niccolò.
+30|Tranquillo; ci sono salite.
+31|Fuori dalle antiche mura
+32|Campo di Marte, Rifredi, Novoli, le Cascine e la periferia.
+33|Più economico; controlla che ci sia un tram o un autobus vicino.
+34|Fuori Firenze
+35|La Toscana in giornata
+36|Fiesole, Siena, Pisa, Lucca e San Gimignano.
+37|Firenze in 1 giorno
+38|Firenze gratis
+39|Da Villa Costanza e Scandicci alla stazione e alla zona degli ospedali
+40|Santa Maria Novella, Cascine, Careggi
+41|Dall'aeroporto al centro, passando per Santa Maria Novella fino a San Marco
+42|Aeroporto, Santa Maria Novella, San Marco
+43|A piedi: la prima scelta
+44|È tutto vicino
+45|Il centro storico si attraversa a piedi in poco tempo ed è il modo migliore per vederlo.
+46|Attenzione quando attraversi
+47|Anche nelle strade chiuse al traffico possono passare monopattini e moto elettriche.
+48|Su autobus e tram puoi avvicinare la carta o il telefono al lettore quando sali.
+49|Biglietti cartacei
+50|Si comprano in tabaccheria (la grande T), in edicola e ai distributori automatici, e vanno convalidati a bordo.
+51|Collegano l'aeroporto, la stazione Santa Maria Novella e i quartieri a ovest e a nord.
+52|Sono gestiti da Autolinee Toscane. Fai attenzione alle tue cose quando sono affollati.
+53|Firenze (FLR)
+54|L'aeroporto di Peretola è vicinissimo: il tram T2 lo collega al centro e i taxi hanno una tariffa fissa.
+55|Pisa e Bologna
+56|Hanno più voli di Firenze e si raggiungono in treno.
+57|La stazione principale, accanto al centro, con treni diretti per Roma, Milano, Venezia, Napoli e la Toscana.
+58|Come chiamarli
+59|È difficile fermarli per strada: si chiamano per telefono o con l'app, o si prendono ai posteggi, come quello della stazione.
+60|Auto e bici
+61|Zona a traffico limitato
+62|Guidare nel centro storico senza permesso è vietato e le telecamere multano. Lascia l'auto in un parcheggio in periferia.
+63|Biciclette
+64|Ci sono noleggi e bike sharing; il centro è pianeggiante ma molto trafficato.
+65|Succede soprattutto intorno alla stazione Santa Maria Novella e sugli autobus affollati, a volte con qualcuno che distrae.
+66|Venditori ambulanti e contraffazioni
+67|Le bancarelle di occhiali, orologi e borse firmate vendono merce contraffatta.
+68|Chiedi il prezzo prima di sederti: consumare al tavolo di solito costa più che al banco.
+69|È una città abbastanza sicura, ma vicino al Ponte Vecchio e in altri punti turistici possono avvicinarsi persone che fingono di essere ubriache per derubarti.
+70|Mangiare da fiorentino
+71|Verso sera molti bar servono un drink con qualcosa da stuzzicare.
+72|Bistecca alla fiorentina (si paga a peso), lampredotto, schiacciata, crostini toscani e cantucci.
+73|Intorno al Duomo e al mercato di San Lorenzo ci sono spesso locali cari e scadenti: guarda il menù con i prezzi prima di sederti.
+74|Uffizi e Accademia
+75|Conviene prenotare in anticipo sul sito ufficiale per evitare lunghe code.
+76|Per entrare in cattedrale e nelle altre chiese, spalle e ginocchia coperte.
+77|Molto caldo e abbastanza secco.
+78|Fresco e piovoso.
+79|L'acqua del rubinetto è potabile e c'è una fontanella con acqua gratis sul fianco di Palazzo Vecchio.
+80|Passaporto fiorentino
+81|Segna i luoghi che conosci e guadagna timbri: musei, belvedere, gelato, esploratore di quartieri…
+82|Nottambulo fiorentino
+83|Nessuna fermata del tram vicina: meglio a piedi o in autobus
+84|Cosa cerchi? Bistecca, aperitivo, museo, Oltrarno…
+85|Es.: Duomo, Uffizi, Ponte Vecchio…
+86|Es.: Duomo, Santa Croce, stazione…
+87|Dall'aeroporto di Firenze (FLR)
+88|Dall'aeroporto di Pisa (PSA)
+89|Dall'aeroporto di Bologna (BLQ)
+90|Aeroporti della Toscana: Firenze e Pisa
+91|Firenze: tram T2
+92|Sito ufficiale del tram
+93|Aeroporto di Bologna
+94|Sito ufficiale di Trenitalia
+95|Dall'aeroporto di Firenze, il tram T2 arriva in centro.
+96|I taxi dall'aeroporto di Firenze al centro hanno una tariffa fissa. Usa la coda ufficiale.
+97|Da Pisa e Bologna si arriva a Santa Maria Novella in treno.
+98|Sito ufficiale di Autolinee Toscane
+99|Linee del tram
+100|Su autobus e tram puoi pagare avvicinando la carta contactless.
+101|Se compri il biglietto cartaceo, convalidalo quando sali.
+102|A piedi, tram, taxi
+103|Per muoversi a Firenze non serve, e il centro è chiuso alle auto senza permesso. È utile per girare la Toscana, per esempio il Chianti.
+104|Il centro storico è zona a traffico limitato: senza permesso non si può entrare e le telecamere multano. Ritira l'auto in aeroporto o fuori dal centro.
+105|L'app ufficiale degli autobus toscani: percorsi, biglietti e avvisi.
+106|Per chiamare e pagare i taxi ufficiali.
+107|it.ud.microtek.AppTaxi
+108|Per viaggiare fuori Firenze
+109|Per esplorare
+110|L'app turistica ufficiale della città: luoghi, itinerari ed eventi.
+111|Autolinee Toscane: autobus
+112|Notizie sul servizio tranviario. In italiano e inglese.
+113|Turismo di Firenze: eventi
+114|Maggio Musicale: programma
+115|Firenze ha il suo aeroporto (FLR), con pochi voli; molti viaggiatori arrivano da Pisa (PSA) o Bologna (BLQ) e proseguono in treno. Controlla bene qual è il tuo.
+116|🎫 Come pagare tram e autobus con la carta
+117|Informazioni turistiche della stazione
+118|Informazioni turistiche di Via Cavour
+119|Questura di Firenze
+120|Carabinieri (zona Uffizi)
+121|Carabinieri (zona Pitti)
+122|Ospedale di Santa Maria Nuova
+123|Ospedale di Careggi
+124|Ospedale Pediatrico Meyer
+125|È l'ospedale dei bambini.
+126|Ospedale San Giovanni di Dio
+127|Si trova a Roma. Prima di andare, controlla sul sito se c'è un ufficio più vicino.
+128|Aeroporto di Firenze (FLR)
+129|Collegato al centro dal tram T2.
+130|Firenze Santa Maria Novella
+131|Firenze Campo di Marte
+132|Farmacie aperte oggi a Firenze (in italiano).
+133|Tavola toscana
+134|Trattorie
+135|Fiorentino onorario
+136|Prenotare in anticipo Uffizi, Accademia e cupola
+137|Scegliere come lasciare l'aeroporto: tram o taxi
+138|Pagare i trasporti con la carta contactless o comprare i biglietti
+139|Artigiani e moda
+140|Moda, pelle e artigianato
+141|Duomo, San Lorenzo e Santa Maria Novella
+142|Santa Croce e Oltrarno
+143|25 marzo
+144|Capodanno fiorentino
+145|La città ricorda il suo antico inizio d'anno con un corteo storico.
+146|Scoppio del Carro
+147|Un carro con fuochi d'artificio esplode tra il Battistero e la cattedrale.
+148|Mostra dell'artigianato
+149|Grande fiera internazionale dell'artigianato alla Fortezza da Basso.
+150|Da fine aprile a inizio luglio
+151|Maggio Musicale Fiorentino
+152|Festival di opera, concerti e balletto.
+153|Calcio storico
+154|Partite dell'antico calcio fiorentino in costumi d'epoca, in Santa Croce.
+155|7 settembre
+156|Rificolona
+157|I bambini escono per le strade con lanterne colorate.
+158|Ultima domenica di novembre
+159|Maratona di Firenze
+160|La gara attraversa il centro; ci sono strade chiuse.
+161|La cattedrale di Firenze, con l'enorme cupola in mattoni e la facciata di marmi colorati.
+162|L'ingresso alla navata è gratuito; la cupola si prenota a parte.
+163|La salita all'interno della cupola della cattedrale fino alla lanterna, con vista su tutta la città.
+164|Prenota prima l'orario; ci sono molti gradini e corridoi stretti.
+165|Il campanile della cattedrale, con più di quattrocento gradini e una terrazza in cima.
+166|Da qui si vede la cupola di fronte.
+167|Il battistero ottagonale, famoso per le sue porte di bronzo.
+168|Le porte si possono ammirare gratis dalla piazza.
+169|Conserva le opere originali della cattedrale, con pezzi di Donatello e Michelangelo.
+170|Di solito è molto più tranquillo della cattedrale.
+171|Piazze e passeggiate
+172|La piazza che riunisce la cattedrale, il campanile e il battistero.
+173|Vacci presto per vederla con meno gente.
+174|La piazza di Palazzo Vecchio, con la Loggia dei Lanzi e sculture all'aperto.
+175|La copia del David è davanti al palazzo.
+176|Il ponte più antico della città, con gioiellerie su entrambi i lati.
+177|Al tramonto guardalo anche dal ponte accanto.
+178|Ampia piazza con caffè storici, un arco monumentale e una giostra.
+179|Sedersi ai tavolini all'aperto costa caro: chiedi prima.
+180|La loggia aperta di Piazza della Signoria, un museo di sculture senza biglietto.
+181|Cerca il Perseo di Cellini.
+182|Uno dei grandi musei di pittura del mondo, con opere del Rinascimento.
+183|Prenota in anticipo e calcola diverse ore.
+184|L'antico palazzo del governo, con saloni affrescati e una torre.
+185|Il cortile si può vedere senza pagare.
+186|Antico mercato del grano trasformato in chiesa, con statue nelle nicchie esterne.
+187|Giraci intorno per vedere le statue.
+188|Antichi strumenti scientifici, con pezzi legati a Galileo.
+189|Antica caserma e prigione con una grande collezione di sculture del Rinascimento.
+190|Di solito ha meno coda degli Uffizi.
+191|Una casa antica con mobili e oggetti, per vedere come si viveva.
+192|Si trova in una via tranquilla del centro.
+193|Grande palazzo rinascimentale che ospita mostre temporanee.
+194|Il cortile si può visitare senza biglietto.
+195|Basilica con facciata di marmo e capolavori, tra cui la Trinità di Masaccio.
+196|Si trova di fronte alla stazione ferroviaria.
+197|Arte del XX e XXI secolo in un palazzo della piazza.
+198|Abbinalo alla basilica di fronte.
+199|Le opere dello scultore Marino Marini in un'ex chiesa.
+200|All'interno c'è la Cappella Rucellai.
+201|Dove si trova il David originale di Michelangelo, insieme ai suoi Prigioni incompiuti.
+202|Prenota l'orario per evitare la lunga coda.
+203|La chiesa della famiglia Medici, con la facciata mai terminata.
+204|Accanto c'è la Biblioteca Laurenziana.
+205|Le cappelle funebri dei Medici, con sculture di Michelangelo.
+206|Si entra dal retro della basilica.
+207|La prima grande dimora dei Medici, con una cappella affrescata da Benozzo Gozzoli.
+208|La cappella ha posti limitati.
+209|Antico convento con gli affreschi di Fra Angelico nelle celle.
+210|Un angolo tranquillo vicino all'Accademia.
+211|Antichità con una buona collezione etrusca.
+212|Ha un giardino.
+213|Piazza porticata e serena, con l'antico ospedale dei bambini.
+214|Guarda la cupola della cattedrale dalla via che parte dalla piazza.
+215|Custodisce le tombe di Galileo, Michelangelo e Machiavelli, tra gli altri.
+216|Nel percorso c'è la scuola del cuoio.
+217|La grande piazza davanti alla basilica, circondata da palazzi.
+218|A giugno si allestisce il campo del calcio storico.
+219|Sinagoga in stile moresco di fine XIX secolo con un museo.
+220|Porta un documento: c'è un controllo all'ingresso.
+221|La collezione di uno studioso inglese in un palazzo rinascimentale.
+222|Piccolo e tranquillo.
+223|L'enorme palazzo dei granduchi, con diversi musei all'interno.
+224|Scegli quali musei vedere prima di entrare.
+225|I giardini dietro Palazzo Pitti, con fontane, sculture e panorami.
+226|Ci sono salite e poca ombra d'estate.
+227|Giardino a terrazze con una delle migliori viste sul centro.
+228|In primavera fiorisce il glicine.
+229|La Cappella Brancacci, con gli affreschi di Masaccio.
+230|La visita alla cappella è su prenotazione oraria.
+231|Chiesa progettata da Brunelleschi, con un interno molto armonioso.
+232|Dopo, fermati in piazza.
+233|La piazza più vivace d'Oltrarno, con bancarelle al mattino e locali la sera.
+234|È bella a qualsiasi ora.
+235|Il classico belvedere su tutta la città, con un'altra copia del David.
+236|Si sale a piedi da San Niccolò o in autobus.
+237|Chiesa romanica in cima, con facciata di marmo e un gran panorama.
+238|È pochi minuti più in alto del Piazzale.
+239|Giardino gratuito sotto il Piazzale, con roseti e panorama.
+240|Il periodo migliore è maggio.
+241|Una porta-torre delle vecchie mura su cui si può salire nella stagione calda.
+242|Controlla i turni di visita prima di andare.
+243|Fortezza sulla collina, con mostre e ampia vista.
+244|Apre stagionalmente.
+245|Cimitero del XIX secolo su un'isola verde in mezzo al traffico.
+246|È consuetudine lasciare un'offerta.
+247|Una grande collezione di armi e armature in una villa con parco.
+248|È lontano dal centro: si va in autobus.
+249|Il parco più grande della città, lungo e affacciato sull'Arno.
+250|Si raggiunge con il tram T1.
+251|Minuscolo bancone di panini e bicchieri di vino da bere sul marciapiede.
+252|Lascia il bicchiere sulle mensole al muro.
+253|Famosissima per le sue schiacciate farcite.
+254|Di solito c'è una lunga coda; ce ne sono altre buone vicino.
+255|Trattoria di sempre con piatti toscani semplici.
+256|È vicino alla cattedrale.
+257|Piccolo locale di cucina toscana accanto a Piazza della Signoria.
+258|Self-service semplice ed economico in pieno centro.
+259|Entra direttamente e scegli al banco in fila.
+260|Ristorante d'autore in Piazza della Signoria, della casa di moda.
+261|Gelateria tradizionale a due passi da Via dei Calzaiuoli.
+262|Prova i gusti alla frutta di stagione.
+263|Una delle gelaterie più antiche e conosciute, vicino a Santa Croce.
+264|L'affogato è il classico.
+265|Tanti gusti, alcuni poco comuni.
+266|Ideale di passaggio tra Santa Croce e gli Uffizi.
+267|Piccolissima gelateria in una piazzetta d'Oltrarno.
+268|Siediti in piazza a mangiarlo.
+269|Pranzi a tavoli condivisi accanto al mercato, senza prenotazione.
+270|Arriva presto e lasciati spazio per la carne.
+271|Trattoria decorata e molto frequentata di fronte al Mercato Centrale.
+272|Ha tavoli dentro e fuori.
+273|Mercati e altre cucine
+274|Pescheria che serve fritture e pesce alla griglia.
+275|Buona per variare dalla carne.
+276|Ristorante economico e casalingo, con cortile.
+277|Si ordina al banco.
+278|Il grande mercato coperto, con banchi al piano terra e area ristorazione sopra.
+279|I banchi al piano terra lavorano soprattutto al mattino.
+280|Mercato di quartiere dove fanno la spesa i residenti, con posti per mangiare.
+281|Vacci al mattino.
+282|Banco storico del mercato, noto per il lampredotto.
+283|Il lampredotto è il panino tipico della città.
+284|Trattoria familiare di lunga storia, frequentata dai fiorentini.
+285|Chiedi del menù fisso.
+286|Sala rumorosa con tavoli condivisi, nota per la carne.
+287|Prenota o vai presto.
+288|tavoli condivisi
+289|Cena in terrazza con vista notturna sulla città.
+290|Chiedi un tavolo all'aperto quando prenoti.
+291|Piccolo locale accogliente di cucina dello Sri Lanka.
+292|Per quando vuoi qualcosa di diverso dalla pasta.
+293|Trattoria classica d'Oltrarno con cucina toscana curata.
+294|Cucina toscana a buon prezzo in una piazza poco turistica.
+295|Si trova in Piazza Tasso.
+296|Un po' fuori dal giro turistico e molto amata.
+297|È indispensabile prenotare.
+298|Un nome storico della cucina fiorentina, accanto al mercato di Sant'Ambrogio.
+299|Ristorante di altissimo livello con una cantina celebre.
+300|Pizza, schiacciata e vino al calice da asporto, vicino al ponte.
+301|Comodo per mangiare camminando.
+302|Caffè storico di fronte a Palazzo Vecchio, famoso per il suo cioccolato.
+303|Al banco si paga meno che in terrazza.
+304|Uno dei caffè storici di Piazza della Repubblica.
+305|Prendi qualcosa al banco per conoscerlo spendendo meno.
+306|Caffè tradizionale con terrazza e musica in Piazza della Repubblica.
+307|La terrazza è tra quelle care.
+308|Caffetteria specialty con colazioni.
+309|Buona opzione per lavorare un po'.
+310|caffè specialty
+311|Il caffè della casa Cibreo, accanto a Sant'Ambrogio.
+312|Bella sosta dopo il mercato.
+313|Piazze e strade di notte
+314|La sera la piazza si riempie di gente sulla scalinata della chiesa e nei tavolini all'aperto.
+315|Rispetta i residenti.
+316|Strada di locali uno accanto all'altro, vicino a Santa Croce.
+317|Percorrila prima di scegliere.
+318|Piazzetta dove la gente del posto beve qualcosa in piedi sul far della sera.
+319|Atmosfera di quartiere.
+320|La via d'Oltrarno con bar e posti per cenare.
+321|Abbinala al lungarno.
+322|Caffè libreria dall'atmosfera rilassata.
+323|Buoni prezzi.
+324|caffè libreria
+325|Enoteche
+326|Piccola vineria con buoni vini al calice e stuzzichini.
+327|Chiedi consiglio al banco.
+328|Vineria e liquoreria con una curiosa selezione di amari.
+329|Wine bar con cucina.
+330|Zona tranquilla di Via dei Serragli.
+331|Wine bar vicino a San Marco.
+332|Buono per l'aperitivo.
+333|Il bar di una delle storiche famiglie del vino toscano.
+334|Prova una degustazione al calice.
+335|Bar piccolo e accogliente con birra e vino locali.
+336|Vicino alla stazione.
+337|Pub irlandese molto frequentato dagli studenti.
+338|Tavoli nella piazzetta.
+339|Pub di birre in Borgo Pinti.
+340|Pub irlandese in piazza Santa Maria Novella.
+341|Ha tavoli all'aperto.
+342|musica dal vivo
+343|Pub con musica rock.
+344|Si trova in Via dell'Agnolo.
+345|Bar con arredamento appariscente e cocktail.
+346|Cocktail bar in Via Giuseppe Verdi.
+347|Chiedi qualcosa della casa.
+348|Discoteche e cocktail bar
+349|Il bar di un hotel di lusso in un palazzo con giardino.
+350|Vestiti in modo curato.
+351|Il bar con dehors del Savoy in Piazza della Repubblica.
+352|Buono per un drink speciale.
+353|Discoteca di musica elettronica su due piani, lontana dal centro.
+354|Torna in taxi.
+355|Piccolo locale notturno in zona Santa Croce.
+356|Di solito ci vanno i giovani.
+357|Bar estivo all'aperto accanto al Piazzale Michelangelo.
+358|Solo nella stagione calda.
+359|Bar da aperitivo e drink a San Niccolò.
+360|Una buona chiusura dopo il belvedere.
+361|Grande discoteca in centro, attiva dalla fine degli anni Sessanta.
+362|Controlla se c'è una lista d'ingresso.
+363|Cena, cocktail e ore piccole nelle sale di un antico palazzo.
+364|Passeggiate, visite e laboratori
+365|Passeggiata di gruppo in centro con offerta libera alla fine.
+366|Prenota un posto e conferma il punto d'incontro.
+367|offerta libera
+368|Giro per conto proprio tra le botteghe artigiane al di là del fiume.
+369|Chiedi il permesso prima di fotografare nelle botteghe.
+370|Cercare le piccole finestrelle da cui un tempo si vendeva il vino, sparse per il centro.
+371|Alcune sono ancora in uso.
+372|Visita guidata tra passaggi e stanze segrete del palazzo.
+373|Prenota al museo.
+374|Visita guidata alle terrazze e alle parti alte della cattedrale.
+375|Posti molto limitati.
+376|Percorso guidato tra le opere principali del museo.
+377|Rivolgiti a una guida abilitata.
+378|Brevi corsi di lavorazione della pelle con artigiani alla scuola di Santa Croce.
+379|Lezione per preparare pasta e piatti toscani, spesso con visita al mercato.
+380|Avvisa se c'è qualcosa che non mangi.
+381|Uscita con un fotografo per imparare scattando per strada.
+382|Porta batterie di riserva.
+383|Su ruote, acqua e aria
+384|Giro su una tradizionale barca a fondo piatto spinta con la pertica.
+385|Autobus a due piani che fa il giro dei punti principali e delle colline.
+386|Utile per salire a Fiesole senza fatica.
+387|Percorso guidato in bici per la città e le rive del fiume.
+388|Usa il casco.
+389|Un giro economico nella città moderna, partendo dalla zona della stazione.
+390|Convalida il biglietto alla salita.
+391|L'autobus urbano che sale a Fiesole tra ville e vedute della città.
+392|Compra il biglietto prima di salire.
+393|Il treno regionale che attraversa l'Appennino verso il Mugello e Faenza.
+394|Controlla gli orari di ritorno prima di partire.
+395|Voli in mongolfiera sopra la campagna toscana.
+396|Dipende dal meteo; prenota con margine.
+397|Gita sulle colline alla guida di una Fiat 500 d'epoca.
+398|Chiedi quale patente è richiesta per guidare.
+399|auto d'epoca
+400|Borghi
+401|Paese in collina con vista su Firenze e resti etruschi e romani.
+402|Si raggiunge in autobus urbano dal centro.
+403|Città medievale con Piazza del Campo e una cattedrale di marmo.
+404|Da Firenze di solito conviene l'autobus, che lascia più vicino al centro.
+405|Piazza dei Miracoli con la torre pendente, raggiungibile in treno.
+406|Se vuoi salire sulla torre, prenota.
+407|Città circondata da mura che si percorrono a piedi o in bici.
+408|Noleggia una bici per fare il giro.
+409|Il paese delle torri, tra i vigneti.
+410|Si raggiunge con treno e autobus.
+411|La città dei portici e della buona tavola, vicina con il treno veloce.
+412|Città tranquilla con Piazza Grande e affreschi di Piero della Francesca.
+413|Il primo fine settimana del mese c'è la fiera antiquaria.
+414|I cinque paesi colorati sul mare, sulla costa ligure.
+415|È una giornata lunga: parti molto presto.
+416|Vino e campagna
+417|Colline di vigneti e cantine tra Firenze e Siena.
+418|Se vuoi bere vino, non guidare: vai con un'escursione.
+419|Paese del Chianti con una piazza porticata ed enoteche.
+420|Si raggiunge in autobus.
+421|Monastero certosino su una collina appena fuori città.
+422|Le visite sono guidate: informati prima.
+423|Parco in collina con la gigantesca statua dell'Appennino.
+424|Apre soprattutto nei fine settimana di stagione.
+425|Memoriale dei soldati statunitensi caduti nella Seconda guerra mondiale.
+426|Si trova sulla via Cassia.
+427|Piccolo borgo racchiuso da mura con torri.
+428|Si visita in poco tempo: abbinalo a Siena.
+429|Città in cima a un colle, nota per l'alabastro e il passato etrusco.
+430|In auto è più comodo.
+431|Il paesaggio di cipressi e colline della Toscana meridionale, con Pienza e Montalcino.
+432|Conviene un'escursione o l'auto.
+433|Paese del Brunello, con una fortezza.
+434|Prenota le degustazioni.
+435|Cascate di acqua termale nel sud della Toscana, lontano da Firenze.
+436|Meglio con l'auto e una notte fuori.
+437|Città termale con parchi e una funicolare per il borgo alto.
+438|Ostello in un ex convento d'Oltrarno.
+439|Prenota con anticipo in alta stagione.
+440|Ostello noto vicino alla stazione.
+441|Grande ostello vicino a San Marco.
+442|Ostello dall'atmosfera socievole in Via Faenza.
+443|Controlla le attività del giorno.
+444|Convento del XIX secolo trasformato in ostello, in una zona tranquilla.
+445|Si trova a Campo di Marte.
+446|Ostello centrale in Via Ricasoli.
+447|A due passi dall'Accademia.
+448|Alloggio semplice e pulito gestito dai proprietari.
+449|Chiedi se il bagno è privato.
+450|Hotel semplice accanto alla zona di San Lorenzo.
+451|Comodo da raggiungere a piedi.
+452|Hotel in un antico chiostro, vicino a Porta Romana.
+453|Zona calma.
+454|In un convento del XVI secolo, con poche camere.
+455|Hotel in un edificio del XV secolo.
+456|Vicino alla cattedrale.
+457|Palazzo restaurato con giardino.
+458|Chiedi una camera sul giardino.
+459|Boutique hotel lungo il fiume, vicino a Ponte Vecchio.
+460|Chiedi la vista sull'Arno.
+461|Villa di lusso con vista panoramica sulla città.
+462|Ti servirà un taxi.
+463|Palazzo con un grande giardino privato, di altissima categoria.
+464|Prenota direttamente per avere vantaggi.
+465|Hotel di lusso in Piazza della Repubblica.
+466|Posizione impareggiabile.
+467|Classico hotel di lusso di fronte all'Arno.
+468|Profumi e saponi
+469|Profumeria e farmacia con radici nel XIII secolo, bellissima da visitare.
+470|Si può entrare anche solo per guardare.
+471|Saponi, creme e candele ispirati alla Sicilia.
+472|Ottimi da regalare.
+473|Laboratorio di profumi artigianali in un palazzo.
+474|Il profumo su misura si fa su appuntamento.
+475|profumo su misura
+476|Farmacia storica con una propria linea di cosmetici.
+477|Chiedi le creme della casa.
+478|Scuola e negozio dove si vedono gli artigiani lavorare il cuoio.
+479|Si trova dietro la basilica di Santa Croce.
+480|Bancarelle di pelletteria e souvenir intorno a San Lorenzo.
+481|Guarda la qualità e confronta prima di comprare.
+482|Mercatino delle pulci con oggetti vecchi e antiquariato.
+483|Controlla bene prima di pagare.
+484|Bancarelle sotto una loggia accanto alla fontana del cinghiale.
+485|L'usanza è toccargli il muso.
+486|Fiera di quartiere alle Cure, lontana dal giro turistico.
+487|Vacci di mattina.
+488|La via delle grandi firme del lusso.
+489|Lo spazio Gucci di fronte a Palazzo Vecchio, con negozio ed esposizione.
+490|Ha pezzi che non si vendono in altri negozi.
+491|Abiti e accessori vintage di marche italiane ed europee.
+492|Ogni pezzo è unico.
+493|Collane e pezzi in perle di vetro di Murano.
+494|Si adattano alla misura.
+495|vetro di Murano
+496|Antiquariato e arredamento tra le botteghe dell'Oltrarno.
+497|All'interno ci sono abiti vintage.
+498|Carta marmorizzata fiorentina, quaderni e articoli di cancelleria.
+499|Un ricordo leggero da portare.
+500|carta fiorentina
+501|Negozio specializzato in guanti di pelle.
+502|Ti misurano la mano.
+503|Supermercato nella zona di Sant'Ambrogio.
+504|Supermercato a pochi passi dalla cattedrale.
+505|Pratico per acqua e picnic.
+506|Supermercato vicino a Ponte Vecchio, con prodotti regionali.
+507|Guarda lo scaffale dei prodotti toscani.
+508|Supermercato della catena toscana Coop.
+509|Dove fa la spesa la gente del posto.
+510|Grande supermercato a Novoli.
+511|Si raggiunge con il tram.
+512|Alimentari del commercio equo.
+513|Ha prodotti da portare via.
+514|commercio equo
+515|Alimentari con prodotti del commercio equo vicino a San Lorenzo.
+516|Buono per cioccolato e caffè.
+517|Alimentari di prodotti biologici in Borgo Pinti.
+518|Compra qualcosa per la strada.
+519|Alimentari di quartiere in Via Sant'Antonino.
+520|Vicino al mercato centrale.
+521|Stadi e arene
+522|Lo stadio storico della Fiorentina.
+523|È in ristrutturazione: verifica dove e come si gioca.
+524|Museo della nazionale italiana accanto al centro tecnico.
+525|Controlla i giorni di visita.
+526|Il calcio storico fiorentino, che si gioca a giugno in piazza.
+527|I biglietti vanno esauriti.
+528|Golf, canottaggio e piscine
+529|Piscina all'aperto nel parco delle Cascine.
+530|Complesso natatorio comunale a Campo di Marte.
+531|Porta la cuffia.
+532|Il circolo di canottaggio che parte da sotto gli Uffizi.
+533|È un circolo: chiedi se accettano visitatori.
+534|Il palazzetto per sport e concerti.
+535|pallavolo
+536|I lungarni, ottimi per una corsa al mattino presto.
+537|Attenzione agli incroci.
+538|Percorsi pianeggianti per andare in bici nel parco.
+539|La domenica c'è più gente.
+540|Salita tra gli ulivi fino al borgo di Settignano.
+541|Si torna in autobus.
+542|Parco lungo il fiume con spazio per fare esercizio.
+543|Tranquillo al mattino.
+544|Campo da golf storico sulle colline lungo la strada per il Chianti.
+545|Prenota l'orario di partenza.
+546|L'ippodromo delle Cascine, che ospita anche festival.
+547|Guarda cosa c'è prima di andare.
+548|Campo da golf nella valle del Mugello.
+549|Si raggiunge in auto.
+550|Il teatro dell'opera e dei concerti della città.
+551|Guarda il programma e prenota.
+552|Uno dei teatri più antichi d'Italia.
+553|Teatro per musical, concerti e l'orchestra regionale.
+554|Piccola chiesa del centro nota per i concerti d'organo.
+555|Si può lasciare un'offerta.
+556|Cinema e libreria in una sala storica, con proiezioni in lingua originale.
+557|Controlla i giorni in versione originale.
+558|Sala dedicata a documentari e festival.
+559|Buon prezzo.
+560|Cinema d'autore vicino a Sant'Ambrogio.
+561|Programmazione varia.
+562|Sala culturale con cinema e incontri.
+563|Consulta il calendario.
+564|Cultura ed eventi
+565|Biblioteca pubblica in un convento, con caffè e vista sulla cupola.
+566|Sali alla loggia dell'ultimo piano.
+567|Ex carcere trasformato in centro culturale con attività.
+568|Guarda cosa c'è in settimana.
+569|La giostra antica in mezzo alla piazza.
+570|Bella di sera.
+571|Giardino con una grande serra in ferro e vetro.
+572|Spesso ci sono mostre mercato di piante.
+573|Repliche delle macchine di Leonardo che si possono toccare.
+574|Attività per bambini dentro Palazzo Vecchio.
+575|Il museo di storia naturale, con animali e modelli in cera.
+576|Alcune sale possono impressionare.
+577|scienze naturali
+578|Circuito per gare di auto e moto sulle colline del Mugello.
+579|Guarda il calendario e vai in auto.
+580|L'area dei grandi concerti all'aperto alle Cascine.
+581|Guarda il programma e i varchi d'ingresso.
+582|Sala dedicata soprattutto a spettacoli comici e di satira.
+583|Uruguay · Ambasciata e sezione consolare
+584|Tramvia di Firenze
+585|La Marmora Orto Botanico
+586|Aperitivo, bar e discoteche
+587|Tour ed esperienze
+588|Ostelli e hotel
+589|Stadi, piscine e parchi
+590|Altri quartieri
+591|In giornata o fermandosi una notte.
+592|L'essenziale se hai una sola giornata.
+593|Giorno 1 · mattina
+594|Giorno 1 · pomeriggio
+595|Giorno 1 · sera
+596|Giorno 2 · mattina
+597|Giorno 2 · pomeriggio
+598|Giorno 3 · mattina
+599|Giorno 3 · pomeriggio
+600|Giorno 3 · sera
+601|Il meglio senza spendere in biglietti.
+602|Una giornata pensata per i bambini.
+603|Come pagare
+604|Carta contactless
+605|Tram e autobus
+606|Tram
+607|Emergenze (numero unico europeo)
+608|Polizia
+609|Ambulanza
+610|Violenza contro le donne
+611|La cosa più comune: i borseggiatori
+612|Porta lo zaino davanti e non lasciare il cellulare sui tavolini all'aperto.
+613|Porta solo il necessario per la giornata; il passaporto lascialo in alloggio.
+614|In caso di furto, fai denuncia alla Polizia o ai Carabinieri: ti servirà per l'assicurazione.
+615|Viaggia con un'assicurazione che copra le cure mediche.
+616|Euro (EUR).
+617|Accettate quasi ovunque, anche contactless. Conviene avere un po' di contanti.
+618|Il coperto
+619|Molti ristoranti fanno pagare un "coperto" a persona. È legale se è indicato nel menu.
+620|Non è consuetudine. Si può arrotondare se il servizio è stato buono.
+621|Sportelli bancomat
+622|Usa quelli delle banche. Se ti propongono l'addebito nella tua valuta, scegli di pagare in euro.
+623|Aperitivo
+624|Caffè al banco
+625|Preso in piedi al banco di solito costa meno che seduti.
+626|Piatti della città
+627|Vicino alle zone turistiche
+628|Biglietti e prenotazioni
+629|Chiese
+630|Lunedì
+631|Molti musei di solito chiudono il lunedì.
+632|Clima e acqua
+633|Estate
+634|Inverno
+635|230 V, prese di tipo F e L.
+636|Si guida a destra
+637|Come in Argentina.
+638|Italiano. Nelle zone turistiche molti parlano inglese.
+639|🍸 Aperitivo e serata
+640|Es.: ITA Airways, Iberia, Ryanair…
+641|Gelato
+642|Fino al centro (Duomo)
+643|Sito ufficiale degli aeroporti
+644|Sito ufficiale dell'aeroporto
+645|SIM prepagata, si attiva alle macchinette nei negozi
+646|In Italia, per attivare una SIM chiedono il passaporto.
+647|Molti bar e musei hanno il Wi-Fi gratuito.
+648|Con la carta puoi pagare quasi tutto, anche contactless.
+649|Preleva agli sportelli delle banche (Bancomat): gli sportelli isolati nelle zone turistiche costano di più.
+650|Se lo sportello o il POS ti propone l'addebito nella tua valuta, scegli di pagare in euro.
+651|Biglietti, abbonamenti e come muoversi
+652|Biglietti e abbonamenti
+653|Maggiore
+654|Locauto
+655|Hertz
+656|Avis
+657|Europcar
+658|Sixt
+659|Se la tua patente non è dell'Unione Europea, in Italia devi avere anche il permesso internazionale di guida o una traduzione ufficiale.
+660|Le autostrade sono a pedaggio: si paga all'uscita, con carta o in contanti.
+661|Percorsi in metro, autobus e tram, con orari in tempo reale.
+662|Taxi e auto con conducente, con prezzo stimato.
+663|Taxi e auto con conducente. Vedi il prezzo prima di ordinare.
+664|Treni veloci e regionali in tutta Italia: orari, biglietti e ritardi.
+665|Treni veloci per le grandi città italiane: orari e biglietti.
+666|Per mangiare
+667|Prenotazioni al ristorante, a volte con sconto.
+668|Cibo a domicilio.
+669|Per tradurre
+670|Per parlare con chi non parla la tua lingua: traduce quello che dici, testi e cartelli con la fotocamera.
+671|Notizie sul servizio, lavori e scioperi. In italiano e inglese.
+672|Scioperi e manifestazioni nelle notizie del giorno.
+673|⭐ In evidenza questa settimana. Verifica sulla loro pagina prima di andare.
+674|Saluto entrando in qualsiasi negozio (il pomeriggio, "Buonasera")
+675|Al banco: è un espresso
+676|💳 Come pagare e cos'è il coperto
+677|Informazioni turistiche
+678|Ospedali
+679|Consolati
+680|Aeroporti e stazioni
+681|Per un'emergenza chiama il 112.
+682|Perù · Consolato generale
+683|Emergenze: 112
+684|Numero unico europeo.
+685|Farmacie di turno
+686|Minimarket
+687|Chiosco
+688|Tra le chiese
+689|3 chiese o basiliche
+690|Topo da museo
+691|2 trattorie
+692|Gelato
+693|2 gelaterie
+694|Gelaterie
+695|Adattatore per prese tipo F o L (230 V)
+696|Comprare una eSIM da viaggio o attivare il roaming
+697|Scaricare questa guida prima di partire
+698|Portare un foulard per entrare in chiesa con le spalle coperte
+699|I classici della città
+700|Gite di un giorno
+701|Domenica di Pasqua
+702|Giugno
+703|Parole che vedrai
+704|Entrata · Uscita
+705|Entrata e uscita.
+706|Aperto · Chiuso
+707|Aperto e chiuso.
+708|Binario
+709|Binario, nelle stazioni ferroviarie.
+710|Sciopero
+711|Sciopero: se lo vedi sui mezzi, controlla come spostarti quel giorno.
+712|Tabaccheria · Alimentari
+713|La tabaccheria con la T (biglietti e tessere) e l'alimentari di quartiere.
+714|Chiamate il 112 o il 118. I grandi ospedali hanno il Pronto Soccorso.
+715|Hanno una croce verde. Di notte e la domenica ci sono le farmacie di turno.
+716|Viaggia con un'assicurazione che copra le cure mediche all'estero.
+717|La guida include luoghi verificati, ognuno indicato sulla mappa.
+718|Usiamo livelli ($ - $$$$) invece di importi perché i prezzi cambiano spesso. In molti luoghi il livello è una stima, e viene indicato.
+719|Belvedere
+720|Palazzi
+721|Un buon programma per un giorno di pioggia.
+722|casa museo
+723|arte moderna
+724|Parchi e giardini
+725|Panini e cibo veloce
+726|Conviene prenotare.
+727|Prenota in anticipo.
+728|area ristoro
+729|Prenota.
+730|Prenota con molto anticipo.
+731|Caffè e pasticcerie
+732|Bar
+733|Va bene anche da asporto.
+734|Pubs
+735|Per vedere le partite.
+736|Si anima sul tardi.
+737|Prenota prima.
+738|a piedi
+739|È per la stagione calda.
+740|Città
+741|Parti presto.
+742|Ci si arriva in treno.
+743|Ostelli
+744|Chiedi cosa è incluso.
+745|Buono per conoscere gente.
+746|Hotel
+747|Hotel di lusso
+748|Chiedi la vista sul fiume.
+749|Mercati e strade
+750|Guardare le vetrine è gratis.
+751|Porta una borsa.
+752|Solo d'estate.
+753|Guarda la programmazione.
+754|All'aperto
+755|Teatri e musica
+756|Gli spettacoli sono in italiano.
+757|Controlla la programmazione.
+758|Cinema
+759|centro culturale
+760|Per i bambini
+761|Ideale con i bambini.
+762|Prenota un turno.

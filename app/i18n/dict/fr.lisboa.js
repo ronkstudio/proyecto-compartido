@@ -532,7 +532,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un hostel familiar famoso por las cenas caseras que cocina la mamá de los dueños.": "Une auberge familiale célèbre pour les dîners maison préparés par la mère des propriétaires.",
 "Reservá la cena.": "Réservez le dîner.",
 "Un hostel social y céntrico, con cenas y salidas en grupo.": "Une auberge conviviale et centrale, avec dîners et sorties en groupe.",
-"Bueno para conocer gente.": "Bien pour rencontrer du monde.",
 "Un hostel de diseño en la Baixa, con living y cocina para usar.": "Une auberge design dans la Baixa, avec salon et cuisine à disposition.",
 "Pegado a todo.": "Tout près de tout.",
 "Un hotel boutique escondido en Alfama, con una pileta con vista al río.": "Un hôtel de charme caché dans Alfama, avec une piscine donnant sur le fleuve.",

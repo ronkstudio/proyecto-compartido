@@ -241,7 +241,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "17 de marzo": "3月17日",
 "Desfile de San Patricio": "聖パトリックス・デー・パレード",
 "El desfile más viejo de la ciudad recorre la Quinta Avenida, y los pubs se llenan de verde.": "街で最も古いパレードが五番街を進み、パブは緑一色になります。",
-"Domingo de Pascua": "イースターの日曜日",
 "Desfile de los sombreros de Pascua": "イースター・ボンネット・パレード",
 "La gente pasea por la Quinta Avenida, frente a San Patricio, con sombreros llamativos.": "セント・パトリック大聖堂前の五番街を、人々が派手な帽子をかぶって歩きます。",
 "Una de las marchas más grandes del mundo, con eventos durante todo el mes.": "世界最大級のマーチで、1か月を通してイベントがあります。",

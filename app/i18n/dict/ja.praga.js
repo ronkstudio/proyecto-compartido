@@ -690,7 +690,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Dentro puede hacer frío.": "中は寒いことがあります。",
 "Marionetas de tradición checa con funciones de ópera.": "伝統のチェコ人形劇によるオペラ公演。",
 "La función es corta y divertida.": "公演は短くて楽しい内容です。",
-"Don Giovanni": "ドン・ジョヴァンニ",
 "Espectáculo que mezcla actores, danza y proyecciones.": "役者、ダンス、映像を組み合わせた舞台。",
 "No hace falta saber checo.": "チェコ語が分からなくても大丈夫です。",
 "sin idioma": "言葉いらず",

@@ -690,7 +690,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Dentro puede hacer frío.": "All'interno può fare freddo.",
 "Marionetas de tradición checa con funciones de ópera.": "Marionette della tradizione ceca con spettacoli d'opera.",
 "La función es corta y divertida.": "Lo spettacolo è breve e divertente.",
-"Don Giovanni": "Don Giovanni",
 "Espectáculo que mezcla actores, danza y proyecciones.": "Spettacolo che unisce attori, danza e proiezioni.",
 "No hace falta saber checo.": "Non serve sapere il ceco.",
 "sin idioma": "senza lingua",

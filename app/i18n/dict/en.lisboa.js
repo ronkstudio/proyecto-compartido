@@ -532,7 +532,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un hostel familiar famoso por las cenas caseras que cocina la mamá de los dueños.": "A family-run hostel famous for the home-cooked dinners made by the owners' mum.",
 "Reservá la cena.": "Book the dinner.",
 "Un hostel social y céntrico, con cenas y salidas en grupo.": "A social, central hostel with group dinners and nights out.",
-"Bueno para conocer gente.": "Good for meeting people.",
 "Un hostel de diseño en la Baixa, con living y cocina para usar.": "A design hostel in the Baixa, with a lounge and kitchen for guests.",
 "Pegado a todo.": "Close to everything.",
 "Un hotel boutique escondido en Alfama, con una pileta con vista al río.": "A boutique hotel hidden in Alfama, with a pool overlooking the river.",

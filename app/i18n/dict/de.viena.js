@@ -731,7 +731,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Gran pista de hielo al aire libre.": "Großer Eislaufplatz im Freien.",
 "Solo en invierno.": "Nur im Winter.",
 "Escuela de vela sobre el viejo Danubio, con alquiler de botes.": "Segelschule an der Alten Donau mit Bootsverleih.",
-"Es de temporada cálida.": "Nur in der warmen Jahreszeit.",
 "Alte Donau": "Alte Donau",
 "Vuelos en globo organizados por una empresa austríaca.": "Ballonfahrten eines österreichischen Anbieters.",
 "El punto de salida y la fecha dependen del clima: confirmalos al reservar.": "Startplatz und Datum hängen vom Wetter ab: Kläre sie bei der Buchung.",

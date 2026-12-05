@@ -731,7 +731,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Gran pista de hielo al aire libre.": "大きな屋外スケートリンク。",
 "Solo en invierno.": "冬季のみ。",
 "Escuela de vela sobre el viejo Danubio, con alquiler de botes.": "旧ドナウのヨットスクール。ボートレンタルあり。",
-"Es de temporada cálida.": "暖かい季節向け。",
 "Alte Donau": "Alte Donau",
 "Vuelos en globo organizados por una empresa austríaca.": "オーストリアの会社が催行する熱気球フライト。",
 "El punto de salida y la fecha dependen del clima: confirmalos al reservar.": "出発地点と日程は天候次第。予約時に確認を。",

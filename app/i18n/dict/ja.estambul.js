@@ -72,7 +72,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Mirá los carteles de la estación o la app oficial: los valores cambian seguido por la inflación.": "駅の掲示か公式アプリで確認してください。インフレで料金はよく変わります。",
 "Dos lados sin conexión directa": "直接つながっていない2つの側",
 "Las líneas del lado europeo y las del asiático no se unen entre sí: se conectan con el Marmaray, que cruza el estrecho por un túnel.": "ヨーロッパ側の路線とアジア側の路線はつながっておらず、トンネルで海峡を渡るマルマライで結ばれています。",
-"Tranvía T1": "T1トラム",
 "Es la línea más útil para visitar el casco histórico: Sultanahmet, Eminönü, Karaköy y Kabataş quedan sobre su recorrido.": "旧市街を巡るのにいちばん便利な路線です。スルタンアフメット、エミノニュ、カラキョイ、カバタシュが沿線にあります。",
 "Tünel y funiculares": "テュネルとケーブルカー",
 "El Tünel, que sube de Karaköy a la zona de İstiklal, abrió en 1875 y es uno de los metros más antiguos del mundo. Hay también funiculares hacia Taksim.": "カラキョイからイスティクラル通り周辺へ上るテュネルは1875年に開業し、世界で最も古い地下鉄のひとつです。タクシムへ行くケーブルカーもあります。",
