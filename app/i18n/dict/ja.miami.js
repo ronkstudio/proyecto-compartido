@@ -674,7 +674,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El primer equipo se mudó a otro estadio: fijate bien antes de comprar.": "トップチームは別のスタジアムに移りました。購入前によく確認を。",
 "Una zona de juegos para chicos dentro del parque del centro.": "中心部の公園内にある子ども向けの遊び場。",
 "Combinalo con un paseo junto a la bahía.": "湾沿いの散歩と組み合わせるのがおすすめ。",
-"Un teatro íntimo con espectáculos de cabaret, dentro del hotel Faena.": "ホテル・ファエナ内の、キャバレーショーを上演する小劇場。",
+"Un teatro íntimo con espectáculos en vivo, dentro del hotel Faena.": "ホテル・ファエナ内の、ライブ公演を行う小劇場。",
 "Reservá con tiempo y mirá cómo hay que ir vestido.": "早めに予約し、服装の決まりを確認しましょう。",
 "Bahía de Biscayne": "ビスケーン湾",
 "1401 Ponce de Leon Boulevard": "1401 Ponce de Leon Boulevard",
