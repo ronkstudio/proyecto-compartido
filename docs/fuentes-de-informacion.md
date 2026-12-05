@@ -163,3 +163,14 @@ Pedido de Bautista: sumar su barrio con todo lo que hay.
 ## Revisión del 4/12 (#337)
 
 - Hierbabuena: ambito.com, nota "5 restaurantes vegetarianos para disfrutar este finde". Artemisia y Hierbabuena: c5n.com, "Los mejores 2 restaurantes de Buenos Aires para comer platos originales y vegetarianos". Los Sabios: OpenStreetMap, diet:vegetarian=only. (Leídas el 4/12/2026.)
+
+## Buenos Aires: opciones por precio (tarjeta #359, 4/12/2026)
+
+Se sumaron 9 lugares.
+
+- Boulevard Caseros: turismo.buenosaires.gob.ar/es/24-48-72/tradicional. Defensa y Chile: turismo.buenosaires.gob.ar/es/24-48-72/sinpausa.
+- Calle Reconquista y calle Báez: Wikipedia en español (Calle Reconquista, Las Cañitas).
+- Arandú: andrewharper.com (artículo de compras) e indagare.com/shop/arandu. López Taibo: indagare.com/shop/lopez-taibo. Casa López: indagare.com/shop/casa-lopez y casalopez.com.ar. Los niveles $$$ y $$$$ salen de lo que describen (cuero fino hecho a mano).
+- Malambo y La Querencia: Wikivoyage en inglés (nivel según lo que indica de precio) y web de La Querencia.
+- Ubicaciones: OpenStreetMap (Nominatim).
+- Sin fuente suficiente quedan: imperdibles $$$; tours $; deportes $$$$ (falta 2); entretenimiento $$$$.

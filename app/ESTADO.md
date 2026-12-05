@@ -8,6 +8,7 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 
 ## Últimos cambios
 
+- 04/12 · #359 · Buenos Aires: 9 lugares más para completar niveles de precio (calles para salir de noche, talabarterías y casas de cuero, una vinería y una casa de huéspedes). Con esto se completa el plan de precios en las 14 ciudades; quedan niveles anotados sin completar por falta de fuente.
 - 04/12 · #357 · Berlín: 10 lugares más para completar niveles de precio (calles con bares, una visita guiada gratis, conciertos de una escuela de música, una manufactura de porcelana, un globo mirador, un tour en Segway y un vuelo en helicóptero). Quedan niveles sin completar por falta de fuente.
 - 04/12 · #355 · París: 15 lugares más para completar niveles de precio (calles con bares, casas de alta costura, dos teatros, un castillo, un barco restaurante y otros). Sale el mirador de la Torre Montparnasse, cerrado por obras. Quedan niveles sin completar por falta de fuente.
 - 04/12 · #353 · Roma: 10 lugares más para completar niveles de precio (plazas de noche, recorridos a pie sin tarifa, dos hoteles y dos boutiques). Cuatro excursiones, un mercado y una calle pasan a gratis. Quedan niveles sin completar por falta de fuente.
@@ -17,7 +18,6 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 - 04/12 · #342 · Bogotá: 5 lugares más para completar niveles de precio (pueblos de Boyacá, Casa Terracota y un hotel). Quedan niveles sin completar; solo se buscó en Wikivoyage.
 - 04/12 · #337 · Estaciones de metro, tren y tranvía en Estambul, Dubái, Singapur, Seúl, Ciudad de México y Hong Kong: la ficha de cada lugar ya muestra la estación más cercana.
 - 04/12 · #337 · Arreglos de la revisión general: dos fotos rotas, menciones de dieta con fuente o sacadas, librerías de Pekín agrupadas y un botón que se salía en Bangkok. Faltan las estaciones de metro de seis ciudades.
-- 04/12 · #336 · Río de Janeiro: 14 lugares más para completar niveles de precio (paseos gratis, senderos, tranvía, ferias y centros comerciales). Quedan niveles sin completar por falta de fuente.
 
 ## Decidido
 
