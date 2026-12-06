@@ -876,6 +876,5 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Olla caliente de cordero en el barrio musulmán, con una fila larga de pekineses en la puerta.": "牛街一带的涮羊肉火锅，门口常有北京人排长队。",
 "La calle del barrio musulmán, con panaderías, carnicerías y puestos de dulces y bocaditos.": "穆斯林聚居区的主街，有面食铺、肉铺和卖甜食小吃的摊位。",
 "Avisá antes si hay algo que no querés comer.": "如果有不想吃的东西，请提前告知。",
-"Tiendas y librerías": "商店与书店",
 "Mirar los cajones de hierbas ya vale la visita. No hace falta comprar nada para recorrerla.": "光是看看药材抽屉就值得一去。不买东西也可以逛。"
 });

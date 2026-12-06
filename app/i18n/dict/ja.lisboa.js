@@ -450,7 +450,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Una terraza con decoración india, almohadones y vista al castillo.": "インド風の飾りとクッションのテラス。城が見えます。",
 "Ideal para la puesta de sol.": "夕日にぴったり。",
 "El bar en la terraza del hotel Tivoli, con vista a toda la Avenida da Liberdade.": "ティヴォリ・ホテル屋上のバー。リベルダーデ通りを一望。",
-"Funciona en la temporada cálida.": "暖かい季節に営業。",
 "Un bar escondido estilo años veinte, de los mejores de Europa: se entra tocando un timbre.": "1920年代風の隠れ家バー。ヨーロッパ屈指の店で、呼び鈴を鳴らして入ります。",
 "Un viejo hotel de citas convertido en bar, con terciopelo rojo, cuadros eróticos y espectáculos.": "古い連れ込み宿を改装したバー。赤いベルベット、官能的な絵、ショー。",
 "Se llena de noche.": "夜は満員に。",

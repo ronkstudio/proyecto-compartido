@@ -379,7 +379,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Cocina mexicana con estrella Michelin en Coconut Grove.": "Coconut Grove にあるミシュラン星付きのメキシコ料理。",
 "Cocina estadounidense con estrella Michelin en South Beach.": "South Beach にあるミシュラン星付きのアメリカ料理。",
 "Restaurante francés con estrellas Michelin en el Design District.": "Design District にあるミシュラン星付きのフランス料理店。",
-"Es para una ocasión especial.": "特別な日向けです。",
 "Cocina italiana con estrella Michelin, en Little Haiti.": "Little Haiti にあるミシュラン星付きのイタリア料理。",
 "Es chico: reservá con anticipación.": "小さな店なので早めに予約しましょう。",
 "Restaurante japonés con estrella Michelin en Little River.": "Little River にあるミシュラン星付きの日本料理店。",

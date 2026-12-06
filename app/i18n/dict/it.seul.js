@@ -505,7 +505,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Abril o mayo, antes del cumpleaños de Buda": "Aprile o maggio, prima del compleanno di Buddha",
 "Festival de los Faroles de Loto": "Festival delle lanterne di loto",
 "Un gran desfile nocturno de faroles por el centro y el templo Jogyesa decorado con miles de faroles de colores.": "Una grande sfilata notturna di lanterne in centro e il tempio Jogyesa decorato con migliaia di lanterne colorate.",
-"15 de agosto": "15 agosto",
 "Día de la Liberación": "Giorno della Liberazione",
 "Feriado nacional que recuerda el fin de la ocupación japonesa en 1945, con actos en el centro de la ciudad.": "Festa nazionale che ricorda la fine dell'occupazione giapponese nel 1945, con cerimonie in centro.",
 "Chuseok": "Chuseok",

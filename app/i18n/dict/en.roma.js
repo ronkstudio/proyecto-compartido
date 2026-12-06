@@ -641,7 +641,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Lo mejor es ir en auto. Muy divertido con chicos.": "Best reached by car. Great fun with kids.",
 "Pueblo sobre el lago Albano con el palacio de verano de los papas, hoy museo.": "A town on Lake Albano with the popes' summer palace, now a museum.",
 "Tren regional desde Termini. El tren histórico del Vaticano a veces hace este recorrido.": "Regional train from Termini. The Vatican's historic train sometimes runs this route.",
-"Naturaleza y playa": "Nature and beach",
 "Un lago volcánico de agua limpia con un castillo medieval, a una hora de Roma.": "A clean volcanic lake with a medieval castle, an hour from Rome.",
 "Tren regional desde Ostiense o Trastevere. En verano hay playas para nadar.": "Regional train from Ostiense or Trastevere. In summer there are beaches for swimming.",
 "El lago volcánico de los Castillos Romanos, rodeado de bosques y con Castel Gandolfo arriba.": "The volcanic lake of the Castelli Romani, surrounded by woods, with Castel Gandolfo above.",

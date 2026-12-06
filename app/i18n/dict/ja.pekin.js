@@ -876,6 +876,5 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Olla caliente de cordero en el barrio musulmán, con una fila larga de pekineses en la puerta.": "ムスリム地区の羊肉の火鍋で、入口には北京っ子の長い行列ができます。",
 "La calle del barrio musulmán, con panaderías, carnicerías y puestos de dulces y bocaditos.": "ムスリム地区の通りで、パン屋や精肉店、甘味や軽食の屋台が並びます。",
 "Avisá antes si hay algo que no querés comer.": "食べたくないものがあれば、事前に伝えましょう。",
-"Tiendas y librerías": "店と書店",
 "Mirar los cajones de hierbas ya vale la visita. No hace falta comprar nada para recorrerla.": "生薬の引き出しを眺めるだけでも訪れる価値があります。何も買わずに見て回れます。"
 });

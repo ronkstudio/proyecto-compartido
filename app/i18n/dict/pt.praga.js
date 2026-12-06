@@ -544,7 +544,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Llevá el pasaporte: se cruza la frontera.": "Leve o passaporte: há travessia de fronteira.",
 "Torres de arenisca, bosques y castillos para caminar.": "Torres de arenito, florestas e castelos para caminhar.",
 "Con auto o tour se aprovecha mejor.": "Aproveita-se melhor de carro ou em um tour.",
-"Excursiones guiadas": "Excursões guiadas",
 "Excursión de día completo con guía y traslado desde Praga.": "Excursão de dia inteiro com guia e transporte saindo de Praga.",
 "Confirmá qué entradas incluye.": "Confirme quais ingressos estão incluídos.",
 "tour de día": "tour de um dia",

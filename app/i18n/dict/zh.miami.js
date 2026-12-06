@@ -379,7 +379,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Cocina mexicana con estrella Michelin en Coconut Grove.": "位于 Coconut Grove 的米其林星级墨西哥菜。",
 "Cocina estadounidense con estrella Michelin en South Beach.": "位于 South Beach 的米其林星级美式料理。",
 "Restaurante francés con estrellas Michelin en el Design District.": "位于 Design District 的米其林星级法国餐厅。",
-"Es para una ocasión especial.": "适合特别的场合。",
 "Cocina italiana con estrella Michelin, en Little Haiti.": "位于 Little Haiti 的米其林星级意大利菜。",
 "Es chico: reservá con anticipación.": "店面很小：请提前预订。",
 "Restaurante japonés con estrella Michelin en Little River.": "位于 Little River 的米其林星级日本餐厅。",

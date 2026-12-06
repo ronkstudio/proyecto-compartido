@@ -379,7 +379,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Cocina mexicana con estrella Michelin en Coconut Grove.": "Cucina messicana con stella Michelin a Coconut Grove.",
 "Cocina estadounidense con estrella Michelin en South Beach.": "Cucina statunitense con stella Michelin a South Beach.",
 "Restaurante francés con estrellas Michelin en el Design District.": "Ristorante francese con stelle Michelin nel Design District.",
-"Es para una ocasión especial.": "È adatto a un'occasione speciale.",
 "Cocina italiana con estrella Michelin, en Little Haiti.": "Cucina italiana con stella Michelin, a Little Haiti.",
 "Es chico: reservá con anticipación.": "È piccolo: prenota in anticipo.",
 "Restaurante japonés con estrella Michelin en Little River.": "Ristorante giapponese con stella Michelin a Little River.",

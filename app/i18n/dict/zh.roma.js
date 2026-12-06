@@ -641,7 +641,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Lo mejor es ir en auto. Muy divertido con chicos.": "最好自驾前往。带孩子去非常有趣。",
 "Pueblo sobre el lago Albano con el palacio de verano de los papas, hoy museo.": "阿尔巴诺湖畔的小镇，有教宗的夏宫，如今是博物馆。",
 "Tren regional desde Termini. El tren histórico del Vaticano a veces hace este recorrido.": "从特米尼坐区域火车。梵蒂冈的历史列车有时会走这条线路。",
-"Naturaleza y playa": "自然与海滩",
 "Un lago volcánico de agua limpia con un castillo medieval, a una hora de Roma.": "水质清澈的火山湖，有一座中世纪城堡，离罗马一小时。",
 "Tren regional desde Ostiense o Trastevere. En verano hay playas para nadar.": "从奥斯蒂恩塞或越台伯河坐区域火车。夏天有可以游泳的湖滩。",
 "El lago volcánico de los Castillos Romanos, rodeado de bosques y con Castel Gandolfo arriba.": "罗马城堡区的火山湖，四周森林环绕，冈多菲堡就在上方。",
