@@ -18,5 +18,14 @@ Consultadas el 6/12/2026.
 - https://www.istion.com/ · https://www.fyly.gr/ · https://alhammam.gr/
 - https://www.regencycasinos.gr/ · https://www.dorastratou.gr/
 
-## Niveles de precio que quedan sin completar (falta de fuente)
-- Noche $$$$ (2), deportes $$$$ (2), entretenimiento gratis (1), $ (1) y $$$$ (1), tours gratis (2) y $ (0).
+## Lugares sumados para completar niveles (6/12/2026)
+- https://www.thisisathens.org/arts-entertainment/sightseeing/25-free-things-athens (Museo Industrial del Gas)
+- https://www.thisisathens.org/neighbourhoods/palio-faliro-guide (Parque de Flisvos) · guía de 25 cosas gratis (Jardín Botánico Diomedes)
+- https://www.thisisathens.org/nightlife/riviera-nightlife-guide y https://www.islandresortathensriviera.com/clubrestaurant (Island)
+- https://www.thisisathens.org/itineraries/luxury-itinerary (spas del Grande Bretagne y del Four Seasons)
+- https://www.thisisathens.org/activities/sports-outdoors/scuba-diving y https://www.aqualized.com/ (buceo)
+- https://www.astro.noa.gr/kentro-episkeptwn-thiseio/ y https://www.noa.gr/ (centros de visitantes del Observatorio)
+- https://athenshappytrain.gr/index.php (Happy Train)
+
+## Nivel de precio que queda sin completar
+- Tours $: solo 1 (Athens Happy Train). No se encontró otro con web propia que abra.

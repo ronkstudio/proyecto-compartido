@@ -103,6 +103,7 @@ window.CITY_COORDS.atenas = {
   "kafeneio-de-thiseio": [37.97455, 23.71388],
   "kafeneion-kastello": [37.98048, 23.72322],
   "makari": [37.98807, 23.74208],
+  "island-club-junto-al-mar": [37.80711, 23.79936],
   "this-is-athens-con-un-anfitrion-local": [37.97556, 23.73472],
   "athens-free-walking-tour": [37.96937, 23.73208],
   "athens-walking-tours": [37.97556, 23.73472],
@@ -113,6 +114,8 @@ window.CITY_COORDS.atenas = {
   "athens-helicopters": [37.97556, 23.73472],
   "athens-private-tours": [37.97556, 23.73472],
   "athens-private-tours-y-traslados": [37.97556, 23.73472],
+  "visita-al-museo-industrial-del-gas": [37.97794, 23.71364],
+  "athens-happy-train": [37.97552, 23.73495],
   "cabo-sunion-y-templo-de-poseidon": [37.65020, 24.02455],
   "delfos": [38.48230, 22.50130],
   "micenas": [37.73028, 22.75750],
@@ -203,5 +206,11 @@ window.CITY_COORDS.atenas = {
   "attica-zoological-park": [37.98124, 23.90738],
   "casino-mont-parnes": [38.14500, 23.72600],
   "cine-aigli": [37.97130, 23.73769],
-  "al-hammam": [37.97426, 23.72850]
+  "al-hammam": [37.97426, 23.72850],
+  "parque-de-flisvos": [37.92789, 23.68682],
+  "jardin-botanico-diomedes": [38.01060, 23.64274],
+  "observatorio-de-thiseio-de-noche": [37.97232, 23.71813],
+  "centro-de-visitantes-de-penteli": [38.04724, 23.86448],
+  "spa-del-hotel-grande-bretagne": [37.97655, 23.73540],
+  "spa-del-four-seasons-astir-palace": [37.80520, 23.77122]
 };

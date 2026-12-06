@@ -112,6 +112,7 @@
     ["noche", "Bares y kafeneia", "Kafeneio de Thiseio", "Gazi, Kerameikos y Thiseio", "Τριών Ιεραρχών 21", 1, "Kafeneio cooperativo en Thiseio.", "Pedí algo para picar con la bebida.", ["kafeneio","cooperativa"]],
     ["noche", "Bares y kafeneia", "Kafeneion Kastello", "Monastiraki y Psiri", "Monastiraki y Psiri", 1, "Un kafeneio de estilo tradicional cerca de Psiri.", "Probá el café griego.", ["kafeneio","tradicional"]],
     ["noche", "Música y boliches", "Makari", "Exarchia y Omonia", "Ζωοδόχου Πηγής 125", 2, "Local nocturno en la calle Zoodochou Pigis.", "La noche empieza tarde.", ["musica","noche"]],
+    ["noche", "Música y boliches", "Island, club junto al mar", "Pireo y la costa", "Varkiza", 4, "Restaurante y boliche junto al mar en Varkiza, un clásico de las noches de verano.", "Reservá mesa con tiempo y confirmá si está abierto en la temporada.", ["boliche","mar","verano"]],
     /* ───────────── TOURS ───────────── */
     ["tours", "Paseos guiados", "This is Athens con un anfitrión local", "Syntagma y centro", "Punto de encuentro a coordinar", 0, "Programa de la guía oficial de la ciudad: un vecino voluntario te muestra su Atenas.", "Anotate con anticipación en la web oficial.", ["gratis","local","paseo"]],
     ["tours", "Paseos guiados", "Athens Free Walking Tour", "Plaka", "Punto de encuentro según el recorrido", 0, "Caminata guiada por el centro sin tarifa fija, a la gorra.", "Reservá el lugar en su web y llevá algo para la propina.", ["a pie","gratis","historia"]],
@@ -123,6 +124,8 @@
     ["tours", "En bici, bus, aire y a medida", "Athens Helicopters", "Syntagma y centro", "Salida a coordinar", 4, "Vuelos privados en helicóptero sobre Atenas y traslados.", "Los vuelos son de día: reservá con tiempo.", ["helicoptero","vista","privado"]],
     ["tours", "En bici, bus, aire y a medida", "Athens Private Tours", "Syntagma y centro", "Te pasan a buscar", 4, "Recorridos privados con auto y chofer por Atenas y Grecia.", "Acordá antes el recorrido y qué incluye.", ["privado","chofer","guiado"]],
     ["tours", "En bici, bus, aire y a medida", "Athens Private Tours y traslados", "Syntagma y centro", "Te pasan a buscar", 4, "Otra agencia de recorridos privados y traslados desde el aeropuerto o el puerto.", "Pedí el presupuesto por escrito.", ["privado","traslados"]],
+    ["tours", "Paseos guiados", "Visita al Museo Industrial del Gas", "Gazi, Kerameikos y Thiseio", "Technopolis, Gazi", 0, "Recorrido gratuito, una vez por mes, por las máquinas de la antigua fábrica de gas, dentro de Technopolis.", "La visita es en griego: confirmá la fecha antes de ir.", ["guiado","industrial","gratis"]],
+    ["tours", "En bici, bus, aire y a medida", "Athens Happy Train", "Syntagma y centro", "Plaza Syntagma", 1, "Trencito turístico que recorre el centro y Plaka, con relato en griego y en inglés.", "Confirmá el punto de salida en su web.", ["trencito","chicos","paseo"]],
     /* ───────────── ESCAPADAS ───────────── */
     ["escapadas", "Sitios antiguos", "Cabo Sunión y templo de Poseidón", "Fuera de Atenas", "Cabo Sunión", 2, "El templo de Poseidón sobre un promontorio en la punta sur del Ática.", "El atardecer es lo más buscado: llevá abrigo, hay viento.", ["templo","mar","atardecer","imperdible"], 1],
     ["escapadas", "Sitios antiguos", "Delfos", "Fuera de Atenas", "Delfos", 3, "El santuario donde se consultaba el famoso oráculo.", "Es un día largo desde Atenas.", ["historia","montaña","unesco","imperdible"], 1],
@@ -204,6 +207,8 @@
     ["deporte", "Golf, náutica y estadios", "Estadio Olímpico de Atenas", "Otros barrios", "Marousi", 2, "El estadio principal del complejo olímpico, en Marousi.", "Mirá si hay partido o recital durante tu viaje.", ["futbol","olimpico","estadio"]],
     ["deporte", "Golf, náutica y estadios", "Alquiler de velero Istion", "Pireo y la costa", "Base náutica a confirmar", 4, "Alquiler de veleros para navegar por Grecia, con o sin tripulación.", "Sin patrón necesitás licencia náutica.", ["velero","navegar"]],
     ["deporte", "Golf, náutica y estadios", "Alquiler de yate Fyly", "Pireo y la costa", "Base náutica a confirmar", 4, "Chárter de barcos en Grecia, con o sin tripulación.", "Reservá con mucha anticipación en verano.", ["yate","navegar"]],
+    ["deporte", "Golf, náutica y estadios", "Nautilus Dive Center", "Otros barrios", "Ilioupoli", 3, "Escuela de buceo de Ilioupoli, con bautismos para quienes nunca bucearon.", "Después de bucear, dejá pasar al menos medio día antes de volar.", ["buceo","mar"]],
+    ["deporte", "Golf, náutica y estadios", "Curso de buceo en Aqualized", "Fuera de Atenas", "Anavissos", 4, "Escuela de buceo con cursos para obtener el primer carnet de buzo.", "El curso lleva varios días.", ["buceo","curso","mar"]],
     /* ───────────── OCIO ───────────── */
     ["ocio", "Cine al aire libre", "Cine Paris", "Plaka", "Κυδαθηναίων 22", 2, "Cine de verano en Plaka.", "Funciona en la temporada cálida.", ["cine","verano","terraza"]],
     ["ocio", "Cine al aire libre", "Cine Thision", "Gazi, Kerameikos y Thiseio", "Αποστόλου Παύλου 7", 2, "Cine de verano con la Acrópolis cerca, en Thiseio.", "Elegí un asiento mirando la colina.", ["cine","verano","vista"]],
@@ -218,7 +223,13 @@
     ["ocio", "Parques, chicos y relax", "Attica Zoological Park", "Fuera de Atenas", "Spata", 3, "El zoológico de Spata, con más de 200 especies.", "Dedicale varias horas.", ["zoo","chicos"]],
     ["ocio", "Teatro, música y casino", "Casino Mont Parnes", "Fuera de Atenas", "Monte Parnitha", 4, "El casino de la montaña, en Parnitha.", "Se pide documento y vestimenta cuidada.", ["casino","montaña"]],
     ["ocio", "Cine al aire libre", "Cine Aigli", "Syntagma y centro", "Syntagma y centro", 2, "Cine de verano en los jardines del Zappeion.", "Llegá un rato antes para elegir lugar.", ["cine","verano","jardin"]],
-    ["ocio", "Parques, chicos y relax", "Al Hammam", "Plaka", "Plaka", 3, "Baño turco tradicional en el centro.", "Reservá el turno en su web.", ["hammam","spa","relax"]]
+    ["ocio", "Parques, chicos y relax", "Al Hammam", "Plaka", "Plaka", 3, "Baño turco tradicional en el centro.", "Reservá el turno en su web.", ["hammam","spa","relax"]],
+    ["ocio", "Parques, chicos y relax", "Parque de Flisvos", "Pireo y la costa", "Paleo Faliro", 0, "Parque frente al mar en Paleo Faliro, con juegos para chicos y senderos para caminar o andar en bici.", "Combinalo con un paseo por la marina de Flisvos.", ["parque","chicos","costa"]],
+    ["ocio", "Parques, chicos y relax", "Jardín Botánico Diomedes", "Otros barrios", "Iera Odos, Haidari", 0, "Un gran jardín botánico en Haidari, con mucha flora griega.", "Queda lejos del centro: calculá el viaje.", ["jardin","naturaleza"]],
+    ["ocio", "Parques, chicos y relax", "Observatorio de Thiseio de noche", "Gazi, Kerameikos y Thiseio", "Colina de las Ninfas, Thiseio", 1, "Visita al museo del Observatorio Nacional y, si el cielo ayuda, observación con telescopio.", "Hay turnos en griego y en inglés: reservá antes.", ["ciencia","estrellas","reserva"]],
+    ["ocio", "Parques, chicos y relax", "Centro de visitantes de Penteli", "Otros barrios", "Penteli", 1, "El centro de visitantes del Observatorio Nacional en el monte Penteli.", "Consultá el programa de visitas y reservá antes.", ["ciencia","estrellas","reserva"]],
+    ["ocio", "Parques, chicos y relax", "Spa del hotel Grande Bretagne", "Syntagma y centro", "Plaza Syntagma", 4, "El spa del hotel histórico de la plaza Syntagma, con pileta cubierta y baño de vapor.", "Reservá el tratamiento con anticipación.", ["spa","relax","lujo"]],
+    ["ocio", "Parques, chicos y relax", "Spa del Four Seasons Astir Palace", "Pireo y la costa", "Vouliagmeni", 4, "Spa de resort en la península de Vouliagmeni, con tratamientos e hidroterapia.", "Consultá si reciben visitas sin alojamiento.", ["spa","relax","mar","lujo"]]
   ];
 
   /* Barrios que se ofrecen en el filtro de Explorar. */
