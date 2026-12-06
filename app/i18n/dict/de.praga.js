@@ -544,7 +544,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Llevá el pasaporte: se cruza la frontera.": "Reisepass mitnehmen: Es geht über die Grenze.",
 "Torres de arenisca, bosques y castillos para caminar.": "Sandsteintürme, Wälder und Burgen zum Wandern.",
 "Con auto o tour se aprovecha mejor.": "Mit Auto oder Tour hat man mehr davon.",
-"Excursiones guiadas": "Geführte Ausflüge",
 "Excursión de día completo con guía y traslado desde Praga.": "Tagesausflug mit Guide und Transfer ab Prag.",
 "Confirmá qué entradas incluye.": "Prüfen, welche Eintritte inbegriffen sind.",
 "tour de día": "Tagestour",

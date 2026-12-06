@@ -505,7 +505,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Abril o mayo, antes del cumpleaños de Buda": "4月か5月、釈迦の誕生日の前",
 "Festival de los Faroles de Loto": "燃灯会（蓮灯祭り）",
 "Un gran desfile nocturno de faroles por el centro y el templo Jogyesa decorado con miles de faroles de colores.": "中心部を練り歩く夜の大提灯行列と、色とりどりの数千の提灯で飾られた曹渓寺。",
-"15 de agosto": "8月15日",
 "Día de la Liberación": "光復節",
 "Feriado nacional que recuerda el fin de la ocupación japonesa en 1945, con actos en el centro de la ciudad.": "1945年の日本統治の終わりを記念する祝日で、市の中心部で式典が行われます。",
 "Chuseok": "チュソク（秋夕）",

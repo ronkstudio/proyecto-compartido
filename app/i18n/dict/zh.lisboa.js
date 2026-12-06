@@ -450,7 +450,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Una terraza con decoración india, almohadones y vista al castillo.": "印度风装饰的露台，有靠垫，能看城堡。",
 "Ideal para la puesta de sol.": "适合看日落。",
 "El bar en la terraza del hotel Tivoli, con vista a toda la Avenida da Liberdade.": "蒂沃利酒店顶楼酒吧，俯瞰整条自由大道。",
-"Funciona en la temporada cálida.": "天气暖和的季节营业。",
 "Un bar escondido estilo años veinte, de los mejores de Europa: se entra tocando un timbre.": "隐秘的20年代风格酒吧，欧洲最好的之一：按门铃进入。",
 "Un viejo hotel de citas convertido en bar, con terciopelo rojo, cuadros eróticos y espectáculos.": "由旧情人旅馆改成的酒吧，有红丝绒、情色画作和表演。",
 "Se llena de noche.": "晚上人很多。",

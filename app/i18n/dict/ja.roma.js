@@ -641,7 +641,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Lo mejor es ir en auto. Muy divertido con chicos.": "車で行くのが一番。子ども連れだととても楽しいです。",
 "Pueblo sobre el lago Albano con el palacio de verano de los papas, hoy museo.": "アルバーノ湖畔の町。教皇の夏の離宮があり、今は博物館です。",
 "Tren regional desde Termini. El tren histórico del Vaticano a veces hace este recorrido.": "テルミニから普通列車で。ヴァチカンの歴史列車がこの路線を走ることもあります。",
-"Naturaleza y playa": "自然とビーチ",
 "Un lago volcánico de agua limpia con un castillo medieval, a una hora de Roma.": "中世の城がある、水のきれいな火山湖。ローマから1時間。",
 "Tren regional desde Ostiense o Trastevere. En verano hay playas para nadar.": "オスティエンセかトラステヴェレから普通列車で。夏は泳げるビーチがあります。",
 "El lago volcánico de los Castillos Romanos, rodeado de bosques y con Castel Gandolfo arriba.": "森に囲まれたカステッリ・ロマーニの火山湖。上にカステル・ガンドルフォがあります。",

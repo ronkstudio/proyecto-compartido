@@ -450,7 +450,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Una terraza con decoración india, almohadones y vista al castillo.": "A terrace with Indian decor, cushions and a view of the castle.",
 "Ideal para la puesta de sol.": "Ideal for sunset.",
 "El bar en la terraza del hotel Tivoli, con vista a toda la Avenida da Liberdade.": "The rooftop bar of the Tivoli hotel, overlooking the whole Avenida da Liberdade.",
-"Funciona en la temporada cálida.": "Open in the warm season.",
 "Un bar escondido estilo años veinte, de los mejores de Europa: se entra tocando un timbre.": "A hidden 1920s-style bar, one of the best in Europe: you get in by ringing a bell.",
 "Un viejo hotel de citas convertido en bar, con terciopelo rojo, cuadros eróticos y espectáculos.": "An old love hotel turned bar, with red velvet, erotic paintings and shows.",
 "Se llena de noche.": "It gets packed at night.",

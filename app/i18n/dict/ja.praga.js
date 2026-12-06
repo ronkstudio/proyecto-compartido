@@ -544,7 +544,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Llevá el pasaporte: se cruza la frontera.": "国境を越えるのでパスポートを持参しましょう。",
 "Torres de arenisca, bosques y castillos para caminar.": "砂岩の塔、森、城を歩いて巡れます。",
 "Con auto o tour se aprovecha mejor.": "車かツアーで行くと、より楽しめます。",
-"Excursiones guiadas": "ガイド付きエクスカーション",
 "Excursión de día completo con guía y traslado desde Praga.": "ガイドと送迎が付くプラハ発の日帰り終日ツアー。",
 "Confirmá qué entradas incluye.": "どの入場券が含まれるか確認しましょう。",
 "tour de día": "日帰りツアー",

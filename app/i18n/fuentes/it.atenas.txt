@@ -1,0 +1,762 @@
+1|Grecia
+2|L’Acropoli, quartieri con taverne e il mare a due passi
+3|Siti antichi, musei, piazze e punti panoramici
+4|Taverne, souvlaki, dolci e caffè
+5|Kafeneia, terrazze, drink e musica
+6|Passeggiate, bici, bus turistico e voli
+7|Isole, siti antichi e spiagge
+8|Mercati, prodotti greci, chioschi e supermercati
+9|Spiagge, piscine, arrampicata, immersioni e stadi
+10|Cinema all’aperto, teatro, parchi e relax
+11|Il centro storico
+12|Vicoli ai piedi dell’Acropoli, con taverne e Anafiotika.
+13|Tutto vicino e molto turistico.
+14|Mercatino e vita notturna
+15|Il mercatino, le rovine romane e i bar di Psiri.
+16|Animato; di notte può essere rumoroso.
+17|La piazza principale
+18|Il Parlamento, via Ermou e il Giardino Nazionale.
+19|Molto ben collegato con la metro.
+20|Elegante e ricco di musei
+21|Musei, negozi e la salita al Licabetto.
+22|Tranquillo e più caro.
+23|Alternativo e popolare
+24|Librerie, locali di musica e il Museo Archeologico.
+25|È più economico; di notte, attenzione intorno a Omonia.
+26|Ai piedi del versante sud dell’Acropoli
+27|Il Museo dell’Acropoli e strade di quartiere con caffè.
+28|Ottima base: tranquillo e vicino a tutto.
+29|Gazi, Kerameikos e Thiseio
+30|La vecchia fabbrica del gas
+31|Technopolis, il Ceramico e passeggiate con vista sull’Acropoli.
+32|Ideale per uscire la sera.
+33|Porto e mare
+34|Il porto, le spiagge cittadine e la costa fino a Vouliagmeni.
+35|Comodo per prendere i traghetti per le isole.
+36|Il resto della città
+37|Marousi, Haidari, Kallithea e altre zone.
+38|Fuori Atene
+39|Gite in giornata
+40|Capo Sunio, Delfi, Micene, le isole del golfo e altro.
+41|Atene in 1 giorno
+42|Atene gratis
+43|Dal porto del Pireo a Kifisia, passando per il centro
+44|Pireo, Monastiraki, Omonia
+45|Da Anthoupoli a Elliniko, passando per il centro
+46|Larissa, Syntagma, Acropoli
+47|Dal Pireo a Doukissis Plakentias e all’aeroporto
+48|Monastiraki, Syntagma, aeroporto
+49|Biglietto unico
+50|Lo stesso biglietto vale per metro, tram e bus, con coincidenze per un certo tempo; ci sono abbonamenti giornalieri. L’aeroporto si paga a parte.
+51|Contactless
+52|Puoi avvicinare la carta o il cellulare al lettore.
+53|M1, M2 e M3. Gli interscambi principali sono Syntagma, Monastiraki e Omonia.
+54|Attenzione nei vagoni affollati, soprattutto sulla linea dell’aeroporto.
+55|Tram e bus
+56|Tram per la costa
+57|Collega il centro con Faliro e le spiagge del sud.
+58|Ci sono bus e filobus in tutta la città; molte fermate indicano i minuti di attesa.
+59|Aeroporto Eleftherios Venizelos (ATH)
+60|Metro e treno
+61|La M3 e il treno suburbano arrivano all’aeroporto. Non tutte le corse arrivano fin lì: controlla il cartello.
+62|Bus espresso
+63|Funziona a tutte le ore e la durata dipende dal traffico.
+64|Per il centro c’è una tariffa fissa, diversa di giorno e di notte. Confermala prima di salire.
+65|Taxi gialli
+66|Chiedi di usare il tassametro. Se ti fanno pagare troppo, chiedi la ricevuta e annota la targa.
+67|App
+68|Funzionano Uber e Bolt.
+69|Passeggiata archeologica
+70|C’è un percorso pedonale intorno all’Acropoli, da Dionysiou Areopagitou a Thiseio.
+71|Calzature
+72|Il marmo antico è scivoloso: usa scarpe con una buona suola.
+73|Polizia turistica
+74|Agiscono in metro, sui bus e nelle zone affollate come Plaka.
+75|Porta lo zaino davanti e non lasciare nulla nelle tasche posteriori.
+76|La truffa del bar
+77|Diffida se uno sconosciuto molto gentile ti invita in un bar: il conto può essere enorme.
+78|Se qualcuno dice di essere della polizia e ti chiede il portafoglio, non darglielo e chiama il 171.
+79|Cortei e zone
+80|I cortei sono frequenti, soprattutto vicino a Syntagma. Evitali.
+81|Di notte, attenzione intorno a Omonia ed evita la collina di Filopappo.
+82|Porta solo ciò che serve per la giornata e tieni il documento ben custodito.
+83|In estate bevi molta acqua e usa la crema solare.
+84|Non è obbligatoria. Nelle zone turistiche si usa lasciare qualcosa se il servizio è stato buono.
+85|Acqua in bottiglia
+86|Se ti portano una bottiglia che non hai chiesto, puoi restituirla chiusa.
+87|Mangiare come un ateniese
+88|Souvlaki e gyros
+89|Il cibo da strada di tutti i giorni.
+90|Mezze
+91|Piattini da condividere nelle taverne.
+92|Períptero
+93|Il chiosco sul marciapiede: bibite, giornali, dolciumi e altro.
+94|Biglietti d’ingresso
+95|Acropoli
+96|Conviene prendere il biglietto con fascia oraria prima di andare.
+97|Giorni gratuiti
+98|Ci sono date con ingresso libero ai siti archeologici. Informati prima.
+99|Molto caldo; evita il sole di mezzogiorno tra le rovine.
+100|Periodo migliore
+101|La primavera e il tardo autunno.
+102|In città l’acqua del rubinetto è potabile.
+103|Carta igienica
+104|In molti posti si butta nel cestino e non nel water.
+105|Greco. Nella zona turistica molti parlano inglese.
+106|Passaporto ateniese
+107|Segna i luoghi che conosci e guadagna timbri: rovine, musei, taverne, esploratore di quartieri…
+108|Notte fonda ateniese
+109|🍸 Drink e vita notturna
+110|Nessuna stazione metro vicina: meglio in bus o a piedi
+111|Cosa cerchi? Souvlaki, museo, taverna, spiaggia…
+112|Es.: Syntagma, Acropoli, Monastiraki…
+113|Es.: Plaka, Pireo, aeroporto…
+114|Es.: Iberia, Ryanair, Air France…
+115|Souvlaki
+116|Taverna
+117|Fino al centro (Syntagma)
+118|Dall’aeroporto di Atene (ATH)
+119|OASA: trasporti di Atene
+120|Sito ufficiale di metro, tram e bus
+121|Hellenic Train: treno suburbano
+122|Ferryhopper: traghetti per le isole
+123|Ricerca biglietti
+124|La linea M3 della metro e il treno suburbano arrivano all’aeroporto.
+125|Il taxi per il centro ha una tariffa fissa, diversa di giorno e di notte.
+126|Se arrivi quando la metro non è in funzione, c’è il bus espresso.
+127|Per attivare una SIM chiedono un documento.
+128|Se vieni dall’Unione Europea, la tua linea funziona come a casa.
+129|Puoi pagare i trasporti con carta contactless.
+130|Tieni un po’ di contanti per chioschi, mance e pedaggi.
+131|Sito ufficiale di OASA
+132|Se ti sposti molto, conviene un abbonamento giornaliero.
+133|Convalida il biglietto prima di accedere alla banchina.
+134|Metro, tram, bus e a piedi
+135|Nel centro di Atene l’auto è d’intralcio: serve per girare i dintorni o partire dall’aeroporto.
+136|Avanzamento
+137|Se la tua patente non è dell’Unione Europea, porta il permesso internazionale di guida del tuo Paese.
+138|In centro vige di solito una limitazione in base alla targa: chiedi all’agenzia.
+139|Parcheggiare in strada è molto difficile: cerca un garage.
+140|L’autostrada per l’aeroporto è a pedaggio: porta euro in contanti.
+141|Percorsi in metro, bus e tram, con orari.
+142|Per chiamare un’auto o un taxi.
+143|Per viaggiare fuori Atene
+144|Orari e biglietti dei treni.
+145|Biglietti dei traghetti per le isole.
+146|Un’altra app per messaggi e chiamate.
+147|OASA: metro, bus e tram
+148|Notizie sul servizio, variazioni di percorso e scioperi. In inglese.
+149|Scioperi e manifestazioni nelle notizie del giorno.
+150|This is Athens: guida ufficiale
+151|Visit Greece
+152|L’aeroporto internazionale di Atene è l’Eleftherios Venizelos (ATH).
+153|Per salutare entrando in qualsiasi posto
+154|Per chiedere qualcosa per favore
+155|Per chiedere permesso o scusa
+156|Per farti indicare il posto sulla mappa
+157|Per chiedere aiuto
+158|💳 Come pagare e muoversi con un solo biglietto
+159|🚇 Come usare la metro e il tram
+160|Punto informazioni di Syntagma
+161|Informazioni aeroportuali
+162|Centro visitatori Stavros Niarchos
+163|Polizia turistica di Atene
+164|Commissariato di Syntagma
+165|Commissariato di Omonia
+166|Commissariato dell'Acropoli
+167|Ospedale Evangelismos
+168|Per un'emergenza chiama il 112 o il 166.
+169|Ospedale Hippocratio
+170|Ospedale Giorgos Gennimatas
+171|Ospedale Tzaneio
+172|Stazione centrale (Larissa)
+173|Stazione del Pireo
+174|Terminal degli autobus Kifisos
+175|Polizia turistica: 171
+176|Per denunce e problemi da turista.
+177|Tra le colonne
+178|3 siti archeologici
+179|Di taverna in taverna
+180|3 taverne
+181|Taverne e mezze
+182|2 chioschi di souvlaki
+183|Souvlaki e cibo da passeggio
+184|Ateniese onorario
+185|Prenotare in anticipo il biglietto per l'Acropoli
+186|Scarpe con una buona suola per camminare sul marmo
+187|Scegliere come lasciare l'aeroporto: metro, autobus o taxi
+188|Comprare il biglietto o l'abbonamento dei trasporti e convalidarlo
+189|Portare acqua e crema solare nei siti archeologici
+190|Plaka e Monastiraki
+191|Syntagma e Kolonaki
+192|Plaka, Monastiraki e l'Acropoli
+193|Syntagma, Kolonaki ed Exarchia
+194|Carnevale (Apokries)
+195|Maschere e sfilate prima della Quaresima ortodossa.
+196|Primo giorno della Quaresima ortodossa
+197|Lunedì Puro
+198|Festività che apre la Quaresima.
+199|Parata militare ad Atene.
+200|Pasqua ortodossa
+201|Pasqua greca
+202|Processioni con candele e fuochi d'artificio alla mezzanotte del sabato.
+203|Durante maggio
+204|This is Athens City Festival
+205|Attività gratuite in tutta la città.
+206|Da maggio a ottobre
+207|Festival di Atene ed Epidauro
+208|Un festival con molti spettacoli, anche nel teatro antico di Epidauro.
+209|Dormizione della Vergine
+210|Una delle feste più importanti dell'anno.
+211|28 ottobre
+212|Giorno del "No"
+213|Festività che ricorda il rifiuto dell'ultimatum del 1940.
+214|All'inizio di novembre
+215|Maratona di Atene
+216|La corsa ispirata al percorso da Maratona.
+217|Είσοδος · Έξοδος
+218|Πλατεία · Οδός
+219|Piazza e via.
+220|L'edicola-chiosco sul marciapiede.
+221|Supermercato.
+222|Μετρό · Στάση
+223|Metro e fermata.
+224|Chiama il 112 o il 166.
+225|L'antica cittadella di Atene su un colle roccioso, Patrimonio dell'Umanità.
+226|Prendi il biglietto con fascia oraria e sali presto per evitare il caldo.
+227|Il grande tempio dell'Acropoli, dedicato alla dea Atena.
+228|Si visita con il biglietto dell'Acropoli.
+229|Un tempio ionico dell'Acropoli, famoso per le colonne a forma di donna.
+230|Guardalo dal lato sud per vedere le cariatidi.
+231|Il museo dei reperti trovati sull'Acropoli, dall'Età del Bronzo all'epoca bizantina.
+232|Il biglietto si compra a parte rispetto a quello del sito archeologico.
+233|Il centro della vita pubblica dell'antica Atene, con tanto verde e vista sull'Acropoli.
+234|Indossa scarpe comode e porta dell'acqua.
+235|Un tempio greco del V secolo avanti Cristo molto ben conservato, all'interno dell'Agorà.
+236|Si visita con il biglietto dell'Agorà.
+237|La piazza del mercato di epoca romana, a nord dell'Acropoli.
+238|Abbinala alla Torre dei Venti, che si trova all'interno.
+239|Una torre di marmo a otto lati con rilievi degli dèi dei venti.
+240|Si trova all'interno dell'Agorà romana.
+241|Le rovine del grande edificio fatto costruire dall'imperatore Adriano.
+242|È attaccata a piazza Monastiraki.
+243|Il cimitero dell'antica Atene, con resti delle mura e delle loro porte.
+244|È uno dei siti più tranquilli del centro.
+245|Enormi colonne di un tempio dedicato a Zeus, in rovina.
+246|Si vede insieme all'Arco di Adriano, accanto.
+247|Monumenti
+248|Una porta monumentale di epoca romana, simile a un arco di trionfo.
+249|È sul marciapiede: si guarda senza entrare.
+250|Il teatro romano in pietra ai piedi dell'Acropoli, ancora usato per spettacoli.
+251|Il modo migliore per entrare è assistere a uno spettacolo.
+252|L'antico teatro di Atene, dove debuttarono opere dei grandi autori greci.
+253|Si trova sul pendio sud dell'Acropoli.
+254|La rupe dove si riuniva l'antico consiglio di Atene, oggi un belvedere accanto all'Acropoli.
+255|La pietra è molto consumata e si scivola.
+256|Il colle più alto del centro, con vista su tutta la città fino al mare.
+257|Si sale a piedi o in funicolare.
+258|Un colle alberato con un monumento romano e vista diretta sull'Acropoli.
+259|Sali al tramonto.
+260|Il colle dove gli ateniesi si riunivano in assemblea, culla della democrazia.
+261|Si raggiunge a piedi da Thiseio.
+262|Lo stadio di marmo dove si tennero i primi Giochi Olimpici moderni, nel 1896.
+263|Puoi percorrere la pista.
+264|L'ex palazzo reale, oggi Parlamento, con la Tomba del Milite Ignoto di fronte.
+265|Fermati a vedere il cambio della guardia.
+266|La piazza centrale di Atene, che prende il nome dalla Costituzione.
+267|È il punto d'incontro più comodo del centro.
+268|Un angolino minuscolo di case bianche e vicoli sul pendio dell'Acropoli.
+269|Cammina senza far rumore: ci abita gente.
+270|Il centro storico, con strade strette e case neoclassiche ai piedi dell'Acropoli.
+271|Perditi nelle vie in alto, più tranquille.
+272|La via pedonale che costeggia il pendio sud dell'Acropoli.
+273|Bella per passeggiare sul far della sera.
+274|L'ex giardino del palazzo, oggi parco pubblico ombreggiato in pieno centro.
+275|Ideale per sfuggire al caldo.
+276|Un grande palazzo neoclassico accanto al Giardino Nazionale, usato per cerimonie e riunioni.
+277|I dintorni sono piacevoli per una passeggiata.
+278|Chiese e monasteri
+279|La cattedrale ortodossa dell'Annunciazione, nota come la Metropoli.
+280|Entra con spalle e ginocchia coperte.
+281|Una delle più antiche chiese di Atene in uso continuo, in piena via commerciale.
+282|Si vede passando per Ermou.
+283|Un monastero bizantino dell'XI secolo con mosaici, Patrimonio dell'Umanità.
+284|Un monastero ortodosso sulle pendici del monte Imetto, immerso nel verde.
+285|Il grande museo archeologico della Grecia, con reperti dalla preistoria alla tarda antichità.
+286|Dedicagli almeno mezza giornata.
+287|Arte greca dalla preistoria all'epoca moderna, nella dimora della famiglia Benaki.
+288|Si trova in Vasilissis Sofias, vicino al Giardino Nazionale.
+289|Museo con una grande collezione di antichità delle Cicladi e di Cipro.
+290|È piccolo e si visita con calma.
+291|Museo dedicato all'arte bizantina e cristiana, in viale Vasilissis Sofias.
+292|Puoi abbinarlo al Museo della Guerra, accanto.
+293|Un piccolo museo con reperti da Micene in poi, nella parte alta di Plaka.
+294|Ideale per una pausa al fresco tra le rovine.
+295|Un ottimo museo di arti popolari, che molti trascurano.
+296|Si trova nel cuore di Plaka.
+297|Documenti e oggetti della storia greca nell'edificio del vecchio Parlamento.
+298|Si trova in via Stadiou.
+299|L'ex fabbrica del gas trasformata in museo industriale e centro culturale.
+300|Controlla il programma: ci sono spesso festival.
+301|L'edificio neoclassico dell'accademia nazionale, in viale Panepistimiou.
+302|Guardalo insieme all'università e alla biblioteca, nello stesso isolato.
+303|Un piccolo museo del porto con importanti ritrovamenti della zona.
+304|Abbinalo a una passeggiata al porticciolo di Zea.
+305|Un classico chiosco di souvlaki del centro, veloce e simpatico.
+306|Per mangiare al volo tra Syntagma e Plaka.
+307|Trattoria greca accanto a piazza Monastiraki, in Mitropoleos.
+308|Di solito è molto affollato: arriva presto.
+309|Taverna greca di Mitropoleos, accanto a piazza Monastiraki.
+310|Ordina da condividere.
+311|Un piccolo locale di Psiri con una buona scelta di pesce e frutti di mare in piatti semplici.
+312|Le porzioni sono abbondanti.
+313|Un ristorante e salumeria con specialità dei greci dell'Asia Minore.
+314|Prova un tagliere da condividere.
+315|Cucina greca creativa in un ambiente elegante, in piazza Avissinias.
+316|Prenota se vuoi un tavolo di sopra.
+317|Un locale di mezze a Psiri dove si canta il rebetiko.
+318|Vacci la sera, quando c'è musica.
+319|Una delle taverne più antiche di Plaka, con terrazza sotto un grande platano.
+320|Chiedi un tavolo fuori.
+321|Cucina greca ai piedi dell'Acropoli, più tranquilla di quelle del circuito turistico.
+322|Una buona scelta dopo la visita.
+323|Una taverna molto tradizionale, nota per la carne con patate e formaggio in casseruola.
+324|Si trova dietro lo Stadio Panatenaico.
+325|Taverna di lunga storia con ampi tavoli all'aperto.
+326|Una taverna di sempre a Kolonaki, con cucina casalinga.
+327|Una taverna molto autentica di Psiri, frequentata dalla gente del quartiere.
+328|Buon rapporto tra quello che paghi e quello che mangi.
+329|Cucina greca tradizionale in centro, tra le più consigliate.
+330|Ordina il vino della casa.
+331|Cucina greca da taverna di paese in pieno centro.
+332|È a pochi isolati da Syntagma.
+333|Cucina moderna e d'autore
+334|Cucina greca in via Adrianou, di fronte all'Agorà.
+335|Prenota se vuoi la vista.
+336|Ristorante greco a Makrigianni, vicinissimo all'Acropoli.
+337|Per una cena speciale, prenota.
+338|Ristorante di cucina greca a Koukaki.
+339|Ristorante di cucina mediterranea.
+340|Una taverna senza fronzoli vicino al mercato centrale.
+341|Gastrotaverna greca sul viale Syngrou.
+342|Taverna greca fuori dal circuito turistico.
+343|Mangia come la gente del quartiere.
+344|Ristorante di cucina giapponese.
+345|Sushi bar.
+346|Utile per cambiare un po' dalla cucina greca.
+347|Ristorante italiano in via Skoufa, a Kolonaki.
+348|Abbinalo a un giro di shopping.
+349|Ristorante di cucina messicana.
+350|Da condividere in più persone.
+351|Elegante ristorante italiano in Patriarchou Ioakeim.
+352|Prenota e vestiti un po' bene.
+353|Ristorante di alta cucina di Atene.
+354|Ristorante di cucina greca d'autore.
+355|Caffè nella parte alta di Plaka, in via Thrasyvoulou.
+356|Una sosta tra una scalinata e l'altra.
+357|Caffè con tavolini sulle scalinate di Plaka.
+358|Cerca un posto all'aperto.
+359|Caffetteria per un caffè freddo da asporto, molto bevuto in Grecia.
+360|Ordina un freddo.
+361|Caffetteria del centro.
+362|Per un caffè al volo.
+363|Gelati e dolci
+364|Gelateria di via Makrigianni, vicino al Museo dell'Acropoli.
+365|Ideale dopo una camminata al sole.
+366|Yogurt gelato sulla via pedonale Dionigi Areopagita.
+367|Aggiungi del miele.
+368|Gelateria in via Mitropoleos.
+369|Prova un paio di gusti.
+370|Gelateria di Psiri.
+371|Da mangiare passeggiando.
+372|Chiosco di cibo greco in via Kriezi.
+373|Da mangiare in piedi.
+374|Locale di souvlaki in via Gennaiou Kolokotroni.
+375|Ordinalo con tzatziki.
+376|Bar e kafeneia
+377|Un bar di Plaka, nella zona più frequentata del centro storico.
+378|Una buona sosta per un drink.
+379|Cocktail e vini
+380|Un cocktail bar del centro, in via Praxitelous.
+381|Arriva presto per trovare posto.
+382|Un bar di Psiri specializzato in rum.
+383|Chiedi al barman.
+384|Bar in via Kolokotroni, zona molto frequentata la sera.
+385|Continua la serata nella stessa via.
+386|Bar a Psiri.
+387|Abbinalo a una cena di mezze.
+388|Pub irlandese vicino a Monastiraki.
+389|Buona scelta per vedere una partita.
+390|Bar di birre e hamburger.
+391|Prova una birra greca.
+392|Bistrot di vini.
+393|Ordina vini greci al calice.
+394|Wine bar a Koukaki.
+395|Ordina un calice di un vitigno locale.
+396|Terrazze e strade per uscire
+397|Bar sulla terrazza di un palazzo di via Ermou.
+398|Bar in terrazza in via Apollonos.
+399|Prenota un tavolo sul bordo.
+400|Il ristorante e bar sul tetto dell'hotel Grande Bretagne, di fronte a Syntagma.
+401|Prenota e cura l'abbigliamento: è elegante.
+402|Locale di musica rebetika e popolare greca a Exarchia.
+403|Un piccolo locale di musica greca a Plaka.
+404|Siediti vicino per sentire bene.
+405|Il quartiere di taverne, bar e musica dal vivo, ideale da girare senza meta.
+406|Passeggia e scegli in base all'atmosfera.
+407|La piazza con vista sull'Acropoli illuminata, sempre animata.
+408|Attento al cellulare nella folla.
+409|La zona dei bar intorno all'ex gasometro.
+410|Abbinala a una visita a Technopolis.
+411|Discoteca in viale Panepistimiou.
+412|All'ingresso di solito controllano come sei vestito.
+413|Un kafeneio, il tradizionale caffè greco che serve anche alcolici.
+414|Per chiacchierare senza fretta.
+415|Kafeneio cooperativo a Thiseio.
+416|Ordina qualcosa da stuzzicare con il drink.
+417|Un kafeneio in stile tradizionale vicino a Psiri.
+418|Prova il caffè greco.
+419|Locale notturno in via Zoodochou Pigis.
+420|Ristorante e discoteca sul mare a Varkiza, un classico delle notti estive.
+421|Prenota per tempo e verifica che sia aperto in stagione.
+422|Programma ufficiale di guide della città: un abitante volontario ti mostra la sua Atene.
+423|Iscriviti in anticipo sul sito ufficiale.
+424|Passeggiata guidata in centro senza tariffa fissa, a offerta libera.
+425|Prenota il posto sul loro sito e porta qualcosa per la mancia.
+426|Tour in piccoli gruppi tra i monumenti e l'Atene di oggi.
+427|Scegli il percorso e la lingua prima di prenotare.
+428|piccoli gruppi
+429|Tour guidati da gente del posto, in città e fuori.
+430|Guarda le esperienze di cibo e di quartiere.
+431|In bici, in bus, in volo e su misura
+432|Tour in bicicletta per Atene e dintorni.
+433|Porta scarpe chiuse e acqua.
+434|Il bus turistico hop-on hop-off con audioguida.
+435|Utile per orientarsi il primo giorno.
+436|Operatore con escursioni guidate ai siti e alle isole.
+437|Confronta cosa include ogni escursione.
+438|Voli privati in elicottero su Atene e trasferimenti.
+439|I voli sono di giorno: prenota per tempo.
+440|Tour privati in auto con autista per Atene e la Grecia.
+441|Concorda prima il percorso e cosa include.
+442|Un'altra agenzia di tour privati e trasferimenti dall'aeroporto o dal porto.
+443|Chiedi il preventivo per iscritto.
+444|Visita gratuita, una volta al mese, ai macchinari dell'ex gasometro, dentro Technopolis.
+445|La visita è in greco: conferma la data prima di andare.
+446|Trenino turistico che percorre il centro e Plaka, con commento in greco e inglese.
+447|Conferma il punto di partenza sul loro sito.
+448|Percorso al tuo ritmo nell'Atene antica, con audioguida sul cellulare in inglese, tedesco o polacco.
+449|Scarica il percorso prima di uscire e porta gli auricolari.
+450|al tuo ritmo
+451|Passeggiate autoguidate con audio sul cellulare che ti indica la strada.
+452|Scegli il percorso e la lingua prima di acquistare.
+453|Siti antichi
+454|Il tempio di Poseidone su un promontorio all'estremità sud dell'Attica.
+455|Il tramonto è il momento più ambito: porta una giacca, c'è vento.
+456|Il santuario dove si consultava il celebre oracolo.
+457|È una giornata lunga partendo da Atene.
+458|Il sito archeologico dell'antica Micene, nel Peloponneso.
+459|Di solito si abbina a Epidauro o Nauplia.
+460|L'antica città del golfo Saronico, nota per il santuario e il teatro.
+461|D'estate ci sono spettacoli nel teatro antico.
+462|Le rovine di una delle grandi città greche, sull'istmo.
+463|Abbinalo a una sosta al canale.
+464|Il paese della celebre battaglia che ha dato il nome alla corsa.
+465|Si trova a nord-est dell'Attica.
+466|Natura e spiagge
+467|Il taglio stretto e profondo che unisce due golfi, completato nel 1893.
+468|Si ammira dai ponti.
+469|La montagna boscosa a nord di Atene, con sentieri e gole.
+470|Porta acqua e controlla il rischio incendi in estate.
+471|Un laghetto salmastro alimentato da acque sotterranee, ai piedi dell'Imetto.
+472|Porta asciugamano e ciabatte.
+473|bagno
+474|Il sobborgo costiero della Riviera ateniese, con spiagge e lungomare.
+475|Porta crema solare e acqua.
+476|Città costiera del Peloponneso, molto turistica e bella da girare a piedi.
+477|Ideale per fermarsi una notte.
+478|Monasteri costruiti in cima a enormi pilastri di roccia.
+479|È lontano: valuta di dormire fuori una notte.
+480|Isola del golfo Saronico, con un porto di case in pietra.
+481|Si raggiunge in barca dal Pireo.
+482|L'isola saronica più comoda da Atene.
+483|Si può fare in giornata.
+484|Una piccola isola separata dal Peloponneso da uno stretto canale.
+485|Informati sui traghetti dal Pireo.
+486|Una delle isole del golfo Saronico.
+487|Meglio con una notte.
+488|Crociera di un giorno a Hydra, Poros ed Egina, con opzione VIP.
+489|Parte dal porto: conferma il molo.
+490|Trasferimento aereo privato per una gita in giornata su un'isola.
+491|Dipende dal vento e dalla luce.
+492|Escursione in auto con autista ai siti antichi fuori Atene.
+493|I biglietti d'ingresso di solito si pagano a parte.
+494|Classico ostello per backpacker, con reception aperta 24 ore su 24.
+495|In estate prenota presto.
+496|Alloggio semplice nel cuore di Plaka.
+497|Chiedi una camera sul cortile.
+498|Ostello economico.
+499|Controlla le recensioni sulla camera.
+500|Ostello in via Ermou.
+501|In buona posizione per muoversi a piedi.
+502|Hotel a due stelle vicino a Omonia.
+503|Di notte torna passando per strade frequentate.
+504|Hotel a due stelle in via Evripidou.
+505|Zona di mercati: rumorosa di giorno.
+506|Hotel di fascia media
+507|Hotel a tre stelle in Apollonos, tra Syntagma e Plaka.
+508|Hotel a tre stelle in via Apollonos.
+509|Molto comodo per spostarsi a piedi.
+510|Hotel a tre stelle accanto a Psiri e Thiseio.
+511|La zona ha vita notturna.
+512|Hotel a tre stelle in via Nikis.
+513|È vicino a Syntagma.
+514|Hotel superiori e di lusso
+515|Hotel a quattro stelle di fronte al Giardino Nazionale.
+516|Chiedi la vista sul parco.
+517|Boutique hotel a quattro stelle, vicino allo shopping e alle visite.
+518|Ha poche camere: prenota in anticipo.
+519|Hotel a quattro stelle in Panepistimiou.
+520|Ben collegato con la metro.
+521|Lo storico hotel di lusso di fronte a piazza Syntagma.
+522|Anche se non dormi lì, sali in terrazza.
+523|Hotel di lusso su Syntagma, con alcune camere con vista sull'Acropoli.
+524|Chiedi quella vista al momento della prenotazione.
+525|Grande hotel di lusso a sud di Kolonaki, con una delle piscine più ampie della città.
+526|Controlla le offerte di bassa stagione.
+527|Hotel a cinque stelle in Vasileos Alexandrou.
+528|Il mercato all'aperto di via Ifaistou, con antiquariato e souvenir.
+529|Guarda con calma prima di comprare.
+530|Il grande mercato alimentare di via Athinas.
+531|La via dello shopping che va da Syntagma al Ceramico.
+532|È in gran parte pedonale.
+533|La laiki, mercato rionale di frutta e verdura, a Exarchia.
+534|Informati su quale giorno si tiene.
+535|Il períptero è il chiosco da marciapiede greco, che risolve acqua, dolciumi e altre necessità urgenti.
+536|Attenzione: i prezzi cambiano molto a seconda della zona.
+537|Chiosco di catena, versione moderna del períptero da marciapiede.
+538|Utile per l'acqua e uno spuntino veloce.
+539|Negozietto in via Mitropoleos, come un grande períptero.
+540|Per fare acquisti tra una visita e l'altra.
+541|Minimarket di quartiere, il complemento del períptero.
+542|Buono per la colazione in appartamento.
+543|Alimentari di vicinato, come i períptera della zona.
+544|Supermercato di una delle catene greche, in via Athinas.
+545|Supermercato urbano della catena AB.
+546|Va bene per acqua e cibo da viaggio.
+547|Supermercato a Koukaki.
+548|Comodo se dormi nel quartiere.
+549|Supermercato della catena AB Vassilopoulos.
+550|Buon reparto di prodotti greci.
+551|Supermercato discount vicino al Museo Archeologico.
+552|Per risparmiare sull'essenziale.
+553|Grande negozio greco con profumeria e altro, in Ermou.
+554|Sali ai piani superiori.
+555|Il grande magazzino di viale Panepistimiou.
+556|Ottimo per ripararsi dal caldo.
+557|Centro commerciale di Marousi con marchi di lusso, caffè e ristoranti.
+558|È lontano dal centro.
+559|Prodotti greci, gioielli e antiquariato
+560|Negozio del marchio greco di cosmetici.
+561|Un bel regalo, leggero da portare.
+562|Negozio di design greco in via Adrianou.
+563|Per souvenir diversi dal solito.
+564|Laboratorio di sandali in cuoio fatti su misura.
+565|Provali e chiedi le modifiche.
+566|Enoteca di via Kriezotou.
+567|Chiedi che ti imballino la bottiglia.
+568|Libreria di via Stadiou.
+569|Guarda il reparto in altre lingue.
+570|Libreria di via Asklipiou, vicino all'università.
+571|Chiedi di mappe e libri in altre lingue.
+572|Negozio di antiquariato a Monastiraki.
+573|Per portare i pezzi antichi fuori dal paese ci sono regole: chiedi.
+574|Gioielleria greca in Panepistimiou.
+575|La famiglia del marchio ha anche un museo del gioiello a Makrigianni.
+576|Classica gioielleria greca in Panepistimiou.
+577|Guarda i pezzi ispirati ai musei.
+578|Aria aperta e arrampicata
+579|Area di arrampicata su roccia sulle colline di Filopappo.
+580|Porta la tua attrezzatura e non arrampicare senza esperienza.
+581|Spiagge e nuoto
+582|Spiaggia urbana del Pireo.
+583|Per un tuffo veloce.
+584|Piccola spiaggia del Pireo, accanto al porto turistico.
+585|Porta calzature per i sassi.
+586|Un grande parco vicino al Museo Archeologico, per camminare o correre.
+587|Piscina all'aperto a Goudi.
+588|Chiedi prima quali documenti richiedono.
+589|Piscina comunale del Pireo.
+590|Chiedi prima se ammettono visitatori.
+591|Piscina comunale accanto al parco sportivo di Kallithea.
+592|Palestra di bouldering.
+593|Noleggia le scarpette sul posto.
+594|Palestra di arrampicata nel complesso olimpico.
+595|Verifica come prenotare prima di andare.
+596|Golf, nautica e stadi
+597|Campo da golf vicino al mare, a Glyfada.
+598|Prenota il tee time e chiedi del noleggio delle mazze.
+599|Uscite guidate in kayak da mare.
+600|Conferma il punto d'incontro, cambia a seconda dell'uscita.
+601|Lo stadio dell'Olympiacos, al Pireo.
+602|Compra i biglietti tramite i canali ufficiali.
+603|Lo stadio principale del complesso olimpico, a Marousi.
+604|Controlla se c'è una partita o un concerto durante il tuo viaggio.
+605|Noleggio di barche a vela per navigare in Grecia, con o senza equipaggio.
+606|Senza skipper serve la patente nautica.
+607|Charter di barche in Grecia, con o senza equipaggio.
+608|In estate prenota con largo anticipo.
+609|Scuola di sub di Kallithea, con corsi di tutti i livelli e immersioni accompagnate.
+610|Dopo un'immersione, aspetta almeno mezza giornata prima di volare.
+611|Scuola di sub con corsi per ottenere il primo brevetto da subacqueo.
+612|Il corso dura diversi giorni.
+613|Cinema all'aperto
+614|Cinema estivo a Plaka.
+615|Cinema estivo con l'Acropoli vicina, a Thiseio.
+616|Scegli un posto rivolto verso la collina.
+617|Cinema estivo in piazza Dexameni a Kolonaki.
+618|Chiedi in che lingua è la proiezione.
+619|Teatro, musica e casinò
+620|Teatro all'aperto di danze tradizionali greche, a Filopappo.
+621|Porta una giacca leggera.
+622|Il Teatro Nazionale nel suo edificio neoclassico di Agiou Konstantinou.
+623|Chiedi degli spettacoli con sottotitoli.
+624|La sala da concerti di Atene, che ospita artisti da tutto il mondo.
+625|Compra per tempo i grandi nomi.
+626|Sala spettacoli di via Voukourestiou.
+627|Parchi, bambini e relax
+628|Complesso con parco, biblioteca e teatro dell'opera, con una terrazza che spazia fino all'Acropoli.
+629|Ideale da visitare con i bambini al tramonto.
+630|Divertente in un giorno di pioggia.
+631|Il planetario digitale della fondazione Eugenides.
+632|Controlla la lingua dello spettacolo.
+633|Lo zoo di Spata, con oltre 200 specie.
+634|Dedicagli diverse ore.
+635|Il casinò di montagna, sul Parnitha.
+636|Sono richiesti un documento e un abbigliamento curato.
+637|Cinema estivo nei giardini dello Zappeion.
+638|Arriva un po' prima per scegliere il posto.
+639|Bagno turco tradizionale in centro.
+640|Prenota l'orario sul loro sito.
+641|Parco sul mare a Paleo Faliro, con giochi per bambini e sentieri per passeggiare o andare in bici.
+642|Abbinalo a una passeggiata al porto turistico di Flisvos.
+643|Un grande orto botanico a Haidari, con molta flora greca.
+644|È lontano dal centro: calcola il tragitto.
+645|Visita al museo dell'Osservatorio Nazionale e, se il cielo aiuta, osservazione al telescopio.
+646|Ci sono turni in greco e in inglese: prenota prima.
+647|Il centro visitatori dell'Osservatorio Nazionale sul monte Penteli.
+648|Consulta il programma delle visite e prenota prima.
+649|La spa dello storico hotel di piazza Syntagma, con piscina coperta e bagno di vapore.
+650|Prenota il trattamento in anticipo.
+651|Spa di un resort sulla penisola di Vouliagmeni, con trattamenti e idroterapia.
+652|Chiedi se accettano ospiti non alloggiati.
+653|Atene
+654|Tour ed esperienze
+655|Ostelli e hotel
+656|Controlla che ci sia la metro vicino.
+657|Per una gita in giornata.
+658|L'essenziale se hai una sola giornata.
+659|Giorno 1 · mattina
+660|Giorno 1 · pomeriggio
+661|Giorno 1 · sera
+662|Giorno 2 · mattina
+663|Giorno 2 · pomeriggio
+664|Giorno 2 · tramonto
+665|Giorno 3 · mattina
+666|Giorno 3 · pomeriggio
+667|Il meglio senza spendere in biglietti.
+668|Una giornata pensata per i bambini.
+669|Come pagare
+670|Metro
+671|Tre linee
+672|Borseggiatori
+673|Autobus
+674|Taxi
+675|Emergenze (numero unico europeo)
+676|Polizia
+677|Ambulanza
+678|La cosa più comune: i borseggiatori
+679|Viaggia con un'assicurazione che copra le cure mediche.
+680|Euro (EUR).
+681|Clima e acqua
+682|Estate
+683|230 V, prese di tipo C e F.
+684|Sito ufficiale
+685|Se lo sportello o il POS ti propone l'addebito nella tua valuta, scegli di pagare in euro.
+686|Biglietti, abbonamenti e come muoversi
+687|Biglietti e abbonamenti
+688|Linee della metro
+689|Hertz
+690|Avis
+691|Budget
+692|Sixt
+693|Per mangiare
+694|Per tradurre
+695|Per parlare con chi non parla la tua lingua: traduce quello che dici, testi e cartelli con la fotocamera.
+696|⭐ In evidenza questa settimana. Verifica sulla loro pagina prima di andare.
+697|Per sapere se parlano inglese
+698|Per chiedere il conto
+699|Per salutare andando via
+700|Informazioni turistiche
+701|Ospedali
+702|Consolati
+703|Aeroporti e stazioni
+704|Per un'emergenza chiama il 112.
+705|Perù · Ambasciata e sezione consolare
+706|Uruguay · Ambasciata e sezione consolare
+707|Emergenze: 112
+708|Numero unico europeo.
+709|Minimarket
+710|Chiosco
+711|Siti archeologici
+712|Topo da museo
+713|Adattatore per prese tipo C o F (230 V)
+714|Comprare una eSIM da viaggio o attivare il roaming
+715|Scaricare questa guida prima di partire
+716|I classici della città
+717|Belvedere
+718|Gite di un giorno
+719|Prima della Quaresima
+720|25 marzo
+721|Giorno dell'Indipendenza
+722|15 agosto
+723|Parole che vedrai
+724|Entrata e uscita.
+725|Farmacia.
+726|Viaggia con un'assicurazione che copra le cure mediche all'estero.
+727|La guida include luoghi verificati, ognuno indicato sulla mappa.
+728|Usiamo livelli ($ - $$$$) invece di importi perché i prezzi cambiano spesso. In molti luoghi il livello è una stima, e viene indicato.
+729|Piazze e passeggiate
+730|Verifica i giorni di visita prima di andare.
+731|Abbinalo a una camminata.
+732|Di solito chiude la domenica.
+733|Ha tavoli dentro e fuori.
+734|Conviene prenotare.
+735|Vai a mezzogiorno.
+736|Buona per andare in gruppo.
+737|Prenota con molto anticipo.
+738|È adatto a un'occasione speciale.
+739|Caffè
+740|Vai al tramonto.
+741|Musica e discoteche
+742|La serata inizia tardi.
+743|Visite guidate
+744|a piedi
+745|montagna
+746|Isole e villaggi
+747|Ostelli ed economici
+748|due stelle
+749|Chiedi della terrazza.
+750|tre stelle
+751|quattro stelle
+752|cinque stelle
+753|Mercati e strade
+754|Vai presto.
+755|Porta contanti di piccolo taglio.
+756|Porta la tua borsa.
+757|Negozi e librerie
+758|Meglio di giorno.
+759|Porta la cuffia.
+760|Aperto nella stagione calda.
+761|Guarda il cartellone.
+762|Salles d'illusions d'optique pour jouer et prendre des photos.

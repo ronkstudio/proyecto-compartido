@@ -1,0 +1,762 @@
+1|Greece
+2|The Acropolis, neighbourhoods with tavernas and the sea close by
+3|Ancient sites, museums, squares and viewpoints
+4|Tavernas, souvlaki, sweets and cafés
+5|Kafeneia, terraces, drinks and music
+6|Walks, cycling, tourist bus and flights
+7|Islands, ancient sites and beaches
+8|Markets, Greek products, kiosks and supermarkets
+9|Beaches, swimming pools, climbing, diving and stadiums
+10|Open-air cinema, theatre, parks and relaxation
+11|The old town
+12|Narrow streets at the foot of the Acropolis, with tavernas and Anafiotika.
+13|Everything nearby and very touristy.
+14|Flea market and nightlife
+15|The flea market, the Roman ruins and the bars of Psiri.
+16|Lively; it can be noisy at night.
+17|The main square
+18|The Parliament, Ermou and the National Garden.
+19|Very well connected by metro.
+20|Elegant, with museums
+21|Museums, shops and the way up Lycabettus.
+22|Quiet and more expensive.
+23|Alternative and down-to-earth
+24|Bookshops, music venues and the Archaeological Museum.
+25|It is cheaper; at night, take care around Omonia.
+26|At the southern foot of the Acropolis
+27|The Acropolis Museum and neighbourhood streets with cafés.
+28|A very good base: quiet and close to everything.
+29|Gazi, Kerameikos and Thiseio
+30|The old gasworks
+31|Technopolis, the Kerameikos cemetery and walks with views of the Acropolis.
+32|Good for a night out.
+33|Port and sea
+34|The port, the city beaches and the coast as far as Vouliagmeni.
+35|Handy for catching boats to the islands.
+36|The rest of the city
+37|Marousi, Haidari, Kallithea and other areas.
+38|Outside Athens
+39|Day trips
+40|Cape Sounion, Delphi, Mycenae, the gulf islands and more.
+41|Athens in 1 day
+42|Free Athens
+43|From the port of Piraeus to Kifisia, via the centre
+44|Piraeus, Monastiraki, Omonia
+45|From Anthoupoli to Elliniko, via the centre
+46|Larissa, Syntagma, Acropolis
+47|From Piraeus to Doukissis Plakentias and the airport
+48|Monastiraki, Syntagma, airport
+49|One ticket for everything
+50|The same ticket is valid on metro, tram and bus, with transfers for a limited time; there are multi-day passes. The airport is charged separately.
+51|Contactless
+52|You can tap your card or phone on the reader.
+53|M1, M2 and M3. The main interchanges are Syntagma, Monastiraki and Omonia.
+54|Take care in crowded carriages, especially on the airport line.
+55|Tram and buses
+56|Tram to the coast
+57|It links the centre with Faliro and the southern beaches.
+58|There are buses and trolleybuses all over the city; many stops show the waiting time.
+59|Eleftherios Venizelos Airport (ATH)
+60|Metro and train
+61|Line M3 and the suburban train reach the airport. Not all metro trains go that far: check the sign.
+62|Express bus
+63|Runs around the clock; journey time depends on traffic.
+64|To the centre there is a flat fare, different by day and by night. Confirm it before getting in.
+65|Yellow taxis
+66|Ask them to use the meter. If you are overcharged, ask for a receipt and note the licence plate.
+67|Apps
+68|Uber and Bolt work here.
+69|Archaeological promenade
+70|There is a pedestrian route around the Acropolis, from Dionysiou Areopagitou to Thiseio.
+71|Footwear
+72|Ancient marble is slippery: wear shoes with good soles.
+73|Tourist police
+74|They operate on the metro, on buses and in crowded areas such as Plaka.
+75|Wear your backpack in front and leave nothing in your back pockets.
+76|The bar scam
+77|Be wary if a very friendly stranger invites you to a bar: the bill can be huge.
+78|If someone claims to be police and asks for your wallet, do not hand it over; call 171.
+79|Protests and areas
+80|Protests are frequent, especially near Syntagma. Avoid them.
+81|At night, take care around Omonia and avoid Philopappos Hill.
+82|Carry only what you need for the day and keep your ID safe.
+83|In summer drink plenty of water and use sunscreen.
+84|It is not compulsory. In tourist areas people usually leave something if the service was good.
+85|Bottled water
+86|If they bring a bottle you did not order, you can return it unopened.
+87|Eating like an Athenian
+88|Souvlaki and gyros
+89|Everyday street food.
+90|Mezze
+91|Small plates to share in tavernas.
+92|Períptero
+93|The pavement kiosk: drinks, newspapers, sweets and more.
+94|Tickets
+95|Acropolis
+96|It is best to book a timed-entry ticket before you go.
+97|Free days
+98|There are dates with free entry to archaeological sites. Check beforehand.
+99|Very hot; avoid the midday sun at the ruins.
+100|Best time to visit
+101|Spring and late autumn.
+102|Tap water is drinkable in the city.
+103|Toilet paper
+104|In many places it goes in the bin, not in the toilet.
+105|Greek. In the tourist area many people speak English.
+106|Athenian passport
+107|Mark the places you have visited and earn stamps: ruins, museums, tavernas, neighbourhood explorer…
+108|Athenian late night
+109|🍸 Drinks and nightlife
+110|No metro station nearby: better by bus or on foot
+111|What are you looking for? Souvlaki, museum, taverna, beach…
+112|E.g.: Syntagma, Acropolis, Monastiraki…
+113|E.g.: Plaka, Piraeus, airport…
+114|E.g.: Iberia, Ryanair, Air France…
+115|Souvlaki
+116|Taverna
+117|To the centre (Syntagma)
+118|From Athens airport (ATH)
+119|OASA: Athens transport
+120|Official metro, tram and bus website
+121|Hellenic Train: suburban rail
+122|Ferryhopper: boats to the islands
+123|Ticket search
+124|Metro line M3 and the suburban train reach the airport.
+125|A taxi to the centre has a flat fare, different by day and by night.
+126|If you arrive when the metro is not running, there is an express bus.
+127|You need ID to activate a SIM card.
+128|If you come from the European Union, your phone plan works as at home.
+129|You can pay for transport with a contactless card.
+130|Keep some cash for kiosks, tips and tolls.
+131|Official OASA website
+132|If you are going to travel a lot, a day pass is worth it.
+133|Validate your ticket before going onto the platform.
+134|Metro, tram, buses and on foot
+135|In central Athens a car is a nuisance: it is useful for touring the surroundings or setting out from the airport.
+136|Progress
+137|If your licence is not from the European Union, carry your country’s International Driving Permit.
+138|The centre usually has a restriction based on licence plates: ask the rental agency.
+139|Street parking is very difficult: look for a car park.
+140|The airport motorway has a toll: carry euros in cash.
+141|Metro, bus and tram routes, with timetables.
+142|For ordering a car or a taxi.
+143|For travelling outside Athens
+144|Train timetables and tickets.
+145|Boat tickets to the islands.
+146|Another messaging and calling app.
+147|OASA: metro, buses and tram
+148|Service news, route changes and strikes. In English.
+149|Strikes and demonstrations in the day’s news.
+150|This is Athens: official guide
+151|Visit Greece
+152|Athens international airport is Eleftherios Venizelos (ATH).
+153|To greet people when entering any place
+154|To ask for something politely
+155|To excuse yourself or apologise
+156|To have someone show you the place on the map
+157|To ask for help
+158|💳 How to pay and get around with a single ticket
+159|🚇 How to use the metro and tram
+160|Syntagma information point
+161|Airport information
+162|Stavros Niarchos visitor centre
+163|Athens tourist police
+164|Syntagma police station
+165|Omonia police station
+166|Acropolis police station
+167|Evangelismos Hospital
+168|In an emergency, call 112 or 166.
+169|Hippocratio Hospital
+170|Giorgos Gennimatas Hospital
+171|Tzaneio Hospital
+172|Central station (Larissa)
+173|Piraeus station
+174|Kifisos bus terminal
+175|Tourist police: 171
+176|For complaints and problems as a tourist.
+177|Among columns
+178|3 archaeological sites
+179|From taverna to taverna
+180|3 tavernas
+181|Tavernas and meze
+182|2 souvlaki stands
+183|Souvlaki and street food
+184|Honorary Athenian
+185|Book your Acropolis ticket in advance
+186|Shoes with good grip for walking on marble
+187|Choose how to leave the airport: metro, bus or taxi
+188|Buy your transport ticket or pass and validate it
+189|Bring water and sunscreen to the archaeological sites
+190|Plaka and Monastiraki
+191|Syntagma and Kolonaki
+192|Plaka, Monastiraki and the Acropolis
+193|Syntagma, Kolonaki and Exarchia
+194|Carnival (Apokries)
+195|Costumes and parades before Orthodox Lent.
+196|First day of Orthodox Lent
+197|Clean Monday
+198|Public holiday that opens Lent.
+199|Military parade in Athens.
+200|Orthodox Easter
+201|Greek Easter
+202|Candlelit processions and fireworks at midnight on Saturday.
+203|During May
+204|This is Athens City Festival
+205|Free activities all over the city.
+206|May to October
+207|Athens and Epidaurus Festival
+208|A festival with many shows, including at the ancient theatre of Epidaurus.
+209|Dormition of the Virgin
+210|One of the most important holidays of the year.
+211|28 October
+212|"No" Day
+213|Public holiday commemorating the rejection of the 1940 ultimatum.
+214|In early November
+215|Athens Marathon
+216|The race inspired by the route from Marathon.
+217|Είσοδος · Έξοδος
+218|Πλατεία · Οδός
+219|Square and street.
+220|The pavement kiosk.
+221|Supermarket.
+222|Μετρό · Στάση
+223|Metro and stop.
+224|Call 112 or 166.
+225|The ancient citadel of Athens on a rocky hill, a World Heritage Site.
+226|Get a timed ticket and go up early to avoid the heat.
+227|The great temple of the Acropolis, dedicated to the goddess Athena.
+228|Visited with the Acropolis ticket.
+229|An Ionic temple on the Acropolis, famous for its columns shaped like women.
+230|Look at it from the south side to see the caryatids.
+231|The museum of pieces found on the Acropolis, from the Bronze Age to the Byzantine era.
+232|The ticket is sold separately from the archaeological site ticket.
+233|The centre of public life in ancient Athens, very green and with a view of the Acropolis.
+234|Wear comfortable shoes and bring water.
+235|A very well preserved Greek temple from the 5th century BC, inside the Agora.
+236|Visited with the Agora ticket.
+237|The market square of Roman times, north of the Acropolis.
+238|Combine it with the Tower of the Winds, which is inside.
+239|An eight-sided marble tower with reliefs of the wind gods.
+240|It is inside the Roman Agora.
+241|The ruins of the great building commissioned by the emperor Hadrian.
+242|It is right next to Monastiraki Square.
+243|The cemetery of ancient Athens, with remains of the city walls and their gates.
+244|It is one of the quietest sites in the centre.
+245|Huge columns of a ruined temple dedicated to Zeus.
+246|Seen together with Hadrian's Arch, next to it.
+247|Monuments
+248|A monumental gateway from Roman times, similar to a triumphal arch.
+249|It stands on the pavement: you see it without going in anywhere.
+250|The stone Roman theatre at the foot of the Acropolis, still used for performances.
+251|The best way to get in is with a performance.
+252|The ancient theatre of Athens, where works by the great Greek authors premiered.
+253|It is on the south slope of the Acropolis.
+254|The rocky outcrop where the ancient council of Athens met, now a viewpoint next to the Acropolis.
+255|The stone is very worn and slippery.
+256|The highest hill in the centre, with views of the whole city down to the sea.
+257|You go up on foot or by funicular.
+258|A wooded hill with a Roman monument and a direct view of the Acropolis.
+259|Go up at sunset.
+260|The hill where Athenians met in assembly, the cradle of democracy.
+261|Reached on foot from Thiseio.
+262|The marble stadium where the first modern Olympic Games were held, in 1896.
+263|You can walk the track.
+264|The former royal palace, now Parliament, with the Tomb of the Unknown Soldier in front.
+265|Stay to watch the changing of the guard.
+266|The central square of Athens, named after the Constitution.
+267|It is the easiest meeting point in the centre.
+268|A tiny corner of white houses and alleys on the slope of the Acropolis.
+269|Walk quietly: people live here.
+270|The old town, with narrow streets and neoclassical houses at the foot of the Acropolis.
+271|Get lost in the upper streets, which are quieter.
+272|The pedestrian street that runs along the south slope of the Acropolis.
+273|Lovely for a walk at dusk.
+274|The former palace garden, now a shady public park right in the centre.
+275|Ideal for escaping the heat.
+276|A large neoclassical palace next to the National Garden, used for ceremonies and meetings.
+277|The surroundings are pleasant for a walk.
+278|Churches and monasteries
+279|The Orthodox Cathedral of the Annunciation, known as the Metropolis.
+280|Enter with shoulders and knees covered.
+281|One of the oldest churches in continuous use in Athens, right on a shopping street.
+282|You see it as you walk along Ermou.
+283|An 11th-century Byzantine monastery with mosaics, a World Heritage Site.
+284|An Orthodox monastery on the slope of Mount Hymettus, surrounded by greenery.
+285|Greece's great archaeological museum, with pieces from prehistory to late antiquity.
+286|Give it at least half a day.
+287|Greek art from prehistory to the modern era, in the Benaki family mansion.
+288|It is on Vasilissis Sofias, near the National Garden.
+289|Museum with a large collection of antiquities from the Cyclades and Cyprus.
+290|It is small and can be visited at a relaxed pace.
+291|Museum devoted to Byzantine and Christian art, on Vasilissis Sofias Avenue.
+292|You can combine it with the War Museum next door.
+293|A small museum with pieces from Mycenae onwards, in the upper part of Plaka.
+294|Ideal for a cool break among ruins.
+295|A very good folk art museum that many people overlook.
+296|It is right in Plaka.
+297|Documents and objects from Greek history in the Old Parliament building.
+298|It is on Stadiou Street.
+299|The former gasworks turned into an industrial museum and cultural centre.
+300|Check the listings: there are often festivals.
+301|The neoclassical building of the national academy, on Panepistimiou Avenue.
+302|See it together with the university and the library, on the same block.
+303|A small museum at the port with important finds from the area.
+304|Combine it with a stroll around Zea Marina.
+305|A classic souvlaki stand in the centre, quick and friendly.
+306|For a quick bite between Syntagma and Plaka.
+307|Greek eatery next to Monastiraki Square, on Mitropoleos.
+308|It is usually very crowded: arrive early.
+309|Greek taverna on Mitropoleos, next to Monastiraki Square.
+310|Order to share.
+311|A small place in Psiri with a good selection of fish and seafood in simple dishes.
+312|Portions are generous.
+313|A restaurant and deli with specialities of the Greeks of Asia Minor.
+314|Try a sharing platter.
+315|Creative Greek cuisine in an elegant setting, on Avissinias Square.
+316|Book if you want a table upstairs.
+317|A meze place in Psiri where rebetiko is sung.
+318|Go at night, when there is music.
+319|One of the oldest tavernas in Plaka, with a terrace under a large plane tree.
+320|Ask for a table outside.
+321|Greek cuisine at the foot of the Acropolis, quieter than the places on the tourist circuit.
+322|A good option after your visit.
+323|A very traditional taverna, known for its meat with potatoes and cheese in a casserole.
+324|It is behind the Panathenaic Stadium.
+325|A long-established taverna with spacious outdoor tables.
+326|A long-standing taverna in Kolonaki, with home-style food.
+327|A very authentic taverna in Psiri, frequented by locals.
+328|Good value between what you pay and what you eat.
+329|Traditional Greek food in the centre, among the most recommended.
+330|Order the house wine.
+331|Greek village-taverna food right in the centre.
+332|It's a few blocks from Syntagma.
+333|Modern signature cuisine
+334|Greek cooking on Adrianou Street, facing the Agora.
+335|Book ahead if you want a view.
+336|Greek restaurant in Makrigianni, very close to the Acropolis.
+337|For a special dinner, book ahead.
+338|Greek-cuisine restaurant in Koukaki.
+339|Mediterranean restaurant.
+340|A no-frills taverna near the central market.
+341|Greek gastro-taverna on Syngrou Avenue.
+342|Greek taverna off the tourist trail.
+343|Eat like the locals.
+344|Japanese restaurant.
+345|Sushi bar.
+346|Good for a change from Greek food.
+347|Italian restaurant on Skoufa Street, in Kolonaki.
+348|Combine it with a shopping stroll.
+349|Mexican restaurant.
+350|For sharing among several people.
+351|Elegant Italian restaurant on Patriarchou Ioakeim.
+352|Book ahead and dress up a bit.
+353|Fine-dining restaurant in Athens.
+354|Signature Greek-cuisine restaurant.
+355|Café in upper Plaka, on Thrasyvoulou.
+356|A breather between flights of steps.
+357|Café with tables on the steps of Plaka.
+358|Try for a seat outside.
+359|Coffee shop for grabbing an iced coffee, very popular in Greece.
+360|Order a freddo.
+361|Coffee shop in the centre.
+362|For a quick coffee on the go.
+363|Ice cream and sweets
+364|Ice cream shop on Makrigianni Street, near the Acropolis Museum.
+365|Ideal after walking in the sun.
+366|Frozen yogurt on the Dionysiou Areopagitou pedestrian street.
+367|Add some honey.
+368|Ice cream shop on Mitropoleos.
+369|Try a couple of flavours.
+370|Ice cream shop in Psiri.
+371|For eating as you walk.
+372|Greek food stall on Kriezi Street.
+373|For eating standing up.
+374|Souvlaki shop on Gennaiou Kolokotroni.
+375|Order it with tzatziki.
+376|Bars and kafeneia
+377|A bar in Plaka, in the most walked part of the old town.
+378|A good stop for a drink.
+379|Cocktails and wine
+380|A cocktail bar in the centre, on Praxitelous.
+381|Arrive early to get a seat.
+382|A Psiri bar specialising in rum.
+383|Ask the bartender.
+384|Bar on Kolokotroni Street, a lively nightlife area.
+385|Carry on the night along the same street.
+386|Bar in Psiri.
+387|Pair it with a meze dinner.
+388|Irish pub near Monastiraki.
+389|A good choice for watching a match.
+390|Beer and burger bar.
+391|Try a Greek beer.
+392|Wine bistro.
+393|Order Greek wines by the glass.
+394|Wine bar in Koukaki.
+395|Order a glass of a local grape.
+396|Rooftops and streets for going out
+397|Rooftop bar on a building on Ermou.
+398|Rooftop bar on Apollonos Street.
+399|Book a table at the edge.
+400|The rooftop restaurant and bar of the Grande Bretagne hotel, facing Syntagma.
+401|Book ahead and mind your outfit: it's elegant.
+402|Venue for rebetiko and Greek popular music in Exarchia.
+403|A small Greek music venue in Plaka.
+404|Sit close to hear well.
+405|The district of tavernas, bars and live music, great for wandering without a plan.
+406|Stroll and choose by the atmosphere.
+407|The square with a view of the illuminated Acropolis, always buzzing.
+408|Watch your phone in the crowd.
+409|The bar area around the old gasworks.
+410|Combine it with a visit to Technopolis.
+411|Nightclub on Panepistimiou Avenue.
+412|They often check your outfit at the door.
+413|A kafeneio, the traditional Greek café that also serves drinks.
+414|For an unhurried chat.
+415|Cooperative kafeneio in Thiseio.
+416|Order a nibble with your drink.
+417|A traditional-style kafeneio near Psiri.
+418|Try Greek coffee.
+419|Night spot on Zoodochou Pigis Street.
+420|Seaside restaurant and club in Varkiza, a classic of summer nights.
+421|Book a table well ahead and check whether it's open for the season.
+422|The city's official guide programme: a volunteer local shows you their Athens.
+423|Sign up in advance on the official website.
+424|Guided walk through the centre with no fixed price, tips only.
+425|Book your spot on their website and bring something for the tip.
+426|Small-group tours of the monuments and of present-day Athens.
+427|Choose the route and language before booking.
+428|small groups
+429|Tours led by locals, with outings around the city and beyond.
+430|Check out the food and neighbourhood experiences.
+431|By bike, bus, air and tailor-made
+432|Bike tours around Athens and its surroundings.
+433|Wear closed shoes and bring water.
+434|The hop-on hop-off sightseeing bus with audio guide.
+435|Useful for getting your bearings on day one.
+436|Operator with guided trips to sites and to the islands.
+437|Compare what each trip includes.
+438|Private helicopter flights over Athens, plus transfers.
+439|Flights are in daytime: book ahead.
+440|Private tours by car with driver around Athens and Greece.
+441|Agree the route and what's included beforehand.
+442|Another agency for private tours and transfers from the airport or port.
+443|Ask for the quote in writing.
+444|Free tour, once a month, of the machinery of the old gasworks, inside Technopolis.
+445|The visit is in Greek: confirm the date before going.
+446|Tourist road train circling the centre and Plaka, with commentary in Greek and English.
+447|Confirm the departure point on their website.
+448|Self-paced tour of ancient Athens, with an audio guide on your phone in English, German or Polish.
+449|Download the tour before setting out and bring earphones.
+450|at your own pace
+451|Self-guided walks with phone audio that shows you the way.
+452|Choose the route and language before buying.
+453|Ancient sites
+454|The Temple of Poseidon on a headland at the southern tip of Attica.
+455|Sunset is the big draw: bring a layer, it's windy.
+456|The sanctuary where the famous oracle was consulted.
+457|It's a long day from Athens.
+458|The archaeological site of ancient Mycenae, in the Peloponnese.
+459|Often combined with Epidaurus or Nafplio.
+460|The ancient city on the Saronic Gulf, known for its sanctuary and theatre.
+461|In summer there are performances in the ancient theatre.
+462|The ruins of one of the great Greek cities, on the isthmus.
+463|Combine it with a stop at the canal.
+464|The village of the famous battle that gave the race its name.
+465|It's in the northeast of Attica.
+466|Nature and beaches
+467|The narrow, deep cut linking two gulfs, completed in 1893.
+468|You view it from the bridges.
+469|The wooded mountain north of Athens, with trails and gorges.
+470|Bring water and check the wildfire risk in summer.
+471|A brackish lake fed by underground waters, at the foot of Hymettus.
+472|Bring a towel and flip-flops.
+473|swimming
+474|The coastal suburb of the Athenian Riviera, with beaches and a promenade.
+475|Bring sunscreen and water.
+476|A coastal town in the Peloponnese, very touristy and lovely to stroll.
+477|Ideal for an overnight stay.
+478|Monasteries built on top of enormous rock pillars.
+479|It's far away: consider spending a night.
+480|Island in the Saronic Gulf, with a harbour of stone houses.
+481|Reached by boat from Piraeus.
+482|The Saronic island closest to hand from Athens.
+483|Can be done as a day trip.
+484|A small island separated from the Peloponnese by a narrow channel.
+485|Check the boats from Piraeus.
+486|One of the islands of the Saronic Gulf.
+487|Better with an overnight stay.
+488|One-day cruise to Hydra, Poros and Aegina, with a VIP option.
+489|Leaves from the port: confirm the pier.
+490|Private air transfer for a day trip to an island.
+491|It depends on the wind and the light.
+492|Trip by car with a driver to the ancient sites outside Athens.
+493|Admission tickets are usually paid separately.
+494|Classic backpacker hostel with 24-hour reception.
+495|Book early in summer.
+496|Simple accommodation right in Plaka.
+497|Ask for a room facing the courtyard.
+498|Budget hostel.
+499|Check the reviews about the room.
+500|Hostel on Ermou Street.
+501|Well located for getting around on foot.
+502|Two-star hotel near Omonia.
+503|At night, come back along busy streets.
+504|Two-star hotel on Evripidou Street.
+505|Market area: noisy during the day.
+506|Mid-range hotels
+507|Three-star hotel on Apollonos, between Syntagma and Plaka.
+508|Three-star hotel on Apollonos Street.
+509|Very handy for getting around on foot.
+510|Three-star hotel next to Psiri and Thiseio.
+511|The area has nightlife.
+512|Three-star hotel on Nikis Street.
+513|It's close to Syntagma.
+514|Superior and luxury hotels
+515|Four-star hotel opposite the National Garden.
+516|Ask for a park view.
+517|Four-star boutique hotel, close to shopping and sights.
+518|It has few rooms: book ahead.
+519|Four-star hotel on Panepistimiou.
+520|Well connected by metro.
+521|The historic luxury hotel facing Syntagma Square.
+522|Even if you don't sleep there, go up to the rooftop terrace.
+523|Luxury hotel on Syntagma, with some rooms looking onto the Acropolis.
+524|Ask for that view when booking.
+525|Large luxury hotel south of Kolonaki, with one of the biggest pools in the city.
+526|Check the off-season deals.
+527|Five-star hotel on Vasileos Alexandrou.
+528|The open-air market on Ifaistou Street, with antiques and souvenirs.
+529|Take a good look before buying.
+530|The great food market on Athinas Street.
+531|The shopping street running from Syntagma to Kerameikos.
+532|Much of it is pedestrianized.
+533|The laiki, a neighborhood fruit and vegetable market, in Exarchia.
+534|Find out which day it is held.
+535|The períptero is the Greek sidewalk kiosk, which sorts you out with water, sweets and other urgent needs.
+536|Watch out: prices vary a lot by area.
+537|Chain kiosk, the modern version of the sidewalk períptero.
+538|Handy for water and a quick bite.
+539|Convenience shop on Mitropoleos Street, like a large períptero.
+540|For shopping between visits.
+541|Neighborhood mini-market, the complement to the períptero.
+542|Good for breakfast in your apartment.
+543|Local grocery shop, like the períptera in the area.
+544|Supermarket of one of the Greek chains, on Athinas Street.
+545|City supermarket of the AB chain.
+546|Good for water and travel food.
+547|Supermarket in Koukaki.
+548|Handy if you're staying in the neighborhood.
+549|Supermarket of the AB Vassilopoulos chain.
+550|Good section of Greek products.
+551|Discount supermarket near the Archaeological Museum.
+552|For saving on the basics.
+553|Large Greek store with perfumery and more, on Ermou.
+554|Go up to the upper floors.
+555|The big department store on Panepistimiou Avenue.
+556|Good for escaping the heat.
+557|Shopping center in Marousi with luxury brands, cafés and restaurants.
+558|It's far from the center.
+559|Greek products, jewelry and antiques
+560|Store of the Greek cosmetics brand.
+561|A nice gift that's light to carry.
+562|Greek design shop on Adrianou Street.
+563|For souvenirs with a difference.
+564|Workshop making custom leather sandals.
+565|Try them on and ask for adjustments.
+566|Wine shop on Kriezotou Street.
+567|Ask them to pack the bottle for you.
+568|Bookshop on Stadiou Street.
+569|Check the foreign-language section.
+570|Bookshop on Asklipiou Street, near the university.
+571|Ask about maps and books in other languages.
+572|Antiques shop in Monastiraki.
+573|There are rules for taking antiques out of the country: ask.
+574|Greek jeweler on Panepistimiou.
+575|The family behind the brand also has a jewelry museum in Makrigianni.
+576|Classic Greek jeweler on Panepistimiou.
+577|Look at the museum-inspired pieces.
+578|Outdoors and climbing
+579|Rock climbing area on the Philopappos hills.
+580|Bring your own gear and don't climb without experience.
+581|Beaches and swimming
+582|City beach in Piraeus.
+583|For a quick dip.
+584|Small beach in Piraeus, next to the marina.
+585|Bring footwear for the stones.
+586|A large park near the Archaeological Museum, for walking or running.
+587|Outdoor pool in Goudi.
+588|Ask beforehand what paperwork they require.
+589|Municipal pool in Piraeus.
+590|Ask beforehand whether visitors are admitted.
+591|Municipal pool next to the Kallithea sports park.
+592|Bouldering gym.
+593|Rent climbing shoes on site.
+594|Climbing gym in the Olympic complex.
+595|Confirm how to book before going.
+596|Golf, water sports and stadiums
+597|Golf course near the sea, in Glyfada.
+598|Book your tee time and ask about club rental.
+599|Guided sea kayak outings.
+600|Confirm the meeting point; it changes from trip to trip.
+601|Olympiacos's stadium, in Piraeus.
+602|Buy tickets through official channels.
+603|The main stadium of the Olympic complex, in Marousi.
+604|Check whether there's a match or concert during your trip.
+605|Sailboat rental for cruising around Greece, with or without crew.
+606|Without a skipper you need a boating license.
+607|Boat charter in Greece, with or without crew.
+608|Book far in advance in summer.
+609|Diving school in Kallithea, with courses for all levels and accompanied dives.
+610|After diving, wait at least half a day before flying.
+611|Diving school with courses for earning your first diver certification.
+612|The course takes several days.
+613|Open-air cinema
+614|Summer cinema in Plaka.
+615|Summer cinema with the Acropolis close by, in Thiseio.
+616|Choose a seat facing the hill.
+617|Summer cinema on Dexameni Square in Kolonaki.
+618|Ask what language the screening is in.
+619|Theater, music and casino
+620|Open-air theater for traditional Greek dances, on Philopappos.
+621|Bring a light jacket.
+622|The National Theatre in its neoclassical building on Agiou Konstantinou.
+623|Ask about performances with subtitles.
+624|The Athens concert hall, which hosts artists from all over the world.
+625|Book the big names early.
+626|Performance venue on Voukourestiou Street.
+627|Parks, kids and relaxation
+628|Complex with a park, library and opera house, with a terrace looking all the way to the Acropolis.
+629|Ideal to visit with kids at sunset.
+630|Fun on a rainy day.
+631|The digital planetarium of the Eugenides Foundation.
+632|Check the language of the show.
+633|The Spata zoo, with more than 200 species.
+634|Set aside several hours.
+635|The mountain casino, on Parnitha.
+636|ID and smart dress are required.
+637|Summer cinema in the Zappeion gardens.
+638|Arrive a little early to pick your spot.
+639|Traditional Turkish bath in the center.
+640|Book your slot on their website.
+641|Seafront park in Paleo Faliro, with playgrounds and paths for walking or cycling.
+642|Combine it with a stroll around Flisvos marina.
+643|A large botanical garden in Haidari, with lots of Greek flora.
+644|It's far from the center: factor in travel time.
+645|Visit to the National Observatory museum and, if the sky cooperates, telescope observation.
+646|There are time slots in Greek and in English: book ahead.
+647|The National Observatory's visitor center on Mount Penteli.
+648|Check the visit schedule and book ahead.
+649|The spa of the historic hotel on Syntagma Square, with indoor pool and steam bath.
+650|Book your treatment in advance.
+651|Resort spa on the Vouliagmeni peninsula, with treatments and hydrotherapy.
+652|Ask whether they accept non-staying visitors.
+653|Athens
+654|Tours and experiences
+655|Hostels and hotels
+656|Check that there's a metro station nearby.
+657|For a day trip.
+658|The essentials if you only have one day.
+659|Day 1 · morning
+660|Day 1 · afternoon
+661|Day 1 · evening
+662|Day 2 · morning
+663|Day 2 · afternoon
+664|Day 2 · sunset
+665|Day 3 · morning
+666|Day 3 · afternoon
+667|The best without paying for tickets.
+668|A day designed for kids.
+669|How to pay
+670|Metro
+671|Three lines
+672|Pickpockets
+673|Buses
+674|Taxi
+675|Emergencies (single European number)
+676|Police
+677|Ambulance
+678|Most common: pickpockets
+679|Travel with insurance that covers medical care.
+680|Euro (EUR).
+681|Climate and water
+682|Summer
+683|230 V, type C and F plugs.
+684|Official website
+685|If the ATM or card reader offers to charge you in your own currency, choose to pay in euros.
+686|Tickets, passes and getting around
+687|Tickets and passes
+688|Metro lines
+689|Hertz
+690|Avis
+691|Budget
+692|Sixt
+693|For eating out
+694|To translate
+695|To talk with people who don't speak your language: it translates what you say, texts and signs with the camera.
+696|⭐ Highlights of the week. Check their page before going.
+697|To ask if they speak English
+698|To ask for the bill
+699|To say goodbye
+700|Tourist information
+701|Hospitals
+702|Consulates
+703|Airports and stations
+704|In an emergency call 112.
+705|Peru · Embassy and consular section
+706|Uruguay · Embassy and consular section
+707|Emergencies: 112
+708|Single European number.
+709|Convenience store
+710|Kiosk
+711|Archaeological sites
+712|Museum buff
+713|Type C or F plug adapter (230 V)
+714|Buy a travel eSIM or activate roaming
+715|Download this guide before leaving
+716|City classics
+717|Viewpoints
+718|Day trips
+719|Before Lent
+720|March 25
+721|Independence Day
+722|15 August
+723|Words you will see
+724|Entrance and exit.
+725|Pharmacy.
+726|Travel with insurance that covers medical care abroad.
+727|The guide includes verified places, each one located on the map.
+728|We use levels ($ to $$$$) instead of amounts because prices change often. In many places the level is an estimate, and this is stated.
+729|Squares and walks
+730|Confirm the visiting days before going.
+731|Combine it with a hike.
+732|Usually closed on Sundays.
+733|It has tables inside and out.
+734|Booking is advisable.
+735|Go at midday.
+736|Good for going in a group.
+737|Book well in advance.
+738|It's for a special occasion.
+739|Cafés
+740|Go at sunset.
+741|Music and nightclubs
+742|The night starts late.
+743|Guided tours
+744|on foot
+745|mountain
+746|Islands and villages
+747|Hostels and budget stays
+748|two stars
+749|Ask about the terrace.
+750|three stars
+751|four stars
+752|five stars
+753|Markets and streets
+754|Go early.
+755|Carry small cash.
+756|Bring your own bag.
+757|Shops and bookshops
+758|Better by day.
+759|Bring a swimming cap.
+760|Open in the warm season.
+761|Check what's on.
+762|Rooms of optical illusions for playing and taking photos.

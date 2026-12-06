@@ -544,7 +544,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Llevá el pasaporte: se cruza la frontera.": "请携带护照：会跨越国境。",
 "Torres de arenisca, bosques y castillos para caminar.": "砂岩石柱、森林与城堡，适合徒步。",
 "Con auto o tour se aprovecha mejor.": "自驾或跟团游览更尽兴。",
-"Excursiones guiadas": "导览一日游",
 "Excursión de día completo con guía y traslado desde Praga.": "从布拉格出发的全天游，含导游和接送。",
 "Confirmá qué entradas incluye.": "请确认包含哪些门票。",
 "tour de día": "一日游",
