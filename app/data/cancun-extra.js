@@ -50,9 +50,9 @@ window.CITY_EXTRA.cancun = {
 
   /* Colecciones del inicio: cada una es un filtro de Explorar. */
   collections: [
-    { name: "Imperdibles", icon: "🏛️", filter: { q: "imperdible" }, cover: "playa-delfines" },
+    { name: "Imperdibles", icon: "🏛️", filter: { q: "imperdible" }, cover: "faro-de-punta-cancun" },
     { name: "Sitios mayas", icon: "🗿", filter: { cat: "ver", sub: "Sitios mayas" }, cover: "zona-arqueologica-el-rey" },
-    { name: "Cenotes", icon: "💧", filter: { q: "cenote" }, cover: "gran-cenote" },
+    { name: "Cenotes", icon: "💧", filter: { q: "cenote" }, cover: "cenote-zaci" },
     { name: "Islas y pueblos", icon: "⛴️", filter: { cat: "escapadas", sub: "Islas y pueblos" }, cover: "isla-mujeres" },
     { name: "Buceo y snorkel", icon: "🤿", filter: { q: "snorkel" } },
     { name: "Mercados", icon: "🧺", filter: { cat: "compras", sub: "Mercados y artesanías" }, cover: "mercado-28" },
@@ -115,5 +115,33 @@ window.CITY_EXTRA.cancun = {
     "Ferry": [["Puerto Juárez", 21.18374, -86.80695], ["Isla Mujeres", 21.25415, -86.74674], ["El Embarcadero", 21.14451, -86.78799], ["Playa Tortugas", 21.14025, -86.76869], ["Playa Caracol", 21.13820, -86.74602]]
   },
   photos: {
+    "zona-arqueologica-el-rey": "f/f7/CancunRuins2002.jpg",
+    "museo-maya-de-cancun-y-san-miguelito": "3/35/Museo_Maya_de_Cancun.jpg",
+    "yamil-lu-um": "7/7d/Yamiluum1.JPG",
+    "sitio-arqueologico-el-meco": "b/b7/El_Meco_Site_Cancun,_Mexico_(8950893633).jpg",
+    "faro-de-punta-cancun": "c/c7/Punta_Cancun_-_panoramio.jpg",
+    "zona-arqueologica-de-tulum": "7/76/Tulum_2006_2.jpg",
+    "chichen-itza": "5/51/Chichen_Itza_3.jpg",
+    "ek-balam": "0/07/Ekbalam-Wall-Round-Building.png",
+    "muyil": "2/27/Muyil1.jpg",
+    "isla-mujeres": "3/3f/Mexico-12-06-07_057.jpg",
+    "valladolid": "6/63/Valladolid_iglesia_2.jpg",
+    "izamal": "3/39/Izamal,_Yucatán_(72).jpg",
+    "merida": "d/d7/Merida-cathedral.jpg",
+    "akumal": "0/07/Akumal_Half-moon_Bay-27527-2.jpg",
+    "xel-ha": "5/55/Xel-ha-inlet.jpg",
+    "xcaret": "0/00/Xcaret_Mayan_Ruins.jpg",
+    "cenote-ik-kil": "2/22/Cenote-ik-kil.png",
+    "cenote-zaci": "a/a2/Cenote_Zací_03.jpg",
+    "mercado-28": "5/56/Mercado_28,_Cancún_2014.jpg",
+    "plaza-las-americas": "8/8c/7,_77503_Cancún,_Q.R.,_Mexico_-_panoramio_(14).jpg",
+    "playa-paraiso": "9/90/Playa_Paraiso,_Tulum_QR_Oct_2023.jpg",
+    "cenote-calavera": "7/7a/Cenote_Calavera.jpg",
+    "casa-cenote": "5/50/Casa_Cenote_in_Mexico_(42877772324).jpg",
+    "coba": "5/5a/Coba1.jpg",
+    "isla-contoy": "0/00/IslaContoy-PeterMaas.JPG",
+    "reserva-de-sian-ka-an": "c/c5/Biósfera_de_Sian_Kaan_Quintana_Roo.JPG",
+    "holbox": "1/18/Isla_Hol-Box.jpeg",
+    "museo-subacuatico-de-arte": "7/78/Dream_Collector_(13752570444).jpg",
   }
 };
