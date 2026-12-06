@@ -211,7 +211,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Una antigua casona de aspecto colonial en una esquina tranquila del centro.": "中心部の静かな角に立つ、植民地風の古い邸宅。",
 "Pasá de camino al Mercado Central.": "中央市場へ向かう途中に立ち寄って。",
 "Una casa que fue centro de detención de la dictadura, hoy sitio de memoria.": "独裁政権の拘禁施設だった家。現在は記憶の場となっている。",
-"Preguntá por las visitas guiadas.": "ガイドツアーについて問い合わせて。",
 "Un parque de la memoria en el lugar de un antiguo centro de detención.": "かつての拘禁施設の跡地にある記憶の公園。",
 "Queda alejado: calculá el viaje.": "遠いので移動時間を見込んで。",
 "La antigua estación de trenes convertida en centro cultural.": "旧鉄道駅を改装した文化センター。",

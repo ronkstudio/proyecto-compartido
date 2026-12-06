@@ -133,7 +133,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Las farmacias tienen una cruz verde. Urgencias: 112 o 15.": "药店有绿色十字标志。急救：112或15。",
 "Al entrar a cualquier negocio se dice \"Bonjour\" (o \"Bonsoir\" a la noche), y \"Merci, au revoir\" al irte. Es muy mal visto no saludar.": "进任何店都要说\"Bonjour\"（晚上说\"Bonsoir\"），离开时说\"Merci, au revoir\"。不打招呼被认为很失礼。",
 "Esperá a que te ubiquen. La cuenta no la traen solos: pedila con \"L'addition, s'il vous plaît\".": "等服务员安排座位。账单不会主动送来：要说\"L'addition, s'il vous plaît\"。",
-"Tono": "音量",
 "Se habla bajo en el transporte y en los restaurantes.": "在公共交通和餐厅里说话要轻声。",
 "Croissant y pain au chocolat, la baguette, el croque-monsieur, el steak frites, quesos, crêpes, macarons y el vino de la casa.": "可颂和巧克力面包、法棍、火腿奶酪三明治、牛排薯条、奶酪、可丽饼、马卡龙和餐厅自酿酒。",
 "3 parques o jardines": "3个公园或花园",

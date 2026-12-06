@@ -126,7 +126,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "En la parada, hacé seña con la mano para que pare; para bajarte, tocá el timbre.": "バス停では手を挙げて止める。降りるときは降車ボタンを押す。",
 "Estaciones de larga distancia": "長距離列車の駅",
 "King's Cross y St Pancras (al norte y el Eurostar), Paddington (al oeste: Oxford, Bath, Windsor), Waterloo (al sudoeste), Victoria y London Bridge (al sur, a Brighton) y Euston (a Liverpool y Manchester).": "キングス・クロスとセント・パンクラス（北方面とユーロスター）、パディントン（西方面：オックスフォード、バース、ウィンザー）、ウォータールー（南西方面）、ヴィクトリアとロンドン・ブリッジ（南方面、ブライトンへ）、ユーストン（リバプール、マンチェスターへ）。",
-"Comprá antes": "早めに購入",
 "Los pasajes de tren comprados con anticipación salen mucho más baratos que el mismo día.": "鉄道の切符は事前に買うと当日よりずっと安い。",
 "El tren bajo el Canal de la Mancha sale de St Pancras, a París y Bruselas. Llegá con tiempo: hay control de pasaportes.": "英仏海峡トンネルを通る列車はセント・パンクラスから出発し、パリとブリュッセルへ行く。パスポート審査があるので早めに。",
 "Barcos por el Támesis": "テムズ川の船",

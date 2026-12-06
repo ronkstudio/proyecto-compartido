@@ -56,7 +56,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El mercado de fin de semana, los parques del norte, el museo MOCA, el monumento de la Victoria, los cafés de Ari y, más al este, la zona de Ratchada con el Centro Cultural y la calle de boliches RCA.": "週末市場、北部の公園、MOCA美術館、戦勝記念塔、アーリーのカフェ、さらに東には文化センターとクラブ街RCAのあるラチャダー地区。",
 "Para visitar; está bien conectado con el tren aéreo y el metro.": "観光向き。スカイトレインと地下鉄で行きやすい。",
 "Bangkok en 1 día": "バンコク1日プラン",
-"Hombros y rodillas tapados.": "肩と膝を隠すこと。",
 "Para almorzar cerca de Wat Pho.": "ワット・ポー近くでランチ。",
 "Cruzá en el barquito.": "渡し船で渡ろう。",
 "A cenar en los puestos de Chinatown.": "チャイナタウンの屋台で夕食。",

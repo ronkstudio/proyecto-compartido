@@ -133,7 +133,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Las farmacias tienen una cruz verde. Urgencias: 112 o 15.": "Apotheken haben ein grünes Kreuz. Notfälle: 112 oder 15.",
 "Al entrar a cualquier negocio se dice \"Bonjour\" (o \"Bonsoir\" a la noche), y \"Merci, au revoir\" al irte. Es muy mal visto no saludar.": "Beim Betreten eines Geschäfts sagt man „Bonjour\" (abends „Bonsoir\") und beim Gehen „Merci, au revoir\". Nicht zu grüßen gilt als sehr unhöflich.",
 "Esperá a que te ubiquen. La cuenta no la traen solos: pedila con \"L'addition, s'il vous plaît\".": "Warte, bis man dir einen Platz zuweist. Die Rechnung kommt nicht von selbst: Frag mit „L'addition, s'il vous plaît\".",
-"Tono": "Lautstärke",
 "Se habla bajo en el transporte y en los restaurantes.": "In Verkehrsmitteln und Restaurants spricht man leise.",
 "Croissant y pain au chocolat, la baguette, el croque-monsieur, el steak frites, quesos, crêpes, macarons y el vino de la casa.": "Croissant und Pain au chocolat, Baguette, Croque-monsieur, Steak frites, Käse, Crêpes, Macarons und der Hauswein.",
 "3 parques o jardines": "3 Parks oder Gärten",

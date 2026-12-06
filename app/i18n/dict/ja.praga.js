@@ -347,7 +347,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Llevá calzado cómodo: es grande y tiene subidas.": "広くて坂があるので、歩きやすい靴で。",
 "Troja": "トロヤ",
 "Un palacio barroco con jardín y esculturas, frente al zoológico.": "動物園の向かいにある、庭園と彫刻のあるバロック宮殿。",
-"Abre en temporada.": "季節営業です。",
 "Jardines al aire libre, un jardín japonés, viñedo e invernadero tropical.": "屋外庭園、日本庭園、ブドウ畑、熱帯温室があります。",
 "Combinalo con el zoológico.": "動物園とあわせてどうぞ。",
 "Un cementerio arbolado donde está la tumba de Franz Kafka.": "フランツ・カフカの墓がある木立に囲まれた墓地。",

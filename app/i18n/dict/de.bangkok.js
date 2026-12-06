@@ -56,7 +56,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El mercado de fin de semana, los parques del norte, el museo MOCA, el monumento de la Victoria, los cafés de Ari y, más al este, la zona de Ratchada con el Centro Cultural y la calle de boliches RCA.": "Der Wochenendmarkt, die Parks im Norden, das MOCA-Museum, das Siegesdenkmal, die Cafés von Ari und weiter östlich die Gegend um Ratchada mit dem Kulturzentrum und der Clubstraße RCA.",
 "Para visitar; está bien conectado con el tren aéreo y el metro.": "Zum Besuchen; gut mit Skytrain und U-Bahn angebunden.",
 "Bangkok en 1 día": "Bangkok an 1 Tag",
-"Hombros y rodillas tapados.": "Schultern und Knie bedeckt.",
 "Para almorzar cerca de Wat Pho.": "Zum Mittagessen in der Nähe von Wat Pho.",
 "Cruzá en el barquito.": "Setz mit der kleinen Fähre über.",
 "A cenar en los puestos de Chinatown.": "Abendessen an den Ständen von Chinatown.",

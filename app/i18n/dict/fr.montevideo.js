@@ -265,7 +265,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Chivitos y pizza en Punta Carretas.": "Chivitos et pizza à Punta Carretas.",
 "Buena opción antes del cine.": "Bonne option avant le cinéma.",
 "Hamburguesas de barrio.": "Hamburgers de quartier.",
-"Sirve para un almuerzo rápido.": "Pratique pour un déjeuner rapide.",
 "Pizzería y minutas cerca del Parque Rodó.": "Pizzeria et petits plats près du Parque Rodó.",
 "Pedí pizza con fainá.": "Commandez une pizza avec de la fainá (galette de pois chiches).",
 "Café y hamburguesas cerca de Tres Cruces.": "Café et hamburgers près de Tres Cruces.",

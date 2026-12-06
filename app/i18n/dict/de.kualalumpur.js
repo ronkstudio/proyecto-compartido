@@ -620,7 +620,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Andá de día y con compañía.": "Geh bei Tageslicht und nicht allein.",
 "Golf y aventura": "Golf und Abenteuer",
 "El club de golf histórico de la ciudad.": "Der traditionsreiche Golfclub der Stadt.",
-"Preguntá las condiciones para visitantes.": "Frag nach den Bedingungen für Gäste.",
 "Un club de golf y campo en Bukit Kiara.": "Ein Golf- und Country-Club in Bukit Kiara.",
 "Se reserva el turno de salida antes.": "Die Abschlagzeit wird im Voraus reserviert.",
 "Canchas de golf conocidas cerca del aeropuerto de Subang.": "Bekannte Golfplätze nahe dem Flughafen Subang.",

@@ -1,0 +1,841 @@
+1|Venedig
+2|Kanäle, Paläste, Bacari und die Inseln der Lagune
+3|San Marco, Museen, Paläste, Kirchen und Brücken
+4|Cicchetti, Fisch, Eis und Cafés
+5|Spritz, Weinbars und Musik
+6|Rundgänge, Fahrten auf dem Wasser und Workshops
+7|Inseln, Städte im Veneto und Berge
+8|Glas, Masken, Spitze, Kioske und Supermärkte
+9|Rudern, Strände, Parks und Stadien
+10|Oper, Konzerte, Kino und Ausstellungen
+11|Der Platz, die Basilika, der Palazzo Ducale und La Fenice.
+12|Alles in der Nähe; es ist die teuerste und vollste Gegend.
+13|Vom Arsenale zum Leben im Viertel
+14|Die Riva, das Arsenale, die Biennale und die Via Garibaldi.
+15|Je weiter östlich, desto ruhiger.
+16|Das Ghetto und die langen Kanäle
+17|Der Bahnhof, das Ghetto, die Strada Nova und die Misericordia.
+18|San Polo und Santa Croce
+19|Rialto, Markt und Bacari
+20|Der Rialto-Markt, die Frari und Piazzale Roma.
+21|Zentral und praktisch, wenn man mit Koffern von Piazzale Roma kommt.
+22|Kunst und Studierende
+23|Die Accademia, die Salute, die Zattere und der Campo Santa Margherita.
+24|Mit Flair; in der Nähe von Santa Margherita kann es laut sein.
+25|Giudecca und San Giorgio
+26|Venedig von gegenüber
+27|Die Giudecca, der Redentore und die Insel San Giorgio.
+28|Ruhig; du bist auf das Vaporetto angewiesen.
+29|Lido
+30|Die Strandinsel
+31|Strände, das Filmfestival und Straßen mit Autos und Fahrrädern.
+32|Gut im Sommer.
+33|Murano, Burano und Torcello
+34|Glas, Spitze und Mosaike
+35|Die Inseln der nördlichen Lagune.
+36|Für einen Tagesausflug oder eine sehr ruhige Nacht.
+37|Festland und die Certosa
+38|Mestre und die weniger besuchten Inseln.
+39|Mestre ist günstiger; prüf die Verbindung mit Zug oder Bus.
+40|Außerhalb von Venedig
+41|Das Veneto als Tagesausflug
+42|Padua, Verona, Vicenza, Treviso, die Dolomiten und mehr.
+43|Für einen Tagesausflug.
+44|Venedig in 1 Tag
+45|Venedig gratis
+46|Den ganzen Canal Grande entlang, von Piazzale Roma zum Lido
+47|Piazzale Roma, Bahnhof, Rialto, San Marco, Lido
+48|Die schnelle Route über den Canal Grande und den Giudecca-Kanal
+49|San Zaccaria, Giudecca, Zattere, Bahnhof, Rialto
+50|Autofrei
+51|Die Altstadt erkundet man zu Fuß, mit vielen Brücken mit Stufen.
+52|Sich zu verlaufen ist normal
+53|Folge den Schildern mit "Per Rialto", "Per San Marco" oder "Per Ferrovia".
+54|Tageskarten
+55|Es gibt Einzeltickets und Karten für einen oder mehrere Tage: Wenn du öfter einsteigst, lohnt sich die Karte.
+56|Halte das Ticket vor dem Einsteigen an das Lesegerät; ohne Ticket gibt es eine Strafe.
+57|Vaporetto
+58|Der Bus auf dem Wasser
+59|Die Boote von ACTV verbinden das Zentrum und die Inseln. Die Routen ändern sich oft: Schau auf das Schild an der Haltestelle.
+60|Zu den Inseln
+61|Von Fondamente Nove fahren Boote nach Murano und Burano.
+62|Marco Polo (VCE)
+63|Auf dem Festland: Man fährt mit dem Bus zur Piazzale Roma oder mit dem Boot von Alilaguna.
+64|Treviso (TSF)
+65|Weiter weg; es gibt Busse nach Venedig.
+66|Santa Lucia
+67|Der Bahnhof am Canal Grande mit Zügen in ganz Italien. Nicht mit Venezia Mestre auf dem Festland verwechseln.
+68|Gondeln und Wassertaxis
+69|Gondel
+70|Das ist eine Rundfahrt, kein Verkehrsmittel: Klär Preis und Dauer vor dem Einsteigen.
+71|Wassertaxi
+72|Private Motorboote, bequem, aber teuer.
+73|Autos
+74|Sie kommen nur bis Piazzale Roma und Tronchetto, wo es Parkplätze gibt.
+75|In der historischen Stadt ist Radfahren verboten. Auf dem Lido ist es erlaubt.
+76|Sie sind dort aktiv, wo sich viele drängen, etwa auf Brücken, in engen Gassen und auf vollen Booten.
+77|Acqua alta
+78|Im Herbst und Winter kann die Flut Teile der Stadt überschwemmen. Schau dir die Gezeitenvorhersage an.
+79|Geh nicht nah am Kanalrand, wenn das Wasser das Ufer bedeckt.
+80|Die Stadt ist ziemlich sicher, aber auf Plätzen, wo man sich zum Trinken trifft, kann es zu Schlägereien kommen.
+81|Geh vorsichtig: Manche Ufer haben kein Geländer und Stufen sind rutschig.
+82|Essen wie die Venezianer
+83|Cicchetti
+84|Häppchen, die man im Stehen in den Bacari isst, mit einem kleinen Glas Wein (ombra).
+85|Spritz und Bellini
+86|Der Alltagsdrink und der mit Pfirsich und Prosecco.
+87|Im Stehen an der Theke ist es meist deutlich günstiger als im Sitzen.
+88|Rund um San Marco und Rialto steigen die Preise: Schau in die Karte, bevor du dich setzt.
+89|Tagesbesucher
+90|An manchen Terminen muss man Eintritt zahlen oder sich vorher registrieren. Schau vor der Reise auf die offizielle Website.
+91|Nicht sitzen, wo es verboten ist
+92|In San Marco darf man sich nicht zum Essen auf den Boden oder auf Stufen setzen.
+93|Heiß und schwül.
+94|Kalt, feucht und neblig.
+95|Leitungswasser ist trinkbar und auf vielen Plätzen gibt es Brunnen.
+96|Venezianischer Pass
+97|Markiere die Orte, die du kennst, und sammle Stempel: Kirchen, Bacari, Inseln, Viertel-Entdecker…
+98|Venezianische Spätnacht
+99|Keine Haltestelle der Linien 1 und 2 in der Nähe: besser zu Fuß
+100|Was suchst du? Cicchetti, Gondel, Museum, Murano…
+101|Z. B.: San Marco, Rialto, Accademia…
+102|Z. B.: Rialto, Ghetto, Bahnhof…
+103|Bis ins Zentrum (San Marco)
+104|Vom Flughafen Marco Polo (VCE)
+105|Vom Flughafen Treviso (TSF)
+106|Alilaguna: Boot vom Flughafen
+107|ATVO: Bus vom Flughafen zur Piazzale Roma
+108|ACTV: Busse und Vaporetti
+109|Offizielle Website des öffentlichen Verkehrs
+110|Von Marco Polo fährt man mit dem Bus zur Piazzale Roma oder mit dem Boot direkt in die Lagune.
+111|Das Taxi auf der Straße fährt nur bis Piazzale Roma: Danach geht es zu Fuß oder per Boot weiter.
+112|Wenn du mit Koffern reist, denk bei der Wahl der Unterkunft an die Brücken.
+113|Offizielle Website von Venezia Unica
+114|Vaporetto-Linien
+115|Wenn du mehrere Boote nimmst, lohnt sich eine Tageskarte.
+116|Entwerte das Ticket, bevor du ins Vaporetto steigst.
+117|Zu Fuß, Vaporetto und Brücken
+118|In Venedig fährt man nicht Auto: Es nützt, um das Veneto ab Piazzale Roma oder dem Flughafen zu erkunden.
+119|In der historischen Stadt gibt es keine Straßen für Autos: Man stellt sie an der Piazzale Roma oder in Tronchetto ab oder holt sie am Flughafen ab.
+120|Fahrpläne der Vaporetti und wie man von einer Haltestelle zur anderen kommt.
+121|Verbindungen per Boot, Bus und Zug mit Fahrplänen.
+122|Für Fahrten außerhalb von Venedig
+123|Lieferung von Essen und Einkäufen, vor allem auf dem Festland.
+124|ACTV: Vaporetti und Busse
+125|Meldungen zum Betrieb, Routenänderungen und Streiks (sciopero). Auf Italienisch und Englisch.
+126|Acqua alta, Streiks (sciopero) und Demonstrationen in den Tagesnachrichten.
+127|La Fenice: Spielplan
+128|Biennale von Venedig
+129|Karneval in Venedig
+130|Venedig hat den Flughafen Marco Polo (VCE); manche Airlines fliegen Treviso (TSF) an. Prüf genau, welcher deiner ist.
+131|🚤 So nutzt du das Vaporetto, ohne zu viel auszugeben
+132|Venezia Unica: Information an der Piazzale Roma
+133|Touristeninformation im Bahnhof Santa Lucia
+134|Touristeninformation San Marco
+135|Questura di Venezia
+136|Carabinieri (Gegend San Zaccaria)
+137|Carabinieri (Cannaregio)
+138|Ospedale Santi Giovanni e Paolo
+139|Ospedale dell'Angelo
+140|Das ist das große Krankenhaus auf dem Festland.
+141|Schau vor dem Besuch auf der Website nach, welches Büro für Venedig zuständig ist.
+142|Es befindet sich in Florenz. Schau vorher auf der Website nach, ob es ein näheres Büro gibt.
+143|Flughafen Marco Polo (VCE)
+144|Venezia Santa Lucia
+145|Piazzale Roma (Busse)
+146|Venezia Mestre
+147|Heute geöffnete Apotheken in Venedig (auf Italienisch).
+148|Von Bacaro zu Bacaro
+149|3 Bacari
+150|Bacari und Cicchetti
+151|Ehrenvenezianer
+152|Palazzo Ducale und Basilika im Voraus reservieren
+153|Bei einem reinen Tagesbesuch auf der offiziellen Website prüfen, ob man zahlen oder sich registrieren muss
+154|Entscheiden, wie man vom Flughafen wegkommt: Bus oder Boot
+155|Vaporetto-Ticket oder -Karte kaufen und entwerten
+156|Dorsoduro und Giudecca
+157|San Marco und Castello
+158|Cannaregio, Rialto und Dorsoduro
+159|Vor der Fastenzeit
+160|Masken, Umzüge und Feste in der ganzen Stadt.
+161|Markustag
+162|Fest des Stadtpatrons; es ist Brauch, eine Rosenknospe zu verschenken.
+163|Am Himmelfahrtssonntag
+164|Festa della Sensa
+165|Die Stadt erinnert an ihre symbolische Vermählung mit dem Meer.
+166|Am Pfingstsonntag
+167|Vogalonga
+168|Tausende Ruderer durchqueren die Lagune.
+169|Drittes Wochenende im Juli
+170|Redentore
+171|Pontonbrücke zur Giudecca und Feuerwerk.
+172|Von Ende August bis Anfang September
+173|Filmfestival
+174|Premieren und roter Teppich am Lido.
+175|Erster Sonntag im September
+176|Regata Storica
+177|Umzug historischer Boote und Wettrennen auf dem Gran Canal.
+178|21. November
+179|Festa della Salute
+180|Eine provisorische Brücke führt zur Basilika der Salute.
+181|Calle · Campo · Fondamenta
+182|So heißen die engen Gassen, die Plätze und die Uferwege.
+183|Sestiere
+184|Jedes der sechs Viertel des Zentrums; die Hausnummern werden je Viertel vergeben.
+185|Die Basilika der goldenen Mosaike am Hauptplatz der Stadt.
+186|Es gibt Schlangen: besser ein Zeitfenster reservieren. Schultern und Knie bedeckt.
+187|Der Palast der Dogen mit riesigen bemalten Sälen und den alten Gefängnissen.
+188|Auf der offiziellen Website buchen und mehrere Stunden einplanen.
+189|Der Glockenturm des Platzes, 1912 wiederaufgebaut, mit Aufzug zum Blick über die Lagune.
+190|An einem klaren Tag hinauffahren.
+191|Der Turm mit der astronomischen Uhr an einer Seite des Platzes.
+192|Besichtigung nur mit Führung zu festem Termin.
+193|Der Platz der Basilika, umgeben von Arkaden und historischen Cafés.
+194|Sehr früh kommen, um ihn fast leer zu erleben.
+195|Die berühmteste Brücke über den Gran Canal, mit Läden darauf.
+196|Frühmorgens sind viel weniger Menschen unterwegs.
+197|Die geschlossene Brücke, die den Palazzo Ducale mit dem Gefängnis verband.
+198|Zu sehen vom Ponte della Paglia.
+199|Das Museum zur Geschichte und zum Leben Venedigs an der Piazza San Marco.
+200|Meist viel ruhiger als der Palast.
+201|Eine Wendeltreppe mit Bögen, versteckt in einem Innenhof.
+202|In der Nähe des Campo Manin.
+203|Palast am Gran Canal mit Ausstellungen zeitgenössischer Kunst aus der Sammlung Pinault.
+204|Der Palast, in dem Fortuny arbeitete, mit Stoffen, Lampen und Gemälden.
+205|Ein kleines, besonderes Museum.
+206|Palladios Kirche auf eigener Insel, mit einem Glockenturm mit Blick über ganz Venedig.
+207|Der Aufstieg auf den Glockenturm kostet extra.
+208|Palladios große Kirche auf der Giudecca.
+209|Im Juli gelangt man beim Redentore-Fest über eine Pontonbrücke dorthin.
+210|Das große Museum der venezianischen Malerei mit Werken von Bellini, Tizian und Tintoretto.
+211|Kunst des zwanzigsten Jahrhunderts im ehemaligen Haus von Peggy Guggenheim am Gran Canal.
+212|Vor dem Besuch den Ruhetag prüfen.
+213|Das alte Zollgebäude, heute ein Zentrum für zeitgenössische Kunst.
+214|Um die Spitze herumgehen: Die Aussicht ist kostenlos.
+215|Die Kirche mit der großen weißen Kuppel, errichtet zum Dank für das Ende der Pest.
+216|Von den Stufen hat man einen schönen Blick auf den Gran Canal.
+217|Ein Palast am Gran Canal, der zeigt, wie man im Venedig der 1700er Jahre lebte.
+218|Mit dem Campo Santa Margherita verbinden.
+219|achtzehntes Jahrhundert
+220|Sitz einer alten Bruderschaft mit von Tiepolo bemalten Decken.
+221|Direkt neben dem Campo Santa Margherita.
+222|Eine kleine Kirche voller Gemälde von Veronese.
+223|Fernab der Menschenmassen.
+224|Klassizistische Kirche aus den 1700er Jahren an den Zattere mit sehr hellem Innenraum.
+225|Die Gelegenheit für einen Spaziergang am Ufer nutzen.
+226|Das lange, sonnige Ufer gegenüber der Giudecca.
+227|Ideal für einen Spaziergang mit einem Eis.
+228|Ein weiter, belebter Platz mit Bars und Ständen.
+229|Vormittags herrscht Kiezatmosphäre.
+230|Eine der letzten Werften, in denen Gondeln repariert werden.
+231|Man betrachtet sie vom gegenüberliegenden Ufer.
+232|Die große gotische Kirche der Franziskaner mit Tizians Himmelfahrt Mariens.
+233|Auch das Grab von Monteverdi suchen.
+234|Ganze Säle, von Tintoretto ausgemalt.
+235|Neben der Frari-Basilika.
+236|Das Geburtshaus des großen venezianischen Theaterautors.
+237|Kurzer Besuch, ideal bei wenig Zeit.
+238|Einer der größten Plätze der Stadt, mit Platz zum Spielen für Kinder.
+239|Schauplatz von Festen und Freiluftkino.
+240|Barockpalast am Gran Canal mit moderner Kunst und einem Museum für orientalische Kunst.
+241|Die Eintrittskarte gilt für beide Sammlungen.
+242|Museum für Kleidung der 1700er Jahre und die Geschichte des Parfüms.
+243|In der Nähe der Haltestelle San Stae.
+244|Fossilien, Skelette und Expeditionen in einem alten Palast am Gran Canal.
+245|Eine sehr alte Kirche mit großer Uhr beim Markt.
+246|Nur ein paar Schritte von der Rialtobrücke.
+247|Riesige Kirche mit den Gräbern vieler Dogen.
+248|Auf dem Platz steht das Reiterstandbild von Colleoni.
+249|Kirche an einem der schönsten Plätze von Castello.
+250|Eine Weile auf dem Campo verweilen.
+251|Kirche mit berühmtem Altarbild von Giovanni Bellini und einer Krypta, in der oft Wasser steht.
+252|Die Krypta kostet extra.
+253|Ein kleiner Saal mit Carpaccios Gemäldezyklus über den heiligen Georg.
+254|Ein kurzer, sehr schöner Besuch.
+255|Ein Renaissancepalast als Museum mit archäologischen Sammlungen.
+256|Meist ist wenig los.
+257|Hausmuseum einer venezianischen Familie mit Gemälden, Möbeln und Bibliothek.
+258|Der moderne Garten lohnt sich.
+259|Die Seefahrtsgeschichte der Republik Venedig neben dem Arsenale.
+260|Mit einem Bummel über die Via Garibaldi verbinden.
+261|Die alte Werft der Republik mit monumentalem Tor und den Löwen.
+262|Das Innere ist vor allem während der Biennale zu besichtigen.
+263|Die große Uferpromenade an der Lagune, von San Marco nach Osten.
+264|Weiter Richtung Sant'Elena gehen, um dem Trubel zu entkommen.
+265|Das erste jüdische Ghetto Europas mit seinen Synagogen und hohen Häusern.
+266|Für den Museumsbesuch an einem Werktag kommen.
+267|Das Museum der jüdischen Gemeinde neben den historischen Synagogen.
+268|Eines der schönsten Beispiele venezianischer Gotik mit der Sammlung Franchetti.
+269|Vorher prüfen, ob geöffnet ist: Es gab Bauarbeiten.
+270|gran canal
+271|Ein kleines Juwel, verkleidet mit farbigem Marmor.
+272|Eine der beliebtesten Kirchen zum Heiraten.
+273|Tintorettos Kirche: Er liegt hier neben mehreren seiner Gemälde begraben.
+274|In einer sehr ruhigen Gegend.
+275|Barockkirche direkt am Bahnhof.
+276|Reinschauen, wenn man auf den Zug wartet.
+277|Ruhiges Ufer mit Bars am Kanal.
+278|Bei Sonnenuntergang füllt es sich mit Leuten aus dem Viertel.
+279|Die Friedhofsinsel zwischen Venedig und Murano.
+280|Ein Ort des Respekts: kein Lärm und keine Fotos von Gräbern.
+281|Die Geschichte des Muranoglases im Palast Giustinian.
+282|Vor oder nach dem Besuch einer Glashütte hingehen.
+283|Die Basilika von Murano, berühmt für ihren Mosaikboden aus dem zwölften Jahrhundert.
+284|In der Nähe des Museo del Vetro.
+285|Das Spitzenmuseum von Burano.
+286|Manchmal arbeiten dort Spitzenklöpplerinnen.
+287|Die älteste Kathedrale der Lagune mit byzantinischen Mosaiken.
+288|Die Insel Torcello ist sehr ruhig: Nimm dir etwas Zeit dafür.
+289|Die Insel der bunten Häuser und der Spitze.
+290|Früh aufbrechen: Das Boot braucht lange und wird voll.
+291|Der alte jüdische Friedhof mit Grabsteinen aus mehreren Jahrhunderten.
+292|Besichtigung mit Führung.
+293|Denkmal für die italienischen Soldaten des Ersten Weltkriegs neben der Bootshaltestelle.
+294|Man sieht es gleich beim Aussteigen am Lido.
+295|Kirche und Kloster mit Reliquien des heiligen Nikolaus, Patron der Seeleute.
+296|Mit dem Rad von der Bootshaltestelle hinfahren.
+297|Ein armenisches Kloster auf eigener Insel mit einer Handschriftenbibliothek.
+298|Nur mit Führung: vorher die Anreise klären.
+299|Der Glockenturm der Insel San Giorgio mit Blick von gegenüber auf San Marco.
+300|Meist kürzere Schlangen als beim Turm von San Marco.
+301|Ein sehr alter Bacaro beim Rialto, um Cicchetti im Stehen zu essen.
+302|Vor Mittag kommen, um gute Auswahl zu haben.
+303|Ein Bacaro mit Tischen und venezianischer Küche hinter dem Markt.
+304|Eine Cicchetti-Auswahl zum Teilen bestellen.
+305|venezianische Küche
+306|Ein winziges Lokal mit frisch zubereiteten Cicchetti.
+307|Man isst auf der Straße: ganz normal.
+308|Eine Weinhandlung mit sehr kreativen Cicchetti am Kanal von San Trovaso.
+309|Den Teller mit ans Ufer nehmen.
+310|Cicchetti und Wein gegenüber der Gondelwerft.
+311|Guter Zwischenstopp beim Spaziergang an den Zattere.
+312|Pizza und Essen auf die Hand
+313|Klassische Imbisstheke beim Rialto mit Essen an der Theke.
+314|Die Mozzarella in carrozza probieren.
+315|Frische Pasta in der Box zum Essen im Gehen.
+316|Meist gibt es eine Schlange.
+317|Große Pizzastücke am Campo Santa Margherita.
+318|Ideal zum Essen auf dem Platz, sofern Sitzen erlaubt ist.
+319|Pizza vom Blech beim Rialto.
+320|Süße und herzhafte Crêpes am Cannaregio-Kanal.
+321|Gute Wahl für einen Nachmittagssnack.
+322|Trattorien und Osterien
+323|Klassische Fisch-Trattoria ganz nah am Rialto.
+324|Wird schnell voll: früh kommen.
+325|Venezianische Fischküche in einem versteckten Winkel von San Polo.
+326|Osteria, bekannt für ihre Gemüsegerichte.
+327|Reservieren, sie ist klein.
+328|Venezianische Küche und gute Weinkarte.
+329|Fisch-Osteria in einer ruhigen Ecke von Cannaregio.
+330|Laute, fröhliche Osteria an der Misericordia, manchmal mit Musik.
+331|Die Platten mit Frittiertem teilen.
+332|Gemütliche Trattoria am Cannaregio-Kanal.
+333|Bei schönem Wetter um einen Tisch draußen bitten.
+334|Fischküche mit verstecktem Innenhof.
+335|Sehr gepflegtes Fischrestaurant nahe der Riva.
+336|Kleine Pizzeria und Restaurant mit traditionellem Ambiente.
+337|Gute Wahl in der Nähe von San Marco.
+338|Viertel-Trattoria an der Via Garibaldi.
+339|Mittags ist die beste Zeit.
+340|Eines der wenigen Lokale in Venedig mit Schwerpunkt auf Fleisch.
+341|Reservieren: Das Lokal ist klein.
+342|Wenige Tische an einem Kanal und frisches Essen.
+343|Saisonküche mit vielen Weinen.
+344|Lassen Sie sich beim offenen Wein beraten.
+345|Marktküche
+346|Typische Trattoria in Murano mit Tischen auf dem Platz.
+347|Ideal fürs Mittagessen am Inseltag.
+348|Traditionsreiche Trattoria in Burano, die Wände voller Gemälde.
+349|Probieren Sie das Fischrisotto.
+350|Einkehr mit Garten auf der Insel Torcello.
+351|Prüfen Sie die Zeit des Boots zurück.
+352|Fisch auf venezianische Art am Lido.
+353|Probieren Sie den Tintenfisch mit Polenta.
+354|Venezianische Autorenküche.
+355|Weit im Voraus reservieren.
+356|Spitzenküche über dem historischen Café, mit Blick auf die Piazza San Marco.
+357|Reservieren und nach Tischen mit Aussicht fragen.
+358|Autorenrestaurant in einem Palazzo am Canal Grande.
+359|Elegantes Restaurant neben dem Theater La Fenice.
+360|Gut für nach der Oper.
+361|Klassisches, förmliches Restaurant nahe San Marco.
+362|Das historische Café an der Piazza San Marco, seit 1720.
+363|Sitzen bei Musik kostet extra: vorher in die Karte schauen.
+364|Ein weiteres altes Café am Platz.
+365|An der Theke ist es deutlich günstiger.
+366|Sehr beliebte Konditorei, seit über einem Jahrhundert geöffnet.
+367|Den Kaffee trinkt man im Stehen.
+368|Kleine, alte Konditorei nahe Campo San Polo.
+369|Probieren Sie das venezianische Gebäck.
+370|Konditorei und Café am Campo Santi Giovanni e Paolo.
+371|Die Tische blicken auf die Kirche.
+372|Café mit eigener Röstung nahe Rialto.
+373|Probieren Sie einen Single-Origin-Kaffee.
+374|Klassische Eisdiele an den Zattere.
+375|Der Gianduiotto ist die Spezialität.
+376|Sehr beliebte Eisdiele nahe Rialto.
+377|Meist gibt es eine kurze Schlange.
+378|Hausgemachtes Eis neben dem Campo Santa Margherita.
+379|Fragen Sie nach den saisonalen Sorten.
+380|Eisdiele an der Strada Nova.
+381|Praktisch zwischen Bahnhof und Rialto.
+382|Eis mit natürlichen Zutaten und ausgefallenen Sorten.
+383|Trauen Sie sich an eine Gemüsesorte.
+384|Der Platz, an dem sich die Studierenden auf einen Spritz treffen.
+385|Spät abends nicht lärmen: Es gibt Anwohner und Regeln.
+386|Ein Ufer voller Nachbarschaftsbars.
+387|Erst ganz entlanggehen, dann wählen.
+388|Der Marktplatz, der sich bei Sonnenuntergang am Canal Grande mit Menschen füllt.
+389|Holen Sie sich das Getränk aus einer Bar in der Nähe.
+390|Die breite Straße in Castello mit Bars, die Venezianer besuchen.
+391|Gut zum Ausgehen ohne Menschenmassen.
+392|Weinbars
+393|Weinbar mit lokalem Flair an den Ormesini.
+394|Man trinkt am Ufer.
+395|Kleine Weinstube mit guter Auswahl, abseits der Massen.
+396|Es gibt Tische am Kanal.
+397|Naturwein
+398|Kleine Weinstube mit wechselnder Auswahl.
+399|Winzige Bar an der Via Garibaldi.
+400|Alles spielt sich draußen auf der Straße ab.
+401|Ein Klassiker seit 1968, mit kleinen Gläsern Wein zu guten Preisen.
+402|Nahe Piazzale Roma.
+403|Cicchetti-Bar an den Ormesini.
+404|Nehmen Sie es in Ihre Runde am Ufer auf.
+405|Cocktails, Musik und Ausgehen
+406|Die Bar, in der der Bellini erfunden wurde; Hemingway war Gast.
+407|Sehr teuer: Das sollte man vor dem Eintreten wissen.
+408|Die Bar des Hotels Gritti mit Terrasse am Canal Grande.
+409|Kommen Sie gepflegt gekleidet.
+410|Dachterrasse auf dem Molino Stucky mit Blick über die ganze Stadt.
+411|Je nach Saison prüfen, ob geöffnet ist.
+412|Dem Spritz gewidmete Bar am Campo Santo Stefano.
+413|Guter Zwischenstopp zwischen San Marco und Accademia.
+414|Autoren-Cocktailbar neben der Frari-Kirche.
+415|Für einen Besuch ohne Eile.
+416|Bar mit Innenhof am Campo Santa Margherita.
+417|Füllt sich mit Studierenden.
+418|Livejazz in einem kleinen Lokal.
+419|Reservieren und nachsehen, an welchen Tagen gespielt wird.
+420|Das 1638 gegründete Casino, heute in einem Palazzo am Canal Grande.
+421|Ausweis erforderlich, es gilt eine Kleiderordnung.
+422|Einer der ganz wenigen Clubs im Zentrum.
+423|Venedig geht früh schlafen.
+424|Pub im englischen Stil nahe Rialto.
+425|Es wird Sport übertragen.
+426|Irish Pub in der Calle del Mondo Novo.
+427|Zum Ausklang des Abends.
+428|Pub nahe dem Bahnhof.
+429|Praktisch, wenn Sie in Cannaregio übernachten.
+430|Ungezwungene Bierkneipe an den Ormesini.
+431|Sandwiches und Bier direkt am Kanal.
+432|Touren
+433|Stadtspaziergang ohne festen Preis ab einem Campo in Cannaregio.
+434|Vorher anmelden und am Ende geben, was Sie für angemessen halten.
+435|ohne festen Preis
+436|Führung durch die Geheimgänge, Amtsstuben und Zellen des Palastes.
+437|Begrenzte Plätze: über die offizielle Website buchen.
+438|Rundgang durch das originalgetreu wiederaufgebaute Opernhaus.
+439|Zeitfenster prüfen: Sie hängen von den Proben ab.
+440|Führung durch die historischen Synagogen.
+441|Samstags keine Führungen.
+442|Die klassische Fahrt durch die Kanäle.
+443|Der offizielle Tarif gilt pro Boot: vor dem Einsteigen bestätigen.
+444|Überfahrt über den Canal Grande in der Gemeinschaftsgondel, wie die Venezianer.
+445|Fährt meist vormittags.
+446|Die Linie, die langsam den ganzen Canal Grande zwischen Palazzi hinunterfährt.
+447|An der Piazzale Roma einsteigen und einen Platz vorne oder hinten suchen.
+448|Kurse im Rudern im Stehen auf venezianische Art.
+449|Online buchen.
+450|Voga veneta
+451|Geführte Kajaktouren durch Lagune und Kanäle.
+452|Reservierung erforderlich.
+453|Ein privates Motorboot aus Holz durch die Kanäle.
+454|Vor dem Einsteigen nach dem Preis fragen.
+455|Workshops
+456|Besuch einer Manufaktur, die Smalten und Gold für Mosaiken herstellt.
+457|Werkstatt zum Bemalen der eigenen venezianischen Maske.
+458|Reservieren Sie Ihren Termin.
+459|Die Glashütten zeigen, wie Glas geblasen wird.
+460|Vorsicht bei Gratistransfers, die in aufdringlichen Verkauf münden.
+461|Ein Ruderverein, in dem man die Voga veneta lernt.
+462|Vorher anschreiben: Es ist ein Nachbarschaftsverein.
+463|Spaziergang auf eigene Faust am Giudecca-Kanal, im Winter vor dem Nordwind geschützt.
+464|In San Basilio starten und an der Dogana enden.
+465|Spaziergang auf eigene Faust mit Blick auf Venedig von gegenüber.
+466|Mit der Redentore-Kirche kombinieren.
+467|Ein Rundgang durch Kirchen mit Kunstwerken, mit Einzeleintritt oder Pass.
+468|Die Liste der Kirchen steht auf der Website von Chorus.
+469|Städte in der Nähe
+470|Die von Giotto ausgemalte Kapelle, die Universität und Marktplätze.
+471|Die Scrovegni-Kapelle muss vorab reserviert werden.
+472|Das römische Amphitheater, Julias Haus und ein wunderschönes Zentrum.
+473|Mit dem Zug bequem hin und zurück.
+474|Die Stadt Palladios mit dem Teatro Olimpico.
+475|Den Ruhetag des Theaters prüfen.
+476|Kleine Stadt mit Kanälen und gutem Essen.
+477|Mit dem Zug ganz nah.
+478|Eine Stadt am Meer mit österreichisch-ungarischem Flair.
+479|Ein langer Tag: früh aufbrechen.
+480|Das Schloss der Este und eine Stadt zum Radfahren.
+481|Inseln und Lagune
+482|Der Fischereihafen im Süden der Lagune mit Kanälen und wenig Menschen.
+483|Erreichbar mit Bus und Boot über den Lido und Pellestrina.
+484|Eine schmale Insel mit bunten Häusern und den Murazzi zum Meer hin.
+485|Schön mit dem Rad vom Lido aus.
+486|Die Gemüsegarteninsel der Stadt.
+487|Wasser und Essen mitnehmen.
+488|Grüne Insel, durch eine Holzbrücke mit Burano verbunden.
+489|In Mazzorbo aussteigen und zu Fuß nach Burano gehen.
+490|Natur und Villen
+491|Ein Schutzgebiet mit Dünen und Pinien an der Südspitze des Lido.
+492|Bequeme Schuhe tragen.
+493|Die Berge der Dolomiten bei einem Ganztagesausflug.
+494|Im Winter den Straßenzustand prüfen.
+495|Große Villa am Brentakanal mit Park und Irrgarten.
+496|Mit dem Bus ab Piazzale Roma erreichbar.
+497|Die Weinberghügel von Conegliano und Valdobbiadene.
+498|Am besten mit dem Auto oder einer Tour.
+499|Die Holzbrücke über die Brenta und der Grappa.
+500|Lässt sich mit Marostica verbinden.
+501|Bootsfahrt zwischen den venezianischen Villen der Riviera del Brenta.
+502|Nur in der Saison: reservieren.
+503|Langer Strand an der Küste, eine Busfahrt entfernt.
+504|Im Sommer früh aufbrechen.
+505|Hostel am Ufer der Giudecca, gegenüber von San Marco.
+506|Den Vaporetto in die Planung einrechnen.
+507|Hostel in einem ehemaligen Kloster neben der Gesuiti-Kirche.
+508|Gute Gegend zum Essengehen.
+509|Günstige Unterkunft in Cannaregio.
+510|Frag nach den Regeln zu den Zeiten.
+511|Einfaches Hostel auf der Giudecca.
+512|Prüfe die Verfügbarkeit je nach Saison.
+513|Backpacker-Hostel nahe Campo Santa Margherita.
+514|Kleines Hostel in einer Gasse in Cannaregio.
+515|Bring ein Vorhängeschloss für das Schließfach mit.
+516|Hotel gegenüber dem Bahnhof, auf der anderen Seite des Canal Grande.
+517|Praktisch, wenn man mit Koffern ankommt.
+518|Kleines Hotel an einem ruhigen Campo nahe dem Bahnhof.
+519|Frag nach Zimmern mit Aussicht.
+520|Einfaches Hotel in Santa Croce.
+521|Nur wenige Brücken ab Piazzale Roma.
+522|Schlichtes Hotel nahe Campo Santo Stefano.
+523|Frag, ob das Bad privat ist.
+524|Pension in einem Hof neben Santo Stefano.
+525|Gute Lage, ohne mitten im Gedränge zu sein.
+526|Familienpension im eher alltäglichen Wohnteil von Castello.
+527|Sie liegt weit von San Marco, ist aber sehr ruhig.
+528|Hotel mit Innenhof nahe Santi Apostoli.
+529|Nahe Rialto.
+530|Charmantes Hotel an einer Brücke in San Stae.
+531|Du kommst mit dem Vaporetto bis San Stae.
+532|Hotel in einer Villa auf dem Lido, nahe am Strand.
+533|Eine gute Wahl im Sommer.
+534|Modernes Hotel in einer ehemaligen Glasfabrik.
+535|Nachts ist Murano sehr ruhig.
+536|Elegantes Hotel an der Riva mit Blick auf San Giorgio.
+537|Bitte um ein Zimmer mit Lagunenblick.
+538|Hotel voller Sammlungen an der Riva.
+539|Ein Palast am Canal Grande, der zum Hotel wurde.
+540|Auch ohne hier zu übernachten, kann man in die Bar gehen.
+541|Luxushotel mit Gärten und Pool an der Spitze der Giudecca.
+542|Es hat ein eigenes Boot nach San Marco.
+543|Hotel im Palazzo Papadopoli am Canal Grande.
+544|Hotel von 1907 mit Jugendstilfassade.
+545|Der Strand ist ganz in der Nähe.
+546|Seit Jahrhunderten der Fisch- und Gemüsemarkt der Stadt.
+547|Geh vormittags hin; der Fischmarkt ist nicht jeden Tag geöffnet.
+548|Die Geschäftsstraßen zwischen dem Uhrturm und Rialto.
+549|Sie sind sehr voll: lauf sie früh ab.
+550|Die breite Straße von Cannaregio mit Ständen und Alltagsläden.
+551|Normalere Preise als rund um San Marco.
+552|Die Straße der großen Marken.
+553|Gut zum Schaufensterbummeln.
+554|Bücher und Kulinarik
+555|Antiquariat mit Büchern in Badewannen und Gondeln.
+556|Antiquariat mit Büchern und Drucken.
+557|Für Sammler.
+558|alte Bücher
+559|Laden für italienische Speisen und Getränke zum Mitnehmen.
+560|Frag, was man ins Flugzeug mitnehmen darf.
+561|Örtliche Bäckerei mit venezianischem Gebäck.
+562|Die Biscotti überstehen die Reise gut.
+563|Handgefertigte Masken aus eigener Werkstatt.
+564|Echte Masken sind aus Pappmaché, nicht aus Plastik.
+565|Handgefertigte Masken und Kostüme.
+566|Sie verleihen auch Kostüme für den Karneval.
+567|Seide, Samt und Lampen im Fortuny-Stil.
+568|Für ein besonderes Geschenk.
+569|Haus für Spitze und Leinen aus Burano.
+570|Frag, ob das Stück auf der Insel hergestellt wurde.
+571|Glas und Luxus
+572|Eine der berühmtesten Glasfirmen Muranos.
+573|Bitte bei großen Stücken um Versand nach Hause.
+574|Der Laden der Marke nahe San Marco.
+575|Verlange den Beleg, wenn du dir die Mehrwertsteuer erstatten lassen willst.
+576|Italienische Mode in der Straße der Marken.
+577|Bewahre den Kassenbon auf.
+578|Glasgeschäft einer Familie aus Murano.
+579|Achte auf das Markenzeichen für Muranoglas.
+580|Lebensmittelladen im Viertel (alimentari) für Wasser, Obst und etwas Schnelles.
+581|Günstiger als die Stände bei San Marco.
+582|Lebensmittelladen im Viertel mit Bioprodukten.
+583|Kleiner Lebensmittelladen nahe Campo Santo Stefano.
+584|Gut, um etwas fürs Hotel einzukaufen.
+585|Minimarkt in Bahnhofsnähe.
+586|Nützlich bei der Ankunft mit dem Zug.
+587|Lebensmittelladen im Viertel nahe San Stae.
+588|Für den täglichen Bedarf.
+589|Ein Supermarkt in einem ehemaligen Kino mit bemalter Decke.
+590|Schau vor dem Einkaufen nach oben.
+591|Supermarkt neben der Ankunftsstelle der Busse.
+592|Gut für Einkäufe vor der Reise.
+593|Supermarkt an den Zattere.
+594|Stell dir ein Picknick fürs Ufer zusammen.
+595|Supermarkt an der Hauptstraße von Castello.
+596|Praktisch, wenn du zur Biennale gehst.
+597|Supermarkt auf der Giudecca.
+598|Der praktischste auf der Insel.
+599|Geschäft für Burano-Spitze im Zentrum.
+600|Ein leichtes Souvenir für den Koffer.
+601|Der größte Park im Zentrum, in dem die Biennale stattfindet.
+602|Pinienhain an der Lagune in Sant'Elena.
+603|Es gibt Spielgeräte für Kinder.
+604|Versteckter Park in Cannaregio.
+605|Eine Ruhepause in Bahnhofsnähe.
+606|Ruhiger Garten im Norden von Cannaregio.
+607|Fast keine Touristen.
+608|Gärten neben der Piazzale Roma.
+609|Gut, um auf den Bus zu warten.
+610|Rudern, Rad und Wasser
+611|Auf dem Lido gibt es Straßen und Leihräder, mit denen man bis an die Enden der Insel kommt.
+612|Frag nach einem Schloss.
+613|Traditionsreicher Ruderclub an den Zattere.
+614|Schreib ihnen vorher, ob sie Besucher empfangen.
+615|Ruder- und Kanuclub an der nördlichen Lagune.
+616|Frag nach Kursen.
+617|Ruderverein auf der Giudecca.
+618|Schreib, bevor du hingehst.
+619|Bäder, Sportplätze und Stadien
+620|Städtisches Schwimmbad in Sacca Fisola.
+621|Bring eine Badekappe mit.
+622|Die Spielstätte des Basketballteams Reyer Venezia auf dem Festland.
+623|Kauf die Tickets auf der Website des Clubs.
+624|Das Stadion des Venezia FC, das man per Boot erreicht.
+625|Kauf vorab und brich rechtzeitig auf.
+626|venezia fc
+627|18-Loch-Golfplatz bei den Alberoni.
+628|Reserviere eine Abschlagzeit.
+629|Der kostenlose Strandabschnitt auf dem Lido.
+630|Bring einen Sonnenschirm mit.
+631|Strandbad mit Sonnenschirmen auf dem Lido.
+632|In der Saison kommt man besser früh.
+633|Strandbad im Norden des Lido.
+634|Weiter, naturbelassener Strand im Süden des Lido.
+635|Sportzentrum in Cannaregio.
+636|Das Sportzentrum der Universität.
+637|Frag, ob Gäste zugelassen sind.
+638|Segelschule und -hafen auf der Insel Certosa.
+639|Buche den Kurs frühzeitig.
+640|Eines der großen Opernhäuser der Welt.
+641|Theater aus dem siebzehnten Jahrhundert, heute Teil von La Fenice.
+642|Sieh dir das Programm auf der Website von La Fenice an.
+643|Das Sprechtheater der Stadt.
+644|Barockmusikkonzerte in einer Kirche.
+645|Komm früher, um den Platz auszusuchen.
+646|Oper in einem Palast am Canal Grande, Saal für Saal.
+647|Sehr wenige Plätze: reservieren.
+648|Ein sehr kleines Theater in einer ehemaligen Werkstatt.
+649|Frag, wie man reserviert.
+650|Die mit Vivaldi verbundene Kirche, die Konzerte veranstaltet.
+651|Sieh in den Kalender.
+652|Kino und Ausstellungen
+653|Das Kino im Zentrum mit mehreren Sälen.
+654|Prüfe, ob die Vorstellung in Originalsprache läuft.
+655|Kino in Cannaregio.
+656|Eine gute Idee bei Regen.
+657|Der Kinosaal und das Filmarchiv der Stadt.
+658|Sieh dir vorher das Programm an.
+659|Die große Kunst- und Architekturausstellung mit Länderpavillons.
+660|Sie läuft nur einen Teil des Jahres: prüf die Termine.
+661|Historische Bibliothek mit Sälen von Sansovino.
+662|Wird zusammen mit den Museen am Platz besichtigt.
+663|Kreuzgänge, Bibliothek und Gärten auf der Insel San Giorgio.
+664|Besichtigung nur mit Führung.
+665|Zum Zeitvertreib
+666|Ein Planetarium zum Himmelschauen mit öffentlichen Vorführungen.
+667|Sieh nach, an welchen Tagen Vorführungen stattfinden.
+668|Die Spitze, an der Canal Grande und Giudecca zusammentreffen.
+669|Das venezianische Vergnügen, mit einem Gelato in der Sonne zu spazieren.
+670|Geh weiter bis zur Spitze.
+671|Die Orchester der historischen Cafés hört man vom Platz aus.
+672|Im Stehen auf dem Platz zahlt man nichts, im Sitzen schon.
+673|Das älteste Filmfestival der Welt, auf dem Lido.
+674|Es gibt Vorführungen fürs Publikum: kümmere dich frühzeitig um Karten.
+675|Das offizielle Dinner mit Show des Karnevals.
+676|Nur im Karneval: über die offizielle Website reservieren.
+677|Peru · Botschaft und Konsularabteilung
+678|Touren und Erlebnisse
+679|Hostels und Hotels
+680|Das monumentale Herz
+681|Gutes Verhältnis von Preis und Lage.
+682|Weitere Viertel
+683|Das Wichtigste, wenn du nur einen Tag hast.
+684|Tag 1 · Vormittag
+685|Tag 1 · Nachmittag
+686|Tag 1 · Abend
+687|Tag 2 · Vormittag
+688|Tag 2 · Nachmittag
+689|Tag 3 · Vormittag
+690|Tag 3 · Nachmittag
+691|Tag 3 · Abend
+692|Das Beste, ohne für Eintritte zu zahlen.
+693|Ein Tag für Kinder.
+694|Zu Fuß: die erste Wahl
+695|Wie man zahlt
+696|Entwerten
+697|Auto und Fahrrad
+698|Fahrräder
+699|Notruf (europaweite Nummer)
+700|Polizei
+701|Rettungsdienst
+702|Gewalt gegen Frauen
+703|Am häufigsten: Taschendiebe
+704|Rucksack vorne tragen und das Handy nicht auf Terrassentischen liegen lassen.
+705|Nur das Nötigste für den Tag mitnehmen; den Pass in der Unterkunft lassen.
+706|Bei Diebstahl Anzeige bei der Polizei oder den Carabinieri erstatten: Man braucht sie für die Versicherung.
+707|Mit einer Versicherung reisen, die ärztliche Behandlung abdeckt.
+708|Euro (EUR).
+709|Karten werden fast überall akzeptiert, auch kontaktlos. Etwas Bargeld ist ratsam.
+710|Das Gedeck
+711|Viele Restaurants berechnen ein "coperto" pro Person. Zulässig, wenn es auf der Karte steht.
+712|Trinkgeld ist nicht üblich. Bei gutem Service kann man aufrunden.
+713|Geldautomaten
+714|Automaten von Banken nutzen. Wird die Abrechnung in der Heimatwährung angeboten, Euro wählen.
+715|Kaffee an der Theke
+716|In der Nähe der Touristengegenden
+717|Tickets und Reservierungen
+718|Kirchen
+719|Schultern und Knie bedeckt.
+720|Klima und Wasser
+721|Sommer
+722|Winter
+723|230 V, Stecker Typ F und L.
+724|Rechtsverkehr
+725|Wie in Argentinien.
+726|Italienisch. In Touristengegenden sprechen viele Englisch.
+727|🍸 Aperitivo und Nachtleben
+728|Z. B.: ITA Airways, Iberia, Ryanair…
+729|Offizielle Website
+730|Offizielle Website von Trenitalia
+731|Prepaid-SIM, wird an Automaten in den Läden aktiviert
+732|In Italien braucht man zum Aktivieren einer SIM den Reisepass.
+733|Viele Bars und Museen haben kostenloses WLAN.
+734|Mit Karte kannst du fast alles bezahlen, auch kontaktlos.
+735|Heb Geld an Bankautomaten (Bancomat) ab: Einzelautomaten in Touristengegenden sind teurer.
+736|Wenn der Automat oder das Kartenlesegerät anbietet, in deiner Währung abzurechnen, wähle die Zahlung in Euro.
+737|Tickets, Pässe und wie du dich bewegst
+738|Tickets und Pässe
+739|Maggiore
+740|Locauto
+741|Hertz
+742|Avis
+743|Europcar
+744|Sixt
+745|Wenn dein Führerschein nicht aus der EU ist, musst du in Italien auch den Internationalen Führerschein oder eine amtliche Übersetzung dabeihaben.
+746|Die Autobahnen sind mautpflichtig: Bezahlt wird bei der Ausfahrt, mit Karte oder bar.
+747|Schnell- und Regionalzüge in ganz Italien: Fahrpläne, Tickets und Verspätungen.
+748|Schnellzüge in die großen Städte Italiens: Fahrpläne und Tickets.
+749|Zum Essen
+750|Restaurantreservierungen, manchmal mit Rabatt.
+751|Zum Übersetzen
+752|Um mit Menschen zu sprechen, die deine Sprache nicht sprechen: übersetzt, was du sagst, Texte und Schilder mit der Kamera.
+753|⭐ Highlights der Woche. Prüf vor dem Hingehen die Seite.
+754|Gruß beim Betreten eines Geschäfts (nachmittags „Buonasera“)
+755|An der Theke: Das ist ein Espresso
+756|💳 Wie man zahlt und was das Gedeck ist
+757|Touristeninformation
+758|Krankenhäuser
+759|Konsulate
+760|Flughäfen und Bahnhöfe
+761|Im Notfall die 112 anrufen.
+762|Ospedale Fatebenefratelli
+763|Sie befindet sich in Rom. Prüfen Sie vorher auf der Website, ob es ein näheres Büro gibt.
+764|Uruguay · Botschaft und Konsularabteilung
+765|Notruf: 112
+766|Europaweite Notrufnummer.
+767|Notdienst-Apotheken
+768|Lebensmittelladen
+769|Kiosk
+770|Zwischen Kirchen
+771|3 Kirchen oder Basiliken
+772|Museumsfan
+773|Gelato
+774|2 Eisdielen
+775|Eisdielen
+776|Steckeradapter Typ F oder L (230 V)
+777|Eine Reise-eSIM kaufen oder Roaming aktivieren
+778|Diesen Guide vor der Abreise herunterladen
+779|Ein Tuch mitnehmen, um Kirchen mit bedeckten Schultern zu betreten
+780|Klassiker der Stadt
+781|Kunsthandwerk
+782|Tagesausflüge
+783|25. April
+784|Wörter, die du sehen wirst
+785|Entrata · Uscita
+786|Eingang und Ausgang.
+787|Aperto · Chiuso
+788|Geöffnet und geschlossen.
+789|Binario
+790|Gleis, an Bahnhöfen.
+791|Sciopero
+792|Streik: Wenn du das im Nahverkehr siehst, prüf, wie du an dem Tag unterwegs bist.
+793|Tabaccheria · Alimentari
+794|Die tabaccheria mit dem T (Tickets und Karten) und der alimentari, der Lebensmittelladen im Viertel.
+795|Wählen Sie 112 oder 118. Große Krankenhäuser haben eine Notaufnahme (Pronto Soccorso).
+796|Erkennbar am grünen Kreuz. Nachts und sonntags gibt es Notdienstapotheken.
+797|Reise mit einer Versicherung, die ärztliche Behandlung im Ausland abdeckt.
+798|Der Führer enthält geprüfte Orte, jeder auf der Karte verortet.
+799|Wir verwenden Stufen ($ bis $$$$) statt Beträge, weil sich die Preise oft ändern. An vielen Orten ist die Stufe eine Schätzung, und das wird angegeben.
+800|Paläste
+801|Aussichtspunkte
+802|Plätze und Spaziergänge
+803|Schau vorher nach, welche Ausstellung läuft.
+804|moderne Kunst
+805|Hausmuseum
+806|In der Hauptsaison reservieren.
+807|Gut mit Kindern.
+808|Frag nach Führungen.
+809|Praktisch für ein schnelles Mittagessen.
+810|Reservieren.
+811|Fürs Abendessen reservieren.
+812|Cafés und Konditoreien
+813|Straßen und Plätze bei Nacht
+814|Lass dich beraten.
+815|Livemusik
+816|Pubs
+817|zu Fuß
+818|Auf dem Wasser
+819|Besichtigung nach Reservierung.
+820|auf eigene Faust
+821|Man kommt mit dem Zug hin.
+822|Berg
+823|Weinberge
+824|Hostels
+825|Ideal, wenn du abends ausgehen willst.
+826|Hotels
+827|Luxushotels
+828|Mit Garten.
+829|Jugendstil
+830|Märkte und Straßen
+831|Bring deine eigene Tasche mit.
+832|Parks und Spaziergänge
+833|Gut für eine frühe Laufrunde.
+834|Strände
+835|Saisonal geöffnet.
+836|Nimm Wasser mit.
+837|Frag nach den Bedingungen für Gäste.
+838|Theater und Musik
+839|Kauf auf der offiziellen Website.
+840|Die Stücke sind auf Italienisch.
+841|Ideal bei Sonnenuntergang.

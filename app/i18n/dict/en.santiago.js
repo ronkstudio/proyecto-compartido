@@ -211,7 +211,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Una antigua casona de aspecto colonial en una esquina tranquila del centro.": "An old colonial-style mansion on a quiet downtown corner.",
 "Pasá de camino al Mercado Central.": "Drop by on your way to the Mercado Central.",
 "Una casa que fue centro de detención de la dictadura, hoy sitio de memoria.": "A house that was a detention centre under the dictatorship, now a memorial site.",
-"Preguntá por las visitas guiadas.": "Ask about guided visits.",
 "Un parque de la memoria en el lugar de un antiguo centro de detención.": "A memorial park on the site of a former detention centre.",
 "Queda alejado: calculá el viaje.": "It's far out: factor in the travel time.",
 "La antigua estación de trenes convertida en centro cultural.": "The old railway station turned into a cultural centre.",
