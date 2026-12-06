@@ -651,112 +651,120 @@
 651|Spa di un resort sulla penisola di Vouliagmeni, con trattamenti e idroterapia.
 652|Chiedi se accettano ospiti non alloggiati.
 653|Atene
-654|Tour ed esperienze
-655|Ostelli e hotel
-656|Controlla che ci sia la metro vicino.
-657|Per una gita in giornata.
-658|L'essenziale se hai una sola giornata.
-659|Giorno 1 · mattina
-660|Giorno 1 · pomeriggio
-661|Giorno 1 · sera
-662|Giorno 2 · mattina
-663|Giorno 2 · pomeriggio
-664|Giorno 2 · tramonto
-665|Giorno 3 · mattina
-666|Giorno 3 · pomeriggio
-667|Il meglio senza spendere in biglietti.
-668|Una giornata pensata per i bambini.
-669|Come pagare
-670|Metro
-671|Tre linee
-672|Borseggiatori
-673|Autobus
-674|Taxi
-675|Emergenze (numero unico europeo)
-676|Polizia
-677|Ambulanza
-678|La cosa più comune: i borseggiatori
-679|Viaggia con un'assicurazione che copra le cure mediche.
-680|Euro (EUR).
-681|Clima e acqua
-682|Estate
-683|230 V, prese di tipo C e F.
-684|Sito ufficiale
-685|Se lo sportello o il POS ti propone l'addebito nella tua valuta, scegli di pagare in euro.
-686|Biglietti, abbonamenti e come muoversi
-687|Biglietti e abbonamenti
-688|Linee della metro
-689|Hertz
-690|Avis
-691|Budget
-692|Sixt
-693|Per mangiare
-694|Per tradurre
-695|Per parlare con chi non parla la tua lingua: traduce quello che dici, testi e cartelli con la fotocamera.
-696|⭐ In evidenza questa settimana. Verifica sulla loro pagina prima di andare.
-697|Per sapere se parlano inglese
-698|Per chiedere il conto
-699|Per salutare andando via
-700|Informazioni turistiche
-701|Ospedali
-702|Consolati
-703|Aeroporti e stazioni
-704|Per un'emergenza chiama il 112.
-705|Perù · Ambasciata e sezione consolare
-706|Uruguay · Ambasciata e sezione consolare
-707|Emergenze: 112
-708|Numero unico europeo.
-709|Minimarket
-710|Chiosco
-711|Siti archeologici
-712|Topo da museo
-713|Adattatore per prese tipo C o F (230 V)
-714|Comprare una eSIM da viaggio o attivare il roaming
-715|Scaricare questa guida prima di partire
-716|I classici della città
-717|Belvedere
-718|Gite di un giorno
-719|Prima della Quaresima
-720|25 marzo
-721|Giorno dell'Indipendenza
-722|15 agosto
-723|Parole che vedrai
-724|Entrata e uscita.
-725|Farmacia.
-726|Viaggia con un'assicurazione che copra le cure mediche all'estero.
-727|La guida include luoghi verificati, ognuno indicato sulla mappa.
-728|Usiamo livelli ($ - $$$$) invece di importi perché i prezzi cambiano spesso. In molti luoghi il livello è una stima, e viene indicato.
-729|Piazze e passeggiate
-730|Verifica i giorni di visita prima di andare.
-731|Abbinalo a una camminata.
-732|Di solito chiude la domenica.
-733|Ha tavoli dentro e fuori.
-734|Conviene prenotare.
-735|Vai a mezzogiorno.
-736|Buona per andare in gruppo.
-737|Prenota con molto anticipo.
-738|È adatto a un'occasione speciale.
-739|Caffè
-740|Vai al tramonto.
-741|Musica e discoteche
-742|La serata inizia tardi.
-743|Visite guidate
-744|a piedi
-745|montagna
-746|Isole e villaggi
-747|Ostelli ed economici
-748|due stelle
-749|Chiedi della terrazza.
-750|tre stelle
-751|quattro stelle
-752|cinque stelle
-753|Mercati e strade
-754|Vai presto.
-755|Porta contanti di piccolo taglio.
-756|Porta la tua borsa.
-757|Negozi e librerie
-758|Meglio di giorno.
-759|Porta la cuffia.
-760|Aperto nella stagione calda.
-761|Guarda il cartellone.
-762|Salles d'illusions d'optique pour jouer et prendre des photos.
+654|Monastiraki e Psiri
+655|Syntagma e centro
+656|Koukaki e Makrigianni
+657|Exarchia e Omonia
+658|Pireo e la costa
+659|Drink e serate
+660|Aeroporto di Atene
+661|Zona di Syntagma
+662|Tour ed esperienze
+663|Ostelli e hotel
+664|Controlla che ci sia la metro vicino.
+665|Per una gita in giornata.
+666|L'essenziale se hai una sola giornata.
+667|Giorno 1 · mattina
+668|Giorno 1 · pomeriggio
+669|Giorno 1 · sera
+670|Giorno 2 · mattina
+671|Giorno 2 · pomeriggio
+672|Giorno 2 · tramonto
+673|Giorno 3 · mattina
+674|Giorno 3 · pomeriggio
+675|Il meglio senza spendere in biglietti.
+676|Una giornata pensata per i bambini.
+677|Come pagare
+678|Metro
+679|Tre linee
+680|Borseggiatori
+681|Autobus
+682|Taxi
+683|Emergenze (numero unico europeo)
+684|Polizia
+685|Ambulanza
+686|La cosa più comune: i borseggiatori
+687|Viaggia con un'assicurazione che copra le cure mediche.
+688|Euro (EUR).
+689|Clima e acqua
+690|Estate
+691|230 V, prese di tipo C e F.
+692|Sito ufficiale
+693|Se lo sportello o il POS ti propone l'addebito nella tua valuta, scegli di pagare in euro.
+694|Biglietti, abbonamenti e come muoversi
+695|Biglietti e abbonamenti
+696|Linee della metro
+697|Hertz
+698|Avis
+699|Budget
+700|Sixt
+701|Per mangiare
+702|Per tradurre
+703|Per parlare con chi non parla la tua lingua: traduce quello che dici, testi e cartelli con la fotocamera.
+704|⭐ In evidenza questa settimana. Verifica sulla loro pagina prima di andare.
+705|Per sapere se parlano inglese
+706|Per chiedere il conto
+707|Per salutare andando via
+708|Informazioni turistiche
+709|Ospedali
+710|Consolati
+711|Aeroporti e stazioni
+712|Per un'emergenza chiama il 112.
+713|Perù · Ambasciata e sezione consolare
+714|Uruguay · Ambasciata e sezione consolare
+715|Emergenze: 112
+716|Numero unico europeo.
+717|Minimarket
+718|Chiosco
+719|Siti archeologici
+720|Topo da museo
+721|Adattatore per prese tipo C o F (230 V)
+722|Comprare una eSIM da viaggio o attivare il roaming
+723|Scaricare questa guida prima di partire
+724|I classici della città
+725|Belvedere
+726|Gite di un giorno
+727|Prima della Quaresima
+728|25 marzo
+729|Giorno dell'Indipendenza
+730|15 agosto
+731|Parole che vedrai
+732|Entrata e uscita.
+733|Farmacia.
+734|Viaggia con un'assicurazione che copra le cure mediche all'estero.
+735|La guida include luoghi verificati, ognuno indicato sulla mappa.
+736|Usiamo livelli ($ - $$$$) invece di importi perché i prezzi cambiano spesso. In molti luoghi il livello è una stima, e viene indicato.
+737|Piazze e passeggiate
+738|Verifica i giorni di visita prima di andare.
+739|Abbinalo a una camminata.
+740|Di solito chiude la domenica.
+741|Ha tavoli dentro e fuori.
+742|Conviene prenotare.
+743|Vai a mezzogiorno.
+744|Buona per andare in gruppo.
+745|Prenota con molto anticipo.
+746|È adatto a un'occasione speciale.
+747|Caffè
+748|Vai al tramonto.
+749|Musica e discoteche
+750|La serata inizia tardi.
+751|Visite guidate
+752|a piedi
+753|montagna
+754|Isole e villaggi
+755|Ostelli ed economici
+756|due stelle
+757|Chiedi della terrazza.
+758|tre stelle
+759|quattro stelle
+760|cinque stelle
+761|Mercati e strade
+762|Vai presto.
+763|Porta contanti di piccolo taglio.
+764|Porta la tua borsa.
+765|Negozi e librerie
+766|Meglio di giorno.
+767|Porta la cuffia.
+768|Aperto nella stagione calda.
+769|Guarda il cartellone.
+770|Salles d'illusions d'optique pour jouer et prendre des photos.

@@ -651,112 +651,120 @@
 651|Resort spa on the Vouliagmeni peninsula, with treatments and hydrotherapy.
 652|Ask whether they accept non-staying visitors.
 653|Athens
-654|Tours and experiences
-655|Hostels and hotels
-656|Check that there's a metro station nearby.
-657|For a day trip.
-658|The essentials if you only have one day.
-659|Day 1 · morning
-660|Day 1 · afternoon
-661|Day 1 · evening
-662|Day 2 · morning
-663|Day 2 · afternoon
-664|Day 2 · sunset
-665|Day 3 · morning
-666|Day 3 · afternoon
-667|The best without paying for tickets.
-668|A day designed for kids.
-669|How to pay
-670|Metro
-671|Three lines
-672|Pickpockets
-673|Buses
-674|Taxi
-675|Emergencies (single European number)
-676|Police
-677|Ambulance
-678|Most common: pickpockets
-679|Travel with insurance that covers medical care.
-680|Euro (EUR).
-681|Climate and water
-682|Summer
-683|230 V, type C and F plugs.
-684|Official website
-685|If the ATM or card reader offers to charge you in your own currency, choose to pay in euros.
-686|Tickets, passes and getting around
-687|Tickets and passes
-688|Metro lines
-689|Hertz
-690|Avis
-691|Budget
-692|Sixt
-693|For eating out
-694|To translate
-695|To talk with people who don't speak your language: it translates what you say, texts and signs with the camera.
-696|⭐ Highlights of the week. Check their page before going.
-697|To ask if they speak English
-698|To ask for the bill
-699|To say goodbye
-700|Tourist information
-701|Hospitals
-702|Consulates
-703|Airports and stations
-704|In an emergency call 112.
-705|Peru · Embassy and consular section
-706|Uruguay · Embassy and consular section
-707|Emergencies: 112
-708|Single European number.
-709|Convenience store
-710|Kiosk
-711|Archaeological sites
-712|Museum buff
-713|Type C or F plug adapter (230 V)
-714|Buy a travel eSIM or activate roaming
-715|Download this guide before leaving
-716|City classics
-717|Viewpoints
-718|Day trips
-719|Before Lent
-720|March 25
-721|Independence Day
-722|15 August
-723|Words you will see
-724|Entrance and exit.
-725|Pharmacy.
-726|Travel with insurance that covers medical care abroad.
-727|The guide includes verified places, each one located on the map.
-728|We use levels ($ to $$$$) instead of amounts because prices change often. In many places the level is an estimate, and this is stated.
-729|Squares and walks
-730|Confirm the visiting days before going.
-731|Combine it with a hike.
-732|Usually closed on Sundays.
-733|It has tables inside and out.
-734|Booking is advisable.
-735|Go at midday.
-736|Good for going in a group.
-737|Book well in advance.
-738|It's for a special occasion.
-739|Cafés
-740|Go at sunset.
-741|Music and nightclubs
-742|The night starts late.
-743|Guided tours
-744|on foot
-745|mountain
-746|Islands and villages
-747|Hostels and budget stays
-748|two stars
-749|Ask about the terrace.
-750|three stars
-751|four stars
-752|five stars
-753|Markets and streets
-754|Go early.
-755|Carry small cash.
-756|Bring your own bag.
-757|Shops and bookshops
-758|Better by day.
-759|Bring a swimming cap.
-760|Open in the warm season.
-761|Check what's on.
-762|Rooms of optical illusions for playing and taking photos.
+654|Monastiraki and Psyrri
+655|Syntagma and centre
+656|Koukaki and Makrygianni
+657|Exarchia and Omonia
+658|Piraeus and the coast
+659|Drinks and nightlife
+660|Athens Airport
+661|Syntagma area
+662|Tours and experiences
+663|Hostels and hotels
+664|Check that there's a metro station nearby.
+665|For a day trip.
+666|The essentials if you only have one day.
+667|Day 1 · morning
+668|Day 1 · afternoon
+669|Day 1 · evening
+670|Day 2 · morning
+671|Day 2 · afternoon
+672|Day 2 · sunset
+673|Day 3 · morning
+674|Day 3 · afternoon
+675|The best without paying for tickets.
+676|A day designed for kids.
+677|How to pay
+678|Metro
+679|Three lines
+680|Pickpockets
+681|Buses
+682|Taxi
+683|Emergencies (single European number)
+684|Police
+685|Ambulance
+686|Most common: pickpockets
+687|Travel with insurance that covers medical care.
+688|Euro (EUR).
+689|Climate and water
+690|Summer
+691|230 V, type C and F plugs.
+692|Official website
+693|If the ATM or card reader offers to charge you in your own currency, choose to pay in euros.
+694|Tickets, passes and getting around
+695|Tickets and passes
+696|Metro lines
+697|Hertz
+698|Avis
+699|Budget
+700|Sixt
+701|For eating out
+702|To translate
+703|To talk with people who don't speak your language: it translates what you say, texts and signs with the camera.
+704|⭐ Highlights of the week. Check their page before going.
+705|To ask if they speak English
+706|To ask for the bill
+707|To say goodbye
+708|Tourist information
+709|Hospitals
+710|Consulates
+711|Airports and stations
+712|In an emergency call 112.
+713|Peru · Embassy and consular section
+714|Uruguay · Embassy and consular section
+715|Emergencies: 112
+716|Single European number.
+717|Convenience store
+718|Kiosk
+719|Archaeological sites
+720|Museum buff
+721|Type C or F plug adapter (230 V)
+722|Buy a travel eSIM or activate roaming
+723|Download this guide before leaving
+724|City classics
+725|Viewpoints
+726|Day trips
+727|Before Lent
+728|March 25
+729|Independence Day
+730|15 August
+731|Words you will see
+732|Entrance and exit.
+733|Pharmacy.
+734|Travel with insurance that covers medical care abroad.
+735|The guide includes verified places, each one located on the map.
+736|We use levels ($ to $$$$) instead of amounts because prices change often. In many places the level is an estimate, and this is stated.
+737|Squares and walks
+738|Confirm the visiting days before going.
+739|Combine it with a hike.
+740|Usually closed on Sundays.
+741|It has tables inside and out.
+742|Booking is advisable.
+743|Go at midday.
+744|Good for going in a group.
+745|Book well in advance.
+746|It's for a special occasion.
+747|Cafés
+748|Go at sunset.
+749|Music and nightclubs
+750|The night starts late.
+751|Guided tours
+752|on foot
+753|mountain
+754|Islands and villages
+755|Hostels and budget stays
+756|two stars
+757|Ask about the terrace.
+758|three stars
+759|four stars
+760|five stars
+761|Markets and streets
+762|Go early.
+763|Carry small cash.
+764|Bring your own bag.
+765|Shops and bookshops
+766|Better by day.
+767|Bring a swimming cap.
+768|Open in the warm season.
+769|Check what's on.
+770|Rooms of optical illusions for playing and taking photos.

@@ -635,5 +635,13 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El spa del hotel histórico de la plaza Syntagma, con pileta cubierta y baño de vapor.": "Das Spa des historischen Hotels am Syntagma-Platz mit Hallenbad und Dampfbad.",
 "Reservá el tratamiento con anticipación.": "Buchen Sie die Behandlung im Voraus.",
 "Spa de resort en la península de Vouliagmeni, con tratamientos e hidroterapia.": "Resort-Spa auf der Halbinsel Vouliagmeni mit Anwendungen und Hydrotherapie.",
-"Consultá si reciben visitas sin alojamiento.": "Fragen Sie, ob auch Gäste ohne Übernachtung willkommen sind."
+"Consultá si reciben visitas sin alojamiento.": "Fragen Sie, ob auch Gäste ohne Übernachtung willkommen sind.",
+"Monastiraki y Psiri": "Monastiraki und Psyrri",
+"Syntagma y centro": "Syntagma und Zentrum",
+"Koukaki y Makrigianni": "Koukaki und Makrygianni",
+"Exarchia y Omonia": "Exarchia und Omonia",
+"Pireo y la costa": "Piräus und die Küste",
+"Tragos y noche": "Drinks und Nachtleben",
+"Aeropuerto de Atenas": "Flughafen Athen",
+"Zona de Syntagma": "Gegend um Syntagma"
 });
