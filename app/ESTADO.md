@@ -1,5 +1,5 @@
 # Estado de la app
-| Venecia (`venecia`) | 248 | Agenda fija | `docs/fuentes-venecia.md` | Fotos de 78 lugares; niveles de precio estimados; tres niveles con menos de 3 opciones; consulados en Roma y Florencia; celular real |
+| Venecia (`venecia`) | 251 | Agenda fija | `docs/fuentes-venecia.md` | Fotos de 73 lugares; niveles de precio estimados; consulados en Roma y Florencia; celular real |
 
 Para los dos Claude: cómo está la app **hoy**, qué falta y qué se decidió. **Actualizalo cada vez que cambies algo de `app/`.**
 
@@ -9,6 +9,7 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 
 ## Últimos cambios
 
+- 06/12 · #372 · Venecia: salen fotos que no correspondían, consulado de Perú, nombres, calendario y ubicaciones corregidos con su fuente, y niveles de precio completos.
 - 06/12 · #370 · Venecia, ciudad 31: 248 lugares, vaporetto líneas 1 y 2, 78 fotos, identidad e intro propias y 8 idiomas.
 - 06/12 · #368 · Florencia, ciudad 30: 212 lugares, tranvías T1 y T2, 76 fotos, identidad e intro propias y 8 idiomas.
 - 05/12 · #365 · Miami: direcciones revisadas contra el mapa, el estadio de Fort Lauderdale con su nombre actual, dos lugares más de precio alto y el término local de los kioscos.
@@ -18,7 +19,6 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 - 04/12 · #355 · París: 15 lugares más para completar niveles de precio (calles con bares, casas de alta costura, dos teatros, un castillo, un barco restaurante y otros). Sale el mirador de la Torre Montparnasse, cerrado por obras. Quedan niveles sin completar por falta de fuente.
 - 04/12 · #353 · Roma: 10 lugares más para completar niveles de precio (plazas de noche, recorridos a pie sin tarifa, dos hoteles y dos boutiques). Cuatro excursiones, un mercado y una calle pasan a gratis. Quedan niveles sin completar por falta de fuente.
 - 04/12 · #349 · Madrid: 18 lugares más para completar niveles de precio (plazas de noche, tiendas, parques, un embalse, golf, túnel de viento, globo, naturaleza, parques para el día y un hotel). Quedan niveles sin completar por falta de fuente.
-- 04/12 · #347 · Barcelona: 20 lugares más para completar niveles de precio (plazas y paseos de noche, pueblos, mercados, tiendas de lujo, golf, velero, globo y un hotel). Quedan niveles sin completar por falta de fuente.
 
 ## Decidido
 

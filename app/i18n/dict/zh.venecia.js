@@ -657,5 +657,21 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El festival de cine más antiguo del mundo, en el Lido.": "世界上最古老的电影节，在 Lido 举行。",
 "Hay funciones para el público: mirá las entradas con anticipación.": "设有公众场次，请提前留意购票。",
 "La cena con espectáculo oficial del Carnaval.": "狂欢节官方晚宴秀。",
-"Solo en Carnaval: reservá por la web oficial.": "仅在狂欢节期间举办，请通过官网预订。"
+"Solo en Carnaval: reservá por la web oficial.": "仅在狂欢节期间举办，请通过官网预订。",
+"En torno a la Ascensión": "耶稣升天节前后",
+"Un domingo de mayo": "五月的一个星期日",
+"El bar y bistró del hotel Metropole, sobre la Riva degli Schiavoni.": "Metropole酒店的酒吧兼小餐馆，位于斯拉夫人堤岸。",
+"El café histórico de la plaza, para tomar algo con la basílica enfrente.": "广场上的历史咖啡馆，可对着大教堂小酌。",
+"Sentado sale mucho más caro: mirá la carta antes.": "坐下消费贵得多：请先看价目表。",
+"El paseo en góndola con música en vivo, sobre todo en verano.": "伴有现场音乐的贡多拉游船，多在夏季。",
+"Preguntá si el precio es por persona o por bote.": "请问清价格是按人还是按船计算。",
+"La ciudad de los mosaicos paleocristianos, patrimonio de la humanidad.": "以早期基督教马赛克闻名的城市，世界遗产。",
+"Almacén de barrio (alimentari) con productos orgánicos.": "出售有机食品的街区杂货店（alimentari）。",
+"Almacén chico (alimentari) cerca de Campo Santo Stefano.": "圣斯特凡诺广场附近的小杂货店（alimentari）。",
+"Minimercado (alimentari) cerca de la estación.": "车站附近的小超市（alimentari）。",
+"Almacén de barrio (alimentari) cerca de San Stae.": "San Stae附近的街区杂货店（alimentari）。",
+"Supermercado junto al campiello de l'Anconeta, en el edificio del Teatro Italia.": "位于Anconeta小广场旁、Teatro Italia大楼内的超市。",
+"Mirá la fachada antes de entrar.": "进门前先看看外墙。",
+"Club de vela fundado en 1911, con escuela y amarras en San Giorgio.": "1911年创立的帆船俱乐部，在San Giorgio设有学校和泊位。",
+"Escribiles antes para saber qué cursos admiten visitantes.": "请先联系，了解哪些课程接收游客。"
 });

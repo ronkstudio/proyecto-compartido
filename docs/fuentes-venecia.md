@@ -11,5 +11,14 @@ Leídas el 5/12/2026.
 - Apps: número del App Store y paquete de Play revisados (CheBateo con la búsqueda de Apple y la ficha de Play; el resto, las ya verificadas para Florencia).
 - Calendario: fiestas tradicionales de la ciudad (San Marcos, Sensa, Vogalonga, Redentore, Festival de Cine, Regata Storica, Salute y Carnaval); confirmar cada año las fechas que cambian.
 - Alertas de clima: zona de MeteoAlarm IT006 (Veneto) en herramientas/armar-avisos.ps1.
-- Los niveles de precio son estimaciones. Quedan con menos de 3 opciones: deportes $$$$, tours $$$$ y excursiones $$$.
+- Los niveles de precio son estimaciones.
 - No se cargaron datos de dieta (sin fuente).
+
+## Repaso (tarjeta #372, 5/12/2026)
+
+- Calendario: Wikipedia en italiano (Festa di San Marco, Carnevale di Venezia, Festa della Sensa, Vogalonga, Festa del Redentore, Mostra internazionale d'arte cinematografica, Regata storica di Venezia, Festa della Madonna della Salute). Wikivoyage: acqua alta, agua de la canilla y prohibición de sentarse en el piso.
+- Ubicaciones: Wikipedia en italiano (San Sebastiano, Madonna dell'Orto, Ravenna) y OpenStreetMap (Tempio Votivo, Despar Teatro Italia, Ca' Macana).
+- Lugares sumados o cambiados: hotelmetropole.com (Orientalbar), Wikivoyage (Caffè Quadri), compagniadellavela.org y Wikipedia (Compagnia della Vela), Wikipedia (Gondola, serenatas; Ravenna), carnevale.venezia.it (la cena de gala es en Ca' Vendramin Calergi).
+- Salieron Bar Longhi y Skyline Rooftop Bar por no tener una página que se pudiera leer.
+- Los niveles quedan completos (3 o más) en todas las categorías; reemplaza lo anotado arriba.
+- Consulado de Perú: la embajada en Roma (docs/fuentes-roma.md).
