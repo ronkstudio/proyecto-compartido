@@ -27,7 +27,18 @@ Consultadas el 6/12/2026.
 - https://www.astro.noa.gr/kentro-episkeptwn-thiseio/ y https://www.noa.gr/ (centros de visitantes del Observatorio)
 - https://athenshappytrain.gr/index.php (Happy Train)
 
-## Nivel de precio que queda sin completar
-- Tours $: solo 1 (Athens Happy Train). No se encontró otro con web propia que abra.
+## Audioguías (tours $), leídas el 5/12/2026
+- https://www.touringbee.com/athens
+- https://voicemap.me/tour/athens
 - https://diamondadventures.gr/ (buceo en Kallithea; ubicación de OpenStreetMap) y https://www.aqualized.com/contact (ubicación), leídos el 5/12/2026.
 - Estaciones de metro: relaciones route=subway de OpenStreetMap (5/12/2026).
+
+## Calendario, revisado el 5/12/2026
+- https://en.wikivoyage.org/wiki/Greece (feriados y Pascua) y https://en.wikivoyage.org/wiki/Athens (Festival de Atenas y Epidauro, de mayo a octubre)
+- https://en.wikipedia.org/wiki/Public_holidays_in_Greece · https://en.wikipedia.org/wiki/Carnival
+- https://cityfestival.thisisathens.org/en/about/ (festival de la ciudad en mayo)
+- https://en.wikipedia.org/wiki/Athens_Classic_Marathon (a comienzos de noviembre)
+
+## Lo que quedó afuera
+- Consulado de Colombia: sin ubicación verificada.
+- Aegean en la lista de aerolíneas: su web no abrió.
