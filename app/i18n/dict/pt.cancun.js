@@ -25,7 +25,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Las localidades del sur, las ruinas del interior y otras islas.": "As cidades do sul, as ruínas do interior e outras ilhas.",
 "Para visitar en el día o con algunas noches.": "Para visitar em um dia ou passar algumas noites.",
 "Cancún en 1 día": "Cancún em 1 dia",
-"Playa, ruinas e isla para una primera visita.": "Praia, ruínas e ilha para uma primeira visita.",
+"Tres días de playa, ruinas mayas e isla.": "Três dias de praia, ruínas maias e ilha.",
 "Cancún gratis": "Cancún de graça",
 "Muelles de los ferries entre Cancún e Isla Mujeres": "Píeres das balsas entre Cancún e Isla Mujeres",
 "Puerto Juárez, Playa Tortugas, Playa Caracol": "Puerto Juárez, Playa Tortugas, Playa Caracol",
@@ -547,5 +547,12 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Una glorieta con fuente en la avenida Tulum.": "Uma rotatória com fonte na avenida Tulum.",
 "De paso si caminás por el centro.": "No caminho se você andar pelo centro.",
 "Un parque arbolado en medio de la ciudad.": "Um parque arborizado no meio da cidade.",
-"Para una pausa a la sombra.": "Para uma pausa à sombra."
+"Para una pausa a la sombra.": "Para uma pausa à sombra.",
+"Discotecas, bares y música": "Baladas, bares e música",
+"Playa del Carmen ·": "Playa del Carmen ·",
+"Sur de la ciudad": "Sul da cidade",
+"El Embarcadero": "El Embarcadero",
+"Turismo (Playa del Carmen)": "Turismo (Playa del Carmen)",
+"Policía turística (Playa del Carmen)": "Polícia turística (Playa del Carmen)",
+"Tres días de playa, ruinas mayas e isla. Tocá cada parada para ver el detalle.": "Três dias de praia, ruínas maias e ilha. Toque em cada parada para ver os detalhes."
 });

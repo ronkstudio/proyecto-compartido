@@ -25,7 +25,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Las localidades del sur, las ruinas del interior y otras islas.": "南部城镇、内陆遗址和其他海岛。",
 "Para visitar en el día o con algunas noches.": "可当日往返，也可住上几晚。",
 "Cancún en 1 día": "坎昆一日游",
-"Playa, ruinas e isla para una primera visita.": "初次到访：海滩、遗址和海岛。",
+"Tres días de playa, ruinas mayas e isla.": "海滩、玛雅遗迹与海岛的三天行程。",
 "Cancún gratis": "免费玩坎昆",
 "Muelles de los ferries entre Cancún e Isla Mujeres": "坎昆与女人岛之间的渡轮码头",
 "Puerto Juárez, Playa Tortugas, Playa Caracol": "Puerto Juárez、Playa Tortugas、Playa Caracol",
@@ -547,5 +547,12 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Una glorieta con fuente en la avenida Tulum.": "图卢姆大道上带喷泉的环岛。",
 "De paso si caminás por el centro.": "在市中心步行时顺路可看。",
 "Un parque arbolado en medio de la ciudad.": "城市中央绿树成荫的公园。",
-"Para una pausa a la sombra.": "适合在树荫下歇脚。"
+"Para una pausa a la sombra.": "适合在树荫下歇脚。",
+"Discotecas, bares y música": "夜店、酒吧与音乐",
+"Playa del Carmen ·": "Playa del Carmen ·",
+"Sur de la ciudad": "市区南部",
+"El Embarcadero": "El Embarcadero",
+"Turismo (Playa del Carmen)": "旅游咨询（Playa del Carmen）",
+"Policía turística (Playa del Carmen)": "旅游警察（Playa del Carmen）",
+"Tres días de playa, ruinas mayas e isla. Tocá cada parada para ver el detalle.": "海滩、玛雅遗迹与海岛的三天行程。点击每个站点查看详情。"
 });

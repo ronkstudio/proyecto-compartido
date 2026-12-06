@@ -1,6 +1,7 @@
 # Estado de la app
 | Venecia (`venecia`) | 251 | Agenda fija | `docs/fuentes-venecia.md` | Fotos de 73 lugares; niveles de precio estimados; consulados en Roma y Florencia; celular real |
 | Atenas (`atenas`) | 215 | Agenda fija | `docs/fuentes-atenas.md` | Fotos de 47 lugares; niveles de precio estimados; faltan los consulados de Colombia, Paraguay, Bolivia y Ecuador; celular real |
+| Cancún (`cancun`) | 205 | Agenda fija | `docs/fuentes-cancun.md` | Fotos de 28 lugares; niveles de precio estimados; embajadas en Ciudad de México (hay pocos consulados en Cancún); sin metro (ferries como líneas); celular real |
 
 Para los dos Claude: cómo está la app **hoy**, qué falta y qué se decidió. **Actualizalo cada vez que cambies algo de `app/`.**
 
@@ -10,6 +11,7 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 
 ## Últimos cambios
 
+- 06/12 · #378 · Cancún, ciudad 33: 205 lugares con Playa del Carmen, Cozumel, Tulum y excursiones, ferries a las islas, 28 fotos, identidad e intro propias y 8 idiomas.
 - 06/12 · #376 · Atenas, repaso: policía turística 1571, ubicación de una audioguía y fuentes completas; pruebas en claro y oscuro. Después: fichas contrastadas con sus fuentes y corregida la del lago de Vouliagmeni.
 - 06/12 · #374 · Atenas, ciudad 32: 215 lugares, metro líneas 1, 2 y 3, 47 fotos, identidad e intro propias y 8 idiomas. Faltan los consulados de Colombia, Paraguay, Bolivia y Ecuador.
 - 06/12 · #372 · Venecia: salen fotos que no correspondían, consulado de Perú, nombres, calendario y ubicaciones corregidos con su fuente, y niveles de precio completos.
@@ -19,7 +21,6 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 - 05/12 · #363 · Miami, ciudad 29: 200 lugares, Metrorail y Metromover, consulados, 57 fotos, identidad e intro propias y 8 idiomas. Quedan niveles de precio sin completar en noche, entretenimiento y excursiones (revisado en #365).
 - 04/12 · #359 · Buenos Aires: 9 lugares más para completar niveles de precio (calles para salir de noche, talabarterías y casas de cuero, una vinería y una casa de huéspedes). Con esto se completa el plan de precios en las 14 ciudades; quedan niveles anotados sin completar por falta de fuente.
 - 04/12 · #357 · Berlín: 10 lugares más para completar niveles de precio (calles con bares, una visita guiada gratis, conciertos de una escuela de música, una manufactura de porcelana, un globo mirador, un tour en Segway y un vuelo en helicóptero). Quedan niveles sin completar por falta de fuente.
-- 04/12 · #355 · París: 15 lugares más para completar niveles de precio (calles con bares, casas de alta costura, dos teatros, un castillo, un barco restaurante y otros). Sale el mirador de la Torre Montparnasse, cerrado por obras. Quedan niveles sin completar por falta de fuente.
 
 ## Decidido
 

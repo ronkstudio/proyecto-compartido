@@ -25,7 +25,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Las localidades del sur, las ruinas del interior y otras islas.": "南部の町、内陸の遺跡、その他の島々。",
 "Para visitar en el día o con algunas noches.": "日帰りでも数泊でも。",
 "Cancún en 1 día": "1日で巡るカンクン",
-"Playa, ruinas e isla para una primera visita.": "初めての人向けにビーチ、遺跡、島。",
+"Tres días de playa, ruinas mayas e isla.": "ビーチ、マヤ遺跡、島をめぐる3日間。",
 "Cancún gratis": "無料で楽しむカンクン",
 "Muelles de los ferries entre Cancún e Isla Mujeres": "カンクンとイスラ・ムヘレスを結ぶフェリー乗り場",
 "Puerto Juárez, Playa Tortugas, Playa Caracol": "Puerto Juárez、Playa Tortugas、Playa Caracol",
@@ -547,5 +547,12 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Una glorieta con fuente en la avenida Tulum.": "トゥルム通りにある噴水のあるロータリー。",
 "De paso si caminás por el centro.": "ダウンタウンを歩くなら通りがかりに。",
 "Un parque arbolado en medio de la ciudad.": "街の中心にある木々の多い公園。",
-"Para una pausa a la sombra.": "木陰でひと休みに。"
+"Para una pausa a la sombra.": "木陰でひと休みに。",
+"Discotecas, bares y música": "クラブ、バー、音楽",
+"Playa del Carmen ·": "プラヤ・デル・カルメン ·",
+"Sur de la ciudad": "市の南部",
+"El Embarcadero": "エル・エンバルカデロ",
+"Turismo (Playa del Carmen)": "観光案内（プラヤ・デル・カルメン）",
+"Policía turística (Playa del Carmen)": "観光警察（プラヤ・デル・カルメン）",
+"Tres días de playa, ruinas mayas e isla. Tocá cada parada para ver el detalle.": "ビーチ、マヤ遺跡、島をめぐる3日間。各スポットをタップすると詳細が見られます。"
 });

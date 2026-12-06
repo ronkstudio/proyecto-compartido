@@ -44,7 +44,7 @@ window.CITY_DATA.cancun = {
       { when: "Atardecer", ref: "Lorenzillo's" },
       { when: "Noche", ref: "Coco Bongo" }
     ] },
-    { id: "3-dias", name: "3 días clásicos", icon: "🗓️", desc: "Playa, ruinas e isla para una primera visita.", steps: [
+    { id: "3-dias", name: "3 días clásicos", icon: "🗓️", desc: "Tres días de playa, ruinas mayas e isla.", steps: [
       { when: "Día 1 · mañana", ref: "Playa Delfines" },
       { when: "Día 1 · tarde", ref: "Museo Maya de Cancún y San Miguelito" },
       { when: "Día 1 · noche", ref: "Parque de las Palapas" },

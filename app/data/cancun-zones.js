@@ -16,8 +16,8 @@ window.CITY_ZONES.cancun = {
     transporte: { name: "Aeropuertos y terminales", icon: "🚉", color: "#5f3dc4" }
   },
   help: [
-    { id: "i-playa", type: "info", name: "Módulo de información turística (Playa del Carmen)", address: "Playa del Carmen", ll: [20.62384, -87.07716] },
-    { id: "p-playa", type: "policia", name: "Módulo de policía turística (Playa del Carmen)", address: "Playa del Carmen", ll: [20.62225, -87.07538] },
+    { id: "i-playa", type: "info", name: "Turismo (Playa del Carmen)", address: "Playa del Carmen", ll: [20.62384, -87.07716] },
+    { id: "p-playa", type: "policia", name: "Policía turística (Playa del Carmen)", address: "Playa del Carmen", ll: [20.62225, -87.07538] },
     { id: "s-hospiten", type: "salud", name: "Hospiten Cancún", address: "Avenida Bonampak", ll: [21.13832, -86.82319], note: "Para una urgencia llamá al 911." },
     { id: "s-galenia", type: "salud", name: "Hospital Galenia", address: "Centro", ll: [21.13646, -86.82757] },
     { id: "s-americano", type: "salud", name: "Hospital Americano", address: "Centro", ll: [21.15213, -86.82359] },
