@@ -1,0 +1,119 @@
+/* Datos complementarios de Cancún (tarjeta #378): sellos del pasaporte, niveles de recomendación, colecciones,
+   zonas para armar viajes, calendario, fotos y estaciones.
+   Las claves son los ids de los lugares (nombre en minúsculas, sin acentos, con guiones). */
+window.CITY_EXTRA = window.CITY_EXTRA || {};
+window.CITY_EXTRA.cancun = {
+  tz: "America/Cancun",
+
+  /* Pasaporte de Cancún: sellos que se ganan marcando "Ya fui" en los lugares. */
+  stamps: [
+    { id: "primer-paso", icon: "👣", name: "Primer paso", desc: "Visitá tu primer lugar", n: 1 },
+    { id: "imperdibles", icon: "🏛️", name: "Lo esencial", desc: "5 imperdibles destacados", n: 5, cat: "ver", q: 3 },
+    { id: "mayas", icon: "🗿", name: "Huella maya", desc: "3 sitios mayas", n: 3, sub: "Sitios mayas" },
+    { id: "cenotes", icon: "💧", name: "Al agua", desc: "3 playas o cenotes", n: 3, sub: "Playas y natación" },
+    { id: "mercados", icon: "🧺", name: "De mercado en mercado", desc: "2 mercados", n: 2, sub: "Mercados y artesanías" },
+    { id: "taquero", icon: "🌮", name: "Taco a taco", desc: "3 taquerías o puestos", n: 3, sub: "Puestos y taquerías" },
+    { id: "barrios", icon: "🗺️", name: "Explorador de la costa", desc: "Lugares en 4 zonas distintas", n: 4, barrios: true },
+    { id: "honorario", icon: "🌴", name: "Alma caribeña", desc: "20 lugares visitados", n: 20 }
+  ],
+
+  /* Nivel de recomendación: 3 = Destacado, 2 = Muy recomendado, 1 = Buena opción.
+     Los marcados como destacados en data/cancun-lugares.js ya son 3; el resto es 2 salvo lo que se lista acá. */
+  quality: {
+    3: [],
+    1: []
+  },
+  awards: {
+  },
+
+  /* Dietas: sin datos con fuente todavía (no se cargan de memoria). */
+  diet: {
+  },
+  dietFull: [],
+
+  /* Lista de preparación del viaje (se tilda y queda guardada en el dispositivo). */
+  checklist: [
+    { title: "Antes de viajar", items: [
+      "Pasaporte vigente y una copia en el celular",
+      "Revisar en la web oficial del gobierno si necesitás visa o autorización según tu pasaporte",
+      "Seguro de viaje con cobertura médica",
+      "Comprar una eSIM de viaje o activar el roaming",
+      "Avisar al banco que vas a usar la tarjeta en el exterior",
+      "Descargar esta guía antes de salir"
+    ] },
+    { title: "Al llegar", items: [
+      "Ponerte protector solar y tomar agua",
+      "Mirar las banderas antes de entrar al mar",
+      "Tener billetes chicos para colectivos y propinas"
+    ] }
+  ],
+
+  /* Colecciones del inicio: cada una es un filtro de Explorar. */
+  collections: [
+    { name: "Imperdibles", icon: "🏛️", filter: { q: "imperdible" }, cover: "playa-delfines" },
+    { name: "Sitios mayas", icon: "🗿", filter: { cat: "ver", sub: "Sitios mayas" }, cover: "zona-arqueologica-el-rey" },
+    { name: "Cenotes", icon: "💧", filter: { q: "cenote" }, cover: "gran-cenote" },
+    { name: "Islas y pueblos", icon: "⛴️", filter: { cat: "escapadas", sub: "Islas y pueblos" }, cover: "isla-mujeres" },
+    { name: "Buceo y snorkel", icon: "🤿", filter: { q: "snorkel" } },
+    { name: "Mercados", icon: "🧺", filter: { cat: "compras", sub: "Mercados y artesanías" }, cover: "mercado-28" },
+    { name: "Cancún gratis", icon: "💸", filter: { prices: [0] } },
+    { name: "Con chicos", icon: "🧒", filter: { q: "familia" } },
+    { name: "Excursiones de un día", icon: "⛰️", filter: { cat: "escapadas" }, cover: "chichen-itza" }
+  ],
+
+  /* Zonas para el armado automático de viajes, en orden de prioridad. */
+  zones: [
+    { name: "Zona Hotelera", barrios: ["Zona Hotelera"] },
+    { name: "Centro", barrios: ["Centro"] },
+    { name: "Isla Mujeres", barrios: ["Isla Mujeres"] },
+    { name: "Puerto Morelos", barrios: ["Puerto Morelos"] },
+    { name: "Fuera de Cancún", barrios: ["Fuera de Cancún"] }
+  ],
+  zonasDosDias: [["Zona Hotelera y Centro", [0, 1]], ["Isla Mujeres y Puerto Morelos", [2, 3]]],
+  zonaChicos: 0,
+
+  /* Palabras que la gente escribe → cómo figura en la guía. */
+  synonyms: {
+    desayuno: "café", brunch: "café", merienda: "café", cafeteria: "café",
+    hotel: "hospedaje", hoteles: "hospedaje", dormir: "hospedaje", alojamiento: "hospedaje", hostal: "hostel",
+    ninos: "chicos", nenes: "chicos", familia: "chicos", familias: "chicos", barato: "económico", baratos: "económico", gratuito: "gratis",
+    tragos: "bares", cocktail: "bares", cocktails: "bares", terraza: "mirador", vista: "mirador", vistas: "mirador",
+    excursion: "excursiones", escapada: "excursiones", shopping: "compras", souvenirs: "recuerdos",
+    mall: "centro comercial", malls: "centro comercial", taco: "taquería", tacos: "taquería",
+    kiosco: "tiendita", almacen: "tiendita", tiendita: "tiendita", abarrotes: "tiendita", supermercado: "supermercado", ruinas: "mayas", piramide: "mayas", bucear: "buceo", ferry: "isla"
+  },
+
+  /* Calendario: fechas en docs/fuentes-cancun.md. */
+  events: [
+    { m: [2, 3], when: "Febrero o marzo", icon: "🎭", name: "Carnaval de Cozumel", desc: "Una tradición muy antigua de la isla, con carrozas y comparsas." },
+    { m: [3], when: "Marzo", icon: "🍷", name: "Festival Cancún-Riviera Maya de vino y gastronomía", desc: "Encuentros de cocina y bebidas. Confirmá la fecha en su sitio oficial." },
+    { m: [5, 6, 7, 8, 9, 10], when: "De mayo a octubre", icon: "🐢", name: "Anidación de tortugas", desc: "Las tortugas marinas desovan en las playas: no uses luces ni te acerques." },
+    { m: [9], when: "15 y 16 de septiembre", icon: "🇲🇽", name: "Fiestas de la Independencia", desc: "Celebraciones con el Grito la noche del 15 y actos el 16." },
+    { m: [10, 11], when: "Fines de octubre y principios de noviembre", icon: "💀", name: "Día de Muertos y Festival de Vida y Muerte", desc: "Altares, música y comida; el parque Xcaret organiza su propio festival." },
+    { m: [11], when: "Noviembre", icon: "🎬", name: "Festival de Cine de Cancún", desc: "Proyecciones y actividades de cine. Confirmá la fecha antes." },
+    { m: [12], when: "12 de diciembre", icon: "🕯️", name: "Día de la Virgen de Guadalupe", desc: "Procesiones y celebraciones en todo México." },
+    { m: [12, 1, 2, 3], when: "De diciembre a marzo", icon: "🐟", name: "Temporada de rayas águila en Cozumel", desc: "La época en que se ven rayas águila al bucear." }
+  ],
+
+  /* Bloques extra para Info práctica. */
+  practicalMore: [
+    { icon: "🏥", title: "Salud y farmacias", items: [
+      { t: "Emergencias", d: "El 911 atiende policía, bomberos y ambulancia." },
+      { t: "Medicamentos", d: "Antes de viajar con medicamentos, consultá la web oficial del gobierno y de tu embajada." },
+      { t: "Seguro de viaje", d: "Viajá con un seguro que cubra atención médica en el exterior." }
+    ] },
+    { icon: "🔍", title: "Cómo elegimos los lugares", items: [
+      { t: "Selección", d: "La guía incluye lugares verificados, cada uno ubicado en el mapa." },
+      { t: "Niveles", d: "'Destacado' son los mejores de su categoría, 'Muy recomendado' es una apuesta segura y 'Buena opción' cumple bien pero no es imprescindible." },
+      { t: "Opiniones al día", d: "En cada ficha, el botón 'Opiniones, horarios y fotos' abre el lugar en Google Maps con su puntaje, reseñas, horarios actualizados y fotos." },
+      { t: "Precios", d: "Usamos niveles ($ a $$$$) en vez de montos porque los precios cambian seguido. En muchos lugares el nivel es una estimación, y se aclara." }
+    ] }
+  ],
+
+  /* Fotos: se cargan con meterfotos. */
+  stations: {
+    "Ferry": [["Puerto Juárez", 21.18374, -86.80695], ["Isla Mujeres", 21.25415, -86.74674], ["El Embarcadero", 21.14451, -86.78799], ["Playa Tortugas", 21.14025, -86.76869], ["Playa Caracol", 21.13820, -86.74602]]
+  },
+  photos: {
+  }
+};
