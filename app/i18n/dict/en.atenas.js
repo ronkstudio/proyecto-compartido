@@ -71,7 +71,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Llevá la mochila adelante y no dejes nada en los bolsillos de atrás.": "Wear your backpack in front and leave nothing in your back pockets.",
 "La estafa del bar": "The bar scam",
 "Desconfiá si un desconocido muy amable te invita a un bar: la cuenta puede ser enorme.": "Be wary if a very friendly stranger invites you to a bar: the bill can be huge.",
-"Si alguien dice ser policía y pide tu billetera, no se la des y llamá al 171.": "If someone claims to be police and asks for your wallet, do not hand it over; call 171.",
+"Si alguien dice ser policía y pide tu billetera, no se la des y llamá al 1571.": "If someone claims to be police and asks for your wallet, do not hand it over; call 1571.",
 "Marchas y zonas": "Protests and areas",
 "Las marchas son frecuentes, sobre todo cerca de Syntagma. Evitalas.": "Protests are frequent, especially near Syntagma. Avoid them.",
 "De noche, atención alrededor de Omonia y evitá la colina de Filopapo.": "At night, take care around Omonia and avoid Philopappos Hill.",

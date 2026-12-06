@@ -71,7 +71,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Llevá la mochila adelante y no dejes nada en los bolsillos de atrás.": "リュックは前に抱え、後ろポケットには何も入れないでください。",
 "La estafa del bar": "バー詐欺",
 "Desconfiá si un desconocido muy amable te invita a un bar: la cuenta puede ser enorme.": "やけに親切な見知らぬ人にバーへ誘われたら要注意。法外な請求をされることがあります。",
-"Si alguien dice ser policía y pide tu billetera, no se la des y llamá al 171.": "警官を名乗る人に財布を求められても渡さず、171に電話してください。",
+"Si alguien dice ser policía y pide tu billetera, no se la des y llamá al 1571.": "警官を名乗る人に財布を求められても渡さず、1571に電話してください。",
 "Marchas y zonas": "デモと注意エリア",
 "Las marchas son frecuentes, sobre todo cerca de Syntagma. Evitalas.": "デモは頻繁で、特にSyntagma周辺で行われます。近づかないでください。",
 "De noche, atención alrededor de Omonia y evitá la colina de Filopapo.": "夜はOmonia周辺に注意し、フィロパポスの丘は避けてください。",

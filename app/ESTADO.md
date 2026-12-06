@@ -1,6 +1,6 @@
 # Estado de la app
 | Venecia (`venecia`) | 251 | Agenda fija | `docs/fuentes-venecia.md` | Fotos de 73 lugares; niveles de precio estimados; consulados en Roma y Florencia; celular real |
-| Atenas (`atenas`) | 215 | Agenda fija | `docs/fuentes-atenas.md` | Fotos de 47 lugares; niveles de precio estimados; falta el consulado de Colombia; celular real |
+| Atenas (`atenas`) | 215 | Agenda fija | `docs/fuentes-atenas.md` | Fotos de 47 lugares; niveles de precio estimados; faltan los consulados de Colombia, Paraguay, Bolivia y Ecuador; celular real |
 
 Para los dos Claude: cómo está la app **hoy**, qué falta y qué se decidió. **Actualizalo cada vez que cambies algo de `app/`.**
 
@@ -10,7 +10,7 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 
 ## Últimos cambios
 
-- 06/12 · #374 · Atenas, ciudad 32: 215 lugares, metro líneas 1, 2 y 3, 47 fotos, identidad e intro propias y 8 idiomas. Falta el consulado de Colombia.
+- 06/12 · #374 · Atenas, ciudad 32: 215 lugares, metro líneas 1, 2 y 3, 47 fotos, identidad e intro propias y 8 idiomas. Faltan los consulados de Colombia, Paraguay, Bolivia y Ecuador.
 - 06/12 · #372 · Venecia: salen fotos que no correspondían, consulado de Perú, nombres, calendario y ubicaciones corregidos con su fuente, y niveles de precio completos.
 - 06/12 · #370 · Venecia, ciudad 31: 248 lugares, vaporetto líneas 1 y 2, 78 fotos, identidad e intro propias y 8 idiomas.
 - 06/12 · #368 · Florencia, ciudad 30: 212 lugares, tranvías T1 y T2, 76 fotos, identidad e intro propias y 8 idiomas.
