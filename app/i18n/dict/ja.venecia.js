@@ -501,7 +501,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Hotel frente a la estación, del otro lado del Gran Canal.": "大運河を挟んで駅の向かいにあるホテル。",
 "Cómodo para llegar con valijas.": "スーツケースでの到着に便利。",
 "Hotel chico en un campo tranquilo cerca de la estación.": "駅近くの静かな広場にある小さなホテル。",
-"Preguntá por las habitaciones con vista.": "眺めの良い部屋があるか尋ねましょう。",
 "Hotel sencillo en Santa Croce.": "Santa Croce にある素朴なホテル。",
 "Pocos puentes desde Piazzale Roma.": "Piazzale Roma から渡る橋が少ない。",
 "Hotel simple cerca de Campo Santo Stefano.": "Campo Santo Stefano 近くのシンプルなホテル。",

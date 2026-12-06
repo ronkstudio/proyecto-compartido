@@ -408,7 +408,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El paseo por el puerto de la empresa del Star Ferry, con salidas de tarde y de noche.": "スターフェリー社の港内クルーズで、午後と夜の便がある。",
 "Elegí la salida del atardecer.": "夕日の便を選びましょう。",
 "Servicio de alquiler de yates y juncos para salir en grupo por la costa.": "グループで沿岸クルーズを楽しめるヨットやジャンク船のレンタルサービス。",
-"barco privado": "貸切船",
 "El junco de velas rojas se puede alquilar entero, por unas horas o todo el día.": "赤い帆のジャンク船は、数時間または終日で一隻貸し切りできます。",
 "Vuelos en helicóptero sobre el puerto y las montañas.": "港と山々の上空を飛ぶヘリコプター遊覧。",
 "Revisá las fechas sin vuelos antes de planear.": "計画前に運航しない日を確認しましょう。",

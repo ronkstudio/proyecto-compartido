@@ -501,7 +501,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Hotel frente a la estación, del otro lado del Gran Canal.": "车站对面、大运河另一侧的酒店。",
 "Cómodo para llegar con valijas.": "带行李抵达很方便。",
 "Hotel chico en un campo tranquilo cerca de la estación.": "车站附近一处安静小广场上的小酒店。",
-"Preguntá por las habitaciones con vista.": "可询问景观房。",
 "Hotel sencillo en Santa Croce.": "位于 Santa Croce 的简朴酒店。",
 "Pocos puentes desde Piazzale Roma.": "从 Piazzale Roma 过来要走的桥很少。",
 "Hotel simple cerca de Campo Santo Stefano.": "Campo Santo Stefano 附近的简朴酒店。",

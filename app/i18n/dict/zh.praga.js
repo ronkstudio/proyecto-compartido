@@ -435,7 +435,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un bar temático con tragos de presentación teatral.": "主题酒吧，饮品呈现方式富有戏剧性。",
 "Pedí la carta para elegir por sabor.": "可要酒单按口味挑选。",
 "Coctelería relajada en la zona de bares de Žižkov.": "位于日什科夫酒吧区的轻松鸡尾酒吧。",
-"Se llena tarde.": "深夜才热闹起来。",
 "Bar tiki especializado en cócteles.": "专营鸡尾酒的提基风格酒吧。",
 "El personal habla inglés.": "店员会说英语。",
 "Cócteles, cerveza artesanal y juegos de mesa en un sótano.": "地下室里有鸡尾酒、精酿啤酒和桌游。",

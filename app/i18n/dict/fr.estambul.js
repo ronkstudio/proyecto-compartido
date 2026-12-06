@@ -429,7 +429,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un museo en una antigua casa de derviches, en Beyoğlu.": "Un musée dans une ancienne maison de derviches, à Beyoğlu.",
 "Mirá en la web oficial qué actividades hay.": "Regarde sur le site officiel quelles activités sont proposées.",
 "Un museo de juguetes en el barrio de Göztepe, en Kadıköy.": "Un musée du jouet dans le quartier de Göztepe, à Kadıköy.",
-"Para ir con chicos.": "Pour y aller avec des enfants.",
 "Un museo en las antiguas caballerizas imperiales dentro del parque Gülhane.": "Un musée dans les anciennes écuries impériales à l'intérieur du parc de Gülhane.",
 "Pegado a Topkapı y a los Museos Arqueológicos.": "Collé à Topkapı et aux musées archéologiques.",
 "Un museo en la histórica estación de Sirkeci, en Fatih.": "Un musée dans la gare historique de Sirkeci, à Fatih.",

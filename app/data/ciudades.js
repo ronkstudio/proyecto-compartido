@@ -70,5 +70,7 @@ window.GUIA_CIUDADES = [
   { id: "venecia", name: "Venecia", country: "Italia", flag: "🇮🇹", letra: "Cardo:wght@400;700",
     files: ["venecia", "venecia-coords", "venecia-extra", "venecia-zones", "venecia-lugares", "venecia-hoy", "venecia-local"] },
   { id: "atenas", name: "Atenas", country: "Grecia", flag: "🇬🇷", letra: "GFS+Didot",
-    files: ["atenas", "atenas-coords", "atenas-extra", "atenas-zones", "atenas-lugares", "atenas-hoy", "atenas-local"] }
+    files: ["atenas", "atenas-coords", "atenas-extra", "atenas-zones", "atenas-lugares", "atenas-hoy", "atenas-local"] },
+  { id: "cancun", name: "Cancún", country: "México", flag: "🇲🇽", letra: "Baloo+2:wght@600;700",
+    files: ["cancun", "cancun-coords", "cancun-extra", "cancun-zones", "cancun-lugares", "cancun-hoy", "cancun-local"] }
 ];

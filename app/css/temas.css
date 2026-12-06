@@ -1321,3 +1321,43 @@
   }
 }
 :root[data-ciudad="atenas"] { font-synthesis: none; }
+
+/* Cancún (tarjeta #378): turquesa del Caribe, arena y coral, con olas. */
+:root[data-ciudad="cancun"] {
+  --accent: #00707c;
+  --accent-ink: #ffffff;
+  --bg: #fbf8f2;
+  --brand: #054a5a;
+  --hero-bg: linear-gradient(165deg, #043f58 0%, #00697f 46%, #007a72 72%, #a8432f 100%);
+  --hero-glow: radial-gradient(circle, rgba(150, 245, 235, .36), rgba(150, 245, 235, 0) 66%);
+  --hero-motif: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='20' viewBox='0 0 40 20' fill='none' stroke='%23fff' stroke-width='2'%3E%3Cpath d='M0 10Q10 2 20 10T40 10'/%3E%3C/svg%3E");
+  --hero-motif-op: .13;
+  --hero-motif-size: 40px 20px;
+  --hero-shadow: rgba(4, 74, 90, .3);
+  --ink: #12282c;
+  --ink-2: #324a4f;
+  --ink-3: #51686d;
+  --line: #e6ded0;
+  --radius: 20px;
+  --serif: "Baloo 2", "Trebuchet MS", sans-serif;
+  --shadow: 0 8px 22px rgba(0, 100, 110, .13);
+  --sun: #ffd9a0;
+  --sun-ink: #4a2a05;
+  --surface: #ffffff;
+  --surface-2: #f2ece0;
+}
+@media (prefers-color-scheme: dark) {
+  :root[data-ciudad="cancun"] {
+    --accent: #5fd6d2;
+    --accent-ink: #042b30;
+    --bg: #08191d;
+    --brand: #05262e;
+    --ink: #e9f5f4;
+    --ink-2: #bfd6d6;
+    --ink-3: #8fabad;
+    --line: #25434a;
+    --surface: #10252a;
+    --surface-2: #193339;
+  }
+}
+:root[data-ciudad="cancun"] { font-synthesis: none; }

@@ -501,7 +501,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Hotel frente a la estación, del otro lado del Gran Canal.": "Hotel em frente à estação, do outro lado do Grande Canal.",
 "Cómodo para llegar con valijas.": "Prático para chegar com malas.",
 "Hotel chico en un campo tranquilo cerca de la estación.": "Hotel pequeno em um campo tranquilo perto da estação.",
-"Preguntá por las habitaciones con vista.": "Pergunte pelos quartos com vista.",
 "Hotel sencillo en Santa Croce.": "Hotel simples em Santa Croce.",
 "Pocos puentes desde Piazzale Roma.": "Poucas pontes a partir da Piazzale Roma.",
 "Hotel simple cerca de Campo Santo Stefano.": "Hotel simples perto do Campo Santo Stefano.",

@@ -419,7 +419,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Es mejor con auto y una noche afuera.": "Meglio con l'auto e una notte fuori.",
 "Ciudad de aguas termales con parques y un funicular al pueblo alto.": "Città termale con parchi e una funicolare per il borgo alto.",
 "Hostel en un antiguo convento de Oltrarno.": "Ostello in un ex convento d'Oltrarno.",
-"Reservá con tiempo en temporada alta.": "Prenota con anticipo in alta stagione.",
 "Hostel conocido cerca de la estación.": "Ostello noto vicino alla stazione.",
 "Hostel grande cerca de San Marco.": "Grande ostello vicino a San Marco.",
 "Hostel de ambiente social en Via Faenza.": "Ostello dall'atmosfera socievole in Via Faenza.",

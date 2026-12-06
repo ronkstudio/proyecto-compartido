@@ -400,7 +400,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "La cervecería artesanal más famosa de Bogotá, con locales por toda la ciudad.": "Bogotá's most famous craft brewery, with branches all over the city.",
 "Probá la Candelaria Clásica.": "Try the Candelaria Clásica.",
 "Una cervecería artesanal con cervezas propias y buena comida.": "A craft brewery with its own beers and good food.",
-"Probá la degustación.": "Try the tasting flight.",
 "Pizza a la leña y cerveza artesanal en una casona de Usaquén.": "Wood-fired pizza and craft beer in a Usaquén mansion.",
 "Buen plan para grupos.": "A good plan for groups.",
 "Bar de cerveza artesanal colombiana en Chapinero.": "A Colombian craft-beer bar in Chapinero.",

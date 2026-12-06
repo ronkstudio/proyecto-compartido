@@ -429,7 +429,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un museo en una antigua casa de derviches, en Beyoğlu.": "贝伊奥卢区一座旧苦行僧修道院里的博物馆。",
 "Mirá en la web oficial qué actividades hay.": "请查看官方网站了解有哪些活动。",
 "Un museo de juguetes en el barrio de Göztepe, en Kadıköy.": "卡德柯伊区格兹泰佩街区的玩具博物馆。",
-"Para ir con chicos.": "适合带孩子去。",
 "Un museo en las antiguas caballerizas imperiales dentro del parque Gülhane.": "居尔哈内公园内旧皇家马厩里的博物馆。",
 "Pegado a Topkapı y a los Museos Arqueológicos.": "紧挨着托普卡帕宫和考古博物馆。",
 "Un museo en la histórica estación de Sirkeci, en Fatih.": "位于法提赫区历史悠久的锡尔凯吉火车站内的博物馆。",

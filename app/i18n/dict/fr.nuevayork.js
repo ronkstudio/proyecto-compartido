@@ -551,7 +551,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "La calle de los puestos de bolsos, souvenirs y electrónica, en el borde de Chinatown.": "La rue des étals de sacs, souvenirs et électronique, en bordure de Chinatown.",
 "Regateá y desconfiá de las \"marcas\" que no lo son.": "Marchande et méfie-toi des \"marques\" qui n'en sont pas.",
 "Un mercado cubierto con puestos de alimentos y comida lista, en el Lower East Side.": "Un marché couvert avec des étals d'alimentation et des plats prêts à manger, dans le Lower East Side.",
-"Va bien para almorzar.": "Parfait pour déjeuner.",
 "Un almacén gourmet legendario, con salmón ahumado, quesos y panes.": "Une épicerie fine légendaire, avec saumon fumé, fromages et pains.",
 "Buen lugar para comprar para un picnic en Central Park.": "Bon endroit pour faire tes courses pour un pique-nique à Central Park.",
 "Una tienda de quesos y fiambres de las más antiguas de la ciudad.": "L'une des plus anciennes fromageries-charcuteries de la ville.",

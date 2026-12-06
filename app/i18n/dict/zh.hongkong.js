@@ -408,7 +408,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El paseo por el puerto de la empresa del Star Ferry, con salidas de tarde y de noche.": "天星小轮公司的海港游，下午和晚上均有班次。",
 "Elegí la salida del atardecer.": "选日落班次。",
 "Servicio de alquiler de yates y juncos para salir en grupo por la costa.": "游艇及帆船租赁服务，适合团体沿海出游。",
-"barco privado": "私人游船",
 "El junco de velas rojas se puede alquilar entero, por unas horas o todo el día.": "红帆帆船可整艘包租，几小时或全天均可。",
 "Vuelos en helicóptero sobre el puerto y las montañas.": "直升机飞越海港与群山。",
 "Revisá las fechas sin vuelos antes de planear.": "安排行程前查看停飞日期。",

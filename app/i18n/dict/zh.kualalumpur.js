@@ -484,7 +484,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un complejo en la montaña, con fresco, teleférico y entretenimiento.": "山上的度假区，气候凉爽，有缆车和娱乐设施。",
 "Llevá un abrigo liviano: arriba refresca.": "带件薄外套：山上较凉。",
 "Sierras frescas con plantaciones de té, huertas y senderos.": "凉爽的高原，有茶园、农场和步道。",
-"Conviene quedarse al menos una noche.": "建议至少住一晚。",
 "plantaciones de té": "茶园",
 "Un pueblo de montaña tranquilo, con aire fresco y muchas aves.": "宁静的山城，空气清新，鸟类繁多。",
 "El camino tiene muchas curvas.": "沿途弯道很多。",

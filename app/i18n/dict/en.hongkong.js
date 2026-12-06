@@ -408,7 +408,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El paseo por el puerto de la empresa del Star Ferry, con salidas de tarde y de noche.": "The Star Ferry company's harbour cruise, with afternoon and evening departures.",
 "Elegí la salida del atardecer.": "Choose the sunset departure.",
 "Servicio de alquiler de yates y juncos para salir en grupo por la costa.": "Yacht and junk charter service for group outings along the coast.",
-"barco privado": "private boat",
 "El junco de velas rojas se puede alquilar entero, por unas horas o todo el día.": "The red-sailed junk can be chartered whole, for a few hours or the full day.",
 "Vuelos en helicóptero sobre el puerto y las montañas.": "Helicopter flights over the harbour and the mountains.",
 "Revisá las fechas sin vuelos antes de planear.": "Check the no-fly dates before planning.",

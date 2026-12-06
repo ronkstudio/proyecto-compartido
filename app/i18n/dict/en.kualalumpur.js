@@ -484,7 +484,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un complejo en la montaña, con fresco, teleférico y entretenimiento.": "A mountain resort with cool air, a cable car and entertainment.",
 "Llevá un abrigo liviano: arriba refresca.": "Bring a light jacket: it gets cool up there.",
 "Sierras frescas con plantaciones de té, huertas y senderos.": "Cool highlands with tea plantations, farms and trails.",
-"Conviene quedarse al menos una noche.": "It's best to stay at least one night.",
 "plantaciones de té": "tea plantations",
 "Un pueblo de montaña tranquilo, con aire fresco y muchas aves.": "A quiet hill town with fresh air and lots of birds.",
 "El camino tiene muchas curvas.": "The road has lots of curves.",

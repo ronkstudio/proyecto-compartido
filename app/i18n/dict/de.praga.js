@@ -435,7 +435,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un bar temático con tragos de presentación teatral.": "Eine Themenbar mit theatralisch inszenierten Drinks.",
 "Pedí la carta para elegir por sabor.": "Lassen Sie sich die Karte geben, um nach Geschmack zu wählen.",
 "Coctelería relajada en la zona de bares de Žižkov.": "Entspannte Cocktailbar im Kneipenviertel von Žižkov.",
-"Se llena tarde.": "Voll wird es erst spät.",
 "Bar tiki especializado en cócteles.": "Tiki-Bar mit Spezialisierung auf Cocktails.",
 "El personal habla inglés.": "Das Personal spricht Englisch.",
 "Cócteles, cerveza artesanal y juegos de mesa en un sótano.": "Cocktails, Craftbier und Brettspiele in einem Keller.",

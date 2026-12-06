@@ -551,7 +551,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "La calle de los puestos de bolsos, souvenirs y electrónica, en el borde de Chinatown.": "唐人街边缘一条卖包、纪念品和电子产品的摊位街。",
 "Regateá y desconfiá de las \"marcas\" que no lo son.": "记得砍价，小心那些冒牌的\"名牌\"。",
 "Un mercado cubierto con puestos de alimentos y comida lista, en el Lower East Side.": "位于 Lower East Side 的室内市场，有食材摊位和现成熟食。",
-"Va bien para almorzar.": "适合吃午餐。",
 "Un almacén gourmet legendario, con salmón ahumado, quesos y panes.": "一家传奇的高级食品店，有烟熏三文鱼、奶酪和面包。",
 "Buen lugar para comprar para un picnic en Central Park.": "很适合来这里买东西去中央公园野餐。",
 "Una tienda de quesos y fiambres de las más antiguas de la ciudad.": "城里最古老的奶酪和冷切肉店之一。",

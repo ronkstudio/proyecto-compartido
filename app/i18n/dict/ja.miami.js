@@ -429,7 +429,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "La vista es lo mejor.": "何といっても眺めが一番です。",
 "Club al aire libre junto a la playa, en la punta sur.": "南端のビーチ沿いにある屋外クラブ。",
 "Reservá si querés cama o mesa.": "デイベッドやテーブルを希望するなら予約しましょう。",
-"Calles para salir": "夜遊びにおすすめの通り",
 "Los hoteles art déco con sus luces de neón y música en las veredas.": "ネオンが輝くアールデコ様式のホテルと、歩道に流れる音楽。",
 "Antes de sentarte, preguntá los precios y si la propina ya está sumada.": "座る前に、料金とチップが込みかどうかを確認しましょう。",
 "La peatonal de Miami Beach, con mesas afuera hasta tarde.": "Miami Beach の歩行者天国で、遅くまで屋外席が出ています。",

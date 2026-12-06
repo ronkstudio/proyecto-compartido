@@ -68,7 +68,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Entrar es gratis; la cúpula se paga.": "免费入场；登顶圆顶需付费。",
 "Tres Caravaggio gratis.": "免费欣赏三幅卡拉瓦乔。",
 "Bicis, botes y carritos a pedal.": "自行车、小船和脚踏车。",
-"Reservá el turno.": "请预约时段。",
 "Vaticano (Ottaviano), Plaza de España, Piazza del Popolo (Flaminio), Termini y San Juan de Letrán": "梵蒂冈（Ottaviano）、西班牙广场、人民广场（Flaminio）、特米尼和拉特朗圣若望大殿",
 "Termini, Coliseo, Circo Máximo, Pirámide (Testaccio y Ostiense) y San Pablo Extramuros": "特米尼、斗兽场、马克西穆斯竞技场、金字塔站（泰斯塔乔和奥斯蒂恩塞）和城外圣保禄大殿",
 "Pigneto y San Giovanni hasta el Coliseo; se sigue extendiendo hacia el centro": "从皮涅托和圣乔瓦尼到斗兽场；仍在向市中心延伸",
