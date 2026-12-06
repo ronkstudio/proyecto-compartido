@@ -657,5 +657,21 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El festival de cine más antiguo del mundo, en el Lido.": "The oldest film festival in the world, on the Lido.",
 "Hay funciones para el público: mirá las entradas con anticipación.": "There are screenings for the public: look for tickets well in advance.",
 "La cena con espectáculo oficial del Carnaval.": "The official Carnival dinner show.",
-"Solo en Carnaval: reservá por la web oficial.": "Only during Carnival: book through the official website."
+"Solo en Carnaval: reservá por la web oficial.": "Only during Carnival: book through the official website.",
+"En torno a la Ascensión": "Around Ascension Day",
+"Un domingo de mayo": "A Sunday in May",
+"El bar y bistró del hotel Metropole, sobre la Riva degli Schiavoni.": "The bar and bistro of the Hotel Metropole, on the Riva degli Schiavoni.",
+"El café histórico de la plaza, para tomar algo con la basílica enfrente.": "The historic café on the square, for a drink facing the basilica.",
+"Sentado sale mucho más caro: mirá la carta antes.": "Sitting down costs much more: check the menu first.",
+"El paseo en góndola con música en vivo, sobre todo en verano.": "A gondola ride with live music, mostly in summer.",
+"Preguntá si el precio es por persona o por bote.": "Ask whether the price is per person or per boat.",
+"La ciudad de los mosaicos paleocristianos, patrimonio de la humanidad.": "The city of early Christian mosaics, a World Heritage Site.",
+"Almacén de barrio (alimentari) con productos orgánicos.": "Neighbourhood grocery (alimentari) with organic products.",
+"Almacén chico (alimentari) cerca de Campo Santo Stefano.": "Small grocery (alimentari) near Campo Santo Stefano.",
+"Minimercado (alimentari) cerca de la estación.": "Mini-market (alimentari) near the station.",
+"Almacén de barrio (alimentari) cerca de San Stae.": "Neighbourhood grocery (alimentari) near San Stae.",
+"Supermercado junto al campiello de l'Anconeta, en el edificio del Teatro Italia.": "Supermarket by Campiello de l'Anconeta, in the Teatro Italia building.",
+"Mirá la fachada antes de entrar.": "Look at the façade before going in.",
+"Club de vela fundado en 1911, con escuela y amarras en San Giorgio.": "Sailing club founded in 1911, with a school and moorings at San Giorgio.",
+"Escribiles antes para saber qué cursos admiten visitantes.": "Write to them first to find out which courses accept visitors."
 });

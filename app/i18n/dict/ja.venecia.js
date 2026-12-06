@@ -657,5 +657,21 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El festival de cine más antiguo del mundo, en el Lido.": "Lido で開かれる世界最古の映画祭。",
 "Hay funciones para el público: mirá las entradas con anticipación.": "一般向けの上映があるので、早めにチケットを確認しましょう。",
 "La cena con espectáculo oficial del Carnaval.": "カーニバル公式のディナーショー。",
-"Solo en Carnaval: reservá por la web oficial.": "カーニバル期間限定。公式サイトから予約しましょう。"
+"Solo en Carnaval: reservá por la web oficial.": "カーニバル期間限定。公式サイトから予約しましょう。",
+"En torno a la Ascensión": "キリスト昇天祭の頃",
+"Un domingo de mayo": "5月のある日曜日",
+"El bar y bistró del hotel Metropole, sobre la Riva degli Schiavoni.": "スキアヴォーニ河岸にあるホテル・メトロポールのバー兼ビストロ。",
+"El café histórico de la plaza, para tomar algo con la basílica enfrente.": "広場の歴史あるカフェ。大聖堂を正面に一杯どうぞ。",
+"Sentado sale mucho más caro: mirá la carta antes.": "座ると料金がかなり高くなるので、先にメニューを確認しましょう。",
+"El paseo en góndola con música en vivo, sobre todo en verano.": "生演奏付きのゴンドラ遊覧。主に夏に行われます。",
+"Preguntá si el precio es por persona o por bote.": "料金が一人あたりか一艘あたりかを確認しましょう。",
+"La ciudad de los mosaicos paleocristianos, patrimonio de la humanidad.": "初期キリスト教のモザイクで知られる世界遺産の街。",
+"Almacén de barrio (alimentari) con productos orgánicos.": "オーガニック食品を扱う地元の食料品店（alimentari）。",
+"Almacén chico (alimentari) cerca de Campo Santo Stefano.": "サント・ステファノ広場近くの小さな食料品店（alimentari）。",
+"Minimercado (alimentari) cerca de la estación.": "駅近くのミニマーケット（alimentari）。",
+"Almacén de barrio (alimentari) cerca de San Stae.": "サン・スタエ近くの地元の食料品店（alimentari）。",
+"Supermercado junto al campiello de l'Anconeta, en el edificio del Teatro Italia.": "アンコネータ小広場そば、テアトロ・イタリアの建物にあるスーパー。",
+"Mirá la fachada antes de entrar.": "入る前に外観を眺めてみましょう。",
+"Club de vela fundado en 1911, con escuela y amarras en San Giorgio.": "1911年創立のヨットクラブ。サン・ジョルジョに教室と係留所があります。",
+"Escribiles antes para saber qué cursos admiten visitantes.": "旅行者が参加できる講座を事前に問い合わせましょう。"
 });

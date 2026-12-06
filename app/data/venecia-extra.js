@@ -80,8 +80,8 @@ window.CITY_EXTRA.venecia = {
   events: [
     { m: [1, 2], when: "Antes de la Cuaresma", icon: "🎭", name: "Carnaval de Venecia", desc: "Máscaras, desfiles y fiestas por toda la ciudad." },
     { m: [4], when: "25 de abril", icon: "🌹", name: "San Marcos", desc: "Fiesta del patrono; la costumbre es regalar un pimpollo de rosa." },
-    { m: [5], when: "El domingo de la Ascensión", icon: "💍", name: "Festa della Sensa", desc: "La ciudad recuerda su boda simbólica con el mar." },
-    { m: [5, 6], when: "El domingo de Pentecostés", icon: "🚣", name: "Vogalonga", desc: "Miles de remeros recorren la laguna." },
+    { m: [5, 6], when: "En torno a la Ascensión", icon: "💍", name: "Festa della Sensa", desc: "La ciudad recuerda su boda simbólica con el mar." },
+    { m: [5], when: "Un domingo de mayo", icon: "🚣", name: "Vogalonga", desc: "Miles de remeros recorren la laguna." },
     { m: [7], when: "Tercer fin de semana de julio", icon: "🎆", name: "Redentore", desc: "Puente de barcas hasta la Giudecca y fuegos artificiales." },
     { m: [8, 9], when: "De fines de agosto a comienzos de septiembre", icon: "🎬", name: "Festival de Cine", desc: "Estrenos y alfombra roja en el Lido." },
     { m: [9], when: "Primer domingo de septiembre", icon: "⛵", name: "Regata Storica", desc: "Desfile de barcos antiguos y carreras por el Gran Canal." },
@@ -182,18 +182,13 @@ window.CITY_EXTRA.venecia = {
     "isla-de-sant-erasmo": "c/c0/Sant'Erasmo_(island)_South_end_of_the_island.jpg",
     "villa-pisani-en-stra": "d/dd/Città_di_Stra_-_Villa_Pisani_-_Facciata_45.407738,12.013244.jpg",
     "bassano-del-grappa": "1/17/Bassano_del_Grappa_Vista_Aerea.jpg",
-    "ostello-santa-fosca": "6/66/Santa_Fosca,_Chiesa,_e_Campo.jpg",
     "hotel-antiche-figure": "f/f2/Hotel_antiche_figure_venice.jpg",
-    "hotel-san-samuele": "b/bc/Appontement_di_San_Samuele.jpg",
-    "locanda-sant-anna": "5/57/Chiesa_di_Sant'Anna_di_Castello.jpg",
-    "hotel-al-ponte-mocenigo": "4/4b/Rio_de_San_Stae_ponte_privato.jpg",
     "hotel-villa-pannonia": "c/c1/Lido_Villa_Pannonia.jpg",
-    "hyatt-centric-murano": "9/98/Aerial_photographs_of_Venice_2013,_Anton_Nossik,_009.jpg",
     "hotel-londra-palace": "6/6d/Londra_Palace_Hotel_Venice.jpg"
   },
 
   stations: {
-    "Línea 1": [["Piazzale Roma Scomenzera 'C'", 45.43985, 12.31784], ["Ferrovia 'E'", 45.43994, 12.32096], ["Riva di Biasio 'B'", 45.44200, 12.32567], ["San Marcuola 'A'", 45.44243, 12.32881], ["San Stae", 45.44176, 12.33081], ["Ca' D' Oro", 45.44055, 12.33389], ["Rialto Mercato", 45.43944, 12.33531], ["Rialto 'C'", 45.43744, 12.33539], ["San Silvestro", 45.43678, 12.33318], ["Sant'Angelo", 45.43559, 12.33036], ["San Tomà 'B'", 45.43517, 12.32792], ["Ca' Rezzonico", 45.43326, 12.32715], ["Accademia 'A'", 45.43174, 12.32853], ["Giglio", 45.43143, 12.33264], ["Salute", 45.43118, 12.33437], ["San Marco Vallaresso 'B'", 45.43209, 12.33730], ["San Zaccaria (Danieli) 'F'", 45.43328, 12.34192], ["Arsenale 'B'", 45.43288, 12.34833], ["Giardini 'B'", 45.42984, 12.35484], ["S.Elena-Stadio Penzo 'C'", 45.42541, 12.36059], ["Lido Santa Maria Elisabetta 'C'", 45.41770, 12.36821]],
-    "Línea 2": [["San Zaccaria (M.V.E.) 'B'", 45.43349, 12.34409], ["San Giorgio", 45.42947, 12.34222], ["Zitelle 'A'", 45.42664, 12.33767], ["Redentore", 45.42559, 12.33202], ["Giudecca Palanca 'A'", 45.42690, 12.32544], ["Zattere 'B'", 45.42924, 12.32627], ["San Basilio", 45.43052, 12.32082], ["Sacca Fisola 'A'", 45.42901, 12.31563], ["Tronchetto", 45.44029, 12.30655], ["Tronchetto Mercato", 45.44137, 12.30938], ["Piazzale Roma Santa Chiara 'G'", 45.43883, 12.31906], ["Ferrovia 'C'", 45.44036, 12.32142], ["San Marcuola 'A'", 45.44243, 12.32881], ["Rialto 'C'", 45.43744, 12.33539], ["San Tomà 'B'", 45.43517, 12.32792], ["San Samuele", 45.43348, 12.32759], ["Accademia 'A'", 45.43174, 12.32853], ["San Marco Giardinetti", 45.43230, 12.33800]]
+    "Línea 1": [["Piazzale Roma Scomenzera", 45.43985, 12.31784], ["Ferrovia", 45.43994, 12.32096], ["Riva di Biasio", 45.44200, 12.32567], ["San Marcuola", 45.44243, 12.32881], ["San Stae", 45.44176, 12.33081], ["Ca' D' Oro", 45.44055, 12.33389], ["Rialto Mercato", 45.43944, 12.33531], ["Rialto", 45.43744, 12.33539], ["San Silvestro", 45.43678, 12.33318], ["Sant'Angelo", 45.43559, 12.33036], ["San Tomà", 45.43517, 12.32792], ["Ca' Rezzonico", 45.43326, 12.32715], ["Accademia", 45.43174, 12.32853], ["Giglio", 45.43143, 12.33264], ["Salute", 45.43118, 12.33437], ["San Marco Vallaresso", 45.43209, 12.33730], ["San Zaccaria (Danieli)", 45.43328, 12.34192], ["Arsenale", 45.43288, 12.34833], ["Giardini", 45.42984, 12.35484], ["S.Elena-Stadio Penzo", 45.42541, 12.36059], ["Lido Santa Maria Elisabetta", 45.41770, 12.36821]],
+    "Línea 2": [["San Zaccaria (M.V.E.)", 45.43349, 12.34409], ["San Giorgio", 45.42947, 12.34222], ["Zitelle", 45.42664, 12.33767], ["Redentore", 45.42559, 12.33202], ["Giudecca Palanca", 45.42690, 12.32544], ["Zattere", 45.42924, 12.32627], ["San Basilio", 45.43052, 12.32082], ["Sacca Fisola", 45.42901, 12.31563], ["Tronchetto", 45.44029, 12.30655], ["Tronchetto Mercato", 45.44137, 12.30938], ["Piazzale Roma Santa Chiara", 45.43883, 12.31906], ["Ferrovia", 45.44036, 12.32142], ["San Marcuola", 45.44243, 12.32881], ["Rialto", 45.43744, 12.33539], ["San Tomà", 45.43517, 12.32792], ["San Samuele", 45.43348, 12.32759], ["Accademia", 45.43174, 12.32853], ["San Marco Giardinetti", 45.43230, 12.33800]]
   }
 };
