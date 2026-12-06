@@ -29,3 +29,5 @@ Consultadas el 6/12/2026.
 
 ## Nivel de precio que queda sin completar
 - Tours $: solo 1 (Athens Happy Train). No se encontró otro con web propia que abra.
+- https://diamondadventures.gr/ (buceo en Kallithea; ubicación de OpenStreetMap) y https://www.aqualized.com/contact (ubicación), leídos el 5/12/2026.
+- Estaciones de metro: relaciones route=subway de OpenStreetMap (5/12/2026).

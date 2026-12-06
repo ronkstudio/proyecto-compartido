@@ -34,6 +34,7 @@ window.CITY_ZONES.atenas = {
     { id: "cons-cl", type: "consul", name: "Chile · Embajada y sección consular", address: "Rigillis 12", ll: [37.97432, 23.74272] },
     { id: "cons-mx", type: "consul", name: "México · Embajada y sección consular", address: "Plaza Filikis Eterias 14", ll: [37.97713, 23.74133] },
     { id: "cons-pe", type: "consul", name: "Perú · Embajada y sección consular", address: "Koumbari 2", ll: [37.97604, 23.74080] },
+    { id: "cons-it", type: "consul", name: "Italia · Embajada", address: "Sekeri 2", ll: [37.97622, 23.73947] },
     { id: "cons-uy", type: "consul", name: "Uruguay · Embajada y sección consular", address: "Menandrou 1, Kifisia", ll: [38.07244, 23.80938], aprox: true },
     { id: "cons-ve", type: "consul", name: "Venezuela · Embajada y sección consular", address: "Kosti Palama 46", ll: [38.01615, 23.79044], aprox: true },
     { id: "cons-es", type: "consul", name: "España · Embajada y sección consular", address: "Dionysiou Areopagitou 21", ll: [37.96940, 23.72764] },

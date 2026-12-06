@@ -2,6 +2,8 @@
    Sale de Wikipedia, Wikivoyage y OpenStreetMap, 6/12/2026. */
 window.CITY_COORDS = window.CITY_COORDS || {};
 window.CITY_COORDS.atenas = {
+  "diamond-adventures": [37.95044, 23.70375],
+  "curso-de-buceo-en-aqualized": [37.73055, 23.93047],
   "acropolis-de-atenas": [37.97167, 23.72611],
   "partenon": [37.97150, 23.72660],
   "erecteion": [37.97210, 23.72650],

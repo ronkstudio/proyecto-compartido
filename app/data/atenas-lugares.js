@@ -207,7 +207,7 @@
     ["deporte", "Golf, náutica y estadios", "Estadio Olímpico de Atenas", "Otros barrios", "Marousi", 2, "El estadio principal del complejo olímpico, en Marousi.", "Mirá si hay partido o recital durante tu viaje.", ["futbol","olimpico","estadio"]],
     ["deporte", "Golf, náutica y estadios", "Alquiler de velero Istion", "Pireo y la costa", "Base náutica a confirmar", 4, "Alquiler de veleros para navegar por Grecia, con o sin tripulación.", "Sin patrón necesitás licencia náutica.", ["velero","navegar"]],
     ["deporte", "Golf, náutica y estadios", "Alquiler de yate Fyly", "Pireo y la costa", "Base náutica a confirmar", 4, "Chárter de barcos en Grecia, con o sin tripulación.", "Reservá con mucha anticipación en verano.", ["yate","navegar"]],
-    ["deporte", "Golf, náutica y estadios", "Nautilus Dive Center", "Otros barrios", "Ilioupoli", 3, "Escuela de buceo de Ilioupoli, con bautismos para quienes nunca bucearon.", "Después de bucear, dejá pasar al menos medio día antes de volar.", ["buceo","mar"]],
+    ["deporte", "Golf, náutica y estadios", "Diamond Adventures", "Otros barrios", "Kallithea", 3, "Escuela de buceo de Kallithea, con cursos de todos los niveles e inmersiones acompañadas.", "Después de bucear, dejá pasar al menos medio día antes de volar.", ["buceo","mar"]],
     ["deporte", "Golf, náutica y estadios", "Curso de buceo en Aqualized", "Fuera de Atenas", "Anavissos", 4, "Escuela de buceo con cursos para obtener el primer carnet de buzo.", "El curso lleva varios días.", ["buceo","curso","mar"]],
     /* ───────────── OCIO ───────────── */
     ["ocio", "Cine al aire libre", "Cine Paris", "Plaka", "Κυδαθηναίων 22", 2, "Cine de verano en Plaka.", "Funciona en la temporada cálida.", ["cine","verano","terraza"]],
