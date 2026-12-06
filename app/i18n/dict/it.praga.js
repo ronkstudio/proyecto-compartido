@@ -347,7 +347,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Llevá calzado cómodo: es grande y tiene subidas.": "Indossate scarpe comode: è grande e ci sono salite.",
 "Troja": "Troja",
 "Un palacio barroco con jardín y esculturas, frente al zoológico.": "Un palazzo barocco con giardino e sculture, di fronte allo zoo.",
-"Abre en temporada.": "Apertura stagionale.",
 "Jardines al aire libre, un jardín japonés, viñedo e invernadero tropical.": "Giardini all'aperto, un giardino giapponese, vigneto e serra tropicale.",
 "Combinalo con el zoológico.": "Abbinatelo allo zoo.",
 "Un cementerio arbolado donde está la tumba de Franz Kafka.": "Un cimitero alberato dove si trova la tomba di Franz Kafka.",

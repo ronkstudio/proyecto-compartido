@@ -620,7 +620,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Andá de día y con compañía.": "明るいうちに、誰かと一緒に行こう。",
 "Golf y aventura": "ゴルフとアドベンチャー",
 "El club de golf histórico de la ciudad.": "街の歴史あるゴルフクラブ。",
-"Preguntá las condiciones para visitantes.": "ビジター利用の条件を確認しよう。",
 "Un club de golf y campo en Bukit Kiara.": "ブキッ・キアラにあるゴルフ＆カントリークラブ。",
 "Se reserva el turno de salida antes.": "スタート時間は事前予約制です。",
 "Canchas de golf conocidas cerca del aeropuerto de Subang.": "スバン空港近くの有名なゴルフコース。",

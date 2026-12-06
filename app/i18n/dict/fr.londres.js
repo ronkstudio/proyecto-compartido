@@ -126,7 +126,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "En la parada, hacé seña con la mano para que pare; para bajarte, tocá el timbre.": "À l'arrêt, faites signe de la main pour que le bus s'arrête ; pour descendre, appuyez sur la sonnette.",
 "Estaciones de larga distancia": "Gares grandes lignes",
 "King's Cross y St Pancras (al norte y el Eurostar), Paddington (al oeste: Oxford, Bath, Windsor), Waterloo (al sudoeste), Victoria y London Bridge (al sur, a Brighton) y Euston (a Liverpool y Manchester).": "King's Cross et St Pancras (vers le nord, et l'Eurostar), Paddington (vers l'ouest : Oxford, Bath, Windsor), Waterloo (vers le sud-ouest), Victoria et London Bridge (vers le sud, à Brighton) et Euston (vers Liverpool et Manchester).",
-"Comprá antes": "Achetez à l'avance",
 "Los pasajes de tren comprados con anticipación salen mucho más baratos que el mismo día.": "Les billets de train achetés à l'avance sont beaucoup moins chers que le jour même.",
 "El tren bajo el Canal de la Mancha sale de St Pancras, a París y Bruselas. Llegá con tiempo: hay control de pasaportes.": "Le train sous la Manche part de St Pancras, vers Paris et Bruxelles. Arrivez en avance : il y a un contrôle des passeports.",
 "Barcos por el Támesis": "Bateaux sur la Tamise",

@@ -611,7 +611,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Parque de South Beach con canchas de tenis, básquet y otras.": "South Beach 的公园，设有网球、篮球等场地。",
 "Preguntá cómo se usan las canchas.": "问清场地的使用办法。",
 "Parque frente a la bahía en Edgewater.": "Edgewater 面朝海湾的公园。",
-"Bueno para correr temprano.": "适合清晨跑步。",
 "Salidas al arrecife de coral desde Key Largo.": "从 Key Largo 出发前往珊瑚礁。",
 "Usá protector solar que no dañe el coral.": "请使用不伤害珊瑚的防晒霜。",
 "Golf y tenis": "高尔夫与网球",

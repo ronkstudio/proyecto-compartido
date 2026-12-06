@@ -334,6 +334,16 @@
       s += '<g class="a-agua" style="' + D(.4) + '" fill="none" stroke="#a9c3d8" stroke-width="4" stroke-linecap="round"><path d="M-40 270q20-10 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0"/><path d="M-20 286q20-10 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0"/></g>';
       return s;
     },
+    /* Venecia (tarjeta #370): la luna sobre la laguna, el campanario, las cúpulas, los postes a rayas y una góndola. */
+    venecia: () => {
+      let s = '<circle class="a-amanece" style="' + D(0) + '" cx="312" cy="86" r="30" fill="#f4d9d0" opacity=".95"/>';
+      s += '<g class="a-sube" style="' + D(.15) + '"><path d="M80 214V82H112V214Z" fill="#b4553a"/><path d="M80 82H112V66H80Z" fill="#efe9dd"/><path d="M82 66L96 32L110 66Z" fill="#4f8f86"/><path d="M86 82v-10M96 82v-10M106 82v-10" stroke="#7a5a50" stroke-width="4"/></g>';
+      s += '<g class="a-sube" style="' + D(.3) + '"><path d="M130 214V166H266V214Z" fill="#efe9dd"/>' + [[158, 26], [198, 34], [238, 26]].map(c => '<path d="M' + (c[0] - c[1] / 1.4) + ' 166q0 -' + c[1] * 1.3 + ' ' + c[1] / 1.4 + ' -' + c[1] * 1.3 + 't' + c[1] / 1.4 + ' ' + c[1] * 1.3 + 'Z" fill="#8fb3ae"/><path d="M' + c[0] + ' ' + (166 - c[1] * 1.3) + 'v-12" stroke="#efe9dd" stroke-width="3"/>').join("") + [146, 176, 206, 236].map(x => '<path d="M' + x + ' 214v-22q7 -14 14 0v22Z" fill="#6a4a58"/>').join("") + '</g>';
+      s += '<g class="a-sube" style="' + D(.45) + '">' + [36, 52, 346].map((x, i) => '<path d="M' + x + ' 252V' + (170 + i * 8) + '" stroke="#f3eee4" stroke-width="7"/><path d="M' + x + ' 252V' + (170 + i * 8) + '" stroke="#c0394b" stroke-width="7" stroke-dasharray="9 9"/>').join("") + '</g>';
+      s += '<g class="a-pop" style="' + D(.7) + '"><path d="M104 232Q190 270 292 234L304 214L290 226Q200 246 112 224L94 210Z" fill="#14161c"/><path d="M238 232V190" stroke="#14161c" stroke-width="6" stroke-linecap="round"/><circle cx="238" cy="182" r="9" fill="#f1d5c0"/><path d="M229 180h18" stroke="#c9a15a" stroke-width="5"/><path d="M230 196h16" stroke="#fff" stroke-width="4"/><path d="M224 192L286 260" stroke="#a9744a" stroke-width="4"/></g>';
+      s += '<g class="a-agua" style="' + D(.4) + '" fill="none" stroke="#8fd0cf" stroke-width="4" stroke-linecap="round"><path d="M-40 264q20-10 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0"/><path d="M-20 282q20-10 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0"/></g>';
+      return s;
+    },
     /* Miami (tarjeta #363): el sol sobre el mar, hoteles art déco, palmeras, un flamenco y olas. */
     miami: () => {
       let s = '<circle class="a-amanece" style="' + D(0) + '" cx="200" cy="96" r="52" fill="#ff9db8" opacity=".95"/>';
@@ -408,10 +418,12 @@
     lima: '<path d="M10 0V4" stroke="#3f9b4a" stroke-width="1.6"/><path d="M7 4H13L14 12L18 17L13 16L10 19L7 16L2 17L6 12Z" fill="#d8335c" stroke="#fff" stroke-width=".7"/>',
     /* Montevideo: mates */
     montevideo: '<path d="M4 9q-1 10 6 10t6-10Z" fill="#7a4a2c" stroke="#fff" stroke-width=".7"/><rect x="3" y="7" width="14" height="3" rx="1.5" fill="#cdd4da"/><path d="M11 8l4-7h3" fill="none" stroke="#cdd4da" stroke-width="1.6"/>',
-    florencia: '<path d="M3 20q0-11 8-13q8 2 8 13Z" fill="#b4553a" stroke="#fff" stroke-width=".8"/><path d="M11 20V7M7 20q0-9 4-13q4 4 4 13" fill="none" stroke="#fff" stroke-width=".6"/><path d="M9.5 7V4h3v3M11 4V1" fill="none" stroke="#efe4d6" stroke-width="1.2"/>'
+    florencia: '<path d="M3 20q0-11 8-13q8 2 8 13Z" fill="#b4553a" stroke="#fff" stroke-width=".8"/><path d="M11 20V7M7 20q0-9 4-13q4 4 4 13" fill="none" stroke="#fff" stroke-width=".6"/><path d="M9.5 7V4h3v3M11 4V1" fill="none" stroke="#efe4d6" stroke-width="1.2"/>',
+    /* Venecia: máscaras de carnaval */
+    venecia: '<path d="M2 7Q6 4 10 7Q14 4 18 7Q18 14 13.5 14Q11.5 14 10 11.5Q8.500 14 6.500 14Q2 14 2 7Z" fill="#f3eee4" stroke="#8e2432" stroke-width="1"/><path d="M5 8.5q2-1.5 3.5.5-1.8 1.5-3.500-.5ZM15 8.500q-2-1.500-3.500.500 1.800 1.500 3.500-.500Z" fill="#14161c"/><path d="M3 6Q4 1 8 2M17 6Q16 1 12 2" fill="none" stroke="#c0394b" stroke-width="1.4"/>'
   };
   /* Cómo se mueven: "cae" (con gravedad, como monedas tiradas), "sube" (como burbujas) o "explota" (para todos lados). */
-  const MOV = { roma: "cae", rio: "sube", amsterdam: "cae", paris: "explota", madrid: "explota", berlin: "explota", caba: "explota", barcelona: "explota", bogota: "explota", lisboa: "cae", tokio: "cae", pekin: "sube", londres: "sube", bangkok: "explota", nuevayork: "cae", estambul: "cae", dubai: "explota", singapur: "explota", seul: "sube", cdmx: "cae", hongkong: "cae", milan: "sube", kualalumpur: "cae", praga: "sube", viena: "sube", santiago: "cae", lima: "cae", montevideo: "sube", miami: "sube", florencia: "sube" };
+  const MOV = { roma: "cae", rio: "sube", amsterdam: "cae", paris: "explota", madrid: "explota", berlin: "explota", caba: "explota", barcelona: "explota", bogota: "explota", lisboa: "cae", tokio: "cae", pekin: "sube", londres: "sube", bangkok: "explota", nuevayork: "cae", estambul: "cae", dubai: "explota", singapur: "explota", seul: "sube", cdmx: "cae", hongkong: "cae", milan: "sube", kualalumpur: "cae", praga: "sube", viena: "sube", santiago: "cae", lima: "cae", montevideo: "sube", miami: "sube", florencia: "sube", venecia: "sube" };
 
   const nombreCiudad = id => {
     const c = (window.GUIA_CIUDADES || []).find(x => x.id === id);

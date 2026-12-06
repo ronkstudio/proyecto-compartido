@@ -611,7 +611,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Parque de South Beach con canchas de tenis, básquet y otras.": "テニスやバスケットボールなどのコートがある South Beach の公園。",
 "Preguntá cómo se usan las canchas.": "コートの利用方法を尋ねましょう。",
 "Parque frente a la bahía en Edgewater.": "Edgewater にある湾に面した公園。",
-"Bueno para correr temprano.": "早朝のランニングに向いています。",
 "Salidas al arrecife de coral desde Key Largo.": "Key Largo から出るサンゴ礁ツアー。",
 "Usá protector solar que no dañe el coral.": "サンゴに害のない日焼け止めを使いましょう。",
 "Golf y tenis": "ゴルフとテニス",

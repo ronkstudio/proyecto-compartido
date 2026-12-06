@@ -133,7 +133,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Las farmacias tienen una cruz verde. Urgencias: 112 o 15.": "薬局は緑の十字が目印。緊急時は112または15。",
 "Al entrar a cualquier negocio se dice \"Bonjour\" (o \"Bonsoir\" a la noche), y \"Merci, au revoir\" al irte. Es muy mal visto no saludar.": "店に入るときは「Bonjour」（夜は「Bonsoir」）、出るときは「Merci, au revoir」。挨拶しないのはとても失礼とされます。",
 "Esperá a que te ubiquen. La cuenta no la traen solos: pedila con \"L'addition, s'il vous plaît\".": "案内されるまで待ちましょう。会計は自分から「L'addition, s'il vous plaît」と頼みます。",
-"Tono": "声の大きさ",
 "Se habla bajo en el transporte y en los restaurantes.": "交通機関やレストランでは小声で話します。",
 "Croissant y pain au chocolat, la baguette, el croque-monsieur, el steak frites, quesos, crêpes, macarons y el vino de la casa.": "クロワッサンとパン・オ・ショコラ、バゲット、クロックムッシュ、ステーキ・フリット、チーズ、クレープ、マカロン、ハウスワイン。",
 "3 parques o jardines": "公園・庭園3か所",

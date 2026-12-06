@@ -265,7 +265,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Chivitos y pizza en Punta Carretas.": "Punta Carretasのチビートとピザ。",
 "Buena opción antes del cine.": "映画の前におすすめです。",
 "Hamburguesas de barrio.": "地元のハンバーガー店。",
-"Sirve para un almuerzo rápido.": "手早い昼食に便利です。",
 "Pizzería y minutas cerca del Parque Rodó.": "Parque Rodó近くのピザと軽食の店。",
 "Pedí pizza con fainá.": "ピザとファイナ（ひよこ豆の薄焼き）を頼みましょう。",
 "Café y hamburguesas cerca de Tres Cruces.": "Tres Cruces近くのコーヒーとハンバーガー。",

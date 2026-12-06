@@ -527,7 +527,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "par 3": "パー3",
 "Un complejo deportivo con varias sedes, además de zonas residenciales y comerciales, en el barrio de Al Hebiah. El nivel de precio es una estimación.": "アル・ヘビアにあるスポーツ複合施設で、複数の会場のほか、住宅地や商業エリアもあります。価格帯は推定です。",
 "Mirá qué evento hay en el calendario del lugar antes de ir.": "行く前に、会場のカレンダーでどんなイベントがあるか確認しましょう。",
-"Parques y paseos": "公園と散歩道",
 "Jardín de flores de más de 72.000 m², inaugurado el día de San Valentín de 2013 en Dubailand. El nivel de precio es una estimación por la entrada.": "72,000m²以上の広さの花の庭園で、2013年のバレンタインデーにドバイランドでオープンしました。価格帯は入場料からの推定です。",
 "Revisá en su web oficial en qué meses abre.": "営業している月は公式サイトで確認しましょう。",
 "El mayor jardín de mariposas cubierto del mundo y el primero de la región, en Dubailand. El nivel de precio es una estimación por la entrada.": "世界最大の屋内バタフライガーデンで、地域では初めてのものです。ドバイランドにあります。価格帯は入場料からの推定です。",

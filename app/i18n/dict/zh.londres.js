@@ -126,7 +126,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "En la parada, hacé seña con la mano para que pare; para bajarte, tocá el timbre.": "在车站挥手示意公交停车；要下车时按铃。",
 "Estaciones de larga distancia": "长途火车站",
 "King's Cross y St Pancras (al norte y el Eurostar), Paddington (al oeste: Oxford, Bath, Windsor), Waterloo (al sudoeste), Victoria y London Bridge (al sur, a Brighton) y Euston (a Liverpool y Manchester).": "国王十字和圣潘克拉斯（往北方，以及欧洲之星）、帕丁顿（往西：牛津、巴斯、温莎）、滑铁卢（往西南）、维多利亚和伦敦桥（往南，去布莱顿）、尤斯顿（去利物浦和曼彻斯特）。",
-"Comprá antes": "提前买票",
 "Los pasajes de tren comprados con anticipación salen mucho más baratos que el mismo día.": "提前购买的火车票比当天买便宜得多。",
 "El tren bajo el Canal de la Mancha sale de St Pancras, a París y Bruselas. Llegá con tiempo: hay control de pasaportes.": "穿越英吉利海峡的列车从圣潘克拉斯出发，开往巴黎和布鲁塞尔。请提早到达：有护照检查。",
 "Barcos por el Támesis": "泰晤士河上的船",

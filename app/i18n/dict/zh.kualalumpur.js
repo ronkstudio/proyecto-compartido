@@ -620,7 +620,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Andá de día y con compañía.": "请在白天结伴前往。",
 "Golf y aventura": "高尔夫与冒险",
 "El club de golf histórico de la ciudad.": "这座城市历史悠久的高尔夫俱乐部。",
-"Preguntá las condiciones para visitantes.": "请咨询访客规定。",
 "Un club de golf y campo en Bukit Kiara.": "位于Bukit Kiara的高尔夫乡村俱乐部。",
 "Se reserva el turno de salida antes.": "开球时间需提前预订。",
 "Canchas de golf conocidas cerca del aeropuerto de Subang.": "梳邦（Subang）机场附近的知名高尔夫球场。",

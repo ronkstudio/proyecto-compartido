@@ -265,7 +265,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Chivitos y pizza en Punta Carretas.": "Punta Carretas的chivito和披萨。",
 "Buena opción antes del cine.": "看电影前的好选择。",
 "Hamburguesas de barrio.": "社区汉堡店。",
-"Sirve para un almuerzo rápido.": "适合快速解决午餐。",
 "Pizzería y minutas cerca del Parque Rodó.": "Parque Rodó附近的披萨和简餐店。",
 "Pedí pizza con fainá.": "点披萨配fainá（鹰嘴豆薄饼）。",
 "Café y hamburguesas cerca de Tres Cruces.": "Tres Cruces附近的咖啡和汉堡。",

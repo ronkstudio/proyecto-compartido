@@ -347,7 +347,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Llevá calzado cómodo: es grande y tiene subidas.": "请穿舒适的鞋：园区大且有坡道。",
 "Troja": "特洛伊区",
 "Un palacio barroco con jardín y esculturas, frente al zoológico.": "动物园对面的巴洛克宫殿，有花园和雕塑。",
-"Abre en temporada.": "季节性开放。",
 "Jardines al aire libre, un jardín japonés, viñedo e invernadero tropical.": "有露天花园、日式庭园、葡萄园和热带温室。",
 "Combinalo con el zoológico.": "可与动物园一并游览。",
 "Un cementerio arbolado donde está la tumba de Franz Kafka.": "绿树成荫的墓园，弗朗茨·卡夫卡长眠于此。",

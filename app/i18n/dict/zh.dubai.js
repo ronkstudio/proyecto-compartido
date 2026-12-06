@@ -527,7 +527,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "par 3": "标准杆3杆",
 "Un complejo deportivo con varias sedes, además de zonas residenciales y comerciales, en el barrio de Al Hebiah. El nivel de precio es una estimación.": "位于Al Hebiah街区的体育综合体，设有多个场馆，还有住宅区和商业区。价格水平是估算的。",
 "Mirá qué evento hay en el calendario del lugar antes de ir.": "去之前请先看看场馆日程上有什么活动。",
-"Parques y paseos": "公园和散步",
 "Jardín de flores de más de 72.000 m², inaugurado el día de San Valentín de 2013 en Dubailand. El nivel de precio es una estimación por la entrada.": "占地超过7.2万平方米的花园，2013年情人节在Dubailand开放。价格水平是按门票估算的。",
 "Revisá en su web oficial en qué meses abre.": "请在官方网站上确认哪几个月开放。",
 "El mayor jardín de mariposas cubierto del mundo y el primero de la región, en Dubailand. El nivel de precio es una estimación por la entrada.": "世界上最大的室内蝴蝶园，也是该地区的第一座，位于Dubailand。价格水平是按门票估算的。",

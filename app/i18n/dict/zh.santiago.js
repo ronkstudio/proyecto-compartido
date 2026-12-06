@@ -211,7 +211,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Una antigua casona de aspecto colonial en una esquina tranquila del centro.": "市中心一个安静街角的殖民风格老宅。",
 "Pasá de camino al Mercado Central.": "去中央市场（Mercado Central）途中顺路看看。",
 "Una casa que fue centro de detención de la dictadura, hoy sitio de memoria.": "曾是独裁时期拘押中心的房屋，现为记忆纪念地。",
-"Preguntá por las visitas guiadas.": "可咨询导览参观。",
 "Un parque de la memoria en el lugar de un antiguo centro de detención.": "建在昔日拘押中心原址上的纪念公园。",
 "Queda alejado: calculá el viaje.": "位置偏远：请算好路上时间。",
 "La antigua estación de trenes convertida en centro cultural.": "由旧火车站改建的文化中心。",

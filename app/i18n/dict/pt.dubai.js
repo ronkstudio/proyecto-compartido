@@ -527,7 +527,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "par 3": "par 3",
 "Un complejo deportivo con varias sedes, además de zonas residenciales y comerciales, en el barrio de Al Hebiah. El nivel de precio es una estimación.": "Um complexo esportivo com várias sedes, além de áreas residenciais e comerciais, no bairro de Al Hebiah. O nível de preço é uma estimativa.",
 "Mirá qué evento hay en el calendario del lugar antes de ir.": "Veja qual evento há no calendário do local antes de ir.",
-"Parques y paseos": "Parques e passeios",
 "Jardín de flores de más de 72.000 m², inaugurado el día de San Valentín de 2013 en Dubailand. El nivel de precio es una estimación por la entrada.": "Jardim de flores de mais de 72.000 m², inaugurado no Dia dos Namorados de 2013 em Dubailand. O nível de preço é uma estimativa pelo ingresso.",
 "Revisá en su web oficial en qué meses abre.": "Confira no site oficial em quais meses abre.",
 "El mayor jardín de mariposas cubierto del mundo y el primero de la región, en Dubailand. El nivel de precio es una estimación por la entrada.": "O maior jardim de borboletas coberto do mundo e o primeiro da região, em Dubailand. O nível de preço é uma estimativa pelo ingresso.",

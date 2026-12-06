@@ -211,7 +211,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Una antigua casona de aspecto colonial en una esquina tranquila del centro.": "Un'antica casona dall'aspetto coloniale in un angolo tranquillo del centro.",
 "Pasá de camino al Mercado Central.": "Passaci andando al Mercado Central.",
 "Una casa que fue centro de detención de la dictadura, hoy sitio de memoria.": "Una casa che fu centro di detenzione della dittatura, oggi luogo della memoria.",
-"Preguntá por las visitas guiadas.": "Chiedi delle visite guidate.",
 "Un parque de la memoria en el lugar de un antiguo centro de detención.": "Un parco della memoria nel luogo di un ex centro di detenzione.",
 "Queda alejado: calculá el viaje.": "È fuori mano: calcola il tragitto.",
 "La antigua estación de trenes convertida en centro cultural.": "L'ex stazione ferroviaria trasformata in centro culturale.",

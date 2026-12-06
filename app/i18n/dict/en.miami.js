@@ -611,7 +611,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Parque de South Beach con canchas de tenis, básquet y otras.": "South Beach park with tennis, basketball and other courts.",
 "Preguntá cómo se usan las canchas.": "Ask how the courts can be used.",
 "Parque frente a la bahía en Edgewater.": "Park facing the bay in Edgewater.",
-"Bueno para correr temprano.": "Good for an early run.",
 "Salidas al arrecife de coral desde Key Largo.": "Trips to the coral reef from Key Largo.",
 "Usá protector solar que no dañe el coral.": "Use sunscreen that doesn't harm coral.",
 "Golf y tenis": "Golf and tennis",

@@ -26,7 +26,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Cómodo, tranquilo y bien conectado; bueno para familias.": "Comfortable, quiet and well connected; good for families.",
 "Residencial y diverso": "Residential and diverse",
 "Barrio de cafés y mercados, centro histórico de la comunidad LGBT+ alrededor de Nollendorfplatz.": "A neighbourhood of cafés and markets, historic heart of the LGBT+ community around Nollendorfplatz.",
-"Buena relación entre precio y ubicación.": "Good balance between price and location.",
 "Verde y de embajadas": "Green and full of embassies",
 "El gran parque del centro, el Reichstag, la Columna de la Victoria y Potsdamer Platz.": "The big central park, the Reichstag, the Victory Column and Potsdamer Platz.",
 "Hoteles grandes cerca del parque y de la estación central.": "Large hotels near the park and the central station.",
