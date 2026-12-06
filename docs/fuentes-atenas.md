@@ -26,12 +26,13 @@ Consultadas el 6/12/2026.
 - https://www.thisisathens.org/activities/sports-outdoors/scuba-diving y https://www.aqualized.com/ (buceo)
 - https://www.astro.noa.gr/kentro-episkeptwn-thiseio/ y https://www.noa.gr/ (centros de visitantes del Observatorio)
 - https://athenshappytrain.gr/index.php (Happy Train)
+- https://diamondadventures.gr/ (buceo en Kallithea; ubicación de OpenStreetMap) y https://www.aqualized.com/contact (ubicación), leídos el 5/12/2026.
+- Estaciones de metro: relaciones route=subway de OpenStreetMap (5/12/2026).
 
 ## Audioguías (tours $), leídas el 5/12/2026
 - https://www.touringbee.com/athens
 - https://voicemap.me/tour/athens
-- https://diamondadventures.gr/ (buceo en Kallithea; ubicación de OpenStreetMap) y https://www.aqualized.com/contact (ubicación), leídos el 5/12/2026.
-- Estaciones de metro: relaciones route=subway de OpenStreetMap (5/12/2026).
+- La página de VoiceMap se volvió a leer el 5/12/2026; los dos recorridos usan la ubicación de una estación de metro como referencia.
 
 ## Calendario, revisado el 5/12/2026
 - https://en.wikivoyage.org/wiki/Greece (feriados y Pascua) y https://en.wikivoyage.org/wiki/Athens (Festival de Atenas y Epidauro, de mayo a octubre)
@@ -39,6 +40,16 @@ Consultadas el 6/12/2026.
 - https://cityfestival.thisisathens.org/en/about/ (festival de la ciudad en mayo)
 - https://en.wikipedia.org/wiki/Athens_Classic_Marathon (a comienzos de noviembre)
 
+## Ayuda, transporte y datos prácticos (repaso del 5/12/2026)
+- https://en.wikivoyage.org/wiki/Athens (transporte, aeropuerto, taxis, seguridad) y https://en.wikivoyage.org/wiki/Greece (feriados, celular en la Unión Europea, autos)
+- https://travel.gc.ca/assistance/embassies-consulates/greece (policía turística: 1571)
+- https://en.wikivoyage.org/wiki/Greek_phrasebook (frases)
+- https://en.wikipedia.org/wiki/List_of_emergency_telephone_numbers y https://en.wikipedia.org/wiki/Mains_electricity_by_country
+- https://www.thisisathens.org/events/carnival-2025-athens (Carnaval en Plaka y otros barrios; programa de 2025)
+- https://en.wikipedia.org/wiki/Corinth_Canal · https://en.wikipedia.org/wiki/Lake_Vouliagmeni · https://en.wikipedia.org/wiki/Daphni_Monastery
+- Consulados: OpenStreetMap (oficinas diplomáticas).
+- Apps: páginas de cada app en App Store y Google Play.
+
 ## Lo que quedó afuera
-- Consulado de Colombia: sin ubicación verificada.
+- Consulados de Colombia, Paraguay, Bolivia y Ecuador: no aparecen con ubicación en Atenas.
 - Aegean en la lista de aerolíneas: su web no abrió.

@@ -71,7 +71,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Llevá la mochila adelante y no dejes nada en los bolsillos de atrás.": "把背包背在胸前，后裤袋里不要放任何东西。",
 "La estafa del bar": "酒吧骗局",
 "Desconfiá si un desconocido muy amable te invita a un bar: la cuenta puede ser enorme.": "如果有过分热情的陌生人邀你去酒吧，要提高警惕：账单可能高得惊人。",
-"Si alguien dice ser policía y pide tu billetera, no se la des y llamá al 171.": "如果有人自称警察并索要你的钱包，不要交出，请拨打171。",
+"Si alguien dice ser policía y pide tu billetera, no se la des y llamá al 1571.": "如果有人自称警察并索要你的钱包，不要交出，请拨打1571。",
 "Marchas y zonas": "游行与区域注意事项",
 "Las marchas son frecuentes, sobre todo cerca de Syntagma. Evitalas.": "游行很常见，尤其在Syntagma附近。请避开。",
 "De noche, atención alrededor de Omonia y evitá la colina de Filopapo.": "夜间在Omonia周边要当心，避免前往菲洛帕波斯山。",

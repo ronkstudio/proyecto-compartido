@@ -107,13 +107,13 @@ window.CITY_DATA.atenas = {
   ],
 
   /* ───────────── SEGURIDAD ───────────── */
-  /* Teléfonos: gov.gr y Wikivoyage (docs/fuentes-atenas.md). */
+  /* Teléfonos: gov.gr y Wikivoyage; policía turística: 1571 (docs/fuentes-atenas.md). */
   emergencies: [
     { n: "112", t: "Emergencias (número único europeo)" },
     { n: "100", t: "Policía" },
     { n: "166", t: "Ambulancia" },
     { n: "199", t: "Bomberos" },
-    { n: "171", t: "Policía turística" }
+    { n: "1571", t: "Policía turística" }
   ],
   safety: [
     { icon: "🎒", title: "Lo más común: carteristas", tone: "warn", items: [
@@ -122,7 +122,7 @@ window.CITY_DATA.atenas = {
     ] },
     { icon: "🍾", title: "La estafa del bar", tone: "warn", items: [
       "Desconfiá si un desconocido muy amable te invita a un bar: la cuenta puede ser enorme.",
-      "Si alguien dice ser policía y pide tu billetera, no se la des y llamá al 171."
+      "Si alguien dice ser policía y pide tu billetera, no se la des y llamá al 1571."
     ] },
     { icon: "✊", title: "Marchas y zonas", tone: "warn", items: [
       "Las marchas son frecuentes, sobre todo cerca de Syntagma. Evitalas.",

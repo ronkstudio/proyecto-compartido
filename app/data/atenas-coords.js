@@ -3,7 +3,7 @@
 window.CITY_COORDS = window.CITY_COORDS || {};
 window.CITY_COORDS.atenas = {
   "audioguia-touringbee-por-el-centro": [37.97634, 23.72583],
-  "audioguias-voicemap-de-atenas": [37.97557, 23.73476],
+  "audioguias-voicemap-de-atenas": [37.97550, 23.73569],
   "diamond-adventures": [37.95044, 23.70375],
   "curso-de-buceo-en-aqualized": [37.73055, 23.93047],
   "acropolis-de-atenas": [37.97167, 23.72611],

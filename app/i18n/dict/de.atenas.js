@@ -71,7 +71,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Llevá la mochila adelante y no dejes nada en los bolsillos de atrás.": "Trag den Rucksack vorne und lass nichts in den Gesäßtaschen.",
 "La estafa del bar": "Der Bar-Trick",
 "Desconfiá si un desconocido muy amable te invita a un bar: la cuenta puede ser enorme.": "Sei misstrauisch, wenn dich ein sehr netter Fremder in eine Bar einlädt: Die Rechnung kann riesig sein.",
-"Si alguien dice ser policía y pide tu billetera, no se la des y llamá al 171.": "Gibt sich jemand als Polizist aus und verlangt deine Brieftasche, gib sie nicht her und ruf die 171 an.",
+"Si alguien dice ser policía y pide tu billetera, no se la des y llamá al 1571.": "Gibt sich jemand als Polizist aus und verlangt deine Brieftasche, gib sie nicht her und ruf die 1571 an.",
 "Marchas y zonas": "Demonstrationen und Gegenden",
 "Las marchas son frecuentes, sobre todo cerca de Syntagma. Evitalas.": "Demonstrationen sind häufig, vor allem nahe Syntagma. Meide sie.",
 "De noche, atención alrededor de Omonia y evitá la colina de Filopapo.": "Nachts Vorsicht rund um Omonia, und meide den Philopappos-Hügel.",
