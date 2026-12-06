@@ -429,7 +429,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "La vista es lo mejor.": "La vue est le meilleur atout.",
 "Club al aire libre junto a la playa, en la punta sur.": "Club en plein air près de la plage, à la pointe sud.",
 "Reservá si querés cama o mesa.": "Réservez si vous voulez un lit de plage ou une table.",
-"Calles para salir": "Des rues pour sortir",
 "Los hoteles art déco con sus luces de neón y música en las veredas.": "Les hôtels art déco avec leurs néons et la musique sur les trottoirs.",
 "Antes de sentarte, preguntá los precios y si la propina ya está sumada.": "Avant de vous asseoir, demandez les prix et si le pourboire est déjà compris.",
 "La peatonal de Miami Beach, con mesas afuera hasta tarde.": "La rue piétonne de Miami Beach, avec des tables dehors jusque tard.",

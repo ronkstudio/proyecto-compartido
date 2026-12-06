@@ -1,0 +1,696 @@
+1|Turquoise sea, Mayan ruins, cenotes and islands
+2|Ruins, museums, beaches and viewpoints
+3|Tacos, seafood, Mexican cuisine and cafés
+4|Nightclubs, bars and streets for going out
+5|Boats, diving and tours
+6|Islands, towns, ruins and parks
+7|Markets, shopping malls, corner shops and supermarkets
+8|Beaches, cenotes, diving, fishing and golf
+9|Parks, spas, cinemas and shows
+10|Beach, resorts and party
+11|A long strip of sand between the sea and the lagoon, along Boulevard Kukulcán.
+12|For staying right on the sea; it's the most expensive area.
+13|The everyday city
+14|Markets, squares, taco shops and the bus terminal.
+15|Cheaper, with no beach within walking distance.
+16|A quiet island
+17|Calm beaches and small-town streets, a short ferry ride away.
+18|For resting away from the noise.
+19|Fishing village
+20|A seafront square and a protected reef, south of the airport.
+21|Quiet and relaxed.
+22|Outside Cancún
+23|Playa del Carmen, Cozumel, Tulum and excursions
+24|The towns to the south, the inland ruins and other islands.
+25|For a day trip or a few nights.
+26|Cancún in 1 day
+27|Beach, ruins and an island for a first visit.
+28|Free Cancún
+29|Ferry piers between Cancún and Isla Mujeres
+30|Puerto Juárez, Playa Tortugas, Playa Caracol
+31|Colectivos (R1 and R2)
+32|Around the Hotel Zone
+33|Routes R1 and R2 run along Boulevard Kukulcán very frequently; downtown they take different paths.
+34|How to get off
+35|Ring the bell in good time or tell the driver: they may only be able to stop at the next stop.
+36|No taximeter
+37|Taxis charge by zone: ask the fare before getting in and carry small change.
+38|Uber and DiDi operate in the city. Prices vary with the time of day.
+39|Buses to other cities
+40|ADO Terminal
+41|Buses leave from downtown to Playa del Carmen, Tulum, Valladolid, Mérida and more.
+42|Maya Train
+43|The train links several cities on the peninsula; it has a station at the airport.
+44|Ferries to the islands
+45|Ferries leave from Puerto Juárez and from piers in the Hotel Zone.
+46|The ferry leaves from Playa del Carmen.
+47|Cancún (CUN)
+48|Airport taxis are usually expensive: check the ADO bus or a pre-booked transfer.
+49|Tourist assistance
+50|Hospiten Cancún (private hospital)
+51|Check the beach flags before going in: there may be strong currents.
+52|Don't go into the sea if you've been drinking.
+53|Sun and heat
+54|The sun is very strong: use sunscreen, wear a hat and drink water.
+55|At cenotes and reefs there may be rules on which sunscreen is allowed.
+56|Be wary of street offers for timeshares and tours that are too cheap.
+57|Hurricanes
+58|During hurricane season, check the forecast and follow your accommodation's instructions.
+59|Travel insurance that covers cancellations brings peace of mind.
+60|Mexican peso (MXN), with the symbol $. In tourist areas many prices are also shown in dollars: check which currency you're being charged in.
+61|At stalls, markets and on colectivos it's best to have small bills.
+62|Convenience stores and corner shops sell water, snacks and the basics.
+63|Warm all year round
+64|It's a tropical climate, hot and humid, with showers that come and go quickly.
+65|High season
+66|From December to April there are more people and accommodation prices rise.
+67|Spanish is spoken; in tourist areas there's also plenty of English.
+68|Time
+69|Cancún is one hour ahead of Yucatán (Chichén Itzá and Valladolid): check when planning excursions.
+70|Cancún Passport
+71|Mark the places you've visited and earn stamps: ruins, beaches, cenotes, markets…
+72|Late night in Cancún
+73|🌃 Nightclubs, bars and music
+74|No ferry pier nearby: check colectivos, taxis or apps
+75|What are you looking for? Beaches, ruins, cenotes, tacos…
+76|E.g.: Hotel Zone, Downtown, Isla Mujeres…
+77|E.g.: Puerto Juárez, Tulum, Playa del Carmen…
+78|Cenotes
+79|To downtown (Parque de las Palapas)
+80|From Cancún airport (CUN)
+81|ADO buses from the airport
+82|Bus company serving downtown and other cities
+83|Check carefully which terminal you land at and which one your return flight leaves from.
+84|Don't accept offers of transport or discounts as soon as you walk out: use the bus, a pre-booked transfer or the official counters.
+85|Airport taxis are usually expensive and apps aren't practical for leaving from there.
+86|Colectivos, taxis, ferries and apps
+87|In the Hotel Zone, colectivos R1 and R2 come by very often.
+88|Taxis don't use a meter: agree on the fare before getting in.
+89|You get to the islands by ferry: check the timetables before heading out.
+90|Colectivos, taxis, ferries and airport
+91|You don't need a car within Cancún; it can be useful for exploring the peninsula on your own.
+92|Check the agency's reviews and take photos of the car before setting off.
+93|Hurricanes, outages and beach conditions in the day's news.
+94|Mexican Caribbean: official tourism website
+95|Almost all flights arrive at Cancún airport (CUN), south of the city.
+96|🚌 How to use the Hotel Zone colectivos
+97|🌀 Hurricanes, sargassum and strong sun
+98|Tourist information booth (Playa del Carmen)
+99|Tourist police booth (Playa del Carmen)
+100|Hospiten Cancún
+101|Galenia Hospital
+102|American Hospital
+103|Regional General Hospital No. 17
+104|International Medical Center
+105|Federal Police, Downtown Cancún
+106|Honorary Consul of Germany
+107|British Consulate General
+108|Honorary Consulate of the Czech Republic
+109|Embassy of Argentina (in Mexico City)
+110|It's in Mexico City. Before going, check its website to see whether it serves people in Cancún.
+111|Embassy of Brazil (in Mexico City)
+112|Embassy of Chile (in Mexico City)
+113|Embassy of Uruguay (in Mexico City)
+114|Embassy of Spain (in Mexico City)
+115|Embassy of Italy (in Mexico City)
+116|Embassy of France (in Mexico City)
+117|Embassy of Portugal (in Mexico City)
+118|Embassy of the United States (in Mexico City)
+119|Embassy of China (in Mexico City)
+120|Embassy of Japan (in Mexico City)
+121|Embassy of Canada (in Mexico City)
+122|Embassy of Peru (in Mexico City)
+123|Cancún International Airport (CUN)
+124|Check which terminal your flight leaves from.
+125|ADO bus terminal
+126|Puerto Juárez maritime terminal (ferry to Isla Mujeres)
+127|Isla Mujeres maritime terminal
+128|Corner shop
+129|Mayan footprint
+130|3 Mayan sites
+131|Mayan sites
+132|Into the water
+133|3 beaches or cenotes
+134|Markets and handicrafts
+135|3 taco shops or stalls
+136|Stalls and taco shops
+137|Coast explorer
+138|Places in 4 different areas
+139|Caribbean soul
+140|Put on sunscreen and drink water
+141|Check the flags before going into the sea
+142|Carry small bills for buses and tips
+143|Diving and snorkeling
+144|Hotel Zone and Downtown
+145|Isla Mujeres and Puerto Morelos
+146|Cozumel Carnival
+147|A very old island tradition, with floats and dance troupes.
+148|Cancún-Riviera Maya Wine and Food Festival
+149|Culinary and drinks gatherings. Confirm the date on the official website.
+150|Turtle nesting
+151|Sea turtles lay their eggs on the beaches: don't use lights or go near them.
+152|Celebrations with the "Grito" on the night of the 15th and events on the 16th.
+153|Late October and early November
+154|Day of the Dead and Festival of Life and Death
+155|Altars, music and food; Xcaret park holds its own festival.
+156|Cancún Film Festival
+157|Screenings and film activities. Confirm the date beforehand.
+158|Processions and celebrations all over Mexico.
+159|December to March
+160|Eagle ray season in Cozumel
+161|The time of year when you can see eagle rays while diving.
+162|Mayan ruins right in the Hotel Zone, with platforms and lots of iguanas.
+163|Go early and bring water and sunscreen.
+164|A museum about Maya civilization, next to the San Miguelito archaeological site.
+165|Visit the galleries first and then the ruins trail.
+166|Remains of a small Maya temple facing the sea, on hotel grounds.
+167|You get there by walking along the beach.
+168|Remains of an ancient Maya port north of the city, with a pyramid.
+169|It's quiet and there are usually few people.
+170|Viewpoints and beaches
+171|The red-and-white striped lighthouse at the northern tip of the Hotel Zone.
+172|It's a good stop for sea photos.
+173|A wide public beach with a viewpoint and open views of the Caribbean.
+174|Check the flag before going in: the sea can be rough.
+175|The colorful letters spelling the city's name, a classic photo.
+176|There may be a line: go early.
+177|A tower with a revolving observation deck to see the lagoon and the sea.
+178|Underwater sculptures you can visit by diving, snorkeling or boat.
+179|Book through an authorized dive center.
+180|Squares and parks
+181|The downtown square, with food stalls, games and locals.
+182|The atmosphere is best at sunset and on weekends.
+183|A jungle park inside the city, with trails and coatis.
+184|Don't feed the animals.
+185|The local government building, on a wide esplanade with fountains.
+186|It's just a few steps from Parque de las Palapas.
+187|A small museum and park in the city.
+188|Confirm opening days before going.
+189|The remains of a 19th-century hacienda with gardens, on Isla Mujeres.
+190|Combine it with a golf-cart tour around the island.
+191|A Maya archaeological site in the interior of Cozumel.
+192|Bring mosquito repellent.
+193|Maya ruins on a cliff facing the Caribbean.
+194|Arrive right at opening time to avoid the heat and the crowds.
+195|A bronze sculpture facing the sea, next to the Playa del Carmen pier.
+196|Stop by on your way to the Cozumel ferry.
+197|The white church in downtown Playa del Carmen, near the coast.
+198|Dress respectfully.
+199|Trails through the jungle to discover the region's plants, in Puerto Morelos.
+200|Bring repellent and closed-toe shoes.
+201|The old lighthouse left leaning by a hurricane, a symbol of the town.
+202|It's next to the main square.
+203|A 16th-century convent at the end of the Calzada de los Frailes, in Valladolid.
+204|Stroll the Calzada at sunset.
+205|An art museum with a very distinctive organic architecture, in the Tulum jungle.
+206|Check beforehand whether you need to book.
+207|Snack and street food stalls in the downtown square.
+208|Order where you see a line of locals.
+209|A simple taqueria on the main downtown avenue.
+210|Order it with everything if you like onion and cilantro.
+211|A quesadilla and quick Mexican food spot downtown.
+212|Ask which salsa is the least spicy.
+213|Mexican cuisine near Mercado 28.
+214|Great after exploring the market.
+215|Homestyle food from central Mexico.
+216|A downtown eatery with homemade food.
+217|A good option for an inexpensive lunch.
+218|Seafood and fish tacos in the Yaxchilán area.
+219|The shrimp tacos are a classic here.
+220|Tacos and ceviches on Avenida Tulum.
+221|A traditional restaurant with a patio and Yucatecan and Caribbean cuisine.
+222|Book for dinner in the garden.
+223|A café with a bohemian vibe and live music.
+224|Go at night to hear trova music.
+225|A Mexican food restaurant on Avenida Tulum.
+226|Try the sharing plates.
+227|Steakhouses and international
+228|A grill serving steak cuts on Avenida Yaxchilán.
+229|It's best to book on weekends.
+230|An Argentine-style grill in the Hotel Zone.
+231|Seafood and lobster on the Nichupté Lagoon.
+232|Ask for a table by the water and arrive for sunset.
+233|Dinner with Latin American cuisine and plenty of dining-room entertainment.
+234|It's noisy: not the place for a quiet dinner.
+235|One of the oldest restaurants in Cozumel, with homemade cooking.
+236|Sit outside to watch the street.
+237|Homestyle Mexican cooking, much loved in Cozumel.
+238|Try the lime soup.
+239|Stewed-filling tacos in Cozumel.
+240|Choose two or three different stews.
+241|Homemade food near Cozumel's municipal market.
+242|Signature cuisine in a quiet spot in Cozumel.
+243|Book ahead: there are few tables.
+244|A very well-known taqueria in Playa del Carmen, famous for its al pastor.
+245|The portions are large.
+246|Tacos in a shaded patio, near Quinta Avenida.
+247|A good midday stop.
+248|Fish and seafood by the sea in Playa del Carmen.
+249|Order the catch of the day.
+250|A Mexican grill with mariachis on Quinta Avenida.
+251|Go at night if you want music.
+252|A tiny spot facing the Puerto Morelos lighthouse.
+253|Good for something quick.
+254|A café on the Puerto Morelos square, good for breakfast.
+255|Try the coffee and the smoothies.
+256|Refined cooking by a well-known chef in Puerto Morelos.
+257|A beachfront palapa with fish and seafood.
+258|Ask for a table overlooking the pier.
+259|Mexican cuisine on Tulum's main avenue.
+260|Good for breakfast or lunch.
+261|Tacos al pastor in Tulum town.
+262|It gets packed at night.
+263|Burritos and fresh food in Tulum.
+264|A good option for something light.
+265|Well-priced seafood, very popular.
+266|Go early to avoid waiting.
+267|Yucatecan cuisine in the courtyard of an old mansion facing Valladolid's square.
+268|Try the cochinita pibil.
+269|A restaurant with a lovely patio in Valladolid.
+270|Order Yucatecan dishes.
+271|A chain coffee shop downtown, with air conditioning.
+272|Handy for a break from the heat.
+273|Nightclubs and shows
+274|Cancún's most famous nightclub, with shows and acrobats.
+275|Buy your ticket in advance through official channels.
+276|A big club in the heart of the party zone.
+277|Ask what the cover includes before paying.
+278|A huge nightclub in the Hotel Zone.
+279|Check their social media to see which nights they open.
+280|Disco bar with a ranch vibe and lots of partying.
+281|It's casual: dress comfortably.
+282|Very lively bar and restaurant with games and music.
+283|A good place to start the night.
+284|Casual little bar next to the party district.
+285|Handy for a bite on the way out.
+286|Bar on Yaxchilán with a local vibe.
+287|Go on a weekend.
+288|Biker bar with rock music downtown.
+289|Relaxed atmosphere with no formal dress code.
+290|Downtown LGBT club with shows.
+291|Music and dancing
+292|Downtown disco bar for dancing to Latin rhythms.
+293|Even if you can't dance salsa, it's worth watching.
+294|Craft brewery in Puerto Juárez.
+295|The downtown avenue with bars and music, where Cancún locals go out.
+296|Stroll along it and choose by the vibe.
+297|Playa del Carmen's pedestrian street, full of bars and open-air music.
+298|Watch your belongings in the crowd.
+299|The downtown square at night, with stalls, families and sometimes open-air shows.
+300|Multi-floor nightclub in Tulum town.
+301|Check which night is busiest.
+302|Open-air bar known for its cocktails and live music.
+303|Independent brewery in Playa del Carmen.
+304|Pair it with some tacos.
+305|Bar facing the Cozumel pier.
+306|Good for waiting for the ferry.
+307|Quiet, friendly bar in Cozumel.
+308|For a quiet night.
+309|Small craft brewery with several house beers.
+310|Cantina in Puerto Morelos, open all day.
+311|Good for a beer at sunset.
+312|Friendly bar with cold beer in Puerto Morelos.
+313|Small-town atmosphere.
+314|Playa del Carmen's seafront square, with street performers at dusk.
+315|Combine it with a walk along Quinta Avenida.
+316|Guided walking tour of downtown; pay what you wish.
+317|Book ahead on the organiser's website and bring cash for a tip.
+318|Pay-what-you-wish tour combining ruins and local food.
+319|Confirm the meeting point when booking.
+320|Pay-what-you-wish walking tour of Quinta Avenida and central Playa del Carmen.
+321|Book ahead and confirm the language.
+322|Boat trips
+323|Dinner and show aboard a pirate ship.
+324|Designed for going with children.
+325|Dinner aboard a boat on the lagoon at sunset.
+326|Jet ski or speedboat trip through the mangroves with a snorkelling stop.
+327|Use reef-safe sunscreen and clothes that can get wet.
+328|Marina with lagoon tours and diving lessons.
+329|Ask what each trip includes.
+330|Yacht rental for cruising the coast.
+331|Best value in a group.
+332|Catamaran trips from the Puerto Morelos area.
+333|Confirm the departure point.
+334|Nature outings
+335|Pay-what-you-wish guided bike tour of three cenotes near Chemuyil.
+336|Bring cash for the guide and a swimsuit.
+337|Walk along the botanical garden trails to discover plants and monkeys.
+338|Ask at the entrance whether there is a guide.
+339|Quad bike circuit with zip lines and a cenote.
+340|Wear clothes that can get dirty.
+341|Nature park at the southern tip of Cozumel, with a lighthouse and wildlife.
+342|Dive centre on Isla Mujeres.
+343|Ask to see certification before diving.
+344|Family-run dive centre on Isla Mujeres.
+345|Good for first dives.
+346|Trips to the Puerto Morelos reef with a dive centre.
+347|The reef is a protected area: don't touch anything.
+348|Guided snorkelling and diving trips in Puerto Morelos.
+349|Book the day before.
+350|Dive centre on Cozumel with service in several languages.
+351|Cozumel is famous for its reefs.
+352|Guided tour of a colonial mansion in Valladolid full of Mexican folk art.
+353|Confirm the visit time.
+354|Tour of two cave cenotes near Valladolid.
+355|You can get there by bike from the centre.
+356|The great Maya city of the Pyramid of Kukulcán, a World Heritage Site.
+357|Set off early: the heat and crowds build towards midday.
+358|Maya city in the jungle, with ancient roads and pyramids.
+359|Distances are long: you can get around by bike.
+360|Maya site near Valladolid with a richly decorated acropolis.
+361|Combine it with a nearby cenote.
+362|One of the oldest Maya settlements on the coast, quiet and among trees.
+363|The island off Cancún: calm beaches, village streets and golf carts.
+364|Take the ferry from Puerto Juárez or the Hotel Zone.
+365|Island with sandy streets in the north of the state.
+366|Colonial city in Yucatán, a good base for Chichén Itzá and cenotes.
+367|The main square is the starting point.
+368|Yucatán's yellow city, with a convent and pyramids.
+369|It's far: set off very early.
+370|The capital of Yucatán, with a historic centre and plenty of regional food.
+371|Better for two days than one.
+372|Fishing village in a reserve with flamingos and boat trips.
+373|Choose authorised boat operators and don't get close to the birds.
+374|Protected island and bird sanctuary, with limited visits.
+375|Access only with authorised operators.
+376|Vast reserve of lagoons, jungle and coast, a World Heritage Site.
+377|Go with an authorised tour.
+378|Calm bay where you can see sea turtles.
+379|Don't touch them and keep your distance.
+380|Natural water park in an inlet, for snorkelling and water games.
+381|Best to spend the whole day.
+382|Park with underground rivers, wildlife and an evening show.
+383|Very photogenic cenote next to Chichén Itzá, where you can swim.
+384|Showering before you go in helps protect the water.
+385|Town with a marina between Playa del Carmen and Tulum.
+386|For a relaxed stroll.
+387|Open cenote inside a park in Valladolid, a short way from the centre.
+388|You can walk there from the square.
+389|Simple hostel in the Punta Cancún area, near the nightlife.
+390|Ask for a room away from the street if you want to sleep.
+391|Hostel with a bar and a great atmosphere in the Hotel Zone.
+392|Ideal if you're travelling solo.
+393|Budget hostel downtown.
+394|Well located for the bus terminal.
+395|Small, cosy hostel with a terrace in Puerto Morelos.
+396|Hostel with a pool in Valladolid.
+397|Good base for an early start to Chichén Itzá.
+398|Capsule accommodation far from the beach, in the south of the city.
+399|Factor in the travel before booking.
+400|City hotels
+401|Simple hotel on Avenida Tulum.
+402|Near the bus terminal and Las Palapas.
+403|Downtown hotel, practical and no-frills.
+404|Ask for an interior room.
+405|Small hotel near Avenida Cobá.
+406|For short stays.
+407|Small, colourful hotel in Playa del Carmen.
+408|Near the ADO terminal.
+409|Simple, well-priced hotel on Cozumel.
+410|You can walk to the pier.
+411|Small, friendly hotel in Puerto Morelos.
+412|Steps from the square.
+413|Hotel on the lagoon in the Hotel Zone.
+414|The bus stop is nearby.
+415|All-inclusive resorts
+416|Adults-only resort with a party atmosphere.
+417|Read the property's rules before booking.
+418|All-inclusive beachfront resort.
+419|Check what your rate includes.
+420|All-inclusive resort on the southern stretch.
+421|It's far from the party zone.
+422|Family resort with pools and water play areas.
+423|Designed for traveling with kids.
+424|Large resort with lots of restaurants and shows.
+425|Ask for a room away from the stage if you go to bed early.
+426|Luxury resort at the tip of the Hotel Zone, surrounded by sea.
+427|Views vary a lot depending on the room.
+428|Luxury hotel with a spa facing the sea.
+429|Adults-oriented luxury resort.
+430|Upscale all-inclusive resort.
+431|Ask which areas cost extra.
+432|Luxury hotel right on the beach.
+433|Check the cancellation terms.
+434|The downtown market for handicrafts, souvenirs and food.
+435|Haggling is expected: make your offer politely.
+436|Neighborhood market where locals shop.
+437|Handicraft and souvenir stalls next to the party zone.
+438|The place to buy souvenirs in Puerto Morelos.
+439|Ask what is handmade.
+440|Large downtown shopping mall with well-known brands and a cinema.
+441|A good refuge from the heat.
+442|Shopping mall in the south of the city.
+443|Used mostly by locals.
+444|Shopping plaza with stores and restaurants next to Plaza Las Américas.
+445|Easy to combine with the neighboring mall.
+446|Open-air shopping center with canals, stores and attractions.
+447|Nice for a stroll at sunset.
+448|Shopping promenade next to a marina.
+449|A nice view while you have a bite.
+450|Open-air shopping center with international brands in Playa del Carmen.
+451|It's next to Fifth Avenue.
+452|Hotel Zone mall with luxury brand stores.
+453|Compare with prices back home before buying.
+454|Jewelry and souvenirs
+455|Jewelry factory and store in the Hotel Zone.
+456|Ask for a certificate and a receipt.
+457|Small shopping plaza in the Hotel Zone.
+458|Handy for souvenirs and a quick bite.
+459|Gift and souvenir shop in Tulum.
+460|To take home a piece of your trip.
+461|Handicraft stalls in Tulum.
+462|Ask where each piece comes from.
+463|Bookshop with used books and books about the region in Puerto Morelos.
+464|Good for picking up some beach reading.
+465|Mexican convenience store, the chain "tiendita" for water, snacks and basics.
+466|Within the Hotel Zone it's usually a better deal than the hotel shop.
+467|Convenience store (chain "tiendita") for water, snacks and basics.
+468|It's right in the party zone.
+469|Convenience store (chain "tiendita") next to La Isla.
+470|Good for stocking up on water before the beach.
+471|Mini-market or "tiendita" with the basics in the Hotel Zone.
+472|Convenient for small purchases.
+473|Neighborhood "tiendita" near the hostel area.
+474|Downtown "tiendita" for water, snacks and basics.
+475|Near the bus terminal.
+476|Supermarket in the Hotel Zone for food, drinks and sunscreen.
+477|Usually a better deal than the hotel shops.
+478|Supermarket near Plaza Kukulcán.
+479|Hypermarket in the city.
+480|For big shopping trips.
+481|Large Mexican chain supermarket near downtown.
+482|It has a prepared food section.
+483|Neighborhood supermarket next to Mercado 28.
+484|Everyday prices.
+485|Well-priced supermarket in Playa del Carmen.
+486|Useful if you cook at your accommodation.
+487|Public beach for swimming and playing in the sand.
+488|Respect the flags: there may be currents.
+489|The beach right by the Tulum ruins.
+490|Check the access situation before going.
+491|One of Tulum's most beloved public beaches.
+492|Bring shade and water.
+493|Less crowded beach near the Tulum ruins.
+494|For those seeking peace and quiet.
+495|Small free-access cenote in Tulum.
+496|Confirm it's still open to the public.
+497|Small cenote a short distance from Tulum town.
+498|For those who dare to jump.
+499|Long, open cenote, ideal for snorkeling.
+500|Bring your own mask if you have one.
+501|Freshwater spring for cooling off, near Holbox.
+502|You get there by boat.
+503|Diving and fishing
+504|Dive center with courses and trips.
+505|Show your certification if you have one.
+506|Dive trips to reefs and shipwrecks.
+507|Don't fly the same day you dive.
+508|Diving courses from beginner level.
+509|Ask what language the course is taught in.
+510|Diving school offering certifications.
+511|Deep-sea fishing trips on a private boat.
+512|Golf course on an island in the lagoon.
+513|Resort golf course between the lagoon and the sea.
+514|Ask about club rental.
+515|Seaside course designed by Jack Nicklaus.
+516|You'll feel the wind on the coastal holes.
+517|Resort golf course north of the city.
+518|Factor in travel time.
+519|Cave cenote with clear water for swimming and snorkeling.
+520|Go early to avoid the crowds.
+521|Two open cenotes with a jumping platform.
+522|Keep your belongings in sight.
+523|Complex with a cenote on the outskirts of Valladolid.
+524|Can be combined with a visit to the town.
+525|Spas and relaxation
+526|Quiet spa surrounded by greenery.
+527|Massages in a jungle setting.
+528|Book an appointment before going.
+529|Massages and facials, for couples too.
+530|Treatments inspired by Maya traditions.
+531|Mention it if your skin is sunburned.
+532|Aquariums and parks
+533|Small aquarium inside La Isla.
+534|Good for a rainy day.
+535|A giant Ferris wheel with air-conditioned cabins and a lagoon view.
+536|Amusement park with water rides facing the lagoon.
+537|Keep an eye on the weather.
+538|Park with snorkeling and zip-lining at the southern tip of Isla Mujeres.
+539|Bring reef-safe sunscreen.
+540|Shows and cinemas
+541|Night cruise on trajinera boats with music and Mexican food.
+542|It's a group outing with a big party vibe.
+543|Chain cinema in the city.
+544|Check whether the screening is subtitled.
+545|Another cinema chain in the city.
+546|Good for a rainy afternoon.
+547|A city theater with local productions.
+548|Check the program beforehand.
+549|Parks and kids
+550|Neighborhood park with activities in Playa del Carmen.
+551|The town's main square, facing the sea.
+552|There are playgrounds and stalls.
+553|A roundabout with a fountain on Avenida Tulum.
+554|On your way if you're walking downtown.
+555|A tree-filled park in the middle of the city.
+556|For a break in the shade.
+557|Tours and experiences
+558|Hostels, hotels and resorts
+559|The essentials if you only have one day.
+560|Day 1 · morning
+561|Day 1 · afternoon
+562|Day 1 · evening
+563|Day 2
+564|Day 3 · morning
+565|Day 3 · afternoon
+566|Day 3 · evening
+567|The best without paying for tickets.
+568|A day designed for kids.
+569|Airport
+570|Emergencies: police, fire and ambulance
+571|Anonymous reporting (not for emergencies)
+572|The sea
+573|Money and ATMs
+574|Use ATMs inside banks or shopping malls and cover the keypad when entering your PIN.
+575|Entering Mexico
+576|Visa or permit depending on your passport
+577|Some countries can enter without a visa, others can use an electronic authorization and the rest need a visa. Check your case on the official website before buying tickets.
+578|Fake websites
+579|Use only the official government website for formalities.
+580|Tipping is customary in restaurants: check whether it's already included in the bill.
+581|Eating like a local
+582|Spicy food
+583|Ask whether the salsa is spicy before adding it.
+584|Tienditas
+585|Drink bottled or filtered water.
+586|Weather
+587|E.g.: Aeroméxico, Copa, Aerolíneas Argentinas…
+588|Beaches
+589|Mexican pesos
+590|Amount in Mexican pesos
+591|One of the country's mobile operators
+592|Another of the mobile operators
+593|The easiest option is a travel eSIM bought before you leave: it keeps you connected as soon as you land.
+594|You can also buy a prepaid SIM at phone shops and convenience stores.
+595|There is wifi in many cafés and hotels.
+596|Cards are accepted in many places; at stalls and markets it's best to have cash.
+597|Exchange money at banks or authorized exchange offices, never on the street.
+598|If the card reader offers to charge you in your own currency, choose to pay in Mexican pesos.
+599|Avis Mexico
+600|Sixt Mexico
+601|Alamo Mexico
+602|In Mexico you drive on the right.
+603|Ask the rental agency about mandatory insurance and tolls.
+604|Taxis and chauffeured cars. You see the price before ordering.
+605|Cars with drivers and taxis, usually the cheapest.
+606|Metro, bus and tram routes, with timetables.
+607|Routes by metro, bus and on foot.
+608|To communicate
+609|⭐ Highlights of the week. For more plans, check the official event calendars: confirm before you go.
+610|A polite way of saying "what?" or "pardon?"
+611|How great!
+612|In a while, not necessarily now
+613|To ask whether something is spicy
+614|When ordering tacos: with onion, cilantro and the rest
+615|To take your food away
+616|To ask for the bill
+617|Watch out!
+618|Really?
+619|A common way to ask for something in a shop; you still pay for it
+620|🛬 How to get from the airport to your accommodation
+621|🛂 Entry: what you need depending on your passport
+622|Tourist help
+623|Police
+624|Hospitals
+625|Consulates
+626|Airports and terminals
+627|In an emergency, call 911.
+628|Consulate of Colombia
+629|Emergencies: 911
+630|Police, fire and ambulance.
+631|Pharmacies nearby, on the map.
+632|Finds embassies on the map.
+633|Toilet
+634|Beaches and swimming
+635|From market to market
+636|2 markets
+637|Taco by taco
+638|Valid passport and a copy on your phone
+639|Check on the official government website whether you need a visa or authorization for your passport
+640|Buy a travel eSIM or activate roaming
+641|Download this guide before leaving
+642|Islands and villages
+643|Markets
+644|Day trips
+645|shopping mall
+646|taquería
+647|February or March
+648|May to October
+649|September 15 and 16
+650|Independence celebrations
+651|December 12
+652|Feast of Our Lady of Guadalupe
+653|Emergencies
+654|911 handles police, fire and ambulance.
+655|Medication
+656|Before traveling with medication, check the official websites of the government and of your embassy.
+657|Travel with insurance that covers medical care abroad.
+658|The guide includes verified places, each one located on the map.
+659|We use levels ($ to $$$$) instead of amounts because prices change often. In many places the level is an estimate, and this is stated.
+660|Pick a clear day.
+661|Mexican cuisine
+662|Try the dish of the day.
+663|Fish and seafood
+664|Go at midday.
+665|Cafés
+666|Book before you go.
+667|Good for lunch.
+668|Booking is advisable.
+669|Bars and breweries
+670|It fills up late.
+671|Order a tasting flight.
+672|Streets for a night out
+673|Weekends are busier.
+674|Arrive early to get a seat.
+675|Try the tasting flight.
+676|Guided tours
+677|Bring water and insect repellent.
+678|Archaeological sites
+679|Bring insect repellent.
+680|It's best to stay at least one night.
+681|Nature and parks
+682|Book on the official website.
+683|Hostels
+684|Luxury hotels
+685|Ask about rooms with a view.
+686|Book well ahead in high season.
+687|Go in the morning.
+688|Compare prices before buying.
+689|Shopping malls
+690|Bring cash.
+691|Bring your own bag.
+692|Book ahead.
+693|Book your slot.
+694|Book ahead.
+695|Best at sunset.
+696|To go with kids.

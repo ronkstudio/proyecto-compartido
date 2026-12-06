@@ -484,7 +484,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un complejo en la montaña, con fresco, teleférico y entretenimiento.": "Un complexe en montagne, avec fraîcheur, téléphérique et divertissements.",
 "Llevá un abrigo liviano: arriba refresca.": "Prends une petite veste : il fait frais là-haut.",
 "Sierras frescas con plantaciones de té, huertas y senderos.": "Des hauteurs fraîches avec plantations de thé, potagers et sentiers.",
-"Conviene quedarse al menos una noche.": "Mieux vaut y rester au moins une nuit.",
 "plantaciones de té": "plantations de thé",
 "Un pueblo de montaña tranquilo, con aire fresco y muchas aves.": "Un village de montagne paisible, à l'air frais et riche en oiseaux.",
 "El camino tiene muchas curvas.": "La route est très sinueuse.",

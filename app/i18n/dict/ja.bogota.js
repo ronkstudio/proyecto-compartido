@@ -400,7 +400,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "La cervecería artesanal más famosa de Bogotá, con locales por toda la ciudad.": "街じゅうに店舗のあるボゴタで最も有名なクラフトビール醸造所。",
 "Probá la Candelaria Clásica.": "カンデラリア・クラシカをぜひ。",
 "Una cervecería artesanal con cervezas propias y buena comida.": "自家製ビールとおいしい料理のクラフトビール醸造所。",
-"Probá la degustación.": "飲み比べセットをぜひ。",
 "Pizza a la leña y cerveza artesanal en una casona de Usaquén.": "ウサケンの邸宅で薪窯ピザとクラフトビール。",
 "Buen plan para grupos.": "グループにおすすめ。",
 "Bar de cerveza artesanal colombiana en Chapinero.": "チャピネロのコロンビア産クラフトビールのバー。",

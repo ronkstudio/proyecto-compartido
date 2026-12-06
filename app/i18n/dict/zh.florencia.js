@@ -419,7 +419,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Es mejor con auto y una noche afuera.": "最好开车并在外住一晚。",
 "Ciudad de aguas termales con parques y un funicular al pueblo alto.": "温泉城市，有公园和通往山上老镇的缆车。",
 "Hostel en un antiguo convento de Oltrarno.": "由Oltrarno一座旧修道院改建的青年旅舍。",
-"Reservá con tiempo en temporada alta.": "旺季请提前预订。",
 "Hostel conocido cerca de la estación.": "车站附近的知名青旅。",
 "Hostel grande cerca de San Marco.": "San Marco附近的大型青旅。",
 "Hostel de ambiente social en Via Faenza.": "位于Via Faenza、社交氛围浓厚的青旅。",

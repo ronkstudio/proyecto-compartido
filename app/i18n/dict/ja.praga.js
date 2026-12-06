@@ -435,7 +435,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un bar temático con tragos de presentación teatral.": "演出たっぷりのドリンクが出るテーマバー。",
 "Pedí la carta para elegir por sabor.": "メニューをもらって味で選びましょう。",
 "Coctelería relajada en la zona de bares de Žižkov.": "ジシュコフのバー街にある気楽なカクテルバー。",
-"Se llena tarde.": "混むのは遅い時間です。",
 "Bar tiki especializado en cócteles.": "カクテル専門のティキバー。",
 "El personal habla inglés.": "スタッフは英語を話します。",
 "Cócteles, cerveza artesanal y juegos de mesa en un sótano.": "地下でカクテル、クラフトビール、ボードゲームを。",

@@ -429,7 +429,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "La vista es lo mejor.": "景色是最大亮点。",
 "Club al aire libre junto a la playa, en la punta sur.": "位于南端海滩边的露天俱乐部。",
 "Reservá si querés cama o mesa.": "想要躺床或桌位请预订。",
-"Calles para salir": "适合夜游的街道",
 "Los hoteles art déco con sus luces de neón y música en las veredas.": "装饰艺术风格的酒店，霓虹闪烁，人行道上乐声飘扬。",
 "Antes de sentarte, preguntá los precios y si la propina ya está sumada.": "入座前请问清价格，以及小费是否已包含在内。",
 "La peatonal de Miami Beach, con mesas afuera hasta tarde.": "Miami Beach 的步行街，户外座位营业到很晚。",

@@ -408,7 +408,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El paseo por el puerto de la empresa del Star Ferry, con salidas de tarde y de noche.": "La croisière dans le port de la compagnie du Star Ferry, avec des départs l'après-midi et le soir.",
 "Elegí la salida del atardecer.": "Choisissez le départ au coucher du soleil.",
 "Servicio de alquiler de yates y juncos para salir en grupo por la costa.": "Service de location de yachts et de jonques pour des sorties en groupe le long de la côte.",
-"barco privado": "bateau privé",
 "El junco de velas rojas se puede alquilar entero, por unas horas o todo el día.": "La jonque aux voiles rouges peut être privatisée, pour quelques heures ou la journée entière.",
 "Vuelos en helicóptero sobre el puerto y las montañas.": "Vols en hélicoptère au-dessus du port et des montagnes.",
 "Revisá las fechas sin vuelos antes de planear.": "Vérifiez les dates sans vols avant de planifier.",

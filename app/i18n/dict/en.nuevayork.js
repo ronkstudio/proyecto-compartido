@@ -551,7 +551,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "La calle de los puestos de bolsos, souvenirs y electrónica, en el borde de Chinatown.": "The street of bag, souvenir and electronics stalls, on the edge of Chinatown.",
 "Regateá y desconfiá de las \"marcas\" que no lo son.": "Haggle, and be wary of \"brands\" that aren't.",
 "Un mercado cubierto con puestos de alimentos y comida lista, en el Lower East Side.": "An indoor market with food stalls and ready-to-eat dishes, on the Lower East Side.",
-"Va bien para almorzar.": "Good for lunch.",
 "Un almacén gourmet legendario, con salmón ahumado, quesos y panes.": "A legendary gourmet grocery, with smoked salmon, cheeses and breads.",
 "Buen lugar para comprar para un picnic en Central Park.": "A good place to shop for a picnic in Central Park.",
 "Una tienda de quesos y fiambres de las más antiguas de la ciudad.": "One of the city's oldest cheese and cold-cut shops.",

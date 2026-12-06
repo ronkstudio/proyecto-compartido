@@ -68,7 +68,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Entrar es gratis; la cúpula se paga.": "入場無料。クーポラへは有料です。",
 "Tres Caravaggio gratis.": "カラヴァッジョ3点を無料で。",
 "Bicis, botes y carritos a pedal.": "自転車、ボート、足こぎカート。",
-"Reservá el turno.": "時間枠を予約しましょう。",
 "Vaticano (Ottaviano), Plaza de España, Piazza del Popolo (Flaminio), Termini y San Juan de Letrán": "ヴァチカン（オッタヴィアーノ）、スペイン広場、ポポロ広場（フラミニオ）、テルミニ、サン・ジョヴァンニ・イン・ラテラーノ",
 "Termini, Coliseo, Circo Máximo, Pirámide (Testaccio y Ostiense) y San Pablo Extramuros": "テルミニ、コロッセオ、チルコ・マッシモ、ピラミデ（テスタッチョとオスティエンセ）、サン・パオロ・フオーリ・レ・ムーラ",
 "Pigneto y San Giovanni hasta el Coliseo; se sigue extendiendo hacia el centro": "ピニェートとサン・ジョヴァンニからコロッセオまで。中心部へ延伸中",

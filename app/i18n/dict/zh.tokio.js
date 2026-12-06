@@ -599,7 +599,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Bar con vista": "景观酒吧",
 "Un bar en el piso 52 con terraza y vista a la Tokyo Tower.": "位于52楼、带露台的酒吧，可眺望东京塔。",
 "Terraza y restaurante en lo alto de un centro comercial, sobre Shibuya.": "涩谷购物中心楼顶的露台和餐厅。",
-"Mejor al atardecer.": "日落时最佳。",
 "El bar del piso 24 del Peninsula, con vista al Palacio Imperial y Hibiya.": "半岛酒店24楼的酒吧，可俯瞰皇居和日比谷。",
 "Bar y parrilla con una terraza grande sobre Aoyama.": "俯瞰青山的大露台酒吧兼烧烤餐厅。",
 "La terraza es lo mejor en las noches lindas.": "天气好的夜晚，露台最棒。",

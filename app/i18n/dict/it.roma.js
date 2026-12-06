@@ -68,7 +68,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Entrar es gratis; la cúpula se paga.": "L'ingresso è gratuito; la cupola si paga.",
 "Tres Caravaggio gratis.": "Tre Caravaggio gratis.",
 "Bicis, botes y carritos a pedal.": "Biciclette, barche e risciò a pedali.",
-"Reservá el turno.": "Prenota il turno.",
 "Vaticano (Ottaviano), Plaza de España, Piazza del Popolo (Flaminio), Termini y San Juan de Letrán": "Vaticano (Ottaviano), Piazza di Spagna, Piazza del Popolo (Flaminio), Termini e San Giovanni in Laterano",
 "Termini, Coliseo, Circo Máximo, Pirámide (Testaccio y Ostiense) y San Pablo Extramuros": "Termini, Colosseo, Circo Massimo, Piramide (Testaccio e Ostiense) e San Paolo fuori le Mura",
 "Pigneto y San Giovanni hasta el Coliseo; se sigue extendiendo hacia el centro": "Da Pigneto e San Giovanni fino al Colosseo; continua a essere prolungata verso il centro",

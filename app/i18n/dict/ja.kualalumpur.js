@@ -484,7 +484,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un complejo en la montaña, con fresco, teleférico y entretenimiento.": "涼しい気候、ロープウェイ、娯楽がそろう山上リゾート。",
 "Llevá un abrigo liviano: arriba refresca.": "上は涼しいので、薄手の上着を持って。",
 "Sierras frescas con plantaciones de té, huertas y senderos.": "茶畑、農園、遊歩道のある涼しい高原。",
-"Conviene quedarse al menos una noche.": "少なくとも1泊するのがおすすめ。",
 "plantaciones de té": "茶畑",
 "Un pueblo de montaña tranquilo, con aire fresco y muchas aves.": "空気が爽やかで野鳥の多い、静かな山の町。",
 "El camino tiene muchas curvas.": "道はカーブが多い。",

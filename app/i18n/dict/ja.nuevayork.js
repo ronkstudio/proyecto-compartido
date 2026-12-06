@@ -551,7 +551,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "La calle de los puestos de bolsos, souvenirs y electrónica, en el borde de Chinatown.": "チャイナタウンの端にある、バッグ、お土産、電子機器の露店が並ぶ通りです。",
 "Regateá y desconfiá de las \"marcas\" que no lo son.": "値切って、本物でない「ブランド品」には気をつけましょう。",
 "Un mercado cubierto con puestos de alimentos y comida lista, en el Lower East Side.": "ロウアー・イースト・サイドにある屋内市場。食材の店や調理済みの料理があります。",
-"Va bien para almorzar.": "ランチにぴったりです。",
 "Un almacén gourmet legendario, con salmón ahumado, quesos y panes.": "スモークサーモン、チーズ、パンがそろう伝説的なグルメ食料品店です。",
 "Buen lugar para comprar para un picnic en Central Park.": "セントラルパークでのピクニック用の買い物にいい場所です。",
 "Una tienda de quesos y fiambres de las más antiguas de la ciudad.": "街で最も古いチーズとハム・ソーセージの店のひとつです。",

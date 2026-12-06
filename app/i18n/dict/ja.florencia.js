@@ -419,7 +419,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Es mejor con auto y una noche afuera.": "車で行き、一泊するのがおすすめです。",
 "Ciudad de aguas termales con parques y un funicular al pueblo alto.": "公園と、高台の村へのケーブルカーがある温泉の町。",
 "Hostel en un antiguo convento de Oltrarno.": "Oltrarnoの旧修道院を利用したホステル。",
-"Reservá con tiempo en temporada alta.": "ハイシーズンは早めに予約を。",
 "Hostel conocido cerca de la estación.": "駅近くの有名なホステル。",
 "Hostel grande cerca de San Marco.": "San Marco近くの大型ホステル。",
 "Hostel de ambiente social en Via Faenza.": "Via Faenzaにある交流が盛んなホステル。",

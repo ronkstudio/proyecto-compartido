@@ -400,7 +400,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "La cervecería artesanal más famosa de Bogotá, con locales por toda la ciudad.": "波哥大最有名的精酿啤酒厂，全城都有分店。",
 "Probá la Candelaria Clásica.": "尝尝 Candelaria Clásica。",
 "Una cervecería artesanal con cervezas propias y buena comida.": "自酿啤酒的精酿酒吧，菜也好吃。",
-"Probá la degustación.": "试试品鉴套餐。",
 "Pizza a la leña y cerveza artesanal en una casona de Usaquén.": "乌萨肯老宅里的柴火披萨和精酿啤酒。",
 "Buen plan para grupos.": "适合团体。",
 "Bar de cerveza artesanal colombiana en Chapinero.": "查皮内罗的哥伦比亚精酿啤酒吧。",
