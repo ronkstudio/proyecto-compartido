@@ -50,6 +50,10 @@ Consultadas el 6/12/2026.
 - Consulados: OpenStreetMap (oficinas diplomáticas).
 - Apps: páginas de cada app en App Store y Google Play.
 
+## Contraste de fichas (#376, 5/12/2026)
+- Siglos, años, idiomas, Patrimonio de la Humanidad, Museo Industrial del Gas (una vez por mes) y Carnaval (la página habla de desfiles) coinciden con Wikipedia y las webs oficiales. Se corrigió la frase del lago de Vouliagmeni.
+- VoiceMap: sus recorridos cuestan menos que un paseo guiado; se mantiene en $.
+
 ## Lo que quedó afuera
 - Consulados de Colombia, Paraguay, Bolivia y Ecuador: no aparecen con ubicación en Atenas.
 - Aegean en la lista de aerolíneas: su web no abrió.
