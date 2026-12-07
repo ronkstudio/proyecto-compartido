@@ -104,7 +104,7 @@ La cantidad de lugares se contó el 19/11/2026 desde `data/` (lista `places` de 
 
 - **Traducciones sin revisar** por alguien que hable cada idioma.
 - **Fotos:** 1.822 de los 2.727 lugares tienen foto (23/11, tarjeta #244). Faltan sobre todo en restaurantes (498), bares (179) y hoteles (112), que casi nunca tienen fotos libres, y en 29 tours que no son un lugar fijo (clases de cocina, visitas a pedido). Sus fotos propias tienen derechos de autor: haría falta pedirles permiso a los locales. Mientras tanto, los que no tienen foto muestran una escena dibujada de su tipo de lugar sobre el dibujo de la ciudad (tarjetas #226 y #235). Las fotos de menos de 960 px van con "!" adelante (la app usa la original).
-- **Que los lugares sigan abiertos:** OpenStreetMap confirma que el local existe, no que abra hoy. La ficha tiene el botón a Google Maps con horarios.
+- **Que los lugares sigan abiertos:** OpenStreetMap confirma que el local existe, no que abra hoy. La ficha tiene el botón a Google Maps con horarios. Desde el 7/12 la revisión automática (tarjeta #382) recorre 2 ciudades por vez, 3 veces por semana, y saca lo que cerró con fuente; qué se revisó y cuándo, en `docs/revisiones/`.
 - **Sin horarios reales ni puntajes de reseñas:** harían falta servicios pagos.
 - **Mínimo de locales por tipo en cada zona turística** (tarjeta #45) y **más variedad de planes** (tarjeta #48).
 
