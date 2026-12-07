@@ -94,3 +94,80 @@ test("después de borrar un lugar, encuentra todo lo que quedó apuntándolo", (
   assert.deepStrictEqual(r.repetidos, ["torre"]);
   fs.rmSync(raiz, { recursive: true, force: true });
 });
+
+/* Arreglos de la revisión del 7/12 (tarjeta #382). */
+
+/** Arma una carpeta app/ de prueba con los archivos dados ({ "data/x.js": "…", "../docs/…": "…" }). */
+function armar(archivos) {
+  const raiz = fs.mkdtempSync(path.join(os.tmpdir(), "pendientes-"));
+  const app = path.join(raiz, "app");
+  Object.keys(archivos).forEach(k => {
+    const f = path.join(app, k);
+    fs.mkdirSync(path.dirname(f), { recursive: true });
+    fs.writeFileSync(f, archivos[k]);
+  });
+  return { app, borrar: () => fs.rmSync(raiz, { recursive: true, force: true }) };
+}
+const UNA = 'window.GUIA_CIUDADES = [{ id: "prueba", name: "Prueba", files: ["prueba"] }];';
+
+test("en un rango 'desde … hasta …' ve la fecha de fin", () => {
+  const f = P.buscarFechas("Cierra por obras desde el 10/10/2026 hasta el 5/12/2026.", HOY);
+  assert.deepStrictEqual(f.map(x => x.dias), [-2]);
+});
+
+test("avisa las fechas imposibles en vez de correrlas", () => {
+  const f = P.buscarFechas("Vale hasta el 31/2/2027.", HOY);
+  assert.strictEqual(f.length, 1);
+  assert.strictEqual(f[0].invalida, true);
+});
+
+test("no marca frases de historia con un año viejo", () => {
+  assert.strictEqual(P.buscarAnios("Fundado en 2015, hoy tiene 40 mesas.", HOY).length, 0);
+});
+
+test("una ciudad cuyos datos no cargan es un error, no '0 lugares'", () => {
+  const c = armar({ "data/ciudades.js": UNA, "data/prueba.js": "window.CITY_DATA = {};" });
+  assert.throws(() => P.revisarCiudad(c.app, "prueba", HOY), /No cargó/);
+  const r = P.resumen(c.app, HOY);
+  assert.strictEqual(r.fallas, 1);
+  c.borrar();
+});
+
+test("el registro avisa fechas imposibles o futuras, resultados raros e ids sin lugar", () => {
+  const c = armar({
+    "data/ciudades.js": UNA,
+    "data/prueba.js": 'window.CITY_DATA = { prueba: { places: [{ name: "Torre", cat: "ver" }, { name: "Bar", cat: "noche" }, { name: "Café", cat: "comer" }] } };',
+    "../docs/revisiones/prueba.tsv": [
+      "torre\t2026-12-01\tSacado\tx", "bar\t2099-01-01\tsigue\tx", "cafe\t2026-02-31\tsigue\tx",
+      "cafe\t2026-12-01\tquién sabe\tx", "fantasma\t2026-12-01\tsigue\tx", "otro\t2026-11-30\tSin confirmar\tx",
+    ].join("\n"),
+  });
+  const r = P.revisarCiudad(c.app, "prueba", HOY);
+  assert.deepStrictEqual(r.malas, [2, 3, 4]);
+  assert.deepStrictEqual(r.lugares.map(l => l.id).sort(), ["bar", "cafe"]);
+  assert.deepStrictEqual(r.avisosRegistro.sort(), ["en el registro como sacado pero sigue en los datos: torre", "ids del registro que no son lugares: fantasma, otro"]);
+  c.borrar();
+});
+
+test("solo el renglón 'Última revisión' es un sello; otros con 'revisión' se miran como texto", () => {
+  const c = armar({
+    "data/ciudades.js": UNA,
+    "data/prueba.js": 'window.CITY_DATA = { prueba: { places: [{ name: "Torre", cat: "ver" }], info: [' +
+      '{ t: "Revisión de seguridad", d: "Controles reforzados hasta el 20/12/2026." }, { t: "Última revisión", d: "1/12/2026" }] } };',
+    "../docs/fuentes-prueba.md": "Revisado el 15 de noviembre de 2026. Una errata: revisado el 1/1/2099.",
+  });
+  const r = P.revisarCiudad(c.app, "prueba", HOY);
+  assert.strictEqual(r.fechas.length, 1);
+  assert.deepStrictEqual(r.sellos.map(s => s.dias), [6]);
+  assert.deepStrictEqual(r.fuentes, { fecha: "15/11/2026", dias: 22 });
+  c.borrar();
+});
+
+test("un paso de plan sin lugar es una referencia rota", () => {
+  const c = armar({
+    "data/ciudades.js": UNA,
+    "data/prueba.js": 'window.CITY_DATA = { prueba: { places: [{ name: "Torre", cat: "ver" }], itineraries: [{ id: "dia", steps: [{ ref: "Torre" }, { t: "Almuerzo" }] }] } };',
+  });
+  assert.deepStrictEqual(P.revisarCiudad(c.app, "prueba", HOY).rotas, ["plan dia → (sin lugar)"]);
+  c.borrar();
+});
