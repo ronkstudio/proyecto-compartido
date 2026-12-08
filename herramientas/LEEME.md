@@ -18,3 +18,7 @@ Si `hoy.json` no está o tiene más de 3 días, la guía no muestra eventos de l
 ## Armar una ciudad (carpeta `ciudad/`)
 
 Scripts en Perl para armar una ciudad nueva: ubicaciones, traducciones, diccionarios, fotos y contraste de colores (tarjeta #208). Ver `ciudad/LEEME.md` y la skill `.claude/skills/crear-ciudad/SKILL.md`.
+
+## Tener las ciudades al día (tarjeta #382)
+
+`ciudad/pendientes.js` lista lo que hay que revisar en una ciudad: lugares que hace mucho no se revisan, fechas y reglas que vencen, avisos viejos. El agente `actualizador` (`.claude/agents/actualizador.md`) revisa una ciudad con esa lista, corrige con fuente y saca lo que cerró. Los pasos completos están en la skill `.claude/skills/actualizar-guia/SKILL.md`. Una tarea programada en la nube los corre sola (ver la decisión "Revisión automática de la guía" en el `README.md`).
