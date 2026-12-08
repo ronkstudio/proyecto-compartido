@@ -79,8 +79,11 @@ window.CITY_EXTRA.osaka = {
   /* Calendario: fechas leídas en Wikivoyage y Wikipedia el 8/12/2026 (docs/fuentes-osaka.md). */
   events: [
     { m: [3], when: "A mediados de marzo", icon: "🤼", name: "Torneo de sumo de primavera", desc: "Se hace en el gimnasio de la prefectura de Osaka, cerca de Namba." },
+    { m: [1], when: "9 y 10 de enero", icon: "🎍", name: "Toka-Ebisu", desc: "Fiesta en el santuario Imamiya Ebisu, para pedir un buen año de negocios." },
     { m: [3, 4], when: "Fines de marzo y principios de abril", icon: "🌸", name: "Cerezos en flor", desc: "Un clásico: el túnel de cerezos de la Casa de Moneda y el parque del castillo." },
+    { m: [6, 7], when: "Del 30 de junio al 2 de julio", icon: "🏮", name: "Aizen Matsuri", desc: "Festival del templo Shoman-in." },
     { m: [7], when: "24 y 25 de julio", icon: "⛵", name: "Tenjin Matsuri", desc: "Uno de los grandes festivales de Osaka: una procesión de barcos con faroles sobre el río." },
+    { m: [7, 8], when: "Del 30 de julio al 1 de agosto", icon: "⛩️", name: "Sumiyoshi Matsuri", desc: "Festival del santuario Sumiyoshi Taisha." },
     { m: [9, 10], when: "Septiembre y octubre", icon: "🏮", name: "Kishiwada Danjiri", desc: "Carros gigantes arrastrados por las calles de Kishiwada, cerca de Osaka." }
   ],
 

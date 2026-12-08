@@ -113,6 +113,7 @@ window.CITY_DATA.osaka = {
   emergencies: [
     { n: "110", t: "Policía" },
     { n: "119", t: "Ambulancia y bomberos" },
+    { n: "#9110", t: "Policía: consultas que no son urgentes y ayuda con traducción (en algunas zonas usa otro número)" },
     { n: "050-3816-2787", t: "Japan Visitor Hotline: ayuda para turistas en inglés, chino y coreano, todo el día" }
   ],
   safety: [
