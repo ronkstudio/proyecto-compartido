@@ -590,5 +590,11 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un mirador del edificio de la prefectura sobre la bahía, con vistas al puerto.": "湾に面した府庁の建物にある展望台で、港が見渡せます。",
 "Mirá en la web oficial si está abierto antes de ir.": "行く前に、開いているか公式サイトで確認しましょう。",
 "Un mirador al aire libre en lo alto de las torres gemelas de Umeda.": "梅田のツインタワーの最上部にある屋外の展望台。",
-"Al atardecer se ven las luces de la ciudad.": "夕暮れには街の明かりが見えます。"
+"Al atardecer se ven las luces de la ciudad.": "夕暮れには街の明かりが見えます。",
+"Castillo de Osaka ·": "大阪城 ·",
+"Bahía de Osaka ·": "大阪湾 ·",
+"Izakayas y noche": "居酒屋とナイトライフ",
+"Estación de Osaka ·": "大阪駅 ·",
+"Zona de Umeda ·": "梅田エリア ·",
+"Isla de Kansai ·": "関西空港島 ·"
 });

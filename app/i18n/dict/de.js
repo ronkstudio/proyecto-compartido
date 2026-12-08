@@ -2111,6 +2111,8 @@ window.I18N_FULL = {
 "Pekín": "Peking",
 "Pedí varios platos para compartir.": "Bestellt mehrere Gerichte zum Teilen.",
 "Tiendas y librerías": "Läden und Buchhandlungen",
+"Los pasaportes de Argentina, Brasil, Chile, Perú, Uruguay, España, Italia, Francia y otros países pueden entrar sin visa hasta 30 días, por turismo. China extendió esta regla hasta el 31 de diciembre de 2028: si viajás después, fijate si la volvieron a extender.": "Reisepässe aus Argentinien, Brasilien, Chile, Peru, Uruguay, Spanien, Italien, Frankreich und weiteren Ländern dürfen für bis zu 30 Tage visumfrei als Tourist einreisen. China hat diese Regel bis zum 31. Dezember 2028 verlängert: Wenn du später reist, prüfe, ob sie erneut verlängert wurde.",
+"Cocina francesa de autor en el Zhizhu Si, un templo de los hutongs restaurado, cerca de la Ciudad Prohibida, con estrella Michelin.": "Kreative französische Küche im Zhizhu Si, einem restaurierten Tempel in den Hutongs nahe der Verbotenen Stadt, mit Michelin-Stern.",
 "Casas de colores": "Bunte Häuser",
 "Greenwich": "Greenwich",
 "Chicos": "Kinder",

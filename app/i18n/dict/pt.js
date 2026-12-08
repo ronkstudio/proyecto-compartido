@@ -2118,6 +2118,8 @@ window.I18N_FULL = {
 "Pekín": "Pequim",
 "Pedí varios platos para compartir.": "Peça vários pratos para dividir.",
 "Tiendas y librerías": "Lojas e livrarias",
+"Los pasaportes de Argentina, Brasil, Chile, Perú, Uruguay, España, Italia, Francia y otros países pueden entrar sin visa hasta 30 días, por turismo. China extendió esta regla hasta el 31 de diciembre de 2028: si viajás después, fijate si la volvieron a extender.": "Os passaportes de Argentina, Brasil, Chile, Peru, Uruguai, Espanha, Itália, França e outros países podem entrar sem visto por até 30 dias, a turismo. A China prorrogou essa regra até 31 de dezembro de 2028: se viajar depois, verifique se foi prorrogada de novo.",
+"Cocina francesa de autor en el Zhizhu Si, un templo de los hutongs restaurado, cerca de la Ciudad Prohibida, con estrella Michelin.": "Cozinha francesa autoral no Zhizhu Si, um templo restaurado dos hutongs, perto da Cidade Proibida, com estrela Michelin.",
 "Casas de colores": "Casas coloridas",
 "Greenwich": "Greenwich",
 "Chicos": "Crianças",

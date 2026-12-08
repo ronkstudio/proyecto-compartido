@@ -876,7 +876,5 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Olla caliente de cordero en el barrio musulmán, con una fila larga de pekineses en la puerta.": "Feuertopf mit Lamm im muslimischen Viertel, mit einer langen Schlange von Pekingern vor der Tür.",
 "La calle del barrio musulmán, con panaderías, carnicerías y puestos de dulces y bocaditos.": "Die Straße des muslimischen Viertels, mit Bäckereien, Metzgereien und Ständen für Süßes und Snacks.",
 "Avisá antes si hay algo que no querés comer.": "Sag vorher Bescheid, wenn du etwas nicht essen möchtest.",
-"Mirar los cajones de hierbas ya vale la visita. No hace falta comprar nada para recorrerla.": "Schon die Kräuterschubladen lohnen den Besuch. Man muss nichts kaufen, um sich umzusehen.",
-"Los pasaportes de Argentina, Brasil, Chile, Perú, Uruguay, España, Italia, Francia y otros países pueden entrar sin visa hasta 30 días, por turismo. China extendió esta regla hasta el 31 de diciembre de 2028: si viajás después, fijate si la volvieron a extender.": "Reisepässe aus Argentinien, Brasilien, Chile, Peru, Uruguay, Spanien, Italien, Frankreich und weiteren Ländern dürfen für bis zu 30 Tage visumfrei als Tourist einreisen. China hat diese Regel bis zum 31. Dezember 2028 verlängert: Wenn du später reist, prüfe, ob sie erneut verlängert wurde.",
-"Cocina francesa de autor en el Zhizhu Si, un templo de los hutongs restaurado, cerca de la Ciudad Prohibida, con estrella Michelin.": "Kreative französische Küche im Zhizhu Si, einem restaurierten Tempel in den Hutongs nahe der Verbotenen Stadt, mit Michelin-Stern."
+"Mirar los cajones de hierbas ya vale la visita. No hace falta comprar nada para recorrerla.": "Schon die Kräuterschubladen lohnen den Besuch. Man muss nichts kaufen, um sich umzusehen."
 });

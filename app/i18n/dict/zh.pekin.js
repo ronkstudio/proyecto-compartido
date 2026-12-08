@@ -876,7 +876,5 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Olla caliente de cordero en el barrio musulmán, con una fila larga de pekineses en la puerta.": "牛街一带的涮羊肉火锅，门口常有北京人排长队。",
 "La calle del barrio musulmán, con panaderías, carnicerías y puestos de dulces y bocaditos.": "穆斯林聚居区的主街，有面食铺、肉铺和卖甜食小吃的摊位。",
 "Avisá antes si hay algo que no querés comer.": "如果有不想吃的东西，请提前告知。",
-"Mirar los cajones de hierbas ya vale la visita. No hace falta comprar nada para recorrerla.": "光是看看药材抽屉就值得一去。不买东西也可以逛。",
-"Los pasaportes de Argentina, Brasil, Chile, Perú, Uruguay, España, Italia, Francia y otros países pueden entrar sin visa hasta 30 días, por turismo. China extendió esta regla hasta el 31 de diciembre de 2028: si viajás después, fijate si la volvieron a extender.": "阿根廷、巴西、智利、秘鲁、乌拉圭、西班牙、意大利、法国等国护照可免签入境旅游，最长30天。中国已将该政策延长至2028年12月31日：之后出行请确认是否再次延期。",
-"Cocina francesa de autor en el Zhizhu Si, un templo de los hutongs restaurado, cerca de la Ciudad Prohibida, con estrella Michelin.": "位于故宫附近胡同里修复的智珠寺中的创意法餐，获米其林星级。"
+"Mirar los cajones de hierbas ya vale la visita. No hace falta comprar nada para recorrerla.": "光是看看药材抽屉就值得一去。不买东西也可以逛。"
 });

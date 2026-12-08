@@ -590,5 +590,11 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un mirador del edificio de la prefectura sobre la bahía, con vistas al puerto.": "Ein Aussichtspunkt im Präfekturgebäude an der Bucht, mit Blick auf den Hafen.",
 "Mirá en la web oficial si está abierto antes de ir.": "Schau vor dem Hingehen auf der offiziellen Website nach, ob es geöffnet ist.",
 "Un mirador al aire libre en lo alto de las torres gemelas de Umeda.": "Eine Aussichtsplattform unter freiem Himmel auf den Zwillingstürmen von Umeda.",
-"Al atardecer se ven las luces de la ciudad.": "Bei Sonnenuntergang sieht man die Lichter der Stadt."
+"Al atardecer se ven las luces de la ciudad.": "Bei Sonnenuntergang sieht man die Lichter der Stadt.",
+"Castillo de Osaka ·": "Burg Osaka ·",
+"Bahía de Osaka ·": "Bucht von Osaka ·",
+"Izakayas y noche": "Izakayas und Nachtleben",
+"Estación de Osaka ·": "Bahnhof Osaka ·",
+"Zona de Umeda ·": "Umeda-Viertel ·",
+"Isla de Kansai ·": "Insel Kansai ·"
 });
