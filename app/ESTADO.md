@@ -8,6 +8,7 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 
 ## Últimos cambios
 
+- 08/12 · #385 · El aviso de trabajo automático parado mira la tarjeta del lote de ciudades abierto (antes solo #271, ya cerrada, y no avisaba).
 - 08/12 · #382 · Revisión automática de la guía: lista de pendientes (`herramientas/ciudad/pendientes.js`), agente `actualizador` y skill `actualizar-guia`, en la nube lunes, miércoles y viernes. Prueba en Pekín: el ingreso sin visa, extendido al 31/12/2028; 4 lugares corregidos y 4 sacados por cierre, con fuente.
 - 06/12 · #378 · Cancún, ciudad 33: 205 lugares con Playa del Carmen, Cozumel, Tulum y excursiones, ferries a las islas, 28 fotos, identidad e intro propias y 8 idiomas.
 - 06/12 · #376 · Atenas, repaso: policía turística 1571, ubicación de una audioguía y fuentes completas; pruebas en claro y oscuro. Después: fichas contrastadas con sus fuentes y corregida la del lago de Vouliagmeni.
@@ -17,7 +18,6 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 - 06/12 · #368 · Florencia, ciudad 30: 212 lugares, tranvías T1 y T2, 76 fotos, identidad e intro propias y 8 idiomas.
 - 05/12 · #365 · Miami: direcciones revisadas contra el mapa, el estadio de Fort Lauderdale con su nombre actual, dos lugares más de precio alto y el término local de los kioscos.
 - 05/12 · #363 · Miami, ciudad 29: 200 lugares, Metrorail y Metromover, consulados, 57 fotos, identidad e intro propias y 8 idiomas. Quedan niveles de precio sin completar en noche, entretenimiento y excursiones (revisado en #365).
-- 04/12 · #359 · Buenos Aires: 9 lugares más para completar niveles de precio (calles para salir de noche, talabarterías y casas de cuero, una vinería y una casa de huéspedes). Con esto se completa el plan de precios en las 14 ciudades; quedan niveles anotados sin completar por falta de fuente.
 
 ## Decidido
 
