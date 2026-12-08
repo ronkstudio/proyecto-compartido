@@ -4,7 +4,8 @@
 
    De dónde salen los datos (revisados el 26/11/2026; detalle en docs/fuentes-pekin.md):
    english.beijing.gov.cn (metro con tarjetas del exterior, línea 12345 en 8 idiomas, devolución de impuestos, GO BEIJING),
-   avisos de las embajadas chinas del 4/11/2025 (ingreso sin visa hasta el 31/12/2026), nia.gov.cn (tránsito de 240 horas)
+   aviso del Ministerio de Relaciones Exteriores y nia.gov.cn del 1/12/2026 (ingreso sin visa extendido hasta el 31/12/2028,
+   leído el 7/12/2026), nia.gov.cn (tránsito de 240 horas)
    y OpenStreetMap (líneas y estaciones del metro). Sin precios ni horarios exactos: cambian seguido. */
 window.CITY_DATA = window.CITY_DATA || {};
 window.CITY_DATA.pekin = {
@@ -187,7 +188,7 @@ window.CITY_DATA.pekin = {
   /* ───────────── INFO PRÁCTICA ───────────── */
   practical: [
     { icon: "🛂", title: "Para entrar a China", items: [
-      { t: "Sin visa, por ahora", d: "Los pasaportes de Argentina, Brasil, Chile, Perú, Uruguay, España, Italia, Francia y otros países pueden entrar sin visa hasta 30 días, por turismo. China anunció esta regla hasta el 31 de diciembre de 2026: si viajás después, fijate si la extendieron." },
+      { t: "Sin visa, por ahora", d: "Los pasaportes de Argentina, Brasil, Chile, Perú, Uruguay, España, Italia, Francia y otros países pueden entrar sin visa hasta 30 días, por turismo. China extendió esta regla hasta el 31 de diciembre de 2028: si viajás después, fijate si la volvieron a extender." },
       { t: "Tránsito de 240 horas", d: "Si seguís viaje a un tercer país, muchas nacionalidades pueden quedarse hasta 10 días sin visa en Pekín, Tianjin y Hebei. Se pide al llegar, con el pasaje de salida." },
       { t: "Otros países", d: "Si tu país no está en la lista, necesitás visa: consultá en la embajada o el consulado de China." },
       { t: "Antes de volar", d: "Completá la tarjeta de llegada por internet en la web oficial de inmigración de China: ahorra tiempo en el aeropuerto." }
