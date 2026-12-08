@@ -51,6 +51,13 @@ window.CITY_ZONES.sanpablo = {
     { icon: "🗺️", name: "Visite São Paulo", desc: "La web oficial de turismo de la ciudad.", href: "https://www.visitesaopaulo.com/" },
     { icon: "🚇", name: "Metro de San Pablo", desc: "Líneas, estado del servicio y avisos.", href: "https://www.metro.sp.gov.br/" },
     { icon: "💊", name: "Farmacias", desc: "Farmacias cerca, en el mapa.", href: "https://www.google.com/maps/search/?api=1&query=farmacia+S%C3%A3o+Paulo" },
+    { icon: "🛂", name: "Consulado de Chile", desc: "Buscalo en el mapa y confirmá la dirección y los días de atención en su web oficial.", href: "https://www.google.com/maps/search/?api=1&query=consulado+Chile+S%C3%A3o+Paulo" },
+    { icon: "🛂", name: "Consulado de Colombia", desc: "Buscalo en el mapa y confirmá la dirección y los días de atención en su web oficial.", href: "https://www.google.com/maps/search/?api=1&query=consulado+Colombia+S%C3%A3o+Paulo" },
+    { icon: "🛂", name: "Consulado de España", desc: "Buscalo en el mapa y confirmá la dirección y los días de atención en su web oficial.", href: "https://www.google.com/maps/search/?api=1&query=consulado+Espa%C3%B1a+S%C3%A3o+Paulo" },
+    { icon: "🛂", name: "Consulado de Italia", desc: "Buscalo en el mapa y confirmá la dirección y los días de atención en su web oficial.", href: "https://www.google.com/maps/search/?api=1&query=consulado+Italia+S%C3%A3o+Paulo" },
+    { icon: "🛂", name: "Consulado de México", desc: "Buscalo en el mapa y confirmá la dirección y los días de atención en su web oficial.", href: "https://www.google.com/maps/search/?api=1&query=consulado+M%C3%A9xico+S%C3%A3o+Paulo" },
+    { icon: "🛂", name: "Consulado de Perú", desc: "Buscalo en el mapa y confirmá la dirección y los días de atención en su web oficial.", href: "https://www.google.com/maps/search/?api=1&query=consulado+Per%C3%BA+S%C3%A3o+Paulo" },
+    { icon: "🛂", name: "Consulado de Uruguay", desc: "Buscalo en el mapa y confirmá la dirección y los días de atención en su web oficial.", href: "https://www.google.com/maps/search/?api=1&query=consulado+Uruguay+S%C3%A3o+Paulo" },
     { icon: "🛂", name: "Encontrar mi consulado", desc: "Busca embajadas y consulados en el mapa.", href: "https://www.google.com/maps/search/?api=1&query=consulado+S%C3%A3o+Paulo" }
   ],
   nearby: [["💊", "Farmacia", "farmácia"], ["🏧", "Cajero", "caixa eletrônico"], ["🏪", "Almacén o kiosco", "mercadinho"], ["🛒", "Supermercado", "supermercado"], ["🥖", "Panadería", "padaria"], ["🧺", "Lavandería", "lavanderia"], ["🚻", "Baño", "banheiro público"]],
