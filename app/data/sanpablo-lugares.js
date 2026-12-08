@@ -115,15 +115,15 @@
     ["noche", "Bares y música en vivo", "Bar Salvador", "Ibirapuera y zona sur", "Alameda dos Anapurus 1488", 2, "Un bar con carta de tragos extensa y platos exclusivos, como chacinados artesanales y lasaña de berenjena.", "Se llena los viernes.", ["bar","tragos"]],
     ["noche", "Bares y música en vivo", "Elídio Bar", "Ipiranga y este", "Rua Isabel Dias 57", 1, "Un bar de italianos con ciento treinta tipos de bocados y decoración futbolera.", "Ideal para ver un partido.", ["bar","fútbol","bocados"]],
     ["noche", "Bares y música en vivo", "Jordão", "Ipiranga y este", "Rua Apucarana 1462", 1, "Un pub típico alemán con una de las mejores cervezas de la ciudad.", "Probá la cerveza de la casa.", ["pub","cerveza"]],
-    ["noche", "Discotecas y clubes", "Selva Club", "Avenida Paulista", "Rua Augusta 501", 3, "Un club de música electrónica en el corazón de la calle de la noche paulista.", "Se llena de madrugada.", ["club","electrónica"]],
-    ["noche", "Discotecas y clubes", "Tequilla's", "Liberdade y Bela Vista", "Rua da Glória 523", 3, "Mezcla de restaurante, karaoke y snooker, repleto los jueves y viernes.", "Conviene llegar entrada la noche.", ["karaoke","noche"]],
+    ["noche", "Calles y zonas de salida", "Selva Club", "Avenida Paulista", "Rua Augusta 501", 3, "Un club de música electrónica en el corazón de la calle de la noche paulista.", "Se llena de madrugada.", ["club","electrónica"]],
+    ["noche", "Calles y zonas de salida", "Tequilla's", "Liberdade y Bela Vista", "Rua da Glória 523", 3, "Mezcla de restaurante, karaoke y snooker, repleto los jueves y viernes.", "Conviene llegar entrada la noche.", ["karaoke","noche"]],
 
     /* ───────────── TOURS ───────────── */
-    ["tours", "Caminatas y visitas", "Paseo gratuito del TurisMetrô", "Centro histórico", "Metrô", 0, "Paseos de fin de semana por la ciudad, mayormente a pie y con algo de subte.", "Llevá algo de efectivo para los extras.", ["caminata","subte","gratis"]],
-    ["tours", "Caminatas y visitas", "Caminata nocturna São Paulo Night Walk", "Centro histórico", "Praça Ramos de Azevedo", 1, "Una caminata nocturna por el centro histórico organizada por ONGs de la ciudad.", "Es una buena forma de conocer el centro de noche con compañía.", ["caminata","noche","centro"]],
-    ["tours", "Caminatas y visitas", "Bicicletada de São Paulo", "Avenida Paulista", "Praça do Ciclista", 0, "Un paseo masivo en bici por la ciudad que sale al final de cada mes desde la Consolação.", "Llevá casco y luces.", ["bici","gratis","comunidad"]],
-    ["tours", "Paseos especiales", "Paseo en helicóptero (Campo de Marte)", "Fuera de San Pablo", "Avenida Olavo Fontoura 1078", 4, "Un vuelo guiado en helicóptero de unos treinta minutos para ver la ciudad desde arriba.", "Reservá con anticipación y fijate en la web oficial.", ["helicóptero","vistas","especial"]],
-    ["tours", "Paseos especiales", "Simba Safari (Zoológico)", "Ipiranga y este", "Avenida Miguel Estéfano 4241", 3, "Un recorrido en auto entre animales sueltos, dentro del zoológico.", "Es una de las actividades más pedidas con chicos.", ["safari","chicos","animales"]],
+    ["tours", "Caminatas y paseos", "Paseo gratuito del TurisMetrô", "Centro histórico", "Metrô", 0, "Paseos de fin de semana por la ciudad, mayormente a pie y con algo de subte.", "Llevá algo de efectivo para los extras.", ["caminata","subte","gratis"]],
+    ["tours", "Caminatas y paseos", "Caminata nocturna São Paulo Night Walk", "Centro histórico", "Praça Ramos de Azevedo", 1, "Una caminata nocturna por el centro histórico organizada por ONGs de la ciudad.", "Es una buena forma de conocer el centro de noche con compañía.", ["caminata","noche","centro"]],
+    ["tours", "Caminatas y paseos", "Bicicletada de São Paulo", "Avenida Paulista", "Praça do Ciclista", 0, "Un paseo masivo en bici por la ciudad que sale al final de cada mes desde la Consolação.", "Llevá casco y luces.", ["bici","gratis","comunidad"]],
+    ["tours", "Caminatas y paseos", "Paseo en helicóptero (Campo de Marte)", "Fuera de San Pablo", "Avenida Olavo Fontoura 1078", 4, "Un vuelo guiado en helicóptero de unos treinta minutos para ver la ciudad desde arriba.", "Reservá con anticipación y fijate en la web oficial.", ["helicóptero","vistas","especial"]],
+    ["tours", "Caminatas y paseos", "Simba Safari (Zoológico)", "Ipiranga y este", "Avenida Miguel Estéfano 4241", 3, "Un recorrido en auto entre animales sueltos, dentro del zoológico.", "Es una de las actividades más pedidas con chicos.", ["safari","chicos","animales"]],
 
     /* ───────────── ESCAPADAS ───────────── */
     ["escapadas", "Costa y playas", "Santos", "Fuera de San Pablo", "Santos", 1, "Una ciudad de estuario con el puerto más importante de Brasil, el equipo de Pelé y playas, a una hora aproximadamente.", "Evitá ir los viernes y vísperas de feriados por el tránsito.", ["playa","puerto","fútbol"]],
@@ -217,8 +217,8 @@
     ["deporte", "Estadios", "Allianz Parque (Nubank Parque)", "Fuera de San Pablo", "Barra Funda", 3, "Una arena multiuso, hogar del Palmeiras, que también recibe conciertos.", "Si hay partido, ir con la camiseta del local es lo más recomendable.", ["estadio","fútbol","conciertos"]],
     ["deporte", "Estadios", "Autódromo de Interlagos", "Fuera de San Pablo", "Cidade Dutra", 3, "Uno de los mejores y más importantes circuitos del mundo, sede del Gran Premio de Brasil.", "Fijate en el calendario de carreras.", ["automovilismo","circuito"]],
     ["deporte", "Estadios", "Estádio do Canindé", "Ipiranga y este", "Rua Comendador Nestor Pereira 33", 2, "El único estadio de primera división de la zona, junto a la estación Tietê.", "Mirá el calendario de partidos.", ["estadio","fútbol"]],
-    ["deporte", "Clubes y vuelos", "São Paulo Golf Club", "Ibirapuera y zona sur", "Praça Dom Francisco de Souza 540", 4, "El club de golf de San Pablo, fundado por inmigrantes británicos, con dieciocho hoyos.", "Se necesita ser socio de un club de golf.", ["golf","club"]],
-    ["deporte", "Clubes y vuelos", "Aeroclube de São Paulo", "Fuera de San Pablo", "Avenida Olavo Fontoura 650", 4, "Un club de aviación general con clases de piloto comercial.", "Preguntá por clases de prueba.", ["aviación","clases"]],
+    ["deporte", "Parques, bicis y paseos", "São Paulo Golf Club", "Ibirapuera y zona sur", "Praça Dom Francisco de Souza 540", 4, "El club de golf de San Pablo, fundado por inmigrantes británicos, con dieciocho hoyos.", "Se necesita ser socio de un club de golf.", ["golf","club"]],
+    ["deporte", "Parques, bicis y paseos", "Aeroclube de São Paulo", "Fuera de San Pablo", "Avenida Olavo Fontoura 650", 4, "Un club de aviación general con clases de piloto comercial.", "Preguntá por clases de prueba.", ["aviación","clases"]],
 
     /* ───────────── OCIO ───────────── */
     ["ocio", "Cines", "Cine Belas Artes", "Avenida Paulista", "Rua da Consolação 2423", 1, "Un cine de 1967, favorito de los cinéfilos por pasar películas difíciles de encontrar.", "Tiene funciones especiales de madrugada.", ["cine","clásico"]],
@@ -234,7 +234,7 @@
     ["ocio", "Centros culturales", "Centro Cultural Banco do Brasil", "Centro histórico", "Rua Álvares Penteado 112", 0, "Una excelente programación de arte, cine y teatro en el antiguo edificio del banco.", "Fijate en la cartelera del mes.", ["centro cultural","arte","gratis"]],
     ["ocio", "Centros culturales", "Centro Cultural São Paulo", "Liberdade y Bela Vista", "Rua Vergueiro 1000", 0, "Un centro cultural con biblioteca, cine y conciertos.", "Tiene eventos de duración limitada.", ["centro cultural","gratis"]],
     ["ocio", "Centros culturales", "Biblioteca Mário de Andrade", "Centro histórico", "Rua da Consolação 94", 0, "La biblioteca más grande de la ciudad, con millones de títulos.", "Sirve para ver el edificio y los espacios.", ["biblioteca","gratis"]],
-    ["ocio", "Parques de diversión", "Parque da Mônica", "Ibirapuera y zona sur", "Avenida das Nações Unidas 22540", 3, "Un parque cubierto de la Turma da Mônica, con unas veinte atracciones pensadas para chicos.", "Está dentro de un shopping.", ["chicos","parque temático"]]
+    ["ocio", "Centros culturales", "Parque da Mônica", "Ibirapuera y zona sur", "Avenida das Nações Unidas 22540", 3, "Un parque cubierto de la Turma da Mônica, con unas veinte atracciones pensadas para chicos.", "Está dentro de un shopping.", ["chicos","parque temático"]]
   ];
 
   /* Barrios que se ofrecen en el filtro de Explorar. */
