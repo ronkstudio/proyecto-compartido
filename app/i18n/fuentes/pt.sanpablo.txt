@@ -1,0 +1,804 @@
+1|São Paulo
+2|Uma metrópole de museus, comida do mundo todo e avenidas que não dormem
+3|Avenida Paulista, museus, parques, mirantes e bairros com história
+4|Pizza, sanduíche de mortadela, culinária japonesa, árabe e brasileira
+5|Bares, música ao vivo e ruas com vida até tarde
+6|Caminhadas pelo centro, arte de rua e passeios guiados
+7|Parques e cidades perto da cidade, para ir e voltar no dia
+8|Hostels e hotéis, com a Avenida Paulista como base
+9|Galerias, feiras, shoppings, mercadinhos e supermercados
+10|Futebol, parques para correr e ciclovias
+11|Teatros, cinemas, salas de concerto e programas com crianças
+12|O coração cultural e financeiro
+13|A avenida dos museus, centros culturais, cinemas e galerias, com a Rua Augusta e a Consolação a poucas quadras.
+14|A base mais cômoda: metrô na avenida e tudo a pé. É mais cara.
+15|História, teatros e muito movimento
+16|Sé, República, Luz e o Vale do Anhangabaú: catedral, teatro municipal, pinacoteca e o mercadão.
+17|Muito bem conectado, mas à noite convém se deslocar de táxi ou de app.
+18|Liberdade e Bela Vista
+19|Japão, Itália e ruas de comida
+20|O bairro japonês com sua feira de sábado e o Bixiga, de tradição italiana, com cantinas e teatros.
+21|Há hostels e hotéis baratos perto do metrô Liberdade.
+22|Ibirapuera e zona sul
+23|Parques e museus
+24|O parque Ibirapuera, com museus e pavilhões, e os bairros de Moema, Vila Mariana e Paraíso.
+25|Zona tranquila e verde, perto de Congonhas.
+26|Vila Madalena e Pinheiros
+27|Arte de rua, bares e música
+28|Becos com murais, galerias e bares para sair à noite, às margens do rio Pinheiros.
+29|A zona mais animada à noite; ideal se você quer sair a pé.
+30|Ipiranga e zona leste
+31|Independência, zoológico e bairros populares
+32|O Museu do Ipiranga e o Parque da Independência, o zoológico e o Brás, famoso por suas feiras de roupa.
+33|Visita-se no dia; dorme-se melhor no centro ou na Paulista.
+34|Fora de São Paulo
+35|Passeios a parques e cidades próximas.
+36|Volta-se para dormir na cidade.
+37|São Paulo em 1 dia
+38|São Paulo grátis
+39|Terminal Tietê, Luz, Sé, Liberdade, Paraíso e terminal Jabaquara
+40|Por toda a Avenida Paulista
+41|Consolação, Trianon-MASP, Brigadeiro e Paraíso
+42|De leste a oeste pelo centro
+43|Brás, Sé, República e terminal Barra Funda
+44|Do centro ao oeste
+45|República, Paulista, Faria Lima e Butantã
+46|Pela zona sul
+47|Santo Amaro, Eucaliptos (perto do Ibirapuera) e Chácara Klabin
+48|Do oeste ao noroeste
+49|Linha com horário reduzido: confirme antes de usar
+50|Bilhete Único
+51|É o cartão de transporte da cidade, com desconto ao combinar ônibus e trem. Os turistas só conseguem em uma loja da SPTrans, com o passaporte, então para poucos dias geralmente não vale a pena.
+52|Bilhete comum
+53|O metrô e os trens têm uma tarifa única para todo o sistema, e os ônibus também. Você pode trocar de linha sem pagar de novo enquanto não sair da estação.
+54|Algumas estações e ônibus aceitam cartão por aproximação: procure a placa ou a catraca com o símbolo.
+55|Metrô e trens
+56|Quatro linhas úteis
+57|A Azul (1), a Verde (2, pela Avenida Paulista), a Vermelha (3) e a Amarela (4) cobrem quase tudo o que é turístico.
+58|As linhas 7 a 13 são trens metropolitanos: são confiáveis, mas à noite as que vão para a periferia podem ser perigosas.
+59|Horário
+60|Funcionam da madrugada até perto da meia-noite. Depois, táxi ou app.
+61|Como usar
+62|A placa da frente diz o destino final e as laterais as avenidas principais. Os ônibus param de circular de madrugada, exceto o serviço noturno.
+63|Guarulhos (GRU)
+64|É o internacional, a uns 40 km do centro. Há ônibus que chegam ao metrô e a linha 13 de trem chega ao Brás, à Luz e à Barra Funda.
+65|Congonhas (CGH)
+66|Recebe voos dentro do Brasil e fica muito mais perto do centro. Chega-se de ônibus pela Avenida Paulista ou pelo monotrilho da linha 17.
+67|Há uma rede de ciclovias, sobretudo no centro e ao longo do rio Pinheiros. No metrô é permitido levar bicicleta em certos horários.
+68|A Avenida Paulista é plana e muito boa para caminhar. Cuidado nos cruzamentos: muitos carros não param nas faixas de pedestres sem semáforo.
+69|Não convém alugar: o trânsito é pesado e estacionar é caro. Táxi ou app são mais cômodos.
+70|DEATUR: delegacia especializada no atendimento ao turista, na rua Cantareira
+71|Zonas mais seguras
+72|A Avenida Paulista e suas ruas próximas têm muita gente e muito policiamento, e costumam ser mais seguras que o resto da cidade.
+73|O metrô é seguro. Os trens que vão para bairros distantes podem ser perigosos à noite.
+74|Celular e objetos de valor
+75|Há roubos de celular na rua, às vezes por crianças de bicicleta. Se precisar olhar o celular, entre em uma loja ou em um shopping.
+76|Não tire muito dinheiro nem use joias ou roupas chamativas.
+77|Use caixas eletrônicos dentro de shoppings ou em lugares com gente, principalmente à noite.
+78|Centro e à noite
+79|O centro histórico é muito bonito de dia, mas à noite e em ruas vazias convém evitá-lo ou ir de táxi ou de app.
+80|Evite caminhar sozinho em zonas desertas, e não fique esperando sozinho em um ponto de ônibus à noite.
+81|Golpes comuns na Paulista
+82|Alguém que pede dinheiro para crianças ou para o estudo de uma filha, ou que se oferece para medir sua pressão: diga “não, obrigado” e siga em frente.
+83|Não aceite ajuda de desconhecidos excessivamente simpáticos; prefira sempre um funcionário identificado.
+84|Futebol e tempestades
+85|Não use a camisa de um time em dia de jogo perto de torcedores rivais.
+86|De dezembro a março há tempestades fortes e enchentes: a Defesa Civil manda alertas para o celular.
+87|Real brasileiro (BRL), com centavos.
+88|São aceitos quase em todo lugar. Leve algum dinheiro em espécie para feiras e barracas pequenas.
+89|Em muitos restaurantes já vem somada uma porcentagem pelo serviço na conta: confira antes de deixar mais.
+90|Comer em São Paulo
+91|Há mais descendentes de italianos do que em qualquer cidade da Itália, a maior comunidade japonesa fora do Japão e forte presença árabe: come-se muito bem de tudo.
+92|Padarias
+93|As padarias são lugares para tomar café da manhã, almoçar e tomar algo; muitas abrem até muito tarde.
+94|De maio a agosto: dias secos e frescos.
+95|De novembro a fevereiro faz calor e há tempestades fortes, com chuva quase todos os dias.
+96|Garoa
+97|A cidade tem fama de garoa e o tempo muda muito no dia: leve um agasalho leve.
+98|Na cidade costuma ser de 127 V; quase todos os aparelhos novos aceitam as duas voltagens. Tomadas de três pinos redondos: leve adaptador.
+99|A água da torneira é potável na rede, mas muitos preferem beber água mineral ou filtrada.
+100|Fala-se português. Em hotéis, hostels e lugares turísticos costumam falar um pouco de inglês, e com o espanhol a gente se faz entender.
+101|A Avenida Paulista fecha para os carros aos domingos e se enche de gente, música e feirantes.
+102|Cumprimenta-se com um beijo na bochecha direita. Entre homens, um aperto de mão.
+103|É valorizada, embora por causa do trânsito se tolere algum atraso.
+104|Passaporte de São Paulo
+105|Marque os lugares que você conhece e ganhe selos: museus, pizza, bairro japonês, bares, explorador de bairros…
+106|Madrugada em São Paulo
+107|O que você procura? Paulista, museus, pizza, mercadão, Vila Madalena…
+108|Ex.: MASP, Parque Ibirapuera, Beco do Batman…
+109|Ex.: Avenida Paulista, Centro, Liberdade…
+110|Mercadão
+111|Até a Avenida Paulista
+112|Do aeroporto de Guarulhos (GRU)
+113|Do aeroporto de Congonhas (CGH)
+114|Guarulhos: como chegar à cidade
+115|Metrô de São Paulo
+116|CPTM: trens metropolitanos
+117|SPTrans: os ônibus
+118|Site oficial dos ônibus
+119|De Guarulhos, o jeito mais simples é um carro por app (Uber ou 99) no ponto de encontro sinalizado, ou um táxi da cooperativa oficial, que tem seu balcão do lado de fora do terminal.
+120|O ônibus até a estação de metrô e a linha 13 de trem são mais baratos, mas mais lentos e pouco cômodos com malas.
+121|Congonhas fica muito mais perto do centro: de lá até a Avenida Paulista é uma viagem curta de app.
+122|Metrô, trens, ônibus e apps
+123|SPTrans
+124|O metrô e os trens chegam a quase tudo o que é turístico; os ônibus servem para completar.
+125|Para se deslocar à noite ou a zonas sem metrô, melhor de app.
+126|Para se deslocar por São Paulo não é necessário: o trânsito é pesado, estacionar é caro e na cidade tudo se resolve com metrô e apps. Serve para sair, por exemplo, para o litoral ou para Campos do Jordão.
+127|Metrô de São Paulo: o serviço hoje
+128|Defesa Civil de São Paulo
+129|Alertas de tempestades e enchentes, sobretudo de dezembro a março.
+130|⭐ Destaques da semana. A agenda completa da cidade está no site oficial de turismo: confirme na página deles antes de ir.
+131|Virada Cultural (programação oficial)
+132|Governo de São Paulo: cultura e turismo
+133|São Paulo tem dois aeroportos principais: Guarulhos (GRU), o internacional, e Congonhas (CGH), de voos dentro do Brasil e muito mais perto do centro. Confira bem na sua passagem de qual deles sai o seu voo.
+134|🛬 Como sair do aeroporto de Guarulhos e chegar à sua hospedagem
+135|🚇 Como se deslocar de metrô, trem e ônibus
+136|📱 Como cuidar do celular na rua
+137|🌧️ O que fazer com as tempestades de verão
+138|Informação turística da Avenida Paulista
+139|Central de Informação Turística República
+140|1ª Delegacia de Polícia
+141|Para uma emergência, ligue para o 190.
+142|3ª Delegacia de Polícia
+143|Base Comunitária de Segurança
+144|Posto policial da Avenida Paulista
+145|Hospital Sírio-Libanês
+146|Para uma urgência médica, ligue para o 192 (SAMU).
+147|Hospital Santa Catarina
+148|Hospital das Clínicas (Universidade de São Paulo)
+149|Hospital Municipal Brigadeiro
+150|Hospital Alemão Oswaldo Cruz
+151|Hospital Beneficência Portuguesa
+152|Aeroporto de Congonhas (CGH)
+153|Aeroporto Internacional de Guarulhos (GRU)
+154|Estação Sé (metrô)
+155|Estação Luz (metrô e trens)
+156|Estação Palmeiras-Barra Funda
+157|Estação Paulista (metrô)
+158|Estação Júlio Prestes
+159|Visite São Paulo
+160|O site oficial de turismo da cidade.
+161|Metrô de São Paulo
+162|Linhas, estado do serviço e avisos.
+163|Procure no mapa e confirme o endereço e os dias de funcionamento no site oficial.
+164|Consulado do Peru
+165|3 museus e centros culturais
+166|Museus e centros culturais
+167|2 parques ou mirantes
+168|Rei da pizza
+169|3 lugares de pizza ou culinária italiana
+170|Pizza e culinária italiana
+171|Bairro japonês
+172|2 lugares de culinária japonesa
+173|Culinária japonesa e oriental
+174|Notívago
+175|3 bares com música
+176|Bares e música ao vivo
+177|Paulistano honorário
+178|Adaptador de tomada: na cidade costuma ser 127 V, confira se os seus carregadores aceitam essa voltagem
+179|Levar algum dinheiro em reais para feiras e barracas
+180|Comprar um eSIM de viagem ou um chip local
+181|Levar um casaco leve e uma capa de chuva: o tempo muda muito durante o dia
+182|Escolher como sair do aeroporto de Guarulhos: ônibus, trem ou carro com motorista
+183|Guardar os telefones de emergência
+184|Cuidar do celular na rua: melhor tirá-lo dentro de uma loja
+185|Paulista, Liberdade e Vila Madalena
+186|Centro, Ibirapuera e Ipiranga
+187|Entre o fim de fevereiro e março
+188|Feriado nacional: os desfiles das escolas de samba acontecem no sambódromo.
+189|Virada Cultural
+190|Uma maratona cultural gratuita de 24 horas, principalmente no centro histórico.
+191|Maio ou junho, no feriado de Corpus Christi
+192|Parada do Orgulho
+193|Uma das maiores do mundo, na Avenida Paulista.
+194|Festival do Japão
+195|O maior evento da comunidade japonesa da cidade: comida, lojas e espetáculos.
+196|Festival de inverno de Campos do Jordão
+197|Um festival de música clássica na serra, a cerca de duas horas da cidade.
+198|No segundo semestre
+199|Bienal de Arte
+200|Uma grande exposição de arte com artistas do Brasil e do mundo, no pavilhão do parque Ibirapuera.
+201|Grande Prêmio do Brasil de Fórmula 1
+202|É disputado no autódromo de Interlagos, na zona sul.
+203|Padaria
+204|Uma padaria onde também se toma café da manhã e se almoça.
+205|Um grande armazém e supermercado.
+206|Farmácia
+207|Banheiro
+208|Conta
+209|A conta.
+210|Ligue para o 192 (ambulância).
+211|O museu de arte mais conhecido da cidade, em um edifício suspenso sobre colunas vermelhas, com obras do Renascimento até hoje.
+212|Nos dias de entrada gratuita fica lotado: confira o site oficial.
+213|Ruas, praças e bairros
+214|A avenida símbolo de São Paulo: museus, centros culturais, galerias, cinemas e arranha-céus em uma linha reta de menos de três quilômetros.
+215|Aos domingos fecha o trânsito para os carros e se enche de artistas de rua e barracas.
+216|Um pequeno parque de 1892 na Paulista, com jardim inglês, mata atlântica e paisagismo de Burle Marx.
+217|Fica bem em frente ao MASP: serve para descansar entre museus.
+218|Um casarão de 1935 transformado em centro cultural de poesia e literatura, com um jardim de rosas e um café.
+219|É uma das poucas casas antigas que restam na Paulista.
+220|poesia
+221|Um museu de acervo de fotografia e arte, com boas vistas da avenida dos andares de cima.
+222|Tem um restaurante lá dentro para almoçar depois da visita.
+223|Um centro sobre a arte e a cultura do Japão, com mostras que mudam, um café e uma biblioteca.
+224|Combina bem com uma tarde na Liberdade.
+225|Um centro dedicado à cultura da Coreia, com biblioteca e atividades.
+226|Ideal se você gosta de cinema ou música coreana.
+227|Coreia
+228|O edifício em forma de pirâmide da federação das indústrias do estado, com exposições e espetáculos.
+229|Confira a programação antes de ir: ela muda sempre.
+230|Um grande centro cultural com exposições e espetáculos; entre as permanentes, uma de arte do Brasil e outra sobre a história da moeda.
+231|Serve para uma hora de chuva.
+232|Um centro de arte em um edifício projetado por Ruy Ohtake, com mostras de artistas brasileiros e internacionais.
+233|O edifício é colorido e vale uma foto mesmo que você não entre.
+234|Um museu sobre a casa brasileira, a arquitetura e o design, em uma chácara da zona oeste.
+235|Confira no site oficial a situação atual das visitas.
+236|Um beco da Vila Madalena coberto de murais, o ponto mais famoso da arte de rua da cidade.
+237|Os murais mudam: o melhor é passar de dia e continuar caminhando pelo bairro.
+238|Um bairro boêmio de ruas íngremes, galerias, murais e muitos bares, perto do rio Pinheiros.
+239|De dia se percorre bem a pé; à noite convém voltar de táxi ou aplicativo.
+240|O parque mais visitado da cidade: trilhas, lagos, bosque, ciclovias e vários museus e pavilhões de Niemeyer.
+241|Alugam-se bicicletas no parque; aos domingos fica cheio de famílias.
+242|Um pavilhão de Niemeyer em forma de disco voador, que abriga mostras temporárias.
+243|Vê-se de longe no parque; a entrada é só para as mostras.
+244|Niemeyer
+245|Conta a história dos africanos no Brasil e sua influência na cultura, com objetos e documentos muito fortes.
+246|Reserve tempo: o acervo é grande.
+247|cultura afro
+248|Uma casa de estilo japonês dentro do parque, inspirada em uma vila imperial de Quioto.
+249|Visita-se em poucos dias da semana: confira no site oficial.
+250|Um dos museus de arte contemporânea mais importantes da América Latina, com uma bela vista da cidade lá de cima.
+251|Combina com o parque, que fica do outro lado da avenida.
+252|O museu do artista modernista Lasar Segall, com mostras e cursos de arte.
+253|Fica em uma casa tranquila, longe do circuito turístico.
+254|Uma escultura gigante de Brecheret em homenagem aos bandeirantes, os exploradores do estado.
+255|Fica junto à entrada do parque.
+256|O parque onde foi proclamada a independência do Brasil, com jardins e o Museu do Ipiranga.
+257|Combina-se com o museu em uma mesma manhã.
+258|O museu histórico mais importante da cidade, sobre a sociedade brasileira e a independência, em um palácio eclético.
+259|Reserve a manhã: tem muitas salas.
+260|O edifício onde chegavam os imigrantes entre 1887 e 1978; conta como a cidade se formou.
+261|Fica perto da estação Brás.
+262|O maior zoológico do Brasil, com milhares de animais e um percurso de carro entre animais soltos (Simba Safari).
+263|Precisa de meio dia; ideal com crianças.
+264|Um jardim botânico com lagos, plantas e aves, muito bom para caminhar ou fazer um piquenique.
+265|Fica colado ao zoológico: podem ser combinados.
+266|O maior oceanário da América do Sul, com um milhão de litros de água do mar e centenas de espécies.
+267|É uma boa opção para dias de chuva.
+268|Um parque de natureza com exposições científicas e um telescópio.
+269|Fica perto do zoológico e do jardim botânico.
+270|A praça central da cidade, com a catedral de quatorze torres de estilo gótico e renascentista.
+271|O centro é muito movimentado: cuide dos seus pertences.
+272|Um mosteiro do século XVII onde ainda se canta gregoriano; os monges têm uma padaria.
+273|Experimente o pão dos monges.
+274|Um grande bulevar com jardins e esculturas, cercado pelos edifícios mais altos do centro.
+275|É um bom ponto para começar um passeio a pé pelo centro.
+276|Um teatro de 1911 onde aconteceu a Semana de Arte Moderna de 1922, hoje sede de ópera e música clássica.
+277|Confira a programação de ópera e balé; o edifício é uma joia.
+278|O edifício residencial em forma de S de Niemeyer, um dos maiores da América Latina.
+279|Vê-se bem da rua; confira as visitas guiadas.
+280|O antigo edifício do banco Banespa, com um mirante no alto de onde se vê como a cidade se estende.
+281|Leve documento de identidade: pedem na entrada.
+282|O museu de arte mais antigo da cidade, com um grande acervo de pintura e escultura e exposições temporárias.
+283|Fica em frente ao Jardim da Luz, ideal para depois.
+284|O parque junto à estação Luz, um lugar de passeio há mais de um século.
+285|Combina com a Pinacoteca e o Museu da Língua.
+286|Um museu interativo sobre a língua portuguesa e seus sotaques e dialetos.
+287|Fica na estação Luz: faz-se a pé junto com a Pinacoteca.
+288|Um museu sobre quem resistiu à ditadura militar, no antigo edifício que foi uma prisão política.
+289|É um tema duro: reserve tempo para a visita.
+290|Uma coleção de imagens religiosas em um antigo convento, onde se preparavam as pílulas de Frei Galvão.
+291|Pode ser combinado com a Estação da Luz.
+292|arte sacra
+293|O lugar onde São Paulo foi fundada em 1554, com pinturas e documentos históricos.
+294|É o ponto de partida da história da cidade.
+295|fundação
+296|Uma das estações de trem mais importantes da cidade, com um grande hall de entrada.
+297|Pode-se entrar sem viajar: é muito fotogênica.
+298|Um museu interativo de ciências no antigo Palácio das Indústrias, muito bom para ir com crianças.
+299|Reserve meia manhã; há atividades para todas as idades.
+300|Um dos edifícios mais altos da cidade, com um restaurante e mirante no alto com vista de 360 graus.
+301|Convém reservar para ir ao entardecer.
+302|O museu do futebol brasileiro, dentro do estádio art déco do Pacaembu, inaugurado em 1940.
+303|É muito bom para os torcedores de futebol.
+304|Um conjunto de Niemeyer em homenagem à integração da América Latina, com praças, esculturas e espaços culturais.
+305|Fica no oeste, perto da estação Barra Funda.
+306|O bairro japonês de São Paulo, com lanternas vermelhas, lojas, restaurantes e a feira de fim de semana.
+307|No fim de semana a feira de comida da praça é o melhor.
+308|O centro cultural da comunidade japonesa, com museu e atividades.
+309|Confira no site oficial o que está em cartaz.
+310|O bairro da tradição italiana: cantinas, teatros e a feira de antiguidades da praça Dom Orione.
+311|Ideal para almoçar massa num domingo.
+312|Sanduíches e comida rápida
+313|O Mercadão: um mercado de cores e sabores, famoso pelo sanduíche de mortadela e pelos pastéis de bacalhau.
+314|Chegue cedo para evitar as filas.
+315|Um clássico desde 1922, onde nasceu o bauru: um sanduíche com rosbife, tomate e queijo derretido.
+316|Experimente o bauru clássico.
+317|Um bar aberto o dia todo, famoso pelo sanduíche de pernil, um clássico de jornalistas e estudantes.
+318|Fica lotado à noite depois do teatro.
+319|Choripanes e sanduíches de porco com ingredientes pouco comuns, em um ambiente jovem.
+320|Há opções doces diferentes, como sorvete com torresmo.
+321|Uma hamburgueria de 1969 com sanduíches variados, vitaminas e buffet.
+322|Serve bem para um almoço informal.
+323|Uma hamburgueria das antigas, com cardápio simples e sem complicação.
+324|Fora do circuito turístico, para um almoço rápido.
+325|Padarias e petiscos
+326|Uma padaria aberta o dia todo com grande variedade de pães e doces, e um restaurante lá dentro.
+327|Serve para tomar café da manhã ou jantar tarde.
+328|Fatias de pizza doce e salgada com sabores originais, como shimeji.
+329|Abre até tarde: serve para depois de sair.
+330|fatia
+331|Muitas variedades de empadas, tortinhas de massa quebradiça e outros petiscos.
+332|Experimente um de cada sabor para compartilhar.
+333|Uma pastelaria de pastéis fritos em funcionamento desde 1967, bem crocantes e recheados.
+334|Peça um de queijo e outro de carne.
+335|Yokoyama, Avenida Doutor Altino Arantes 352, São Paulo
+336|Sucos de frutas frescos, baratos e com muitas opções.
+337|Peça um suco de fruta tropical que você não conheça.
+338|Um clássico da herança árabe da cidade: carne com legumes no pão sírio.
+339|Costuma ser muito mais barato do que em outras regiões.
+340|Espetinhos de frango, carne e queijo, que podem ser acompanhados de onigiri; o lugar é administrado por uma família japonesa.
+341|Peça espetinhos para dividir.
+342|Uma casa de lámen típica, onde se ouve o barulho de macarrão sendo sorvido, com gyozas muito boas.
+343|É o lugar mais autêntico da região japonesa.
+344|Comida brasileira com toques japoneses, e também yakisoba.
+345|Peça o prato do dia.
+346|brasileira
+347|Um restaurante japonês com cardápio extenso: experimente as ostras fritas ou o yosenabe, um cozido de peixe e legumes.
+348|É um izakaya confortável para dividir os pratos.
+349|Um restaurante estilo refeitório, muito popular entre os trabalhadores da região, com filas e autosserviço.
+350|É para quem não quer se sentir turista.
+351|Um restaurante chinês com um enorme cardápio de macarrão, onde o cozinheiro estica o macarrão à vista de todos.
+352|Peça o yakisoba de frutos do mar.
+353|Um restaurante de cozinha cantonesa com porções generosas; é difícil se comunicar, mas a comida compensa.
+354|Leve o tradutor do celular.
+355|cantonesa
+356|Um sushi de alto nível, que serve ostras frescas.
+357|Veja no site oficial como reservar.
+358|Um dos primeiros restaurantes japoneses com rodízio da cidade.
+359|É à vontade: vá com fome.
+360|rodízio
+361|Matsuya, Rua Leandro Dupret 848, São Paulo
+362|Um restaurante indiano autêntico, com opções de cordeiro, frango e legumes.
+363|Uma boa opção diferente da comida de sempre.
+364|Cozinha italiana em um ambiente rústico, com música ao vivo nos fins de semana.
+365|Um restaurante italiano tradicional da Praça do Arouche, aberto desde 1951.
+366|Fica em uma região com muita vida noturna.
+367|Uma das cantinas italianas mais tradicionais da cidade; famosa pelo polpetone recheado de muçarela.
+368|Peça o polpetone.
+369|Um restaurante italiano muito popular, onde cada prato serve duas pessoas.
+370|Tem muita procura nos horários de pico: reserve ou vá cedo.
+371|Pizza ao estilo italiano, com jardim decorado e carta de bebidas longa.
+372|Peça uma mesa no jardim.
+373|Uma pizzaria com rodízio e sabores pouco comuns, como bacalhau ou camarão.
+374|Experimente os sabores mais diferentes.
+375|Cozinha brasileira e de autor
+376|Um clássico do chef Rodrigo Oliveira, com distinção Bib Gourmand, em ambiente informal; cozinha do Nordeste.
+377|Chegue cedo: forma fila.
+378|Um lugar de sempre, famoso pelo beirute, um sanduíche de pão sírio com carne e queijo adaptado ao paladar brasileiro.
+379|Peça o beirute.
+380|Cozinha baiana e mineira com toques internacionais, dentro do prédio do MASP.
+381|É um bom lugar para almoçar depois do museu.
+382|A Baianeira, Avenida Paulista 1510, São Paulo
+383|Cozinha brasileira moderna dentro do Instituto Moreira Salles, com menus de vários tempos.
+384|É uma opção agradável para um almoço tranquilo.
+385|Um restaurante elegante com foco em carnes e massas.
+386|Um bom lugar para um jantar especial.
+387|Um pequeno e aconchegante restaurante francês do chef Erick Jacquin, conhecido da televisão brasileira.
+388|Um restaurante iluminado com menu internacional, do Peru à Itália e à Tailândia.
+389|É uma opção para quem não quer decidir uma cozinha.
+390|Carlota, Rua Sergipe 753, São Paulo
+391|Um bistrô francês aconchegante com pratos clássicos como steak tartare e mexilhões com batatas fritas.
+392|Serve para um jantar tranquilo.
+393|Um bistrô francês com cartazes antigos, com strudel de cereja e cordeiro assado.
+394|Fica no Arouche, uma região com vida noturna.
+395|O templo da carne do chef Marcos Bassi, uma das churrascarias mais famosas da cidade.
+396|Tem que ir com fome.
+397|Cozinha italiana de alto nível com vista de 360 graus da cidade, no último andar de um prédio emblemático.
+398|Reserve para a hora do pôr do sol.
+399|Um restaurante e bar dedicado ao porco, com experimentos como temaki de porco cru e grande variedade de bebidas.
+400|O restaurante do terraço do Hotel Unique, com cozinha de fusão e vista noturna para o Ibirapuera.
+401|Serve para um jantar com vista.
+402|Ruas e regiões para sair
+403|Uma das regiões de balada mais animadas de São Paulo, do centro em direção à Paulista.
+404|Leve só o necessário e cuide do celular.
+405|Rua Augusta, São Paulo
+406|Uma das regiões com mais bares por quarteirão, ideal para ir a pé de bar em bar.
+407|Volte de táxi ou aplicativo, não a pé.
+408|Ruas de bares e vida noturna, com muita agitação gay.
+409|Ficam cheias nos fins de semana.
+410|LGBT
+411|Um bar tradicional dos anos 1920, um dos melhores para música ao vivo e samba.
+412|Às quintas e aos domingos costuma ter samba.
+413|Um bar de 1940 com o chope servido com três dedos de colarinho; sempre lotado.
+414|Peça o chope.
+415|Um lugar de jazz e blues com ar de outra época, com balcões de mármore e sacadas antigas.
+416|Boa opção para ouvir música no Bixiga.
+417|Um bar intimista com repertório de jazz e blues ao vivo.
+418|Cobra-se couvert artístico, salvo em dias específicos.
+419|Um bar à moda antiga com vista para o movimento da avenida, sempre cheio nos fins de semana.
+420|Abre o dia todo.
+421|Cerveja ao estilo alemão em copos grandes e bons petiscos.
+422|Ideal para depois do trabalho.
+423|Um bar especializado em cerveja e petiscos tradicionais.
+424|Peça os bolinhos.
+425|Um clássico de Moema, conhecido pelos petiscos e pelas caipirinhas.
+426|Experimente a caipirinha da casa.
+427|Um bar com carta de drinques extensa e pratos exclusivos, como frios artesanais e lasanha de berinjela.
+428|Fica lotado às sextas.
+429|Um bar de italianos com cento e trinta tipos de petiscos e decoração de futebol.
+430|Ideal para ver um jogo.
+431|Elídio Bar, Rua Isabel Dias 57, São Paulo
+432|Um pub alemão típico com uma das melhores cervejas da cidade.
+433|Experimente a cerveja da casa.
+434|Um clube de música eletrônica no coração da rua da noite paulistana.
+435|Lota de madrugada.
+436|Mistura de restaurante, karaokê e sinuca, lotado às quintas e sextas.
+437|Convém chegar mais tarde da noite.
+438|Caminhadas e passeios
+439|Passeios de fim de semana pela cidade, principalmente a pé e com um pouco de metrô.
+440|Leve um pouco de dinheiro em espécie para extras.
+441|Uma caminhada noturna pelo centro histórico organizada por ONGs da cidade.
+442|É uma boa forma de conhecer o centro à noite acompanhado.
+443|Um passeio de bicicleta em massa pela cidade, que sai no fim de cada mês da Consolação.
+444|Leve capacete e luzes.
+445|Um voo guiado de helicóptero de cerca de trinta minutos para ver a cidade do alto.
+446|Reserve com antecedência e confira o site oficial.
+447|Um passeio de carro entre animais soltos, dentro do zoológico.
+448|É uma das atividades mais pedidas com crianças.
+449|Litoral e praias
+450|Uma cidade de estuário com o porto mais importante do Brasil, o time do Pelé e praias, a cerca de uma hora.
+451|Evite ir às sextas e vésperas de feriado por causa do trânsito.
+452|Santos, São Paulo, Brasil
+453|Um balneário onde muitos paulistas têm casa de praia, com muita gente no verão.
+454|Em dezembro e janeiro fica lotado.
+455|Uma cidade de praia com festivais japoneses, italianos e indígenas durante o ano.
+456|Há uma cachoeira no caminho de descida.
+457|Bertioga, São Paulo, Brasil
+458|Praias rústicas com vida noturna de primeira; Maresias é uma das mais famosas.
+459|Chega-se em cerca de duas horas e meia.
+460|Maresias, São Sebastião, São Paulo, Brasil
+461|Praias lindas e natureza bem preservada, com bom surfe.
+462|É melhor dormir pelo menos uma noite.
+463|Um arquipélago de praias selvagens e ecoturismo, que só se alcança de balsa a partir de São Sebastião.
+464|Convém dormir uma ou duas noites.
+465|Ilhabela, São Paulo, Brasil
+466|Cidades e vilas próximas
+467|Uma cidade conhecida pelos seus artistas, com artesanato, móveis e lojas simpáticas.
+468|A feira de artesanato é nos fins de semana.
+469|Uma cidade com centro histórico colonial e fortes tradições religiosas.
+470|Dá para fazer em meio dia.
+471|Uma vila ferroviária construída pelos ingleses, com ecoturismo nos arredores.
+472|Em dias de neblina é muito fotogênica.
+473|Uma cidade histórica berço da República, com o tema das coisas gigantes.
+474|Dá para fazer em um dia.
+475|Itu, São Paulo, Brasil
+476|Um destino de enoturismo, também com construções históricas e natureza.
+477|Ideal para um dia de vinícolas.
+478|São Roque, São Paulo, Brasil
+479|Uma cidade de montanha a cerca de mil e seiscentos metros, com festival de música clássica no inverno.
+480|Melhor ficar para dormir.
+481|Uma das maiores florestas urbanas do mundo, com trilhas pela Mata Atlântica.
+482|Uma pedra com vista panorâmica da cidade, a que se chega por trilhas curtas.
+483|É melhor ir de manhã.
+484|Um parque de mata às portas da Cantareira, ideal para passear.
+485|Serve para meio dia de natureza.
+486|O segundo maior parque da cidade, com áreas de lazer e áreas verdes.
+487|Fica longe do centro: vá de metrô e ônibus.
+488|Um hostel perto do MASP com café da manhã e itens de higiene incluídos.
+489|Se estiver lotado, tem outra unidade a dez minutos a pé.
+490|Paulista
+491|Um hostel simples e confortável com café da manhã e wi-fi grátis.
+492|Fica em uma região com muitos restaurantes.
+493|Camas com cortinas e armários com chave, perto da estação Paraíso.
+494|Boa ligação de metrô com a Paulista.
+495|Um hostel com jardim e uma árvore enorme, com quartos privados e wi-fi.
+496|Fica perto do aeroporto de Congonhas.
+497|Um hostel confortável com muitos serviços, embora alguns tenham custo extra.
+498|Zen Garden Hostel, Rua Joaquim de Almeida 323, São Paulo
+499|Uma pousada com ar mediterrâneo perto do metrô Brigadeiro, em um bairro seguro e tranquilo.
+500|Tem quartos privados de vários tamanhos.
+501|Um hotel simples e confortável perto do metrô Brigadeiro, com ar-condicionado e wi-fi.
+502|Dá para chegar à Paulista a pé.
+503|Um hotel limpo e com bom atendimento, a três quadras do metrô Liberdade.
+504|Peça um andar alto: a rua é barulhenta.
+505|Um hotel padrão, limpo e amplo, em frente a uma das saídas do metrô.
+506|Cômodo para quem quer viver o bairro japonês.
+507|Quartos de vários tamanhos, com kit de café da manhã para levar e desconto em um restaurante próximo.
+508|Fica perto do metrô Paraíso.
+509|Um hotel com trezentos quartos; o café da manhã é cobrado à parte.
+510|Boa opção de rede para um orçamento apertado.
+511|Uma casa com jardim e seis suítes, com café da manhã e árvores frutíferas.
+512|É uma opção tranquila e charmosa.
+513|O ibis de sempre, na Paulista e perto do metrô Consolação.
+514|É a maneira mais econômica de dormir na avenida.
+515|Um hotel bem decorado e confortável, com wifi e café da manhã incluídos.
+516|Fica perto do metrô Marechal Deodoro.
+517|O hotel mais elegante da Liberdade, sem chegar a ser extravagante.
+518|Ideal para viver o bairro japonês.
+519|Quartos sólidos com café da manhã completo incluído, perto da estação República.
+520|O estacionamento é cobrado à parte.
+521|Um hotel em uma das regiões com mais vida noturna, com restaurante buffet.
+522|Se você procura silêncio, peça um quarto alto.
+523|Quartos amplos, spa, academia e interior moderno; o exterior também tem charme.
+524|Reserve com antecedência na temporada.
+525|Um hotel boutique de estilo europeu com restaurante, spa e piscina coberta.
+526|Pensado para escapadas românticas.
+527|O hotel da rede Hilton na Paulista, com restaurante, piscinas e quartos acessíveis.
+528|Aceita animais de estimação.
+529|Quartos decorados com papel de parede de arte europeia clássica, com piscinas, restaurante e bar.
+530|Inclui café da manhã.
+531|Um hotel de design em forma de barco, famoso pela arquitetura ousada e pelo terraço.
+532|Suba ao terraço ao pôr do sol.
+533|Um hotel completo, com academia, lavanderia e quartos para não fumantes.
+534|O wifi é cobrado à parte.
+535|Uma feira de artesanato e antiguidades que funciona desde 1979, aos domingos sob o MASP.
+536|Funciona principalmente aos domingos.
+537|A feira de artesanato mais tradicional da cidade, desde 1956, com cerca de oitocentas barracas.
+538|Visita-se nos fins de semana.
+539|Uma feira de antiguidades com móveis, livros e discos, rodeada de cantinas italianas.
+540|Almoce no bairro.
+541|Uma feira de fim de semana com comida asiática, como guioza e takoyaki, e acarajé baiano.
+542|Ideal para comer e comprar lembranças.
+543|A região de atacado mais famosa do Brasil, com fantasias, acessórios e utensílios de cozinha.
+544|Fica lotada; pechinche com cuidado.
+545|Uma rua de roupas, principalmente femininas, com oficinas e fábricas nos arredores.
+546|Costuma ser mais barato comprando várias peças.
+547|Centros e galerias
+548|Uma galeria de música de todos os estilos: discos, roupas e lojas de rock.
+549|Um clássico para fãs de música.
+550|Um shopping com a maior praça de alimentação da avenida, popular entre trabalhadores.
+551|Aos domingos funciona uma feira de artesanato.
+552|Um shopping com cinema de nove salas, muito popular na comunidade LGBT.
+553|Um shopping de perfil popular junto ao Largo 13 de Maio.
+554|Mistura-se com as galerias populares.
+555|O maior shopping da região, conhecido pelo relógio da entrada.
+556|Fica a uma quadra da avenida.
+557|O shopping mais novo da avenida, com lojas de cosméticos brasileiros e lembranças.
+558|Boa para comprar souvenirs.
+559|Um shopping de perfil mais alto, com cinema e teatro.
+560|Está no bairro Higienópolis.
+561|O segundo shopping mais antigo da cidade, em uma área de pubs e restaurantes de Moema.
+562|Combina com um passeio por Moema.
+563|Moema
+564|Um shopping grande e tradicional para o público de classe média e alta, com praça de alimentação enorme.
+565|Fica longe do centro: servem o metrô e o ônibus.
+566|O shopping mais antigo da cidade, de perfil muito alto.
+567|É lugar para ver marcas de design.
+568|Um shopping inaugurado em 2012 em frente ao Parque do Povo, para o público mais abastado.
+569|Visita-se pelo design e pelas marcas.
+570|A rua do comércio de luxo de São Paulo, com lojas de grife e estilistas.
+571|Dá para percorrer com facilidade a pé.
+572|A rua dos móveis e dos instrumentos musicais.
+573|Se você tocar algo, vai perder a noção do tempo.
+574|Um dos centros de comércio popular da cidade, especialmente de roupas, com lojas árabes, coreanas e chinesas.
+575|Vá com cuidado e com pouca coisa à mostra.
+576|Brás, São Paulo
+577|Uma loja de cinco andares no Conjunto Nacional, com calçados, eletrônicos, cosméticos e livros.
+578|Fica dentro de um edifício histórico de 1953.
+579|Um mercadinho de rede, com bebidas, lanches e comida pronta, na avenida.
+580|Útil para comprar água e algo para o caminho.
+581|Uma loja de conveniência da rede Oxxo, com bebidas, lanches e comida pronta.
+582|Serve para comprar algo antes ou depois de sair.
+583|Uma loja de conveniência com bebidas, lanches e coisas de última hora.
+584|Encontra-se facilmente na região da Augusta.
+585|Um minimercado da rede Pão de Açúcar, com produtos do dia a dia.
+586|Fica em uma região de ruas tranquilas.
+587|Um mercadinho de rede no centro, com bebidas e comida para levar.
+588|Útil depois de caminhar por República.
+589|Uma lojinha de produtos japoneses na Liberdade, com lanches, bebidas e coisas para levar.
+590|Bom lugar para levar doces japoneses.
+591|Um mercadinho coreano na Liberdade, com produtos e lanches da Coreia.
+592|Ideal para fãs de comida coreana.
+593|Uma loja de conveniência no coração da Vila Madalena, com bebidas geladas e comida pronta.
+594|Cômodo antes ou depois de percorrer os murais.
+595|Um mercadinho de rede, com bebidas, lanches e produtos de uso diário.
+596|Há vários na região de Pinheiros.
+597|Um supermercado grande da rede Pão de Açúcar, perto da Paulista.
+598|Um supermercado econômico da rede Dia.
+599|Ideal para fazer compras para vários dias.
+600|Um mercado de bairro na rua Frei Caneca.
+601|Fica colado ao shopping de mesmo nome.
+602|Um supermercado da rede Extra, perto da Liberdade.
+603|Boa alternativa para fazer compras do dia.
+604|Um sacolão: um mercado de frutas e verduras de bairro.
+605|Experimente uma fruta tropical que você não conheça.
+606|sacolão
+607|Um supermercado da rede Dia, em Pinheiros.
+608|Serve se você dorme na zona oeste.
+609|Um supermercado compacto com produtos japoneses e de uso diário.
+610|Bom lugar para comprar comida japonesa pronta.
+611|Um supermercado de bairro, em Pinheiros.
+612|Passe por lá se estiver hospedado na região.
+613|Parques, bicicletas e passeios
+614|Ciclovias de lazer que abrem aos domingos e feriados, ligando o centro, a Paulista, o Ibirapuera e o rio Pinheiros.
+615|É um passeio em família: vá com calma.
+616|Ciclofaixa de Lazer, São Paulo
+617|Uma das ciclovias mais populares da cidade, à beira do rio.
+618|Melhor com luz do dia.
+619|ciclovia
+620|Um parque às margens do rio Pinheiros, ideal para correr e andar de bicicleta.
+621|Chega-se de trem ou metrô e uma curta caminhada.
+622|Um dos parques maiores e mais limpos, com instalações esportivas e a maior piscina da América Latina.
+623|Para a piscina, pode ser exigido um trâmite prévio.
+624|Um estádio art déco de 1940 que foi sede de jogos da Copa do Mundo de 1950, hoje com museu do futebol.
+625|Visita-se pelo museu.
+626|Uma arena multiuso, casa do Palmeiras, que também recebe shows.
+627|Se houver jogo, ir com a camisa do time da casa é o mais recomendável.
+628|Allianz Parque, São Paulo
+629|Um dos melhores e mais importantes autódromos do mundo, sede do Grande Prêmio do Brasil.
+630|Confira o calendário de corridas.
+631|O único estádio de primeira divisão da região, junto à estação Tietê.
+632|Veja o calendário de jogos.
+633|O clube de golfe de São Paulo, fundado por imigrantes britânicos, com dezoito buracos.
+634|É preciso ser sócio de um clube de golfe.
+635|Um clube de aviação geral com aulas de piloto comercial.
+636|aviação
+637|Um cinema de 1967, favorito dos cinéfilos por exibir filmes difíceis de encontrar.
+638|Tem sessões especiais de madrugada.
+639|Um cinema famoso pelo piso de madeira e pela decoração portuguesa da entrada.
+640|Fica dentro do Conjunto Nacional.
+641|Um cinema querido pelos locais, com estreias especiais de cinema brasileiro.
+642|Muitos filmes são em português.
+643|Um cinema e teatro com livraria, bistrô e padaria francesa.
+644|Dá para combinar com uma refeição.
+645|O maior arquivo de cinema brasileiro, com exibições de cinema clássico e nacional.
+646|Algumas sessões são ao ar livre.
+647|A sala de música clássica da Orquestra Sinfônica do Estado de São Paulo (OSESP).
+648|Consulte a programação com antecedência.
+649|Um teatro de 1929 que apresenta os musicais mais populares, ao estilo Broadway.
+650|Os espetáculos são em português.
+651|Um teatro de grandes espetáculos, muitas vezes adaptações da Broadway com atores brasileiros.
+652|Os textos são em português.
+653|Um auditório de Niemeyer pensado para shows, com uma porta traseira que se abre para o parque.
+654|Os shows ao ar livre são um programa legal.
+655|Uma das maiores casas de shows da América Latina, com artistas brasileiros e internacionais.
+656|Veja a programação para saber quem toca.
+657|Centros culturais
+658|Uma excelente programação de arte, cinema e teatro no antigo prédio do banco.
+659|Confira a programação do mês.
+660|Um centro cultural com biblioteca, cinema e shows.
+661|Tem eventos de duração limitada.
+662|A maior biblioteca da cidade, com milhões de títulos.
+663|Serve para ver o prédio e os espaços.
+664|Um parque coberto da Turma da Mônica, com cerca de vinte atrações pensadas para crianças.
+665|Fica dentro de um shopping.
+666|🎶 Bares e noite
+667|Passeios e experiências
+668|Para ir e voltar no dia
+669|O essencial se você tem só um dia.
+670|Dia 1 · manhã
+671|Dia 1 · tarde
+672|Dia 2 · manhã
+673|Dia 2 · meio-dia
+674|Dia 2 · tarde
+675|Dia 3 · manhã
+676|Dia 3 · tarde
+677|O melhor sem gastar com ingressos.
+678|Um dia pensado para crianças.
+679|De norte a sul pelo centro
+680|Como pagar
+681|Por aproximação
+682|De bicicleta e a pé
+683|Bicicleta
+684|Carro
+685|Polícia Militar (emergências)
+686|Ambulância (SAMU)
+687|Violência contra a mulher
+688|Comida do mundo
+689|Melhor época
+690|Verão
+691|Domingos
+692|Pontualidade
+693|Metrô
+694|Sem estação de metrô perto: melhor de aplicativo, ônibus ou a pé
+695|Ex.: LATAM, GOL, Aerolíneas Argentinas…
+696|Pizza
+697|Valor em reais
+698|Site oficial do aeroporto
+699|Site oficial do metrô
+700|Site oficial dos trens
+701|Não aceite corridas de pessoas que oferecem carro no saguão de desembarque.
+702|Antes de sair, guarde o celular: não ande com ele na mão na rua.
+703|Se o seu celular aceita eSIM, você pode ativá-lo antes de viajar: é o mais cômodo.
+704|Para comprar um chip no Brasil pedem o passaporte e às vezes um CPF: nas lojas das operadoras resolvem.
+705|Muitos bares, hotéis e shoppings têm Wi-Fi grátis.
+706|Com cartão você paga quase tudo, também por aproximação.
+707|Leve algum dinheiro em espécie para a praia, os quiosques e as barracas pequenas.
+708|Se o caixa ou a maquininha oferecer cobrar na sua moeda, escolha pagar em reais.
+709|Linhas de metrô
+710|Localiza
+711|Movida
+712|Unidas
+713|Hertz
+714|Com carteira de um país do Mercosul basta para dirigir como turista; senão, leve também a Permissão Internacional para Dirigir.
+715|Há pedágios nas estradas: muitos carros alugados têm o pagamento automático incluído, pergunte ao retirá-lo.
+716|Não deixe nada à vista dentro do carro e estacione em lugares com manobrista ou em estacionamentos.
+717|Use o Waze ou o Google Maps, mas evite atalhos que levam por ruas desconhecidas à noite.
+718|Carros com motorista. Você vê o preço antes de pedir.
+719|O outro aplicativo de carro com motorista muito usado no Brasil, com táxis também.
+720|Trajetos de ônibus e metrô, com horários ao vivo.
+721|Mapas e trajetos de transporte, a pé e de bicicleta.
+722|Para comer
+723|O aplicativo de comida a domicílio mais usado do Brasil.
+724|No Brasil se usa para tudo: reservas, consultas e até para fazer pedidos.
+725|Para traduzir
+726|Para falar com quem não fala o seu idioma: traduz o que você diz, textos e placas com a câmera.
+727|Avisos de atrasos e mudanças nas linhas do metrô.
+728|Greves, interdições e manifestações nas notícias do dia.
+729|Bom dia (à tarde, "Boa tarde"; à noite, "Boa noite")
+730|Olá, para qualquer momento
+731|Obrigado ("obrigado" se você é homem, "obrigada" se é mulher)
+732|Por favor
+733|Tchau
+734|Para pedir a conta
+735|Para perguntar se aceitam cartão
+736|Para pedir um chope
+737|Para perguntar se podem te atender em espanhol
+738|Informação turística
+739|Hospitais
+740|Consulados
+741|Aeroportos e estações
+742|Reino Unido · Consulado
+743|Suíça · Consulado
+744|Farmácias perto, no mapa.
+745|Consulado do Chile
+746|Consulado da Colômbia
+747|Consulado da Espanha
+748|Consulado da Itália
+749|Consulado do México
+750|Consulado do Uruguai
+751|Encontre embaixadas e consulados no mapa.
+752|Mercadinho ou quiosque
+753|Padaria
+754|Banheiro
+755|Rato de museu
+756|Pulmão verde
+757|Parques e mirantes
+758|Passaporte válido e uma cópia no celular
+759|Baixar esta guia antes de sair
+760|Clássicos da cidade
+761|Passeios de um dia
+762|Carnaval
+763|Abril ou maio
+764|Palavras que você vai ver
+765|Entrada · Saída
+766|Entrada e saída.
+767|Farmácia.
+768|Banheiro.
+769|Viaje com um seguro que cubra atendimento médico no exterior.
+770|O guia inclui lugares verificados, cada um localizado no mapa.
+771|Usamos níveis ($ a $$$$) em vez de valores porque os preços mudam com frequência. Em muitos lugares o nível é uma estimativa, e isso é indicado.
+772|fotografia
+773|centro cultural
+774|arte de rua
+775|zoológico
+776|estação
+777|24 horas
+778|Reserve para o fim de semana.
+779|música ao vivo
+780|para compartilhar
+781|Michelin
+782|Reserve com antecedência.
+783|fusion
+784|eletrônica
+785|helicóptero
+786|montanha
+787|Natureza e parques
+788|Leve água e calçado confortável.
+789|Hostels
+790|Pergunte o que está incluído antes de reservar.
+791|Hotéis econômicos
+792|Hotéis de categoria
+793|Hotéis de luxo
+794|Mercados e feiras
+795|galeria
+796|Boa opção para um dia de chuva.
+797|Serve para montar um piquenique.
+798|natação
+799|Estádios
+800|Pergunte sobre aulas experimentais.
+801|Cinemas
+802|Teatros e música
+803|música clássica
+804|parque temático

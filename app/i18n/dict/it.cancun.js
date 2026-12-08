@@ -151,7 +151,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Festival de Cine de Cancún": "Festival del Cinema di Cancún",
 "Proyecciones y actividades de cine. Confirmá la fecha antes.": "Proiezioni e attività di cinema. Verifica la data prima.",
 "Procesiones y celebraciones en todo México.": "Processioni e celebrazioni in tutto il Messico.",
-"De diciembre a marzo": "Da dicembre a marzo",
 "Temporada de rayas águila en Cozumel": "Stagione delle aquile di mare a Cozumel",
 "La época en que se ven rayas águila al bucear.": "Il periodo in cui si vedono le aquile di mare durante le immersioni.",
 "Ruinas mayas en plena Zona Hotelera, con plataformas y muchas iguanas.": "Rovine maya in piena Zona Hotelera, con piattaforme e tante iguane.",

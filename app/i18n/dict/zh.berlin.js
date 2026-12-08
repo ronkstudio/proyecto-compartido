@@ -181,7 +181,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Suelen ser pagos, también en estaciones y centros comerciales. Tené monedas a mano.": "通常要收费，车站和购物中心里的也一样。请备好硬币。",
 "Las farmacias tienen una cruz o una A roja. Fuera de horario hay farmacias de turno. Urgencias: 112.": "药店有十字或红色的 A 标志。非营业时间有值班药店。紧急情况：112。",
 "Se da la mano. Con desconocidos se usa el trato formal, de usted.": "握手问候。对陌生人使用敬称。",
-"Puntualidad": "守时",
 "Se llega a horario: a una reserva, a un tour o a una cita.": "要准时到达：无论是订位、参团还是约会。",
 "En los clubes": "在夜店",
 "Muchos no dejan sacar fotos y tapan la cámara del celular con un sticker. La entrada la decide el portero y no se discute.": "很多夜店不允许拍照，并会用贴纸遮住手机摄像头。能否入场由门卫决定，不容争辩。",

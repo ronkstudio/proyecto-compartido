@@ -181,7 +181,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Suelen ser pagos, también en estaciones y centros comerciales. Tené monedas a mano.": "Sie kosten meist etwas, auch in Bahnhöfen und Einkaufszentren. Hab Münzen parat.",
 "Las farmacias tienen una cruz o una A roja. Fuera de horario hay farmacias de turno. Urgencias: 112.": "Apotheken erkennst du am Kreuz oder am roten A. Außerhalb der Öffnungszeiten gibt es Notdienst-Apotheken. Notruf: 112.",
 "Se da la mano. Con desconocidos se usa el trato formal, de usted.": "Man gibt sich die Hand. Fremde siezt man.",
-"Puntualidad": "Pünktlichkeit",
 "Se llega a horario: a una reserva, a un tour o a una cita.": "Man kommt pünktlich: zu einer Reservierung, einer Tour oder einem Termin.",
 "En los clubes": "In den Clubs",
 "Muchos no dejan sacar fotos y tapan la cámara del celular con un sticker. La entrada la decide el portero y no se discute.": "Viele erlauben keine Fotos und kleben die Handykamera mit einem Sticker ab. Über den Einlass entscheidet der Türsteher, und darüber wird nicht diskutiert.",

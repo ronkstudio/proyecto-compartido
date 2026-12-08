@@ -267,7 +267,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Propina y impuesto": "小费和税",
 "Al precio del menú se suman el impuesto y la propina: la cuenta termina bastante más alta.": "菜单价格之外还要加税和小费：最后的账单会高出不少。",
 "Los restaurantes de moda se llenan: reservá por su web o app. En los más simples se hace fila.": "热门餐厅总是满座：通过官网或App预订。简单些的店则要排队。",
-"Comida del mundo": "世界美食",
 "Queens y Brooklyn tienen cocinas de casi todos los países, muchas veces más baratas que en Manhattan.": "皇后区和布鲁克林几乎有来自各国的美食，往往比曼哈顿便宜。",
 "Llamá al 911 para ambulancia, policía o bomberos.": "需要救护车、警察或消防时请拨打911。",
 "Muy cara": "非常昂贵",

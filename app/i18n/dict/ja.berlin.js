@@ -181,7 +181,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Suelen ser pagos, también en estaciones y centros comerciales. Tené monedas a mano.": "たいてい有料で、駅やショッピングセンターでも同じです。小銭を用意しておきましょう。",
 "Las farmacias tienen una cruz o una A roja. Fuera de horario hay farmacias de turno. Urgencias: 112.": "薬局には十字か赤いAのマークがあります。時間外は当番薬局があります。緊急時：112。",
 "Se da la mano. Con desconocidos se usa el trato formal, de usted.": "握手であいさつします。初対面の人には丁寧な話し方をします。",
-"Puntualidad": "時間厳守",
 "Se llega a horario: a una reserva, a un tour o a una cita.": "予約、ツアー、約束には時間どおりに着きます。",
 "En los clubes": "クラブでは",
 "Muchos no dejan sacar fotos y tapan la cámara del celular con un sticker. La entrada la decide el portero y no se discute.": "多くのクラブは撮影禁止で、携帯のカメラにシールを貼られます。入場はドアマンが決め、交渉はできません。",

@@ -476,7 +476,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Calculá un par de horas: hay mucho para tocar y probar.": "Calcola un paio d'ore: c'è tanto da toccare e provare.",
 "economía": "economia",
 "Museo con figuras de cera de personajes famosos, en una casona de la colonia Juárez.": "Museo delle cere con personaggi famosi, in un palazzetto della colonia Juárez.",
-"Buena opción para un día de lluvia.": "Buona scelta per un giorno di pioggia.",
 "La casa y estudio del arquitecto Luis Barragán, conocida por su manejo del color y la luz.": "La casa studio dell'architetto Luis Barragán, nota per l'uso del colore e della luce.",
 "Se visita con reserva: sacá el turno con mucha anticipación en su web.": "Si visita su prenotazione: prenota con largo anticipo sul sito.",
 "Una de las obras más conocidas de Luis Barragán, encargada en 1975, famosa por sus colores.": "Una delle opere più note di Luis Barragán, commissionata nel 1975 e famosa per i colori.",

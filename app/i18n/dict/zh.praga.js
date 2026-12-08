@@ -431,7 +431,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Bares y coctelería": "酒吧与鸡尾酒",
 "Coctelería clásica con muchísimas absentas y rones.": "经典鸡尾酒吧，苦艾酒和朗姆酒种类极多。",
 "Un bar en el sótano gótico de un hotel de la plaza.": "位于广场一家酒店哥特式地窖内的酒吧。",
-"Reservá para el fin de semana.": "周末请预订。",
 "Un bar temático con tragos de presentación teatral.": "主题酒吧，饮品呈现方式富有戏剧性。",
 "Pedí la carta para elegir por sabor.": "可要酒单按口味挑选。",
 "Coctelería relajada en la zona de bares de Žižkov.": "位于日什科夫酒吧区的轻松鸡尾酒吧。",

@@ -1,0 +1,804 @@
+1|San Paolo
+2|Una metropoli di musei, cucina da tutto il mondo e viali che non dormono mai
+3|Avenida Paulista, musei, parchi, belvedere e quartieri con storia
+4|Pizza, panino con la mortadella, cucina giapponese, araba e brasiliana
+5|Bar, musica dal vivo e strade piene di vita fino a tardi
+6|Passeggiate in centro, street art e visite guidate
+7|Parchi e paesi vicino alla città, per una gita in giornata
+8|Ostelli e hotel, con l'Avenida Paulista come base
+9|Gallerie, mercati, centri commerciali, negozi di alimentari e supermercati
+10|Calcio, parchi per correre e piste ciclabili
+11|Teatri, cinema, sale da concerto e idee con i bambini
+12|Il cuore culturale e finanziario
+13|Il viale dei musei, dei centri culturali, dei cinema e delle gallerie, con la Rua Augusta e la Consolação a pochi isolati.
+14|La base più comoda: metropolitana sul viale e tutto a piedi. È più cara.
+15|Storia, teatri e tanto movimento
+16|Sé, República, Luz e la Valle dell'Anhangabaú: cattedrale, teatro municipale, pinacoteca e il grande mercato.
+17|Molto ben collegato, ma di notte conviene spostarsi in taxi o con un'app.
+18|Liberdade e Bela Vista
+19|Giappone, Italia e strade del cibo
+20|Il quartiere giapponese con la sua fiera del sabato e il Bixiga, di tradizione italiana, con cantine e teatri.
+21|Ci sono ostelli e hotel economici vicino alla metropolitana Liberdade.
+22|Ibirapuera e la zona sud
+23|Parchi e musei
+24|Il parco Ibirapuera, con musei e padiglioni, e i quartieri di Moema, Vila Mariana e Paraíso.
+25|Zona tranquilla e verde, vicino a Congonhas.
+26|Vila Madalena e Pinheiros
+27|Street art, bar e musica
+28|Vicoli con murales, gallerie e bar per uscire la sera, lungo il fiume Pinheiros.
+29|La zona più animata di sera; ideale se vuoi uscire a piedi.
+30|Ipiranga e la zona est
+31|Indipendenza, zoo e quartieri popolari
+32|Il Museo dell'Ipiranga e il Parco dell'Indipendenza, lo zoo e il Brás, famoso per i suoi mercati di abbigliamento.
+33|Si visita in giornata; si dorme meglio in centro o sulla Paulista.
+34|Fuori da San Paolo
+35|Escursioni a parchi e città vicine.
+36|Si torna a dormire in città.
+37|San Paolo in 1 giorno
+38|San Paolo gratis
+39|Terminal Tietê, Luz, Sé, Liberdade, Paraíso e terminal Jabaquara
+40|Lungo tutta l'Avenida Paulista
+41|Consolação, Trianon-MASP, Brigadeiro e Paraíso
+42|Da est a ovest attraverso il centro
+43|Brás, Sé, República e terminal Barra Funda
+44|Dal centro verso ovest
+45|República, Paulista, Faria Lima e Butantã
+46|Per la zona sud
+47|Santo Amaro, Eucaliptos (vicino a Ibirapuera) e Chácara Klabin
+48|Da ovest a nord-ovest
+49|Linea con orario ridotto: conferma prima di usarla
+50|Bilhete Único
+51|È la tessera dei trasporti della città, con sconto se si combinano autobus e treno. I turisti possono ottenerla solo in un negozio SPTrans con il passaporto, quindi per pochi giorni di solito non conviene.
+52|Biglietto singolo
+53|La metropolitana e i treni hanno una tariffa unica per tutta la rete, e anche gli autobus. Puoi cambiare linea senza pagare di nuovo finché non esci dalla stazione.
+54|Alcune stazioni e autobus accettano la carta contactless: cerca il cartello o il tornello con il simbolo.
+55|Metropolitana e treni
+56|Quattro linee utili
+57|La Blu (1), la Verde (2, lungo l'Avenida Paulista), la Rossa (3) e la Gialla (4) coprono quasi tutto ciò che interessa ai turisti.
+58|Le linee dal 7 al 13 sono treni suburbani: sono affidabili, ma di notte quelle che vanno verso la periferia possono essere pericolose.
+59|Orari
+60|Funzionano dalle prime ore del mattino fino a circa mezzanotte. Dopo, taxi o app.
+61|Come si usano
+62|Il cartello davanti indica la destinazione finale e quelli laterali i viali principali. Gli autobus smettono di circolare nelle ore piccole, tranne il servizio notturno.
+63|Guarulhos (GRU)
+64|È l'aeroporto internazionale, a circa 40 km dal centro. Ci sono autobus che arrivano alla metropolitana e la linea 13 del treno arriva a Brás, Luz e Barra Funda.
+65|Congonhas (CGH)
+66|Accoglie voli interni al Brasile e si trova molto più vicino al centro. Ci si arriva in autobus lungo l'Avenida Paulista o con il monorotaia della linea 17.
+67|C'è una rete di piste ciclabili, soprattutto in centro e lungo il fiume Pinheiros. In metropolitana è permesso portare la bici in certi orari.
+68|L'Avenida Paulista è pianeggiante e ottima per camminare. Fai attenzione agli attraversamenti: molte auto non si fermano alle strisce pedonali senza semaforo.
+69|Non conviene noleggiare: il traffico è pesante e parcheggiare costa caro. Taxi o app sono più comodi.
+70|DEATUR: stazione di polizia specializzata nell'assistenza ai turisti, in via Cantareira
+71|Zone più sicure
+72|L'Avenida Paulista e le strade vicine hanno molta gente e molta presenza della polizia, e di solito sono più sicure del resto della città.
+73|La metropolitana è sicura. I treni che vanno verso quartieri lontani possono essere pericolosi di notte.
+74|Cellulare e oggetti di valore
+75|Ci sono furti di cellulari per strada, a volte da parte di ragazzi in bicicletta. Se devi guardarlo, entra in un negozio o in un centro commerciale.
+76|Non tirare fuori molti soldi e non indossare gioielli o abiti vistosi.
+77|Usa i bancomat dentro i centri commerciali o in luoghi frequentati, soprattutto di notte.
+78|Centro e di notte
+79|Il centro storico è molto bello di giorno, ma di notte e nelle strade vuote conviene evitarlo o andare in taxi o con un'app.
+80|Evita di camminare da solo nelle zone deserte e non restare ad aspettare da solo a una fermata dell'autobus di notte.
+81|Truffe comuni sulla Paulista
+82|Qualcuno che chiede soldi per dei bambini o per gli studi di una figlia, o che si offre di misurarti la pressione: di' “no, grazie” e vai avanti.
+83|Non accettare l'aiuto di sconosciuti troppo gentili; preferisci sempre un dipendente identificabile.
+84|Calcio e temporali
+85|Non indossare la maglia di una squadra nel giorno della partita vicino ai tifosi rivali.
+86|Da dicembre a marzo ci sono forti temporali e allagamenti: la Protezione Civile manda avvisi al cellulare.
+87|Real brasiliano (BRL), con centesimi.
+88|Si accettano quasi ovunque. Porta un po' di contanti per mercati e piccole bancarelle.
+89|In molti ristoranti nel conto è già compresa una percentuale per il servizio: controlla prima di lasciare di più.
+90|Mangiare a San Paolo
+91|Ci sono più discendenti di italiani che in qualsiasi città d'Italia, la più grande comunità giapponese fuori dal Giappone e una forte presenza araba: si mangia molto bene di tutto.
+92|Padarias
+93|Le panetterie sono posti dove fare colazione, pranzare e bere qualcosa; molte restano aperte fino a tardi.
+94|Da maggio ad agosto: giornate secche e fresche.
+95|Da novembre a febbraio fa caldo e ci sono forti temporali, con pioggia quasi tutti i giorni.
+96|Pioggerella
+97|La città è famosa per la pioggerella e il tempo cambia molto durante il giorno: porta una giacca leggera.
+98|In città di solito è a 127 V; quasi tutti i dispositivi nuovi accettano entrambi i voltaggi. Prese a tre spinotti tondi: porta un adattatore.
+99|L'acqua del rubinetto è potabile nella rete, ma molti preferiscono bere acqua minerale o filtrata.
+100|Si parla portoghese. In hotel, ostelli e luoghi turistici di solito parlano un po' di inglese, e con lo spagnolo ci si fa capire.
+101|L'Avenida Paulista è chiusa alle auto la domenica e si riempie di gente, musica e venditori ambulanti.
+102|Ci si saluta con un bacio sulla guancia destra. Tra uomini, una stretta di mano.
+103|È apprezzata, anche se a causa del traffico si tollera un po' di ritardo.
+104|Passaporto di San Paolo
+105|Segna i posti che conosci e guadagna timbri: musei, pizza, quartiere giapponese, bar, esploratore di quartieri…
+106|Nottata a San Paolo
+107|Cosa cerchi? Paulista, musei, pizza, mercadão, Vila Madalena…
+108|Es.: MASP, Parco Ibirapuera, Beco do Batman…
+109|Es.: Avenida Paulista, Centro, Liberdade…
+110|Mercadão
+111|Fino all'Avenida Paulista
+112|Dall'aeroporto di Guarulhos (GRU)
+113|Dall'aeroporto di Congonhas (CGH)
+114|Guarulhos: come arrivare in città
+115|Metropolitana di San Paolo
+116|CPTM: treni suburbani
+117|SPTrans: gli autobus
+118|Sito ufficiale degli autobus
+119|Da Guarulhos, il modo più semplice è un'auto con app (Uber o 99) nel punto di incontro indicato, o un taxi della cooperativa ufficiale, che ha il suo banco fuori dal terminal.
+120|L'autobus per la stazione della metropolitana e la linea 13 del treno costano meno, ma sono più lenti e poco comodi con le valigie.
+121|Congonhas è molto più vicino al centro: da lì all'Avenida Paulista è un breve viaggio con l'app.
+122|Metropolitana, treni, autobus e app
+123|SPTrans
+124|La metropolitana e i treni arrivano a quasi tutto ciò che è turistico; gli autobus servono a completare.
+125|Per spostarsi di notte o verso zone senza metropolitana, meglio con l'app.
+126|Per spostarsi a San Paolo non serve: il traffico è pesante, parcheggiare è caro e in città tutto si risolve con metropolitana e app. Serve per uscire dalla città, per esempio verso la costa o Campos do Jordão.
+127|Metropolitana di San Paolo: il servizio oggi
+128|Protezione Civile di San Paolo
+129|Avvisi di temporali e allagamenti, soprattutto da dicembre a marzo.
+130|⭐ In evidenza della settimana. L'agenda completa della città si trova sul sito ufficiale del turismo: controlla sulla loro pagina prima di andare.
+131|Virada Cultural (programma ufficiale)
+132|Governo di San Paolo: cultura e turismo
+133|San Paolo ha due aeroporti principali: Guarulhos (GRU), quello internazionale, e Congonhas (CGH), per i voli interni al Brasile e molto più vicino al centro. Controlla bene sul biglietto da quale parte il tuo volo.
+134|🛬 Come uscire dall'aeroporto di Guarulhos e arrivare al tuo alloggio
+135|🚇 Come spostarsi in metropolitana, treno e autobus
+136|📱 Come proteggere il cellulare per strada
+137|🌧️ Cosa fare con i temporali estivi
+138|Informazioni turistiche dell'Avenida Paulista
+139|Centro di informazioni turistiche República
+140|1ª stazione di polizia
+141|Per un'emergenza chiama il 190.
+142|3ª stazione di polizia
+143|Base Comunitaria di Sicurezza
+144|Posto di polizia dell'Avenida Paulista
+145|Ospedale Sírio-Libanês
+146|Per un'emergenza medica chiama il 192 (SAMU).
+147|Ospedale Santa Catarina
+148|Hospital das Clínicas (Università di San Paolo)
+149|Ospedale Municipale Brigadeiro
+150|Ospedale Tedesco Oswaldo Cruz
+151|Ospedale Beneficência Portuguesa
+152|Aeroporto di Congonhas (CGH)
+153|Aeroporto Internazionale di Guarulhos (GRU)
+154|Stazione Sé (metropolitana)
+155|Stazione Luz (metropolitana e treni)
+156|Stazione Palmeiras-Barra Funda
+157|Stazione Paulista (metropolitana)
+158|Stazione Júlio Prestes
+159|Visite São Paulo
+160|Il sito ufficiale del turismo della città.
+161|Metropolitana di San Paolo
+162|Linee, stato del servizio e avvisi.
+163|Cercalo sulla mappa e conferma l'indirizzo e i giorni di apertura sul suo sito ufficiale.
+164|Consolato del Perù
+165|3 musei e centri culturali
+166|Musei e centri culturali
+167|2 parchi o belvedere
+168|Re della pizza
+169|3 posti di pizza o cucina italiana
+170|Pizza e cucina italiana
+171|Quartiere giapponese
+172|2 posti di cucina giapponese
+173|Cucina giapponese e orientale
+174|Nottambulo
+175|3 bar con musica
+176|Bar e musica dal vivo
+177|Paulistano onorario
+178|Adattatore per la presa: in città di solito è a 127 V, controlla che i tuoi caricabatterie accettino quel voltaggio
+179|Portare un po' di contanti in reais per fiere e bancarelle
+180|Comprare una eSIM da viaggio o una SIM locale
+181|Portare un cappotto leggero e un k-way: il tempo cambia molto durante la giornata
+182|Scegliere come lasciare l'aeroporto di Guarulhos: bus, treno o auto con autista
+183|Salvare i numeri di emergenza
+184|Fare attenzione al cellulare in strada: meglio tirarlo fuori dentro a un negozio
+185|Paulista, Liberdade e Vila Madalena
+186|Centro, Ibirapuera e Ipiranga
+187|Tra fine febbraio e marzo
+188|Festa nazionale: le sfilate delle scuole di samba si svolgono al Sambodromo.
+189|Virada Cultural
+190|Una maratona culturale gratuita di 24 ore, soprattutto nel centro storico.
+191|Maggio o giugno, nel giorno festivo del Corpus Domini
+192|Parata dell'Orgoglio
+193|Una delle più grandi del mondo, lungo l'Avenida Paulista.
+194|Festival do Japão
+195|Il più grande evento della comunità giapponese della città: cibo, negozi e spettacoli.
+196|Festival d'inverno di Campos do Jordão
+197|Un festival di musica classica in montagna, a circa due ore dalla città.
+198|Nel secondo semestre
+199|Biennale d'Arte
+200|Una grande mostra d'arte con artisti del Brasile e del mondo, nel padiglione del parco Ibirapuera.
+201|Gran Premio del Brasile di Formula 1
+202|Si corre all'autodromo di Interlagos, nella zona sud.
+203|Padaria
+204|Un panificio dove si fa anche colazione e si pranza.
+205|Un grande emporio e supermercato.
+206|Farmácia
+207|Banheiro
+208|Conta
+209|Il conto.
+210|Chiama il 192 (ambulanza).
+211|Il museo d'arte più conosciuto della città, in un edificio sospeso su colonne rosse, con opere dal Rinascimento a oggi.
+212|Nei giorni di ingresso gratuito si riempie: controlla il sito ufficiale.
+213|Strade, piazze e quartieri
+214|Il viale simbolo di San Paolo: musei, centri culturali, gallerie, cinema e grattacieli lungo una linea retta di meno di tre chilometri.
+215|La domenica è chiusa alle auto e si riempie di artisti di strada e bancarelle.
+216|Un piccolo parco del 1892 sulla Paulista, con giardino all'inglese, foresta atlantica e paesaggismo di Burle Marx.
+217|Si trova proprio di fronte al MASP: utile per riposare tra un museo e l'altro.
+218|Una grande casa del 1935 trasformata in centro culturale di poesia e letteratura, con un giardino di rose e un caffè.
+219|È una delle poche case antiche rimaste sulla Paulista.
+220|poesia
+221|Un museo di archivio di fotografia e arte, con belle viste sul viale dai piani alti.
+222|Ha un ristorante all'interno per pranzare dopo la visita.
+223|Un centro sull'arte e la cultura del Giappone, con mostre che cambiano, un caffè e una biblioteca.
+224|Si abbina bene a un pomeriggio a Liberdade.
+225|Un centro dedicato alla cultura coreana, con biblioteca e attività.
+226|Ideale se ti piace il cinema o la musica coreana.
+227|Corea
+228|L'edificio a forma di piramide della federazione delle industrie dello stato, con mostre e spettacoli.
+229|Guarda il programma prima di andare: cambia spesso.
+230|Un grande centro culturale con mostre e spettacoli; tra quelle permanenti, una sull'arte del Brasile e un'altra sulla storia della moneta.
+231|Utile per un'ora di pioggia.
+232|Un centro d'arte in un edificio progettato da Ruy Ohtake, con mostre di artisti brasiliani e internazionali.
+233|L'edificio è colorato e vale una foto anche se non entri.
+234|Un museo sulla casa brasiliana, l'architettura e il design, in una tenuta della zona ovest.
+235|Controlla sul sito ufficiale lo stato attuale delle visite.
+236|Un vicolo di Vila Madalena coperto di murales, il punto più famoso della street art della città.
+237|I murales cambiano: la cosa migliore è passare di giorno e continuare a camminare per il quartiere.
+238|Un quartiere bohémien di strade ripide, gallerie, murales e molti bar, sopra il fiume Pinheiros.
+239|Di giorno si gira bene a piedi; di notte conviene tornare in taxi o con un'app.
+240|Il parco più visitato della città: sentieri, laghi, bosco, piste ciclabili e vari musei e padiglioni di Niemeyer.
+241|Nel parco si noleggiano biciclette; la domenica si riempie di famiglie.
+242|Un padiglione di Niemeyer a forma di disco volante, che ospita mostre temporanee.
+243|Si vede da lontano dal parco; il biglietto serve solo per le mostre.
+244|Niemeyer
+245|Racconta la storia degli africani in Brasile e la loro influenza sulla cultura, con oggetti e documenti molto forti.
+246|Dedicagli tempo: la collezione è grande.
+247|cultura afro
+248|Una casa in stile giapponese dentro il parco, ispirata a una villa imperiale di Kyoto.
+249|Si visita solo pochi giorni a settimana: controlla il sito ufficiale.
+250|Uno dei musei di arte contemporanea più importanti dell'America Latina, con una bella vista sulla città dall'alto.
+251|Si abbina al parco, che si trova dall'altra parte del viale.
+252|Il museo dell'artista modernista Lasar Segall, con mostre e corsi d'arte.
+253|Si trova in una casa tranquilla, lontano dal circuito turistico.
+254|Una scultura gigante di Brecheret in omaggio ai bandeirantes, gli esploratori dello stato.
+255|Si trova accanto all'ingresso del parco.
+256|Il parco dove fu proclamata l'indipendenza del Brasile, con giardini e il Museo di Ipiranga.
+257|Si abbina al museo in una stessa mattina.
+258|Il museo storico più importante della città, sulla società brasiliana e l'indipendenza, in un palazzo eclettico.
+259|Riserva la mattina: ha molte sale.
+260|L'edificio dove arrivavano gli immigrati tra il 1887 e il 1978; racconta come si è formata la città.
+261|Si trova vicino alla stazione Brás.
+262|Il più grande zoo del Brasile, con migliaia di animali e un percorso in auto tra animali in libertà (Simba Safari).
+263|Serve mezza giornata; ideale con i bambini.
+264|Un giardino botanico con laghi, piante e uccelli, molto bello per camminare o fare un picnic.
+265|È attaccato allo zoo: si possono abbinare.
+266|Il più grande acquario del Sud America, con un milione di litri di acqua di mare e centinaia di specie.
+267|È una buona opzione per i giorni di pioggia.
+268|Un parco naturale con mostre scientifiche e un telescopio.
+269|È vicino allo zoo e al giardino botanico.
+270|La piazza centrale della città, con la cattedrale dalle quattordici torri in stile gotico e rinascimentale.
+271|Il centro è molto affollato: fai attenzione alle tue cose.
+272|Un monastero del XVII secolo dove si canta ancora il gregoriano; i monaci hanno un panificio.
+273|Assaggia il pane dei monaci.
+274|Un grande viale con giardini e sculture, circondato dagli edifici più alti del centro.
+275|È un buon punto per iniziare una passeggiata a piedi per il centro.
+276|Un teatro del 1911 dove si tenne la Settimana d'Arte Moderna del 1922, oggi sede di opera e musica classica.
+277|Guarda il programma di opera e balletto; l'edificio è un gioiello.
+278|L'edificio residenziale a forma di S di Niemeyer, uno dei più grandi dell'America Latina.
+279|Si vede bene dalla strada; controlla le visite guidate.
+280|L'ex edificio della banca Banespa, con un belvedere in cima da cui si vede come si estende la città.
+281|Porta un documento d'identità: lo chiedono all'ingresso.
+282|Il museo d'arte più antico della città, con una grande collezione di pittura e scultura e mostre temporanee.
+283|Si trova di fronte al Jardim da Luz, ideale per dopo.
+284|Il parco accanto alla stazione Luz, un luogo di passeggio da più di un secolo.
+285|Si abbina alla Pinacoteca e al Museo della Lingua.
+286|Un museo interattivo sulla lingua portoghese e sui suoi accenti e dialetti.
+287|È nella stazione Luz: si fa a piedi insieme alla Pinacoteca.
+288|Un museo su chi ha resistito alla dittatura militare, nell'antico edificio che fu una prigione politica.
+289|È un tema duro: concedi tempo alla visita.
+290|Una collezione di immagini religiose in un antico convento, dove si preparavano le pillole di Frei Galvão.
+291|Si può abbinare alla Stazione della Luz.
+292|arte sacra
+293|Il luogo dove fu fondata San Paolo nel 1554, con dipinti e documenti storici.
+294|È il punto di partenza della storia della città.
+295|fondazione
+296|Una delle stazioni ferroviarie più importanti della città, con una grande hall d'ingresso.
+297|Si può entrare anche senza viaggiare: è molto fotogenica.
+298|Un museo interattivo di scienze nell'antico Palazzo delle Industrie, molto bello da visitare con i bambini.
+299|Riserva metà mattina; ci sono attività per tutte le età.
+300|Uno degli edifici più alti della città, con un ristorante e un belvedere in cima con vista a 360 gradi.
+301|Conviene prenotare per andare al tramonto.
+302|Il museo del calcio brasiliano, dentro lo stadio art déco del Pacaembu, inaugurato nel 1940.
+303|È l'ideale per i tifosi di calcio.
+304|Un complesso di Niemeyer in omaggio all'integrazione dell'America Latina, con piazze, sculture e spazi culturali.
+305|Si trova a ovest, vicino alla stazione Barra Funda.
+306|Il quartiere giapponese di San Paolo, con lanterne rosse, negozi, ristoranti e la fiera del fine settimana.
+307|Nel fine settimana la fiera del cibo in piazza è la cosa migliore.
+308|Il centro culturale della comunità giapponese, con museo e attività.
+309|Controlla sul sito ufficiale cosa c'è in programma.
+310|Il quartiere di tradizione italiana: cantine, teatri e la fiera di antiquariato di piazza Dom Orione.
+311|Ideale per mangiare la pasta a pranzo di domenica.
+312|Panini e fast food
+313|Il Mercadão: un mercato di colori e sapori, famoso per il panino con la mortadella e i pastéis di baccalà.
+314|Arriva presto per evitare le code.
+315|Un classico dal 1922, dove è nato il bauru: un panino con roast beef, pomodoro e formaggio fuso.
+316|Assaggia il bauru classico.
+317|Un bar aperto tutto il giorno, famoso per il panino con lo stinco di maiale, un classico di giornalisti e studenti.
+318|Si riempie di sera dopo il teatro.
+319|Choripan e panini di maiale con ingredienti poco comuni, in un ambiente giovane.
+320|Ci sono strane opzioni dolci, come il gelato con la cotenna fritta.
+321|Una hamburgeria del 1969 con panini vari, frullati e buffet.
+322|Va bene per un pranzo informale.
+323|Una hamburgeria di quelle di una volta, con un menu semplice e senza fronzoli.
+324|Fuori dal circuito turistico, per un pranzo veloce.
+325|Panifici e stuzzichini
+326|Un panificio aperto tutto il giorno con grande varietà di pane e dolci, e un ristorante all'interno.
+327|Va bene per la colazione o per una cena tarda.
+328|Porzioni di pizza dolce e salata con gusti originali, come lo shimeji.
+329|Apre fino a tardi: va bene per dopo essere usciti.
+330|fetta
+331|Molte varietà di empadas, tortine di pasta frolla e altri stuzzichini.
+332|Assaggia uno per gusto da condividere.
+333|Una pasticceria di pastéis fritti in attività dal 1967, molto croccanti e ben ripieni.
+334|Ordinane uno al formaggio e uno alla carne.
+335|Yokoyama, Avenida Doutor Altino Arantes 352, São Paulo
+336|Succhi di frutta freschi, economici e con tante scelte.
+337|Ordina un succo di frutta tropicale che non conosci.
+338|Un classico dell'eredità araba della città: carne con verdure nel pane arabo.
+339|Di solito costa molto meno che in altre zone.
+340|Spiedini di pollo, carne e formaggio, che si possono accompagnare con onigiri; è gestito da una famiglia giapponese.
+341|Ordina degli spiedini da dividere.
+342|Un tipico ramenya dove si sente il rumore dei noodles aspirati, con ottimi gyoza.
+343|È il posto più autentico della zona giapponese.
+344|Cucina brasiliana con tocchi giapponesi, e anche yakisoba.
+345|Ordina il piatto del giorno.
+346|brasiliana
+347|Un ristorante giapponese con un menù ampio: prova le ostriche fritte o lo yosenabe, uno stufato di pesce e verdure.
+348|È un izakaya comodo, ideale per condividere.
+349|Un ristorante in stile mensa, molto popolare tra i lavoratori della zona, con code e self-service.
+350|È per chi non vuole sentirsi turista.
+351|Un ristorante cinese con un enorme menù di noodles, dove il cuoco allunga la pasta a vista.
+352|Ordina lo yakisoba ai frutti di mare.
+353|Un ristorante di cucina cantonese con porzioni abbondanti; è difficile comunicare, ma il cibo ripaga.
+354|Porta il traduttore del cellulare.
+355|cantonese
+356|Un sushi di alto livello, che serve ostriche fresche.
+357|Controlla il sito ufficiale per le prenotazioni.
+358|Uno dei primi ristoranti giapponesi con rodízio della città.
+359|È all you can eat: vai con la fame.
+360|rodízio
+361|Matsuya, Rua Leandro Dupret 848, São Paulo
+362|Un autentico ristorante indiano, con agnello, pollo e opzioni di verdure.
+363|Una buona opzione diversa dal solito.
+364|Cucina italiana in un ambiente rustico, con musica dal vivo nei fine settimana.
+365|Un ristorante italiano tradizionale di Praça do Arouche, aperto dal 1951.
+366|Si trova in una zona con molta vita notturna.
+367|Una delle cantine italiane più tradizionali della città; famosa per il polpettone ripieno di mozzarella.
+368|Ordina il polpettone.
+369|Un ristorante italiano molto popolare, dove ogni piatto è per due.
+370|C'è molta richiesta nelle ore di punta: prenota o vai presto.
+371|Pizza all'italiana, con giardino decorato e una lunga carta delle bevande.
+372|Chiedi un tavolo in giardino.
+373|Una pizzeria con rodízio e gusti insoliti, come baccalà o gamberi.
+374|Prova i gusti più strani.
+375|Cucina brasiliana e d'autore
+376|Un classico dello chef Rodrigo Oliveira, con riconoscimento Bib Gourmand, in un ambiente informale; cucina del Nordest.
+377|Arriva presto: si forma la coda.
+378|Un locale storico, famoso per il beirute, un panino di pane arabo con carne e formaggio adattato al gusto brasiliano.
+379|Ordina il beirute.
+380|Cucina di Bahia e Minas con tocchi internazionali, dentro l'edificio del MASP.
+381|È un buon posto per pranzare dopo il museo.
+382|A Baianeira, Avenida Paulista 1510, São Paulo
+383|Cucina brasiliana moderna all'interno dell'Instituto Moreira Salles, con menù di più portate.
+384|È una bella opzione per un pranzo tranquillo.
+385|Un ristorante elegante incentrato su carni e paste.
+386|Un buon posto per una cena speciale.
+387|Un piccolo e caldo ristorante francese dello chef Erick Jacquin, noto dalla televisione brasiliana.
+388|Un ristorante luminoso con un menù internazionale, dal Perù all'Italia alla Thailandia.
+389|È un'opzione per chi non vuole scegliere un tipo di cucina.
+390|Carlota, Rua Sergipe 753, São Paulo
+391|Un accogliente bistrot francese con piatti classici come la tartare di manzo e le cozze con patatine fritte.
+392|Va bene per una cena tranquilla.
+393|Un bistrot francese con vecchi manifesti, con strudel di ciliegie e agnello arrosto.
+394|Si trova ad Arouche, una zona con vita notturna.
+395|Il tempio della carne dello chef Marcos Bassi, una delle griglierie più famose della città.
+396|Bisogna andarci con la fame.
+397|Cucina italiana di alto livello con vista a 360 gradi sulla città, all'ultimo piano di un edificio emblematico.
+398|Prenota per l'ora del tramonto.
+399|Un ristorante e bar dedicato al maiale, con sperimentazioni come il temaki di maiale crudo e una grande varietà di bevande.
+400|Il ristorante della terrazza dell'Hotel Unique, con cucina fusion e vista notturna su Ibirapuera.
+401|Va bene per una cena con vista.
+402|Strade e zone per uscire
+403|Una delle zone della vita notturna più animate di San Paolo, dal centro verso la Paulista.
+404|Porta solo il necessario e fai attenzione al cellulare.
+405|Rua Augusta, São Paulo
+406|Una delle zone con più bar per isolato, ideale per girare a piedi da un bar all'altro.
+407|Torna in taxi o con un'app, non a piedi.
+408|Strade di bar e vita notturna, con una grande scena gay.
+409|Si riempiono nei fine settimana.
+410|LGBT
+411|Un bar tradizionale degli anni Venti, uno dei migliori per musica dal vivo e samba.
+412|Il giovedì e la domenica di solito c'è il samba.
+413|Un bar del 1940 dove la birra viene servita con tre dita di schiuma; sempre pieno.
+414|Ordina la birra alla spina.
+415|Un locale di jazz e blues con aria di un'altra epoca, con banconi di marmo e vecchi balconi.
+416|Una buona opzione per ascoltare musica nel Bixiga.
+417|Un bar intimo con un repertorio di jazz e blues dal vivo.
+418|C'è un biglietto d'ingresso, tranne in alcuni giorni.
+419|Un bar all'antica con vista sul movimento del viale, sempre pieno nei fine settimana.
+420|È aperto tutto il giorno.
+421|Birra in stile tedesco in bicchieri grandi e buoni stuzzichini.
+422|Ideale per dopo il lavoro.
+423|Un bar specializzato in birra e stuzzichini tradizionali.
+424|Ordina i bolinhos.
+425|Un classico di Moema, noto per gli stuzzichini e le caipirinha.
+426|Prova la caipirinha della casa.
+427|Un bar con una lunga carta di cocktail e piatti esclusivi, come salumi artigianali e lasagna di melanzane.
+428|Si riempie il venerdì.
+429|Un bar di italiani con centotrenta tipi di stuzzichini e decorazioni a tema calcio.
+430|Ideale per vedere una partita.
+431|Elídio Bar, Rua Isabel Dias 57, São Paulo
+432|Un tipico pub tedesco con una delle migliori birre della città.
+433|Prova la birra della casa.
+434|Un club di musica elettronica nel cuore della strada della notte paulista.
+435|Si riempie a notte fonda.
+436|Un mix di ristorante, karaoke e snooker, pieno il giovedì e il venerdì.
+437|Conviene arrivare a notte inoltrata.
+438|Passeggiate e giri
+439|Giri nel fine settimana per la città, per lo più a piedi e con un po' di metropolitana.
+440|Porta un po' di contanti per le spese extra.
+441|Una camminata notturna nel centro storico organizzata da ONG della città.
+442|È un buon modo per conoscere il centro di notte in compagnia.
+443|Un giro in bici di massa per la città che parte alla fine di ogni mese dalla Consolação.
+444|Porta casco e luci.
+445|Un volo guidato in elicottero di circa trenta minuti per vedere la città dall'alto.
+446|Prenota in anticipo e controlla il sito ufficiale.
+447|Un giro in auto tra animali in libertà, dentro lo zoo.
+448|È una delle attività più richieste con i bambini.
+449|Costa e spiagge
+450|Una città di estuario con il porto più importante del Brasile, la squadra di Pelé e spiagge, a circa un'ora.
+451|Evita di andarci il venerdì e alla vigilia dei festivi per il traffico.
+452|Santos, São Paulo, Brasil
+453|Una località balneare dove molti paulisti hanno la casa al mare, con molta gente d'estate.
+454|A dicembre e gennaio è pieno.
+455|Un paese di mare con feste giapponesi, italiane e indigene durante l'anno.
+456|C'è una cascata lungo la strada in discesa.
+457|Bertioga, São Paulo, Brasil
+458|Spiagge rustiche con una vita notturna di prim'ordine; Maresias è una delle più famose.
+459|Ci si arriva in circa due ore e mezza.
+460|Maresias, São Sebastião, São Paulo, Brasil
+461|Spiagge bellissime e natura ben conservata, con ottimo surf.
+462|Meglio dormire almeno una notte.
+463|Un arcipelago di spiagge selvagge ed ecoturismo, raggiungibile solo in traghetto da São Sebastião.
+464|Conviene dormire una o due notti.
+465|Ilhabela, São Paulo, Brasil
+466|Paesi e città vicine
+467|Un paese noto per i suoi artisti, con artigianato, mobili e simpatici negozi.
+468|La fiera dell'artigianato si tiene nei fine settimana.
+469|Una città con un centro storico coloniale e forti tradizioni religiose.
+470|Si fa in mezza giornata.
+471|Un villaggio ferroviario costruito dagli inglesi, con ecoturismo nei dintorni.
+472|Nei giorni di nebbia è molto fotogenica.
+473|Una città storica culla della Repubblica, con il tema delle cose giganti.
+474|Si fa in un giorno.
+475|Itu, São Paulo, Brasil
+476|Una destinazione di enoturismo, anche con edifici storici e natura.
+477|Ideale per una giornata tra le cantine.
+478|São Roque, São Paulo, Brasil
+479|Una cittadina di montagna a circa milleseicento metri, con un festival di musica classica in inverno.
+480|Meglio fermarsi a dormire.
+481|Una delle più grandi foreste urbane del mondo, con sentieri nella foresta atlantica.
+482|Una roccia con vista panoramica sulla città, raggiungibile con brevi sentieri.
+483|È meglio andarci la mattina.
+484|Un parco boschivo alle porte della Cantareira, ideale per passeggiare.
+485|Va bene per mezza giornata di natura.
+486|Il secondo parco più grande della città, con aree ricreative e zone verdi.
+487|È lontano dal centro: vai in metropolitana e autobus.
+488|Un ostello vicino al MASP con colazione e articoli per l'igiene inclusi.
+489|Se è pieno, ha un'altra sede a dieci minuti a piedi.
+490|Paulista
+491|Un ostello semplice e comodo con colazione e wifi gratuito.
+492|Si trova in una zona con molti ristoranti.
+493|Letti con tende e armadietti, vicino alla stazione Paraíso.
+494|Buon collegamento in metropolitana con la Paulista.
+495|Un ostello con giardino e un albero enorme, con camere private e wifi.
+496|È vicino all'aeroporto di Congonhas.
+497|Un ostello comodo con molti servizi, anche se alcuni sono a pagamento.
+498|Zen Garden Hostel, Rua Joaquim de Almeida 323, São Paulo
+499|Una pousada dall'aria mediterranea vicino alla metropolitana Brigadeiro, in un quartiere sicuro e tranquillo.
+500|Ha camere private di varie dimensioni.
+501|Un hotel semplice e comodo vicino alla metropolitana Brigadeiro, con aria condizionata e wifi.
+502|Si arriva a piedi sulla Paulista.
+503|Un hotel pulito e ospitale, a tre isolati dalla metro Liberdade.
+504|Chiedi un piano alto: la strada è rumorosa.
+505|Un hotel standard, pulito e spazioso, di fronte a una delle uscite della metro.
+506|Comodo per chi vuole vivere il quartiere giapponese.
+507|Camere di varie dimensioni, con kit colazione da asporto e sconto in un ristorante vicino.
+508|È vicino alla stazione della metro Paraíso.
+509|Un hotel con trecento camere; la colazione si paga a parte.
+510|Una buona opzione di catena per un budget limitato.
+511|Una villa con giardino e sei suite, con colazione e alberi da frutto.
+512|È un'opzione tranquilla e piena di fascino.
+513|Il solito ibis, sulla Paulista e vicino alla metro Consolação.
+514|È il modo più economico per dormire sull'avenida.
+515|Un hotel ben arredato e comodo, con wifi e colazione inclusi.
+516|È vicino alla stazione della metro Marechal Deodoro.
+517|L'hotel più elegante di Liberdade, senza essere stravagante.
+518|Ideale per vivere il quartiere giapponese.
+519|Camere solide con colazione completa inclusa, vicino alla stazione República.
+520|Il parcheggio si paga a parte.
+521|Un hotel in una delle zone con più vita notturna, con ristorante a buffet.
+522|Se cerchi silenzio, chiedi una camera in alto.
+523|Camere ampie, spa, palestra e interni moderni; anche l'esterno ha il suo fascino.
+524|Prenota in anticipo in alta stagione.
+525|Un hotel boutique di stile europeo con ristorante, spa e piscina coperta.
+526|Pensato per fughe romantiche.
+527|L'hotel della catena Hilton sulla Paulista, con ristorante, piscine e camere accessibili.
+528|Ammette animali domestici.
+529|Camere decorate con carta da parati di arte europea classica, con piscine, ristorante e bar.
+530|La colazione è inclusa.
+531|Un hotel di design a forma di barca, famoso per la sua architettura audace e la sua terrazza.
+532|Sali in terrazza al tramonto.
+533|Un hotel completo, con palestra, lavanderia e camere per non fumatori.
+534|Il wifi si paga a parte.
+535|Una fiera di artigianato e antiquariato attiva dal 1979, la domenica sotto il MASP.
+536|Si tiene soprattutto la domenica.
+537|La fiera di artigianato più tradizionale della città, dal 1956, con circa ottocento bancarelle.
+538|Si visita nei fine settimana.
+539|Una fiera di antiquariato con mobili, libri e dischi, circondata da cantine italiane.
+540|Pranza nel quartiere.
+541|Una fiera del fine settimana con cibo asiatico, come gyoza e takoyaki, e acarajé bahiano.
+542|Ideale per mangiare e comprare souvenir.
+543|La zona di magazzini all'ingrosso più famosa del Brasile, con costumi, accessori e articoli da cucina.
+544|Si riempie di gente; tratta sul prezzo con attenzione.
+545|Una strada di abbigliamento, soprattutto femminile, con laboratori e fabbriche nei dintorni.
+546|Di solito costa meno comprando più capi.
+547|Centri e gallerie
+548|Una galleria di musica di tutti gli stili: dischi, abbigliamento e negozi rock.
+549|Un classico per gli appassionati di musica.
+550|Un centro commerciale con la più grande area ristoro del viale, popolare tra i lavoratori.
+551|La domenica si tiene una fiera di artigianato.
+552|Un centro commerciale con un cinema da nove sale, molto popolare nella comunità LGBT.
+553|Un centro commerciale di stampo popolare accanto al Largo 13 de Maio.
+554|Si mescola con le gallerie popolari.
+555|Il centro commerciale più grande della zona, noto per l'orologio all'ingresso.
+556|Si trova a un isolato dal viale.
+557|Il centro commerciale più nuovo del viale, con negozi di cosmetici brasiliani e souvenir.
+558|Un buon posto per comprare souvenir.
+559|Un centro commerciale di livello più alto, con cinema e teatro.
+560|Si trova nel quartiere Higienópolis.
+561|Il secondo centro commerciale più antico della città, in una zona di pub e ristoranti di Moema.
+562|Si abbina a un'uscita a Moema.
+563|Moema
+564|Un grande centro commerciale tradizionale per il pubblico di classe media e alta, con un'enorme area ristoro.
+565|È lontano dal centro: vanno bene la metro e l'autobus.
+566|Il centro commerciale più antico della città, di livello molto alto.
+567|È il posto dove vedere marchi di design.
+568|Un centro commerciale inaugurato nel 2012 di fronte al Parque do Povo, per il pubblico più benestante.
+569|Si visita per il design e i marchi.
+570|La strada dello shopping di lusso di San Paolo, con negozi di marca e stilisti.
+571|Si percorre comodamente a piedi.
+572|La strada dei mobili e degli strumenti musicali.
+573|Se suoni qualcosa, perderai la nozione del tempo.
+574|Uno dei centri di commercio popolare della città, soprattutto di abbigliamento, con negozi arabi, coreani e cinesi.
+575|Vai con attenzione e senza mostrare molte cose.
+576|Brás, São Paulo
+577|Un negozio di cinque piani nel Conjunto Nacional, con calzature, elettronica, cosmetici e libri.
+578|Si trova in un edificio storico del 1953.
+579|Un mercadinho di catena, con bevande, snack e cibo pronto, sul viale.
+580|Utile per comprare acqua e qualcosa per il viaggio.
+581|Un negozio di convenienza della catena Oxxo, con bevande, snack e cibo pronto.
+582|Va bene per comprare qualcosa prima o dopo essere usciti.
+583|Un negozio di convenienza con bevande, snack e cose dell'ultimo minuto.
+584|Si trova facilmente nella zona della Augusta.
+585|Un minimercato della catena Pão de Açúcar, con prodotti di uso quotidiano.
+586|Si trova in una zona di strade tranquille.
+587|Un mercadinho di catena in centro, con bevande e cibo da asporto.
+588|Utile dopo aver camminato per República.
+589|Un negozietto di prodotti giapponesi a Liberdade, con snack, bevande e cose da portare via.
+590|Un buon posto per portare a casa dolci giapponesi.
+591|Un mercadinho coreano a Liberdade, con prodotti e snack dalla Corea.
+592|Ideale per gli appassionati di cucina coreana.
+593|Un negozio di convenienza nel cuore di Vila Madalena, con bevande fredde e cibo pronto.
+594|Comodo prima o dopo aver visto i murales.
+595|Un mercadinho di catena, con bevande, snack e prodotti di uso quotidiano.
+596|Ce ne sono diversi nella zona di Pinheiros.
+597|Un grande supermercato della catena Pão de Açúcar, vicino alla Paulista.
+598|Un supermercato economico della catena Dia.
+599|Ideale per fare la spesa per più giorni.
+600|Un mercato di quartiere sulla via Frei Caneca.
+601|È attaccato al centro commerciale con lo stesso nome.
+602|Un supermercato della catena Extra, vicino a Liberdade.
+603|Una buona alternativa per fare la spesa del giorno.
+604|Un sacolão: un mercato di quartiere di frutta e verdura.
+605|Assaggia un frutto tropicale che non conosci.
+606|sacolão
+607|Un supermercato della catena Dia, a Pinheiros.
+608|Serve se dormi nella zona ovest.
+609|Un supermercato compatto con prodotti giapponesi e di uso quotidiano.
+610|Un buon posto per comprare cibo giapponese pronto.
+611|Un supermercato di quartiere, a Pinheiros.
+612|Passa se alloggi in zona.
+613|Parchi, bici e passeggiate
+614|Piste ciclabili da passeggio che aprono la domenica e nei giorni festivi, collegando il centro, la Paulista, Ibirapuera e il fiume Pinheiros.
+615|È una passeggiata in famiglia: vai tranquillo.
+616|Ciclofaixa de Lazer, São Paulo
+617|Una delle piste ciclabili più popolari della città, in riva al fiume.
+618|Meglio con la luce del giorno.
+619|pista ciclabile
+620|Un parco sulle rive del fiume Pinheiros, ideale per correre e andare in bici.
+621|Ci si arriva in treno o metro e con una breve camminata.
+622|Uno dei parchi più grandi e puliti, con strutture sportive e la piscina più grande dell'America Latina.
+623|Per la piscina può essere richiesta una pratica preliminare.
+624|Uno stadio art déco del 1940 che ospitò partite dei Mondiali del 1950, oggi con un museo del calcio.
+625|Si visita per il museo.
+626|Un'arena polifunzionale, casa del Palmeiras, che ospita anche concerti.
+627|Se c'è una partita, la cosa migliore è andare con la maglia della squadra di casa.
+628|Allianz Parque, São Paulo
+629|Uno dei migliori e più importanti circuiti del mondo, sede del Gran Premio del Brasile.
+630|Controlla il calendario delle gare.
+631|L'unico stadio di prima divisione della zona, accanto alla stazione Tietê.
+632|Guarda il calendario delle partite.
+633|Il golf club di San Paolo, fondato da immigrati britannici, con diciotto buche.
+634|Bisogna essere soci di un golf club.
+635|Un club di aviazione generale con lezioni di pilota commerciale.
+636|aviazione
+637|Un cinema del 1967, preferito dai cinefili per i film difficili da trovare.
+638|Ha proiezioni speciali notturne.
+639|Un cinema famoso per il pavimento in legno e la decorazione portoghese all'ingresso.
+640|Si trova dentro il Conjunto Nacional.
+641|Un cinema amato dai locali, con anteprime speciali di cinema brasiliano.
+642|Molti film sono in portoghese.
+643|Un cinema e teatro con libreria, bistrot e panetteria francese.
+644|Si può abbinare a un pasto.
+645|Il più grande archivio del cinema brasiliano, con proiezioni di cinema classico e nazionale.
+646|Alcune proiezioni sono all'aperto.
+647|La sala di musica classica dell'Orchestra Sinfonica dello Stato di San Paolo (OSESP).
+648|Controlla il programma in anticipo.
+649|Un teatro del 1929 che presenta i musical più popolari, in stile Broadway.
+650|Gli spettacoli sono in portoghese.
+651|Un teatro di grandi spettacoli, spesso adattamenti di Broadway con attori brasiliani.
+652|I testi sono in portoghese.
+653|Un auditorium di Niemeyer pensato per i concerti, con una porta sul retro che si apre sul parco.
+654|I concerti all'aperto sono un bel programma.
+655|Una delle più grandi sale da concerto dell'America Latina, con artisti brasiliani e internazionali.
+656|Guarda il programma per vedere chi suona.
+657|Centri culturali
+658|Un'ottima programmazione di arte, cinema e teatro nell'ex edificio della banca.
+659|Controlla il programma del mese.
+660|Un centro culturale con biblioteca, cinema e concerti.
+661|Ha eventi a durata limitata.
+662|La biblioteca più grande della città, con milioni di titoli.
+663|Serve per vedere l'edificio e gli spazi.
+664|Un parco coperto della Turma da Mônica, con una ventina di attrazioni pensate per i bambini.
+665|Si trova dentro un centro commerciale.
+666|🎶 Bar e serate
+667|Tour ed esperienze
+668|Gite in giornata
+669|L'essenziale se hai una sola giornata.
+670|Giorno 1 · mattina
+671|Giorno 1 · pomeriggio
+672|Giorno 2 · mattina
+673|Giorno 2 · mezzogiorno
+674|Giorno 2 · pomeriggio
+675|Giorno 3 · mattina
+676|Giorno 3 · pomeriggio
+677|Il meglio senza spendere in biglietti.
+678|Una giornata pensata per i bambini.
+679|Da nord a sud attraverso il centro
+680|Come pagare
+681|Contactless
+682|In bici e a piedi
+683|Bicicletta
+684|Auto
+685|Polizia Militare (emergenze)
+686|Ambulanza (SAMU)
+687|Violenza contro le donne
+688|Cucina dal mondo
+689|Periodo migliore
+690|Estate
+691|Domeniche
+692|Puntualità
+693|Metro
+694|Nessuna stazione della metro vicina: meglio app, autobus o a piedi
+695|Es.: LATAM, GOL, Aerolíneas Argentinas…
+696|Pizza
+697|Importo in reais
+698|Sito ufficiale dell'aeroporto
+699|Sito ufficiale della metro
+700|Sito ufficiale dei treni
+701|Non accettare passaggi da chi ti offre un'auto nella sala arrivi.
+702|Prima di uscire, metti via il telefono: non tenerlo in mano per strada.
+703|Se il tuo telefono supporta l'eSIM, puoi attivarla prima di partire: è la cosa più comoda.
+704|Per comprare una SIM in Brasile ti chiedono il passaporto e a volte un CPF (codice fiscale): nei negozi degli operatori lo risolvono.
+705|Molti bar, hotel e centri commerciali hanno Wi-Fi gratis.
+706|Con la carta puoi pagare quasi tutto, anche contactless.
+707|Porta un po' di contanti per la spiaggia, i chioschi e le bancarelle.
+708|Se il bancomat o il POS ti propone di addebitare nella tua valuta, scegli di pagare in reais.
+709|Linee della metro
+710|Localiza
+711|Movida
+712|Unidas
+713|Hertz
+714|Con la patente di un paese del Mercosur puoi guidare da turista; altrimenti porta anche il permesso internazionale di guida.
+715|Ci sono pedaggi sulle strade: molte auto a noleggio hanno il pagamento automatico incluso, chiedi al ritiro.
+716|Non lasciare niente in vista in auto e parcheggia in posti custoditi o nei parcheggi.
+717|Usa Waze o Google Maps, ma evita le scorciatoie che ti portano di notte per strade che non conosci.
+718|Auto con autista. Vedi il prezzo prima di chiamare.
+719|L'altra app di auto con autista molto usata in Brasile, anche con taxi.
+720|Percorsi in autobus e metro, con orari in tempo reale.
+721|Mappe e percorsi con i mezzi, a piedi e in bici.
+722|Per mangiare
+723|L'app di consegna di cibo più usata in Brasile.
+724|In Brasile si usa per tutto: prenotazioni, domande e perfino per ordinare.
+725|Per tradurre
+726|Per parlare con chi non parla la tua lingua: traduce quello che dici, testi e cartelli con la fotocamera.
+727|Avvisi su ritardi e cambi sulle linee della metro.
+728|Scioperi (greve), chiusure e manifestazioni nelle notizie del giorno.
+729|Buongiorno (il pomeriggio, "Boa tarde"; la sera, "Boa noite")
+730|Ciao, a qualsiasi ora
+731|Grazie ("obrigado" se sei un uomo, "obrigada" se sei una donna)
+732|Per favore
+733|Ciao
+734|Per chiedere il conto
+735|Per chiedere se accettano la carta
+736|Per ordinare una birra alla spina
+737|Per chiedere se possono parlarti in spagnolo
+738|Informazioni turistiche
+739|Ospedali
+740|Consolati
+741|Aeroporti e stazioni
+742|Regno Unito · Consolato
+743|Svizzera · Consolato
+744|Farmacie vicine, sulla mappa.
+745|Consolato del Cile
+746|Consolato della Colombia
+747|Consolato di Spagna
+748|Consolato d'Italia
+749|Consolato del Messico
+750|Consolato dell'Uruguay
+751|Trova ambasciate e consolati sulla mappa.
+752|Minimarket o chiosco
+753|Panetteria
+754|Bagno
+755|Topo da museo
+756|Polmone verde
+757|Parchi e belvedere
+758|Passaporto valido e una copia sul cellulare
+759|Scaricare questa guida prima di partire
+760|I classici della città
+761|Gite di un giorno
+762|Carnevale
+763|Aprile o maggio
+764|Parole che vedrai
+765|Entrada · Saída
+766|Entrata e uscita.
+767|Farmacia.
+768|Bagno.
+769|Viaggia con un'assicurazione che copra le cure mediche all'estero.
+770|La guida include luoghi verificati, ognuno indicato sulla mappa.
+771|Usiamo livelli ($ - $$$$) invece di importi perché i prezzi cambiano spesso. In molti luoghi il livello è una stima, e viene indicato.
+772|fotografia
+773|centro culturale
+774|street art
+775|zoo
+776|stazione
+777|24 ore
+778|Prenotate per il fine settimana.
+779|musica dal vivo
+780|da condividere
+781|Michelin
+782|Prenota in anticipo.
+783|fusion
+784|elettronica
+785|elicottero
+786|montagna
+787|Natura e parchi
+788|Porta acqua e scarpe comode.
+789|Ostelli
+790|Chiedete cosa è incluso prima di prenotare.
+791|Hotel economici
+792|Hotel di categoria
+793|Hotel di lusso
+794|Mercati e fiere
+795|galleria
+796|Buona scelta per un giorno di pioggia.
+797|Pratique pour préparer un pique-nique.
+798|nuoto
+799|Stadi
+800|Chiedi delle lezioni di prova.
+801|Cinema
+802|Teatri e musica
+803|musica classica
+804|parco a tema

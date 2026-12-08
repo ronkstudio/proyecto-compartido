@@ -778,6 +778,5 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "La programación es alternativa.": "放映另类影片。",
 "Un cine antiguo dedicado a películas de otras épocas.": "专门放映往昔老片的古老影院。",
 "Es toda una cápsula del tiempo.": "简直是一个时光胶囊。",
-"cine clásico": "经典影院",
 "Tabernas de vino y noche": "葡萄酒酒馆和夜生活"
 });

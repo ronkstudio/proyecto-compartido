@@ -476,7 +476,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Calculá un par de horas: hay mucho para tocar y probar.": "预留两小时左右，可动手体验的内容很多。",
 "economía": "经济",
 "Museo con figuras de cera de personajes famosos, en una casona de la colonia Juárez.": "名人蜡像馆，位于华雷斯区的一座老宅内。",
-"Buena opción para un día de lluvia.": "下雨天的好去处。",
 "La casa y estudio del arquitecto Luis Barragán, conocida por su manejo del color y la luz.": "建筑师路易斯·巴拉甘的住宅兼工作室，以色彩与光线的运用闻名。",
 "Se visita con reserva: sacá el turno con mucha anticipación en su web.": "需预约参观，请尽早在官网预订。",
 "Una de las obras más conocidas de Luis Barragán, encargada en 1975, famosa por sus colores.": "路易斯·巴拉甘最知名的作品之一，1975年受委托设计，以色彩著称。",

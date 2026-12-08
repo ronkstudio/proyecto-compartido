@@ -151,7 +151,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Festival de Cine de Cancún": "坎昆电影节",
 "Proyecciones y actividades de cine. Confirmá la fecha antes.": "电影放映及相关活动。请事先确认日期。",
 "Procesiones y celebraciones en todo México.": "墨西哥全国各地举行游行和庆祝活动。",
-"De diciembre a marzo": "12月至次年3月",
 "Temporada de rayas águila en Cozumel": "科苏梅尔鹰鳐季",
 "La época en que se ven rayas águila al bucear.": "潜水时能看到鹰鳐的时节。",
 "Ruinas mayas en plena Zona Hotelera, con plataformas y muchas iguanas.": "位于酒店区中心的玛雅遗址，有石砌平台和许多鬣蜥。",
