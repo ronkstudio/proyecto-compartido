@@ -72,5 +72,7 @@ window.GUIA_CIUDADES = [
   { id: "atenas", name: "Atenas", country: "Grecia", flag: "🇬🇷", letra: "GFS+Didot",
     files: ["atenas", "atenas-coords", "atenas-extra", "atenas-zones", "atenas-lugares", "atenas-hoy", "atenas-local"] },
   { id: "cancun", name: "Cancún", country: "México", flag: "🇲🇽", letra: "Baloo+2:wght@600;700",
-    files: ["cancun", "cancun-coords", "cancun-extra", "cancun-zones", "cancun-lugares", "cancun-hoy", "cancun-local"] }
+    files: ["cancun", "cancun-coords", "cancun-extra", "cancun-zones", "cancun-lugares", "cancun-hoy", "cancun-local"] },
+  { id: "osaka", name: "Osaka", country: "Japón", flag: "🇯🇵", letra: "Dela+Gothic+One",
+    files: ["osaka", "osaka-coords", "osaka-extra", "osaka-zones", "osaka-lugares", "osaka-hoy", "osaka-local"] }
 ];

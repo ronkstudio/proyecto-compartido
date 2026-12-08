@@ -1361,3 +1361,43 @@
   }
 }
 :root[data-ciudad="cancun"] { font-synthesis: none; }
+
+/* Osaka (tarjeta #381): rojo de los neones y del castillo, azul noche y verde de los techos. */
+:root[data-ciudad="osaka"] {
+  --accent: #b3261e;
+  --accent-ink: #ffffff;
+  --bg: #faf5f0;
+  --brand: #1c2a44;
+  --hero-bg: linear-gradient(170deg, #121c33 0%, #2a2f5a 46%, #b3261e 82%, #e8744f 100%);
+  --hero-glow: radial-gradient(circle, rgba(255, 190, 170, .34), rgba(255, 190, 170, 0) 66%);
+  --hero-motif: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='24' viewBox='0 0 40 24' fill='none' stroke='%23fff' stroke-width='2'%3E%3Cpath d='M0 24Q10 4 20 24Q30 4 40 24'/%3E%3C/svg%3E");
+  --hero-motif-op: .1;
+  --hero-motif-size: 40px 24px;
+  --hero-shadow: rgba(28, 42, 68, .3);
+  --ink: #1f2330;
+  --ink-2: #3c4252;
+  --ink-3: #5c6372;
+  --line: #e4d9d0;
+  --radius: 12px;
+  --serif: "Dela Gothic One", "Hiragino Sans", sans-serif;
+  --shadow: 0 6px 18px rgba(28, 42, 68, .12);
+  --sun: #f2a49b;
+  --sun-ink: #3a0f0b;
+  --surface: #ffffff;
+  --surface-2: #f2e8e0;
+}
+@media (prefers-color-scheme: dark) {
+  :root[data-ciudad="osaka"] {
+    --accent: #ff9a8b;
+    --accent-ink: #3a0f0b;
+    --bg: #12151f;
+    --brand: #0b0e17;
+    --ink: #f2eeea;
+    --ink-2: #cfc8c2;
+    --ink-3: #a29b95;
+    --line: #2d3345;
+    --surface: #1a1f2e;
+    --surface-2: #242a3d;
+  }
+}
+:root[data-ciudad="osaka"] { font-synthesis: none; }

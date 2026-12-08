@@ -354,6 +354,16 @@
       s += '<g class="a-agua" style="' + D(.4) + '" fill="none" stroke="#9fd0f5" stroke-width="4" stroke-linecap="round"><path d="M-40 266q20-10 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0"/><path d="M-20 284q20-10 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0"/></g>';
       return s;
     },
+    /* Osaka (tarjeta #381): el sol rojo, el castillo con techos verdes y el canal con neones. */
+    osaka: () => {
+      let s = '<circle class="a-amanece" style="' + D(0) + '" cx="318" cy="72" r="30" fill="#f2a49b" opacity=".95"/>';
+      s += '<g class="a-sube" style="' + D(.15) + '"><path d="M84 252L102 196H298L316 252Z" fill="#8c929c"/><path d="M110 224H290M104 208H296" stroke="#6f7580" stroke-width="3" fill="none"/></g>';
+      s += '<g class="a-sube" style="' + D(.4) + '"><path d="M122 196V164H278V196Z" fill="#f7f3ea"/><path d="M108 168H292L270 148H130Z" fill="#2f7d6a"/><path d="M144 148V120H256V148Z" fill="#f7f3ea"/><path d="M130 124H270L250 106H150Z" fill="#2f7d6a"/><path d="M166 106V82H234V106Z" fill="#f7f3ea"/><path d="M154 86H246L226 66H174Z" fill="#2f7d6a"/><path d="M200 66V52" stroke="#d8a93a" stroke-width="4"/><path d="M190 52h20l-10-12Z" fill="#d8a93a"/></g>';
+      s += '<g class="a-pop" style="' + D(.65) + '">' + [[160, 180], [200, 180], [240, 180], [180, 136], [220, 136]].map(w => '<path d="M' + (w[0] - 7) + ' ' + w[1] + 'h14v12h-14Z" fill="#c0392b"/>').join("") + '</g>';
+      s += '<g class="a-sube" style="' + D(.55) + '">' + [[28, 228, 34, "#e8453c"], [334, 224, 40, "#e8453c"], [66, 238, 24, "#f08a5d"]].map(b => '<path d="M' + b[0] + ' 252V' + b[1] + 'h' + b[2] + 'V252Z" fill="#1c2a44"/><path d="M' + (b[0] + 5) + ' ' + (b[1] + 8) + 'h' + (b[2] - 10) + 'v6h-' + (b[2] - 10) + 'Z" fill="' + b[3] + '"/>').join("") + '</g>';
+      s += '<g class="a-agua" style="' + D(.4) + '" fill="none" stroke="#f08a5d" stroke-width="4" stroke-linecap="round"><path d="M-40 266q20-10 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0"/><path d="M-20 284q20-10 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0"/></g>';
+      return s;
+    },
     /* Cancún (tarjeta #378): el sol, la pirámide de Kukulcán, palmeras, el mar y una tortuga. */
     cancun: () => {
       let s = '<circle class="a-amanece" style="' + D(0) + '" cx="306" cy="74" r="32" fill="#ffd9a0"/>';
@@ -440,12 +450,14 @@
     florencia: '<path d="M3 20q0-11 8-13q8 2 8 13Z" fill="#b4553a" stroke="#fff" stroke-width=".8"/><path d="M11 20V7M7 20q0-9 4-13q4 4 4 13" fill="none" stroke="#fff" stroke-width=".6"/><path d="M9.5 7V4h3v3M11 4V1" fill="none" stroke="#efe4d6" stroke-width="1.2"/>',
     /* Venecia: máscaras de carnaval */
     venecia: '<path d="M2 7Q6 4 10 7Q14 4 18 7Q18 14 13.5 14Q11.5 14 10 11.5Q8.500 14 6.500 14Q2 14 2 7Z" fill="#f3eee4" stroke="#8e2432" stroke-width="1"/><path d="M5 8.5q2-1.5 3.5.5-1.8 1.5-3.500-.5ZM15 8.500q-2-1.500-3.500.500 1.800 1.500 3.500-.500Z" fill="#14161c"/><path d="M3 6Q4 1 8 2M17 6Q16 1 12 2" fill="none" stroke="#c0394b" stroke-width="1.4"/>',
+    /* Osaka: castillo */
+    osaka: '<path d="M3 19h16l-1.500-4H4.500Z" fill="#8c929c"/><path d="M5 15V11h12v4Z" fill="#f7f3ea" stroke="#c0392b" stroke-width=".8"/><path d="M3.500 11L5.500 8h11l2 3Z" fill="#2f7d6a"/><path d="M7 8V5.500h8V8Z" fill="#f7f3ea" stroke="#c0392b" stroke-width=".8"/><path d="M6 5.500L8 3h6l2 2.500Z" fill="#2f7d6a"/>',
     /* Atenas: columnas de mármol */
     atenas: '<path d="M3 4h16v3H3Z" fill="#f3eee2" stroke="#0f5390" stroke-width=".9"/><path d="M5 7h12l-1 2H6Z" fill="#d8cfbd"/><path d="M7 9h8v9H7Z" fill="#f3eee2" stroke="#0f5390" stroke-width=".9"/><path d="M9.500 9v9M12.500 9v9" stroke="#0f5390" stroke-width=".8"/><path d="M5 18h12v2.500H5Z" fill="#d8cfbd"/>',
     cancun: '<ellipse cx="11" cy="12" rx="7" ry="6" fill="#3f8f5f" stroke="#0b3b2a" stroke-width=".9"/><circle cx="19" cy="11" r="2.600" fill="#6fbf86" stroke="#0b3b2a" stroke-width=".8"/><path d="M6 8L2 5M15 7l3-3M6 16l-4 3M15 17l3 3" stroke="#3f8f5f" stroke-width="2.400" stroke-linecap="round"/><path d="M8 10l3-2 3 2v4l-3 2-3-2Z" fill="none" stroke="#cdeed8" stroke-width=".8"/>'
   };
   /* Cómo se mueven: "cae" (con gravedad, como monedas tiradas), "sube" (como burbujas) o "explota" (para todos lados). */
-  const MOV = { cancun: "sube", roma: "cae", rio: "sube", amsterdam: "cae", paris: "explota", madrid: "explota", berlin: "explota", caba: "explota", barcelona: "explota", bogota: "explota", lisboa: "cae", tokio: "cae", pekin: "sube", londres: "sube", bangkok: "explota", nuevayork: "cae", estambul: "cae", dubai: "explota", singapur: "explota", seul: "sube", cdmx: "cae", hongkong: "cae", milan: "sube", kualalumpur: "cae", praga: "sube", viena: "sube", santiago: "cae", lima: "cae", montevideo: "sube", miami: "sube", florencia: "sube", venecia: "sube", atenas: "cae" };
+  const MOV = { cancun: "sube", roma: "cae", rio: "sube", amsterdam: "cae", paris: "explota", madrid: "explota", berlin: "explota", caba: "explota", barcelona: "explota", bogota: "explota", lisboa: "cae", tokio: "cae", pekin: "sube", londres: "sube", bangkok: "explota", nuevayork: "cae", estambul: "cae", dubai: "explota", singapur: "explota", seul: "sube", cdmx: "cae", hongkong: "cae", milan: "sube", kualalumpur: "cae", praga: "sube", viena: "sube", santiago: "cae", lima: "cae", montevideo: "sube", miami: "sube", florencia: "sube", venecia: "sube", atenas: "cae", osaka: "cae" };
 
   const nombreCiudad = id => {
     const c = (window.GUIA_CIUDADES || []).find(x => x.id === id);
