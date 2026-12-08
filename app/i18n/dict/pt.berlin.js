@@ -181,7 +181,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Suelen ser pagos, también en estaciones y centros comerciales. Tené monedas a mano.": "Costumam ser pagos, também em estações e shoppings. Tenha moedas à mão.",
 "Las farmacias tienen una cruz o una A roja. Fuera de horario hay farmacias de turno. Urgencias: 112.": "As farmácias têm uma cruz ou um A vermelho. Fora do horário há farmácias de plantão. Emergências: 112.",
 "Se da la mano. Con desconocidos se usa el trato formal, de usted.": "Aperta-se a mão. Com desconhecidos usa-se o tratamento formal.",
-"Puntualidad": "Pontualidade",
 "Se llega a horario: a una reserva, a un tour o a una cita.": "Chega-se na hora: a uma reserva, a um passeio ou a um compromisso.",
 "En los clubes": "Nos clubes",
 "Muchos no dejan sacar fotos y tapan la cámara del celular con un sticker. La entrada la decide el portero y no se discute.": "Muitos não deixam tirar fotos e tapam a câmera do celular com um adesivo. Quem decide a entrada é o porteiro, e não se discute.",

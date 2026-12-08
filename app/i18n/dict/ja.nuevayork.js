@@ -267,7 +267,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Propina y impuesto": "チップと税金",
 "Al precio del menú se suman el impuesto y la propina: la cuenta termina bastante más alta.": "メニューの価格に税金とチップが加わるので、会計はかなり高くなります。",
 "Los restaurantes de moda se llenan: reservá por su web o app. En los más simples se hace fila.": "人気レストランは混み合うので、公式サイトやアプリで予約しましょう。気軽な店では列に並びます。",
-"Comida del mundo": "世界の料理",
 "Queens y Brooklyn tienen cocinas de casi todos los países, muchas veces más baratas que en Manhattan.": "クイーンズとブルックリンにはほぼ世界中の料理があり、マンハッタンより安いことも多いです。",
 "Llamá al 911 para ambulancia, policía o bomberos.": "救急車・警察・消防は911に電話してください。",
 "Muy cara": "とても高額",

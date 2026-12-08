@@ -172,7 +172,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El puerto de los cruceros.": "クルーズ船の港。",
 "Condado de Miami-Dade: 311": "マイアミ・デイド郡：311",
 "Información del condado (no es para emergencias).": "郡の案内窓口（緊急用ではありません）。",
-"Almacén o kiosco": "食料品店や売店",
 "3 lugares de comida cubana": "キューバ料理の店3軒",
 "Cubana": "キューバ料理",
 "Mesa con estrella": "星付きの食卓",

@@ -431,7 +431,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Bares y coctelería": "バーとカクテル",
 "Coctelería clásica con muchísimas absentas y rones.": "アブサンとラムが豊富な正統派カクテルバー。",
 "Un bar en el sótano gótico de un hotel de la plaza.": "広場に面したホテルのゴシック様式の地下にあるバー。",
-"Reservá para el fin de semana.": "週末は予約を。",
 "Un bar temático con tragos de presentación teatral.": "演出たっぷりのドリンクが出るテーマバー。",
 "Pedí la carta para elegir por sabor.": "メニューをもらって味で選びましょう。",
 "Coctelería relajada en la zona de bares de Žižkov.": "ジシュコフのバー街にある気楽なカクテルバー。",

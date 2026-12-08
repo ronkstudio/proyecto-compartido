@@ -181,7 +181,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Suelen ser pagos, también en estaciones y centros comerciales. Tené monedas a mano.": "They usually charge, also in stations and shopping centres. Keep coins handy.",
 "Las farmacias tienen una cruz o una A roja. Fuera de horario hay farmacias de turno. Urgencias: 112.": "Pharmacies have a cross or a red A. Out of hours there are emergency pharmacies. Emergencies: 112.",
 "Se da la mano. Con desconocidos se usa el trato formal, de usted.": "People shake hands. With strangers the formal form of address is used.",
-"Puntualidad": "Punctuality",
 "Se llega a horario: a una reserva, a un tour o a una cita.": "People arrive on time: for a booking, a tour or an appointment.",
 "En los clubes": "In clubs",
 "Muchos no dejan sacar fotos y tapan la cámara del celular con un sticker. La entrada la decide el portero y no se discute.": "Many don't allow photos and cover your phone camera with a sticker. The doorman decides who gets in, and it's not up for discussion.",

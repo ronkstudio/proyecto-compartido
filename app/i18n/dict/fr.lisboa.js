@@ -79,7 +79,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "La tarjeta turística oficial: transporte gratis, entrada gratis a decenas de museos y monumentos, y descuentos en otros.": "La carte touristique officielle : transports gratuits, entrée gratuite dans des dizaines de musées et monuments, et réductions ailleurs.",
 "19 de noviembre de 2026, con las webs oficiales del metro, Carris, CP y los barcos. Si algo no coincide, valen los carteles del transporte.": "19 novembre 2026, avec les sites officiels du métro, de Carris, de la CP et des bateaux. En cas de différence, les panneaux des transports font foi.",
 "Metro de Lisboa": "Métro de Lisbonne",
-"Cuatro líneas": "Quatre lignes",
 "Azul, Amarela, Verde y Vermelha, con estaciones decoradas con azulejos de artistas portugueses.": "Azul, Amarela, Verde et Vermelha, avec des stations décorées d'azulejos d'artistes portugais.",
 "La línea Vermelha llega a la terminal 1 del aeropuerto. Para el centro se combina en Alameda (Verde) o São Sebastião (Azul).": "La ligne Vermelha dessert le terminal 1 de l'aéroport. Pour le centre, changez à Alameda (Verde) ou São Sebastião (Azul).",
 "Cómo entrar": "Comment entrer",

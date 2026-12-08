@@ -172,7 +172,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El puerto de los cruceros.": "Le port des croisières.",
 "Condado de Miami-Dade: 311": "Comté de Miami-Dade : 311",
 "Información del condado (no es para emergencias).": "Informations du comté (pas pour les urgences).",
-"Almacén o kiosco": "Épicerie ou kiosque",
 "3 lugares de comida cubana": "3 adresses de cuisine cubaine",
 "Cubana": "Cuisine cubaine",
 "Mesa con estrella": "Table étoilée",

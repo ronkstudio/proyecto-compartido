@@ -168,7 +168,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Kwong Wah Hospital": "広華病院",
 "North Lantau Hospital": "北ランタオ病院",
 "Prince of Wales Hospital": "プリンス・オブ・ウェールズ病院",
-"Consulado de Italia": "イタリア領事館",
 "Desde acá sale el tren Airport Express al centro.": "市内中心部行きのエアポート・エクスプレスはここから出発します。",
 "Embajada o consulado de Portugal": "ポルトガル大使館または領事館",
 "Buscalo en el mapa o en la web de su cancillería.": "地図またはその国の外務省のウェブサイトで探してください。",

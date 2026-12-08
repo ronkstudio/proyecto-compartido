@@ -267,7 +267,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Propina y impuesto": "Tip and tax",
 "Al precio del menú se suman el impuesto y la propina: la cuenta termina bastante más alta.": "Tax and tip are added to the menu price: the bill ends up quite a bit higher.",
 "Los restaurantes de moda se llenan: reservá por su web o app. En los más simples se hace fila.": "Trendy restaurants fill up: book on their website or app. At the simpler places, you wait in line.",
-"Comida del mundo": "World food",
 "Queens y Brooklyn tienen cocinas de casi todos los países, muchas veces más baratas que en Manhattan.": "Queens and Brooklyn have food from almost every country, often cheaper than in Manhattan.",
 "Llamá al 911 para ambulancia, policía o bomberos.": "Call 911 for an ambulance, the police or the fire department.",
 "Muy cara": "Very expensive",

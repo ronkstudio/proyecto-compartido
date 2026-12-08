@@ -431,7 +431,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Bares y coctelería": "Bars and cocktails",
 "Coctelería clásica con muchísimas absentas y rones.": "Classic cocktail bar with a huge range of absinthes and rums.",
 "Un bar en el sótano gótico de un hotel de la plaza.": "A bar in the Gothic cellar of a hotel on the square.",
-"Reservá para el fin de semana.": "Book for the weekend.",
 "Un bar temático con tragos de presentación teatral.": "A themed bar with theatrically presented drinks.",
 "Pedí la carta para elegir por sabor.": "Ask for the menu to choose by flavor.",
 "Coctelería relajada en la zona de bares de Žižkov.": "Relaxed cocktail bar in the Žižkov bar district.",

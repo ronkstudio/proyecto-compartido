@@ -8,6 +8,7 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 
 ## Últimos cambios
 
+- 08/12 · #388 · San Pablo, ciudad 35: 210 lugares con excursiones a la costa y la sierra, metro de 5 líneas, 49 fotos, identidad e intro propias y 8 idiomas.
 - 08/12 · #381 · Osaka, ciudad 34: 189 lugares con Nara, Kioto, Kobe y Himeji, metro de 9 líneas, 59 fotos, identidad e intro propias y 8 idiomas.
 - 08/12 · #385 · El aviso de trabajo automático parado mira la tarjeta del lote de ciudades abierto (antes solo #271, ya cerrada, y no avisaba).
 - 08/12 · #382 · Revisión automática de la guía: lista de pendientes (`herramientas/ciudad/pendientes.js`), agente `actualizador` y skill `actualizar-guia`, en la nube lunes, miércoles y viernes. Prueba en Pekín: el ingreso sin visa, extendido al 31/12/2028; 4 lugares corregidos y 4 sacados por cierre, con fuente.
@@ -17,7 +18,6 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 - 06/12 · #372 · Venecia: salen fotos que no correspondían, consulado de Perú, nombres, calendario y ubicaciones corregidos con su fuente, y niveles de precio completos.
 - 06/12 · #370 · Venecia, ciudad 31: 248 lugares, vaporetto líneas 1 y 2, 78 fotos, identidad e intro propias y 8 idiomas.
 - 06/12 · #368 · Florencia, ciudad 30: 212 lugares, tranvías T1 y T2, 76 fotos, identidad e intro propias y 8 idiomas.
-- 05/12 · #365 · Miami: direcciones revisadas contra el mapa, el estadio de Fort Lauderdale con su nombre actual, dos lugares más de precio alto y el término local de los kioscos.
 
 ## Decidido
 
@@ -80,6 +80,7 @@ Todas tienen la misma estructura: lugares en 9 categorías, mapa con puntos de a
 | Atenas (`atenas`) | 215 | Agenda fija | `docs/fuentes-atenas.md` | Fotos de 47 lugares; niveles de precio estimados; faltan los consulados de Colombia, Paraguay, Bolivia y Ecuador; celular real |
 | Cancún (`cancun`) | 205 | Agenda fija | `docs/fuentes-cancun.md` | Fotos de 28 lugares; niveles de precio estimados; embajadas en Ciudad de México (hay pocos consulados en Cancún); sin metro (ferries como líneas); celular real |
 | Osaka (`osaka`) | 189 | Agenda fija | `docs/fuentes-osaka.md` | Fotos de 59 lugares; niveles de precio estimados y sin lugares con fuente en varios niveles (tours, deportes, entretenimiento, excursiones, compras y noche; ver fuentes); consulados solo los que figuran en el mapa; celular real |
+| San Pablo (`sanpablo`) | 210 | Agenda fija | `docs/fuentes-sanpablo.md` | Fotos de 49 lugares; niveles de precio estimados y sin lugares con fuente en varios niveles (deportes, excursiones, noche, entretenimiento y tours; ver fuentes); consulados con sede solo los que figuran en el mapa (el resto, búsqueda en el mapa); celular real |
 
 La cantidad de lugares se contó el 19/11/2026 desde `data/` (lista `places` de cada ciudad). Las agendas automáticas las baja `.github/workflows/publicar-guia.yml` dos veces por día con los scripts de `herramientas/`. Solo Buenos Aires tiene las 6 capas de zonas del mapa.
 

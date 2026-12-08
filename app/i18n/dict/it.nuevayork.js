@@ -267,7 +267,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Propina y impuesto": "Mancia e tasse",
 "Al precio del menú se suman el impuesto y la propina: la cuenta termina bastante más alta.": "Al prezzo del menù si aggiungono tasse e mancia: il conto finale è parecchio più alto.",
 "Los restaurantes de moda se llenan: reservá por su web o app. En los más simples se hace fila.": "I ristoranti alla moda si riempiono: prenota sul loro sito o app. In quelli più semplici si fa la fila.",
-"Comida del mundo": "Cucina dal mondo",
 "Queens y Brooklyn tienen cocinas de casi todos los países, muchas veces más baratas que en Manhattan.": "Queens e Brooklyn hanno cucine di quasi tutti i paesi, spesso più economiche che a Manhattan.",
 "Llamá al 911 para ambulancia, policía o bomberos.": "Chiama il 911 per ambulanza, polizia o vigili del fuoco.",
 "Muy cara": "Molto cara",

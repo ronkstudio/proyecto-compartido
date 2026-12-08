@@ -476,7 +476,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Calculá un par de horas: hay mucho para tocar y probar.": "触って試せる展示が多いので、2時間ほど見ておきましょう。",
 "economía": "経済",
 "Museo con figuras de cera de personajes famosos, en una casona de la colonia Juárez.": "フアレス地区の邸宅にある、有名人のろう人形館。",
-"Buena opción para un día de lluvia.": "雨の日におすすめです。",
 "La casa y estudio del arquitecto Luis Barragán, conocida por su manejo del color y la luz.": "建築家ルイス・バラガンの自邸兼アトリエ。色と光の使い方で知られます。",
 "Se visita con reserva: sacá el turno con mucha anticipación en su web.": "予約制です。公式サイトで早めに予約しましょう。",
 "Una de las obras más conocidas de Luis Barragán, encargada en 1975, famosa por sus colores.": "1975年に依頼された、色彩で有名なルイス・バラガンの代表作の一つ。",

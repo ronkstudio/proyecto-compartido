@@ -151,7 +151,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Festival de Cine de Cancún": "カンクン映画祭",
 "Proyecciones y actividades de cine. Confirmá la fecha antes.": "上映会と映画関連イベント。事前に日程を確認してください。",
 "Procesiones y celebraciones en todo México.": "メキシコ全土で行列や祝祭が行われます。",
-"De diciembre a marzo": "12月から3月",
 "Temporada de rayas águila en Cozumel": "コスメルのマダラトビエイのシーズン",
 "La época en que se ven rayas águila al bucear.": "ダイビングでマダラトビエイが見られる時期。",
 "Ruinas mayas en plena Zona Hotelera, con plataformas y muchas iguanas.": "ホテルゾーンの真ん中にあるマヤ遺跡。基壇があり、イグアナがたくさんいます。",

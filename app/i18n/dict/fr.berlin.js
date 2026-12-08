@@ -181,7 +181,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Suelen ser pagos, también en estaciones y centros comerciales. Tené monedas a mano.": "Elles sont en général payantes, y compris dans les gares et les centres commerciaux. Gardez de la monnaie.",
 "Las farmacias tienen una cruz o una A roja. Fuera de horario hay farmacias de turno. Urgencias: 112.": "Les pharmacies ont une croix ou un A rouge. En dehors des horaires, il y a des pharmacies de garde. Urgences : 112.",
 "Se da la mano. Con desconocidos se usa el trato formal, de usted.": "On se serre la main. Avec les inconnus, on utilise le vouvoiement.",
-"Puntualidad": "Ponctualité",
 "Se llega a horario: a una reserva, a un tour o a una cita.": "On arrive à l'heure : à une réservation, à une visite ou à un rendez-vous.",
 "En los clubes": "Dans les clubs",
 "Muchos no dejan sacar fotos y tapan la cámara del celular con un sticker. La entrada la decide el portero y no se discute.": "Beaucoup interdisent les photos et couvrent l'appareil photo du téléphone avec un autocollant. C'est le portier qui décide de l'entrée, et cela ne se discute pas.",

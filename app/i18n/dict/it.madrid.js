@@ -256,7 +256,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Información turística oficial y ayuda si te robaron: +34 91 578 78 10.": "Informazioni turistiche ufficiali e aiuto in caso di furto: +34 91 578 78 10.",
 "Paseo del Arte": "Paseo del Arte",
 "Churros con chocolate": "Churros con cioccolata",
-"Pulmón verde": "Polmone verde",
 "2 parques o jardines": "2 parchi o giardini",
 "¡Olé!": "Olé!",
 "Un tablao flamenco": "Un tablao di flamenco",

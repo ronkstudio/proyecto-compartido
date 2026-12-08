@@ -476,7 +476,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Calculá un par de horas: hay mucho para tocar y probar.": "Allow a couple of hours: there is plenty to touch and try.",
 "economía": "economics",
 "Museo con figuras de cera de personajes famosos, en una casona de la colonia Juárez.": "A museum of wax figures of famous people, in a mansion in Colonia Juárez.",
-"Buena opción para un día de lluvia.": "A good choice for a rainy day.",
 "La casa y estudio del arquitecto Luis Barragán, conocida por su manejo del color y la luz.": "The home and studio of architect Luis Barragán, known for its use of colour and light.",
 "Se visita con reserva: sacá el turno con mucha anticipación en su web.": "Visits by booking: reserve well ahead on its website.",
 "Una de las obras más conocidas de Luis Barragán, encargada en 1975, famosa por sus colores.": "One of Luis Barragán's best-known works, commissioned in 1975 and famous for its colours.",
