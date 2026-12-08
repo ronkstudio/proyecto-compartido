@@ -1,8 +1,8 @@
 # Vigila que el trabajo automático de la guía no se corte (tarjeta #275).
 # El trabajo lo hace una tarea programada en la computadora de Bautista, que sube cambios seguido a ramas tarea-*.
 # Cada 15 minutos, esta acción mira cuándo fue la última subida a una rama tarea-* o a main. Si pasaron más de 2 horas
-# y todavía quedan ciudades sin tildar en #271, comenta en #271 mencionando a Bautista: le llega como notificación
-# de GitHub al celular. Avisa una sola vez por corte (no repite si ya avisó después de la última subida).
+# comenta en la tarjeta del lote de ciudades abierto (tarjeta #385; antes solo miraba #271, que se cerró) mencionando
+# a Bautista: le llega como notificación de GitHub por mail y al celular. La tarea ya no termina: sigue lote tras lote. Avisa una sola vez por corte (no repite si ya avisó después de la última subida).
 name: Vigilar el trabajo automático
 
 on:
@@ -24,10 +24,9 @@ jobs:
           REPO: ${{ github.repository }}
         run: |
           set -eu
-          # ¿Quedan ciudades sin tildar en el plan de #271?
-          faltan=$(gh api "repos/$REPO/issues/271/comments" --paginate -q '.[].body' | grep -c -- '- \[ \]' || true)
-          estado=$(gh api "repos/$REPO/issues/271" -q .state)
-          if [ "$estado" != "open" ] || [ "$faltan" = "0" ]; then echo "No queda trabajo pendiente en #271."; exit 0; fi
+          # Tarjeta donde avisar: la del lote de ciudades abierto más nuevo ("Ciudades nuevas por turismo …"); si no hay, #271.
+          tarjeta=$(gh issue list --repo "$REPO" --state open --search 'in:title "Ciudades nuevas por turismo"' --json number -q 'sort_by(.number) | last | .number // empty')
+          tarjeta=${tarjeta:-271}
           # Última subida: la fecha más nueva entre main y las ramas tarea-*.
           ultima=0
           for rama in $(gh api "repos/$REPO/branches" --paginate -q '.[].name' | grep -E '^(main|tarea-)'); do
@@ -40,8 +39,8 @@ jobs:
           echo "Última subida hace $horas horas."
           if [ $(( ahora - ultima )) -lt 7200 ]; then exit 0; fi
           # ¿Ya avisamos después de la última subida?
-          ya=$(gh api "repos/$REPO/issues/271/comments" --paginate -q '.[] | select(.body | startswith("⚠️ El trabajo automático")) | .created_at' | while read -r c; do
+          ya=$(gh api "repos/$REPO/issues/$tarjeta/comments" --paginate -q '.[] | select(.body | startswith("⚠️ El trabajo automático")) | .created_at' | while read -r c; do
             if [ "$(date -d "$c" +%s)" -gt "$ultima" ]; then echo si; fi; done | head -1)
           if [ -n "$ya" ]; then echo "Ya se avisó de este corte."; exit 0; fi
           desde=$(TZ=America/Argentina/Buenos_Aires date -d "@$ultima" "+%d/%m a las %H:%M")
-          gh issue comment 271 --repo "$REPO" --body "⚠️ El trabajo automático de la guía está parado: no sube nada desde el $desde (hora de Buenos Aires), hace $horas horas. @ronkstudio fijate que la computadora esté prendida, enchufada, con internet y con la app de Claude abierta. Si se cortó por el límite de uso, retoma solo cuando se renueve."
+          gh issue comment "$tarjeta" --repo "$REPO" --body "⚠️ El trabajo automático de la guía está parado: no sube nada desde el $desde (hora de Buenos Aires), hace $horas horas. @ronkstudio fijate que la computadora esté prendida, enchufada, con internet y con la app de Claude abierta. Si se cortó por el límite de uso, retoma solo cuando se renueve."

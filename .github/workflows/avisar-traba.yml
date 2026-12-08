@@ -1,6 +1,6 @@
 # Avisa a Bautista al celular cuando el trabajo automático de la guía se traba (tarjeta #293).
 # La tarea programada la dispara con: gh workflow run avisar-traba.yml -f mensaje="..."
-# Comenta en #271 como robot de GitHub mencionando a Bautista: así le llega la notificación
+# Comenta en la tarjeta del lote de ciudades abierto (si no hay, en #271; tarjeta #385) como robot de GitHub mencionando a Bautista: así le llega la notificación
 # (un comentario hecho desde su propia cuenta no le avisa).
 name: Avisar traba del trabajo automático
 
@@ -18,10 +18,13 @@ jobs:
   avisar:
     runs-on: ubuntu-latest
     steps:
-      - name: Comentar en #271
+      - name: Comentar en la tarjeta del lote abierto
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           REPO: ${{ github.repository }}
           MENSAJE: ${{ inputs.mensaje }}
         run: |
-          gh issue comment 271 --repo "$REPO" --body "🚧 @ronkstudio el trabajo automático de la guía se trabó: $MENSAJE"
+          # Tarjeta donde avisar: la del lote de ciudades abierto más nuevo ("Ciudades nuevas por turismo …"); si no hay, #271.
+          tarjeta=$(gh issue list --repo "$REPO" --state open --search 'in:title "Ciudades nuevas por turismo"' --json number -q 'sort_by(.number) | last | .number // empty')
+          tarjeta=${tarjeta:-271}
+          gh issue comment "$tarjeta" --repo "$REPO" --body "🚧 @ronkstudio el trabajo automático de la guía se trabó: $MENSAJE"
