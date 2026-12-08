@@ -1401,3 +1401,42 @@
   }
 }
 :root[data-ciudad="osaka"] { font-synthesis: none; }
+
+:root[data-ciudad="sanpablo"] {
+  --accent: #5b3fa8;
+  --accent-ink: #ffffff;
+  --bg: #f6f4f1;
+  --brand: #231f3d;
+  --hero-bg: linear-gradient(170deg, #17142b 0%, #2f2766 48%, #6f3a8a 80%, #a04068 100%);
+  --hero-glow: radial-gradient(circle, rgba(255, 200, 190, .32), rgba(255, 200, 190, 0) 66%);
+  --hero-motif: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32' fill='none' stroke='%23fff' stroke-width='2'%3E%3Cpath d='M4 28V12h8v16M16 28V4h8v24'/%3E%3C/svg%3E");
+  --hero-motif-op: .08;
+  --hero-motif-size: 32px 32px;
+  --hero-shadow: rgba(35, 31, 61, .3);
+  --ink: #1f1d2b;
+  --ink-2: #3d3a4d;
+  --ink-3: #5d5a6e;
+  --line: #e2dcd6;
+  --radius: 12px;
+  --serif: "Archivo Black", "Arial Black", sans-serif;
+  --shadow: 0 6px 18px rgba(35, 31, 61, .12);
+  --sun: #f0b49a;
+  --sun-ink: #3a1a12;
+  --surface: #ffffff;
+  --surface-2: #eeeaf3;
+}
+@media (prefers-color-scheme: dark) {
+  :root[data-ciudad="sanpablo"] {
+    --accent: #b9a6f2;
+    --accent-ink: #1a1233;
+    --bg: #13111f;
+    --brand: #0c0a16;
+    --ink: #f1eef6;
+    --ink-2: #cdc8d8;
+    --ink-3: #a29cb3;
+    --line: #2f2b45;
+    --surface: #1b1829;
+    --surface-2: #262239;
+  }
+}
+:root[data-ciudad="sanpablo"] { font-synthesis: none; }

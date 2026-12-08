@@ -74,5 +74,7 @@ window.GUIA_CIUDADES = [
   { id: "cancun", name: "Cancún", country: "México", flag: "🇲🇽", letra: "Baloo+2:wght@600;700",
     files: ["cancun", "cancun-coords", "cancun-extra", "cancun-zones", "cancun-lugares", "cancun-hoy", "cancun-local"] },
   { id: "osaka", name: "Osaka", country: "Japón", flag: "🇯🇵", letra: "Dela+Gothic+One",
-    files: ["osaka", "osaka-coords", "osaka-extra", "osaka-zones", "osaka-lugares", "osaka-hoy", "osaka-local"] }
+    files: ["osaka", "osaka-coords", "osaka-extra", "osaka-zones", "osaka-lugares", "osaka-hoy", "osaka-local"] },
+  { id: "sanpablo", name: "San Pablo", country: "Brasil", flag: "🇧🇷", letra: "Archivo+Black",
+    files: ["sanpablo", "sanpablo-coords", "sanpablo-extra", "sanpablo-zones", "sanpablo-lugares", "sanpablo-hoy", "sanpablo-local"] }
 ];
