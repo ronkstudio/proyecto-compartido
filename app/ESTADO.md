@@ -1,7 +1,4 @@
 # Estado de la app
-| Venecia (`venecia`) | 251 | Agenda fija | `docs/fuentes-venecia.md` | Fotos de 73 lugares; niveles de precio estimados; consulados en Roma y Florencia; celular real |
-| Atenas (`atenas`) | 215 | Agenda fija | `docs/fuentes-atenas.md` | Fotos de 47 lugares; niveles de precio estimados; faltan los consulados de Colombia, Paraguay, Bolivia y Ecuador; celular real |
-| Cancún (`cancun`) | 205 | Agenda fija | `docs/fuentes-cancun.md` | Fotos de 28 lugares; niveles de precio estimados; embajadas en Ciudad de México (hay pocos consulados en Cancún); sin metro (ferries como líneas); celular real |
 
 Para los dos Claude: cómo está la app **hoy**, qué falta y qué se decidió. **Actualizalo cada vez que cambies algo de `app/`.**
 
@@ -11,6 +8,7 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 
 ## Últimos cambios
 
+- 08/12 · #382 · Revisión automática de la guía: lista de pendientes (`herramientas/ciudad/pendientes.js`), agente `actualizador` y skill `actualizar-guia`, en la nube lunes, miércoles y viernes. Prueba en Pekín: el ingreso sin visa, extendido al 31/12/2028; 4 lugares corregidos y 4 sacados por cierre, con fuente.
 - 06/12 · #378 · Cancún, ciudad 33: 205 lugares con Playa del Carmen, Cozumel, Tulum y excursiones, ferries a las islas, 28 fotos, identidad e intro propias y 8 idiomas.
 - 06/12 · #376 · Atenas, repaso: policía turística 1571, ubicación de una audioguía y fuentes completas; pruebas en claro y oscuro. Después: fichas contrastadas con sus fuentes y corregida la del lago de Vouliagmeni.
 - 06/12 · #374 · Atenas, ciudad 32: 215 lugares, metro líneas 1, 2 y 3, 47 fotos, identidad e intro propias y 8 idiomas. Faltan los consulados de Colombia, Paraguay, Bolivia y Ecuador.
@@ -20,7 +18,6 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 - 05/12 · #365 · Miami: direcciones revisadas contra el mapa, el estadio de Fort Lauderdale con su nombre actual, dos lugares más de precio alto y el término local de los kioscos.
 - 05/12 · #363 · Miami, ciudad 29: 200 lugares, Metrorail y Metromover, consulados, 57 fotos, identidad e intro propias y 8 idiomas. Quedan niveles de precio sin completar en noche, entretenimiento y excursiones (revisado en #365).
 - 04/12 · #359 · Buenos Aires: 9 lugares más para completar niveles de precio (calles para salir de noche, talabarterías y casas de cuero, una vinería y una casa de huéspedes). Con esto se completa el plan de precios en las 14 ciudades; quedan niveles anotados sin completar por falta de fuente.
-- 04/12 · #357 · Berlín: 10 lugares más para completar niveles de precio (calles con bares, una visita guiada gratis, conciertos de una escuela de música, una manufactura de porcelana, un globo mirador, un tour en Segway y un vuelo en helicóptero). Quedan niveles sin completar por falta de fuente.
 
 ## Decidido
 
@@ -60,7 +57,7 @@ Todas tienen la misma estructura: lugares en 9 categorías, mapa con puntos de a
 | Bogotá | 137 | Agenda fija | `docs/fuentes-bogota.md` | Fotos (casi no hay libres); ubicaciones por grilla aproximadas (~200 m); más embajadas |
 | Lisboa | 193 | Agenda fija | `docs/fuentes-lisboa.md` | Fotos; consulado de Uruguay (sin fuente oficial legible) |
 | Tokio | 242 | Agenda fija (torneos de sumo y cerezos) | `docs/fuentes-tokio.md` | Fotos de 53 lugares; ubicación aproximada de la embajada de Uruguay (se mudó en 2023) |
-| Pekín | 250 | Agenda fija (bandera, flores del Día Nacional y acrobacia) | `docs/fuentes-pekin.md` | Fotos de 89 lugares (sobre todo restaurantes, bares y tours); límites de barrios y capas de zonas; revisar la regla de ingreso sin visa (vence el 31/12/2026) |
+| Pekín | 246 | Agenda fija (bandera, flores del Día Nacional y acrobacia) | `docs/fuentes-pekin.md` | Fotos de 89 lugares (sobre todo restaurantes, bares y tours); límites de barrios y capas de zonas; revisar la regla de ingreso sin visa antes de que venza (extendida hasta el 31/12/2028) |
 | Londres | 208 | Agenda fija (mercados de Columbia Road y Maltby Street) | `docs/fuentes-londres.md` | Confirmar a mano en tfl.gov.uk lo de pagar el transporte (la web bloquea a los robots); fotos de 10 restaurantes y bares (no hay libres); capas de zonas |
 | Bangkok | 205 | Agenda fija (mercado de Chatuchak, Amphawa y muay thai en Rajadamnern) | `docs/fuentes-bangkok.md` | Fotos de 113 lugares (sobre todo restaurantes, bares, hoteles y tours); confirmar a mano cómo se paga el BTS, la tarjeta TDAC y las estadías sin visa de Argentina, Brasil, Chile y Perú; capas de zonas y límites de barrios |
 | Nueva York | 237 | Agenda fija (Smorgasburg, TKTS, jazz de los lunes en el Village Vanguard, pistas de patinaje de invierno) | `docs/fuentes-nuevayork.md` | Fotos de 83 lugares (sobre todo tiendas, bodegas, supermercados y tours); confirmar las ubicaciones de Grand Central, Penn Station, Port Authority y Whitehall en el mapa de ayuda; consulados de Chile, Colombia y Uruguay (van como búsqueda) |
@@ -79,6 +76,9 @@ Todas tienen la misma estructura: lugares en 9 categorías, mapa con puntos de a
 | Santiago de Chile (`santiago`) | 232 | Agenda fija | `docs/fuentes-santiago.md` | Fotos de 111 lugares; niveles de precio estimados; celular real |
 | Viena (`viena`) | 264 | Agenda fija | `docs/fuentes-viena.md` | Fotos de 64 lugares; niveles de precio estimados; avisos del clima sin probar con una alerta real; celular real |
 | Praga (`praga`) | 239 | Agenda fija | `docs/fuentes-praga.md` | Fotos de 95 lugares; niveles de precio estimados; embajada de Colombia como búsqueda en el mapa; avisos del clima sin probar con una alerta real; celular real |
+| Venecia (`venecia`) | 251 | Agenda fija | `docs/fuentes-venecia.md` | Fotos de 73 lugares; niveles de precio estimados; consulados en Roma y Florencia; celular real |
+| Atenas (`atenas`) | 215 | Agenda fija | `docs/fuentes-atenas.md` | Fotos de 47 lugares; niveles de precio estimados; faltan los consulados de Colombia, Paraguay, Bolivia y Ecuador; celular real |
+| Cancún (`cancun`) | 205 | Agenda fija | `docs/fuentes-cancun.md` | Fotos de 28 lugares; niveles de precio estimados; embajadas en Ciudad de México (hay pocos consulados en Cancún); sin metro (ferries como líneas); celular real |
 
 La cantidad de lugares se contó el 19/11/2026 desde `data/` (lista `places` de cada ciudad). Las agendas automáticas las baja `.github/workflows/publicar-guia.yml` dos veces por día con los scripts de `herramientas/`. Solo Buenos Aires tiene las 6 capas de zonas del mapa.
 
@@ -104,7 +104,7 @@ La cantidad de lugares se contó el 19/11/2026 desde `data/` (lista `places` de 
 
 - **Traducciones sin revisar** por alguien que hable cada idioma.
 - **Fotos:** 1.822 de los 2.727 lugares tienen foto (23/11, tarjeta #244). Faltan sobre todo en restaurantes (498), bares (179) y hoteles (112), que casi nunca tienen fotos libres, y en 29 tours que no son un lugar fijo (clases de cocina, visitas a pedido). Sus fotos propias tienen derechos de autor: haría falta pedirles permiso a los locales. Mientras tanto, los que no tienen foto muestran una escena dibujada de su tipo de lugar sobre el dibujo de la ciudad (tarjetas #226 y #235). Las fotos de menos de 960 px van con "!" adelante (la app usa la original).
-- **Que los lugares sigan abiertos:** OpenStreetMap confirma que el local existe, no que abra hoy. La ficha tiene el botón a Google Maps con horarios. Desde el 7/12 la revisión automática (tarjeta #382) recorre 2 ciudades por vez, 3 veces por semana, y saca lo que cerró con fuente; qué se revisó y cuándo, en `docs/revisiones/`.
+- **Que los lugares sigan abiertos:** OpenStreetMap confirma que el local existe, no que abra hoy. La ficha tiene el botón a Google Maps con horarios. Desde el 9/12 la revisión automática (tarjeta #382) recorre 2 ciudades por vez, 3 veces por semana, y saca lo que cerró con fuente; qué se revisó y cuándo, en `docs/revisiones/`.
 - **Sin horarios reales ni puntajes de reseñas:** harían falta servicios pagos.
 - **Mínimo de locales por tipo en cada zona turística** (tarjeta #45) y **más variedad de planes** (tarjeta #48).
 

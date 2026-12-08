@@ -6,8 +6,12 @@ De dónde sale cada dato de Pekín en la guía. Revisado entre el 26 y el 28/11/
 
 - Avisos de las embajadas chinas del 4/11/2025 y mfa.gov.cn (lista de embajadas):
   - Pasaportes de Argentina, Brasil, Chile, Perú, Uruguay, España, Italia, Francia y otros países entran sin visa hasta 30 días, por turismo.
-  - La regla vale hasta el 31/12/2026. En la guía dice que hay que revisarla antes de viajar, porque puede cambiar.
+  - La regla valía hasta el 31/12/2026. En la guía dice que hay que revisarla antes de viajar, porque puede cambiar.
   - La prensa (Yahoo News, The Star, 2025 y 2026) solo se usó para encontrar los avisos; el dato sale de los avisos.
+- Extensión hasta el 31/12/2028 (tarjeta #382, leída el 7/12/2026):
+  - Aviso del Ministerio de Relaciones Exteriores del 1/12/2026: mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html. Extiende el ingreso sin visa de 49 países hasta el 31/12/2028 a las 24 h, hasta 30 días, por negocios, turismo, visitas a familia, intercambios y tránsito.
+  - La lista de los 49 países está en la nota de la Administración Nacional de Inmigración del mismo día: nia.gov.cn/n741440/n741577/c1829757/content.html. Incluye Argentina, Brasil, Chile, Perú, Uruguay, España, Italia y Francia.
+  - La embajada china en Argentina publicó lo mismo para Argentina: ar.china-embassy.gov.cn/lszl/faxz/202612/t20261203_12072293.htm.
 - en.nia.gov.cn (Administración Nacional de Inmigración):
   - Tránsito sin visa de 240 horas (10 días) para muchas nacionalidades, en Pekín, Tianjin y Hebei, con pasaje a un tercer país.
   - Tarjeta de llegada en línea: s.nia.gov.cn/ArrivalCardFillingPC/.
@@ -119,3 +123,22 @@ Salen de OpenStreetMap (buscador Nominatim, comercios con shop=convenience, kios
 - Los niveles de precio son una estimación sin montos a partir del tipo de lugar y de la guía.
 - Descartado: centro de esquí Huaibei (sin fuente: su dominio está a la venta).
 - Quedan niveles sin completar por falta de fuente (ver $$$, tours y escapadas caros, deporte y ocio en algunos niveles).
+
+## Revisión de lugares del 7/12/2026 (tarjeta #382)
+
+Primeros 30 lugares de la lista (comer), buscados en OpenStreetMap cerca de su ubicación y en fuentes oficiales o prensa. Detalle de cada uno en `docs/revisiones/pekin.tsv`.
+
+- **Yaoji Chaogan**: el número es Gulou Dongdajie 311, no 331 (el 331 venía de OpenStreetMap). Fuentes: visitbeijing.com.cn/article/4NlJHgrGTF2 (3/8/2025) y Wikipedia en chino.
+- **Fangzhuanchang 69**: desde 2017 atiende en Fangzhuanchang Hutong 1; el 69 es el patio de la familia y quedó en el nombre. Fuente: visitbeijing.com.cn/article/4PMdyy2PTnF (1/12/2025). La ubicación ya era la del local del número 1.
+- **Lao Chuanban** (antes "Chuanban"): el restaurante de la oficina de Sichuan hoy se llama 老川办餐厅, en la misma dirección. Fuentes: visitbeijing.com.cn/article/4QGCyuEKbJ6 (6/2/2026) y la Guía Michelin ("Lao Chuan Ban").
+- **TRB Hutong**: la dirección y la ubicación estaban mal. En Jiudaowan Zhongxiang 1 funciona otro lugar, The Hutong (centro cultural y escuela de cocina, thehutong.com), mal cargado en OpenStreetMap como "TRB Hutong". TRB Hutong está en Shatan Beijie 23, dentro del templo Zhizhu Si, según la Guía Michelin (guide.michelin.com, ficha de TRB Hutong). Ubicación: el edificio 智珠寺 de OpenStreetMap. Pasa al barrio "Ciudad Prohibida y Tiananmen".
+- Sin confirmar (sin fuente reciente que diga si siguen): Haidilao de Wangfujing, Mr. Shi's Dumplings, Xianlaoman, Haiwanju, Dali Courtyard, Crescent Moon y Duck de Chine. La Guía Michelin hoy pone a Duck de Chine en Jinbao Jie 98, no en Gongti Beilu: falta confirmar si el local de Gongti sigue.
+- Fuentes vistas solo como resultado de un buscador (sin abrir): el acta de inspección del distrito de Dongcheng de mayo de 2025 que nombra al local de Bianyifang en Xianyukou (bjdch.gov.cn, PDF) y las fichas de la Guía Michelin (la web no se deja leer con robots).
+- OpenStreetMap: los servidores de Overpass estaban muy cargados; respondieron, según el momento, overpass-api.de, overpass.private.coffee, overpass.kumi.systems y maps.mail.ru.
+
+## Sacados
+
+- **Jiumen Xiaochi** (comer, Shichahai y Houhai): sacado el 7/12/2026, el patio de comidas ya había cerrado a fines de 2023, según una nota de la revista ELLEMEN reproducida por Huxiu (10/2/2024). OpenStreetMap todavía lo muestra. [fuente](https://www.huxiu.com/article/2644065.html)
+- **Lost Heaven** (comer, Qianmen y Templo del Cielo): sacado el 7/12/2026, el local de Pekín ya había cerrado antes de junio de 2020: SmartShanghai (5/6/2020) lo nombra entre los locales que el grupo ya había cerrado. Su web y OpenStreetMap todavía lo muestran, pero la web también sigue mostrando locales de Shanghái que cerraron. [fuente](https://www.smartshanghai.com/wire/dining/lost-heaven-closing-julu-lu-silk-road-restaurant-moving-lost-bakery)
+- **Jing Yaa Tang** (comer, Sanlitun): sacado el 7/12/2026, era el restaurante chino del hotel The Opposite House, que cerró con sus restaurantes el 30/6/2024 para convertirse en un centro comercial, según Jiemian (8/4/2024). La web del hotel ya no existe. [fuente](https://m.jiemian.com/article/11015804.html)
+- **The Opposite House** (dormir, Sanlitun): sacado el 8/12/2026, el hotel cerró el 30/6/2024 y Taikoo Li Sanlitun lo convierte en un espacio de tiendas, según Jiemian (8/4/2024). Se sacaron también su foto y su ubicación. [fuente](https://m.jiemian.com/article/11015804.html)

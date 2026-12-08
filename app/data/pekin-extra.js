@@ -178,7 +178,6 @@ window.CITY_EXTRA.pekin = {
     "teatro-chaoyang": "6/6b/Chaoyang_theater._Acrobatics_macrocosm_-_panoramio.jpg",
     "templo-de-confucio-y-guozijian": "c/c0/TEMPLO_DE_CONFUCIO_(36602622091).jpg",
     "templo-dongyue": "8/82/Second_door_of_Beijing_Dongyue_Temple.jpg",
-    "the-opposite-house": "3/39/The_Opposite_House.jpg",
     "tianxingju": "2/20/Tianxingju.JPG",
     "tongrentang": "4/40/Tongrentang_herbal_store.JPG",
     "torres-del-tambor-y-de-la-campana": "7/76/Beijing_drum_tower.JPG",
