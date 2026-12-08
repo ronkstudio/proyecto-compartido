@@ -144,6 +144,7 @@ test("el registro avisa fechas imposibles o futuras, resultados raros e ids sin 
   });
   const r = P.revisarCiudad(c.app, "prueba", HOY);
   assert.deepStrictEqual(r.malas, [2, 3, 4]);
+  assert.strictEqual(r.revisados, 1, "cuenta solo los lugares que siguen en la guía (torre), no fantasma ni otro");
   assert.deepStrictEqual(r.lugares.map(l => l.id).sort(), ["bar", "cafe"]);
   assert.deepStrictEqual(r.avisosRegistro.sort(), ["en el registro como sacado pero sigue en los datos: torre", "ids del registro que no son lugares: fantasma, otro"]);
   c.borrar();

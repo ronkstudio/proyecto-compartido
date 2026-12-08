@@ -234,7 +234,7 @@ function revisarCiudad(appDir, id, hoy) {
   const hoyIso = new Date(Date.UTC(hoy.getFullYear(), hoy.getMonth(), hoy.getDate())).toISOString().slice(0, 10);
   const avisos = fs.existsSync(avisosArch) ? (JSON.parse(sinBOM(fs.readFileSync(avisosArch, "utf8")))[id] || []).filter(a => a.hasta && a.hasta < hoyIso) : [];
   return {
-    id, nombre: meta.name, total: lugares.length, revisados: reg.size, malas, avisosRegistro: avisosDelRegistro(reg, ids),
+    id, nombre: meta.name, total: lugares.length, revisados: [...reg.keys()].filter(k => ids.has(k)).length, malas, avisosRegistro: avisosDelRegistro(reg, ids),
     lugares: lugaresParaRevisar(lugares.map(({ p, ...l }) => l), reg, hoy),
     fechas: fechas.sort((a, b) => (a.dias === null ? -1e9 : a.dias) - (b.dias === null ? -1e9 : b.dias)), anios, avisos, sellos,
     rotas: referenciasRotas(ids, city, extra, coords), repetidos,

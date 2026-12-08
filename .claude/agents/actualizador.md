@@ -32,30 +32,36 @@ Sale en 6 partes: fechas vencidas o por vencer, frases con un año que termina, 
 - **Una frase con un año que termina** ("En 2026 cumple 150 años"): reescribila para que siga siendo cierta después ("Cumplió 150 años en 2026") o sacá la parte que vence.
 - **Avisos vencidos**: borralos de la lista de tu ciudad en `app/data/avisos.json`.
 
+Cuando reescribas, no le pongas al texto la fecha de la noticia ("En diciembre de 2026 China extendió…"): a la próxima revisión le va a parecer un año que vence. Alcanza con "China extendió esta regla hasta el …"; la fecha de la noticia va en `docs/fuentes-<ciudad>.md`.
+
 ## Paso 3. Los lugares (parte 4), en el orden de la lista
 
 Para cada lugar, buscá dos cosas:
 
-1. **OpenStreetMap, cerca de su ubicación** (la sacás de `data/<ciudad>-coords.js`). Si el elemento tiene `disused:`, `was:` o `abandoned:` en sus etiquetas, o es `shop=vacant`, cerró. Ejemplo, con la ubicación y parte del nombre:
+1. **OpenStreetMap, cerca de su ubicación** (la sacás de `data/<ciudad>-coords.js`). Si el elemento tiene `disused:`, `was:` o `abandoned:` en sus etiquetas, o es `shop=vacant`, cerró. Usá Node y no `curl`: en Windows, `curl` rompe los nombres con acentos o en otro alfabeto. Con la ubicación y parte del nombre (busca en todas las etiquetas de nombre: `name`, `name:en`, `name:zh`…):
 
-       curl -s -A "guia-de-viaje/1.0" "https://overpass-api.de/api/interpreter" --data-urlencode 'data=[out:json][timeout:25];nwr(around:150,LAT,LON)["name"~"PARTE DEL NOMBRE",i];out tags;'
-       curl -s -A "guia-de-viaje/1.0" "https://overpass-api.de/api/interpreter" --data-urlencode 'data=[out:json][timeout:25];nwr(around:150,LAT,LON)[~"^(disused|was|abandoned):"~"."];out tags;'
+       node -e 'const [la,lo,n]=process.argv.slice(1);const q=`[out:json][timeout:25];(nwr(around:150,${la},${lo})[~"^name"~"${n}",i];nwr(around:150,${la},${lo})[~"^(disused|was|abandoned):"~"."];);out tags center;`;fetch("https://overpass-api.de/api/interpreter",{method:"POST",headers:{"User-Agent":"guia-de-viaje/1.0"},body:new URLSearchParams({data:q})}).then(r=>r.text()).then(t=>console.log(t.slice(0,4000)))' LAT LON "PARTE DEL NOMBRE"
 
-   Si Overpass falla, probá con `overpass.private.coffee` u `overpass.kumi.systems`. Para nombres en otro alfabeto (Pekín, Tokio) buscá con el nombre local, que está al final de la dirección, después de " · ".
-2. **La web oficial del lugar o una noticia confiable**: buscá "<nombre> <ciudad>" más "cerrado", "closed permanently", "chiuso definitivamente", "geschlossen", "fermé définitivement" o lo que corresponda al idioma local. Mirá también si se mudó o cambió de nombre.
+   Los servidores de Overpass se saturan seguido. Si uno falla o tarda, cambiá la dirección por `https://overpass.private.coffee/api/interpreter`, `https://overpass.kumi.systems/api/interpreter` o `https://maps.mail.ru/osm/tools/overpass/api/interpreter`. Si fallan todos, esperá un par de minutos y probá una vez más; si siguen fallando, seguí sin OpenStreetMap (con el paso 2) y decilo en el informe. Para nombres en otro alfabeto (Pekín, Tokio) buscá con el nombre local, que está al final de la dirección, después de " · ".
+
+   **Que aparezca en OpenStreetMap no prueba que siga abierto**: los mapas tardan en enterarse de los cierres. OpenStreetMap solo sirve para sospechar un cierre o para encontrar la dirección; para `sigue` hace falta el paso 2.
+2. **La web oficial del lugar o una fuente reciente**: buscá "<nombre> <ciudad>" más "cerrado", "closed permanently", "chiuso definitivamente", "geschlossen", "fermé définitivement" o lo que corresponda al idioma local. Mirá también si se mudó o cambió de nombre. **Fuente reciente** = de los últimos 2 años: la web oficial del lugar, la web de turismo oficial de la ciudad, la Guía Michelin o un diario o revista conocidos. No cuentan las reseñas de usuarios (Google, Tripadvisor), los blogs personales ni las páginas que copian datos de otras.
 
 Con eso, cada lugar queda en uno de estos cuatro resultados:
 
 | Resultado | Cuándo | Qué hacés |
 |---|---|---|
-| `sigue` | Aparece abierto y su web o una fuente reciente lo confirma | Nada más que el registro |
-| `cambió` | Se mudó, cambió de nombre, de dueño o de lo que ofrece | Corregís nombre, dirección, barrio o texto con la fuente. Si cambia el nombre, cambia su id (el nombre en minúsculas y con guiones): movés todo lo que lo nombra (ver "Sacar un lugar") al id nuevo, incluida la ubicación |
-| `sacado` | La web oficial dice que cerró, o una noticia confiable lo confirma, o OpenStreetMap lo marca cerrado **y** otra fuente lo confirma | Lo sacás de todos lados (abajo) |
+| `sigue` | Su web oficial o una fuente reciente lo muestra abierto (OpenStreetMap solo no alcanza) | Nada más que el registro |
+| `cambió` | Se mudó, cambió de nombre, de dueño o de lo que ofrece, **o el dato de la guía estaba mal cargado** (dirección, barrio o ubicación equivocados) | Corregís nombre, dirección, barrio, ubicación o texto con la fuente. Si cambia el nombre, cambia su id (el nombre en minúsculas y con guiones): movés todo lo que lo nombra (ver "Sacar un lugar") al id nuevo, incluida la ubicación |
+| `sacado` | La web oficial dice que cerró, o una fuente reciente lo confirma, o OpenStreetMap lo marca cerrado **y** otra fuente lo confirma | Lo sacás de todos lados (abajo) |
 | `sin confirmar` | No hay fuentes que alcancen | No lo tocás. Vuelve a la lista en 30 días |
 
 **Registro:** por cada lugar revisado sumá una línea al final de `docs/revisiones/<ciudad>.tsv` (si no existe, crealo con una primera línea de comentario `# Registro de revisiones de <Ciudad> (tarjeta #382). id, fecha, resultado, fuente.`):
 
-    id<TAB>AAAA-MM-DD<TAB>sigue|cambió|sacado|sin confirmar<TAB>url de la fuente (o "OSM" si alcanzó OpenStreetMap)
+    id<TAB>AAAA-MM-DD<TAB>sigue|cambió|sacado|sin confirmar<TAB>fuente
+
+- **id**: el de ahora. Si le cambiaste el nombre, va el id nuevo (el viejo deja de existir).
+- **fuente**: la url que decidió el resultado; si fueron varias, separadas con un espacio. En `sin confirmar` poné lo que llegaste a ver (`OSM` o la url que no alcanzó).
 
 ### Sacar un lugar
 
@@ -63,21 +69,25 @@ Buscá su id y su nombre con Grep en `app/data/<ciudad>*.js` y sacalo de todos l
 
 Anotalo en `docs/fuentes-<ciudad>.md`, en una sección `## Sacados` (creala al final si no está): `- **Nombre** (tipo, barrio): sacado el D/M/AAAA, <motivo>. [fuente](url)`.
 
-Si al sacarlo un tipo o un barrio del filtro queda con menos de 4 lugares, o un nivel de precio de una categoría queda con menos de 3, no busques reemplazo vos: anotalo en tu informe, en "Queda corto".
+Después de sacarlo, contá en su categoría (por ejemplo, comer): cuántos quedan de su tipo en toda la ciudad (por ejemplo, "Alta cocina"), cuántos quedan de la categoría en su barrio y cuántos quedan de su nivel de precio en toda la ciudad. Si el tipo o el barrio quedan con menos de 4, o el nivel de precio con menos de 3 (regla del `README.md`), no busques reemplazo vos: anotalo en tu informe, en "Queda corto", con el número que quedó.
+
+**Si de paso encontrás otro lugar de tu ciudad que cerró** (fuera de tu lista), con una fuente clara: sacalo con las mismas reglas, sumalo al registro y nombralo en el informe. Si la fuente no es clara, solo nombralo en el informe, en "Sin confirmar".
 
 ## Paso 4. Fuentes e Info (parte 5), solo si dice "toca revisarla"
 
 Revisá contra las webs oficiales lo de Info que más cambia: cómo pagar el transporte, tarjetas y apps, reglas para entrar al país, teléfonos de emergencia y la dirección de los consulados (web oficial de cada embajada). Corregí lo que cambió y poné la fecha nueva en el renglón "Última revisión" de Info y en `docs/fuentes-<ciudad>.md` ("Revisado el D/M/AAAA").
 
+**Ojo con la palabra "revisado"** en `docs/fuentes-<ciudad>.md`: `pendientes.js` la lee como la fecha de la última revisión de toda la Info. Escribila solo cuando revisaste la Info entera. Para una fuente suelta (por ejemplo, la regla de la visa del paso 2), escribí "leída el D/M/AAAA".
+
 ## Paso 5. Traducciones
 
-    perl ../herramientas/ciudad/textos.pl . <ciudad>
+    perl ../herramientas/ciudad/textos.pl . <ciudad> | grep -viE '\.(jpe?g|png|svg|webp|gif|tiff?)$'
 
-Lista los textos que todavía no tienen traducción (las rutas de fotos que aparecen, como `d/d7/foto.jpg`, no se traducen). Traducí cada texto nuevo a los 7 idiomas en un archivo de la carpeta temporal, una línea por texto con el formato `es || en || pt || fr || it || de || zh || ja`, y sumalo con:
+Lista los textos que todavía no tienen traducción (el `grep` deja afuera las rutas de fotos, que no se traducen). Traducí cada texto nuevo a los 7 idiomas en un archivo de la carpeta temporal, una línea por texto con el formato `es || en || pt || fr || it || de || zh || ja`, y sumalo con:
 
     perl ../herramientas/ciudad/agregar.pl i18n/fuentes <ciudad> <archivo>
 
-Los nombres de lugares, calles y barrios quedan en el idioma local, como en el resto de la guía. Al final, `textos.pl` tiene que listar solo rutas de fotos.
+Los nombres de lugares, calles y barrios quedan en el idioma local, como en el resto de la guía. Al final, el comando de arriba no tiene que listar nada.
 
 ## Paso 6. Control
 
@@ -95,6 +105,8 @@ La parte 6 tiene que decir "0 referencias rotas, 0 lugares repetidos" y `node --
     - Fechas, frases y avisos: qué hiciste con cada uno
     - Info: qué revisaste y qué cambió (o "no tocaba")
     - Sin confirmar: lugar → qué faltó
-    - Queda corto: tipo, barrio o nivel de precio que quedó por debajo del mínimo
+    - Fuera de la lista: lugares que encontraste cerrados de paso, y qué hiciste
+    - Queda corto: tipo, barrio o nivel de precio que quedó por debajo del mínimo (cuántos quedaron)
     - Control: referencias rotas 0 · repetidos 0 · textos sin traducir 0
     - Archivos tocados: lista
+    - Para ESTADO.md: lo que haya que corregir en la fila de la ciudad (por ejemplo, una fecha que cambió)
