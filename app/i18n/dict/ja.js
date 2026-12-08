@@ -3191,7 +3191,6 @@ window.I18N_FULL = {
 "papelería": "文房具",
 "películas": "映画",
 "baños": "お風呂",
-"Guardia costera: emergencias en el mar y en la bahía": "海上保安庁：海上や湾内での緊急時",
 "carne": "肉",
 "reserva": "要予約",
 "clásico": "定番",

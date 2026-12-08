@@ -595,5 +595,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Izakayas y noche": "居酒屋とナイトライフ",
 "Estación de Osaka ·": "大阪駅 ·",
 "Zona de Umeda ·": "梅田エリア ·",
-"Isla de Kansai ·": "関西空港島 ·"
+"Isla de Kansai ·": "関西空港島 ·",
+"Guardia costera: emergencias en el mar y en la bahía": "海上保安庁：海上や湾内での緊急時"
 });

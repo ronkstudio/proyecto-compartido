@@ -595,5 +595,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Izakayas y noche": "Izakayas e noite",
 "Estación de Osaka ·": "Estação de Osaka ·",
 "Zona de Umeda ·": "Região de Umeda ·",
-"Isla de Kansai ·": "Ilha de Kansai ·"
+"Isla de Kansai ·": "Ilha de Kansai ·",
+"Guardia costera: emergencias en el mar y en la bahía": "Guarda costeira: emergências no mar e na baía"
 });

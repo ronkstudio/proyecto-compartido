@@ -3191,7 +3191,6 @@ window.I18N_FULL = {
 "papelería": "Schreibwaren",
 "películas": "Filme",
 "baños": "Bäder",
-"Guardia costera: emergencias en el mar y en la bahía": "Küstenwache: Notfälle auf See und in der Bucht",
 "carne": "Fleisch",
 "reserva": "Reservierung nötig",
 "clásico": "Klassiker",

@@ -3191,7 +3191,6 @@ window.I18N_FULL = {
 "papelería": "stationery",
 "películas": "films",
 "baños": "baths",
-"Guardia costera: emergencias en el mar y en la bahía": "Coast guard: emergencies at sea and in the bay",
 "carne": "meat",
 "reserva": "booking needed",
 "clásico": "classic",

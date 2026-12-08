@@ -3191,7 +3191,6 @@ window.I18N_FULL = {
 "papelería": "papeterie",
 "películas": "films",
 "baños": "bains",
-"Guardia costera: emergencias en el mar y en la bahía": "Garde côtière : urgences en mer et dans la baie",
 "carne": "viande",
 "reserva": "sur réservation",
 "clásico": "classique",
