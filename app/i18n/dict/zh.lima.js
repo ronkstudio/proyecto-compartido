@@ -279,7 +279,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El restaurante del Museo Larco, entre jardines.": "拉科博物馆的餐厅，坐落在花园之中。",
 "Visitá el museo antes de sentarte.": "先参观博物馆，再入座用餐。",
 "Un restaurante de cocina de autor reconocido en todo el mundo, con productos de todo el Perú.": "享誉全球的创意料理餐厅，食材来自秘鲁各地。",
-"Se reserva con mucha anticipación.": "需要提前很久预订。",
 "El restaurante más famoso del chef Gastón Acurio, en una casona de San Isidro.": "名厨 Gastón Acurio 最著名的餐厅，位于 San Isidro 的一座老宅里。",
 "Reservá antes de viajar.": "出行前请先预订。",
 "Cocina peruana de autor en Miraflores.": "Miraflores 的秘鲁创意料理。",

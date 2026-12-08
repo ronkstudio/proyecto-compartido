@@ -551,7 +551,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Confirmá en su web oficial en qué meses abre.": "Prüfe auf der offiziellen Website, in welchen Monaten geöffnet ist.",
 "Complejo de ocio con varios parques temáticos en Dubái, de unos 25 millones de pies cuadrados. El nivel de precio es una estimación.": "Freizeitkomplex mit mehreren Themenparks in Dubai, mit etwa 25 Millionen Quadratfuß. Die Preisklasse ist eine Schätzung.",
 "Mirá en su web oficial qué parques están abiertos.": "Prüfe auf der offiziellen Website, welche Parks geöffnet sind.",
-"parques temáticos": "Themenparks",
 "Parque temático de inspiración hollywoodense dentro de Dubai Parks and Resorts, con cuatro áreas temáticas. El nivel de precio es una estimación.": "Von Hollywood inspirierter Themenpark im Dubai Parks and Resorts, mit vier Themenbereichen. Die Preisklasse ist eine Schätzung.",
 "Parque temático inaugurado el 31 de octubre de 2016, el primer Legoland de Medio Oriente. El nivel de precio es una estimación.": "Themenpark, am 31. Oktober 2016 eröffnet, das erste Legoland im Nahen Osten. Die Preisklasse ist eine Schätzung.",
 "Parque temático dentro de Dubai Parks and Resorts, que abrió en noviembre de 2016 como Bollywood Parks Dubai. El nivel de precio es una estimación.": "Themenpark im Dubai Parks and Resorts, der im November 2016 als Bollywood Parks Dubai eröffnet wurde. Die Preisklasse ist eine Schätzung.",

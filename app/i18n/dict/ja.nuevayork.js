@@ -595,7 +595,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Se combina con Coney Island.": "Coney Islandと組み合わせられます。",
 "Un parque de diversiones junto al mar, con la montaña rusa histórica.": "歴史あるジェットコースターがある海辺の遊園地です。",
 "Va más en verano.": "夏がおすすめです。",
-"diversión": "アトラクション",
 "Un zoo chico dentro del parque, con pingüinos y leones marinos.": "ペンギンやアシカがいる、公園内の小さな動物園です。",
 "Es corto: se puede hacer en una hora.": "小さいので1時間で回れます。",
 "Un club de stand-up en un sótano, donde actúan figuras reconocidas.": "有名なコメディアンも出演する地下のスタンダップコメディクラブです。",

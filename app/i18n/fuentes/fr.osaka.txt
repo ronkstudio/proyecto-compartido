@@ -1,0 +1,772 @@
+1|La cuisine du Japon, un château et des néons au bord du canal
+2|Château, quartiers, musées, belvédères et parcs d'attractions
+3|Takoyaki, okonomiyaki, ramen, sushi et izakayas
+4|Izakayas, rues illuminées de néons, musique et théâtres
+5|Balades en bateau sur les canaux et la baie, et visites d'usines
+6|Nara, Kyoto, Kobe et Himeji, toutes à une heure ou moins
+7|Auberges de jeunesse et hôtels
+8|Galeries, marchés, anime, konbini et supermarchés
+9|Piscines, salles de sport, tennis et parcs pour courir
+10|Spas, cinémas, jardins et musées à visiter avec des enfants
+11|Umeda (Kita)
+12|Le quartier d'affaires et les boutiques
+13|La gare d'Osaka-Umeda, les grands magasins, les bars et l'Umeda Sky Building.
+14|Très bien relié : trains pour Kyoto, Kobe et l'aéroport.
+15|Namba et Dotonbori
+16|Néons, nourriture et foule
+17|Le canal de Dotonbori, des rues de petite restauration et beaucoup d'animation jusque tard.
+18|Le plus animé : idéal pour manger, mais il peut y avoir du bruit.
+19|Shinsaibashi et Horie
+20|Shopping et mode
+21|La galerie couverte de Shinsaibashi-suji, Amerikamura et les rues de Horie.
+22|Pratique, avec des boutiques et le métro à proximité.
+23|Nakanoshima et Nishi
+24|Île des musées et rivière
+25|Une île au milieu de la rivière avec des parcs, des musées et le quartier de Kitahama.
+26|Plus calme, avec des promenades au bord de l'eau.
+27|Histoire et parc
+28|Le château, son parc et plusieurs musées alentour.
+29|À visiter de jour ; le soir, il y a peu d'animation.
+30|Tennoji et Shinsekai
+31|Quartier populaire et belvédère
+32|Abeno Harukas, le zoo, le parc de Tennoji et Shinsekai avec sa tour.
+33|Plus économique. La nuit, soyez prudent dans certaines rues près de Shinsekai.
+34|Parcs d'attractions et port
+35|L'aquarium Kaiyukan, la grande roue de Tempozan et Universal Studios Japan.
+36|On y vient pour la journée ; il y a peu d'hôtels.
+37|Les quartiers de Shin-Osaka, Tsuruhashi, Sumiyoshi et d'autres.
+38|Vérifiez qu'il y a une station de métro à proximité.
+39|Hors d'Osaka
+40|Nara, Kyoto, Kobe, Himeji et d'autres lieux proches.
+41|On y va en train et on revient dormir à Osaka.
+42|Osaka en 1 jour
+43|Osaka gratuit
+44|Du nord au sud : Shin-Osaka, Umeda, Shinsaibashi, Namba et Tennoji
+45|La ligne principale : elle relie les grandes gares et les quartiers commerçants
+46|Du nord au sud par l'est du centre
+47|Tennoji et le quartier du château
+48|Du nord au sud par l'ouest du centre
+49|Nishi-Umeda, Yotsubashi et Namba
+50|D'est en ouest, jusqu'à la baie
+51|Château d'Osaka (Morinomiya), Hommachi et la baie d'Osaka
+52|D'est en ouest par Namba
+53|Namba et Nipponbashi
+54|Du nord au sud par l'est
+55|Nipponbashi et Ebisucho ; ses trains continuent sur des voies de la compagnie Hankyu
+56|De Kyobashi à Tsurumi-ryokuchi et Shinsaibashi
+57|Kyobashi, Shinsaibashi et Nagahoribashi
+58|Du nord-est au sud du centre
+59|Correspondances avec les trains Keihan et JR
+60|Vers la baie, jusqu'à Cosmosquare et le port
+61|Train sans conducteur vers la baie
+62|Carte ICOCA
+63|C'est une carte rechargeable qui fonctionne dans presque tous les trains, le métro et les bus de la région du Kansai. Si vous avez déjà une Suica ou une Pasmo de Tokyo, elle marche aussi.
+64|Dans le métro d'Osaka, vous pouvez payer avec une carte sans contact ou avec votre téléphone, si votre carte le permet.
+65|Pass journée
+66|Il existe des pass d'une journée pour le métro et le bus, avec des réductions dans certains sites touristiques. Comparez-les avec ce que vous allez utiliser.
+67|Ligne Midosuji
+68|C'est la ligne principale et elle relie Shin-Osaka, Umeda, Shinsaibashi, Namba et Tennoji.
+69|Billet
+70|Gardez le billet en papier en entrant : il vous faut pour sortir.
+71|On reste debout à droite et on laisse la gauche libre pour ceux qui marchent.
+72|Ligne circulaire JR
+73|Elle fait le tour du centre et s'arrête à Umeda, Tennoji et près du château.
+74|Vers d'autres villes
+75|Kyoto, Nara, Kobe et Himeji sont desservies par des trains directs depuis Osaka.
+76|Aéroport du Kansai (KIX)
+77|C'est l'aéroport international. Il y a des trains directs vers la ville.
+78|Aéroport d'Itami (ITM)
+79|C'est l'autre aéroport de la ville, avec des vols à l'intérieur du Japon.
+80|Vélo
+81|La ville est assez plate et beaucoup de gens la parcourent à vélo. Vérifiez où l'on peut le laisser : on ne peut pas se garer n'importe où.
+82|Voiture
+83|Pas conseillé : beaucoup de rues n'ont que des panneaux en japonais et le stationnement coûte cher. Un permis international est exigé.
+84|Osaka est une ville sûre où se promener, même la nuit. Faites quand même attention à vos affaires là où il y a beaucoup de monde, comme à Dotonbori.
+85|Dans les rues de bars de Namba et d'Umeda, des rabatteurs vous invitent à entrer. Ne les suivez pas : l'addition peut être énorme.
+86|Regardez les prix avant de commander. Beaucoup de petits bars facturent une petite entrée obligatoire (« otoshi ») : c'est normal, ce n'est pas une arnaque.
+87|Gardez votre passeport sur vous : la police peut le demander, et de nombreux hôtels aussi.
+88|Si votre passeport est volé ou perdu, faites une déclaration dans un koban, puis allez à votre consulat.
+89|Les cartes sont de plus en plus acceptées, mais beaucoup d'étals de nourriture, de temples et de petites boutiques n'acceptent que les espèces : ayez-en toujours sur vous.
+90|Manger comme à Osaka
+91|La cuisine d'Osaka
+92|Elle est célèbre pour le takoyaki (boulettes de poulpe), l'okonomiyaki (crêpe salée) et le kushikatsu (brochettes frites).
+93|Les kiosques ouverts toute la journée vendent des plats prêts à manger et du café.
+94|Froid mais sec et ensoleillé.
+95|On parle japonais, avec un dialecte propre à Osaka. Dans les lieux touristiques, il y a des panneaux en anglais, mais ailleurs beaucoup de gens ne le parlent pas : le traducteur du téléphone aide beaucoup.
+96|Passeport d'Osaka
+97|Cochez les lieux que vous connaissez et gagnez des tampons : château, takoyaki, okonomiyaki, spas, anime, explorateur de quartiers…
+98|Nuit tardive à Osaka
+99|🏮 Izakayas et vie nocturne
+100|Métro d'Osaka
+101|Que cherchez-vous ? Takoyaki, château, anime, Nara…
+102|Ex. : château d'Osaka, Dotonbori, Umeda…
+103|Ex. : Namba, Umeda, Tennoji…
+104|Takoyaki
+105|Okonomiyaki
+106|Jusqu'au centre (gare d'Osaka-Umeda)
+107|Depuis l'aéroport du Kansai (KIX)
+108|Depuis l'aéroport d'Itami (ITM)
+109|Aéroport du Kansai
+110|Aéroport d'Itami
+111|Train Haruka (JR Ouest)
+112|De l'aéroport du Kansai à Osaka et Kyoto
+113|JR Ouest
+114|Site officiel des trains
+115|De l'aéroport du Kansai partent des trains directs vers le centre d'Osaka ; regardez le panneau de chacun à la gare.
+116|L'aéroport d'Itami accueille les vols à l'intérieur du Japon et est plus proche de la ville.
+117|Si vous voyagez avec beaucoup de bagages, des services envoient les valises à l'hôtel.
+118|ICOCA, carte bancaire et pass de métro
+119|Osaka Metro
+120|Osaka Info : pass de transport
+121|Site officiel du tourisme d'Osaka
+122|Avec une carte ICOCA (ou une Suica de Tokyo), vous prenez le métro, les trains et les bus sans penser aux billets.
+123|Dans le métro d'Osaka, vous pouvez aussi payer en posant votre carte bancaire sans contact, si votre carte le permet.
+124|Métro, ligne circulaire JR et aéroports
+125|Ce n'est pas conseillé pour se déplacer dans Osaka : beaucoup de rues n'ont que des panneaux en japonais et le stationnement coûte cher. Un permis international est exigé.
+126|Osaka Metro : le service aujourd'hui
+127|JR Ouest : état des trains
+128|Retards sur la ligne circulaire et d'autres trains.
+129|⭐ Les temps forts de la semaine. L'agenda complet de la ville est sur Osaka Info : vérifiez sur leur page avant d'y aller.
+130|Osaka Info : événements (site officiel du tourisme)
+131|Osaka a deux aéroports : Kansai (KIX), l'international, et Itami (ITM), avec des vols à l'intérieur du Japon. Vérifiez où arrive votre vol : cela change la façon de rejoindre l'hôtel.
+132|🛬 Comment aller de l'aéroport du Kansai à votre hébergement
+133|🎫 Comment payer le métro et les trains avec ICOCA ou votre carte bancaire
+134|Centre d'information de Namba
+135|Hankyu Tourist Center Osaka-Umeda
+136|Information touristique de la gare d'Osaka
+137|Information touristique du marché Kuromon
+138|Commissariat de Naniwa
+139|En cas d'urgence, appelez le 110.
+140|Commissariat de Nishinari
+141|Commissariat d'Oyodo
+142|Koban de Namba
+143|Hôpital de l'Université métropolitaine d'Osaka
+144|Hôpital national d'Osaka
+145|Hôpital Sumitomo
+146|Hôpital Kansai Electric Power
+147|Royaume-Uni · Consulat
+148|Suisse · Consulat
+149|Canada · Consulat
+150|Chine · Consulat
+151|Gare de Shin-Osaka
+152|Gare d'Osaka-Umeda
+153|Osaka Info
+154|Le site officiel du tourisme d'Osaka.
+155|Avec vue
+156|Belvédères et tours
+157|Roi du takoyaki
+158|3 adresses de takoyaki ou d'okonomiyaki
+159|Takoyaki et okonomiyaki
+160|Fan de ramen
+161|2 ramen
+162|2 adresses de sushi
+163|Osakais honoraire
+164|Passeport en cours de validité, et une copie sur le téléphone
+165|Adaptateur de prise de type A (100 V) : vérifie que tes chargeurs acceptent 100 V
+166|Prévoir un peu d'espèces en yens
+167|Acheter une eSIM de voyage ou louer un wifi de poche
+168|Télécharger l'appli Safety tips, avec des alertes de séisme
+169|Choisir comment quitter l'aéroport : train direct vers la ville
+170|Prendre une carte ICOCA ou utiliser ta carte bancaire dans le métro
+171|Prendre un petit sac pour les déchets : il n'y a presque pas de poubelles dans la rue
+172|Nakanoshima et le château
+173|Namba, Shinsaibashi et Tennoji
+174|Umeda, Nakanoshima, le château et la baie
+175|anime
+176|À la mi-mars
+177|Tournoi de sumo de printemps
+178|Il se tient au gymnase préfectoral d'Osaka, près de Namba.
+179|Les 9 et 10 janvier
+180|Toka-Ebisu
+181|Une fête au sanctuaire Imamiya Ebisu, pour demander une bonne année en affaires.
+182|Cerisiers en fleurs
+183|Un classique : le tunnel de cerisiers de la Monnaie et le parc du château.
+184|Du 30 juin au 2 juillet
+185|Aizen Matsuri
+186|La fête du temple Shoman-in.
+187|Les 24 et 25 juillet
+188|Tenjin Matsuri
+189|L'une des grandes fêtes d'Osaka : une procession de bateaux avec des lanternes sur le fleuve.
+190|Du 30 juillet au 1er août
+191|Sumiyoshi Matsuri
+192|La fête du sanctuaire Sumiyoshi Taisha.
+193|Septembre et octobre
+194|Kishiwada Danjiri
+195|Des chars géants tirés dans les rues de Kishiwada, près d'Osaka.
+196|入口 · 出口
+197|駅
+198|Gare.
+199|Konbini : la supérette ouverte toute la journée.
+200|スーパー
+201|Appelle le 119.
+202|Quartiers, châteaux et temples
+203|Le symbole de la ville : une tour reconstruite, avec un musée à l'intérieur et un grand parc autour.
+204|Le parc est gratuit et très joli ; le billet sert uniquement à monter dans la tour.
+205|Un musée pour comprendre l'histoire d'Osaka, avec une vue sur le château depuis les étages supérieurs.
+206|Il se trouve à quelques pas du château : on peut les combiner dans la même matinée.
+207|Un musée de la paix qui raconte ce qui s'est passé à Osaka pendant les bombardements de la guerre.
+208|C'est un sujet lourd : garde-le pour un moment calme.
+209|Le musée de la Monnaie du Japon, dont le siège est à Osaka.
+210|Chaque printemps, l'allée des cerisiers de la Monnaie ouvre : consulte le site officiel.
+211|Le quartier rétro d'Osaka, avec d'énormes enseignes, des friteries de brochettes et des salles de jeux.
+212|On le voit mieux la nuit, avec les enseignes allumées.
+213|Parcs à thème, aquariums et zoos
+214|Un zoo dans le parc de Tennoji, avec des animaux de la savane, de la jungle asiatique et des oiseaux.
+215|Idéal avec des enfants ; il se combine avec Shinsekai, qui est juste à côté.
+216|Le belvédère du plus haut bâtiment de la ville, avec une vue sur Osaka depuis les derniers étages.
+217|Ça vaut le coup par ciel dégagé ; s'il y a de la brume, attends un autre jour.
+218|Le musée municipal d'art, centré sur l'art japonais et d'Asie de l'Est.
+219|Il se trouve dans le parc de Tennoji : on le visite avec le zoo.
+220|Un musée d'art dans le bâtiment Abeno Harukas.
+221|Combine-le avec le belvédère du même bâtiment.
+222|Deux tours reliées par un jardin suspendu dans les airs, de forme très étrange, avec un belvédère à ciel ouvert.
+223|Monte au coucher du soleil pour voir la ville de jour, puis de nuit.
+224|Un musée des sciences interactif avec planétarium, idéal avec des enfants.
+225|Le planétarium se paie à part de l'entrée générale.
+226|Une rue d'Osaka des années 1830 reconstruite en taille réelle, où l'on peut entrer et se promener.
+227|Certains louent des kimonos pour se prendre en photo ici.
+228|L'un des plus anciens sanctuaires du Japon, d'un style architectural peu courant, avec un pont arqué très photographié.
+229|Il se trouve au sud : on y va en train depuis Namba.
+230|Le canal avec les enseignes au néon les plus célèbres de la ville : le coureur, le crabe géant et la street food.
+231|Traverse le pont Ebisu la nuit pour la photo de l'enseigne du coureur.
+232|Le marché gourmand d'Osaka : fruits de mer, brochettes, fruits et petites bouchées à manger en marchant.
+233|Viens avec de l'appétit et le matin, quand les étals sont les mieux garnis.
+234|La galerie commerçante couverte la plus célèbre d'Osaka, longue d'environ 600 mètres, avec des boutiques et de la nourriture.
+235|Elle est longue et animée : on la parcourt à pied d'un bout à l'autre.
+236|Le quartier de la mode jeune et des friperies, avec beaucoup de cafés et de street art.
+237|C'est mieux l'après-midi, quand toutes les boutiques sont ouvertes.
+238|Un musée d'estampes ukiyoe, les classiques gravures japonaises sur bois.
+239|Il est petit : une heure suffit.
+240|Un petit musée d'estampes ukiyoe à Namba, avec un intérieur de style maison ancienne.
+241|Il se trouve juste à côté de Hozenji Yokocho.
+242|Une ruelle pavée de pierre avec de petits restaurants et bars, à côté du temple Hozenji.
+243|Va-y la nuit pour voir les lumières : c'est un autre Osaka, bien plus calme.
+244|Le quartier coréen de la ville : une rue de nourriture, de cosmétiques et de boutiques.
+245|Idéal pour déjeuner avec des plats différents de ceux du centre.
+246|Un quartier de maisons basses en bois avec des cafés et des boutiques de design, à quelques minutes d'Umeda.
+247|On le parcourt à pied et sans se presser : c'est l'un des coins les plus calmes de Kita.
+248|L'un des plus grands aquariums du monde, avec des requins-baleines, des dauphins et des loutres.
+249|Mieux vaut y aller tôt ou en semaine : il se remplit de familles.
+250|L'une des plus grandes grandes roues du Japon, avec vue sur la baie d'Osaka.
+251|Elle est juste à côté de l'aquarium : on peut les combiner dans le même après-midi.
+252|Le parc Universal d'Osaka, avec des montagnes russes et la zone Super Nintendo World.
+253|Achète ton billet à l'avance et viens en semaine si tu peux.
+254|La zone de Mario et Donkey Kong à l'intérieur d'Universal Studios Japan.
+255|Il faut le billet du parc pour entrer ; les jours de forte affluence, on demande un créneau.
+256|Un espace Lego couvert avec des jeux et des attractions, pensé pour les enfants.
+257|Il se trouve à Tempozan : il va bien avec l'aquarium.
+258|Un musée des sciences et de la technologie dans le centre, juste à côté de Nakanoshima.
+259|Un musée de céramique de Chine et de Corée dans le parc de Nakanoshima.
+260|C'est un musée de spécialistes : choisis-le si le sujet te plaît.
+261|Un musée d'art dans le quartier de Sakuranomiya, au bord de la rivière.
+262|Il se combine bien avec une promenade au bord de la rivière.
+263|Un belvédère dans un bâtiment de la baie d'Osaka, avec vue sur le port et la ville.
+264|On monte dans un ascenseur de bureaux : on peut y aller même avec peu de temps.
+265|Le belvédère à ciel ouvert de l'Umeda Sky Building, avec une vue panoramique.
+266|C'est le meilleur endroit pour voir le coucher de soleil à Umeda.
+267|Des boulettes de poulpe préparées à la minute, la bouchée la plus typique d'Osaka.
+268|Attends une minute qu'elles refroidissent : elles sortent très chaudes.
+269|Un stand de takoyaki sur le canal de Dotonbori.
+270|On le mange debout ou sur la rambarde du canal.
+271|Des takoyaki à emporter ou à manger debout, très appréciés des locaux.
+272|Il y a la queue à l'heure du déjeuner.
+273|L'okonomiyaki, la crêpe salée au chou d'Osaka, préparée devant toi depuis le début.
+274|Prends la version mixte si tu ne sais pas laquelle choisir.
+275|Une chaîne d'okonomiyaki et de yakisoba avec un menu en anglais, avec vue sur Umeda.
+276|Il se cuit sur la plaque de ta table ou on te l'apporte déjà prêt.
+277|Une adresse d'okonomiyaki dans le centre, cuit sur la plaque.
+278|Ça convient bien pour un déjeuner.
+279|Grillades, fruits de mer et izakayas
+280|Le restaurant du crabe mécanique géant de Dotonbori : un menu de crabe sous plusieurs formes.
+281|C'est l'un des endroits les plus photographiés : prends la photo avant d'entrer.
+282|Un restaurant de sushi dans le quartier de Dotonbori.
+283|Assieds-toi au comptoir si tu veux voir comment ils le préparent.
+284|Des sushis sur tapis roulant au bord du canal de Dotonbori.
+285|Prends les assiettes sur le tapis et tu paies selon la couleur de l'assiette.
+286|Des sushis sur tapis roulant, une chaîne très économique.
+287|Tu commandes sur la tablette et ça arrive par le tapis.
+288|Une chaîne de sushis sur tapis roulant à petits prix.
+289|On mange vite et pas cher.
+290|Un sushi dans le marché aux poissons d'Osaka.
+291|Le marché aux poissons se trouve dans le quartier de Fukushima : vas-y le matin.
+292|Des ramen dans des box individuels, avec commande par ticket.
+293|Coche sur le papier le niveau de piment que tu veux.
+294|Une chaîne de ramen au bouillon de porc.
+295|Essaie le basique si c'est ta première fois.
+296|Des ramen bon marché et rapides en plein Dotonbori, avec un dragon sur l'enseigne.
+297|On paie à la machine avant de s'asseoir.
+298|Une chaîne de ramen au bouillon épais.
+299|On en trouve dans toute la ville.
+300|Cuisine japonaise et du monde
+301|Une chaîne de gyoza (raviolis) et de plats chinois, bon marché et rapide.
+302|Prends le combo gyoza avec du riz.
+303|Des brochettes frites, le plat typique de Shinsekai.
+304|Ne trempez pas deux fois votre brochette dans la sauce commune.
+305|Un autre endroit de brochettes frites à Namba.
+306|On commande à la pièce.
+307|La chaîne de yakitori la plus populaire du Kansai, avec des portions généreuses.
+308|Ouvert le soir, il se remplit de monde à la sortie du travail.
+309|Un sushi populaire auprès des habitants dans la galerie de Tenjinbashisuji.
+310|Il y a la queue à l'heure du déjeuner.
+311|Shabu-shabu et sukiyaki dans des salles avec tatamis.
+312|Pas de réservation pour les petits groupes : arrivez tôt.
+313|Un restaurant d'okonomiyaki à Umeda.
+314|On le cuit sur la plaque.
+315|Un restaurant de curry japonais.
+316|Prenez le menu du jour.
+317|Un ensemble de restaurants et de cafés dans un bâtiment en bois près du château.
+318|C'est une bonne halte après la visite du château.
+319|Teppanyaki de bœuf de Miyazaki, cuit devant vous sur la plaque.
+320|Il vaut mieux réserver à l'avance en période touristique.
+321|dîner spécial
+322|Yakiniku de bœuf de Matsusaka, l'un des plus réputés du Japon, dans une ruelle de Hozenji.
+323|C'est un repas pour se faire plaisir : réservez à l'avance.
+324|Un restaurant de haute cuisine d'Osaka, pour l'un des dîners les plus spéciaux du voyage.
+325|Spectacles et théâtres
+326|Le grand théâtre du manzai d'Osaka, avec des spectacles d'humour en japonais.
+327|L'humour est en japonais : allez-y en sachant que c'est surtout pour l'ambiance, pas pour les blagues.
+328|Un petit théâtre de comédie à quelques mètres du Namba Grand Kagetsu, avec une rotation de jeunes humoristes.
+329|Il est plein le week-end : regardez le programme de l'après-midi.
+330|Un club de comédie avec des spectacles en anglais, idéal si vous ne parlez pas japonais.
+331|Les spectacles en anglais ont généralement lieu le soir, à quelques pas d'Amerikamura.
+332|Un théâtre de comédies musicales près de la gare d'Osaka.
+333|Les comédies musicales sont en japonais : cherchez celles qui ont plus de musique que de dialogues.
+334|Une salle de concerts de musique classique et de grands spectacles à Nakanoshima.
+335|Les grands concerts affichent complet tôt : consultez le programme à l'avance.
+336|Rues et musique live
+337|Une salle de musique live avec dîner, avec des artistes de jazz, de soul et de pop.
+338|Il vaut mieux réserver une table à l'avance.
+339|Une salle de rock et de groupes au cœur d'Amerikamura.
+340|Consultez le programme : un groupe différent joue chaque soir.
+341|Une salle de musique live près d'Umeda avec des groupes locaux.
+342|On paie l'entrée en arrivant ; la boisson s'achète à part.
+343|Une salle de concerts de taille moyenne très utilisée par les groupes.
+344|Arrivez tôt : l'entrée se fait généralement par ordre dans la file.
+345|Bars, izakayas et boîtes de nuit
+346|Une boîte de nuit de musique électronique à Amerikamura.
+347|Il ouvre généralement tard dans la nuit : emportez une pièce d'identité.
+348|Une boîte de nuit au centre de Namba.
+349|Emportez une pièce d'identité ; certains établissements font payer l'entrée.
+350|Un petit théâtre sur la rue Dotonbori.
+351|On y entre sans façon : regardez s'il y a un spectacle ce soir-là.
+352|La galerie commerçante de Dotonbori, avec ses lumières, ses enseignes et beaucoup d'animation jusque tard.
+353|Plus beau la nuit, quand les enseignes s'allument.
+354|Une ruelle de bars et de petits établissements dans l'Umeda Sky Building, avec l'ambiance de l'Osaka d'après-guerre.
+355|On y passe vite : choisissez un endroit et asseyez-vous.
+356|Un izakaya de quartier, de ceux qui se remplissent de monde avec de la bière et des petits plats à partager.
+357|Commandez plusieurs petits plats pour goûter davantage.
+358|Un izakaya debout, sans chichis, où l'on boit un verre rapidement entre voisins.
+359|Il n'y a que quelques tables : arrivez tôt.
+360|Une ruelle de restaurants et de bars à quelques pas de Namba.
+361|Entrez là où vous voyez des habitants : ce sont de très petits endroits.
+362|Un petit bar du centre, parfait pour boire un verre avant de rentrer.
+363|Demandez s'il y a un droit de table.
+364|Balades et visites
+365|Une balade en bateau sur le canal de Dotonbori, avec vue sur les enseignes au néon.
+366|La balade est courte ; les lumières sont plus belles la nuit.
+367|Une visite de la brasserie Asahi, avec dégustation.
+368|La visite se fait sur réservation préalable.
+369|Un bateau qui part du port du château d'Osaka et parcourt les rivières de la ville.
+370|Il y a un départ toutes les heures dans la journée ; consultez les jours de fonctionnement sur le site officiel.
+371|Un bateau en forme de galion qui part du port de Tempozan et fait le tour de la baie.
+372|Ça se combine bien avec l'aquarium et la grande roue de Tempozan.
+373|Le grand parc de Nara, avec des cerfs en liberté qui s'approchent pour réclamer des biscuits.
+374|Les cerfs mordent si vous leur montrez de la nourriture : achetez les biscuits officiels et lâchez-les vite.
+375|Le temple du Grand Bouddha de Nara, l'une des plus grandes statues du monde, dans une immense salle en bois.
+376|Arrivez tôt : après le milieu de la matinée, il se remplit de groupes.
+377|Un temple avec deux pagodes, dont une à cinq étages qui est l'une des plus hautes du Japon.
+378|Il se trouve à côté de l'étang Sarusawa : on peut le combiner avec la promenade vers le parc.
+379|Un sanctuaire célèbre pour son chemin d'accès bordé d'arbres et ses milliers de lanternes.
+380|Le chemin d'accès vaut plus que le sanctuaire : parcourez-le sans vous presser.
+381|Quartiers et villages
+382|Le vieux quartier de Nara, avec ses maisons traditionnelles en bois, ses petites boutiques et ses minuscules musées.
+383|C'est calme et sans hâte : gardez-le pour après les temples.
+384|vieux quartier
+385|Musées et histoire
+386|Le site du palais de l'ancienne capitale, avec la porte Suzaku et une salle reconstruite.
+387|C'est très ouvert et sans ombre : emportez de l'eau et une casquette.
+388|Un temple de Nara avec la trinité du Bouddha guérisseur, qui se visite avec le Toshodai-ji tout proche.
+389|On le combine avec le Toshodai-ji, qui est à courte distance à pied.
+390|Le château blanc le plus célèbre du Japon, vieux de plus de quatre cents ans, à la hauteur des plus belles photos du pays.
+391|On le visite à pied et par des escaliers raides : portez des chaussures confortables.
+392|Nature, parcs et jardins
+393|Neuf jardins de style ancien près du château, où l'on voit le château en arrière-plan.
+394|Il est collé au château : on peut le faire dans le même après-midi.
+395|Un ensemble de temples sur la montagne au nord de Himeji, auquel on monte en téléphérique.
+396|On y va en bus et en téléphérique depuis Himeji : prévoyez du temps en plus.
+397|Le quartier des maisons de marchands étrangers du XIXe siècle, sur une colline avec vue sur le port de Kobe.
+398|Beaucoup de maisons font payer l'entrée séparément : choisissez-en deux ou trois.
+399|maisons étrangères
+400|Le quartier chinois de Kobe, avec des étals de brioches au porc et d'autres plats à grignoter.
+401|On mange en marchant : pas besoin de s'asseoir quelque part.
+402|Le parc près du port de Kobe, avec un monument au séisme de 1995 et une vue sur la baie.
+403|On peut le combiner avec la tour du port, qui est juste à côté.
+404|Une tour rouge de 1962 qui est le symbole de Kobe, avec des observatoires au sommet.
+405|La nuit, elle est plus belle avec l'éclairage du port.
+406|Un jardin japonais au centre de Kobe, idéal après les maisons de Kitano.
+407|C'est petit et calme : une demi-heure à une heure suffit.
+408|Le chemin entre les bambous immenses d'Arashiyama, l'un des paysages les plus photographiés de Kyoto.
+409|Il se remplit en milieu de matinée : allez-y le plus tôt possible.
+410|bambou
+411|Le pont sur la rivière Hozu qui est le centre d'Arashiyama, avec des montagnes en arrière-plan.
+412|Traversez-le au coucher du soleil, quand il y a moins de monde.
+413|Un temple classé au patrimoine mondial à Arashiyama, avec un jardin d'étang très bien entretenu.
+414|La sortie arrière donne directement sur la forêt de bambous.
+415|Une colline avec des macaques en liberté et une vue panoramique sur Kyoto, à une courte montée de la rivière.
+416|La montée est raide : emportez de l'eau et des chaussures confortables.
+417|Le temple en bois sur une terrasse, avec une vue sur toute la ville de Kyoto.
+418|Montez par les rues de Higashiyama, pleines de boutiques, et prenez largement votre temps.
+419|Le sanctuaire qui marque la limite du quartier de Gion, d'entrée libre et ouvert la nuit.
+420|La nuit, il est éclairé par des lanternes : c'est une bonne façon de finir la journée.
+421|Gion
+422|Le Pavillon d'argent, un temple avec un jardin de sable, qui figure dans tous les guides.
+423|On le combine avec le Chemin de la philosophie en allant vers le sud.
+424|Un temple avec une grande porte en bois et un aqueduc en briques dans ses jardins.
+425|On peut entrer dans le jardin et voir l'aqueduc sans payer pour la salle principale.
+426|Un sanctuaire avec un immense torii orange, de l'époque moderne de Kyoto.
+427|Le jardin du fond est payant à part.
+428|Une longue salle avec mille statues de la déesse de la miséricorde, l'un des spectacles uniques de Kyoto.
+429|Il est interdit de prendre des photos à l'intérieur : rangez l'appareil.
+430|Un plateau de cinéma en activité avec des rues d'époque et des scènes de samouraïs et de ninjas.
+431|Si vous ne connaissez pas les films historiques, c'est quand même amusant grâce aux reconstitutions.
+432|Un musée dans une brasserie de saké de Nada, avec des outils anciens.
+433|La dégustation à la fin est généralement gratuite ou très peu chère : consultez le site.
+434|Une ancienne fabrique de saké transformée en musée, avec des vidéos en anglais et une dégustation.
+435|Il est près du musée Kiku-Masamune : on peut faire les deux ensemble.
+436|Un téléphérique qui monte à un jardin d'herbes aromatiques avec vue sur Kobe et le port.
+437|On peut redescendre à pied le long des chutes de Nunobiki.
+438|Un musée avec des outils de charpenterie japonaise, de l'Antiquité à nos jours.
+439|Il y a des panneaux en anglais et on peut toucher certaines pièces.
+440|charpenterie
+441|Quatre cascades le long d'un court sentier qui part du centre de Kobe.
+442|C'est un chemin avec des montées : portez des chaussures confortables.
+443|Une descente en bateau dans la vallée de la rivière Hozu jusqu'à Arashiyama, entre canyons et forêts.
+444|Le départ se fait à Kameoka ; en hiver, les bateaux ont des sièges chauffés.
+445|Auberges de jeunesse
+446|Une auberge de jeunesse avec des lits en dortoir et des chambres privées, entre Shinsaibashi et Namba.
+447|C'est l'une des moins chères du secteur : réservez à l'avance en saison des cerisiers.
+448|Une auberge de jeunesse pour routards près de la gare de Tennoji, avec des chambres partagées et privées.
+449|Il est loin de Dotonbori : regardez la carte avant de réserver.
+450|Une auberge de jeunesse à deux pas de Dotonbori, pour loger au cœur de la gastronomie et de la vie nocturne.
+451|Le quartier est bruyant la nuit : demandez une chambre côté intérieur.
+452|Une auberge de jeunesse économique du côté de Tenma.
+453|Pour aller à Namba, il faut prendre le train : regardez la carte.
+454|Une petite auberge de jeunesse à l'ouest de Namba, calme et à quelques rues du centre.
+455|C'est un quartier résidentiel : repérez l'itinéraire à pied avant d'arriver.
+456|Hôtels économiques
+457|Un hôtel d'une chaîne japonaise à quelques pas de Dotonbori.
+458|Vérifie au moment de réserver si le petit-déjeuner est inclus.
+459|Un hôtel de chaîne à Shinsaibashi, de la chaîne Dormy Inn.
+460|Regarde sur le site s'il y a un bain public : tous les Dormy Inn n'en ont pas.
+461|Un hôtel de chaîne à Kitahama, au bord de la rivière.
+462|Le quartier est plein de bureaux et calme la nuit.
+463|Un hôtel de chaîne simple près de Nipponbashi, le quartier de l'électronique et des animes.
+464|Il y a mille endroits où manger au coin de la rue : pas besoin d'inclure le petit-déjeuner.
+465|Hôtels haut de gamme
+466|Un hôtel design en plein cœur de Shinsaibashi, idéal si tu veux du shopping à ta porte.
+467|Demande un étage élevé : la vue sur la ville fait partie du plaisir.
+468|Un hôtel classique de Shinsaibashi, à deux pas de la zone commerçante et de Dotonbori.
+469|C'est l'un des classiques de la ville : parfait si tu veux un service complet.
+470|Un hôtel de style européen près de la gare d'Umeda.
+471|Il est à quelques minutes d'Umeda : pratique pour les longs trajets en train.
+472|Un hôtel moderne à Namba, à mi-chemin entre Dotonbori et Nipponbashi.
+473|C'est une bonne base pour aller à l'aéroport du Kansai : Namba a un train direct.
+474|Un hôtel de luxe de style européen, dans le quartier d'Umeda.
+475|C'est l'un des plus chers de la ville : pense-y pour une occasion spéciale.
+476|Un hôtel de luxe dans les étages élevés d'une tour de Nakanoshima, avec vue sur la ville.
+477|Les étages élevés donnent sur la rivière : demande une chambre avec vue.
+478|Un hôtel de luxe près de la gare d'Osaka, à Umeda.
+479|Consulte le site officiel pour voir quels services il propose.
+480|Un hôtel de luxe à Umeda, près de la gare.
+481|Il est à deux pas des commerces d'Umeda : repère le chemin à l'avance.
+482|Un hôtel de luxe au-dessus de la gare de Namba, avec un train direct pour l'aéroport.
+483|C'est le plus pratique depuis le Kansai : le train arrive à la porte.
+484|Une galerie de boutiques d'ustensiles de cuisine, idéale pour rapporter des souvenirs utiles.
+485|On la parcourt vite : la galerie est courte.
+486|Konbini : le magasin de proximité japonais, avec des onigiri, des boissons, un distributeur et des plats préparés à toute heure.
+487|Il est en général ouvert toute la journée : le distributeur accepte les cartes étrangères.
+488|24 heures
+489|Konbini : le magasin de proximité japonais, idéal pour un petit-déjeuner pas cher, des boissons et des dépannages de dernière minute.
+490|Goûte le karaage et les sandwichs aux œufs de la vitrine chauffante.
+491|Konbini : le magasin de proximité japonais, à quelques pas de la rue Dotonbori.
+492|Pratique pour acheter de l'eau et des snacks avant de se promener dans le quartier.
+493|Konbini : le magasin de proximité japonais, près de la gare d'Osaka et d'Umeda.
+494|C'est pratique pour acheter des boissons et des plats préparés avant de prendre le train.
+495|Konbini : le magasin de proximité japonais, sur le chemin du château d'Osaka.
+496|Achète de l'eau et de quoi manger avant de parcourir le parc du château.
+497|Une épicerie de quartier japonaise de la chaîne Daily Yamazaki, avec des pains et des plats préparés.
+498|C'est moins touristique que les grands konbini : bien pour une cuisine familiale pas chère.
+499|Un supermarché japonais de la chaîne Life, avec des plats préparés, des fruits, des boissons et des bento à bon prix.
+500|Passe un peu avant la fermeture : ils baissent souvent le prix des bento.
+501|Un supermarché japonais de la chaîne Kohyo, avec un rayon de plats préparés, du poisson et des légumes.
+502|Les bento et les sushis de supermarché coûtent bien moins cher qu'au restaurant.
+503|Un supermarché japonais à bas prix, de la chaîne Gyomu Super, avec des produits en gros.
+504|C'est bien pour rapporter des snacks et du thé comme souvenir pas cher.
+505|Un supermarché japonais de la chaîne AEON, avec de la nourriture, des boissons et des produits pour la maison.
+506|C'est pratique pour acheter des boissons et des plats préparés.
+507|Un supermarché japonais de la chaîne Tamade, connu pour ses prix très bas.
+508|Bien pour un repas rapide et pas cher.
+509|Boutiques et souvenirs
+510|Une boutique japonaise de bibelots où presque tout coûte un petit prix fixe.
+511|C'est bien pour des souvenirs légers, des accessoires de voyage et des cadeaux.
+512|Un immense magasin de variétés, avec des bonbons, des cosmétiques et des souvenirs, souvent ouvert tard.
+513|C'est l'un des plus grands magasins du quartier d'Umeda.
+514|Le marché de la cuisine d'Osaka : étals de poisson, brochettes et fruits, pour se promener et grignoter.
+515|Il vaut mieux y aller le matin, quand il y a plus d'étals ouverts.
+516|Le grand marché de gros du poisson d'Osaka, dans l'ouest de la ville.
+517|C'est un marché professionnel : vérifie avant d'y aller s'il accepte les visiteurs.
+518|Une boutique de papeterie, de cadeaux et d'objets design, idéale pour rapporter quelque chose de différent.
+519|Jette un œil à l'étage papeterie : il y a plein d'idées de cadeaux.
+520|papeterie
+521|Une boutique japonaise au design simple, avec des vêtements, de la papeterie et des objets pour la maison.
+522|C'est bien pour des petits cadeaux simples.
+523|Librairies, animes et électronique
+524|Une grande librairie japonaise, avec des mangas, des livres d'art et de la papeterie.
+525|C'est pratique pour chercher des mangas et des livres d'art.
+526|La rue de l'électronique et des animes d'Osaka, avec des boutiques de jeux vidéo, de figurines et de mangas.
+527|Il y a foule le week-end : mieux vaut y aller en semaine.
+528|Une boutique de mangas, de dojinshi et d'objets de collection, au cœur du quartier des animes d'Osaka.
+529|Certains étages sont réservés aux adultes : fais attention aux panneaux.
+530|Centres commerciaux et grands magasins
+531|Un grand centre commercial à côté de la gare de Namba, avec des boutiques, des restaurants et des souvenirs.
+532|C'est bien les jours de pluie : presque tout est à l'intérieur.
+533|Un centre commercial à Umeda, avec des boutiques, des restaurants et un accès direct aux gares.
+534|Il est relié à la gare d'Umeda par des passages souterrains.
+535|Un grand magasin avec de la mode, des cosmétiques et un sous-sol alimentaire très tentant.
+536|Descends au sous-sol alimentaire (depachika) pour voir des desserts et des bento de luxe.
+537|Un grand magasin traditionnel d'Osaka, avec de la mode, des cadeaux et un sous-sol alimentaire.
+538|Les cadeaux alimentaires japonais, emballés avec soin, sont une bonne idée à rapporter.
+539|Un grand magasin de luxe dans le bâtiment de la gare d'Umeda, avec des marques internationales.
+540|L'Apple Store de Shinsaibashi, sur la rue Midosuji.
+541|Utile si tu as besoin d'un chargeur ou d'un câble.
+542|Une longue galerie piétonne couverte avec des centaines de boutiques, idéale pour flâner même sans rien acheter.
+543|Idéal pour marcher sous la pluie : elle est couverte de bout en bout.
+544|Stades et parcs pour courir
+545|Un grand stade couvert où l'on joue au baseball et où se tiennent des concerts.
+546|Regarde le calendrier : sans match ni concert, il n'y a pas grand-chose à voir.
+547|Un stade de football dans le parc Nagai.
+548|Il n'y a des matchs qu'à certaines dates ; regarde le calendrier du club.
+549|Salles de sport et piscines
+550|Un centre sportif public avec des installations pour pratiquer des sports.
+551|Consulte le site officiel pour connaître les règles d'utilisation pour les visiteurs.
+552|Un gymnase couvert où se tiennent des tournois sportifs et de sumo.
+553|Les tournois de sumo ont généralement lieu en mars.
+554|Un grand parc pour marcher, courir ou faire du vélo.
+555|On peut le combiner avec le jardin botanique de Nagai.
+556|Des courts de tennis publics dans le parc Utsubo, au centre-ville.
+557|Il vaut mieux se renseigner sur le site officiel pour savoir comment réserver un court.
+558|Une piscine municipale publique pour nager un peu.
+559|Apporte un bonnet de bain : beaucoup de piscines japonaises l'exigent.
+560|Une piscine publique près d'Umeda, dans le nord de la ville.
+561|Une salle de sport de chaîne sur l'île de Nakanoshima, avec un pass visiteur selon la succursale.
+562|Demande à la réception s'ils acceptent les pass journée.
+563|Un dojo de kyudo, le tir à l'arc traditionnel japonais, près du château.
+564|On peut regarder avec respect depuis l'extérieur ; pour pratiquer, il faut demander avant.
+565|Une salle de boxe dans le centre d'Osaka.
+566|Écris-leur avant pour savoir s'ils acceptent les visiteurs de passage.
+567|Un complexe de bowling et de jeux pour passer l'après-midi, près d'Umeda.
+568|C'est souvent un bon plan quand il pleut.
+569|Musées et parcs d'attractions
+570|Une visite du château du monde magique à l'intérieur d'Universal Studios Japan.
+571|Il faut un billet du parc : il vaut mieux le réserver à l'avance.
+572|Spectacles et spas
+573|Un spa avec des bains thermaux en plein air, un classique pour se reposer.
+574|Il y a des règles de bain : se laver avant d'entrer et pas de maillot.
+575|Un grand cinéma au centre de Namba, avec des films dans plusieurs salles.
+576|Les films étrangers sont généralement sous-titrés.
+577|films
+578|Un complexe de cinéma dans le quartier d'Umeda.
+579|Regarde s'il y a des séances en version originale sous-titrée.
+580|Un cinéma dans le centre commercial Namba Parks.
+581|On peut le combiner avec un tour dans le jardin sur le toit du centre commercial.
+582|Un cinéma indépendant avec des films d'auteur.
+583|Regarde la programmation : elle change chaque semaine.
+584|Promenades, parcs et points de vue
+585|Une roseraie sur l'île de Nakanoshima, entre deux bras de la rivière.
+586|On en profite davantage à la saison des fleurs, à la fin du printemps et en automne.
+587|Un parc ouvert sur les ruines d'un ancien palais, avec des panneaux qui expliquent le site.
+588|Il est près du château : on peut très bien le combiner dans le même après-midi.
+589|Un vaste parc en accès libre dans le quartier de Tennoji, avec des pelouses pour se reposer.
+590|Il y a beaucoup de cafés autour pour faire une pause.
+591|Un musée pensé pour les enfants, avec des espaces pour jouer et apprendre en touchant à tout.
+592|C'est idéal si tu voyages avec des enfants ; il vaut mieux consulter le site officiel avant d'y aller.
+593|Un grand complexe de bains et de piscines thermales, à deux pas de Shinsekai.
+594|bains
+595|Un jardin avec des installations d'art et de lumière que l'on parcourt à la tombée du jour.
+596|On le parcourt la nuit, avec un manteau en hiver ; il vaut mieux réserver le billet.
+597|Un quartier du port avec des promenades, des boutiques et une vue sur la baie.
+598|On peut le combiner avec l'aquarium et l'Okashi Museum, juste à côté.
+599|Un musée sur les friandises et les sucreries, avec des espaces pour regarder et acheter.
+600|Il est à côté du port : on peut le combiner avec le reste de Tempozan.
+601|Un point de vue au sommet de l'un des plus hauts bâtiments du Japon.
+602|Par ciel dégagé, on voit la ville et la baie ; regarde la météo avant de monter.
+603|Un point de vue dans le bâtiment de la préfecture sur la baie, avec vue sur le port.
+604|Consulte le site officiel pour voir s'il est ouvert avant d'y aller.
+605|Un point de vue en plein air tout en haut des tours jumelles d'Umeda.
+606|Au coucher du soleil, on voit les lumières de la ville.
+607|Visites et expériences
+608|Autres quartiers
+609|Le reste de la ville
+610|Pour une excursion d’une journée
+611|L'essentiel si vous n'avez qu'une journée.
+612|Jour 1 · matin
+613|Jour 1 · après-midi
+614|Jour 1 · soir
+615|Jour 2 · matin
+616|Jour 2 · après-midi
+617|Jour 2 · coucher du soleil
+618|Jour 3 · matin
+619|Jour 3 · après-midi
+620|Le meilleur sans payer d'entrées.
+621|Une journée pensée pour les enfants.
+622|Comment payer
+623|Sans contact
+624|Métro
+625|Escalators
+626|À vélo et à pied
+627|Police
+628|Ambulance et pompiers
+629|Japan Visitor Hotline : aide aux touristes en anglais, chinois et coréen, 24 h/24
+630|Une ville sûre
+631|Si vous perdez quelque chose, on le retrouve souvent : demandez à la gare ou au koban, le petit poste de police du quartier.
+632|Bars et rabatteurs
+633|Séismes et typhons
+634|Au Japon, les secousses sont fréquentes. Si ça tremble, éloignez-vous des vitres, protégez votre tête et suivez les consignes du personnel.
+635|Téléchargez l'appli Safety tips de l'agence du tourisme du Japon : elle prévient des séismes et d'autres alertes en plusieurs langues.
+636|D'août à octobre, il peut y avoir des typhons : si l'un est annoncé, trains et vols peuvent être suspendus.
+637|Documents et aide
+638|Prenez une assurance voyage : les soins sans assurance coûtent cher.
+639|Yen (JPY). Il n'y a pas de centimes.
+640|Cartes et espèces
+641|Distributeurs
+642|Les distributeurs des 7-Eleven et de la poste (Japan Post) acceptent les cartes étrangères. Beaucoup de ceux des banques japonaises, non.
+643|Au Japon, on ne laisse pas de pourboire : cela peut gêner.
+644|Konbini (supérette)
+645|Printemps
+646|Fin mars et début avril, c'est la saison des cerisiers : la plus belle et la plus fréquentée.
+647|Été
+648|Très chaud et humide. Juin et juillet sont la saison des pluies, et d'août à octobre il peut y avoir des typhons.
+649|Automne
+650|Novembre est idéal : doux, sec, avec des arbres rouges et jaunes.
+651|Hiver
+652|100 V. Prises de type A, à deux broches plates : si vous venez d'Argentine, prenez un adaptateur. Vérifiez que vos chargeurs acceptent 100 V.
+653|Déchets
+654|Il n'y a presque pas de poubelles dans la rue : prenez un petit sac et jetez vos déchets à l'hôtel ou dans les poubelles des konbini.
+655|Chaussures
+656|Dans les maisons, les ryokan, certains restaurants et temples, on enlève ses chaussures. Portez des chaussettes sans trous.
+657|Dans le train
+658|On ne téléphone pas et on parle doucement. On ne mange pas non plus dans les trains ordinaires.
+659|Onsen
+660|Dans les bains thermaux, on entre nu, après s'être douché. Beaucoup refusent les tatouages : demandez avant.
+661|Une petite révérence et un « arigato » (merci) sont très appréciés.
+662|Pas de station de métro à proximité : mieux vaut le bus, le taxi ou une appli
+663|Ex. : JAL, ANA, Aeroméxico…
+664|Anime
+665|Yen
+666|Montant en yens
+667|Site officiel de l'aéroport
+668|Carte SIM prépayée pour touristes
+669|Cartes SIM et eSIM prépayées
+670|Opérateur mobile
+671|Le plus pratique est une eSIM de données à activer avant le départ.
+672|Dans les aéroports, des comptoirs louent des routeurs wifi de poche, idéal si vous voyagez à plusieurs.
+673|Beaucoup de gares, konbini et cafés ont le wifi gratuit, mais mieux vaut ne pas compter dessus.
+674|Ayez toujours un peu d'espèces : beaucoup de petits endroits, temples et stands n'acceptent pas la carte.
+675|Les distributeurs des 7-Eleven et de la poste acceptent les cartes étrangères.
+676|Si le distributeur ou le terminal propose de vous débiter dans votre devise, choisissez de payer en yens.
+677|Site officiel du métro
+678|Lignes de métro
+679|Toyota Rent a Car
+680|Nippon Rent-A-Car
+681|ORIX Rent-A-Car
+682|Au Japon, on roule à gauche.
+683|Seul le permis international de la Convention de Genève de 1949 est valable : certains pays ne le délivrent pas, renseignez-vous avant de partir.
+684|Les autoroutes sont à péage : demandez à l'agence une carte ETC pour passer sans vous arrêter.
+685|Les panneaux des grands axes sont aussi en anglais.
+686|Quel train ou métro prendre, avec horaires et quais.
+687|Itinéraires en transports et pass ferroviaires pour touristes.
+688|Pour commander un taxi depuis le téléphone.
+689|Taxis et voitures avec chauffeur.
+690|Pour être tranquille
+691|L'appli officielle avec alertes séismes, typhons et autres urgences, en plusieurs langues.
+692|jp.co.rcsc.safetyTips.android
+693|L'appli de messagerie utilisée au Japon.
+694|Pour traduire
+695|Pour parler avec ceux qui ne parlent pas votre langue : traduit ce que vous dites, les textes et les panneaux avec l'appareil photo.
+696|Retards et changements sur les lignes.
+697|Séismes, typhons et perturbations dans l'actualité du jour.
+698|Sumo : calendrier des tournois
+699|Bonjour
+700|Merci beaucoup
+701|Pardon, excusez-moi (aussi pour appeler le serveur)
+702|S'il vous plaît (pour demander quelque chose)
+703|Parlez-vous anglais ?
+704|Celui-ci, s'il vous plaît (en montrant)
+705|Où se trouve… ?
+706|Où sont les toilettes ?
+707|Je ne comprends pas
+708|Puis-je payer par carte ?
+709|J'ai besoin d'un médecin
+710|💴 Quand avoir des espèces et où retirer des yens
+711|🍜 Comment commander dans un restaurant à distributeur de tickets
+712|Information touristique
+713|Hôpitaux
+714|Consulats
+715|Aéroports et gares
+716|En cas d'urgence, appelez le 119.
+717|Japan Visitor Hotline
+718|050-3816-2787 : aide aux touristes en anglais, chinois et coréen, 24 h/24.
+719|Pharmacies et drugstores à proximité, sur la carte.
+720|Trouvez ambassades et consulats sur la carte.
+721|Distributeur (7-Eleven)
+722|Toilettes publiques
+723|Toilettes
+724|Rat de musée
+725|2 points de vue
+726|Ramen
+727|Sushi
+728|Télécharger ce guide avant de partir
+729|Les classiques de la ville
+730|Points de vue
+731|Excursions d'une journée
+732|Fin mars et début avril
+733|Mots que vous allez voir
+734|Entrée et sortie.
+735|Supermarché.
+736|Pharmacie.
+737|Toilettes.
+738|Voyagez avec une assurance qui couvre les soins médicaux à l'étranger.
+739|Le guide comprend des lieux vérifiés, chacun situé sur la carte.
+740|Nous utilisons des niveaux ($ à $$$$) plutôt que des montants, car les prix changent souvent. Dans beaucoup d'endroits, le niveau est une estimation, et c'est indiqué.
+741|Consultez le calendrier avant d'y aller.
+742|On réserve très longtemps à l'avance.
+743|spectacle
+744|électro
+745|galerie
+746|ruelle
+747|usine
+748|baie
+749|Temples et sanctuaires
+750|maisons en bois
+751|montagne
+752|téléphérique
+753|quartier chinois
+754|cuisine de rue
+755|Hôtels de luxe
+756|Marchés et artisanat
+757|centre commercial
+758|grands magasins
+759|technologie
+760|spectacles
+761|natation
+762|public
+763|divertissement
+764|pelouse
+765|enfants
+766|Château d'Osaka ·
+767|Baie d'Osaka ·
+768|Izakayas et soirées
+769|Gare d'Osaka ·
+770|Quartier d'Umeda ·
+771|Île du Kansai ·
+772|Garde côtière : urgences en mer et dans la baie

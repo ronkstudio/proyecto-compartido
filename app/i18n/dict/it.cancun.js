@@ -128,7 +128,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Sitios mayas": "Siti maya",
 "Al agua": "In acqua",
 "3 playas o cenotes": "3 spiagge o cenote",
-"Mercados y artesanías": "Mercati e artigianato",
 "3 taquerías o puestos": "3 taquerie o bancarelle",
 "Puestos y taquerías": "Bancarelle e taquerie",
 "Explorador de la costa": "Esploratore della costa",

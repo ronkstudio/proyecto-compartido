@@ -733,7 +733,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Te vas a mojar un poco: llevá campera.": "Você vai se molhar um pouco: leve uma jaqueta.",
 "Vuelo turístico en helicóptero sobre los monumentos de Londres, con salida desde Redhill.": "Voo panorâmico de helicóptero sobre os monumentos de Londres, com saída de Redhill.",
 "El vuelo depende del clima: tené un día de margen.": "O voo depende do clima: deixe um dia de folga.",
-"Museos y parques": "Museus e parques",
 "La finca donde se descifraron los códigos alemanes en la Segunda Guerra Mundial.": "A propriedade onde os códigos alemães foram decifrados na Segunda Guerra Mundial.",
 "Hay tren desde Euston y el museo queda cerca de la estación.": "Há trem saindo de Euston e o museu fica perto da estação.",
 "Mosaicos y objetos de la ciudad romana de Verulamium, junto a un parque con restos de murallas.": "Mosaicos e objetos da cidade romana de Verulamium, ao lado de um parque com restos de muralhas.",

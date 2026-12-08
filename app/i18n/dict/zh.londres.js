@@ -733,7 +733,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Te vas a mojar un poco: llevá campera.": "会被溅湿一些：请带外套。",
 "Vuelo turístico en helicóptero sobre los monumentos de Londres, con salida desde Redhill.": "乘直升机观光，飞越伦敦各大地标，从Redhill出发。",
 "El vuelo depende del clima: tené un día de margen.": "能否飞行取决于天气：请预留一天机动时间。",
-"Museos y parques": "博物馆与公园",
 "La finca donde se descifraron los códigos alemanes en la Segunda Guerra Mundial.": "二战期间破译德军密码的庄园。",
 "Hay tren desde Euston y el museo queda cerca de la estación.": "从Euston车站乘火车可达，博物馆就在车站附近。",
 "Mosaicos y objetos de la ciudad romana de Verulamium, junto a un parque con restos de murallas.": "展出古罗马城市Verulamium的马赛克和文物，旁边的公园里有城墙遗迹。",

@@ -221,7 +221,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Jalan · Lorong": "Jalan · Lorong",
 "Calle y callejón.": "街道和小巷。",
 "Tandas": "Tandas",
-"Baño.": "洗手间。",
 "El almacén de barrio.": "街坊杂货店。",
 "Llamá al 999. Los hospitales grandes tienen guardia.": "拨打999。大医院设有急诊。",
 "Hay cadenas en casi todos los centros comerciales.": "几乎每家购物中心都有连锁药店。",

@@ -279,7 +279,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El restaurante del Museo Larco, entre jardines.": "Le restaurant du musée Larco, au milieu des jardins.",
 "Visitá el museo antes de sentarte.": "Visitez le musée avant de passer à table.",
 "Un restaurante de cocina de autor reconocido en todo el mundo, con productos de todo el Perú.": "Un restaurant de cuisine d'auteur mondialement reconnu, avec des produits de tout le Pérou.",
-"Se reserva con mucha anticipación.": "On réserve très longtemps à l'avance.",
 "El restaurante más famoso del chef Gastón Acurio, en una casona de San Isidro.": "Le restaurant le plus célèbre du chef Gastón Acurio, dans une demeure de San Isidro.",
 "Reservá antes de viajar.": "Réservez avant de partir en voyage.",
 "Cocina peruana de autor en Miraflores.": "Cuisine péruvienne d'auteur à Miraflores.",

@@ -551,7 +551,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Confirmá en su web oficial en qué meses abre.": "请在官方网站上确认哪几个月开放。",
 "Complejo de ocio con varios parques temáticos en Dubái, de unos 25 millones de pies cuadrados. El nivel de precio es una estimación.": "迪拜的休闲度假综合体，内有多个主题乐园，面积约2500万平方英尺。价格水平是估算的。",
 "Mirá en su web oficial qué parques están abiertos.": "请在官方网站上确认哪些乐园开放。",
-"parques temáticos": "主题乐园",
 "Parque temático de inspiración hollywoodense dentro de Dubai Parks and Resorts, con cuatro áreas temáticas. El nivel de precio es una estimación.": "以好莱坞为灵感的主题乐园，位于Dubai Parks and Resorts内，有四个主题区。价格水平是估算的。",
 "Parque temático inaugurado el 31 de octubre de 2016, el primer Legoland de Medio Oriente. El nivel de precio es una estimación.": "2016年10月31日开放的主题乐园，是中东第一座乐高乐园。价格水平是估算的。",
 "Parque temático dentro de Dubai Parks and Resorts, que abrió en noviembre de 2016 como Bollywood Parks Dubai. El nivel de precio es una estimación.": "Dubai Parks and Resorts内的主题乐园，2016年11月以Bollywood Parks Dubai之名开放。价格水平是估算的。",

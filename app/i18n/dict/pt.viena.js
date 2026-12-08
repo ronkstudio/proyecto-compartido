@@ -68,7 +68,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Las líneas terminan en una letra, como 3A, y llevan a estaciones de metro o tranvía.": "As linhas terminam em uma letra, como 3A, e levam a estações de metrô ou bonde.",
 "Viena (VIE)": "Viena (VIE)",
 "Está en Schwechat. Se llega al centro con el tren City Airport Train (CAT), con trenes S-Bahn, con colectivos o en taxi.": "Fica em Schwechat. Chega-se ao centro com o City Airport Train (CAT), trens S-Bahn, ônibus ou táxi.",
-"Bici y a pie": "De bicicleta e a pé",
 "No camines por la bicisenda y miralas antes de cruzar: las bicis van rápido.": "Não ande pela ciclovia e olhe antes de atravessá-la: as bicicletas passam rápido.",
 "Bici en el metro": "Bicicleta no metrô",
 "Se puede llevar fuera de las horas pico.": "Pode levar fora dos horários de pico.",
