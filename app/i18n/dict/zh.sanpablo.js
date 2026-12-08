@@ -647,5 +647,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Sirve para ver el edificio y los espacios.": "适合参观建筑和各个空间。",
 "Un parque cubierto de la Turma da Mônica, con unas veinte atracciones pensadas para chicos.": "一个室内的莫妮卡与朋友们(Turma da Mônica)主题公园,有约二十个为孩子设计的游乐项目。",
 "Está dentro de un shopping.": "位于一个购物中心内。",
-"🎶 Bares y noche": "🎶 酒吧和夜生活"
+"🎶 Bares y noche": "🎶 酒吧和夜生活",
+"Santuário Nossa Senhora de Fátima - Sumaré": "Santuário Nossa Senhora de Fátima - Sumaré"
 });

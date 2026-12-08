@@ -664,141 +664,142 @@
 664|A covered Turma da Mônica park, with about twenty attractions designed for kids.
 665|It is inside a mall.
 666|🎶 Bars and nightlife
-667|Tours and experiences
-668|Day trips
-669|The essentials if you only have one day.
-670|Day 1 · morning
-671|Day 1 · afternoon
-672|Day 2 · morning
-673|Day 2 · midday
-674|Day 2 · afternoon
-675|Day 3 · morning
-676|Day 3 · afternoon
-677|The best without paying for tickets.
-678|A day designed for kids.
-679|North to south through the centre
-680|How to pay
-681|Contactless
-682|By bike and on foot
-683|Bicycle
-684|Car
-685|Military Police (emergencies)
-686|Ambulance (SAMU)
-687|Violence against women
-688|World food
-689|Best time to visit
-690|Summer
-691|Sundays
-692|Punctuality
-693|Metro
-694|No metro station nearby: better by app, bus or on foot
-695|E.g.: LATAM, GOL, Aerolíneas Argentinas…
-696|Pizza
-697|Amount in reais
-698|Official airport website
-699|Official metro website
-700|Official website for the trains
-701|Don't accept rides from people offering you a car in the arrivals hall.
-702|Before leaving, put your phone away: don't carry it in your hand in the street.
-703|If your phone supports eSIM, you can activate it before travelling: it's the most convenient.
-704|To buy a SIM card in Brazil you'll be asked for your passport, and sometimes a CPF (taxpayer number): the carriers' shops sort it out.
-705|Many bars, hotels and malls have free Wi-Fi.
-706|You can pay for almost everything by card, including contactless.
-707|Bring some cash for the beach, kiosks and small stalls.
-708|If the ATM or card reader offers to charge you in your currency, choose to pay in reais.
-709|Metro lines
-710|Localiza
-711|Movida
-712|Unidas
-713|Hertz
-714|With a licence from a Mercosur country you can drive as a tourist; if not, also bring an International Driving Permit.
-715|There are tolls on the highways: many rental cars include automatic payment, ask when you pick it up.
-716|Don't leave anything visible inside the car and park in places with an attendant or in car parks.
-717|Use Waze or Google Maps, but avoid shortcuts that send you down unfamiliar streets at night.
-718|Cars with drivers. You see the price before ordering.
-719|The other ride-hailing app widely used in Brazil, with taxis too.
-720|Bus and metro routes, with live times.
-721|Maps and routes by public transport, on foot and by bike.
-722|For eating out
-723|The most used food delivery app in Brazil.
-724|In Brazil it's used for everything: bookings, questions and even ordering.
-725|To translate
-726|To talk with people who don't speak your language: it translates what you say, texts and signs with the camera.
-727|Alerts about delays and changes on the metro lines.
-728|Strikes (greve), closures and demonstrations in today's news.
-729|Good morning (in the afternoon, "Boa tarde"; at night, "Boa noite")
-730|Hello, any time of day
-731|Thank you ("obrigado" if you're a man, "obrigada" if you're a woman)
-732|Please
-733|Bye
-734|To ask for the bill
-735|To ask if they take cards
-736|To order a draught beer
-737|To ask whether they can help you in Spanish
-738|Tourist information
-739|Hospitals
-740|Consulates
-741|Airports and stations
-742|United Kingdom · Consulate
-743|Switzerland · Consulate
-744|Pharmacies nearby, on the map.
-745|Consulate of Chile
-746|Consulate of Colombia
-747|Consulate of Spain
-748|Consulate of Italy
-749|Consulate of Mexico
-750|Consulate of Uruguay
-751|Find embassies and consulates on the map.
-752|Grocery or corner shop
-753|Bakery
-754|Toilet
-755|Museum buff
-756|Green lungs
-757|Parks and viewpoints
-758|Valid passport, and a copy on your phone
-759|Download this guide before leaving
-760|City classics
-761|Day trips
-762|Carnival
-763|April or May
-764|Words you will see
-765|Entrada · Saída
-766|Entrance and exit.
-767|Pharmacy.
-768|Toilet.
-769|Travel with insurance that covers medical care abroad.
-770|The guide includes verified places, each one located on the map.
-771|We use levels ($ to $$$$) instead of amounts because prices change often. In many places the level is an estimate, and this is stated.
-772|photography
-773|cultural centre
-774|street art
-775|zoo
-776|station
-777|24 hours
-778|Book for the weekend.
-779|live music
-780|for sharing
-781|Michelin
-782|Book ahead.
-783|fusion
-784|electronic
-785|helicopter
-786|mountain
-787|Nature and parks
-788|Bring water and comfortable shoes.
-789|Hostels
-790|Ask what's included before booking.
-791|Budget hotels
-792|Upscale hotels
-793|Luxury hotels
-794|Markets and fairs
-795|arcade
-796|A good choice for a rainy day.
-797|Good for putting together a picnic.
-798|swimming
-799|Stadiums
-800|Ask about trial lessons.
-801|Cinemas
-802|Theaters and music
-803|classical music
-804|theme park
+667|Santuário Nossa Senhora de Fátima - Sumaré
+668|Tours and experiences
+669|Day trips
+670|The essentials if you only have one day.
+671|Day 1 · morning
+672|Day 1 · afternoon
+673|Day 2 · morning
+674|Day 2 · midday
+675|Day 2 · afternoon
+676|Day 3 · morning
+677|Day 3 · afternoon
+678|The best without paying for tickets.
+679|A day designed for kids.
+680|North to south through the centre
+681|How to pay
+682|Contactless
+683|By bike and on foot
+684|Bicycle
+685|Car
+686|Military Police (emergencies)
+687|Ambulance (SAMU)
+688|Violence against women
+689|World food
+690|Best time to visit
+691|Summer
+692|Sundays
+693|Punctuality
+694|Metro
+695|No metro station nearby: better by app, bus or on foot
+696|E.g.: LATAM, GOL, Aerolíneas Argentinas…
+697|Pizza
+698|Amount in reais
+699|Official airport website
+700|Official metro website
+701|Official website for the trains
+702|Don't accept rides from people offering you a car in the arrivals hall.
+703|Before leaving, put your phone away: don't carry it in your hand in the street.
+704|If your phone supports eSIM, you can activate it before travelling: it's the most convenient.
+705|To buy a SIM card in Brazil you'll be asked for your passport, and sometimes a CPF (taxpayer number): the carriers' shops sort it out.
+706|Many bars, hotels and malls have free Wi-Fi.
+707|You can pay for almost everything by card, including contactless.
+708|Bring some cash for the beach, kiosks and small stalls.
+709|If the ATM or card reader offers to charge you in your currency, choose to pay in reais.
+710|Metro lines
+711|Localiza
+712|Movida
+713|Unidas
+714|Hertz
+715|With a licence from a Mercosur country you can drive as a tourist; if not, also bring an International Driving Permit.
+716|There are tolls on the highways: many rental cars include automatic payment, ask when you pick it up.
+717|Don't leave anything visible inside the car and park in places with an attendant or in car parks.
+718|Use Waze or Google Maps, but avoid shortcuts that send you down unfamiliar streets at night.
+719|Cars with drivers. You see the price before ordering.
+720|The other ride-hailing app widely used in Brazil, with taxis too.
+721|Bus and metro routes, with live times.
+722|Maps and routes by public transport, on foot and by bike.
+723|For eating out
+724|The most used food delivery app in Brazil.
+725|In Brazil it's used for everything: bookings, questions and even ordering.
+726|To translate
+727|To talk with people who don't speak your language: it translates what you say, texts and signs with the camera.
+728|Alerts about delays and changes on the metro lines.
+729|Strikes (greve), closures and demonstrations in today's news.
+730|Good morning (in the afternoon, "Boa tarde"; at night, "Boa noite")
+731|Hello, any time of day
+732|Thank you ("obrigado" if you're a man, "obrigada" if you're a woman)
+733|Please
+734|Bye
+735|To ask for the bill
+736|To ask if they take cards
+737|To order a draught beer
+738|To ask whether they can help you in Spanish
+739|Tourist information
+740|Hospitals
+741|Consulates
+742|Airports and stations
+743|United Kingdom · Consulate
+744|Switzerland · Consulate
+745|Pharmacies nearby, on the map.
+746|Consulate of Chile
+747|Consulate of Colombia
+748|Consulate of Spain
+749|Consulate of Italy
+750|Consulate of Mexico
+751|Consulate of Uruguay
+752|Find embassies and consulates on the map.
+753|Grocery or corner shop
+754|Bakery
+755|Toilet
+756|Museum buff
+757|Green lungs
+758|Parks and viewpoints
+759|Valid passport, and a copy on your phone
+760|Download this guide before leaving
+761|City classics
+762|Day trips
+763|Carnival
+764|April or May
+765|Words you will see
+766|Entrada · Saída
+767|Entrance and exit.
+768|Pharmacy.
+769|Toilet.
+770|Travel with insurance that covers medical care abroad.
+771|The guide includes verified places, each one located on the map.
+772|We use levels ($ to $$$$) instead of amounts because prices change often. In many places the level is an estimate, and this is stated.
+773|photography
+774|cultural centre
+775|street art
+776|zoo
+777|station
+778|24 hours
+779|Book for the weekend.
+780|live music
+781|for sharing
+782|Michelin
+783|Book ahead.
+784|fusion
+785|electronic
+786|helicopter
+787|mountain
+788|Nature and parks
+789|Bring water and comfortable shoes.
+790|Hostels
+791|Ask what's included before booking.
+792|Budget hotels
+793|Upscale hotels
+794|Luxury hotels
+795|Markets and fairs
+796|arcade
+797|A good choice for a rainy day.
+798|Good for putting together a picnic.
+799|swimming
+800|Stadiums
+801|Ask about trial lessons.
+802|Cinemas
+803|Theaters and music
+804|classical music
+805|theme park

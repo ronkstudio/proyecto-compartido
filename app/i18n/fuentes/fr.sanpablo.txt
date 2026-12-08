@@ -664,141 +664,142 @@
 664|Un parc couvert de la Turma da Mônica, avec une vingtaine d'attractions pensées pour les enfants.
 665|Il se trouve dans un centre commercial.
 666|🎶 Bars et soirées
-667|Visites et expériences
-668|Pour une excursion d’une journée
-669|L'essentiel si vous n'avez qu'une journée.
-670|Jour 1 · matin
-671|Jour 1 · après-midi
-672|Jour 2 · matin
-673|Jour 2 · midi
-674|Jour 2 · après-midi
-675|Jour 3 · matin
-676|Jour 3 · après-midi
-677|Le meilleur sans payer d'entrées.
-678|Une journée pensée pour les enfants.
-679|Du nord au sud par le centre
-680|Comment payer
-681|Sans contact
-682|À vélo et à pied
-683|Vélo
-684|Voiture
-685|Police militaire (urgences)
-686|Ambulance (SAMU)
-687|Violences faites aux femmes
-688|Cuisines du monde
-689|Meilleure période
-690|Été
-691|Dimanches
-692|Ponctualité
-693|Métro
-694|Pas de station de métro à proximité : mieux vaut l'appli, le bus ou la marche
-695|Ex. : LATAM, GOL, Aerolíneas Argentinas…
-696|Pizza
-697|Montant en reais
-698|Site officiel de l'aéroport
-699|Site officiel du métro
-700|Site officiel des trains
-701|N'acceptez pas les courses proposées par des gens dans le hall des arrivées.
-702|Avant de sortir, rangez votre téléphone : ne le tenez pas à la main dans la rue.
-703|Si votre téléphone accepte l'eSIM, vous pouvez l'activer avant de partir : c'est le plus pratique.
-704|Pour acheter une carte SIM au Brésil, on vous demande votre passeport, et parfois un CPF (numéro fiscal) : les boutiques des opérateurs s'en occupent.
-705|Beaucoup de bars, d'hôtels et de centres commerciaux ont le Wi-Fi gratuit.
-706|On peut presque tout payer par carte, y compris sans contact.
-707|Prévoyez un peu d'espèces pour la plage, les kiosques et les petits stands.
-708|Si le distributeur ou le terminal propose de vous débiter dans votre devise, choisissez de payer en reais.
-709|Lignes de métro
-710|Localiza
-711|Movida
-712|Unidas
-713|Hertz
-714|Avec un permis d'un pays du Mercosur, vous pouvez conduire en tant que touriste ; sinon, prenez aussi le permis international.
-715|Il y a des péages sur les routes : beaucoup de voitures de location incluent le télépéage, demandez au retrait.
-716|Ne laissez rien de visible dans la voiture et garez-vous dans des endroits surveillés ou des parkings.
-717|Utilisez Waze ou Google Maps, mais évitez les raccourcis qui vous font passer par des rues inconnues la nuit.
-718|Voitures avec chauffeur. Vous voyez le prix avant de commander.
-719|L'autre appli de VTC très utilisée au Brésil, avec des taxis aussi.
-720|Itinéraires en bus et métro, avec horaires en direct.
-721|Cartes et itinéraires en transports, à pied et à vélo.
-722|Pour manger
-723|L'appli de livraison de repas la plus utilisée au Brésil.
-724|Au Brésil, on l'utilise pour tout : réservations, questions et même commandes.
-725|Pour traduire
-726|Pour parler avec ceux qui ne parlent pas votre langue : traduit ce que vous dites, les textes et les panneaux avec l'appareil photo.
-727|Alertes sur les retards et changements sur les lignes de métro.
-728|Grèves (greve), fermetures et manifestations dans l'actualité du jour.
-729|Bonjour (l'après-midi, « Boa tarde » ; le soir, « Boa noite »)
-730|Bonjour, à tout moment
-731|Merci (« obrigado » pour un homme, « obrigada » pour une femme)
-732|S'il vous plaît
-733|Salut
-734|Pour demander l'addition
-735|Pour demander si on accepte la carte
-736|Pour commander une bière pression
-737|Pour demander si l'on peut vous répondre en espagnol
-738|Information touristique
-739|Hôpitaux
-740|Consulats
-741|Aéroports et gares
-742|Royaume-Uni · Consulat
-743|Suisse · Consulat
-744|Pharmacies à proximité, sur la carte.
-745|Consulat du Chili
-746|Consulat de Colombie
-747|Consulat d'Espagne
-748|Consulat d'Italie
-749|Consulat du Mexique
-750|Consulat d'Uruguay
-751|Trouvez ambassades et consulats sur la carte.
-752|Épicerie ou kiosque
-753|Boulangerie
-754|Toilettes
-755|Rat de musée
-756|Poumon vert
-757|Parcs et belvédères
-758|Passeport en cours de validité, et une copie sur le téléphone
-759|Télécharger ce guide avant de partir
-760|Les classiques de la ville
-761|Excursions d'une journée
-762|Carnaval
-763|Avril ou mai
-764|Mots que vous allez voir
-765|Entrada · Saída
-766|Entrée et sortie.
-767|Pharmacie.
-768|Toilettes.
-769|Voyagez avec une assurance qui couvre les soins médicaux à l'étranger.
-770|Le guide comprend des lieux vérifiés, chacun situé sur la carte.
-771|Nous utilisons des niveaux ($ à $$$$) plutôt que des montants, car les prix changent souvent. Dans beaucoup d'endroits, le niveau est une estimation, et c'est indiqué.
-772|photographie
-773|centre culturel
-774|street art
-775|zoo
-776|gare
-777|24 heures
-778|Réservez pour le week-end.
-779|musique live
-780|à partager
-781|Michelin
-782|Réservez à l'avance.
-783|fusion
-784|électro
-785|hélicoptère
-786|montagne
-787|Nature et parcs
-788|Apportez de l'eau et des chaussures confortables.
-789|Auberges de jeunesse
-790|Demandez ce qui est inclus avant de réserver.
-791|Hôtels économiques
-792|Hôtels haut de gamme
-793|Hôtels de luxe
-794|Marchés et foires
-795|galerie
-796|Une bonne idée par temps de pluie.
-797|Utile per preparare un picnic.
-798|natation
-799|Stades
-800|Renseignez-vous sur les cours d'essai.
-801|Cinémas
-802|Théâtres et musique
-803|musique classique
-804|parc à thème
+667|Santuário Nossa Senhora de Fátima - Sumaré
+668|Visites et expériences
+669|Pour une excursion d’une journée
+670|L'essentiel si vous n'avez qu'une journée.
+671|Jour 1 · matin
+672|Jour 1 · après-midi
+673|Jour 2 · matin
+674|Jour 2 · midi
+675|Jour 2 · après-midi
+676|Jour 3 · matin
+677|Jour 3 · après-midi
+678|Le meilleur sans payer d'entrées.
+679|Une journée pensée pour les enfants.
+680|Du nord au sud par le centre
+681|Comment payer
+682|Sans contact
+683|À vélo et à pied
+684|Vélo
+685|Voiture
+686|Police militaire (urgences)
+687|Ambulance (SAMU)
+688|Violences faites aux femmes
+689|Cuisines du monde
+690|Meilleure période
+691|Été
+692|Dimanches
+693|Ponctualité
+694|Métro
+695|Pas de station de métro à proximité : mieux vaut l'appli, le bus ou la marche
+696|Ex. : LATAM, GOL, Aerolíneas Argentinas…
+697|Pizza
+698|Montant en reais
+699|Site officiel de l'aéroport
+700|Site officiel du métro
+701|Site officiel des trains
+702|N'acceptez pas les courses proposées par des gens dans le hall des arrivées.
+703|Avant de sortir, rangez votre téléphone : ne le tenez pas à la main dans la rue.
+704|Si votre téléphone accepte l'eSIM, vous pouvez l'activer avant de partir : c'est le plus pratique.
+705|Pour acheter une carte SIM au Brésil, on vous demande votre passeport, et parfois un CPF (numéro fiscal) : les boutiques des opérateurs s'en occupent.
+706|Beaucoup de bars, d'hôtels et de centres commerciaux ont le Wi-Fi gratuit.
+707|On peut presque tout payer par carte, y compris sans contact.
+708|Prévoyez un peu d'espèces pour la plage, les kiosques et les petits stands.
+709|Si le distributeur ou le terminal propose de vous débiter dans votre devise, choisissez de payer en reais.
+710|Lignes de métro
+711|Localiza
+712|Movida
+713|Unidas
+714|Hertz
+715|Avec un permis d'un pays du Mercosur, vous pouvez conduire en tant que touriste ; sinon, prenez aussi le permis international.
+716|Il y a des péages sur les routes : beaucoup de voitures de location incluent le télépéage, demandez au retrait.
+717|Ne laissez rien de visible dans la voiture et garez-vous dans des endroits surveillés ou des parkings.
+718|Utilisez Waze ou Google Maps, mais évitez les raccourcis qui vous font passer par des rues inconnues la nuit.
+719|Voitures avec chauffeur. Vous voyez le prix avant de commander.
+720|L'autre appli de VTC très utilisée au Brésil, avec des taxis aussi.
+721|Itinéraires en bus et métro, avec horaires en direct.
+722|Cartes et itinéraires en transports, à pied et à vélo.
+723|Pour manger
+724|L'appli de livraison de repas la plus utilisée au Brésil.
+725|Au Brésil, on l'utilise pour tout : réservations, questions et même commandes.
+726|Pour traduire
+727|Pour parler avec ceux qui ne parlent pas votre langue : traduit ce que vous dites, les textes et les panneaux avec l'appareil photo.
+728|Alertes sur les retards et changements sur les lignes de métro.
+729|Grèves (greve), fermetures et manifestations dans l'actualité du jour.
+730|Bonjour (l'après-midi, « Boa tarde » ; le soir, « Boa noite »)
+731|Bonjour, à tout moment
+732|Merci (« obrigado » pour un homme, « obrigada » pour une femme)
+733|S'il vous plaît
+734|Salut
+735|Pour demander l'addition
+736|Pour demander si on accepte la carte
+737|Pour commander une bière pression
+738|Pour demander si l'on peut vous répondre en espagnol
+739|Information touristique
+740|Hôpitaux
+741|Consulats
+742|Aéroports et gares
+743|Royaume-Uni · Consulat
+744|Suisse · Consulat
+745|Pharmacies à proximité, sur la carte.
+746|Consulat du Chili
+747|Consulat de Colombie
+748|Consulat d'Espagne
+749|Consulat d'Italie
+750|Consulat du Mexique
+751|Consulat d'Uruguay
+752|Trouvez ambassades et consulats sur la carte.
+753|Épicerie ou kiosque
+754|Boulangerie
+755|Toilettes
+756|Rat de musée
+757|Poumon vert
+758|Parcs et belvédères
+759|Passeport en cours de validité, et une copie sur le téléphone
+760|Télécharger ce guide avant de partir
+761|Les classiques de la ville
+762|Excursions d'une journée
+763|Carnaval
+764|Avril ou mai
+765|Mots que vous allez voir
+766|Entrada · Saída
+767|Entrée et sortie.
+768|Pharmacie.
+769|Toilettes.
+770|Voyagez avec une assurance qui couvre les soins médicaux à l'étranger.
+771|Le guide comprend des lieux vérifiés, chacun situé sur la carte.
+772|Nous utilisons des niveaux ($ à $$$$) plutôt que des montants, car les prix changent souvent. Dans beaucoup d'endroits, le niveau est une estimation, et c'est indiqué.
+773|photographie
+774|centre culturel
+775|street art
+776|zoo
+777|gare
+778|24 heures
+779|Réservez pour le week-end.
+780|musique live
+781|à partager
+782|Michelin
+783|Réservez à l'avance.
+784|fusion
+785|électro
+786|hélicoptère
+787|montagne
+788|Nature et parcs
+789|Apportez de l'eau et des chaussures confortables.
+790|Auberges de jeunesse
+791|Demandez ce qui est inclus avant de réserver.
+792|Hôtels économiques
+793|Hôtels haut de gamme
+794|Hôtels de luxe
+795|Marchés et foires
+796|galerie
+797|Une bonne idée par temps de pluie.
+798|Utile per preparare un picnic.
+799|natation
+800|Stades
+801|Renseignez-vous sur les cours d'essai.
+802|Cinémas
+803|Théâtres et musique
+804|musique classique
+805|parc à thème

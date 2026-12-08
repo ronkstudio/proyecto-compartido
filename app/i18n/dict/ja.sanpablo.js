@@ -647,5 +647,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Sirve para ver el edificio y los espacios.": "建物とその空間を見学するのに向いています。",
 "Un parque cubierto de la Turma da Mônica, con unas veinte atracciones pensadas para chicos.": "モニカと仲間たち(Turma da Mônica)の屋内パークで、子ども向けのアトラクションが約20あります。",
 "Está dentro de un shopping.": "ショッピングセンターの中にあります。",
-"🎶 Bares y noche": "🎶 バーとナイトライフ"
+"🎶 Bares y noche": "🎶 バーとナイトライフ",
+"Santuário Nossa Senhora de Fátima - Sumaré": "Santuário Nossa Senhora de Fátima - Sumaré"
 });

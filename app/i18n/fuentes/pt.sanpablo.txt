@@ -664,141 +664,142 @@
 664|Um parque coberto da Turma da Mônica, com cerca de vinte atrações pensadas para crianças.
 665|Fica dentro de um shopping.
 666|🎶 Bares e noite
-667|Passeios e experiências
-668|Para ir e voltar no dia
-669|O essencial se você tem só um dia.
-670|Dia 1 · manhã
-671|Dia 1 · tarde
-672|Dia 2 · manhã
-673|Dia 2 · meio-dia
-674|Dia 2 · tarde
-675|Dia 3 · manhã
-676|Dia 3 · tarde
-677|O melhor sem gastar com ingressos.
-678|Um dia pensado para crianças.
-679|De norte a sul pelo centro
-680|Como pagar
-681|Por aproximação
-682|De bicicleta e a pé
-683|Bicicleta
-684|Carro
-685|Polícia Militar (emergências)
-686|Ambulância (SAMU)
-687|Violência contra a mulher
-688|Comida do mundo
-689|Melhor época
-690|Verão
-691|Domingos
-692|Pontualidade
-693|Metrô
-694|Sem estação de metrô perto: melhor de aplicativo, ônibus ou a pé
-695|Ex.: LATAM, GOL, Aerolíneas Argentinas…
-696|Pizza
-697|Valor em reais
-698|Site oficial do aeroporto
-699|Site oficial do metrô
-700|Site oficial dos trens
-701|Não aceite corridas de pessoas que oferecem carro no saguão de desembarque.
-702|Antes de sair, guarde o celular: não ande com ele na mão na rua.
-703|Se o seu celular aceita eSIM, você pode ativá-lo antes de viajar: é o mais cômodo.
-704|Para comprar um chip no Brasil pedem o passaporte e às vezes um CPF: nas lojas das operadoras resolvem.
-705|Muitos bares, hotéis e shoppings têm Wi-Fi grátis.
-706|Com cartão você paga quase tudo, também por aproximação.
-707|Leve algum dinheiro em espécie para a praia, os quiosques e as barracas pequenas.
-708|Se o caixa ou a maquininha oferecer cobrar na sua moeda, escolha pagar em reais.
-709|Linhas de metrô
-710|Localiza
-711|Movida
-712|Unidas
-713|Hertz
-714|Com carteira de um país do Mercosul basta para dirigir como turista; senão, leve também a Permissão Internacional para Dirigir.
-715|Há pedágios nas estradas: muitos carros alugados têm o pagamento automático incluído, pergunte ao retirá-lo.
-716|Não deixe nada à vista dentro do carro e estacione em lugares com manobrista ou em estacionamentos.
-717|Use o Waze ou o Google Maps, mas evite atalhos que levam por ruas desconhecidas à noite.
-718|Carros com motorista. Você vê o preço antes de pedir.
-719|O outro aplicativo de carro com motorista muito usado no Brasil, com táxis também.
-720|Trajetos de ônibus e metrô, com horários ao vivo.
-721|Mapas e trajetos de transporte, a pé e de bicicleta.
-722|Para comer
-723|O aplicativo de comida a domicílio mais usado do Brasil.
-724|No Brasil se usa para tudo: reservas, consultas e até para fazer pedidos.
-725|Para traduzir
-726|Para falar com quem não fala o seu idioma: traduz o que você diz, textos e placas com a câmera.
-727|Avisos de atrasos e mudanças nas linhas do metrô.
-728|Greves, interdições e manifestações nas notícias do dia.
-729|Bom dia (à tarde, "Boa tarde"; à noite, "Boa noite")
-730|Olá, para qualquer momento
-731|Obrigado ("obrigado" se você é homem, "obrigada" se é mulher)
-732|Por favor
-733|Tchau
-734|Para pedir a conta
-735|Para perguntar se aceitam cartão
-736|Para pedir um chope
-737|Para perguntar se podem te atender em espanhol
-738|Informação turística
-739|Hospitais
-740|Consulados
-741|Aeroportos e estações
-742|Reino Unido · Consulado
-743|Suíça · Consulado
-744|Farmácias perto, no mapa.
-745|Consulado do Chile
-746|Consulado da Colômbia
-747|Consulado da Espanha
-748|Consulado da Itália
-749|Consulado do México
-750|Consulado do Uruguai
-751|Encontre embaixadas e consulados no mapa.
-752|Mercadinho ou quiosque
-753|Padaria
-754|Banheiro
-755|Rato de museu
-756|Pulmão verde
-757|Parques e mirantes
-758|Passaporte válido e uma cópia no celular
-759|Baixar esta guia antes de sair
-760|Clássicos da cidade
-761|Passeios de um dia
-762|Carnaval
-763|Abril ou maio
-764|Palavras que você vai ver
-765|Entrada · Saída
-766|Entrada e saída.
-767|Farmácia.
-768|Banheiro.
-769|Viaje com um seguro que cubra atendimento médico no exterior.
-770|O guia inclui lugares verificados, cada um localizado no mapa.
-771|Usamos níveis ($ a $$$$) em vez de valores porque os preços mudam com frequência. Em muitos lugares o nível é uma estimativa, e isso é indicado.
-772|fotografia
-773|centro cultural
-774|arte de rua
-775|zoológico
-776|estação
-777|24 horas
-778|Reserve para o fim de semana.
-779|música ao vivo
-780|para compartilhar
-781|Michelin
-782|Reserve com antecedência.
-783|fusion
-784|eletrônica
-785|helicóptero
-786|montanha
-787|Natureza e parques
-788|Leve água e calçado confortável.
-789|Hostels
-790|Pergunte o que está incluído antes de reservar.
-791|Hotéis econômicos
-792|Hotéis de categoria
-793|Hotéis de luxo
-794|Mercados e feiras
-795|galeria
-796|Boa opção para um dia de chuva.
-797|Serve para montar um piquenique.
-798|natação
-799|Estádios
-800|Pergunte sobre aulas experimentais.
-801|Cinemas
-802|Teatros e música
-803|música clássica
-804|parque temático
+667|Santuário Nossa Senhora de Fátima - Sumaré
+668|Passeios e experiências
+669|Para ir e voltar no dia
+670|O essencial se você tem só um dia.
+671|Dia 1 · manhã
+672|Dia 1 · tarde
+673|Dia 2 · manhã
+674|Dia 2 · meio-dia
+675|Dia 2 · tarde
+676|Dia 3 · manhã
+677|Dia 3 · tarde
+678|O melhor sem gastar com ingressos.
+679|Um dia pensado para crianças.
+680|De norte a sul pelo centro
+681|Como pagar
+682|Por aproximação
+683|De bicicleta e a pé
+684|Bicicleta
+685|Carro
+686|Polícia Militar (emergências)
+687|Ambulância (SAMU)
+688|Violência contra a mulher
+689|Comida do mundo
+690|Melhor época
+691|Verão
+692|Domingos
+693|Pontualidade
+694|Metrô
+695|Sem estação de metrô perto: melhor de aplicativo, ônibus ou a pé
+696|Ex.: LATAM, GOL, Aerolíneas Argentinas…
+697|Pizza
+698|Valor em reais
+699|Site oficial do aeroporto
+700|Site oficial do metrô
+701|Site oficial dos trens
+702|Não aceite corridas de pessoas que oferecem carro no saguão de desembarque.
+703|Antes de sair, guarde o celular: não ande com ele na mão na rua.
+704|Se o seu celular aceita eSIM, você pode ativá-lo antes de viajar: é o mais cômodo.
+705|Para comprar um chip no Brasil pedem o passaporte e às vezes um CPF: nas lojas das operadoras resolvem.
+706|Muitos bares, hotéis e shoppings têm Wi-Fi grátis.
+707|Com cartão você paga quase tudo, também por aproximação.
+708|Leve algum dinheiro em espécie para a praia, os quiosques e as barracas pequenas.
+709|Se o caixa ou a maquininha oferecer cobrar na sua moeda, escolha pagar em reais.
+710|Linhas de metrô
+711|Localiza
+712|Movida
+713|Unidas
+714|Hertz
+715|Com carteira de um país do Mercosul basta para dirigir como turista; senão, leve também a Permissão Internacional para Dirigir.
+716|Há pedágios nas estradas: muitos carros alugados têm o pagamento automático incluído, pergunte ao retirá-lo.
+717|Não deixe nada à vista dentro do carro e estacione em lugares com manobrista ou em estacionamentos.
+718|Use o Waze ou o Google Maps, mas evite atalhos que levam por ruas desconhecidas à noite.
+719|Carros com motorista. Você vê o preço antes de pedir.
+720|O outro aplicativo de carro com motorista muito usado no Brasil, com táxis também.
+721|Trajetos de ônibus e metrô, com horários ao vivo.
+722|Mapas e trajetos de transporte, a pé e de bicicleta.
+723|Para comer
+724|O aplicativo de comida a domicílio mais usado do Brasil.
+725|No Brasil se usa para tudo: reservas, consultas e até para fazer pedidos.
+726|Para traduzir
+727|Para falar com quem não fala o seu idioma: traduz o que você diz, textos e placas com a câmera.
+728|Avisos de atrasos e mudanças nas linhas do metrô.
+729|Greves, interdições e manifestações nas notícias do dia.
+730|Bom dia (à tarde, "Boa tarde"; à noite, "Boa noite")
+731|Olá, para qualquer momento
+732|Obrigado ("obrigado" se você é homem, "obrigada" se é mulher)
+733|Por favor
+734|Tchau
+735|Para pedir a conta
+736|Para perguntar se aceitam cartão
+737|Para pedir um chope
+738|Para perguntar se podem te atender em espanhol
+739|Informação turística
+740|Hospitais
+741|Consulados
+742|Aeroportos e estações
+743|Reino Unido · Consulado
+744|Suíça · Consulado
+745|Farmácias perto, no mapa.
+746|Consulado do Chile
+747|Consulado da Colômbia
+748|Consulado da Espanha
+749|Consulado da Itália
+750|Consulado do México
+751|Consulado do Uruguai
+752|Encontre embaixadas e consulados no mapa.
+753|Mercadinho ou quiosque
+754|Padaria
+755|Banheiro
+756|Rato de museu
+757|Pulmão verde
+758|Parques e mirantes
+759|Passaporte válido e uma cópia no celular
+760|Baixar esta guia antes de sair
+761|Clássicos da cidade
+762|Passeios de um dia
+763|Carnaval
+764|Abril ou maio
+765|Palavras que você vai ver
+766|Entrada · Saída
+767|Entrada e saída.
+768|Farmácia.
+769|Banheiro.
+770|Viaje com um seguro que cubra atendimento médico no exterior.
+771|O guia inclui lugares verificados, cada um localizado no mapa.
+772|Usamos níveis ($ a $$$$) em vez de valores porque os preços mudam com frequência. Em muitos lugares o nível é uma estimativa, e isso é indicado.
+773|fotografia
+774|centro cultural
+775|arte de rua
+776|zoológico
+777|estação
+778|24 horas
+779|Reserve para o fim de semana.
+780|música ao vivo
+781|para compartilhar
+782|Michelin
+783|Reserve com antecedência.
+784|fusion
+785|eletrônica
+786|helicóptero
+787|montanha
+788|Natureza e parques
+789|Leve água e calçado confortável.
+790|Hostels
+791|Pergunte o que está incluído antes de reservar.
+792|Hotéis econômicos
+793|Hotéis de categoria
+794|Hotéis de luxo
+795|Mercados e feiras
+796|galeria
+797|Boa opção para um dia de chuva.
+798|Serve para montar um piquenique.
+799|natação
+800|Estádios
+801|Pergunte sobre aulas experimentais.
+802|Cinemas
+803|Teatros e música
+804|música clássica
+805|parque temático

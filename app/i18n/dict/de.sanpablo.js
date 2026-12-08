@@ -647,5 +647,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Sirve para ver el edificio y los espacios.": "Gut, um das Gebäude und seine Räume zu sehen.",
 "Un parque cubierto de la Turma da Mônica, con unas veinte atracciones pensadas para chicos.": "Ein überdachter Park der Turma da Mônica, mit etwa zwanzig Attraktionen für Kinder.",
 "Está dentro de un shopping.": "Es befindet sich in einem Einkaufszentrum.",
-"🎶 Bares y noche": "🎶 Bars und Nachtleben"
+"🎶 Bares y noche": "🎶 Bars und Nachtleben",
+"Santuário Nossa Senhora de Fátima - Sumaré": "Santuário Nossa Senhora de Fátima - Sumaré"
 });
