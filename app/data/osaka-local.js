@@ -12,16 +12,16 @@
     zonasBase: [34, 135],                        // grados enteros para data/osaka-zones.js
     fuera: "Fuera de Osaka",
     pasaporte: "Pasaporte de Osaka",
-    pasaporteSub: "Marcá los lugares que conocés y ganá sellos: templos, ramen, sushi, onsen, animé, explorador de barrios…",
+    pasaporteSub: "Marcá los lugares que conocés y ganá sellos: castillo, takoyaki, okonomiyaki, spas, animé, explorador de barrios…",
     trasnoche: "Trasnoche en Osaka",
     interesNoche: "🏮 Izakayas y noche",
     metro: "Metro de Osaka",                     // igual al título del bloque de transporte donde van las líneas
     sinEstacion: "Sin estación de metro cerca: mejor en colectivo, taxi o app",
-    buscarEj: "¿Qué buscás? Ramen, templos, animé, Monte Fuji…",
-    rutaEj: "Ej.: Senso-ji, Shibuya Crossing, Meiji Jingu…",
-    rutaEj2: "Ej.: Asakusa, Shibuya, Shinjuku…",
+    buscarEj: "¿Qué buscás? Takoyaki, castillo, animé, Nara…",
+    rutaEj: "Ej.: Castillo de Osaka, Dotonbori, Umeda…",
+    rutaEj2: "Ej.: Namba, Umeda, Tennoji…",
     aerolineasEj: "Ej.: JAL, ANA, Aeroméxico…",
-    atajos: [["Ramen", { q: "ramen" }], ["Animé", { q: "anime" }]],
+    atajos: [["Takoyaki", { q: "takoyaki" }], ["Okonomiyaki", { q: "okonomiyaki" }], ["Animé", { q: "anime" }]],
     moneda: { codigo: "JPY", nombre: "Yen", plural: "yenes", aria: "Monto en yenes", formato: "ja-JP" },
     centro: { q: "Osaka Station", label: "Hasta el centro (estación de Osaka-Umeda)" },
     /* Recién llegado */
