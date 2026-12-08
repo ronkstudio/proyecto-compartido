@@ -221,7 +221,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Jalan · Lorong": "Jalan · Lorong",
 "Calle y callejón.": "Straße und Gasse.",
 "Tandas": "Tandas",
-"Baño.": "Toilette.",
 "El almacén de barrio.": "Der Tante-Emma-Laden im Viertel.",
 "Llamá al 999. Los hospitales grandes tienen guardia.": "Ruf die 999 an. Die großen Krankenhäuser haben eine Notaufnahme.",
 "Hay cadenas en casi todos los centros comerciales.": "Ketten gibt es in fast jedem Einkaufszentrum.",

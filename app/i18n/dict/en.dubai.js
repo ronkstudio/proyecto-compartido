@@ -551,7 +551,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Confirmá en su web oficial en qué meses abre.": "Check on their official website which months it is open.",
 "Complejo de ocio con varios parques temáticos en Dubái, de unos 25 millones de pies cuadrados. El nivel de precio es una estimación.": "Leisure complex with several theme parks in Dubai, of about 25 million square feet. The price level is an estimate.",
 "Mirá en su web oficial qué parques están abiertos.": "Check on their official website which parks are open.",
-"parques temáticos": "theme parks",
 "Parque temático de inspiración hollywoodense dentro de Dubai Parks and Resorts, con cuatro áreas temáticas. El nivel de precio es una estimación.": "Hollywood-inspired theme park inside Dubai Parks and Resorts, with four themed areas. The price level is an estimate.",
 "Parque temático inaugurado el 31 de octubre de 2016, el primer Legoland de Medio Oriente. El nivel de precio es una estimación.": "Theme park opened on October 31, 2016, the first Legoland in the Middle East. The price level is an estimate.",
 "Parque temático dentro de Dubai Parks and Resorts, que abrió en noviembre de 2016 como Bollywood Parks Dubai. El nivel de precio es una estimación.": "Theme park inside Dubai Parks and Resorts, which opened in November 2016 as Bollywood Parks Dubai. The price level is an estimate.",

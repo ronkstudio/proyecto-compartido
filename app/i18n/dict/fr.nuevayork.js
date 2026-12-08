@@ -595,7 +595,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Se combina con Coney Island.": "À combiner avec Coney Island.",
 "Un parque de diversiones junto al mar, con la montaña rusa histórica.": "Un parc d'attractions au bord de la mer, avec les montagnes russes historiques.",
 "Va más en verano.": "C'est mieux en été.",
-"diversión": "divertissement",
 "Un zoo chico dentro del parque, con pingüinos y leones marinos.": "Un petit zoo dans le parc, avec des manchots et des otaries.",
 "Es corto: se puede hacer en una hora.": "C'est court : tu peux le faire en une heure.",
 "Un club de stand-up en un sótano, donde actúan figuras reconocidas.": "Un club de stand-up en sous-sol, où se produisent des humoristes connus.",

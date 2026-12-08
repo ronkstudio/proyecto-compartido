@@ -589,7 +589,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Uno de los dos hipódromos de la ciudad, rodeado de edificios.": "全市两个马场之一，四周高楼环绕。",
 "Las carreras de noche son todo un programa; mirá el calendario. Las apuestas son para mayores.": "夜间赛马很值得一看；请查看赛程。投注仅限成年人。",
 "El otro hipódromo de Hong Kong, en Sha Tin.": "香港的另一个马场，位于沙田。",
-"Mirá el calendario antes de ir.": "前往前查看赛程。",
 "El estadio reabierto en 1994 en So Kon Po.": "位于扫杆埔、1994年重新启用的体育场。",
 "Solo tiene sentido si hay un evento.": "只有举办活动时才值得去。",
 "Complejo deportivo y de espectáculos en el predio del viejo aeropuerto de Kai Tak.": "建于启德旧机场原址的体育及演艺综合场馆。",

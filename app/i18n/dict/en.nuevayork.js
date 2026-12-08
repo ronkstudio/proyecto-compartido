@@ -595,7 +595,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Se combina con Coney Island.": "Pair it with Coney Island.",
 "Un parque de diversiones junto al mar, con la montaña rusa histórica.": "A seaside amusement park with the historic roller coaster.",
 "Va más en verano.": "It's best in summer.",
-"diversión": "fun",
 "Un zoo chico dentro del parque, con pingüinos y leones marinos.": "A small zoo inside the park, with penguins and sea lions.",
 "Es corto: se puede hacer en una hora.": "It's short: you can do it in an hour.",
 "Un club de stand-up en un sótano, donde actúan figuras reconocidas.": "A basement stand-up club where well-known names perform.",

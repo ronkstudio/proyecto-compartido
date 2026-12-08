@@ -589,7 +589,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Uno de los dos hipódromos de la ciudad, rodeado de edificios.": "Eine der beiden Pferderennbahnen der Stadt, von Hochhäusern umgeben.",
 "Las carreras de noche son todo un programa; mirá el calendario. Las apuestas son para mayores.": "Die Abendrennen sind ein echtes Erlebnis; sieh in den Kalender. Wetten nur für Erwachsene.",
 "El otro hipódromo de Hong Kong, en Sha Tin.": "Die andere Rennbahn Hongkongs, in Sha Tin.",
-"Mirá el calendario antes de ir.": "Sieh vor dem Besuch in den Kalender.",
 "El estadio reabierto en 1994 en So Kon Po.": "Das 1994 wiedereröffnete Stadion in So Kon Po.",
 "Solo tiene sentido si hay un evento.": "Lohnt sich nur bei einer Veranstaltung.",
 "Complejo deportivo y de espectáculos en el predio del viejo aeropuerto de Kai Tak.": "Sport- und Veranstaltungskomplex auf dem Gelände des alten Flughafens Kai Tak.",

@@ -26,4 +26,4 @@ Consultadas entre el 6 y el 8/12/2026.
 
 ## Lo que falta (a completar)
 - Niveles de precio sin lugares con fuente leída: tours (gratis y $$$), deportes (gratis, $$$ y $$$$), entretenimiento ($$$$), imperdibles ($$$ y $$$$), excursiones ($$$ y $$$$), compras ($$$$) y noche (gratis y $$$$).
-- Consulados: solo están los que figuran en OpenStreetMap; los de los países de habla hispana no tienen sede en Osaka en esa fuente.
+- Consulados: solo están los que figuran en OpenStreetMap; los de países de habla hispana no aparecen en esa fuente.

@@ -551,7 +551,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Confirmá en su web oficial en qué meses abre.": "営業している月は公式サイトで確認しましょう。",
 "Complejo de ocio con varios parques temáticos en Dubái, de unos 25 millones de pies cuadrados. El nivel de precio es una estimación.": "ドバイにある複数のテーマパークを備えたレジャー複合施設で、広さは約2,500万平方フィートです。価格帯は推定です。",
 "Mirá en su web oficial qué parques están abiertos.": "どのパークが営業しているか、公式サイトで確認しましょう。",
-"parques temáticos": "テーマパーク",
 "Parque temático de inspiración hollywoodense dentro de Dubai Parks and Resorts, con cuatro áreas temáticas. El nivel de precio es una estimación.": "ハリウッドをテーマにしたテーマパークで、Dubai Parks and Resorts内にあり、4つのテーマエリアがあります。価格帯は推定です。",
 "Parque temático inaugurado el 31 de octubre de 2016, el primer Legoland de Medio Oriente. El nivel de precio es una estimación.": "2016年10月31日にオープンしたテーマパークで、中東初のレゴランドです。価格帯は推定です。",
 "Parque temático dentro de Dubai Parks and Resorts, que abrió en noviembre de 2016 como Bollywood Parks Dubai. El nivel de precio es una estimación.": "Dubai Parks and Resorts内にあるテーマパークで、2016年11月にBollywood Parks Dubaiとしてオープンしました。価格帯は推定です。",

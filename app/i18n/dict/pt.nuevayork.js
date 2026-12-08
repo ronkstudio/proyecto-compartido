@@ -595,7 +595,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Se combina con Coney Island.": "Dá para combinar com Coney Island.",
 "Un parque de diversiones junto al mar, con la montaña rusa histórica.": "Um parque de diversões à beira-mar, com a montanha-russa histórica.",
 "Va más en verano.": "Vale mais no verão.",
-"diversión": "diversão",
 "Un zoo chico dentro del parque, con pingüinos y leones marinos.": "Um zoológico pequeno dentro do parque, com pinguins e leões-marinhos.",
 "Es corto: se puede hacer en una hora.": "É rápido: dá para ver em uma hora.",
 "Un club de stand-up en un sótano, donde actúan figuras reconocidas.": "Um clube de stand-up num porão, onde se apresentam nomes conhecidos.",

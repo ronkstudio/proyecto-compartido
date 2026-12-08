@@ -733,7 +733,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Te vas a mojar un poco: llevá campera.": "少し濡れるので、上着をお持ちください。",
 "Vuelo turístico en helicóptero sobre los monumentos de Londres, con salida desde Redhill.": "Redhill発、ロンドンの名所を上空から眺める遊覧ヘリコプター。",
 "El vuelo depende del clima: tené un día de margen.": "天候次第のため、予備日を1日確保しておきましょう。",
-"Museos y parques": "博物館と公園",
 "La finca donde se descifraron los códigos alemanes en la Segunda Guerra Mundial.": "第二次世界大戦中にドイツの暗号が解読された邸宅。",
 "Hay tren desde Euston y el museo queda cerca de la estación.": "Euston駅から列車があり、博物館は駅の近くです。",
 "Mosaicos y objetos de la ciudad romana de Verulamium, junto a un parque con restos de murallas.": "古代ローマ都市ウェルラミウムのモザイクや出土品。隣の公園には城壁の跡が残ります。",

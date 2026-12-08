@@ -279,7 +279,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El restaurante del Museo Larco, entre jardines.": "庭園に囲まれたラルコ博物館のレストラン。",
 "Visitá el museo antes de sentarte.": "食事の席に着く前に博物館を見学しましょう。",
 "Un restaurante de cocina de autor reconocido en todo el mundo, con productos de todo el Perú.": "世界的に評価される創作料理のレストランで、ペルー全土の食材を使っています。",
-"Se reserva con mucha anticipación.": "かなり前もって予約が必要です。",
 "El restaurante más famoso del chef Gastón Acurio, en una casona de San Isidro.": "シェフ、Gastón Acurioの最も有名なレストランで、San Isidroの邸宅にあります。",
 "Reservá antes de viajar.": "旅行前に予約しましょう。",
 "Cocina peruana de autor en Miraflores.": "Mirafloresにあるペルー創作料理。",

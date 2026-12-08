@@ -65,7 +65,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "En las máquinas y boleterías de las estaciones, o en la app oficial Île-de-France Mobilités, que carga los boletos en el celular.": "在车站的售票机和售票处，或在官方应用Île-de-France Mobilités里购买，车票直接存进手机。",
 "Es una tarjeta recargable sin nombre: se compra una vez en las estaciones y se le cargan boletos o pases. Reemplaza a los boletos de cartón.": "一张不记名的充值卡：在车站买一次，然后往里面充车票或通票。它取代了纸质车票。",
 "Comparalo con tu plan: el pase de un día (Navigo Jour), el semanal (Navigo Semaine, de lunes a domingo) o el pase turístico Paris Visite. El semanal y el Paris Visite incluyen los aeropuertos.": "根据行程比较：一日票（Navigo Jour）、周票（Navigo Semaine，周一至周日）或旅游通票Paris Visite。周票和Paris Visite包含机场线路。",
-"Guardá el boleto": "保留好车票",
 "Hay molinetes a la entrada y a veces a la salida, y pasan inspectores. Sin boleto válido, la multa es alta.": "入口处有闸机，有时出口也有，还会有查票员。没有有效车票会被重罚。",
 "13 de noviembre de 2026, con los sitios de Île-de-France Mobilités y de los aeropuertos de París. Si algo no coincide, valen los carteles del transporte.": "2026年11月13日，依据Île-de-France Mobilités和巴黎机场官网核对。如有出入，以交通现场告示为准。",
 "Metro y RER": "地铁和RER",

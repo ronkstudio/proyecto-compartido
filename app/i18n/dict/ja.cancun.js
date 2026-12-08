@@ -128,7 +128,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Sitios mayas": "マヤ遺跡",
 "Al agua": "水の中へ",
 "3 playas o cenotes": "ビーチまたはセノーテ3か所",
-"Mercados y artesanías": "市場と民芸品",
 "3 taquerías o puestos": "タコス店または屋台3軒",
 "Puestos y taquerías": "屋台とタコス店",
 "Explorador de la costa": "海岸の探検家",

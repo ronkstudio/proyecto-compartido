@@ -595,7 +595,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Se combina con Coney Island.": "可以和 Coney Island 一起逛。",
 "Un parque de diversiones junto al mar, con la montaña rusa histórica.": "海边的游乐园，有历史悠久的过山车。",
 "Va más en verano.": "夏天去最好。",
-"diversión": "娱乐",
 "Un zoo chico dentro del parque, con pingüinos y leones marinos.": "公园里的小型动物园，有企鹅和海狮。",
 "Es corto: se puede hacer en una hora.": "不大：一个小时就能逛完。",
 "Un club de stand-up en un sótano, donde actúan figuras reconocidas.": "一家地下室的单口喜剧俱乐部，有知名演员登台。",
