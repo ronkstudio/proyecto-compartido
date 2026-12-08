@@ -11,7 +11,7 @@ Consultadas entre el 6 y el 8/12/2026.
 ## Transporte y datos prácticos
 - Wikivoyage, Osaka, sección "Get around": tarjeta ICOCA, pases de un día, metro, línea circular de JR, bici y auto.
 - Wikipedia, "Osaka Metro": nombre y color de las nueve líneas.
-- Wikivoyage, Japón: teléfonos de emergencia (110 y 119) y consultas no urgentes a la policía (#9110).
+- Wikivoyage, Japón: teléfonos de emergencia (110 y 119). Wikipedia, "List of emergency telephone numbers": guardia costera (118).
 - Japan Visitor Hotline y datos generales de Japón: los mismos de Tokio (docs/fuentes-tokio.md).
 
 ## Calendario

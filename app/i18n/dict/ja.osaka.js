@@ -80,7 +80,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Es el otro aeropuerto de la ciudad, con vuelos dentro de Japón.": "市内のもう一つの空港で、国内線が発着します。",
 "La ciudad es bastante plana y muchos la recorren en bici. Fijate dónde se puede dejar: no se permite estacionar en cualquier parte.": "街は比較的平らで、自転車で回る人も多いです。停められる場所を確認しましょう。どこにでも停めてよいわけではありません。",
 "No conviene: muchas calles tienen solo carteles en japonés y estacionar es caro. Se pide licencia internacional.": "おすすめしません。日本語だけの標識の道が多く、駐車も高いです。国際免許証が必要です。",
-"Policía: consultas que no son urgentes y ayuda con traducción (en algunas zonas usa otro número)": "警察：緊急ではない相談や通訳のサポート（地域によっては別の番号を使います）",
 "Osaka es una ciudad segura para caminar, también de noche. Igual, cuidá tus cosas donde hay mucha gente, como en Dotonbori.": "大阪は夜でも歩いて安心な街です。それでも、道頓堀のように人が多い場所では持ち物に気をつけましょう。",
 "En las calles de bares de Namba y Umeda hay promotores que te invitan a entrar. No los sigas: puede haber cuentas enormes.": "難波や梅田のバー街には、店に誘ってくる客引きがいます。ついて行かないでください。高額な請求をされることがあります。",
 "Mirá los precios antes de pedir. Muchos bares chicos cobran una tapita obligatoria (\"otoshi\"): es normal, no es estafa.": "注文の前に値段を確認しましょう。小さなバーでは、お通しという小鉢が必ず付いて料金がかかることが多く、普通のことで、ぼったくりではありません。",
