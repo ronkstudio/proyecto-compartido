@@ -11,3 +11,9 @@ Se sumaron 15 lugares. La ciudad ya pasaba de 200 (tope orientativo).
 - Parque de Belleville pasa al tipo Mirador para que el tipo tenga 4 lugares.
 - Ubicaciones: OpenStreetMap (Nominatim).
 - Sin fuente suficiente quedan: imperdibles $ y $$$; tours $, $$$ y $$$$; excursiones $, $$$ y $$$$; deporte $$ y $$$$; entretenimiento gratis y $$$$.
+
+## Revisión del 9/12/2026 (tarjeta #382)
+
+- Se miraron 40 lugares de comer. Ninguno quedó confirmado ni sacado: en esa sesión no se pudo abrir ninguna web oficial (red restringida) y los servidores de OpenStreetMap (Overpass) no respondieron. Quedan "sin confirmar" y vuelven a la lista; detalle en `docs/revisiones/paris.tsv`.
+- Poilâne: leída el 9/12/2026 la nota de Sortir à Paris, que cuenta que la empresa entró en redressement judiciaire en enero de 2026 y que la tienda de rue du Cherche-Midi seguía abierta en febrero. Sin confirmar el estado actual.
+- Destacados de Luces y Mercado de Navidad (`paris-hoy.js`): vencen el 3 y 4/1/2027, todavía vigentes; se retoman en la próxima revisión.

@@ -1139,5 +1139,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Recorridos guiados en grupos chicos sobre vehículos eléctricos de dos ruedas, pasando por los lugares clásicos del centro.": "2輪の電動車に乗り、中心部の定番スポットを巡る少人数のガイドツアーです。",
 "Hay salidas de distinta duración y una de noche. Preguntá los requisitos para manejar antes de reservar.": "時間の異なるコースと夜のコースがあります。予約前に運転の条件を確認してください。",
 "Un vuelo corto en helicóptero desde el aeródromo de Strausberg para ver la ciudad desde el aire.": "Strausberg飛行場発の短いヘリコプター飛行で、空から街を眺めます。",
-"Se reserva por internet y el aeródromo queda en las afueras: calculá bien el viaje hasta allá.": "予約はオンラインで。飛行場は郊外にあるので、移動時間に余裕をみてください。"
+"Se reserva por internet y el aeródromo queda en las afueras: calculá bien el viaje hasta allá.": "予約はオンラインで。飛行場は郊外にあるので、移動時間に余裕をみてください。",
+"Cierra los lunes. Cumplió 150 años en 2026.": "月曜休館。2026年に開館150周年を迎えた。",
+"El döner más famoso de la ciudad: pollo con verduras asadas, queso feta, limón y salsas, servido al paso en su local frente a la estación Mehringdamm.": "市内で最も有名なドネル:鶏肉、焼き野菜、フェタチーズ、レモン、ソース。メーリングダム駅向かいの店でテイクアウトできる。"
 });

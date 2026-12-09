@@ -1139,5 +1139,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Recorridos guiados en grupos chicos sobre vehículos eléctricos de dos ruedas, pasando por los lugares clásicos del centro.": "Des circuits guidés en petits groupes sur des véhicules électriques à deux roues, devant les classiques du centre.",
 "Hay salidas de distinta duración y una de noche. Preguntá los requisitos para manejar antes de reservar.": "Plusieurs durées sont proposées, dont une sortie de nuit. Renseignez-vous sur les conditions pour conduire avant de réserver.",
 "Un vuelo corto en helicóptero desde el aeródromo de Strausberg para ver la ciudad desde el aire.": "Un court vol en hélicoptère depuis l'aérodrome de Strausberg pour voir la ville d'en haut.",
-"Se reserva por internet y el aeródromo queda en las afueras: calculá bien el viaje hasta allá.": "Réservation en ligne ; l'aérodrome est en banlieue : calculez bien le trajet."
+"Se reserva por internet y el aeródromo queda en las afueras: calculá bien el viaje hasta allá.": "Réservation en ligne ; l'aérodrome est en banlieue : calculez bien le trajet.",
+"Cierra los lunes. Cumplió 150 años en 2026.": "Fermé le lundi. Il a fêté ses 150 ans en 2026.",
+"El döner más famoso de la ciudad: pollo con verduras asadas, queso feta, limón y salsas, servido al paso en su local frente a la estación Mehringdamm.": "Le döner le plus célèbre de la ville : poulet, légumes grillés, feta, citron et sauces, servi à emporter dans sa boutique en face de la station Mehringdamm."
 });
