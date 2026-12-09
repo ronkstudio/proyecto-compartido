@@ -1,0 +1,2 @@
+# Carpetas de trabajo temporales de Claude (una por tarea o por revisión automática). No se suben.
+.claude/worktrees/
