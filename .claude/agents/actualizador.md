@@ -47,6 +47,8 @@ Para cada lugar, buscá dos cosas:
    **Que aparezca en OpenStreetMap no prueba que siga abierto**: los mapas tardan en enterarse de los cierres. OpenStreetMap solo sirve para sospechar un cierre o para encontrar la dirección; para `sigue` hace falta el paso 2.
 2. **La web oficial del lugar o una fuente reciente**: buscá "<nombre> <ciudad>" más "cerrado", "closed permanently", "chiuso definitivamente", "geschlossen", "fermé définitivement" o lo que corresponda al idioma local. Mirá también si se mudó o cambió de nombre. **Fuente reciente** = de los últimos 2 años: la web oficial del lugar, la web de turismo oficial de la ciudad, la Guía Michelin o un diario o revista conocidos. No cuentan las reseñas de usuarios (Google, Tripadvisor), los blogs personales ni las páginas que copian datos de otras.
 
+   **La fuente tiene que ser una página que abriste y leíste.** Lo que muestra el buscador (el título, el link y el resumen) sirve para encontrarla, pero no es fuente: un título como "el fin de una era" puede ser de un lugar que solo se mudó. Si la página no se abre (error 403, bloqueada a los robots o fuera de la red de tu sesión), no cuenta: buscá otra que sí se abra o dejalo `sin confirmar`. Nunca escribas "leída el" de una página que no abriste.
+
 Con eso, cada lugar queda en uno de estos cuatro resultados:
 
 | Resultado | Cuándo | Qué hacés |

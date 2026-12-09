@@ -40,6 +40,10 @@ Leé antes `CLAUDE.md` y `app/ESTADO.md`. El trabajo de cada ciudad lo hace el a
 
 Una tarea programada corre estos pasos sola (cuándo y dónde: `README.md`, decisión "Revisión automática de la guía"). Si algo la frena (sin internet, `gh` sin sesión, un control que no da 0 y no sabés arreglar), no publiques: dejá lo hecho en la rama, comentá en la tarjeta qué pasó y terminá.
 
+**Antes del paso 4, probá la red.** Abrí con WebFetch dos páginas que no sean de GitHub: la nota de un diario de la primera ciudad y la web oficial de uno de sus lugares (las encontrás con WebSearch). Si las dos fallan porque la sesión no deja salir a esos sitios (errores como "outside the session's allowed network domains", `ENOTFOUND` o un 403 del proxy), no revises lugares: quedarían todos "sin confirmar" y no se avanza nada. En ese caso hacé solo lo que no necesita webs de afuera (destacados vencidos, frases con año), comentá en la tarjeta que **la red del entorno de la nube está cerrada y hay que abrirla** y terminá. Lo mismo si te cortan a mitad por el límite de uso de la cuenta: lo que quede en la rama se retoma en la próxima corrida.
+
+En el paso 5, además de los sacados, mirá también cada `sigue` y cada `cambió`: su fuente tiene que ser una página que el agente abrió, no un resultado del buscador.
+
 ## Trampas conocidas
 
 - **`textos.pl` también lista las rutas de las fotos** de `-extra.js`: no van a traducción.
