@@ -25,7 +25,6 @@
     { dias: [0], franja: "dia", lugar: "hamburger-bahnhof", que: "Domingo en familia: actividades para chicos", fuente: "smb.museum/veranstaltungen/veranstaltungsreihe/jeder-sonntag-ist-familiensonntag-im-hamburger-bahnhof/" }
   ];
   X.destacados = [
-    { desde: "2026-11-14", hasta: "2026-11-15", franja: "dia", t: "30 horas seguidas abierto y con entrada gratis", lugar: "Hamburger Bahnhof", barrio: "Moabit", url: "https://www.museumsportal-berlin.de/de/veranstaltungen/30-stunden-hamburger-bahnhof-teil-1/", gratis: true, fuente: "Museumsportal Berlin, revisado 14/11/2026" },
     { desde: "2026-11-23", hasta: "2026-12-31", franja: "dia", t: "Mercado de Navidad del Gendarmenmarkt (WeihnachtsZauber)", lugar: "Gendarmenmarkt", barrio: "Mitte", url: "https://www.visitberlin.de/de/blog/diese-weihnachtsmaerkte-oeffnen-als-erste-11-tipps", fuente: "visitBerlin, revisado 14/11/2026" },
     { desde: "2026-11-23", hasta: "2026-12-22", franja: "dia", t: "Mercado de Navidad del Palacio de Charlottenburg", lugar: "Palacio de Charlottenburg", barrio: "Charlottenburg", url: "https://www.berlin.de/weihnachtsmarkt/3240314-3496862-weihnachtsmarkt-am-schloss-charlottenbur.html", fuente: "berlin.de y visitBerlin; las fechas de cierre no coinciden, se usa la más temprana. Revisado 14/11/2026" }
   ];

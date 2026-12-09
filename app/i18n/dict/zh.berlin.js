@@ -1139,5 +1139,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Recorridos guiados en grupos chicos sobre vehículos eléctricos de dos ruedas, pasando por los lugares clásicos del centro.": "小团导览，骑两轮电动车游览市中心的经典景点。",
 "Hay salidas de distinta duración y una de noche. Preguntá los requisitos para manejar antes de reservar.": "有不同时长的场次，还有夜间场。预订前请询问驾驶要求。",
 "Un vuelo corto en helicóptero desde el aeródromo de Strausberg para ver la ciudad desde el aire.": "从 Strausberg 机场出发的短途直升机飞行，从空中看城市。",
-"Se reserva por internet y el aeródromo queda en las afueras: calculá bien el viaje hasta allá.": "需在网上预订，机场在郊外，请预留充足的路程时间。"
+"Se reserva por internet y el aeródromo queda en las afueras: calculá bien el viaje hasta allá.": "需在网上预订，机场在郊外，请预留充足的路程时间。",
+"Cierra los lunes. Cumplió 150 años en 2026.": "周一闭馆。2026年迎来150周年。",
+"El döner más famoso de la ciudad: pollo con verduras asadas, queso feta, limón y salsas, servido al paso en su local frente a la estación Mehringdamm.": "全城最有名的旅行烤肉:鸡肉配烤蔬菜、菲达奶酪、柠檬和酱汁,在梅林达姆地铁站对面的店里外带。"
 });

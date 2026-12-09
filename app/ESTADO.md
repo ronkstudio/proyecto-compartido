@@ -8,6 +8,7 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 
 ## Últimos cambios
 
+- 09/12 · #384 · Revisión de Berlín y París: 80 lugares revisados, 1 cambiado (Mustafa's, se mudó), 0 sacados; 77 quedan sin confirmar porque no se pudieron abrir las webs ni OpenStreetMap. Sin mirar en el navegador.
 - 08/12 · #388 · San Pablo, ciudad 35: 210 lugares con excursiones a la costa y la sierra, metro de 5 líneas, 49 fotos, identidad e intro propias y 8 idiomas.
 - 08/12 · #381 · Osaka, ciudad 34: 189 lugares con Nara, Kioto, Kobe y Himeji, metro de 9 líneas, 59 fotos, identidad e intro propias y 8 idiomas.
 - 08/12 · #385 · El aviso de trabajo automático parado mira la tarjeta del lote de ciudades abierto (antes solo #271, ya cerrada, y no avisaba).
@@ -17,7 +18,6 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 - 06/12 · #374 · Atenas, ciudad 32: 215 lugares, metro líneas 1, 2 y 3, 47 fotos, identidad e intro propias y 8 idiomas. Faltan los consulados de Colombia, Paraguay, Bolivia y Ecuador.
 - 06/12 · #372 · Venecia: salen fotos que no correspondían, consulado de Perú, nombres, calendario y ubicaciones corregidos con su fuente, y niveles de precio completos.
 - 06/12 · #370 · Venecia, ciudad 31: 248 lugares, vaporetto líneas 1 y 2, 78 fotos, identidad e intro propias y 8 idiomas.
-- 06/12 · #368 · Florencia, ciudad 30: 212 lugares, tranvías T1 y T2, 76 fotos, identidad e intro propias y 8 idiomas.
 
 ## Decidido
 

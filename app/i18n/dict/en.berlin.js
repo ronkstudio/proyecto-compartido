@@ -1139,5 +1139,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Recorridos guiados en grupos chicos sobre vehículos eléctricos de dos ruedas, pasando por los lugares clásicos del centro.": "Small-group guided rides on two-wheeled electric vehicles, passing the classic sights of the centre.",
 "Hay salidas de distinta duración y una de noche. Preguntá los requisitos para manejar antes de reservar.": "There are tours of different lengths and a night one. Ask about the requirements to ride before booking.",
 "Un vuelo corto en helicóptero desde el aeródromo de Strausberg para ver la ciudad desde el aire.": "A short helicopter flight from Strausberg airfield to see the city from the air.",
-"Se reserva por internet y el aeródromo queda en las afueras: calculá bien el viaje hasta allá.": "It's booked online and the airfield is on the outskirts: allow plenty of time to get there."
+"Se reserva por internet y el aeródromo queda en las afueras: calculá bien el viaje hasta allá.": "It's booked online and the airfield is on the outskirts: allow plenty of time to get there.",
+"Cierra los lunes. Cumplió 150 años en 2026.": "Closed on Mondays. It turned 150 in 2026.",
+"El döner más famoso de la ciudad: pollo con verduras asadas, queso feta, limón y salsas, servido al paso en su local frente a la estación Mehringdamm.": "The city's most famous döner: chicken with grilled vegetables, feta, lemon and sauces, served to go from its shop opposite Mehringdamm station."
 });

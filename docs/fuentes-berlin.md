@@ -446,3 +446,12 @@ Se sumaron 10 lugares. La ciudad ya pasaba de 200 (tope orientativo).
 - Tour en Segway: Wikivoyage en inglés y robot-city.de (nivel según sus tarifas).
 - Ubicaciones: OpenStreetMap (Nominatim).
 - Sin fuente suficiente quedan: tours gratis y $$$$; noche $$$$; excursiones $$$ y $$$$; deporte $$$$; entretenimiento gratis y $$$$.
+
+## Revisión del 9/12/2026 (tarjeta #382, automática)
+
+- **Mustafa's Gemüse Kebap** (Currywurst y döner, Kreuzberg): se mudó al local de enfrente, Mehringdamm 33; el kiosco viejo (Mehringdamm 32) cerró. Se corrigió la dirección y el texto. [fuente 1](https://www.berliner-zeitung.de/article/mustafas-gemuese-kebap-das-ende-einer-doener-aera-2339307), [fuente 2](https://www.the-berliner.com/english-news-berlin/mustafas-gemuse-kebab-new-location-mehringdamm-33/), [fuente 3](https://www.iamexpat.de/lifestyle/lifestyle-news/mustafas-berlins-most-famous-kebab-spot-moves-location)
+- **Curry 36**: abierto, leído el 9/12/2026 en tip-berlin (45 años en 2026). [fuente](https://www.tip-berlin.de/essen-trinken/curry-36-feiert-geburtstag-45-jahre-currywurst-in-berlin/)
+- **Manifesto Market**: activo en 2026 según berlin.de (mercado de diseño en agosto de 2026). [fuente](https://www.berlin.de/en/shopping/markets/design-markets/10540009-7981482-we-make-berlin-market.en.html)
+- **Alte Nationalgalerie**: se reescribió la frase de los 150 años para que no venza.
+- Se sacó el destacado del Hamburger Bahnhof (30 horas, terminó el 15/11/2026).
+- Quedan sin confirmar (leídos el 9/12/2026, sin noticia de cierre pero sin fuente oficial reciente): el resto de los 40 lugares de la lista; Overpass no respondió y las webs de los medios no se pudieron abrir desde esta sesión.
