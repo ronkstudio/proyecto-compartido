@@ -673,202 +673,203 @@
 673|December only.
 674|Quiet streets and lit-up viewpoints over Pest.
 675|Go up by bus or on foot.
-676|Tours and experiences
-677|Hostels, guesthouses and hotels
-678|Well connected and with somewhat lower prices.
-679|Everything on foot; it's the most expensive area.
-680|Jewish Quarter
-681|For a day trip or an overnight stay.
-682|The essentials if you only have one day.
-683|Day 1 · morning
-684|Day 1 · afternoon
-685|Day 1 · evening
-686|Day 2 · morning
-687|Day 2 · afternoon
-688|Day 3 · morning
-689|Day 3 · afternoon
-690|Day 3 · evening
-691|The best without paying for tickets.
-692|A day designed for kids.
-693|Tickets and passes
-694|Validate
-695|Metro
-696|Four lines
-697|Trams and buses
-698|Airport
-699|By bike and on foot
-700|Public bikes
-701|Emergencies (single European number)
-702|Police
-703|Ambulance
-704|Most common: pickpockets
-705|Wear your backpack in front and don't leave your phone on the table.
-706|Carry only what you need for the day; leave your passport at your accommodation.
-707|If you're robbed, report it to the police: you'll need it for insurance.
-708|Travel with insurance that covers medical care.
-709|ATMs
-710|What to bring
-711|City specialities
-712|Tickets and bookings
-713|Opera and concerts
-714|Parliament
-715|Climate and water
-716|Summer
-717|Hot, with thunderstorms.
-718|Winter
-719|230 V, type C and F plugs.
-720|Driving is on the right
-721|As in Argentina.
-722|No station nearby: better on foot, by bus or by tram
-723|Official airport website
-724|Withdraw money at bank ATMs: stand-alone ATMs in tourist areas charge more.
-725|Tickets, passes and getting around
-726|Metro lines
-727|Tickets, metro, taxis
-728|Sixt
-729|Europcar
-730|Hertz
-731|Avis
-732|If your licence isn't from the European Union, also bring an International Driving Permit.
-733|Traffic drives on the right. Motorways require a vignette: make sure the car has one.
-734|In many districts street parking is paid.
-735|The official transit app: routes, tickets and service alerts.
-736|Cars with drivers. You see the price before ordering.
-737|For eating out
-738|Restaurant bookings, sometimes with a discount.
-739|Food delivery.
-740|To translate
-741|To talk with people who don't speak your language: it translates what you say, texts and signs with the camera.
-742|⭐ Highlights of the week. Check their page before going.
-743|To ask for the bill
-744|💳 How to pay and tipping
-745|🎫 How to pay on the metro and tram
-746|Tourist information
-747|Hospitals
-748|Consulates
-749|Airports and stations
-750|Embassy of Argentina
-751|Embassy of Brazil
-752|Embassy of Chile
-753|Embassy of Colombia
-754|Paperwork and consular help.
-755|Embassy of Peru
-756|Embassy of Mexico
-757|Embassy of Spain
-758|Embassy of France
-759|Embassy of Germany
-760|Embassy of Italy
-761|Embassy of the United States
-762|British Embassy
-763|Embassy of Canada
-764|Embassy of Japan
-765|Embassy of Portugal
-766|Emergencies: 112
-767|Single European number.
-768|Pharmacies on the map
-769|Convenience store
-770|Kiosk
-771|Hot water
-772|Museum buff
-773|History museums
-774|Historic cafés
-775|Type F plug adapter (230 V)
-776|Buy a travel eSIM or activate roaming
-777|Download this guide before leaving
-778|Get a transport ticket or pass and validate it
-779|City classics
-780|Viewpoints
-781|Music
-782|Opera and music
-783|Day trips
-784|grocery store
-785|From mid-November
-786|Christmas markets
-787|Words you will see
-788|Entrance and exit.
-789|Open and closed.
-790|Neighbourhood grocery.
-791|Pharmacy.
-792|Travel with insurance that covers medical care abroad.
-793|The guide includes verified places, each one located on the map.
-794|We use levels ($ to $$$$) instead of amounts because prices change often. In many places the level is an estimate, and this is stated.
-795|Churches
-796|basilica
-797|dome
-798|Go early to see it with fewer people.
-799|gothic
-800|Castle
-801|old church
-802|Otto Wagner
-803|Architecture and monuments
-804|neo-Gothic
-805|Art museums
-806|contemporary
-807|bunker
-808|Cold War
-809|Homes and memory
-810|It's far from the center: factor in travel time.
-811|Parks and gardens
-812|Ideal with kids.
-813|botanical
-814|Book ahead.
-815|Opera
-816|Michelin
-817|Book before you travel.
-818|station
-819|Book for dinner.
-820|Middle East
-821|Thai
-822|Sweets and ice cream parlours
-823|A good gift to take home.
-824|You eat on the sidewalk.
-825|Bring ID.
-826|Bars and rooftops
-827|Booking is advisable.
-828|Book a table near the stage.
-829|Check the program.
-830|electronic
-831|It fills up late.
-832|craft beer
-833|Night walks
-834|tram
-835|Guided tours
-836|A good option with children.
-837|on foot
-838|Towns and cities
-839|Castles and palaces
-840|Sisi
-841|abbey
-842|Organised excursions
-843|excursion
-844|Bring ID: you cross the border.
-845|Slovakia
-846|Hostels
-847|Not for anyone looking for peace and quiet.
-848|Very well connected.
-849|Guesthouses and simple hotels
-850|Hotels
-851|Good breakfast.
-852|Luxury hotels
-853|Markets and streets
-854|Usually closed on Sundays.
-855|Compare prices before buying.
-856|Traditional shops
-857|ceramics
-858|It has ready-made takeaway food.
-859|Swimming pools
-860|It's a warm-season activity.
-861|swimming
-862|water park
-863|Stadiums
-864|Check the programme.
-865|Arrive early to choose your seat.
-866|organ
-867|classical music
-868|Theaters
-869|Some performances have surtitles.
-870|Cinemas
-871|art-house cinema
-872|Parks and fun
-873|Set aside half a day.
-874|Great with children.
+676|Ruin bars and nightlife
+677|Tours and experiences
+678|Hostels, guesthouses and hotels
+679|Well connected and with somewhat lower prices.
+680|Everything on foot; it's the most expensive area.
+681|Jewish Quarter
+682|For a day trip or an overnight stay.
+683|The essentials if you only have one day.
+684|Day 1 · morning
+685|Day 1 · afternoon
+686|Day 1 · evening
+687|Day 2 · morning
+688|Day 2 · afternoon
+689|Day 3 · morning
+690|Day 3 · afternoon
+691|Day 3 · evening
+692|The best without paying for tickets.
+693|A day designed for kids.
+694|Tickets and passes
+695|Validate
+696|Metro
+697|Four lines
+698|Trams and buses
+699|Airport
+700|By bike and on foot
+701|Public bikes
+702|Emergencies (single European number)
+703|Police
+704|Ambulance
+705|Most common: pickpockets
+706|Wear your backpack in front and don't leave your phone on the table.
+707|Carry only what you need for the day; leave your passport at your accommodation.
+708|If you're robbed, report it to the police: you'll need it for insurance.
+709|Travel with insurance that covers medical care.
+710|ATMs
+711|What to bring
+712|City specialities
+713|Tickets and bookings
+714|Opera and concerts
+715|Parliament
+716|Climate and water
+717|Summer
+718|Hot, with thunderstorms.
+719|Winter
+720|230 V, type C and F plugs.
+721|Driving is on the right
+722|As in Argentina.
+723|No station nearby: better on foot, by bus or by tram
+724|Official airport website
+725|Withdraw money at bank ATMs: stand-alone ATMs in tourist areas charge more.
+726|Tickets, passes and getting around
+727|Metro lines
+728|Tickets, metro, taxis
+729|Sixt
+730|Europcar
+731|Hertz
+732|Avis
+733|If your licence isn't from the European Union, also bring an International Driving Permit.
+734|Traffic drives on the right. Motorways require a vignette: make sure the car has one.
+735|In many districts street parking is paid.
+736|The official transit app: routes, tickets and service alerts.
+737|Cars with drivers. You see the price before ordering.
+738|For eating out
+739|Restaurant bookings, sometimes with a discount.
+740|Food delivery.
+741|To translate
+742|To talk with people who don't speak your language: it translates what you say, texts and signs with the camera.
+743|⭐ Highlights of the week. Check their page before going.
+744|To ask for the bill
+745|💳 How to pay and tipping
+746|🎫 How to pay on the metro and tram
+747|Tourist information
+748|Hospitals
+749|Consulates
+750|Airports and stations
+751|Embassy of Argentina
+752|Embassy of Brazil
+753|Embassy of Chile
+754|Embassy of Colombia
+755|Paperwork and consular help.
+756|Embassy of Peru
+757|Embassy of Mexico
+758|Embassy of Spain
+759|Embassy of France
+760|Embassy of Germany
+761|Embassy of Italy
+762|Embassy of the United States
+763|British Embassy
+764|Embassy of Canada
+765|Embassy of Japan
+766|Embassy of Portugal
+767|Emergencies: 112
+768|Single European number.
+769|Pharmacies on the map
+770|Convenience store
+771|Kiosk
+772|Hot water
+773|Museum buff
+774|History museums
+775|Historic cafés
+776|Type F plug adapter (230 V)
+777|Buy a travel eSIM or activate roaming
+778|Download this guide before leaving
+779|Get a transport ticket or pass and validate it
+780|City classics
+781|Viewpoints
+782|Music
+783|Opera and music
+784|Day trips
+785|grocery store
+786|From mid-November
+787|Christmas markets
+788|Words you will see
+789|Entrance and exit.
+790|Open and closed.
+791|Neighbourhood grocery.
+792|Pharmacy.
+793|Travel with insurance that covers medical care abroad.
+794|The guide includes verified places, each one located on the map.
+795|We use levels ($ to $$$$) instead of amounts because prices change often. In many places the level is an estimate, and this is stated.
+796|Churches
+797|basilica
+798|dome
+799|Go early to see it with fewer people.
+800|gothic
+801|Castle
+802|old church
+803|Otto Wagner
+804|Architecture and monuments
+805|neo-Gothic
+806|Art museums
+807|contemporary
+808|bunker
+809|Cold War
+810|Homes and memory
+811|It's far from the center: factor in travel time.
+812|Parks and gardens
+813|Ideal with kids.
+814|botanical
+815|Book ahead.
+816|Opera
+817|Michelin
+818|Book before you travel.
+819|station
+820|Book for dinner.
+821|Middle East
+822|Thai
+823|Sweets and ice cream parlours
+824|A good gift to take home.
+825|You eat on the sidewalk.
+826|Bring ID.
+827|Bars and rooftops
+828|Booking is advisable.
+829|Book a table near the stage.
+830|Check the program.
+831|electronic
+832|It fills up late.
+833|craft beer
+834|Night walks
+835|tram
+836|Guided tours
+837|A good option with children.
+838|on foot
+839|Towns and cities
+840|Castles and palaces
+841|Sisi
+842|abbey
+843|Organised excursions
+844|excursion
+845|Bring ID: you cross the border.
+846|Slovakia
+847|Hostels
+848|Not for anyone looking for peace and quiet.
+849|Very well connected.
+850|Guesthouses and simple hotels
+851|Hotels
+852|Good breakfast.
+853|Luxury hotels
+854|Markets and streets
+855|Usually closed on Sundays.
+856|Compare prices before buying.
+857|Traditional shops
+858|ceramics
+859|It has ready-made takeaway food.
+860|Swimming pools
+861|It's a warm-season activity.
+862|swimming
+863|water park
+864|Stadiums
+865|Check the programme.
+866|Arrive early to choose your seat.
+867|organ
+868|classical music
+869|Theaters
+870|Some performances have surtitles.
+871|Cinemas
+872|art-house cinema
+873|Parks and fun
+874|Set aside half a day.
+875|Great with children.

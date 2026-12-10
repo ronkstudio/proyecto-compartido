@@ -647,5 +647,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Feria de puestos, comida caliente y luces en la plaza.": "广场上有摊位、热食和灯饰。",
 "Es de diciembre.": "仅限十二月。",
 "Calles tranquilas y miradores iluminados sobre Pest.": "宁静的街道，灯光观景台俯瞰佩斯。",
-"Subí en bus o a pie.": "乘公交车或步行上山。"
+"Subí en bus o a pie.": "乘公交车或步行上山。",
+"Bares en ruinas y noche": "废墟酒吧与夜生活"
 });

@@ -647,5 +647,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Feria de puestos, comida caliente y luces en la plaza.": "広場に屋台と温かい料理、イルミネーション。",
 "Es de diciembre.": "12月限定。",
 "Calles tranquilas y miradores iluminados sobre Pest.": "静かな通りと、ペストを望むライトアップされた展望台。",
-"Subí en bus o a pie.": "バスか徒歩で上ろう。"
+"Subí en bus o a pie.": "バスか徒歩で上ろう。",
+"Bares en ruinas y noche": "廃墟バーとナイトライフ"
 });

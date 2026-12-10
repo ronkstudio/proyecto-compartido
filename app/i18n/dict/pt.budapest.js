@@ -647,5 +647,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Feria de puestos, comida caliente y luces en la plaza.": "Feira de barracas, comida quente e luzes na praça.",
 "Es de diciembre.": "É de dezembro.",
 "Calles tranquilas y miradores iluminados sobre Pest.": "Ruas tranquilas e mirantes iluminados sobre Peste.",
-"Subí en bus o a pie.": "Suba de ônibus ou a pé."
+"Subí en bus o a pie.": "Suba de ônibus ou a pé.",
+"Bares en ruinas y noche": "Bares em ruínas e noite"
 });
