@@ -132,7 +132,6 @@ window.CITY_EXTRA.budapest = {
     "estatua-de-la-libertad-del-monte-gellert": "d/d9/Budapest_Gellért_socha_svobody_1.jpg",
     "monte-de-las-rosas-y-la-tumba-de-gul-baba": "4/4e/2022-03_Budapest_-_Tomb_of_Gül_Baba_(1).jpg",
     "paseo-del-danubio-de-pest": "5/57/Danube_Sidewalk_042.jpg",
-    "galeria-nacional-hungara": "5/53/Budapest,_Royal_Palace_Complex,_Hungarian_National_Gallery_"B"_Wing_from_the_Hunyadi_Courtyard_and_the_Horse_Wrangler_Statue.jpg",
     "museo-de-bellas-artes": "8/82/Budapest_Fine_Arts_Museum_R01.jpg",
     "museo-ludwig": "8/89/Palace_of_Arts.jpg",
     "casa-de-la-musica-hungara": "3/3a/House_of_Hungarian_Music_(3).jpg",
