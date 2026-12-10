@@ -59,7 +59,7 @@
         '<div class="lang-head"><h2 id="city-title">Elegí tu ciudad</h2><button type="button" class="lang-close" data-city-close aria-label="Cerrar">✕</button></div>' +
         '<div class="city-list">' + LISTA.map(c =>
           '<button type="button" class="lang-opt city-opt' + (c.id === id ? " on" : "") + '" data-city="' + c.id + '" aria-pressed="' + (c.id === id) + '">' +
-          '<em aria-hidden="true">' + c.flag + "</em><span><b>" + c.name + "</b><small>" + c.country + "</small></span><i aria-hidden=\"true\">" + (c.id === id ? "✓" : "") + "</i></button>").join("") + "</div>" +
+          '<em class="bandera-c" aria-hidden="true">' + ((window.BANDERA && window.BANDERA(c.flag)) || c.flag) + "</em><span><b>" + c.name + "</b><small>" + c.country + "</small></span><i aria-hidden=\"true\">" + (c.id === id ? "✓" : "") + "</i></button>").join("") + "</div>" +
         '<p class="lang-note">Tu viaje y tus lugares guardados quedan aparte para cada ciudad.</p>';
       dialogo.addEventListener("click", e => {
         const opt = e.target.closest("[data-city]");
