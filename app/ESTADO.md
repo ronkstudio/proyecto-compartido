@@ -8,6 +8,7 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 
 ## Últimos cambios
 
+- 10/12 · #393 · Budapest, ciudad 36: 223 lugares con excursiones, metro de 4 líneas, 105 fotos, identidad e intro propias y 8 idiomas.
 - 10/12 · #394 · Banderas propias dibujadas en SVG (js/banderas.js), redondas y con brillo, en el globo y en la lista de ciudades: chau emojis de bandera.
 - 09/12 · #384 · Revisión de Berlín y París: 80 lugares revisados, 1 cambiado (Mustafa's, se mudó), 0 sacados; 77 quedan sin confirmar porque no se pudieron abrir las webs ni OpenStreetMap. Sin mirar en el navegador.
 - 08/12 · #388 · San Pablo, ciudad 35: 210 lugares con excursiones a la costa y la sierra, metro de 5 líneas, 49 fotos, identidad e intro propias y 8 idiomas.
@@ -17,7 +18,6 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 - 06/12 · #378 · Cancún, ciudad 33: 205 lugares con Playa del Carmen, Cozumel, Tulum y excursiones, ferries a las islas, 28 fotos, identidad e intro propias y 8 idiomas.
 - 06/12 · #376 · Atenas, repaso: policía turística 1571, ubicación de una audioguía y fuentes completas; pruebas en claro y oscuro. Después: fichas contrastadas con sus fuentes y corregida la del lago de Vouliagmeni.
 - 06/12 · #374 · Atenas, ciudad 32: 215 lugares, metro líneas 1, 2 y 3, 47 fotos, identidad e intro propias y 8 idiomas. Faltan los consulados de Colombia, Paraguay, Bolivia y Ecuador.
-- 06/12 · #372 · Venecia: salen fotos que no correspondían, consulado de Perú, nombres, calendario y ubicaciones corregidos con su fuente, y niveles de precio completos.
 
 ## Decidido
 
@@ -81,6 +81,7 @@ Todas tienen la misma estructura: lugares en 9 categorías, mapa con puntos de a
 | Cancún (`cancun`) | 205 | Agenda fija | `docs/fuentes-cancun.md` | Fotos de 28 lugares; niveles de precio estimados; embajadas en Ciudad de México (hay pocos consulados en Cancún); sin metro (ferries como líneas); celular real |
 | Osaka (`osaka`) | 189 | Agenda fija | `docs/fuentes-osaka.md` | Fotos de 59 lugares; niveles de precio estimados y sin lugares con fuente en varios niveles (tours, deportes, entretenimiento, excursiones, compras y noche; ver fuentes); consulados solo los que figuran en el mapa; celular real |
 | San Pablo (`sanpablo`) | 210 | Agenda fija | `docs/fuentes-sanpablo.md` | Fotos de 49 lugares; niveles de precio estimados y sin lugares con fuente en varios niveles (deportes, excursiones, noche, entretenimiento y tours; ver fuentes); consulados con sede solo los que figuran en el mapa (el resto, búsqueda en el mapa); celular real |
+| Budapest (`budapest`) | 223 | Agenda fija | `docs/fuentes-budapest.md` | Fotos de 105 lugares; niveles de precio estimados (faltan lugares en $$$$ de deportes, entretenimiento e imperdibles); celular real |
 
 La cantidad de lugares se contó el 19/11/2026 desde `data/` (lista `places` de cada ciudad). Las agendas automáticas las baja `.github/workflows/publicar-guia.yml` dos veces por día con los scripts de `herramientas/`. Solo Buenos Aires tiene las 6 capas de zonas del mapa.
 
