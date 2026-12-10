@@ -92,16 +92,6 @@
     ja: { "Buscá una ciudad o un país": "都市名または国名で検索", "Todas": "すべて", "América del Sur": "南アメリカ", "América del Norte": "北アメリカ", "Europa": "ヨーロッパ", "África": "アフリカ", "Asia": "アジア", "Oceanía": "オセアニア", "Continentes": "大陸", "Borrar": "消去", "No encontramos esa ciudad. Probá con otro nombre o buscala en el globo.": "その都市は見つかりませんでした。別の名前で試すか、地球儀で探してください。" }
   };
   for (const k in MAS) TXT[k] = Object.assign(TXT[k] || {}, MAS[k]);
-  /* ¿El dispositivo dibuja banderas? (Windows muestra solo dos letras: en ese caso va un punto rojo.) */
-  const hayBanderas = (() => {
-    try {
-      const c = document.createElement("canvas"); c.width = c.height = 24;
-      const x = c.getContext("2d"); x.font = "20px sans-serif"; x.textBaseline = "top"; x.fillText("\u{1F1E6}\u{1F1F7}", 0, 0);
-      const d = x.getImageData(0, 0, 24, 24).data;
-      for (let i = 0; i < d.length; i += 4) if (d[i + 3] > 40 && (Math.abs(d[i] - d[i + 1]) > 30 || Math.abs(d[i + 1] - d[i + 2]) > 30)) return true;
-    } catch (e) { /* sin canvas */ }
-    return false;
-  })();
 
   /* ── Llegada después de recargar: un fundido azul que se abre (css/globo.css, "globo-llega") ── */
   const LLEGA = "guia.globoLlega";
@@ -781,7 +771,9 @@
       b.type = "button"; b.className = "globo-btn" + (c.live ? "" : " soon"); b._city = c;
       b.innerHTML = '<span class="globo-flag" aria-hidden="true"></span><span class="globo-nom"><b></b><small></small></span><em class="globo-tag"></em>';
       const fl = b.querySelector(".globo-flag");
-      if (hayBanderas && c.flag) fl.textContent = c.flag; else fl.classList.add("sin");
+      /* Bandera propia en SVG (js/banderas.js, tarjeta #394); si el país todavía no tiene dibujo, va el punto de color. */
+      const svg = window.BANDERA ? window.BANDERA(c.flag) : "";
+      if (svg) { fl.innerHTML = svg; fl.classList.add("bandera-c"); } else fl.classList.add("sin");
       b.querySelector("b").textContent = nombre(c.name);
       b.querySelector("small").textContent = nombre(c.country || "");
       b._busca = sinTilde([c.name, nombre(c.name), c.country, nombre(c.country || "")].join(" "));

@@ -717,7 +717,8 @@ h1, h2, .page-title, .section-head h2, .hero h1, .sheet h2 { font-family: var(--
 .city-dialog::backdrop { background: rgba(10, 20, 30, .5); }
 .city-list { display: grid; gap: 8px; padding: 4px 16px 16px; }
 .city-opt { min-height: 58px; justify-content: flex-start; gap: 12px; }
-.city-opt em { font-style: normal; font-size: 26px; line-height: 1; }
+.city-opt em { font-style: normal; font-size: 26px; line-height: 1; flex: none; }
+.city-opt em.bandera-c { width: 30px; height: 30px; }
 .city-opt span { flex: 1; display: grid; }
 .city-opt small { font-weight: 400; font-size: 13px; color: var(--ink-2); }
 @media print { .city-btn i, .city-dialog { display: none !important; } }
