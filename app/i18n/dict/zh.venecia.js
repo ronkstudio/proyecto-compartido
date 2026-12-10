@@ -623,7 +623,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Mirá el programa en la web de La Fenice.": "请在 La Fenice 官网查看节目单。",
 "El teatro de prosa de la ciudad.": "本市的话剧院。",
 "Conciertos de música barroca en una iglesia.": "教堂里的巴洛克音乐会。",
-"Llegá antes para elegir lugar.": "请早到挑选座位。",
 "Ópera dentro de un palacio sobre el Gran Canal, sala por sala.": "在大运河畔的宫殿中逐厅欣赏歌剧。",
 "Cupo muy chico: reservá.": "名额很少，请预订。",
 "Un teatro muy chico en un antiguo taller.": "由旧作坊改成的迷你剧场。",

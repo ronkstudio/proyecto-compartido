@@ -563,7 +563,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Cadena de supermercados muy ligada a la comunidad cubana.": "与古巴裔社区关系密切的连锁超市。",
 "Buscá los productos de la isla.": "可以找找来自古巴岛的特产。",
 "Uno de los centros comerciales más grandes de Estados Unidos.": "美国最大的购物中心之一。",
-"Reservá medio día.": "请预留半天时间。",
 "Centro comercial de outlets cerca del aeropuerto.": "机场附近的奥特莱斯购物中心。",
 "Preguntá en informes por los descuentos para visitantes.": "可在服务台咨询游客折扣。",
 "Un enorme outlet en Sunrise, al norte.": "位于北面 Sunrise 的超大奥特莱斯。",

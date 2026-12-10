@@ -674,7 +674,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un hostel en un viejo laboratorio, en Noord, a un ferry gratis del centro.": "Une auberge dans un ancien laboratoire à Noord, à un ferry gratuit du centre.",
 "El ferry funciona toda la noche.": "Le ferry circule toute la nuit.",
 "Un hostel muy conocido, a pasos de la estación central, con bar y ambiente de fiesta.": "Une auberge très connue à deux pas de la gare centrale, avec bar et ambiance festive.",
-"No es para quien busca silencio.": "Pas pour ceux qui cherchent le calme.",
 "Un hostel dentro del Vondelpark, a pasos de los museos.": "Une auberge au cœur du Vondelpark, à deux pas des musées.",
 "Ideal para familias y gente que viaja sola.": "Idéal pour les familles et ceux qui voyagent seuls.",
 "Una vieja fábrica de diamantes convertida en hotel, al lado del mercado Albert Cuyp.": "Une ancienne taillerie de diamants devenue hôtel, à côté du marché Albert Cuyp.",

@@ -563,7 +563,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Cadena de supermercados muy ligada a la comunidad cubana.": "キューバ系コミュニティと縁の深いスーパーマーケットチェーン。",
 "Buscá los productos de la isla.": "キューバ島の商品を探してみましょう。",
 "Uno de los centros comerciales más grandes de Estados Unidos.": "アメリカ最大級のショッピングモール。",
-"Reservá medio día.": "半日は確保しましょう。",
 "Centro comercial de outlets cerca del aeropuerto.": "空港近くのアウトレットモール。",
 "Preguntá en informes por los descuentos para visitantes.": "案内所で旅行者向け割引を尋ねましょう。",
 "Un enorme outlet en Sunrise, al norte.": "北の Sunrise にある巨大なアウトレット。",

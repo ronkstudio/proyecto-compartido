@@ -330,7 +330,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Café para sentarse en pleno Barrio Italia.": "位于 Barrio Italia 中心、可以坐下休息的咖啡馆。",
 "Combinalo con las tiendas.": "可以和逛店结合。",
 "Panadería francesa con mesas.": "设有座位的法式面包店。",
-"Buen desayuno.": "早餐不错。",
 "Alta cocina y especiales": "高级料理与特色餐厅",
 "Restaurante de alta cocina que trabaja con productos de todo Chile.": "采用智利各地食材的高级餐厅。",
 "Cebichería peruana de nivel alto en Nueva Costanera.": "位于 Nueva Costanera 的高档秘鲁酸橘汁腌鱼餐厅。",

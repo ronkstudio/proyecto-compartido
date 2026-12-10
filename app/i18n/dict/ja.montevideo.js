@@ -502,7 +502,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Buena parada para bebidas.": "飲み物を買うのに良い立ち寄り先です。",
 "Kiosco de Punta Carretas.": "Punta Carretasの売店。",
 "Cerca del shopping.": "ショッピングセンターの近く。",
-"Almacén de barrio.": "地元の食料品店。",
 "Para lo básico del día.": "日用の基本的な品に。",
 "Autoservicio chico para comprar rápido.": "手早く買い物できる小型セルフサービス店。",
 "Hay varios en la ciudad.": "市内に数店舗あります。",

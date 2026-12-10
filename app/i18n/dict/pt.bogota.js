@@ -126,7 +126,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Fresco todo el año, entre 7 y 20 °C. Puede hacer sol, llover y refrescar en el mismo día.": "Fresco o ano todo, entre 7 e 20 °C. Pode fazer sol, chover e esfriar no mesmo dia.",
 "Temporadas secas": "Estações secas",
 "Diciembre a marzo y julio a agosto suelen ser más secos.": "De dezembro a março e de julho a agosto costumam ser mais secos.",
-"Qué llevar": "O que levar",
 "Abrigo liviano, campera impermeable y protector solar: el sol es fuerte por la altura.": "Agasalho leve, jaqueta impermeável e protetor solar: o sol é forte pela altitude.",
 "110 V. Enchufes tipo A y B (patas planas): si venís de la Argentina, llevá adaptador.": "110 V. Tomadas tipo A e B (pinos chatos): se você vem da Argentina, leve adaptador.",
 "El agua de la canilla de Bogotá es potable.": "A água da torneira de Bogotá é potável.",

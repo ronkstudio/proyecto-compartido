@@ -126,7 +126,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Fresco todo el año, entre 7 y 20 °C. Puede hacer sol, llover y refrescar en el mismo día.": "一年中涼しく7〜20℃。同じ日に晴れ、雨、冷え込みがあることも。",
 "Temporadas secas": "乾季",
 "Diciembre a marzo y julio a agosto suelen ser más secos.": "12〜3月と7〜8月は比較的乾燥しています。",
-"Qué llevar": "持ち物",
 "Abrigo liviano, campera impermeable y protector solar: el sol es fuerte por la altura.": "薄手の上着、防水ジャケット、日焼け止め。標高のせいで日差しが強いです。",
 "110 V. Enchufes tipo A y B (patas planas): si venís de la Argentina, llevá adaptador.": "110V。Aタイプ・Bタイプ（平たいピン）のコンセント。アルゼンチンから来るなら変換プラグを。",
 "El agua de la canilla de Bogotá es potable.": "ボゴタの水道水は飲めます。",

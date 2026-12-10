@@ -1,0 +1,874 @@
+1|Budapest
+2|Ungarn
+3|Thermalbäder, Brücken über die Donau, goldene Cafés und Ruinenbars
+4|Burg, Parlament, Kirchen, Museen und Aussichtspunkte
+5|Ungarische Küche, historische Cafés und Süßes
+6|Ruinenbars, Musik, Wein und Terrassen
+7|Zu Fuß, per Schiff, per Zug und mit Führung
+8|Donauknie, Plattensee und Dörfer
+9|Märkte, Geschäfte, Kaufhäuser und Supermärkte
+10|Thermalbäder, Schwimmbäder, Stadien und Natur
+11|Oper, Konzerte, Theater, Kinos und Parks
+12|Burgviertel und Víziváros
+13|Der Burgberg und das Budaer Ufer
+14|Die Burg, die Matthiaskirche, die Fischerbastei und die Bäder am Fluss.
+15|Abends sehr schön und ruhig.
+16|Gellért und Újbuda
+17|Berg, Thermen und junges Leben
+18|Der Gellértberg, die Kopaszi-Halbinsel und weiter südlich der Memento Park.
+19|Belváros und Lipótváros
+20|Das Zentrum von Pest
+21|Parlament, Basilika, Donauufer und die Váci utca.
+22|Terézváros
+23|Die Andrássy-Allee
+24|Die Oper, der Liszt-Ferenc-Platz und das Haus des Terrors.
+25|Zentral und elegant, mit der historischen Metrolinie.
+26|Synagogen und Ruinenbars
+27|Die Große Synagoge, Gozsdu Udvar und das Nachtleben der Kazinczy utca.
+28|Sehr lebhaft: Es kann laut sein.
+29|Józsefváros und Ferencváros
+30|Markt, Museen und Stadien
+31|Die Zentrale Markthalle, das Nationalmuseum und die Säle an der Donau.
+32|Günstiger und im Aufschwung.
+33|Városliget und Zugló
+34|Der große Park
+35|Heldenplatz, Széchenyi-Bad, Zoo und Museen.
+36|Grün und mit Metro ins Zentrum.
+37|Margareteninsel und Újlipótváros
+38|Grün und Kiezleben
+39|Die autofreie Insel, das Palatinus-Bad und die Straßen rund um die Pozsonyi út.
+40|Wohnviertel, angenehm.
+41|Óbuda
+42|Die Römerstadt und die Gasthäuser
+43|Die Ruinen von Aquincum, das Vasarely-Museum und traditionelle Gaststätten.
+44|Weiter vom Zentrum entfernt, mit Vorortbahn.
+45|Budaer Berge
+46|Wälder und Höhlen
+47|Der János-Aussichtsturm, Normafa, die Kindereisenbahn und Höhlen.
+48|Für alle, die ins Grüne wollen.
+49|Außerhalb von Budapest
+50|Ausflüge in Ungarn
+51|Szentendre, Gödöllő, Visegrád, Esztergom, Eger und der Plattensee.
+52|Budapest an 1 Tag
+53|Budapest gratis
+54|Die historische Metro unter der Andrássy-Allee
+55|Vörösmarty tér, Opera, Oktogon, Hősök tere, Széchenyi fürdő
+56|Von Ost nach West, unter der Donau hindurch
+57|Keleti pályaudvar, Astoria, Deák Ferenc tér, Batthyány tér, Széll Kálmán tér
+58|Von Nord nach Süd durch das Zentrum von Pest
+59|Nyugati pályaudvar, Deák Ferenc tér, Kálvin tér, Corvin-negyed
+60|Vom Süden Budas zum Bahnhof Keleti
+61|Móricz Zsigmond körtér, Fővám tér, Kálvin tér, Keleti pályaudvar
+62|Gültig in Metro, Straßenbahn, Bus und Trolleybus. Erhältlich an Automaten und in der App BudapestGO.
+63|Papiertickets vor dem Betreten der Metro bzw. beim Einsteigen entwerten. Es wird oft kontrolliert.
+64|Die vier Linien treffen sich nur an wenigen Stationen: die wichtigste ist Deák Ferenc tér.
+65|Straßenbahn 2
+66|Fährt am Pester Ufer entlang, mit Blick auf die Burg.
+67|Straßenbahnen 4 und 6
+68|Sie fahren den Großen Ring entlang und über die Margaretenbrücke.
+69|Liszt Ferenc (BUD)
+70|Ins Zentrum mit Bus 100E, mit Bus 200E plus Metro oder mit dem offiziellen Taxi.
+71|Große Anbieter
+72|Bestelle per Telefon oder App bei einem bekannten Anbieter. Nimm keine Angebote von Fahrern am Flughafen oder an Bahnhöfen an.
+73|Es gibt ein Leihradsystem für kurze Strecken und Radwege am Fluss.
+74|Passiert vor allem in Verkehrsmitteln, an Bahnhöfen und in sehr touristischen Gegenden.
+75|Lass dir in Bars und Restaurants der Touristenviertel vor dem Hinsetzen die Karte mit Preisen zeigen.
+76|Nimm keine Bar-Einladungen von Fremden an: Die Rechnungen können enorm sein.
+77|Wechsle Geld nur in Wechselstuben oder Banken, nie auf der Straße.
+78|Die Stadt ist recht sicher; meide trotzdem, allein durch leere Parks und rund um Bahnhöfe zu gehen.
+79|Ungarischer Forint (HUF).
+80|Karten werden vielerorts akzeptiert, aber nimm für Stände und Märkte etwas Forint mit.
+81|Prüfe vor dem Trinkgeld, ob der Service schon auf der Rechnung steht.
+82|Nutze Automaten von Banken. Wird die Abrechnung in deiner Währung angeboten, wähle Forint.
+83|Thermalbadkultur
+84|Badekleidung, Badeschlappen und Handtuch; manche Bäder verleihen sie.
+85|Getrennte Zeiten
+86|In manchen türkischen Bädern gibt es Tage nur für ein Geschlecht: vorher prüfen.
+87|Gulyás, Paprikahuhn, Lángos, Strudel und die süße Baumstriezel Kürtőskalács.
+88|Kaufe auf der offiziellen Website des jeweiligen Hauses.
+89|Die Führung wird vorab auf der offiziellen Website gebucht.
+90|Kalt, manchmal mit Schnee.
+91|Ungarisch. In Touristengegenden sprechen viele Englisch.
+92|Budapest-Pass
+93|Markiere besuchte Orte und sammle Stempel: Thermen, Museen, Cafés, Viertel-Entdecker…
+94|Nachteule der Ruinen
+95|🍸 Ruinenbars und Nachtleben
+96|Was suchst du? Gulyás, Therme, Museum, Gellért…
+97|Z. B.: Parlament, Basilika, Burg…
+98|Z. B.: Széchenyi, Heldenplatz, Andrássy…
+99|Z. B.: Wizz Air, Iberia, Ryanair…
+100|Thermen
+101|Ruinen
+102|Ungarischer Forint
+103|Betrag in Forint
+104|Bis ins Zentrum (Deák Ferenc tér)
+105|Vom Flughafen Budapest (BUD)
+106|Flughafen Budapest
+107|BKK: Busse ins Zentrum
+108|Öffentlicher Nahverkehr der Stadt
+109|MÁV: Züge
+110|Züge innerhalb Ungarns
+111|Bus 100E fährt direkt ins Zentrum und braucht ein Spezialticket.
+112|Mit dem 200E erreichst du die Metro M3 und fährst mit normalem Ticket weiter.
+113|Nutze das offizielle Flughafentaxi oder eine App; nimm keine Angebote in den Gängen an.
+114|In Ungarn muss man sich ausweisen, um eine Prepaid-SIM zu aktivieren.
+115|Viele Cafés haben kostenloses WLAN.
+116|Vielerorts kann man mit Karte zahlen, aber nimm für Stände und Märkte etwas Forint mit.
+117|Bietet Automat oder Kartenleser die Abrechnung in deiner Währung an, wähle Forint.
+118|Offizielle BKK-Website
+119|Kaufe das Ticket an Automaten oder in der App BudapestGO.
+120|Papiertickets vor dem Betreten der Metro bzw. beim Einsteigen entwerten.
+121|In Budapest braucht man keins, und Parken im Zentrum ist schwierig. Praktisch für Ausflüge, etwa an den Plattensee.
+122|Zum Bestellen von Taxis in Budapest.
+123|Für Fahrten außerhalb Budapests
+124|Zugtickets und Fahrplaninfos.
+125|BKK: Metro, Straßenbahnen und Busse
+126|Störungen und Bauarbeiten im Nahverkehr. Auf Ungarisch und Englisch.
+127|Zugverkehrslage. Auf Ungarisch und Englisch.
+128|Demonstrationen und Streiks in den Tagesnachrichten.
+129|Budapest Info: Veranstaltungen
+130|Ungarische Staatsoper: Spielplan
+131|Budapest nutzt den Flughafen Liszt Ferenc (BUD) südöstlich der Stadt.
+132|Gruß beim Eintreten, egal wo
+133|Zum Anstoßen
+134|Um zu fragen, ob jemand Englisch spricht
+135|Touristeninformation und Polizei (Sütő utca)
+136|Polizei (Szalay utca)
+137|Im Notfall 107 oder 112 anrufen.
+138|Polizei (Pauler utca)
+139|Polizei (Szinyei Merse utca)
+140|Polizei (Víg utca)
+141|Szent-János-Krankenhaus
+142|Im Notfall 104 oder 112 anrufen.
+143|Péterfy-Sándor-Krankenhaus
+144|Szent-Margit-Krankenhaus
+145|Honvéd-Krankenhaus
+146|Botschaft von Uruguay (in Wien)
+147|Flughafen Liszt Ferenc (BUD)
+148|Bahnhof Keleti
+149|Bahnhof Nyugati
+150|Sucht Apotheken in deiner Nähe (Gyógyszertár).
+151|2 Thermalbäder
+152|Thermalbäder
+153|3 Geschichtsmuseen
+154|Goldener Salon
+155|3 historische Cafés
+156|Zwischen Ruinen
+157|2 Ruinenbars
+158|Ruinenbars
+159|Ehren-Budapester
+160|Parlament und Oper im Voraus buchen
+161|Wahl für die Fahrt ab Flughafen: Bus oder offizielles Taxi
+162|Etwas Forint für Stände und Märkte mitnehmen
+163|Pest und das Parlament
+164|Burg und Park
+165|Gulasch
+166|15. März
+167|Nationalfeiertag zu 1848
+168|Feiern und Kokarden im ganzen Zentrum; viele Museen bieten meist Zusatzprogramm.
+169|Frühlingsfestival
+170|Konzerte, Theater und Tanz in den Sälen der Stadt.
+171|Ende Juli oder Anfang August
+172|Großer Preis von Ungarn
+173|Die Formel 1 auf dem Hungaroring, nahe der Stadt.
+174|Sziget-Festival
+175|Eines der großen Musikfestivals Europas, auf einer Donauinsel.
+176|20. August
+177|Stephanstag
+178|Das größte Fest des Jahres, mit Feuerwerk über der Donau.
+179|Weinfestival
+180|Weingüter aus dem ganzen Land auf der Burg von Buda.
+181|23. Oktober
+182|Jahrestag der Revolution von 1956
+183|Gedenkveranstaltungen; einige Straßen können gesperrt sein.
+184|Stände und Lichter auf dem Vörösmarty-Platz und vor der Basilika.
+185|Bejárat · Kijárat
+186|Nyitva · Zárva
+187|Fürdő
+188|Thermalbad.
+189|Élelmiszer · ABC
+190|Ruf die 112 oder die 104 an.
+191|Achte auf das Schild Gyógyszertár. Nachts gibt es Notdienstapotheken.
+192|Die größte Kirche in Pest, mit einer Kuppel, von der man die ganze Stadt sieht.
+193|Steig auf die Kuppel: Der Blick auf das Zentrum lohnt sich.
+194|Szent István
+195|Die gotische Kirche im Burgviertel mit ihrem bunten Ziegeldach.
+196|Mátyás
+197|Eine in den Fels des Gellértbergs gehauene Kapelle.
+198|Verhalte dich leise und prüfe, an welchen Tagen Messe ist.
+199|Gellért
+200|Die älteste Kirche in Pest, neben der Elisabethbrücke.
+201|Kombiniere sie mit der Uferpromenade.
+202|Pest
+203|Europas größte Synagoge im maurischen Stil, mit Gedenkgarten.
+204|Samstags und an jüdischen Feiertagen geschlossen.
+205|Dohány
+206|jüdisches Viertel
+207|Orthodoxe Synagoge von 1913 mit Buntglasfenstern und verzierten Wänden.
+208|Achte auf bedeckte Schultern.
+209|Jugendstil
+210|Ein farbenprächtiger Tempel von Otto Wagner, vor Kurzem restauriert.
+211|Lässt sich mit der Großen Synagoge kombinieren.
+212|Das neugotische Gebäude an der Donau, Wahrzeichen der Stadt.
+213|Die Führung wird auf der offiziellen Website gebucht; bring einen Ausweis mit.
+214|Országház
+215|Die erste feste Brücke zwischen Buda und Pest, mit ihren steinernen Löwen.
+216|Nachts beleuchtet eines der besten Fotomotive.
+217|Lánchíd
+218|Eine grüne Eisenbrücke, die im Sommer oft für Autos gesperrt ist.
+219|Die Leute sitzen auf den Trägern und schauen den Sonnenuntergang an.
+220|Großer Platz mit der Millenniumssäule und den magyarischen Anführern zu Pferd.
+221|Er liegt am Ende der Andrássy-Allee.
+222|Millennium
+223|Eiserne Schuhe zum Gedenken an die 1944 am Fluss erschossenen Opfer.
+224|Ein Ort des Gedenkens: Besuche ihn mit Respekt.
+225|Holocaust
+226|Der ehemalige Königspalast auf dem Hügel, mit Höfen, Gärten und Museen.
+227|Die Höfe kann man ohne Eintrittskarte besichtigen.
+228|Budavári Palota
+229|Ein Märchenschloss, erbaut für die Millenniumsausstellung, im Stadtwäldchen.
+230|Vom See aus sieht man es ganz.
+231|Vajdahunyad
+232|Die Festung auf dem Gipfel, mit Blick auf beide Ufer.
+233|Es kann Bauarbeiten geben: Prüfe, welcher Teil geöffnet ist.
+234|Citadella
+235|Weiße Terrassen und Türmchen mit dem berühmtesten Blick auf das Parlament.
+236|Früh oder abends ist viel weniger los.
+237|Halászbástya
+238|Der Steinturm am höchsten Punkt von Budapest.
+239|Man erreicht ihn mit dem Sessellift und einem kurzen Fußweg.
+240|János-hegy
+241|Die Figur mit dem erhobenen Palmzweig, fast von der ganzen Stadt aus sichtbar.
+242|Der Aufstieg zu Fuß dauert eine Weile: Nimm Wasser mit.
+243|Ein osmanisches Heiligtum mit Rosengarten und Balkon über der Stadt.
+244|Ein ruhiges Eckchen nahe der Margaretenbrücke.
+245|Die Uferpromenade zwischen den Brücken, mit Blick auf die Burg.
+246|Spaziere dort bei Sonnenuntergang.
+247|Die große Sammlung ungarischer Kunst im Burgpalast.
+248|Die Kuppel hat eine Aussichtsterrasse.
+249|ungarische Malerei
+250|Europäische Meister und Antiken neben dem Heldenplatz.
+251|Plane mindestens zwei Stunden ein.
+252|Szépművészeti
+253|europäische Malerei
+254|Zeitgenössische Kunst im Kulturkomplex an der Donau.
+255|Informiere dich vorab über die Sonderausstellung.
+256|Ludwig
+257|Ein wellenförmiges Gebäude im Park, ganz der Musik gewidmet.
+258|Dach und Spaziergang lassen sich auch von außen genießen.
+259|Das Werk des in Ungarn geborenen Meisters der optischen Kunst.
+260|In der Nähe des Hauptplatzes von Óbuda.
+261|Op-Art
+262|Vasarely
+263|Die Geschichte des Landes seit der Antike, in einem großen klassizistischen Gebäude.
+264|Die Freitreppe ist ein beliebter Platz zum Sitzen.
+265|klassizistisch
+266|Die Stadtgeschichte mit Überresten des mittelalterlichen Palasts.
+267|Er befindet sich im Südflügel der Burg.
+268|Volkskundliche Sammlungen in einem Neubau mit begehbarer begrünter Rampe.
+269|Steig auf den Dachgarten: Der Zugang ist frei.
+270|Ethnografie
+271|Die Ruinen der Römerstadt, mit Fundstücken und Rekonstruktionen.
+272|Geh bei gutem Wetter hin: Vieles liegt im Freien.
+273|Ein geheimes Krankenhaus samt Bunker in Höhlen unter der Burg.
+274|Besichtigung nur mit Führung; drinnen ist es kühl.
+275|Waffen, Uniformen und Dokumente in einer ehemaligen Kaserne im Burgviertel.
+276|Zu Fuß über die nördliche Burgmauer erreichbar.
+277|Ein Museum über die NS- und die kommunistische Diktatur in der ehemaligen Zentrale der Geheimpolizei.
+278|Harte Kost: nichts für kleine Kinder.
+279|Andrássy
+280|Museum und Synagoge zum Gedenken an die ungarischen Opfer.
+281|Nimm dir Zeit für die Ausstellung.
+282|Die Wohnung, in der Liszt lebte, mit seinen Klavieren.
+283|Am Wochenende gibt es manchmal kurze Konzerte.
+284|Liszt
+285|Kleines Museum über den in Budapest geborenen Magier, mit Zaubershows.
+286|Frag nach den Vorführzeiten.
+287|Houdini
+288|Riesige Statuen aus der kommunistischen Zeit, unter freiem Himmel versammelt.
+289|Parkanlage mit den Mausoleen bedeutender Persönlichkeiten des Landes.
+290|Sehr ruhig für einen Spaziergang.
+291|Eine grüne, autofreie Insel mitten in der Donau, mit Gärten und Laufbahnen.
+292|Miete ein Fahrrad oder ein Tretmobil für die Erkundung.
+293|Margitsziget
+294|Der große Park von Pest, mit See, Museen und Bädern.
+295|Ideal für einen ganzen Nachmittag.
+296|Városliget
+297|Der Burgbasar mit terrassierten Gärten am Fluss.
+298|Steig die Treppen hinauf, um die Stadt zu sehen.
+299|Várkert
+300|Ehemalige Fabrik, umgewandelt in einen Park mit Spielangeboten und Ausstellungen.
+301|Ein kleiner, ruhiger Garten mitten im Zentrum.
+302|Eine schöne Pause im Schatten.
+303|Der botanische Garten der Universität mit Gewächshäusern.
+304|Er kommt in einem sehr beliebten ungarischen Jugendroman vor.
+305|Ungarische Küche
+306|Traditionsgasthaus in Óbuda, bekannt für Suppen und üppige Portionen.
+307|Hausgemachte Suppen und Eintöpfe im jüdischen Viertel.
+308|Probier das Gulyás mit Brot.
+309|Schlichtes, sehr günstiges Lokal mit Alltagsküche.
+310|Mittags ist es voll.
+311|Nachbarschaftslokal mit karierten Tischdecken und jüdisch-ungarischer Küche.
+312|Sonntags und montags meist geschlossen.
+313|Klassische ungarische Gerichte nahe dem Stadtwäldchen.
+314|Kombiniere es mit dem Széchenyi-Bad.
+315|ungarisch
+316|klassisch
+317|Familienrestaurant mit kreativer ungarischer und jüdischer Küche.
+318|Das berühmteste Restaurant der Stadt, neben dem Zoo.
+319|An manchen Tagen gibt es ein günstigeres Mittagsmenü.
+320|Ungarische Küche im Retro-Look am Liszt-Platz.
+321|Setz dich bei schönem Wetter nach draußen.
+322|Liszt tér
+323|Ein goldener Saal mit Fresken, eines der schönsten Cafés der Welt.
+324|Oft gibt es eine Schlange: Komm früh.
+325|New York
+326|Klassisches Literaturcafé im Zentrum.
+327|Gut für ein ruhiges Frühstück.
+328|Literaturcafé
+329|Die berühmteste Konditorei, am Vörösmarty-Platz.
+330|Probier die Gerbeaud-Torte.
+331|Vörösmarty
+332|Eine winzige, über hundert Jahre alte Konditorei neben der Matthiaskirche.
+333|Das Krémes ist der Klassiker.
+334|krémes
+335|Café gegenüber der Oper mit Tischen auf dem Gehweg.
+336|Eine Einkehr nach der Besichtigung.
+337|Eine Familienkonditorei in mehreren Generationen.
+338|Nimm kleines Gebäck mit und probier dich nach und nach durch.
+339|Saisonale Küche mit großer Auswahl an ungarischen Weinen.
+340|Degustationsmenü, das ungarische Gerichte neu interpretiert.
+341|Reservierung erforderlich.
+342|Autorenküche mit ungarischen und portugiesischen Wurzeln.
+343|Langes Menü: Zeit mitbringen.
+344|Degustationsmenü mit Wildsammlungen und Zutaten vom Bauernhof.
+345|Chef's Table mit Überraschungsmenü.
+346|Wenige Plätze: unbedingt reservieren.
+347|Falafel und Hummusteller, schnell und günstig.
+348|Gute fleischlose Option.
+349|Nahöstliche Küche in einem Innenhof mit Pflanzen und Musik.
+350|Vietnamesische Suppen nahe dem Parlament.
+351|Ideal für einen kalten Tag.
+352|Thai-Wok für zwischendurch in Óbuda.
+353|Auch zum Mitnehmen.
+354|Eis in Rosenform neben der Basilika.
+355|Die Schlange bewegt sich schnell.
+356|Beliebte Kiez-Konditorei mit tollen Torten.
+357|An Feiertagen gibt es Schlangen.
+358|Das süße, über Holzkohle gebackene Teigröllchen, vor Ihren Augen zubereitet.
+359|Warm essen.
+360|kürtőskalács
+361|Marzipan und Pralinen aus dem Haus Szamos, mit kleinem Museum.
+362|Marzipan
+363|Frisch gebackener Strudel in einer Passage im Burgviertel.
+364|Probieren Sie den Mohnstrudel.
+365|rétes
+366|Märkte und Imbisse
+367|Lángos, das ungarische Fettgebäck, mit Sauerrahm und Käse.
+368|Sehr üppig: am besten teilen.
+369|lángos
+370|Hof mit Imbissständen direkt neben dem Szimpla.
+371|Vor allem in der warmen Jahreszeit.
+372|Foodtrucks
+373|Street Food
+374|Würste und Fleisch in der Auslage, im Stehen gegessen.
+375|An der Theke auswählen und am Ende bezahlen.
+376|Kreative Suppen und Sandwiches in einem kleinen Lokal.
+377|Die berühmteste Ruinenbar mit Räumen und Höfen voller Fundstücke.
+378|Tagsüber ruhiger und besser zu erkunden.
+379|Ruinenbar
+380|Szimpla
+381|Komplex aus Räumen, Höfen und Tanzflächen in einem alten Gebäude.
+382|Entspannter Hof mit Tischtennisplatten und guten Preisen.
+383|Auch für große Gruppen geeignet.
+384|Ein Ruinenhof mit Bars im Freien.
+385|Im Sommer am besten.
+386|Sorgfältig gemixte Signature-Cocktails.
+387|Eine versteckte Bar hinter einem Friseursalon.
+388|Achten Sie auf den unauffälligen Eingang.
+389|Kiezkneipe mit Tischen im Freien.
+390|Gut zum Start in den Abend.
+391|Café-Bar mit dem Flair eines alten Salons.
+392|Ein ruhiger Ort zum Plaudern.
+393|Fast jeden Abend Jazz.
+394|Programm ansehen und reservieren.
+395|Jazzclub mit Abendessen und guter Akustik.
+396|Ein ukrainisches Schiff, umgebaut zur Konzerthalle auf der Donau.
+397|Von der Terrasse blickt man auf die Brücke.
+398|Sommergarten mit Konzerten in Óbuda.
+399|Nur saisonal.
+400|Saal und Tanzfläche unter einem Wasserbecken am Erzsébet-Platz.
+401|Gut besuchter Club mit Innenhof im Zentrum.
+402|Mehrere Tanzflächen mit jeweils anderer Musik.
+403|Junges, studentisches Publikum.
+404|Garten und Säle mit Konzerten und Partys am Fluss im Süden Budas.
+405|Abgelegen: an den Rückweg denken.
+406|Bier- und Weinbars
+407|Craftbiere von vielen Zapfhähnen.
+408|Bestellen Sie das Probierbrett.
+409|Craftbier-Lokal in einer ehemaligen Glaserei.
+410|Fragen Sie nach dem Saisonbier.
+411|Auswahl ungarischer Biere aus kleiner Produktion.
+412|Guter Ort, um mehrere zu probieren.
+413|Ungarische Weine glasweise, mit Beratung vom Personal.
+414|Probieren Sie einen Tokajer.
+415|Burg und beleuchtete Brücken vom Vigadó-Platz aus.
+416|Der schönste Spaziergang bei Nacht.
+417|Eine Passage aus Höfen mit Bars und Ständen.
+418|Am Wochenende gibt es meist einen Markt.
+419|Gozsdu
+420|Fußgängerplatz mit Terrassen neben der Musikakademie.
+421|Nach einem Konzert hier entlangschlendern.
+422|Dachterrasse über der Andrássy-Straße.
+423|Im Winter gibt es gemütlich warme Iglus.
+424|Terrasse mit Blick auf die Kuppel der Basilika.
+425|Bar auf der Dachterrasse des Hotel Clark gegenüber der Kettenbrücke.
+426|Am besten in der Abenddämmerung.
+427|Mit Schiff, Tram und Zug
+428|Bootsfahrt mit Blick auf Parlament und Burg vom Wasser aus.
+429|Bei Nacht am schönsten.
+430|Donau
+431|Eine der schönsten Tramlinien der Welt, am Fluss entlang.
+432|Setzen Sie sich auf die Donauseite.
+433|Eine historische Standseilbahn von der Kettenbrücke zur Burg.
+434|Man kann auch zu Fuß hinaufgehen.
+435|Sikló
+436|Eine kleine Bahn durch die Hügel, teils von Kindern betrieben.
+437|Mit der Wanderung nach Normafa kombinieren.
+438|Ein Zug, der von Városmajor die Hügel hinaufklettert.
+439|Die Fahrkarte für den Nahverkehr gilt.
+440|Der Sessellift zum János-Berg zwischen den Bäumen.
+441|Warm anziehen: oben ist es windig.
+442|Führung über die Prunktreppe, die Kuppel und zu den Kronjuwelen.
+443|Plätze auf Spanisch sind begrenzt: reservieren.
+444|Rundgang durch die goldenen Säle des Theaters.
+445|Endet meist mit einer kurzen Darbietung.
+446|Eine Führung durch eine alte Thermalwasserhöhle.
+447|Es ist kühl und es gibt Treppen.
+448|Eine leichter begehbare Höhle mit Mineralformationen.
+449|Die Geschichte des Unicum, Ungarns Kräuterlikör, mit Verkostung.
+450|Verkostung nur für Volljährige.
+451|Unicum
+452|Gassen mit niedrigen Häusern ab dem Dreifaltigkeitsplatz.
+453|Weiter bis zur Nordmauer.
+454|Die Prachtstraße vom Oktogon bis zum Heldenplatz.
+455|Den Blick nach oben zu den Fassaden richten.
+456|Synagogen, Wandbilder und Höfe rund um den Klauzál-Platz.
+457|Halten Sie nach den großen Wandbildern Ausschau.
+458|Ruinen, Gärten und Brunnen von einem Ende der Insel zum anderen.
+459|Zum Abschluss in den Japanischen Garten.
+460|Ein Künstlerstädtchen mit bunten Gassen am Donauufer.
+461|Erreichbar mit der Vorortbahn oder dem Schiff.
+462|Barocke Weinstadt mit Burg und Minarett.
+463|Probieren Sie den Wein Stierblut.
+464|Die größte Basilika des Landes über der Donau.
+465|Von der Kuppel sieht man die Slowakei.
+466|Ein Dorf mit traditionellen Häusern, das zum Welterbe gehört.
+467|Zu Ostern gibt es Volksfeste.
+468|Eine kleine, ruhige Stadt mit Barockplatz am Fluss.
+469|Mit dem Zug nicht weit.
+470|Die Lieblingsresidenz der Kaiserin Sisi.
+471|Die Gärten werden separat besichtigt.
+472|Eine Burg auf der Höhe mit der besten Aussicht auf das Donauknie.
+473|Hinauf geht es mit Auto, Bus oder zu Fuß.
+474|Ein großes Barockschloss mit Bibliothek am Plattensee.
+475|Lange Anfahrt: besser früh starten.
+476|Festetics
+477|Plattensee
+478|Die Festung, berühmt für ihren Widerstand gegen die Osmanen.
+479|Mit den Weinkellern kombinieren.
+480|Ungarns großer See mit Uferpromenade und Segelbooten.
+481|Im Sommer unbedingt reservieren.
+482|Ein Dorf gegenüber von Visegrád mit Radwegen am Fluss.
+483|Ideal zum Radfahren.
+484|Eine tausendjährige Benediktinerabtei mit Bibliothek und Weinbergen.
+485|Führungen vorab prüfen.
+486|Ein unterirdischer See, den man per Boot erkundet.
+487|Wartezeit einplanen.
+488|Schiff vom Zentrum zum Künstlerstädtchen.
+489|Im Winter gibt es meist weniger Abfahrten.
+490|Bauernhäuser aus dem ganzen Land.
+491|Mit dem Bus ab Szentendre erreichbar.
+492|Skanzen
+493|Organisierter Ausflug nach Szentendre, Visegrád und Esztergom.
+494|Fragen Sie, ob Essen und ein spanischsprachiger Guide inklusive sind.
+495|Geführter Tagesausflug an das Nordufer des Sees.
+496|Am besten im Sommer.
+497|Die slowakische Hauptstadt, eine kurze Zugfahrt entfernt, auch als organisierter Ausflug.
+498|Bratislava
+499|Modernes Hostel im jüdischen Viertel.
+500|Auf Zimmer mit Schließfach achten.
+501|Großes, sauberes Hostel nur wenige Schritte vom Nachtleben.
+502|Ideal für Reisende, die gern ausgehen.
+503|Kleines Partyhostel mit Aktivitäten.
+504|Hostel am Oktogon-Platz.
+505|Schlichtes, zentrales Kettenhotel.
+506|Guter Ausgangspunkt, alles in der Nähe.
+507|Hotel am Stadtwäldchen.
+508|Nahe der historischen Metro.
+509|Kleine, günstige Zimmer.
+510|Jedes Extra kostet separat.
+511|Kiezhotel mit Kochnische in mehreren Zimmern.
+512|Liegt in Buda, mit Straßenbahnen in der Nähe.
+513|Buda
+514|Kettenhotel mitten im Zentrum, nahe dem Nationalmuseum.
+515|Nur wenige Straßen von der Zentralen Markthalle.
+516|Boutiquehotel nahe dem Parlament.
+517|Frag nach einem Zimmer zum Innenhof.
+518|Hotel am Budaer Ufer mit Blick aufs Parlament.
+519|Buche Flussblick.
+520|Komfortables Hotel nur wenige Schritte von der Oper.
+521|komfortabel
+522|Hotel mit Thermalbädern gegenüber der Margareteninsel.
+523|Spa-Zugang je nach Tarif inklusive.
+524|Hotel im Burgviertel mit mittelalterlichen Ruinen.
+525|Abends ist es im Viertel sehr ruhig.
+526|Ein Jugendstilpalast gegenüber der Kettenbrücke.
+527|Die Lobby lohnt einen Blick, auch ohne Übernachtung.
+528|Grandhotel mit historischem Spa.
+529|Das Spa separat buchen.
+530|Renovierter Palast an der Elisabethbrücke.
+531|Mit Rooftop-Bar.
+532|Hotel in einer Passage mit Glaskuppel.
+533|Schau dir die Passage an, auch ohne Übernachtung.
+534|Die große Markthalle aus Eisen und Ziegeln, mit Paprika und Kunsthandwerk.
+535|Die bekannteste Fußgängerzone im Zentrum.
+536|Bunter Stadtteilmarkt.
+537|Günstiger als im Zentrum.
+538|Markthalle mit Essensständen.
+539|Gut zum Mittagessen.
+540|Riesiger Antikmarkt am Stadtrand.
+541|Geh am Samstag früh hin.
+542|Stadtteilmarkt an der Metro Széll Kálmán.
+543|Probier Lángos an den Ständen.
+544|Ungarns berühmtestes handbemaltes Porzellan.
+545|Bitte um eine reisefeste Verpackung.
+546|Ungarisches Designermodelabel.
+547|Die Kollektionen wechseln je nach Saison.
+548|Luxusboutique an der eleganten Prachtstraße.
+549|In der Gegend ballen sich Luxusmarken.
+550|Keramik aus Pécs, berühmt für ihren irisierenden Glanz.
+551|Ein klassisches Geschenk.
+552|Pralinen und Marzipan zum Mitnehmen.
+553|Beim Transport auf Hitze achten.
+554|Weinhandlung mit gut ausgewählten ungarischen Weinen.
+555|Frag nach einem Tokaji.
+556|Hof mit Werkstätten lokaler Designer.
+557|Geh hoch und schlendere über die Balkone.
+558|Laden für zeitgenössisches ungarisches Design.
+559|Schöne, ausgefallene Souvenirs.
+560|Die Buchhandlung der Schriftsteller an der Andrássy.
+561|Mit Büchern in anderen Sprachen.
+562|Buchhandlung
+563|Ein ABC, der ungarische Tante-Emma-Laden.
+564|Praktisch für Wasser und Kleinigkeiten.
+565|ABC
+566|élelmiszer
+567|Lebensmittelladen der ungarischen Kette CBA.
+568|Praktisch vor dem Spaziergang über die Prachtstraße.
+569|CBA
+570|Ein kleiner Tesco an der Metro.
+571|Meist lange geöffnet.
+572|Tesco
+573|Spar-Minimarkt auf der Budaer Seite.
+574|Praktisch nahe der Margaretenbrücke.
+575|Spar
+576|Ein kleiner Tesco in Újlipótváros.
+577|Gut vor dem Ausflug auf die Insel.
+578|Supermarkt der Kette Spar an der Prachtstraße.
+579|Bring eine Tasche mit: Tüten kosten extra.
+580|Supermarkt im jüdischen Viertel.
+581|Supermarkt an der Metrostation.
+582|Sehr praktisch gelegen.
+583|Günstiger Supermarkt mitten im Zentrum.
+584|Gut für Vorräte.
+585|Lidl
+586|Günstiger Supermarkt auf der Budaer Seite.
+587|Nahe der Station Batthyány.
+588|Günstiger Supermarkt neben der Zentralen Markthalle.
+589|Zahlung mit Karte oder bar.
+590|Aldi
+591|Günstiger Supermarkt im Zentrum.
+592|Praktisch für Proviant.
+593|Ein kleiner Supermarkt in der Tárnok utca.
+594|Der einzige praktische im Burgviertel.
+595|Príma
+596|Die berühmtesten Thermalbecken der Stadt unter freiem Himmel.
+597|Badelatschen und Handtuch mitbringen oder leihen.
+598|Széchenyi
+599|Türkisches Bad aus dem 16. Jahrhundert mit Dachpool.
+600|An manchen Tagen ist der türkische Bereich nur für ein Geschlecht.
+601|Ein Bad, das vor allem Einheimische besuchen.
+602|Ruhiger als Széchenyi.
+603|Thermalbecken in einem restaurierten alten türkischen Bad.
+604|Die Besucherzahl ist meist begrenzt.
+605|Ein kleines, günstiges Thermalbad im Viertel.
+606|Kaum Touristen.
+607|Therme und Pool in einem Park in Zugló.
+608|Am besten bei Hitze.
+609|Riesiges Freibad auf der Margareteninsel.
+610|Schwimmbecken auf der Insel.
+611|Badekappe Pflicht.
+612|Das Schwimmzentrum der Weltmeisterschaften.
+613|Prüfe die Schwimmzeiten.
+614|Überdachter Wasserpark mit Rutschen im Norden.
+615|Etwas weit draußen: Nimm den Bus.
+616|Das Nationalstadion mit Fußball und großen Konzerten.
+617|Tickets auf der offiziellen Website.
+618|Puskás
+619|Stadion von Ferencváros.
+620|Die Stimmung ist sehr intensiv.
+621|Ferencváros
+622|Halle für Handball, Basketball und Konzerte.
+623|Schau, was an deinem Termin läuft.
+624|Stadion des Vereins MTK.
+625|Lokale Spiele ohne großes Gedränge.
+626|MTK
+627|Gummibahn rund um die Insel.
+628|Eine Runde von etwa fünf Kilometern.
+629|Wälder und Aussichtspunkte in den Hügeln.
+630|Schuhe mit gutem Profil tragen.
+631|Ein Park auf einer Halbinsel mit Strand und Sport.
+632|Ideal im Sommer.
+633|Große Eisbahn im Freien neben der Burg Vajdahunyad.
+634|Nur im Winter.
+635|Oper und Ballett in einem vergoldeten Haus an der Andrássy.
+636|Früh buchen und gepflegt kleiden.
+637|Großer Konzertsaal mit exzellenter Akustik.
+638|Konzerte in einem Jugendstilsaal.
+639|Tagsüber zu besichtigen.
+640|Konzert- und Ausstellungshaus am Fluss.
+641|Die Terrasse bietet eine schöne Aussicht.
+642|Orgelkonzerte in der Basilika.
+643|Aufführungen im Theater an der Donau.
+644|Traditionstheater mit schönem Saal.
+645|Schau, welches Musical gerade läuft.
+646|Das Haus der Operette und des Musicals.
+647|Viele Aufführungen haben Übertitel.
+648|Das zweite Opernhaus der Stadt.
+649|Prüfe, ob Vorstellungen stattfinden.
+650|Ein Kino mit Saal im maurischen Stil.
+651|Achte auf Originalfassungen.
+652|Programmkino im Zentrum.
+653|Oft gibt es Filmreihen.
+654|Programmkino
+655|Säle für Autorenkino.
+656|Fassungen mit ungarischen Untertiteln.
+657|Historisches Kino an einem Platz.
+658|Erinnert an die Kämpfe von 1956.
+659|Alter Zoo mit Jugendstilbauten.
+660|Fester Zirkus neben dem Park.
+661|Aquarium mit Haitunnel.
+662|Ideal für Regentage.
+663|Räume mit optischen Illusionen für Fotos.
+664|Ein kurzer Besuch reicht.
+665|Hunderte Spielautomaten in einem Keller.
+666|Spielen ist im Eintritt inbegriffen.
+667|Interaktives Wissenschaftsmuseum.
+668|Brunnen, der im Takt der Musik tanzt.
+669|In der warmen Jahreszeit in Betrieb.
+670|Riesige Spielgeräte für Kinder im Park.
+671|Es gibt Schatten und Bänke.
+672|Marktstände, warmes Essen und Lichter auf dem Platz.
+673|Nur im Dezember.
+674|Ruhige Gassen und beleuchtete Aussichtspunkte über Pest.
+675|Mit dem Bus oder zu Fuß hinauf.
+676|Touren und Erlebnisse
+677|Hostels, Pensionen und Hotels
+678|Gut angebunden und etwas günstiger.
+679|Alles zu Fuß; die teuerste Gegend.
+680|Jüdisches Viertel
+681|Als Tagesausflug oder mit einer Übernachtung.
+682|Das Wichtigste, wenn du nur einen Tag hast.
+683|Tag 1 · Vormittag
+684|Tag 1 · Nachmittag
+685|Tag 1 · Abend
+686|Tag 2 · Vormittag
+687|Tag 2 · Nachmittag
+688|Tag 3 · Vormittag
+689|Tag 3 · Nachmittag
+690|Tag 3 · Abend
+691|Das Beste, ohne für Eintritte zu zahlen.
+692|Ein Tag für Kinder.
+693|Tickets und Pässe
+694|Entwerten
+695|Metro
+696|Vier Linien
+697|Straßenbahnen und Busse
+698|Flughafen
+699|Mit dem Rad und zu Fuß
+700|Leihräder
+701|Notruf (europaweite Nummer)
+702|Polizei
+703|Rettungsdienst
+704|Am häufigsten: Taschendiebe
+705|Trag den Rucksack vorne und lass das Handy nicht auf dem Tisch liegen.
+706|Nur das Nötigste für den Tag mitnehmen; den Pass in der Unterkunft lassen.
+707|Bei Diebstahl Anzeige bei der Polizei erstatten: Die Versicherung verlangt sie.
+708|Mit einer Versicherung reisen, die ärztliche Behandlung abdeckt.
+709|Geldautomaten
+710|Was mitnehmen
+711|Gerichte der Stadt
+712|Tickets und Reservierungen
+713|Oper und Konzerte
+714|Parlament
+715|Klima und Wasser
+716|Sommer
+717|Heiß, mit Gewittern.
+718|Winter
+719|230 V, Steckertypen C und F.
+720|Rechtsverkehr
+721|Wie in Argentinien.
+722|Keine Station in der Nähe: besser zu Fuß, mit Bus oder Straßenbahn
+723|Offizielle Website des Flughafens
+724|Heb Geld an Bankautomaten ab: Freistehende Automaten in Touristengegenden verlangen mehr.
+725|Tickets, Pässe und wie du dich bewegst
+726|Metrolinien
+727|Tickets, Metro, Taxis
+728|Sixt
+729|Europcar
+730|Hertz
+731|Avis
+732|Wenn Ihr Führerschein nicht aus der EU ist, nehmen Sie auch den Internationalen Führerschein mit.
+733|Es herrscht Rechtsverkehr. Auf Autobahnen braucht man eine Vignette: Prüfe, ob das Auto eine hat.
+734|In vielen Bezirken ist das Parken auf der Straße gebührenpflichtig.
+735|Die offizielle Nahverkehrs-App: Routen, Tickets und Störungsmeldungen.
+736|Autos mit Fahrer. Sie sehen den Preis vor der Bestellung.
+737|Zum Essen
+738|Restaurantreservierungen, manchmal mit Rabatt.
+739|Essenslieferung.
+740|Zum Übersetzen
+741|Um mit Menschen zu sprechen, die deine Sprache nicht sprechen: übersetzt, was du sagst, Texte und Schilder mit der Kamera.
+742|⭐ Highlights der Woche. Prüf vor dem Hingehen die Seite.
+743|Um die Rechnung zu bitten
+744|💳 Bezahlen und Trinkgeld
+745|🎫 So bezahlt man U-Bahn und Straßenbahn
+746|Touristeninformation
+747|Krankenhäuser
+748|Konsulate
+749|Flughäfen und Bahnhöfe
+750|Botschaft von Argentinien
+751|Botschaft von Brasilien
+752|Botschaft von Chile
+753|Botschaft von Kolumbien
+754|Formalitäten und konsularische Hilfe.
+755|Botschaft von Peru
+756|Botschaft von Mexiko
+757|Botschaft von Spanien
+758|Französische Botschaft
+759|Deutsche Botschaft
+760|Botschaft von Italien
+761|Botschaft der Vereinigten Staaten
+762|Britische Botschaft
+763|Botschaft von Kanada
+764|Japanische Botschaft
+765|Portugiesische Botschaft
+766|Notruf: 112
+767|Europaweite Notrufnummer.
+768|Apotheken auf der Karte
+769|Lebensmittelladen
+770|Kiosk
+771|Heißes Wasser
+772|Museumsfan
+773|Geschichtsmuseen
+774|Historische Cafés
+775|Steckdosenadapter Typ F (230 V)
+776|Eine Reise-eSIM kaufen oder Roaming aktivieren
+777|Diesen Guide vor der Abreise herunterladen
+778|Ticket oder Netzkarte kaufen und entwerten
+779|Klassiker der Stadt
+780|Aussichtspunkte
+781|Musik
+782|Oper und Musik
+783|Tagesausflüge
+784|Lebensmittelladen
+785|Ab Mitte November
+786|Weihnachtsmärkte
+787|Wörter, die du sehen wirst
+788|Eingang und Ausgang.
+789|Geöffnet und geschlossen.
+790|Lebensmittelladen im Viertel.
+791|Apotheke.
+792|Reise mit einer Versicherung, die ärztliche Behandlung im Ausland abdeckt.
+793|Der Führer enthält geprüfte Orte, jeder auf der Karte verortet.
+794|Wir verwenden Stufen ($ bis $$$$) statt Beträge, weil sich die Preise oft ändern. An vielen Orten ist die Stufe eine Schätzung, und das wird angegeben.
+795|Kirchen
+796|Basilika
+797|Kuppel
+798|Kommen Sie früh, um ihn mit weniger Menschen zu sehen.
+799|Gotik
+800|Burg
+801|alte Kirche
+802|Otto Wagner
+803|Architektur und Denkmäler
+804|neugotisch
+805|Kunstmuseen
+806|zeitgenössisch
+807|Bunker
+808|Kalter Krieg
+809|Wohnhäuser und Gedenken
+810|Weit vom Zentrum entfernt: Planen Sie die Anfahrt ein.
+811|Parks und Gärten
+812|Ideal mit Kindern.
+813|botanisch
+814|Reservier vorher.
+815|Oper
+816|Michelin
+817|Reserviere vor der Reise.
+818|Bahnhof
+819|Abends reservieren.
+820|Naher Osten
+821|Thailändisch
+822|Süßes und Eissalons
+823|Ein gutes Mitbringsel.
+824|Gegessen wird auf dem Gehweg.
+825|Nimm einen Ausweis mit.
+826|Bars und Dachterrassen
+827|Reservierung empfohlen.
+828|Reservieren Sie einen Tisch nahe der Bühne.
+829|Sieh dir das Programm an.
+830|Elektro
+831|Voll wird es erst spät.
+832|Craft-Bier
+833|Abendspaziergänge
+834|Straßenbahn
+835|Führungen
+836|Eine gute Wahl mit Kindern.
+837|zu Fuß
+838|Orte und Städte
+839|Burgen und Paläste
+840|Sisi
+841|Abtei
+842|Organisierte Ausflüge
+843|Ausflug
+844|Ausweis mitnehmen: es geht über die Grenze.
+845|Slowakei
+846|Hostels
+847|Nichts für Ruhesuchende.
+848|Sehr gut angebunden.
+849|Pensionen und einfache Hotels
+850|Hotels
+851|Gutes Frühstück.
+852|Luxushotels
+853|Märkte und Straßen
+854|Sonntags meist geschlossen.
+855|Vergleiche vor dem Kauf die Preise.
+856|Traditionsgeschäfte
+857|Keramik
+858|Es gibt Fertiggerichte zum Mitnehmen.
+859|Schwimmbäder
+860|Nur in der warmen Jahreszeit.
+861|Schwimmen
+862|Wasserpark
+863|Stadien
+864|Schau ins Programm.
+865|Komm früher, um den Platz auszusuchen.
+866|Orgel
+867|klassische Musik
+868|Theater
+869|Es gibt Vorstellungen mit Übertiteln.
+870|Kinos
+871|Arthouse-Kino
+872|Parks und Vergnügen
+873|Plane einen halben Tag ein.
+874|Toll mit Kindern.

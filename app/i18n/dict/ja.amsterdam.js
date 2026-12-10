@@ -674,7 +674,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un hostel en un viejo laboratorio, en Noord, a un ferry gratis del centro.": "ノールトの旧研究所のホステル。中心から無料フェリーで。",
 "El ferry funciona toda la noche.": "フェリーは一晩中運航。",
 "Un hostel muy conocido, a pasos de la estación central, con bar y ambiente de fiesta.": "中央駅から数歩の有名ホステル。バーがありパーティーの雰囲気。",
-"No es para quien busca silencio.": "静けさを求める人には向かない。",
 "Un hostel dentro del Vondelpark, a pasos de los museos.": "フォンデル公園の中のホステル。美術館まですぐ。",
 "Ideal para familias y gente que viaja sola.": "家族連れや一人旅に。",
 "Una vieja fábrica de diamantes convertida en hotel, al lado del mercado Albert Cuyp.": "アルバート・カイプ市場の隣、旧ダイヤモンド工場を改装したホテル。",

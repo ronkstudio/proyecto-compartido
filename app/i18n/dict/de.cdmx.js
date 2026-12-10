@@ -167,7 +167,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Museo de arte contemporáneo de la Fundación Jumex, abierto en 2013.": "Museum für zeitgenössische Kunst der Jumex-Stiftung, 2013 eröffnet.",
 "Está al lado del Soumaya: hacé los dos juntos.": "Es liegt neben dem Soumaya: Mach beide zusammen.",
 "Colecciones de la biodiversidad de México y del planeta, en la segunda sección de Chapultepec.": "Sammlungen zur Artenvielfalt Mexikos und der Erde im zweiten Abschnitt von Chapultepec.",
-"Buena opción con chicos.": "Eine gute Wahl mit Kindern.",
 "Colonia con embajadas, hoteles, restaurantes y tiendas de lujo, y calles con nombres de pensadores.": "Viertel mit Botschaften, Hotels, Restaurants und Luxusgeschäften, dessen Straßen nach Denkern benannt sind.",
 "Caminá la avenida Masaryk y el Parque Lincoln.": "Spazier über die Avenida Masaryk und durch den Parque Lincoln.",
 "La columna sobre Reforma inaugurada en 1910 para el centenario de la Independencia.": "Die Säule an der Reforma, 1910 zum hundertsten Jahrestag der Unabhängigkeit eingeweiht.",

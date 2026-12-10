@@ -161,7 +161,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Guarda las obras originales de la catedral, con piezas de Donatello y Michelangelo.": "大聖堂のオリジナル作品を所蔵し、DonatelloやMichelangeloの作品もあります。",
 "Suele estar mucho más tranquilo que la catedral.": "大聖堂よりずっと空いていることが多いです。",
 "La plaza que reúne la catedral, el campanario y el bautisterio.": "大聖堂、鐘楼、洗礼堂が集まる広場。",
-"Andá temprano para verla con menos gente.": "人の少ない早い時間に行きましょう。",
 "La plaza del Palazzo Vecchio, con la Loggia dei Lanzi y esculturas al aire libre.": "Palazzo Vecchioの広場。Loggia dei Lanziと野外彫刻があります。",
 "La copia del David está frente al palacio.": "ダビデ像のレプリカは宮殿の正面にあります。",
 "El puente más antiguo de la ciudad, con joyerías a los dos lados.": "両側に宝飾店が並ぶ、街で最も古い橋。",

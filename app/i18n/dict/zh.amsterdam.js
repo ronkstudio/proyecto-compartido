@@ -674,7 +674,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un hostel en un viejo laboratorio, en Noord, a un ferry gratis del centro.": "北区旧实验室改建的青旅，从市中心坐免费渡轮即达。",
 "El ferry funciona toda la noche.": "渡轮通宵运行。",
 "Un hostel muy conocido, a pasos de la estación central, con bar y ambiente de fiesta.": "离中央车站几步之遥的知名青旅，有酒吧，派对氛围浓。",
-"No es para quien busca silencio.": "不适合想要安静的人。",
 "Un hostel dentro del Vondelpark, a pasos de los museos.": "冯德尔公园里的青旅，离博物馆几步路。",
 "Ideal para familias y gente que viaja sola.": "适合家庭和独自旅行的人。",
 "Una vieja fábrica de diamantes convertida en hotel, al lado del mercado Albert Cuyp.": "阿尔伯特·奎普市场旁由旧钻石工厂改建的酒店。",

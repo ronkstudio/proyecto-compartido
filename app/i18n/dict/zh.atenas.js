@@ -618,7 +618,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Parque frente al mar en Paleo Faliro, con juegos para chicos y senderos para caminar o andar en bici.": "位于Paleo Faliro的海滨公园，设有儿童游乐设施以及步行和骑行道。",
 "Combinalo con un paseo por la marina de Flisvos.": "可顺道到Flisvos游艇码头散步。",
 "Un gran jardín botánico en Haidari, con mucha flora griega.": "位于Haidari的大型植物园，有丰富的希腊植物。",
-"Queda lejos del centro: calculá el viaje.": "离市中心较远，请计算好路程时间。",
 "Visita al museo del Observatorio Nacional y, si el cielo ayuda, observación con telescopio.": "参观国家天文台博物馆，天气允许时还可用望远镜观测。",
 "Hay turnos en griego y en inglés: reservá antes.": "设有希腊语和英语场次，请提前预约。",
 "El centro de visitantes del Observatorio Nacional en el monte Penteli.": "位于Penteli山的国家天文台游客中心。",

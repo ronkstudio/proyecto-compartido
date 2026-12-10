@@ -161,7 +161,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Guarda las obras originales de la catedral, con piezas de Donatello y Michelangelo.": "收藏大教堂的原作，包括 Donatello 和 Michelangelo 的作品。",
 "Suele estar mucho más tranquilo que la catedral.": "通常比大教堂清静得多。",
 "La plaza que reúne la catedral, el campanario y el bautisterio.": "汇集大教堂、钟楼和洗礼堂的广场。",
-"Andá temprano para verla con menos gente.": "趁早前往，人会少一些。",
 "La plaza del Palazzo Vecchio, con la Loggia dei Lanzi y esculturas al aire libre.": "Palazzo Vecchio 所在的广场，有 Loggia dei Lanzi 和露天雕塑。",
 "La copia del David está frente al palacio.": "大卫像的复制品就立在宫殿前。",
 "El puente más antiguo de la ciudad, con joyerías a los dos lados.": "城中最古老的桥，两侧是珠宝店。",

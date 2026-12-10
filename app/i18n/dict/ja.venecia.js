@@ -623,7 +623,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Mirá el programa en la web de La Fenice.": "La Fenice の公式サイトで演目を確認しましょう。",
 "El teatro de prosa de la ciudad.": "街の演劇専門劇場。",
 "Conciertos de música barroca en una iglesia.": "教会で開かれるバロック音楽のコンサート。",
-"Llegá antes para elegir lugar.": "早めに行って席を選びましょう。",
 "Ópera dentro de un palacio sobre el Gran Canal, sala por sala.": "大運河沿いの宮殿で、部屋を移りながら楽しむオペラ。",
 "Cupo muy chico: reservá.": "定員がとても少ないので予約を。",
 "Un teatro muy chico en un antiguo taller.": "旧工房を利用したごく小さな劇場。",

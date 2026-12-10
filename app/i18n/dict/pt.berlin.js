@@ -207,7 +207,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un sábado al año, decenas de museos abren hasta la madrugada con una sola entrada.": "Um sábado por ano, dezenas de museus abrem até a madrugada com um único ingresso.",
 "Maratón de Berlín": "Maratona de Berlim",
 "Una de las maratones más rápidas del mundo; hay cortes de tránsito ese domingo.": "Uma das maratonas mais rápidas do mundo; há bloqueios de trânsito nesse domingo.",
-"3 de octubre": "3 de outubro",
 "Día de la Unidad Alemana": "Dia da Unidade Alemã",
 "Feriado nacional: comercios cerrados y festejos cerca de la Puerta de Brandeburgo.": "Feriado nacional: comércio fechado e festejos perto do Portão de Brandemburgo.",
 "Festival de las Luces": "Festival das Luzes",

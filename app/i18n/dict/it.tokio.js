@@ -247,7 +247,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Del mar a la barra": "Dal mare al bancone",
 "Una noche en un yokocho": "Una serata in uno yokocho",
 "Yokocho y bares chicos": "Yokocho e piccoli bar",
-"Agua caliente": "Acqua calda",
 "Un onsen o baño público": "Un onsen o un bagno pubblico",
 "Onsen y baños": "Onsen e bagni",
 "Otaku": "Otaku",

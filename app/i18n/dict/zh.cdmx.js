@@ -167,7 +167,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Museo de arte contemporáneo de la Fundación Jumex, abierto en 2013.": "胡梅克斯（Jumex）基金会的当代艺术博物馆，2013年开放。",
 "Está al lado del Soumaya: hacé los dos juntos.": "就在索玛雅博物馆（Soumaya）旁边：两处一起逛。",
 "Colecciones de la biodiversidad de México y del planeta, en la segunda sección de Chapultepec.": "展示墨西哥及全球生物多样性的藏品，位于查普尔特佩克第二区。",
-"Buena opción con chicos.": "带孩子的好去处。",
 "Colonia con embajadas, hoteles, restaurantes y tiendas de lujo, y calles con nombres de pensadores.": "聚集使馆、酒店、餐厅和奢侈品店的街区，街道以思想家命名。",
 "Caminá la avenida Masaryk y el Parque Lincoln.": "逛逛马萨里克大道和林肯公园。",
 "La columna sobre Reforma inaugurada en 1910 para el centenario de la Independencia.": "改革大道上的纪念柱，1910年为纪念独立一百周年而落成。",

@@ -161,7 +161,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Guarda las obras originales de la catedral, con piezas de Donatello y Michelangelo.": "Holds the cathedral's original works, with pieces by Donatello and Michelangelo.",
 "Suele estar mucho más tranquilo que la catedral.": "It's usually much quieter than the cathedral.",
 "La plaza que reúne la catedral, el campanario y el bautisterio.": "The square that brings together the cathedral, the bell tower and the baptistery.",
-"Andá temprano para verla con menos gente.": "Go early to see it with fewer people.",
 "La plaza del Palazzo Vecchio, con la Loggia dei Lanzi y esculturas al aire libre.": "The square of Palazzo Vecchio, with the Loggia dei Lanzi and open-air sculptures.",
 "La copia del David está frente al palacio.": "The copy of the David stands in front of the palace.",
 "El puente más antiguo de la ciudad, con joyerías a los dos lados.": "The city's oldest bridge, with jewellery shops on both sides.",

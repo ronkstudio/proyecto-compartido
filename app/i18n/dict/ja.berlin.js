@@ -207,7 +207,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un sábado al año, decenas de museos abren hasta la madrugada con una sola entrada.": "年に一度の土曜日、数十の博物館が1枚のチケットで深夜まで開館します。",
 "Maratón de Berlín": "ベルリンマラソン",
 "Una de las maratones más rápidas del mundo; hay cortes de tránsito ese domingo.": "世界有数の高速マラソン。当日の日曜は交通規制があります。",
-"3 de octubre": "10月3日",
 "Día de la Unidad Alemana": "ドイツ統一の日",
 "Feriado nacional: comercios cerrados y festejos cerca de la Puerta de Brandeburgo.": "国の祝日：商店は休みで、ブランデンブルク門の近くで祝賀行事があります。",
 "Festival de las Luces": "光の祭典",
