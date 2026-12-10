@@ -330,7 +330,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Café para sentarse en pleno Barrio Italia.": "Caffè dove sedersi in pieno Barrio Italia.",
 "Combinalo con las tiendas.": "Abbinalo ai negozi.",
 "Panadería francesa con mesas.": "Panetteria francese con tavoli.",
-"Buen desayuno.": "Buona colazione.",
 "Alta cocina y especiales": "Alta cucina e locali speciali",
 "Restaurante de alta cocina que trabaja con productos de todo Chile.": "Ristorante di alta cucina che lavora con prodotti di tutto il Cile.",
 "Cebichería peruana de nivel alto en Nueva Costanera.": "Cebichería peruviana di alto livello in Nueva Costanera.",

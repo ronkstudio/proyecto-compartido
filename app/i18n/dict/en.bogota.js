@@ -126,7 +126,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Fresco todo el año, entre 7 y 20 °C. Puede hacer sol, llover y refrescar en el mismo día.": "Cool all year round, between 7 and 20 °C. It can be sunny, rainy and chilly on the same day.",
 "Temporadas secas": "Dry seasons",
 "Diciembre a marzo y julio a agosto suelen ser más secos.": "December to March and July to August are usually drier.",
-"Qué llevar": "What to bring",
 "Abrigo liviano, campera impermeable y protector solar: el sol es fuerte por la altura.": "A light coat, a waterproof jacket and sunscreen: the sun is strong because of the altitude.",
 "110 V. Enchufes tipo A y B (patas planas): si venís de la Argentina, llevá adaptador.": "110 V. Type A and B sockets (flat pins): if you're coming from Argentina, bring an adapter.",
 "El agua de la canilla de Bogotá es potable.": "Tap water in Bogotá is safe to drink.",

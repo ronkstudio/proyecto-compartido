@@ -330,7 +330,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Café para sentarse en pleno Barrio Italia.": "Barrio Italia の真ん中で座ってくつろげるカフェ。",
 "Combinalo con las tiendas.": "ショップ巡りと組み合わせて。",
 "Panadería francesa con mesas.": "テーブル席のあるフレンチベーカリー。",
-"Buen desayuno.": "朝食がおいしい。",
 "Alta cocina y especiales": "高級料理と特別な店",
 "Restaurante de alta cocina que trabaja con productos de todo Chile.": "チリ全土の食材を使う高級レストラン。",
 "Cebichería peruana de nivel alto en Nueva Costanera.": "Nueva Costanera にある高級ペルー風セビーチェ店。",

@@ -563,7 +563,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Cadena de supermercados muy ligada a la comunidad cubana.": "Chaîne de supermarchés très liée à la communauté cubaine.",
 "Buscá los productos de la isla.": "Cherchez les produits de l'île.",
 "Uno de los centros comerciales más grandes de Estados Unidos.": "L'un des plus grands centres commerciaux des États-Unis.",
-"Reservá medio día.": "Prévoyez une demi-journée.",
 "Centro comercial de outlets cerca del aeropuerto.": "Centre commercial d'outlets près de l'aéroport.",
 "Preguntá en informes por los descuentos para visitantes.": "Demandez à l'accueil les réductions pour les visiteurs.",
 "Un enorme outlet en Sunrise, al norte.": "Un immense outlet à Sunrise, au nord.",

@@ -618,7 +618,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Parque frente al mar en Paleo Faliro, con juegos para chicos y senderos para caminar o andar en bici.": "Paleo Faliroの海辺の公園。子ども向け遊具と、散歩やサイクリング向けの小道があります。",
 "Combinalo con un paseo por la marina de Flisvos.": "Flisvosマリーナの散策と組み合わせましょう。",
 "Un gran jardín botánico en Haidari, con mucha flora griega.": "ギリシャの植物が豊富な、Haidariの大きな植物園。",
-"Queda lejos del centro: calculá el viaje.": "中心部から遠いので、移動時間を見込んでおきましょう。",
 "Visita al museo del Observatorio Nacional y, si el cielo ayuda, observación con telescopio.": "国立天文台の博物館を見学し、空の条件が良ければ望遠鏡で観測します。",
 "Hay turnos en griego y en inglés: reservá antes.": "ギリシャ語と英語の回があります。事前に予約を。",
 "El centro de visitantes del Observatorio Nacional en el monte Penteli.": "Penteli山にある国立天文台のビジターセンター。",

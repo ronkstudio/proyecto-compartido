@@ -57,6 +57,8 @@ window.GUIA_CIUDADES = [
     files: ["praga", "praga-coords", "praga-extra", "praga-zones", "praga-lugares", "praga-hoy", "praga-local"] },
   { id: "viena", name: "Viena", country: "Austria", flag: "🇦🇹", letra: "Spectral:wght@600;700",
     files: ["viena", "viena-coords", "viena-extra", "viena-zones", "viena-lugares", "viena-hoy", "viena-local"] },
+  { id: "budapest", name: "Budapest", country: "Hungría", flag: "🇭🇺", letra: "Philosopher:wght@700",
+    files: ["budapest", "budapest-coords", "budapest-extra", "budapest-zones", "budapest-lugares", "budapest-hoy", "budapest-local"] },
   { id: "santiago", name: "Santiago de Chile", country: "Chile", flag: "🇨🇱", letra: "Domine:wght@600;700",
     files: ["santiago", "santiago-coords", "santiago-extra", "santiago-zones", "santiago-lugares", "santiago-hoy", "santiago-local"] },
   { id: "lima", name: "Lima", country: "Perú", flag: "🇵🇪", letra: "Vollkorn:wght@600;700",

@@ -623,7 +623,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Mirá el programa en la web de La Fenice.": "Veja a programação no site do La Fenice.",
 "El teatro de prosa de la ciudad.": "O teatro de prosa da cidade.",
 "Conciertos de música barroca en una iglesia.": "Concertos de música barroca em uma igreja.",
-"Llegá antes para elegir lugar.": "Chegue antes para escolher o lugar.",
 "Ópera dentro de un palacio sobre el Gran Canal, sala por sala.": "Ópera dentro de um palácio no Grande Canal, sala por sala.",
 "Cupo muy chico: reservá.": "Pouquíssimas vagas: reserve.",
 "Un teatro muy chico en un antiguo taller.": "Um teatro bem pequeno em uma antiga oficina.",

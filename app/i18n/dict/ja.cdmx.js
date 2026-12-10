@@ -167,7 +167,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Museo de arte contemporáneo de la Fundación Jumex, abierto en 2013.": "フメックス財団の現代美術館で、2013年に開館しました。",
 "Está al lado del Soumaya: hacé los dos juntos.": "ソウマヤ美術館の隣です。両方まとめて訪れましょう。",
 "Colecciones de la biodiversidad de México y del planeta, en la segunda sección de Chapultepec.": "メキシコと地球の生物多様性に関するコレクションで、チャプルテペック第2区域にあります。",
-"Buena opción con chicos.": "子ども連れにおすすめです。",
 "Colonia con embajadas, hoteles, restaurantes y tiendas de lujo, y calles con nombres de pensadores.": "大使館、ホテル、レストラン、高級店が集まる地区で、通りには思想家の名が付いています。",
 "Caminá la avenida Masaryk y el Parque Lincoln.": "マサリク通りとリンカーン公園を歩いてみましょう。",
 "La columna sobre Reforma inaugurada en 1910 para el centenario de la Independencia.": "レフォルマ通りの記念柱で、独立100周年を記念して1910年に除幕されました。",

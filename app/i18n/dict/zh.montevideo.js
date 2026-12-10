@@ -502,7 +502,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Buena parada para bebidas.": "买饮料的好地方。",
 "Kiosco de Punta Carretas.": "Punta Carretas的小卖亭。",
 "Cerca del shopping.": "靠近购物中心。",
-"Almacén de barrio.": "社区杂货店。",
 "Para lo básico del día.": "购买日常必需品。",
 "Autoservicio chico para comprar rápido.": "适合快速购物的小型自选超市。",
 "Hay varios en la ciudad.": "市内有多家分店。",

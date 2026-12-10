@@ -126,7 +126,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Fresco todo el año, entre 7 y 20 °C. Puede hacer sol, llover y refrescar en el mismo día.": "Das ganze Jahr kühl, zwischen 7 und 20 °C. Sonne, Regen und Kühle am selben Tag sind möglich.",
 "Temporadas secas": "Trockenzeiten",
 "Diciembre a marzo y julio a agosto suelen ser más secos.": "Dezember bis März und Juli bis August sind meist trockener.",
-"Qué llevar": "Was mitnehmen",
 "Abrigo liviano, campera impermeable y protector solar: el sol es fuerte por la altura.": "Eine leichte Jacke, eine Regenjacke und Sonnencreme: Wegen der Höhe ist die Sonne stark.",
 "110 V. Enchufes tipo A y B (patas planas): si venís de la Argentina, llevá adaptador.": "110 V. Steckdosen Typ A und B (flache Stifte): Wenn du aus Argentinien kommst, bring einen Adapter mit.",
 "El agua de la canilla de Bogotá es potable.": "Das Leitungswasser in Bogotá ist trinkbar.",

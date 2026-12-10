@@ -330,7 +330,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Café para sentarse en pleno Barrio Italia.": "A café to sit down in, right in Barrio Italia.",
 "Combinalo con las tiendas.": "Combine it with the shops.",
 "Panadería francesa con mesas.": "French bakery with tables.",
-"Buen desayuno.": "Good breakfast.",
 "Alta cocina y especiales": "Fine dining and special spots",
 "Restaurante de alta cocina que trabaja con productos de todo Chile.": "Fine-dining restaurant working with produce from all over Chile.",
 "Cebichería peruana de nivel alto en Nueva Costanera.": "Upscale Peruvian cebichería on Nueva Costanera.",

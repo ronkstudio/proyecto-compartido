@@ -126,7 +126,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Fresco todo el año, entre 7 y 20 °C. Puede hacer sol, llover y refrescar en el mismo día.": "全年凉爽，7到20°C。同一天里可能出太阳、下雨又变冷。",
 "Temporadas secas": "旱季",
 "Diciembre a marzo y julio a agosto suelen ser más secos.": "十二月到三月、七月到八月通常比较干燥。",
-"Qué llevar": "带什么",
 "Abrigo liviano, campera impermeable y protector solar: el sol es fuerte por la altura.": "轻便外套、防水夹克和防晒霜：因为海拔高，阳光很强。",
 "110 V. Enchufes tipo A y B (patas planas): si venís de la Argentina, llevá adaptador.": "110 V。A型和B型插座（扁脚）：从阿根廷来的话要带转换插头。",
 "El agua de la canilla de Bogotá es potable.": "波哥大的自来水可以直接喝。",

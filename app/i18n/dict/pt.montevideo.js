@@ -502,7 +502,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Buena parada para bebidas.": "Boa parada para bebidas.",
 "Kiosco de Punta Carretas.": "Quiosque de Punta Carretas.",
 "Cerca del shopping.": "Perto do shopping.",
-"Almacén de barrio.": "Mercearia de bairro.",
 "Para lo básico del día.": "Para o básico do dia.",
 "Autoservicio chico para comprar rápido.": "Minimercado de autosserviço para compras rápidas.",
 "Hay varios en la ciudad.": "Há vários pela cidade.",

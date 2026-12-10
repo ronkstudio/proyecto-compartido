@@ -391,6 +391,16 @@
       s += '<g class="a-agua" style="' + D(.4) + '" fill="none" stroke="#8fe3e6" stroke-width="4" stroke-linecap="round"><path d="M-40 262q20-10 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0"/><path d="M-20 280q20-10 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0"/></g>';
       return s;
     },
+    /* Budapest (tarjeta #393): la luna, el Parlamento con su cúpula, el Puente de las Cadenas, el Danubio y el vapor de las termas. */
+    budapest: () => {
+      let s = '<circle class="a-amanece" style="' + D(0) + '" cx="312" cy="68" r="24" fill="#e4f1ee" opacity=".95"/>';
+      s += '<g class="a-sube" style="' + D(.15) + '"><path d="M86 206V156H314V206Z" fill="#efe6da"/>' + [96, 120, 144, 256, 280, 304].map(x => '<path d="M' + (x - 7) + ' 156L' + x + ' 128L' + (x + 7) + ' 156Z" fill="#a5452b"/><path d="M' + x + ' 128v-10" stroke="#efe6da" stroke-width="2"/>').join("") + '</g>';
+      s += '<g class="a-sube" style="' + D(.35) + '"><path d="M168 156V122H232V156Z" fill="#f7f1e8"/><path d="M168 122Q168 84 200 78Q232 84 232 122Z" fill="#a5452b"/><path d="M200 78V56" stroke="#f7f1e8" stroke-width="4"/>' + [108, 132, 156, 180, 204, 228, 252, 276].map(x => '<path d="M' + x + ' 196v-18a6 6 0 0 1 12 0v18Z" fill="#7d5a4a"/>').join("") + '</g>';
+      s += '<g class="a-pop" style="' + D(.65) + '" fill="none" stroke="#cfe6e2"><path d="M-10 236H410" stroke-width="7"/><path d="M-10 196Q50 232 110 190Q200 268 290 190Q350 232 410 196" stroke-width="4"/><path d="M104 244V178h14v66M282 244V178h14v66" stroke-width="7"/></g>';
+      s += '<g class="a-agua" style="' + D(.4) + '" fill="none" stroke="#6fc4bd" stroke-width="4" stroke-linecap="round"><path d="M-40 266q20-10 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0"/><path d="M-20 284q20-10 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0"/></g>';
+      s += [[40, 150, .75], [358, 136, .85]].map(v => '<path class="a-pop" style="' + D(v[2]) + '" d="M' + v[0] + ' ' + v[1] + 'q-12-14 0-28t0-28" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".7"/>').join("");
+      return s;
+    },
     viena: () => {
       let s = '<circle class="a-amanece" style="' + D(0) + '" cx="80" cy="66" r="20" fill="#f6dcd2" opacity=".9"/>';
       s += '<g class="a-sube" style="' + D(.1) + '" stroke="#e8d3cb" stroke-width="5" stroke-linecap="round"><path d="M200 150L160 262M200 150L240 262"/></g>';
@@ -449,6 +459,8 @@
     kualalumpur: '<g fill="#e8486a" stroke="#fff" stroke-width=".6"><ellipse cx="10" cy="5.2" rx="3.4" ry="4.6"/><ellipse cx="14.6" cy="8.5" rx="3.4" ry="4.6" transform="rotate(72 14.6 8.5)"/><ellipse cx="12.8" cy="13.9" rx="3.4" ry="4.6" transform="rotate(144 12.8 13.9)"/><ellipse cx="7.2" cy="13.9" rx="3.4" ry="4.6" transform="rotate(216 7.2 13.9)"/><ellipse cx="5.4" cy="8.5" rx="3.4" ry="4.6" transform="rotate(288 5.4 8.5)"/></g><circle cx="10" cy="10" r="2.4" fill="#ffd1da"/>',
     /* Praga: jarras de cerveza con espuma */
     praga: '<path d="M4 6H14V18Q14 19.5 12.5 19.5H5.5Q4 19.5 4 18Z" fill="#e8a92c" stroke="#fff" stroke-width=".8"/><path d="M14 9Q18.5 9 18.5 12.5Q18.5 16 14 16" fill="none" stroke="#fff" stroke-width="1.6"/><path d="M3 6Q2 3 5 3Q6 .8 8.5 2.4Q11 .6 12.5 2.8Q16 2.4 15 6Q13 7.5 11 6.4Q9 8 7 6.6Q5 7.8 3 6Z" fill="#fff"/><path d="M7 10v6M11 10v6" stroke="#fff3c4" stroke-width="1"/>',
+    /* Budapest: burbujas de las termas */
+    budapest: '<circle cx="10" cy="10" r="8" fill="#9fded7" fill-opacity=".75" stroke="#fff" stroke-width="1.2"/><path d="M6 8Q7 5 10 5" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/>',
     viena: '<ellipse cx="7" cy="18" rx="4.2" ry="3.2" fill="#fff"/><path d="M11 18V3Q17 5 18 10" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/>',
     /* Santiago: copihues, la flor de Chile */
     santiago: '<path d="M10 2Q16 7 15 17Q12.5 14.5 10 18Q7.5 14.5 5 17Q4 7 10 2Z" fill="#d6234a" stroke="#fff" stroke-width=".8"/><path d="M10 2V0M10 7v8" stroke="#fff" stroke-width="1"/>',
@@ -468,7 +480,7 @@
     cancun: '<ellipse cx="11" cy="12" rx="7" ry="6" fill="#3f8f5f" stroke="#0b3b2a" stroke-width=".9"/><circle cx="19" cy="11" r="2.600" fill="#6fbf86" stroke="#0b3b2a" stroke-width=".8"/><path d="M6 8L2 5M15 7l3-3M6 16l-4 3M15 17l3 3" stroke="#3f8f5f" stroke-width="2.400" stroke-linecap="round"/><path d="M8 10l3-2 3 2v4l-3 2-3-2Z" fill="none" stroke="#cdeed8" stroke-width=".8"/>'
   };
   /* Cómo se mueven: "cae" (con gravedad, como monedas tiradas), "sube" (como burbujas) o "explota" (para todos lados). */
-  const MOV = { cancun: "sube", roma: "cae", rio: "sube", amsterdam: "cae", paris: "explota", madrid: "explota", berlin: "explota", caba: "explota", barcelona: "explota", bogota: "explota", lisboa: "cae", tokio: "cae", pekin: "sube", londres: "sube", bangkok: "explota", nuevayork: "cae", estambul: "cae", dubai: "explota", singapur: "explota", seul: "sube", cdmx: "cae", hongkong: "cae", milan: "sube", kualalumpur: "cae", praga: "sube", viena: "sube", santiago: "cae", lima: "cae", montevideo: "sube", miami: "sube", florencia: "sube", venecia: "sube", atenas: "cae", osaka: "cae", sanpablo: "sube" };
+  const MOV = { budapest: "sube", cancun: "sube", roma: "cae", rio: "sube", amsterdam: "cae", paris: "explota", madrid: "explota", berlin: "explota", caba: "explota", barcelona: "explota", bogota: "explota", lisboa: "cae", tokio: "cae", pekin: "sube", londres: "sube", bangkok: "explota", nuevayork: "cae", estambul: "cae", dubai: "explota", singapur: "explota", seul: "sube", cdmx: "cae", hongkong: "cae", milan: "sube", kualalumpur: "cae", praga: "sube", viena: "sube", santiago: "cae", lima: "cae", montevideo: "sube", miami: "sube", florencia: "sube", venecia: "sube", atenas: "cae", osaka: "cae", sanpablo: "sube" };
 
   const nombreCiudad = id => {
     const c = (window.GUIA_CIUDADES || []).find(x => x.id === id);

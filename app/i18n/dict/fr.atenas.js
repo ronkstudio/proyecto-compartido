@@ -618,7 +618,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Parque frente al mar en Paleo Faliro, con juegos para chicos y senderos para caminar o andar en bici.": "Parc en bord de mer à Paleo Faliro, avec aires de jeux et allées pour marcher ou faire du vélo.",
 "Combinalo con un paseo por la marina de Flisvos.": "Combinez-le avec une promenade à la marina de Flisvos.",
 "Un gran jardín botánico en Haidari, con mucha flora griega.": "Un grand jardin botanique à Haidari, riche en flore grecque.",
-"Queda lejos del centro: calculá el viaje.": "C'est loin du centre : prévoyez le temps de trajet.",
 "Visita al museo del Observatorio Nacional y, si el cielo ayuda, observación con telescopio.": "Visite du musée de l'Observatoire national et, si le ciel le permet, observation au télescope.",
 "Hay turnos en griego y en inglés: reservá antes.": "Il y a des créneaux en grec et en anglais : réservez à l'avance.",
 "El centro de visitantes del Observatorio Nacional en el monte Penteli.": "Le centre des visiteurs de l'Observatoire national sur le mont Penteli.",
