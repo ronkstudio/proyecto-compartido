@@ -554,7 +554,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Recorrido con escenas a tamaño real de las culturas del Perú.": "参观路线以真人大小场景展现秘鲁各文化。",
 "Entretiene a chicos y grandes.": "大人小孩都喜欢。",
 "Piletas termales sencillas del valle.": "山谷里的简朴温泉池。",
-"Llevá toalla.": "请带毛巾。",
 "Aguas termales en el Valle Sagrado.": "圣谷中的温泉。",
 "Preguntá cómo llegar en Calca.": "请在Calca打听路线。",
 "Caminatas y visitas": "步行与参观",

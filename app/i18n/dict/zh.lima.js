@@ -327,7 +327,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Sacá el boleto en el puesto del parque.": "在公园内的售票点买票。",
 "Paseos en bicicleta por Miraflores, Barranco y San Isidro.": "骑行游览 Miraflores、Barranco 和 San Isidro。",
 "Un paseo corto en trencito desde el parque de Barranco.": "从 Barranco 公园出发的小火车短途游。",
-"Va bien con chicos.": "适合带孩子。",
 "Caminata libre por los parques sobre el acantilado.": "在悬崖上的公园间自由漫步。",
 "De Miraflores se puede seguir hasta Barranco.": "从 Miraflores 可以一直走到 Barranco。",
 "Comida y cultura": "美食与文化",

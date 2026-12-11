@@ -1,0 +1,769 @@
+1|Orlando
+2|Parks, Seen und Shopping: alles, was du brauchst
+3|Themenparks, Museen, Seen und Gärten
+4|Barbecue, Küchen der Welt, Cafés und Restaurants
+5|Bars, Livemusik und Dinnershows
+6|Boote, Airboats, Ballonfahrten und Spaziergänge
+7|Raumfahrtzentrum, Quellen, Strände und Städtchen
+8|Parkresorts, Hotels und Motels
+9|Outlets, Einkaufszentren, Läden und Supermärkte
+10|Stadien, Golf und Aktivitäten im Freien
+11|Shows, Kinos, Spiele und Spaß mit Kindern
+12|Die Touristenmeile
+13|Attraktionen, Aquarium, Riesenrad, Outlets, SeaWorld und der Park Epic Universe.
+14|Praktisch, um zwischen den Parks zu pendeln.
+15|Universal-Parks
+16|Die Parks Universal Studios und Islands of Adventure, der Wasserpark und CityWalk.
+17|Von den Universal-Hotels geht man zu Fuß oder fährt mit dem Boot zum Park.
+18|Die Disney-Parks
+19|Magic Kingdom, EPCOT, Hollywood Studios, Animal Kingdom und ihre Hotels.
+20|Für alle, die vor allem wegen Disney reisen.
+21|Bummeln und Shopping
+22|Die Promenade von Disney Springs, nahe Hotels, Outlets und die Gegend Lake Buena Vista.
+23|Nahe Disney, mit mehr Preisoptionen.
+24|Restaurants
+25|Die Gegend mit guten Restaurants, Supermärkten und Golf, zwischen den Parks.
+26|Ruhig; ein Auto ist empfehlenswert.
+27|Familienfreundlich und günstig
+28|Südlich von Disney: Motels, Gatorland, Jahrmärkte, Shows und der Ort Celebration.
+29|Meist am günstigsten; ein Auto ist nötig.
+30|Die echte Stadt
+31|Der Lake Eola, Bars, das Dr.-Phillips-Theater und die Arena der Magic.
+32|Für alle, die die Stadt kennenlernen wollen, nicht nur die Parks.
+33|Viertelflair und Museen
+34|Asiatisches Essen, Cafés, Kneipen, Gärten und Museen.
+35|Eher zum Bummeln als zum Übernachten.
+36|Baumreich und mit Seen
+37|Park Avenue, das Morse Museum, Bootsfahrten und der Rollins-Campus.
+38|Hübsch und ruhig, weit weg von den Parks.
+39|Die großen Einkaufszentren und Supermärkte in Flughafennähe.
+40|Praktisch zum Einkaufen und Fliegen.
+41|Außerhalb von Orlando
+42|Für einen ganzen Tag
+43|Das Raumfahrtzentrum, Strände an beiden Küsten, Quellen und Städtchen.
+44|Als Tagesausflug machbar, mit Auto oder Tour.
+45|Orlando in 1 Tag
+46|Tag 1 · ganztägig
+47|Ein Tag ohne Parks
+48|Das Orlando der Seen und Museen.
+49|Orlando gratis
+50|DeBary – Poinciana
+51|Winter Park, die Innenstadt (Church Street und Lynx Central) und Kissimmee
+52|Das Wichtigste zuerst
+53|Alles liegt weit auseinander
+54|Die Parks liegen im Süden, die Innenstadt weiter nördlich: Ohne Auto plane Fahrten per App oder Taxi ein.
+55|Jeder Park hat eigene Transfers
+56|Disney und Universal bieten Gästen ihrer Hotels Busse, Boote oder andere Transfers.
+57|11. Dezember 2026. Bei Abweichungen gelten die Schilder und offiziellen Websites.
+58|Busse und Trolley
+59|Lynx
+60|Die Stadtbusse. Sie fahren vom Flughafen zur Innenstadt, zum International Drive und ins Disney-Gebiet.
+61|I-Ride Trolley
+62|Touristentrolley entlang des International Drive.
+63|SunRail
+64|Nahverkehrszug
+65|Verbindet die Innenstadt mit Winter Park und Kissimmee. Prüfe die Betriebstage.
+66|Orlando (MCO)
+67|Der Hauptflughafen. Mit Mietwagen, Taxis, Fahrdienst-Apps, Bussen und Shuttles.
+68|Sanford (SFB)
+69|Kleiner und im Norden: Prüfe vor der Transferbuchung, welcher dein Flughafen ist.
+70|Vom Flughafen fahren Brightline-Züge nach Südflorida.
+71|Ein Auto lohnt sich
+72|So kommst du am einfachsten zwischen Parks, Outlets und Ausflügen hin und her.
+73|Maut
+74|Viele Highways haben elektronische Maut: Frag die Autovermietung, wie abgerechnet wird.
+75|Parken kostet in den Parks extra.
+76|Verkehrsinfos (nicht für Notfälle)
+77|Lass keine Wertsachen oder Einkaufstüten sichtbar im Auto liegen.
+78|Im Hotel immer den Türriegel vorlegen und den Safe nutzen.
+79|Hotelpools haben meist keine Badeaufsicht: Behalte die Kinder im Auge.
+80|Im Sommer gibt es fast täglich Gewitter: Bei Blitzen sofort nach drinnen.
+81|Sonne und Hitze sind stark: Wasser, Sonnenschutz und Kappe.
+82|In Seen und Sümpfen kann es Alligatoren geben: Bleib vom Ufer weg und füttere sie nicht.
+83|Beachte die Badeverbotsschilder.
+84|Alkohol erst ab 21: In Bars und bei Shows wird der Ausweis verlangt.
+85|Kaufe Parktickets auf offiziellen Websites oder bei bekannten Agenturen.
+86|Themenparks
+87|Park-Apps
+88|Lade vor dem Besuch die App jedes Parks: Sie zeigt Wartezeiten, Showzeiten und den Plan.
+89|Charakter-Restaurants und Shows sind schnell voll: Reserviere so früh wie möglich.
+90|Wann es am vollsten ist
+91|In den US-Schulferien und an Feiertagen sind die Schlangen länger.
+92|Das Wetter ist meist trockener und angenehm, es kann aber kühle Tage geben.
+93|Sehr heiß, schwül und nachmittags starker Regen: Nimm ein Regencape mit.
+94|Englisch, und viele sprechen Spanisch.
+95|Orlando-Pass
+96|Markiere besuchte Orte und sammle Stempel: Parks, Museen, Barbecue, Quellen, Strände…
+97|Spätnachts in Orlando
+98|🎸 Bars, Musik und Dinnershows
+99|Keine Station in der Nähe: besser mit Auto, App oder Bus
+100|Was suchst du? Parks, Outlets, Barbecue, Quellen…
+101|Z. B. Disney Springs, Universal CityWalk, ICON Park…
+102|Z. B. Winter Park, Kissimmee, International Drive…
+103|Outlets
+104|Bis zur Innenstadt (Lake Eola)
+105|Vom Flughafen Orlando
+106|Vom Flughafen Sanford
+107|Flughafen Orlando
+108|Busse: Linien und Bezahlung
+109|Zug zwischen Innenstadt, Winter Park und Kissimmee
+110|Wenn du bei Disney oder Universal wohnst, prüfe vor der Reise, welche Transfers dein Hotel bietet.
+111|Prüfe, an welchem Flughafen du landest: Sanford liegt deutlich weiter nördlich.
+112|Wenn du ein Auto mietest, frag, wie die Maut abgerechnet wird.
+113|Auto, Apps, Lynx und SunRail
+114|Stadtbusse
+115|Die Parks liegen weit auseinander: Plane die Fahrzeit ein.
+116|Für Outlets und Ausflüge ist das Auto am bequemsten.
+117|Für Parks im selben Resort nutze dessen Busse und Boote.
+118|Auto, Lynx, SunRail, Flughäfen und Taxis
+119|In Orlando ist ein Auto sehr nützlich: für Outlets, Supermärkte und Ausflüge. Parken in den Parks kostet extra.
+120|Für die Parks
+121|Die Disney-App: Wartezeiten, Plan, Reservierungen und Tickets.
+122|Die Universal-App: Wartezeiten, Plan und virtuelle Warteschlangen.
+123|Plan, Showzeiten und Tickets.
+124|Fahrkarten für die Stadtbusse auf dem Handy.
+125|Für die Maut auf den Highways der Region.
+126|Lynx: Hinweise
+127|Änderungen im Busverkehr.
+128|Orlando-Tourismus: Aktivitäten (offizielle Website)
+129|Die meisten internationalen Flüge landen in Orlando (MCO). Manche kommen in Sanford (SFB) weiter nördlich an. Prüfe deinen Flughafen: Davon hängt der Weg zum Hotel ab.
+130|🎢 So planst du die Parktage
+131|⛈️ Vorsicht bei Gewittern, Hitze und Hurrikans
+132|Orlando's Official Visitor Center
+133|Downtown Orlando Information Center
+134|Winter Park Welcome Center
+135|Polizei Orlando (Zentrale)
+136|Polizei Orlando (Kirkman Road)
+137|Polizei Kissimmee
+138|Polizei Winter Park
+139|Orlando Regional Medical Center
+140|AdventHealth Orlando
+141|Orlando Health Dr. P. Phillips Hospital
+142|AdventHealth Celebration
+143|Orlando International Airport
+144|Flughafen Orlando Sanford
+145|Bahnhof Church Street (SunRail)
+146|Verkehr in Florida: 511
+147|Straßenzustand (nicht für Notfälle).
+148|Park-Fan
+149|4 Themenparks
+150|Grillmeister
+151|2 Lokale für Fleisch und Barbecue
+152|Fleisch und Barbecue
+153|Gehobene Küche
+154|Zu Wasser und in der Luft
+155|Eine Tour mit Boot, Airboat oder Hubschrauber
+156|Ein Ausflug an den Strand
+157|Ehrenbürger von Orlando
+158|Parktickets und Reservierungen für Essen mit Figuren
+159|Eingelaufene bequeme Schuhe: man läuft sehr viel
+160|Sonnencreme, Kappe und Wasserflasche
+161|Regenponcho und eine leichte Jacke
+162|Die Park-Apps herunterladen
+163|Orlando-Klassiker
+164|Universal
+165|International Drive und Sand Lake
+166|Innenstadt und Winter Park
+167|Universal und International Drive
+168|Februar bis April
+169|Mardi Gras bei Universal
+170|Parade und Konzerte nach Vorbild des Karnevals von New Orleans, im Park.
+171|Ende Februar
+172|Silver Spurs Rodeo
+173|Das traditionelle Rodeo von Kissimmee.
+174|Kunstfestival von Winter Park
+175|Künstler stellen in den Straßen und im Park von Winter Park aus.
+176|Halloween Horror Nights
+177|Abends füllt sich Universal mit Gruselhäusern. Nichts für Kinder.
+178|Halloween-Party im Magic Kingdom
+179|Spezielle Abende mit Kostümen und Süßigkeiten, separates Ticket.
+180|Food-and-Wine-Festival in EPCOT
+181|Essensstände vieler Länder rund um den See.
+182|Weihnachten in den Parks
+183|Weihnachtslichter, Paraden und Feiern bei Disney und Universal. Sehr voll.
+184|Essen in Orlando
+185|Barbecue
+186|Stundenlang geräuchertes Fleisch mit Saucen und Beilagen: ein Klassiker im Süden der USA.
+187|Große Portionen
+188|Die Portionen sind meist riesig: Man kann sie teilen oder Reste mitnehmen.
+189|Convenience store
+190|So heißen die kleinen Läden: Sie verkaufen Getränke, Snacks und das Nötigste, oft neben einer Tankstelle.
+191|Samstags gibt es in Winter Garden meist einen Bauernmarkt
+192|Disneys berühmtester Park mit Schloss, Paraden und klassischen Attraktionen.
+193|Komm früh und geh zuerst zu dem, was dich am meisten interessiert.
+194|Disney-Park mit Länderpavillons, Wissenschaftsattraktionen und viel Essen.
+195|Heb dir die Länderrunde für den Nachmittag auf.
+196|Disney-Park rund ums Kino, mit Star-Wars- und Toy-Story-Bereichen.
+197|Schau in der Disney-App nach den Wartezeiten.
+198|Disney-Park mit echten Tieren, Safari und dem von Avatar inspirierten Bereich.
+199|Die Safari lohnt sich früher am Tag am meisten.
+200|Universal-Park mit Film- und Serienattraktionen und Harry Potters Winkelgasse.
+201|Für die Zugfahrt von Hogsmeade zur Winkelgasse braucht man ein Ticket für beide Parks.
+202|Der Universal-Park mit den wilden Achterbahnen, Jurassic Park und Hogsmeade.
+203|Verstau Rucksäcke vor den Achterbahnen in den Schließfächern.
+204|Universals neuester Park mit eigenen Welten wie Super Nintendo.
+205|Er liegt abseits der anderen beiden: Plane die Fahrt mit dem Parkbus ein.
+206|Meerespark mit Achterbahnen, Aquarien und Shows.
+207|Schau beim Eintritt auf die Showzeiten.
+208|Park rund um Alligatoren und andere Reptilien, ein Klassiker aus der Zeit vor Disney.
+209|Verpass nicht die Shows mit den Tierpflegern.
+210|Aquarium im ICON Park mit Gehtunnel zwischen Fischen und Haien.
+211|Gut für einen verregneten Nachmittag.
+212|Großer botanischer Garten am See mit Museumshaus.
+213|Geh vormittags, bevor es heiß wird.
+214|Kleiner Garten mit Reservat, Wegen und Stegen, kostenlos und ruhig.
+215|Ein kleiner Park am Lake Maitland mit riesigen Bäumen und einem Säulen-Aussichtspunkt.
+216|Das Museum mit der großen Sammlung an Tiffany-Glasfenstern und -Objekten.
+217|Es ist klein und schnell besichtigt.
+218|Kunstmuseum mit amerikanischer, afrikanischer und antiker Sammlung im Loch Haven Park.
+219|Es liegt neben dem Wissenschaftsmuseum.
+220|Interaktives Wissenschaftsmuseum mit Kuppelkino, ideal mit Kindern.
+221|Schau, was an dem Tag in der Kuppel läuft.
+222|Die Geschichte Orlandos und Zentralfloridas in einem früheren Gerichtsgebäude.
+223|Lässt sich gut mit einem Innenstadtbummel verbinden.
+224|Kleines Museum für amerikanische Volkskunst mit Skulpturen im Garten.
+225|Sieh dir auch die alte Eiche im Garten an.
+226|Das Haus eines Bildhauers mit Gärten voller Werke am See.
+227|Die Gärten sind das Beste.
+228|Das Museum des Rollins College mit alter und zeitgenössischer Kunst.
+229|Geh hinein und bummle danach über den Campus.
+230|Der Park in der Innenstadt mit See, Brunnen und Schwanenbooten.
+231|Geh einmal ganz um den See.
+232|Die schönste Straße von Winter Park mit Läden, Cafés und Plätzen.
+233|Verbinde sie mit der Bootstour über die Seen.
+234|Uferpromenade mit Läden, Restaurants und Musik; kein Parkticket nötig.
+235|Ein guter Plan für den ersten oder letzten Abend.
+236|Orlandos Touristenmeile mit Attraktionen, Restaurants und Hotels.
+237|Für Fahrten auf der Meile frag nach dem I-Ride Trolley.
+238|Planstadt neben Disney mit gepflegten Straßen, einem See und Läden.
+239|Komm am Nachmittag zum Spazieren.
+240|Die Hauptstraße eines historischen Städtchens am Radweg.
+241|Samstags ist meist Markt.
+242|Große katholische Basilika nahe Disney mit Buntglasfenstern und kleinem Museum.
+243|Tritt leise ein: Die Kirche wird genutzt.
+244|Die Kapelle des Rollins College im spanischen Stil.
+245|Sie liegt neben dem Annie Russell Theatre.
+246|Das Riesenrad an der International Drive mit Blick über die Stadt.
+247|Steig kurz vor der Dämmerung ein.
+248|Disneys formellstes Restaurant mit Mehrgangmenü im Grand Floridian.
+249|Ganz oben im Contemporary-Hotel mit Blick auf Magic Kingdom.
+250|Reserviere rund um die Zeit des Feuerwerks.
+251|Klassischer gehobener Italiener in Dr. Phillips.
+252|Gepflegte Kleidung und Reservierung.
+253|Meeresfrüchte und Fleisch in elegantem Ambiente an der Restaurant Row.
+254|Probier die Steaks und die Meeresfrüchte.
+255|Geräuchertes Barbecue nach Südstaatenart, in der Gegend sehr beliebt.
+256|Bestell das Brisket und teil die Beilagen.
+257|Einfaches, reichliches Barbecue ohne Schnickschnack.
+258|Die Saucen reichen von mild bis sehr scharf.
+259|Grillrestaurant mit großen Stücken an der International Drive.
+260|Ein Stück reicht zum Teilen.
+261|Traditionelles Steakhouse im Touristenviertel.
+262|Bäckerei mit Südstaaten-Hausmannskost, berühmt für ihre Portionen.
+263|Am Wochenende gibt es oft eine Schlange.
+264|Kette aus Florida mit üppigem Frühstück.
+265|Die Pancakes sind zum Teilen.
+266|Frühstück und Mittagessen mit frischen Optionen.
+267|Gute Adresse vor dem Shoppen.
+268|Fleischsandwich-Lokal, seit Jahrzehnten in Betrieb.
+269|Bestell das Roastbeef.
+270|Ländliche Südstaatenküche in Disney Springs mit Brathähnchen.
+271|Das Brathähnchen muss man bestellen.
+272|Südstaatenküche
+273|Meeresfrüchte und Fleisch am Wasser, mit Fahrten in Amphibienbooten.
+274|Frag nach einem Tisch am See.
+275|Sandwiches und Barbecue in einem bunten alten Haus in Windermere.
+276|Praktisch auf dem Weg nach Winter Garden.
+277|Kleine Teller asiatisches Streetfood zum Teilen.
+278|Bestellt mehrere Gerichte und teilt sie.
+279|Vietnamesische Suppen und einfache Gerichte im Viertel Mills 50.
+280|Das Viertel ist voller vietnamesischer Lokale.
+281|Vietnamesische Hausmannskost an der Colonial Drive.
+282|Probier die frischen Sommerrollen.
+283|Indische Küche an der Park Avenue.
+284|Italiener mit Pasta und Pizza mitten an der Park Avenue.
+285|Die Tische draußen sind schnell besetzt.
+286|Saisonküche mit eigener Brauerei.
+287|Das asiatische Restaurant von Chefkoch Morimoto in Disney Springs.
+288|Draußen gibt es einen günstigeren Imbissstand zum Mitnehmen.
+289|Kreatives Sushi im Viertel Dr. Phillips.
+290|Lass dich an der Theke beraten.
+291|Mexikanische Küche von Chefkoch Rick Bayless in Disney Springs.
+292|Bestell zum Start Guacamole.
+293|Kleines, einfaches kubanisches Lokal.
+294|Probier das kubanische Sandwich.
+295|Café einer lokalen Kette aus Orlando mit gutem Espresso.
+296|Schön für eine Pause am Nachmittag.
+297|Spezialitätenkaffee-Rösterei in Audubon Park.
+298|Probier den Filterkaffee.
+299|Handgemachtes Eis in Audubon Park.
+300|Bitte vor der Wahl um eine Kostprobe.
+301|Frisch gebackene Bagels aus einer lokalen Bäckerei.
+302|Komm früh, dann ist die Auswahl größer.
+303|Schokoladengeschäft und Restaurant im Retro-Stil am CityWalk.
+304|Die Milchshakes sind riesig.
+305|Italienische Eisdiele einer Florentiner Familie in Disney Springs.
+306|Gasse in der Innenstadt mit mehreren Bars nebeneinander und Tischen im Freien.
+307|Bar-, Restaurant- und Musikmeile zwischen den Universal-Parks; Bummeln ohne Eintrittskarte.
+308|Gute Idee nach dem Parkbesuch.
+309|Die historische Straße am Bahnhof in der Innenstadt, mit Bars.
+310|Passt gut zu einem Spiel im Kia Center.
+311|Kneipe mit Livebands in Mills 50.
+312|Alteingesessene, schnörkellose Bar in Mills.
+313|Craft-Beer-Pub in Maitland, nahe Winter Park.
+314|Frag nach Sorten aus der Region.
+315|Tiki-Bar mit tropischen Cocktails nahe dem Lake Eola.
+316|Die Drinks sind stärker, als sie wirken.
+317|Kleine Wein- und Bierbar am Virginia Drive.
+318|Ruhig genug zum Plaudern.
+319|Tiki-Bar im Polynesian-Hotel, mit Effekten und Überraschungen.
+320|Sehr klein: Trag dich gleich bei Ankunft ein.
+321|Abenteuer-Bar in Disney Springs, inspiriert von Indiana Jones.
+322|Es gibt Tische über dem Wasser.
+323|Die Star-Wars-Cantina in den Hollywood Studios.
+324|Reserviere über die Disney-App.
+325|star wars
+326|Latin-Musik, Tanz und Show am International Drive.
+327|Abends wird es voll.
+328|Piano-Bar, in der das Publikum Songs wünscht.
+329|Schreib deinen Wunsch auf einen Zettel.
+330|Konzerthalle mit Restaurant in Disney Springs.
+331|Schau dir den Konzertkalender an.
+332|Konzert- und Tanzlocation in einem historischen Theater der Innenstadt.
+333|Ausweis mitbringen: Alterskontrolle.
+334|Eisbar inklusive Jacke, mit separater Tanzfläche.
+335|Geschlossene Schuhe helfen gegen die Kälte.
+336|Dinnershows
+337|Abendessen, während Ritter im Turnier zu Pferd kämpfen.
+338|In der Saison früh reservieren.
+339|Abendessen mit Piratenshow auf einem Schiff.
+340|Macht mit Kindern Spaß.
+341|Disneys Hotel im viktorianischen Stil, am See und an der Monorail.
+342|Auch ohne dort zu wohnen einen Besuch wert.
+343|Luxusresort mit eigenem Wasserpark auf dem Disney-Gelände.
+344|Frag nach einem Zimmer mit Blick aufs Feuerwerk.
+345|Weitläufiges Resort mit Golf, Spa und Lagunen, fern vom Trubel.
+346|Am besten mit Auto oder Fahr-Apps.
+347|Elegantes Hotel in Bonnet Creek, von Disney umgeben.
+348|Frag nach dem Transfer zu den Parks.
+349|Park-Resorts
+350|Günstiges Disney-Hotel, dekoriert mit den Trends jedes Jahrzehnts.
+351|Mit der Skyliner-Seilbahn angebunden.
+352|Disney-Hotel mit Südstaaten-Flair am Fluss.
+353|Es gibt ein Boot nach Disney Springs.
+354|Afrikanische Lodge mit Tieren, die man vom Balkon aus sieht.
+355|Frag nach einem Zimmer mit Savannenblick.
+356|Retro-Hotel von Universal mit großen Pools.
+357|Die Parks sind zu Fuß erreichbar.
+358|Die günstigste Option bei Universal.
+359|Kostenloser Bus zu den Parks.
+360|Universal-Hotel im Südsee-Stil.
+361|Prüf, welche Parkvorteile es bietet.
+362|Universal-Hotel im Rock-Stil, nur wenige Schritte vom CityWalk.
+363|Im Pool gibt es Unterwassermusik.
+364|Universal-Hotel, das einen italienischen Hafen nachbildet.
+365|Es gibt ein Boot zu den Parks.
+366|Einfaches, gut gelegenes Hotel am International Drive.
+367|Nahe Trolley und Restaurants.
+368|Großes Hotel neben dem Kongresszentrum.
+369|Über die Fußgängerbrücke geht es zu Pointe Orlando.
+370|Suitenhotel mit Pools, nahe Disney Springs.
+371|Gut für Familien.
+372|Boutiquehotel des Rollins College mit Kunst an den Wänden.
+373|Sieh dir die Sammlung auch als Nichtgast an.
+374|Kleines, geschichtsträchtiges Hotel an der Park Avenue.
+375|Frag nach einem Zimmer mit Balkon.
+376|Kunsthotel mitten in der Innenstadt.
+377|Guter Ausgangspunkt, um abends zu Fuß auszugehen.
+378|Günstige Motels
+379|Einfaches Kettenmotel für kleines Budget.
+380|Prüf, ob Parken extra kostet.
+381|Kettenmotel an der Straße in Kissimmee.
+382|Ein Auto ist empfehlenswert.
+383|Einfache Unterkunft nahe der Florida Mall.
+384|Gute Anbindung an den Flughafen.
+385|Zimmer mit Küche für längere Aufenthalte.
+386|Selbst kochen spart viel Geld.
+387|Convenience Store im Touristenviertel.
+388|Gut für Wasser und Snacks.
+389|Convenience Store unweit der Innenstadt.
+390|Günstiger als im Park.
+391|Convenience Store in der Gegend von Kissimmee.
+392|Für Dringendes zu jeder Zeit der Reise.
+393|Sehr beliebter Convenience Store mit Sandwiches und Kaffee.
+394|Bestellt wird am Touchscreen.
+395|Convenience Store mit Essen zum Mitnehmen.
+396|Tanken und gleich dort essen.
+397|Tankstellenshop.
+398|Gut für Eis und Getränke.
+399|Floridas Lieblingssupermarkt, mit fertigen Sandwiches.
+400|Bestell an der Theke ein Pub Sub.
+401|Supermarkt nahe SeaWorld.
+402|Mach gleich nach der Ankunft den Wocheneinkauf.
+403|Großmarkt mit allem, auch Kleidung und Apotheke.
+404|Regenponchos sind viel günstiger als im Park.
+405|Großes Geschäft mit Lebensmitteln, Kleidung und Reisebedarf.
+406|Praktisch für alles Vergessene.
+407|Supermarkt mit frischen Produkten und Fertiggerichten.
+408|whole foods
+409|Supermarkt mit sehr beliebten Eigenmarken.
+410|Gut für essbare Mitbringsel.
+411|trader joes
+412|Discount-Supermarkt.
+413|Outlet im Freien mit sehr vielen Marken.
+414|Früh kommen und bequeme Schuhe tragen.
+415|Kleineres, ruhigeres Outlet nahe Disney.
+416|Vor dem Bezahlen die Größen prüfen.
+417|Das größte Einkaufszentrum der Gegend.
+418|Gut für einen Regentag.
+419|Orlandos Luxus-Einkaufszentrum mit großen Kaufhäusern.
+420|Frag nach Vorteilen für Touristen.
+421|Der größte Laden für Disney-Artikel.
+422|Vorher vergleichen: In Disney-Outlets ist es günstiger.
+423|Restpostenladen für Disney-Artikel.
+424|Das Sortiment wechselt oft.
+425|Das französische Haus für Taschen und Koffer.
+426|Befindet sich in der Mall at Millenia.
+427|Großes Luxuskaufhaus.
+428|Schau in die Schuhabteilung.
+429|Kaufhaus mit Kleidung, Kosmetik und Geschenken.
+430|Oft saisonale Angebote.
+431|Honig und Honigprodukte, mit Verkostung.
+432|Erst probieren, dann wählen.
+433|Bauernmarkt in den Straßen von Celebration.
+434|Vor dem Besuch den Markttag prüfen.
+435|Bekannter Bauernmarkt in der Stadt Winter Garden.
+436|Meist samstags.
+437|Souvenir- und Kleiderstände am International Drive.
+438|Vor dem Kauf die Qualität genau prüfen.
+439|Kleiner Markt mit Erzeugern und Gastroständen in Audubon Park.
+440|Probier die Bäckerei.
+441|Arena der Orlando Magic (NBA) und großer Konzerte.
+442|Tickets auf der offiziellen Website kaufen.
+443|Das Stadion von Orlando City und Orlando Pride.
+444|Echte Fanstimmung: früh kommen.
+445|Großes Stadion für American Football und Events.
+446|Schau vor der Reise in den Kalender.
+447|Disney-Sportkomplex mit Turnieren das ganze Jahr über.
+448|Prüfe, was in der Woche gespielt wird.
+449|Historischer öffentlicher Golfplatz der Stadt.
+450|Das Restaurant am Platz ist schön.
+451|Kurzer, günstiger Platz nahe Winter Park.
+452|Ideal für den Einstieg.
+453|Resort-Golfplatz nahe International Drive.
+454|Der mit Arnold Palmer verbundene Golfclub, Austragungsort eines Profiturniers.
+455|Erkundige dich, unter welchen Bedingungen Nichtmitglieder spielen können.
+456|Meisterschaftsplatz in Bonnet Creek.
+457|Einer der Disney-Golfplätze, mitten zwischen Bäumen.
+458|Gäste der Disney-Hotels haben oft Vorteile.
+459|Park mit Wegen an einem Bach und Holzstegen.
+460|Nimm Mückenspray und Wasser mit.
+461|Radweg, der Viertel von Orlando und Winter Park verbindet.
+462|Leih dir ein Rad und fahr früh los.
+463|Naturschutzgebiet mit kurzen Wegen durch Sümpfe und Kiefern.
+464|Pass auf, wohin du trittst: Hier leben Wildtiere.
+465|Großer Park mit See, Wegen und Picknicktischen.
+466|Gut für einen ruhigen Tag.
+467|Städtische Anlage mit Pool und Sportplätzen.
+468|Erkundige dich nach dem Tageseintritt.
+469|Öffentliches Schwimmbad im Viertel.
+470|Parcours mit Brücken und Seilrutschen in den Bäumen.
+471|Trag Sportschuhe.
+472|Wakeboarden an der Seilbahn auf einem See.
+473|Es gibt ein Angebot für Anfänger.
+474|Der Zirkus in seinem eigenen Theater in Disney Springs.
+475|Kauf dein Ticket auf der offiziellen Website.
+476|Dinnershow mit Wildwest-Musik und Humor bei Disney.
+477|Das große Theater der Stadt mit Broadway-Musicals und Konzerten.
+478|Improvisationstheater in der Innenstadt.
+479|Kindertheater in Loch Haven.
+480|Passt gut nach dem Wissenschaftsmuseum.
+481|Programmkino, in dem man im Saal essen und trinken kann.
+482|Schau dir das Festivalprogramm an.
+483|Multiplex-Kino am International Drive.
+484|Achte auf Vorstellungen mit Untertiteln.
+485|Kino im CityWalk.
+486|Ein kühler Plan für heiße Tage.
+487|Park mit begrenzter Besucherzahl zum Schwimmen mit Fischen, optional mit Delfinen.
+488|Man muss den Tag reservieren.
+489|Auf dem Kopf stehendes Haus mit interaktiven Wissenschaftsspielen.
+490|Gut für einen verregneten Nachmittag.
+491|Minigolf mit Wasserfällen und Deko-Alligatoren.
+492|Abends besser, wenn es kühler ist.
+493|Piraten-Minigolf.
+494|Es gibt zwei Parcours.
+495|Fahrgeschäfte und Spiele
+496|Lokaler Freizeitpark mit Achterbahnen und Gokarts; der Zutritt zum Gelände ist kostenlos.
+497|Ohne Pass zahlst du nur, was du nutzt.
+498|Indoor-Karting, Bowling und Videospiele.
+499|Für die Karts gilt eine Mindestgröße.
+500|Golfspiel mit punktezählenden Bällen, mit Bar.
+501|Man muss nicht spielen können.
+502|Überdachte Anlage mit Sammlerautos, Spielen und Bowling.
+503|Sieh dir die Autosammlung an.
+504|Promenade im Retrostil mit Fahrgeschäften und Oldtimer-Paraden.
+505|Eintritt frei; Fahrgeschäfte kosten extra.
+506|Oldtimer
+507|Anlage mit Restaurants, Spielen und dem Riesenrad.
+508|Bummeln ist kostenlos.
+509|Uferpromenade am See mit Ständen, Spielen und Bars, für alle zugänglich.
+510|Abends ist es noch schöner.
+511|Kurzer Spaziergang zu Brunnen, Schwänen und Innenstadt.
+512|Am besten früh oder bei Sonnenuntergang.
+513|Selbst geführter Rundgang durch Winter Park: die Hauptstraße, der zentrale Park und die Universität.
+514|Zum Abschluss auf den Campus am See.
+515|Erkunde auf eigene Faust die Hotels an der Monorail-Schleife.
+516|Kostenlos und ohne Parkticket.
+517|Radweg durch Winter Garden, im eigenen Tempo.
+518|Frag im Ort nach einem Fahrradverleih.
+519|Führung durch eine Schokoladenfabrik mit Verkostung.
+520|Schwanen-Tretboote auf dem See in der Innenstadt.
+521|Geh hin, wenn die Sonne sinkt.
+522|Pendlerzug von der Innenstadt nach Winter Park.
+523|Prüfe, an welchen Tagen er fährt.
+524|Bootsfahrt durch die Seenkette und Kanäle von Winter Park.
+525|Nimm Kappe und Sonnenschutz mit.
+526|Fesselballon, der über Disney Springs aufsteigt.
+527|Hängt vom Wind ab.
+528|Kurze Helikopterflüge über die Parks.
+529|Frag, welche Route jeder Flug nimmt.
+530|Mehrstündige geführte Wanderung durch das Safarigebiet mit Hängebrücken.
+531|Wird zusätzlich zum Parkeintritt gebucht.
+532|Geführte Tour durch die Savanne bei Sonnenuntergang, mit Snacks.
+533|Frag, ob es an deinen Terminen noch angeboten wird.
+534|Geführter Rundgang durch die Gewächshäuser von EPCOT.
+535|Melde dich gleich beim Betreten des Parks an.
+536|Airboat-Fahrt durch den Sumpf zu Alligatoren und Vögeln.
+537|Nimm eine Sonnenbrille mit; Gehörschutz bekommst du dort.
+538|Airboats und Tierpark südlich von Orlando.
+539|Man braucht ein Auto oder eine Tour.
+540|Das Raumfahrtzentrum der NASA mit Raketen, Spaceshuttle und Astronauten.
+541|Fahr früh los: Es gibt genug für den ganzen Tag.
+542|Achterbahn- und Tierpark in Tampa.
+543|Prüfe, ob sich dein Ticket mit SeaWorld kombinieren lässt.
+544|Lego-Park für kleine Kinder.
+545|Mit dem Auto ohne lange Fahrt erreichbar.
+546|Disney-Wasserpark mit Wellenbad.
+547|Nimm Sonnencreme und Flip-Flops mit.
+548|Universal-Wasserpark rund um einen Vulkan.
+549|Die Wartezeiten werden über ein Armband geregelt.
+550|Süßwasserquelle zum Schwimmen und Kanufahren.
+551|Komm früh: Ist es voll, wird der Einlass geschlossen.
+552|Quelle, an der in den kühlen Monaten oft Seekühe zu sehen sind.
+553|Im Winter ist Schwimmen eventuell nicht erlaubt.
+554|Seekühe
+555|Kristallklare Quellen mit Glasbodenbooten.
+556|Ein Tagesausflug mit dem Auto.
+557|Gärten mit einem Glockenturm auf einem Hügel.
+558|Hör dir das Glockenspielkonzert an.
+559|Strecke zum Abfahren mit dem Auto, um Vögel und Alligatoren zu sehen.
+560|Nur an manchen Tagen geöffnet: vorher prüfen.
+561|Wildschutzgebiet neben dem Raumfahrtzentrum.
+562|Vorher volltanken.
+563|Der Orlando am nächsten gelegene Strand, mit Pier und Surfschulen.
+564|Schwimm in der Nähe der Rettungsschwimmer.
+565|Weißer Sandstrand an der Golfküste.
+566|Bleib bis zum Sonnenuntergang.
+567|Breiter Atlantikstrand, berühmt für die nahe Rennstrecke.
+568|Achte darauf, wo man mit dem Auto hineinfahren darf.
+569|Strand und Pier bei Port Canaveral, um Schiffe und Raketenstarts zu sehen.
+570|Schau in den Raketenstart-Kalender.
+571|Alte Stadt mit spanischen Gassen und einer Steinfestung.
+572|Städtchen am See mit Antiquitätenläden und ruhiger Atmosphäre.
+573|Schön für einen Tag ohne Freizeitparks.
+574|Historisches Zentrum am Lake Monroe mit Brauereien.
+575|Spaziere an der Uferpromenade entlang.
+576|Historisches Viertel der Kubaner und Zigarrenmacher.
+577|Schlendere über die Seventh Avenue.
+578|Quelle mit der berühmten Meerjungfrauen-Show.
+579|Prüfe, wann man am besten ankommt.
+580|Kleines Viertel am Lake Eola mit Bars und Tischen auf dem Gehweg.
+581|Ruhiger als die Innenstadt.
+582|Dinnershow in der Zeit der Gangster.
+583|Frag, was im Ticket enthalten ist.
+584|Dinner mit einem Kriminalrätsel zwischen den Tischen.
+585|Man sollte Englisch folgen können.
+586|Multiplex nahe International Drive mit Großleinwandsaal.
+587|Der alte Bahnhof der Innenstadt, in der historischsten Straße.
+588|Direkt neben der SunRail-Haltestelle.
+589|SeaWorld-Wasserpark mit Rutschen und künstlichem Strand.
+590|Prüfe, ob es sich mit dem SeaWorld-Ticket kombinieren lässt.
+591|Touren und Erlebnisse
+592|Tag 1 · Abend
+593|Tag 2 · Vormittag
+594|Tag 2 · Nachmittag
+595|Tag 2 · Abend
+596|Tag 3 · Vormittag
+597|Tag 3 · Nachmittag
+598|Tag 3 · Abend
+599|Das Beste, ohne für Eintritte zu zahlen.
+600|Ein Tag für Kinder.
+601|Auto, Taxis und Apps
+602|Parken
+603|Uber und Lyft
+604|Sie funktionieren in der ganzen Gegend.
+605|Polizei, Rettungsdienst und Feuerwehr
+606|Krisenhotline für psychische Gesundheit
+607|Giftnotruf: Vergiftungen
+608|Die üblichen Vorsichtsmaßnahmen
+609|Wetter
+610|Von Juni bis November ist Hurrikansaison: Die amtlichen Warnungen verfolgen.
+611|Gesetze und Betrugsmaschen
+612|Den Reisepass oder eine Kopie mitführen.
+613|Einreise in die USA
+614|Länder des Visa Waiver Program
+615|Spanien, Italien, Chile und andere Programmländer reisen für bis zu 90 Tage als Touristen ohne Visum ein, mit einer ESTA-Genehmigung, die du vor der Reise online auf der offiziellen Website der US-Regierung beantragst.
+616|Touristenvisum
+617|Die meisten Länder Lateinamerikas (darunter Argentinien, Brasilien, Kolumbien, Mexiko, Peru und Uruguay) brauchen ein Touristenvisum, das mit Termin bei der US-Botschaft oder dem Konsulat beantragt wird. Prüf die Voraussetzungen vor der Reise auf deren Website.
+618|Gefälschte Websites
+619|Viele Websites verlangen zu viel für das ESTA oder das Ausfüllen des Visumformulars: Nutz nur die offiziellen, die auf .gov enden.
+620|US-Dollar (USD).
+621|Fast überall kann man mit Karte zahlen, auch kontaktlos.
+622|Steuern
+623|Preise im Schaufenster und auf Speisekarten enthalten keine Steuer: Sie kommt beim Bezahlen dazu.
+624|In Restaurants und Bars gibt man Trinkgeld; es ist Teil des Lohns des Personals. Prüfen, ob es schon auf der Rechnung steht.
+625|Tägliche Hotelgebühr
+626|Viele Hotels berechnen zusätzlich zum Preis eine Tagesgebühr: Vor dem Buchen nachfragen.
+627|Reservierungen
+628|Winter und Frühling
+629|Sommer
+630|120 V. Die Stecker haben zwei flache Stifte (und manchmal einen runden). Nimm einen Adapter mit.
+631|Das Leitungswasser ist trinkbar.
+632|Z. B.: Aerolíneas Argentinas, American, LATAM…
+633|Dollar
+634|Betrag in Dollar
+635|Offizielle Website des Flughafens
+636|Nimm Taxis nur am offiziellen Stand: Nimm nie Fahrten an, die dir im Terminal angeboten werden.
+637|Einer der großen Mobilfunkanbieter
+638|Ein weiterer großer Anbieter, mit Prepaid-Tarifen
+639|Am einfachsten ist eine Reise-eSIM, die du vor der Abreise kaufst: Damit bist du gleich nach der Landung online.
+640|In den Shops der Anbieter und in manchen Drogerien gibt es Prepaid-SIM-Karten.
+641|WLAN gibt es in vielen Cafés, Bibliotheken und Einkaufszentren.
+642|Fast alles lässt sich kontaktlos mit Karte zahlen, auch der Nahverkehr.
+643|Hab etwas Bargeld für Trinkgeld und kleine Stände dabei.
+644|Wenn das Kartenterminal anbietet, in deiner Währung abzurechnen, wähl Zahlung in Dollar.
+645|Linien
+646|Hertz
+647|Avis
+648|Sixt
+649|In den USA fährt man rechts.
+650|Zum Fahren reicht eine Zeit lang dein gültiger Führerschein; viele Verleiher verlangen auch den Internationalen Führerschein.
+651|Viele Autobahnen erheben elektronische Maut: Beim Vermieter nach der Abrechnung fragen.
+652|Beim Parken nichts sichtbar liegen lassen.
+653|Fahrdienste per App in der ganzen Gegend.
+654|Noch eine App, um Fahrten zu bestellen.
+655|Routen mit Nahverkehr, Auto und zu Fuß.
+656|Zum Essen
+657|Für Tischreservierungen in Restaurants.
+658|Um mit deiner Unterkunft und deinen Mitreisenden zu sprechen.
+659|Zum Übersetzen
+660|Um mit Menschen zu sprechen, die deine Sprache nicht sprechen: übersetzt, was du sagst, Texte und Schilder mit der Kamera.
+661|Sperrungen, Unwetter und Schließungen in den heutigen Nachrichten.
+662|⭐ Highlights der Woche. Vor dem Besuch auf der Seite des jeweiligen Ortes prüfen.
+663|Hallo
+664|Danke
+665|Entschuldigung
+666|Sprechen Sie Spanisch?
+667|Wie viel kostet das?
+668|Kann ich mit Karte zahlen?
+669|Wo ist…?
+670|Wo ist die Toilette?
+671|Zum Mitnehmen, bitte
+672|Ich verstehe nicht
+673|Hilfe!
+674|🛬 Vom Flughafen zu deiner Unterkunft
+675|🛂 Visum oder ESTA: Was du für die Einreise brauchst
+676|Hilfe für Touristen
+677|Polizei
+678|Krankenhäuser
+679|Konsulate
+680|Flughäfen und Bahnhöfe
+681|Generalkonsulat von Kolumbien
+682|Generalkonsulat von Mexiko
+683|Generalkonsulat von Argentinien
+684|Formalitäten und konsularische Hilfe.
+685|Generalkonsulat von Brasilien
+686|Generalkonsulat von Chile
+687|Generalkonsulat von Spanien
+688|Generalkonsulat von Italien
+689|Generalkonsulat von Paraguay
+690|Generalkonsulat von Peru
+691|Generalkonsulat von Uruguay
+692|Generalkonsulat von Ecuador
+693|Notfälle: 911
+694|Polizei, Rettungsdienst und Feuerwehr, auf Englisch und mit Dolmetschern für Spanisch.
+695|Apotheken in der Nähe, auf der Karte.
+696|Konsulate auf der Karte finden.
+697|Kiosk (Convenience Store)
+698|Toilette
+699|Museumsfan
+700|4 Museen
+701|Ein Restaurant der gehobenen Küche
+702|Ein Abend mit Musik
+703|Ein Lokal mit Livemusik
+704|Per Boot und aus der Luft
+705|Alligatorenland
+706|Ein Ausflug in die Natur
+707|Füße im Sand
+708|Strände und Küste
+709|Gültiger Reisepass und eine Kopie auf dem Handy
+710|Touristenvisum oder ESTA-Genehmigung, je nach Reisepass (nur auf .gov-Seiten)
+711|Reiseversicherung mit Krankenschutz: Ärztliche Behandlung ist in den USA sehr teuer
+712|Im Koffer
+713|Steckdosenadapter, falls nötig
+714|Die Wettervorhersage prüfen, vor allem in der Hurrikansaison
+715|Die Adresse deines Konsulats notieren
+716|Museen und Kunst
+717|Lebensmittelladen
+718|September und Oktober
+719|Herbst
+720|Trinkgeld und Steuer
+721|Zum Preis auf der Karte kommen Steuer und Trinkgeld hinzu. Prüf, ob das Trinkgeld schon auf der Rechnung steht.
+722|Alltagseinkäufe
+723|Publix
+724|Die bekannteste Supermarktkette Floridas, mit Fertiggerichten zum Mitnehmen.
+725|Achterbahn
+726|Gärten und Tiere
+727|Nimm Insektenschutz mit.
+728|Schön bei Sonnenuntergang.
+729|Viertel und Straßen
+730|Architektur und Denkmäler
+731|Man reserviert lange im Voraus.
+732|In der Hauptsaison reservieren.
+733|Amerikanische Klassiker
+734|Bestell Naan-Brot dazu.
+735|Probier das Hausbier.
+736|Cafés und Eisdielen
+737|Eine schöne Belohnung nach dem Spaziergang.
+738|Straßen zum Ausgehen
+739|Am Wochenende ist mehr los.
+740|Bars
+741|Sehen Sie sich vorher das Programm an.
+742|Nimm einen Ausweis mit.
+743|Luxushotels
+744|Hotels
+745|Mit Tischen zum Essen.
+746|Bring deine eigene Tasche mit.
+747|Einkaufszentren
+748|Läden
+749|Märkte und Straßen
+750|Stadien
+751|American Football
+752|Golf und Tennis
+753|öffentlich
+754|Reserviere dein Zeitfenster.
+755|Rechtzeitig reservieren.
+756|Im Freien
+757|Nimm ein Handtuch mit.
+758|Theater und Shows
+759|Lange im Voraus reservieren.
+760|Die Shows sind auf Englisch.
+761|Improvisation
+762|Kinos
+763|Zu Fuß und mit dem Rad
+764|Geführte Touren
+765|Gut geeignet mit Kindern.
+766|Hubschrauber
+767|Parks für einen Tag
+768|Orte und Städte
+769|Es ist weit: Fahr sehr früh los.

@@ -1035,7 +1035,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Tiene una pileta chica en la terraza.": "屋顶有一个小泳池。",
 "Bien ubicado entre los parques y Palermo Soho.": "位于公园和巴勒莫苏荷区之间，位置很好。",
 "Algunos días hay funciones a precio popular.": "有些日子演出有折扣价。",
-"Mirá la cartelera de la semana.": "查看本周演出信息。",
 "Recitales y musicales grandes.": "大型演唱会和音乐剧。",
 "Buen lugar para decidir a último momento qué ver.": "适合临时决定看什么。",
 "Entradas más baratas que en las cadenas.": "票价比连锁影院便宜。",

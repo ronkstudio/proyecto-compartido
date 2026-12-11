@@ -152,7 +152,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "San Marco y Castello": "San MarcoとCastello",
 "Cannaregio, Rialto y Dorsoduro": "Cannaregio、Rialto、Dorsoduro",
 "Máscaras, desfiles y fiestas por toda la ciudad.": "街じゅうで仮面、パレード、お祭り。",
-"San Marcos": "聖マルコの日",
 "Fiesta del patrono; la costumbre es regalar un pimpollo de rosa.": "守護聖人の祝日。バラのつぼみを贈る習わしがあります。",
 "El domingo de la Ascensión": "昇天祭の日曜日",
 "Festa della Sensa": "Festa della Sensa",

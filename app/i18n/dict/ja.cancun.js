@@ -358,7 +358,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Ciudad colonial de Yucatán, buena base para Chichén Itzá y cenotes.": "ユカタンのコロニアル都市で、チチェン・イッツァやセノーテ巡りの拠点に最適。",
 "La plaza principal es el punto de partida.": "中央広場が出発点です。",
 "La ciudad amarilla de Yucatán, con convento y pirámides.": "修道院とピラミッドがある、ユカタンの黄色い町。",
-"Queda lejos: salí muy temprano.": "遠いので、朝早く出発しましょう。",
 "La capital de Yucatán, con centro histórico y mucha comida regional.": "歴史地区と豊かな郷土料理があるユカタンの州都。",
 "Mejor para dos días que para uno.": "1日より2日かけるのがおすすめです。",
 "Pueblo de pescadores en una reserva con flamencos y paseos en lancha.": "フラミンゴとボートツアーが楽しめる保護区内の漁村。",

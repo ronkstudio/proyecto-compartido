@@ -179,7 +179,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Del 30 de julio al 1 de agosto": "Du 30 juillet au 1er août",
 "Sumiyoshi Matsuri": "Sumiyoshi Matsuri",
 "Festival del santuario Sumiyoshi Taisha.": "La fête du sanctuaire Sumiyoshi Taisha.",
-"Septiembre y octubre": "Septembre et octobre",
 "Kishiwada Danjiri": "Kishiwada Danjiri",
 "Carros gigantes arrastrados por las calles de Kishiwada, cerca de Osaka.": "Des chars géants tirés dans les rues de Kishiwada, près d'Osaka.",
 "入口 · 出口": "入口 · 出口",

@@ -358,7 +358,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Ciudad colonial de Yucatán, buena base para Chichén Itzá y cenotes.": "尤卡坦的殖民风格城市，是游览奇琴伊察和天然井的好据点。",
 "La plaza principal es el punto de partida.": "主广场是游览起点。",
 "La ciudad amarilla de Yucatán, con convento y pirámides.": "尤卡坦的黄色之城，有修道院和金字塔。",
-"Queda lejos: salí muy temprano.": "路途遥远，请一大早出发。",
 "La capital de Yucatán, con centro histórico y mucha comida regional.": "尤卡坦州首府，有历史城区和丰富的地方美食。",
 "Mejor para dos días que para uno.": "安排两天比一天更好。",
 "Pueblo de pescadores en una reserva con flamencos y paseos en lancha.": "保护区内的渔村，可看火烈鸟、乘船游览。",

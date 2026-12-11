@@ -96,7 +96,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Ej.: Gardens by the Bay, Chinatown, Sentosa…": "Z. B.: Gardens by the Bay, Chinatown, Sentosa…",
 "Ej.: Chinatown, Orchard Road, Marina Bay…": "Z. B.: Chinatown, Orchard Road, Marina Bay…",
 "Ej.: Singapore Airlines, Scoot, Aerolíneas Argentinas…": "Z. B.: Singapore Airlines, Scoot, Aerolíneas Argentinas…",
-"Hawker": "Hawker",
 "Dólar de Singapur": "Singapur-Dollar",
 "dólares de Singapur": "Singapur-Dollar",
 "Monto en dólares de Singapur": "Betrag in Singapur-Dollar",

@@ -610,7 +610,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Senderos de selva muy cuidados al lado del centro.": "中心部のすぐそばにある、よく整備されたジャングルの遊歩道。",
 "La selva que queda en pleno centro, al pie de la torre, con pasarelas en altura.": "タワーの足元、中心部に残るジャングル。空中歩道があります。",
 "Con lluvia las pasarelas pueden cerrar.": "雨の日は歩道が閉鎖されることがあります。",
-"puentes colgantes": "吊り橋",
 "El cerro preferido para andar en bici de montaña y caminar entre árboles.": "マウンテンバイクや森歩きで人気の丘。",
 "Andá de día y con compañía.": "明るいうちに、誰かと一緒に行こう。",
 "Golf y aventura": "ゴルフとアドベンチャー",

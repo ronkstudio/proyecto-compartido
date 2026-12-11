@@ -529,7 +529,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "La mejor foto de la Perla Oriental sale desde acá.": "The best photo of the Oriental Pearl is taken from here.",
 "Cantina mexicana en la zona de la antigua Concesión.": "Mexican cantina in the former Concession area.",
 "Buena para cambiar de sabores.": "Good for a change of flavors.",
-"Pedí pan naan para acompañar.": "Order naan bread on the side.",
 "Un local sencillo con heladeras llenas de cervezas para elegir.": "A simple spot with fridges full of beers to choose from.",
 "Tomás ahí mismo, en mesas simples.": "You drink right there, at simple tables.",
 "Bar informal de tragos y cervezas, muy concurrido.": "Casual, very busy bar for cocktails and beers.",

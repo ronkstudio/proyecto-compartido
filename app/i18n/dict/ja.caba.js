@@ -1035,7 +1035,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Tiene una pileta chica en la terraza.": "屋上に小さなプールがあります。",
 "Bien ubicado entre los parques y Palermo Soho.": "公園とパレルモ・ソーホーの間の好立地。",
 "Algunos días hay funciones a precio popular.": "日によって割引料金の公演があります。",
-"Mirá la cartelera de la semana.": "今週の上演情報を確認して。",
 "Recitales y musicales grandes.": "大型コンサートとミュージカル。",
 "Buen lugar para decidir a último momento qué ver.": "直前に何を観るか決めるのにぴったり。",
 "Entradas más baratas que en las cadenas.": "チェーン系よりチケットが安い。",
