@@ -332,6 +332,16 @@
       s += '<g class="a-agua" style="' + D(.4) + '" fill="none" stroke="#8fd8ff" stroke-width="4" stroke-linecap="round"><path d="M-40 262q20-10 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0"/><path d="M-20 280q20-10 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0"/></g>';
       return s;
     },
+    /* Sídney (tarjeta #407): las velas de la Opera, el arco del puente, el ferry verde y una tabla de surf. */
+    sidney: () => {
+      let s = '<circle class="a-amanece" style="' + D(0) + '" cx="318" cy="74" r="30" fill="#ffd9a0" opacity=".95"/>';
+      s += '<g class="a-sube" style="' + D(.15) + '" fill="none" stroke="#a9c6d6" stroke-linecap="round"><path d="M-20 212Q100 70 220 212" stroke-width="9"/><path d="M-20 212h260" stroke-width="7"/><path d="M20 212V170M55 212V138M100 212V129M145 212V138M180 212V170" stroke-width="3"/><path d="M-20 238V164M220 238V164" stroke-width="16"/></g>';
+      s += '<g class="a-sube" style="' + D(.4) + '" fill="#f7f3e8" stroke="#c9bfa8" stroke-width="2" stroke-linejoin="round"><path d="M196 238Q204 178 246 148Q244 200 236 238Z"/><path d="M232 238Q246 156 300 122Q292 192 280 238Z"/><path d="M276 238Q294 180 342 164Q334 204 322 238Z"/><path d="M318 238Q336 208 372 202Q362 224 354 238Z"/><path d="M180 238H384V252H180Z" fill="#c58f6f"/></g>';
+      s += '<g class="a-pop" style="' + D(.6) + '"><path d="M52 240H168L152 262H70Z" fill="#1f6f4a"/><path d="M72 222H148V240H72Z" fill="#f2d675"/><path d="M82 227h12v8h-12ZM102 227h12v8h-12ZM122 227h12v8h-12Z" fill="#1f4a5c"/><path d="M100 206h20v16h-20Z" fill="#1f6f4a"/></g>';
+      s += '<g class="a-pop" style="' + D(.75) + '"><path d="M34 150Q52 178 46 238Q30 212 34 150Z" fill="#ff8f66" stroke="#fff" stroke-width="2"/><path d="M38 162l7 70" stroke="#fff" stroke-width="2"/></g>';
+      s += '<g class="a-agua" style="' + D(.4) + '" fill="none" stroke="#8fd8ff" stroke-width="4" stroke-linecap="round"><path d="M-40 268q20-10 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0"/><path d="M-20 284q20-10 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0"/></g>';
+      return s;
+    },
     /* Montevideo (tarjeta #324): el sol sobre el río, el Palacio Salvo, la rambla, un tambor de candombe y un mate. */
     montevideo: () => {
       let s = '<circle class="a-amanece" style="' + D(0) + '" cx="300" cy="88" r="28" fill="#f4b9a8" opacity=".95"/>';
@@ -463,6 +473,7 @@
 
   /* Figuras que salen al tocar la portada. */
   const FIG = {
+    sidney: '<path d="M2 17Q4 8 10 4Q10 11 8 17Z" fill="#fff" stroke="#07374d" stroke-width=".7"/><path d="M7 17Q10 7 17 3Q16 11 13 17Z" fill="#fff" stroke="#07374d" stroke-width=".7"/><path d="M13 17Q15 11 19 10Q18 14 17 17Z" fill="#fff" stroke="#07374d" stroke-width=".7"/><path d="M1 18h18" stroke="#0a6387" stroke-width="1.5" stroke-linecap="round"/>',
     orlando: '<circle cx="10" cy="11.500" r="8" fill="#ff8a2b" stroke="#fff" stroke-width=".7"/><path d="M10 4q0 -3 2 -4" stroke="#5a3b22" stroke-width="1.200" fill="none"/><path d="M11 2.500q5 -3 7 1q-4 3 -7 -1Z" fill="#3f9b5f"/>',
     cusco: '<path d="M7 1H13V4H16V7H19V13H16V16H13V19H7V16H4V13H1V7H4V4H7Z" fill="#a8432f" stroke="#fff" stroke-width=".7"/><circle cx="10" cy="10" r="3" fill="#fff"/>',
     shanghai: '<path d="M10 0V19" stroke="#e9f5f3" stroke-width="1.6"/><circle cx="10" cy="14" r="4.6" fill="#e0558c" stroke="#fff" stroke-width=".6"/><circle cx="10" cy="6.5" r="3" fill="#e0558c" stroke="#fff" stroke-width=".6"/><path d="M5 20l5-4 5 4" fill="none" stroke="#e9f5f3" stroke-width="1.4"/>',
@@ -528,7 +539,7 @@
     cancun: '<ellipse cx="11" cy="12" rx="7" ry="6" fill="#3f8f5f" stroke="#0b3b2a" stroke-width=".9"/><circle cx="19" cy="11" r="2.600" fill="#6fbf86" stroke="#0b3b2a" stroke-width=".8"/><path d="M6 8L2 5M15 7l3-3M6 16l-4 3M15 17l3 3" stroke="#3f8f5f" stroke-width="2.400" stroke-linecap="round"/><path d="M8 10l3-2 3 2v4l-3 2-3-2Z" fill="none" stroke="#cdeed8" stroke-width=".8"/>'
   };
   /* Cómo se mueven: "cae" (con gravedad, como monedas tiradas), "sube" (como burbujas) o "explota" (para todos lados). */
-  const MOV = { orlando: "explota", cusco: "sube", shanghai: "sube", losangeles: "explota", budapest: "sube", cancun: "sube", roma: "cae", rio: "sube", amsterdam: "cae", paris: "explota", madrid: "explota", berlin: "explota", caba: "explota", barcelona: "explota", bogota: "explota", lisboa: "cae", tokio: "cae", pekin: "sube", londres: "sube", bangkok: "explota", nuevayork: "cae", estambul: "cae", dubai: "explota", singapur: "explota", seul: "sube", cdmx: "cae", hongkong: "cae", milan: "sube", kualalumpur: "cae", praga: "sube", viena: "sube", santiago: "cae", lima: "cae", montevideo: "sube", miami: "sube", florencia: "sube", venecia: "sube", atenas: "cae", osaka: "cae", sanpablo: "sube" };
+  const MOV = { sidney: "sube", orlando: "explota", cusco: "sube", shanghai: "sube", losangeles: "explota", budapest: "sube", cancun: "sube", roma: "cae", rio: "sube", amsterdam: "cae", paris: "explota", madrid: "explota", berlin: "explota", caba: "explota", barcelona: "explota", bogota: "explota", lisboa: "cae", tokio: "cae", pekin: "sube", londres: "sube", bangkok: "explota", nuevayork: "cae", estambul: "cae", dubai: "explota", singapur: "explota", seul: "sube", cdmx: "cae", hongkong: "cae", milan: "sube", kualalumpur: "cae", praga: "sube", viena: "sube", santiago: "cae", lima: "cae", montevideo: "sube", miami: "sube", florencia: "sube", venecia: "sube", atenas: "cae", osaka: "cae", sanpablo: "sube" };
 
   const nombreCiudad = id => {
     const c = (window.GUIA_CIUDADES || []).find(x => x.id === id);
