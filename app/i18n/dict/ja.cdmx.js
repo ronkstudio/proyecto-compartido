@@ -453,7 +453,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Música, danza, teatro y arte en lugares históricos del centro.": "中心部の歴史的な場所で音楽、舞踊、演劇、アートが楽しめます。",
 "Último sábado de junio": "6月の最終土曜日",
 "Una marcha muy concurrida por el centro: hay calles cortadas y mucha gente en el metro.": "中心部を行く大規模な行進。道路規制があり地下鉄も混みます。",
-"Mediados de julio": "7月中旬",
 "Feria de las Flores de San Ángel": "サン・アンヘル花祭り",
 "Adornos de flores, muestras y conciertos en el barrio de San Ángel.": "サン・アンヘル地区で花の飾り、展示、コンサート。",
 "Cuarto domingo de agosto": "8月の第4日曜日",

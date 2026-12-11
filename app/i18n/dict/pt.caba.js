@@ -1095,7 +1095,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Rápido y sabroso para seguir caminando.": "Rápido e saboroso para seguir caminhando.",
 "Preguntá por el nivel de picante.": "Pergunte pelo nível de pimenta.",
 "El patio es ideal de día o al atardecer.": "O pátio é ideal de dia ou no pôr do sol.",
-"Pedí la tabla de degustación.": "Peça a régua de degustação.",
 "Probá el café de la casa con medialunas.": "Prove o café da casa com medialunas.",
 "Parada lógica antes o después del Colón.": "Parada lógica antes ou depois do Colón.",
 "Al fondo están las mesas de juego.": "Nos fundos ficam as mesas de jogo.",

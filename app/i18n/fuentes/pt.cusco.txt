@@ -1,0 +1,776 @@
+1|A capital inca, o Vale Sagrado e Machu Picchu
+2|Praças, sítios incas, igrejas, museus e mirantes
+3|Cozinha cusquenha, autoral, internacional e cafés
+4|Bares, pisco, música ao vivo e baladas
+5|Caminhadas, passeios guiados, trens e oficinas
+6|Vale Sagrado, Machu Picchu e montanhas coloridas
+7|Hostels, pousadas e hotéis
+8|Mercados, tecidos, alpaca, mercearias e supermercados
+9|Trekking, rafting, bike e futebol na altitude
+10|Danças, cinemas, planetário, crianças e relax
+11|O coração de Cusco
+12|Catedral, arcadas, museus, restaurantes e quase tudo a pé.
+13|Muito central e animado, também à noite.
+14|Artesãos e boemia
+15|Ruas íngremes de casas brancas, ateliês, cafés e mirantes.
+16|Ótimo para se hospedar, com muitas escadas.
+17|Mercado e vida local
+18|O grande mercado, o convento de São Francisco e ruas comerciais.
+19|Perto do centro e mais barato; fique atento à noite.
+20|O alto do centro
+21|Bairros na encosta, com vistas e muitos hostels.
+22|Prepare-se para subir escadas.
+23|Templo do sol e bancos
+24|O Qoricancha, tecidos, bancos e casas de câmbio.
+25|A Cusco do dia a dia
+26|Estádio, shoppings, supermercados e terminais.
+27|Mais tranquilo e barato, a uma curta corrida do centro.
+28|Ruínas acima da cidade
+29|A fortaleza, Qenko, Tambomachay e o Cristo Blanco.
+30|Para visitar de dia.
+31|Mercado e terraços incas
+32|Vilarejo do Vale Sagrado com ruínas na montanha.
+33|Tranquilo e uma boa base para o vale.
+34|Vale, sal e campo
+35|O centro do Vale Sagrado, as salineiras, Moray e Chinchero.
+36|Mais baixo que Cusco, bom para se aclimatar.
+37|Povoado inca vivo
+38|Ruas incas, a fortaleza e a estação de trem.
+39|Ideal para pegar o trem cedo.
+40|Ao pé da cidadela
+41|Também chamado Aguas Calientes: trem, termas e ônibus para Machu Picchu.
+42|Vale a pena passar uma noite para subir cedo.
+43|Montanhas e caminhos
+44|Montanhas coloridas, lagoas, ruínas do sul e os caminhos incas.
+45|Passeios de um dia ou mais.
+46|Cusco em 1 dia
+47|Cusco de graça
+48|De Poroy, Ollantaytambo ou Urubamba até Machu Picchu Pueblo
+49|PeruRail e Inca Rail
+50|O centro se faz a pé
+51|Entre a Plaza de Armas, San Blas e San Pedro vai-se a pé, com calma por causa da altitude.
+52|Escadas
+53|Muitas ruas são íngremes e de pedra: use calçado confortável.
+54|Combine antes
+55|Os táxis não têm taxímetro: pergunte o preço antes de entrar.
+56|Peça o táxi na sua hospedagem ou no estabelecimento.
+57|Vans e carros compartilhados
+58|Saem para Pisac, Urubamba, Ollantaytambo e Chinchero de pontos diferentes conforme o destino.
+59|Trem para Machu Picchu
+60|Compre com antecedência
+61|As passagens têm horário marcado e esgotam na alta temporada. Leve o passaporte.
+62|De onde sai
+63|Conforme a época e a empresa, sai de Poroy, Ollantaytambo ou Urubamba: confira na sua passagem.
+64|Velasco Astete (CUZ)
+65|Fica dentro da cidade, a uma curta corrida de táxi do centro.
+66|Rodoviária
+67|Saem ônibus para Lima, Puno, Arequipa e Bolívia. Veja de qual terminal sai a sua empresa.
+68|Cusco está a uns 3400 metros: no primeiro dia descanse, coma leve e beba água.
+69|Se você tem problemas cardíacos ou pulmonares, consulte um médico antes de viajar.
+70|Com dor de cabeça forte, falta de ar ou confusão, procure atendimento médico.
+71|Cuide da mochila e do celular no mercado, nas vans e em aglomerações.
+72|À noite, volte de táxi se o caminho for escuro ou tiver muitas escadas.
+73|Caixas eletrônicos e cédulas
+74|Use caixas eletrônicos dentro de bancos e veja se ninguém está seguindo você.
+75|Confira as cédulas: podem circular notas falsas.
+76|Agências e ingressos
+77|Contrate passeios em agências estabelecidas e peça por escrito o que está incluído.
+78|Compre os ingressos de Machu Picchu no site oficial ou com sua agência.
+79|Um só ingresso para vários sítios e museus de Cusco e do Vale Sagrado; há completo e parcial.
+80|Tem limite diário e horário de entrada: compre com antecedência.
+81|Aceita-se cartão em estabelecimentos grandes; em mercados, vans e mercearias é bom ter dinheiro.
+82|A gorjeta não é obrigatória; em restaurantes e para guias costuma-se deixar algo.
+83|Duas estações
+84|De maio a outubro é seco, com dias de sol e noites frias. De novembro a abril chove mais.
+85|Agasalho e sol
+86|Vista-se em camadas: o sol é forte e na sombra faz frio.
+87|Fala-se espanhol e também quéchua.
+88|As mercearias de bairro vendem água, pão e o básico.
+89|Passaporte de Cusco
+90|Marque os lugares que você conhece e ganhe carimbos: ruínas, igrejas, museus, mercados, bairros…
+91|Madrugada em Cusco
+92|🌃 Bares, pisco e música ao vivo
+93|Sem estação por perto: melhor a pé ou de táxi
+94|O que você procura? Ruínas, museus, mercados, alpaca…
+95|Ex.: Plaza de Armas, San Blas, Sacsayhuamán…
+96|Ex.: Pisac, Urubamba, Ollantaytambo…
+97|Sítios incas
+98|Do aeroporto de Cusco (CUZ)
+99|PeruRail
+100|Trem para Machu Picchu, Puno e Arequipa
+101|Inca Rail
+102|Ingressos de Machu Picchu
+103|Venda oficial do Ministério da Cultura
+104|Combine o preço do táxi antes de entrar ou peça o traslado à sua hospedagem.
+105|Ao aterrissar, movimente-se devagar: a altitude se faz sentir.
+106|O aeroporto fica dentro da cidade e a viagem até o centro é curta.
+107|Trem para Machu Picchu, vans, táxis e aeroporto
+108|Compre o trem para Machu Picchu com antecedência.
+109|Nos táxis, combina-se o preço antes de entrar.
+110|Trem, vans, táxis e aeroporto
+111|No centro não compensa: ruas estreitas e pouco espaço. Para o Vale Sagrado, melhor van, passeio ou carro com motorista.
+112|Passeios de ônibus e a pé.
+113|EMUFEC: festas de Cusco
+114|Cusco tem um aeroporto, o Velasco Astete (CUZ), dentro da cidade. Muitas viagens passam antes por Lima.
+115|Como vai? (em quéchua)
+116|Estou bem (em quéchua)
+117|Obrigado (em quéchua)
+118|Obrigado, entre conhecidos (em quéchua)
+119|Sim / Não (em quéchua)
+120|O mal da altitude
+121|O ingresso que vale para vários sítios
+122|⛰️ Como lidar com a altitude nos primeiros dias
+123|🚆 Como ir a Machu Picchu
+124|iPerú, informações turísticas (centro)
+125|Informações turísticas de Pisac
+126|Informações turísticas de Urubamba
+127|Delegacia de Cusco
+128|Delegacia de Wanchaq
+129|Delegacia de Pisac
+130|Delegacia de Urubamba
+131|Delegacia de Ollantaytambo
+132|Delegacia de Machu Picchu
+133|Hospital Regional de Cusco
+134|Hospital Adolfo Guevara Velasco (EsSalud)
+135|Hospital Antonio Lorena
+136|Clínica Pardo
+137|Centro de Saúde de Machu Picchu
+138|Consulado da Bolívia
+139|Vice-consulado honorário da Espanha
+140|Consulado honorário dos Países Baixos
+141|Consulado da Suíça
+142|Aeroporto Velasco Astete (CUZ)
+143|O aeroporto da cidade.
+144|Rodoviária de Cusco
+145|Estação Wanchaq
+146|Pegada inca
+147|4 sítios incas
+148|Sinos e claustros
+149|3 igrejas ou conventos
+150|Igrejas e conventos
+151|Sabor cusquenho
+152|2 lugares de cozinha cusquenha
+153|Cozinha cusquenha
+154|Cusquenho honorário
+155|Comprar o ingresso de Machu Picchu e o trem com antecedência
+156|Consultar um médico em caso de dúvidas sobre a altitude
+157|Descansar no primeiro dia por causa da altitude
+158|Combinar o preço do táxi antes de entrar
+159|Plaza de Armas e San Blas
+160|San Pedro e El Sol
+161|Os altos de Cusco
+162|O centro e seus altos
+163|Vale Sagrado e Machu Picchu
+164|machu picchu
+165|Blocos, água e espuma nas ruas e povoados.
+166|Segunda-feira Santa
+167|Senhor dos Tremores
+168|A grande procissão do padroeiro da cidade, na Semana Santa.
+169|Antes de Corpus Christi
+170|Qoyllur Rit'i
+171|Peregrinação andina à montanha, com danças.
+172|Corpus Christi
+173|As imagens das paróquias percorrem a Plaza de Armas.
+174|24 de junho
+175|Inti Raymi
+176|A festa do sol, do Qoricancha até Sacsayhuamán. Reserve com muita antecedência.
+177|Virgem do Carmo de Paucartambo
+178|Dias de danças e máscaras no povoado de Paucartambo.
+179|24 de dezembro
+180|Santurantikuy
+181|Feira de artesanato natalino na Plaza de Armas.
+182|A praça principal, com a catedral, a Compañía de Jesús e arcadas cheias de sacadas.
+183|Volte à noite, quando as igrejas e os morros se iluminam.
+184|Uma rua com muros incas onde está a famosa pedra de doze ângulos.
+185|Olhe sem tocar.
+186|A pracinha do bairro dos artesãos, com uma fonte e ruas íngremes ao redor.
+187|Chegue a pé pela Cuesta de San Blas.
+188|Uma praça arborizada e tranquila a poucos passos da Plaza de Armas.
+189|Bom lugar para se sentar um pouco.
+190|Praça com jardins em frente ao convento, a caminho do mercado de San Pedro.
+191|Siga daqui até o arco de Santa Clara.
+192|Um recanto de pedra com casarões coloniais transformados em museus e hotéis.
+193|Fica subindo a partir da catedral.
+194|O grande templo do sol dos incas, com o convento de Santo Domingo construído em cima.
+195|Paga-se na entrada, à parte do boleto turístico.
+196|A fortaleza de pedras gigantes no alto da cidade.
+197|Entra no boleto turístico; suba devagar por causa da altitude.
+198|Santuário inca esculpido na rocha, com canais e passagens.
+199|Dá para combinar a pé com Sacsayhuamán.
+200|Ruínas de um posto inca de tom avermelhado junto à estrada para Pisac.
+201|Faz parte do mesmo roteiro que Tambomachay.
+202|Fontes de pedra incas onde a água ainda corre.
+203|É o mais distante do grupo: comece por aqui e desça a pé.
+204|Fortaleza e templo inca com terraços que sobem a montanha.
+205|Entre cedo para evitar os grupos.
+206|Os depósitos incas no morro em frente às ruínas, com vista para todo o povoado.
+207|A trilha é íngreme: leve um bom calçado.
+208|Terraços, bairros e templos incas no topo, acima do povoado.
+209|Suba de táxi e desça a pé.
+210|Terraços circulares afundados que teriam servido para experimentar cultivos.
+211|Combine com as salineiras de Maras.
+212|A cidade inca entre montanhas, a visita mais famosa do Peru.
+213|Os ingressos têm data e vagas limitadas: compre com antecedência.
+214|A catedral colonial, cheia de pinturas da escola cusquenha.
+215|Procure o quadro da Última Ceia com um porquinho-da-índia na mesa.
+216|Fachada barroca de pedra em frente à praça e um grande altar dourado.
+217|Suba para ver a praça do coro, se estiver aberto.
+218|Claustros coloniais e uma coleção de pintura religiosa.
+219|Pergunte sobre a visita guiada.
+220|Convento de freiras erguido sobre a antiga casa das mulheres escolhidas do Inca.
+221|Dá para combinar com o Qoricancha na mesma manhã.
+222|Claustro de pedra e um ostensório muito trabalhado no museu.
+223|Fica a meia quadra da Plaza de Armas.
+224|Igreja pequena com um púlpito entalhado em madeira que é uma obra-prima.
+225|Entre só pelo púlpito: vale a pena.
+226|A igreja branca sobre a colina, com uma das melhores vistas do centro.
+227|Suba ao campanário, se estiver aberto.
+228|Igreja jesuíta com tetos e paredes totalmente pintados.
+229|Fica no caminho para Puno: inclua junto com Tipón e Pikillacta.
+230|A coleção mais completa sobre as culturas anteriores aos incas e o império.
+231|Reserve um bom tempo.
+232|Peças encontradas em Machu Picchu, em um casarão colonial.
+233|Ideal antes de visitar a cidadela.
+234|Cerâmica, ouro e madeira das culturas do antigo Peru, muito bem iluminados.
+235|Fica na pracinha das Nazarenas.
+236|A história da região na casa do Inca Garcilaso de la Vega.
+237|Entra no boleto turístico.
+238|Tecidos andinos e tecelãs trabalhando à vista.
+239|A entrada é gratuita; a loja ajuda as comunidades.
+240|Um museu subterrâneo com cerâmicas e achados do templo do sol.
+241|Artesanato e arte popular da região.
+242|O museu ao pé do caminho para Machu Picchu, sobre como foi construída e redescoberta.
+243|Dá para chegar a pé a partir do povoado.
+244|A estátua sobre a cidade, com vista para os telhados vermelhos de Cusco.
+245|Vá ao entardecer e leve agasalho.
+246|Mirante natural em frente à igreja de San Cristóbal.
+247|Sobe-se do centro por ruas em escadaria.
+248|Terraço no alto do bairro com vista para a Plaza de Armas.
+249|Suba sem pressa: a altitude se faz sentir.
+250|Cozinha andina em um pátio de San Blas, com pratos no forno de barro.
+251|Reserve para a noite; faz frio no pátio.
+252|Cozinha regional do cozinheiro peruano mais famoso.
+253|Uma quinta clássica de comida cusquenha ao ar livre.
+254|É mais um programa de almoço do que de noite.
+255|Picantería com pratos fartos da região e ambiente local.
+256|Vá no almoço e com fome.
+257|picantería
+258|Clássico das arcadas, com cozinha peruana e pratos andinos.
+259|Bom lugar para provar alpaca.
+260|Pratos peruanos e bufê em uma sacada sobre a Plaza de Armas.
+261|Peça uma mesa perto da sacada.
+262|sacada
+263|Cozinha autoral no pátio envidraçado do Museu de Arte Pré-Colombiana.
+264|Tapas, massas e pratos autorais em um casarão.
+265|Embaixo há um café para algo mais rápido.
+266|Clássicos peruanos com apresentação caprichada em frente à praça.
+267|Na alta temporada convém reservar.
+268|Peixes, ceviches e fusões peruano-japonesas nas arcadas.
+269|Peça um pisco sour da casa.
+270|Carnes na pedra e pratos peruanos.
+271|Bom para um jantar sem pressa.
+272|Cafés da manhã enormes e pratos internacionais, muito querido pelos viajantes.
+273|Há fila na hora do café da manhã.
+274|Cozinha da Índia para variar do cardápio andino.
+275|Pergunte o quanto cada prato é apimentado.
+276|Chifa: a mistura peruana da cozinha chinesa, em versão caprichada.
+277|Prove o arroz chaufa.
+278|Cozinha de verduras e grãos andinos em um pátio descontraído.
+279|O menu do almoço rende muito.
+280|Refeitório simples com prato do dia e bufê de saladas.
+281|Opção econômica e farta.
+282|menu
+283|Lanches rápidos e pizzas
+284|Pizzas no forno a lenha, um clássico entre mochileiros.
+285|Bom jantar tranquilo depois de caminhar.
+286|Barracas com sucos, caldos e pratos caseiros dentro do mercado.
+287|Sente-se onde vir mais gente local.
+288|Local tradicional de chicha de jora e pratos criollos.
+289|Prove a chicha com um chicharrón.
+290|Chicharrón de porco com mote e molho criollo, ao estilo cusquenho.
+291|É programa para um café da manhã reforçado ou almoço.
+292|chicharrón
+293|Cafés e chocolates
+294|Café de toda a vida, com leite fresco, doces e sanduíches.
+295|Prove a lengua de suspiro.
+296|Café especial com grãos peruanos.
+297|Peça que recomendem a origem.
+298|Café com bolos caseiros em uma casa antiga.
+299|Ótimo para uma pausa na subida para San Blas.
+300|Café e loja de chocolate de cacau peruano.
+301|Peça o chocolate quente.
+302|Cozinha autoral em uma casa com jardim em Urubamba.
+303|Reserve se for na alta temporada.
+304|Café e cozinha de fusão andina na praça de Pisac.
+305|Bom descanso depois do mercado.
+306|Terraço com saladas, pizzas e sobremesas caseiras.
+307|Suba ao terraço.
+308|Um café colorido da praça com café da manhã e prato do dia.
+309|Peça o menu do almoço.
+310|Restaurante junto à estação, com produtos da própria horta.
+311|Ideal antes de pegar o trem.
+312|Café da praça cujos lucros apoiam projetos para crianças.
+313|Tem vista para a fortaleza.
+314|Pratos peruanos e sanduíches generosos no centro do povoado.
+315|Boa parada para o almoço.
+316|Cozinha franco-peruana num salão cheio de objetos de viajantes.
+317|Bufê do hotel que fica na entrada da cidadela.
+318|Refeitórios do mercado com pratos simples para o povo.
+319|É a opção econômica do povoado.
+320|As arcadas iluminadas, com sacadas de bares sobre a praça.
+321|Caminhe antes de escolher onde entrar.
+322|A rua de bares, música e agências a poucos passos da praça.
+323|À noite há promotores: escolha com calma.
+324|Ruas de pedra com bares pequenos e um clima bem boêmio.
+325|Volte por ruas iluminadas.
+326|Pub irlandês com sacada a um passo da praça.
+327|Bom lugar para assistir a jogos.
+328|Taproom de uma cervejaria artesanal do vale.
+329|Pub tranquilo e econômico no centro.
+330|Para uma cerveja sem barulho.
+331|Cervejas artesanais peruanas.
+332|Experimente alguma com ingredientes andinos.
+333|Bar dedicado ao pisco, com degustações e música.
+334|Peça uma degustação guiada e beba com calma por causa da altitude.
+335|Coquetéis com pisco num salão amplo.
+336|Experimente o chilcano.
+337|Bar e sala boêmia com poltronas e comida.
+338|É bom para conversar.
+339|Restobar com uma das vistas mais bonitas da cidade iluminada.
+340|O bar do hotel instalado no antigo convento de San Agustín.
+341|Mesmo sem se hospedar, você pode passar para tomar algo.
+342|Bar de um hotel de luxo num antigo seminário, com degustações de pisco.
+343|Coquetelaria num casarão em frente ao Qoricancha.
+344|Passe depois de visitar o templo.
+345|Pista de dança clássica de mochileiros nas arcadas.
+346|A entrada costuma ser grátis cedo.
+347|Música ao vivo e festa, do rock à cumbia.
+348|Veja quem toca nessa noite.
+349|Balada no centro com música variada.
+350|Cuide das suas coisas na pista.
+351|Um clube de jazz num casarão do centro.
+352|Para ouvir sentado.
+353|Hostel grande e animado num casarão, a duas quadras da praça.
+354|Se quiser dormir cedo, peça um quarto longe do pátio.
+355|Hostel de festa num edifício histórico na subida de Santa Ana.
+356|É para quem quer agito.
+357|Hostel social com bar próprio.
+358|Você conhece gente logo de cara.
+359|Hostel simples e acolhedor na rua Choquechaca.
+360|Tem boa localização para ir a pé a San Blas.
+361|Hostel com pátio e lareira.
+362|Pergunte por quartos privativos.
+363|Casas e pousadas
+364|Pousada colonial com pátio e boa vista em San Blas.
+365|Há escadas: viaje com pouca bagagem.
+366|Casarão pequeno no bairro dos artesãos.
+367|Hotel com fim solidário que apoia crianças da cidade.
+368|Entra-se por um portal inca de pedra e dentro há jardins.
+369|Peça um quarto com aquecimento.
+370|Hotel de rede peruana a poucos passos da praça.
+371|Cômodo se você chegar tarde.
+372|Hotel num casarão colonial restaurado.
+373|Peça um quarto na parte antiga.
+374|Hotel moderno próximo ao centro, com comodidades de rede.
+375|Prático para ir ao Qoricancha.
+376|Hotel com pátio colonial na rua San Agustín.
+377|Escolha entre a ala antiga e a moderna.
+378|Hotel caprichado e tranquilo de rede peruana.
+379|Boa relação entre localização e conforto.
+380|Um antigo seminário com claustro e capela transformado em hotel.
+381|Mesmo sem se hospedar, dê uma olhada na capela.
+382|Suítes num antigo convento, com piscina.
+383|Um dos mais exclusivos da cidade.
+384|Hotel erguido sobre um convento, com vestígios arqueológicos à vista.
+385|Peça para ver as peças do subsolo.
+386|Casarão colonial intimista na praça Nazarenas.
+387|Poucas suítes: reserve com antecedência.
+388|intimista
+389|Grande casarão com muros incas e arte colonial em frente ao Qoricancha.
+390|Percorra os salões.
+391|Hostel de mochileiros no povoado ao pé da cidadela.
+392|Guardam mochilas enquanto você sobe.
+393|Uma hospedagem clássica do povoado, junto à praça.
+394|Peça um quarto longe dos trilhos.
+395|Cabanas de madeira na encosta, entre árvores.
+396|Os quartos altos têm melhor vista.
+397|O único hotel na entrada da cidadela.
+398|Permite entrar antes da maioria.
+399|Pousada com jardins em terraços em frente à fortaleza.
+400|Peça um café no jardim.
+401|Pousada tranquila nas ruelas incas do povoado.
+402|O acesso é a pé.
+403|Hotel com jardins a caminho da estação.
+404|Cômodo se você for pegar o trem cedo.
+405|Casinhas com jardins, piscina e cavalos no Vale Sagrado.
+406|Fique duas noites para aproveitar.
+407|Hotel numa antiga fazenda junto ao rio.
+408|Dormir no vale ajuda a se aclimatar.
+409|O grande mercado do centro: frutas, queijos, flores, tecidos e refeitórios.
+410|Vá de manhã e cuide das suas coisas.
+411|Mercado pequeno e agradável, com sucos e barracas de artesanato.
+412|Bom café da manhã antes de caminhar.
+413|Mercado de bairro, sem turistas.
+414|Para ver como um cusquenho faz compras.
+415|Barracas de artesanato, tecidos e comida no povoado de Pisac.
+416|Pechinche com gentileza.
+417|Mercado do povoado tecelão, na altura das montanhas.
+418|Combine com a igreja de Chinchero.
+419|Artesanato e têxteis
+420|Grande galpão de barracas de lembranças e artesanato no fim da avenida El Sol.
+421|Compare várias barracas antes de comprar.
+422|Barracas de artesanato a poucos passos da praça.
+423|Serve para lembrancinhas.
+424|Loja de artesanato na subida para San Blas.
+425|Tecidos feitos à mão por comunidades da região.
+426|São caros porque levam semanas de trabalho.
+427|Demonstração de tingimento e tecelagem com venda direta.
+428|Deixe uma gorjeta se assistir à demonstração.
+429|demonstração
+430|Alpaca e moda
+431|Marca peruana de peças finas de alpaca e vicunha.
+432|Confira a etiqueta de composição.
+433|Roupa de design em alpaca.
+434|Há várias lojas perto da praça.
+435|Peças de alpaca de corte moderno.
+436|Compare com outras lojas antes.
+437|Suéteres e cachecóis de alpaca.
+438|Toque o tecido: a boa alpaca é macia e fresca ao toque.
+439|Chocolates e café
+440|Chocolates artesanais de cacau peruano.
+441|Bom presente, se aguentar a viagem.
+442|Bombons feitos à mão com sabores locais.
+443|Peça para provar antes de escolher.
+444|Chocolateria artesanal pequena.
+445|Pergunte pelos recheios de frutas andinas.
+446|Café de produtores peruanos para tomar e levar.
+447|Leve um pacote em grão.
+448|O maior shopping, com marcas, cinema e praça de alimentação.
+449|Útil para o que você tiver esquecido.
+450|Galerias populares onde se encontra de tudo.
+451|Vá de dia e com pouco dinheiro vivo.
+452|Galeria comercial no centro.
+453|Serve para uma compra rápida.
+454|Galeria na avenida de la Cultura.
+455|Fica a caminho da universidade.
+456|Minimercado (aqui chamado de bodega ou market) junto à praça.
+457|Um pouco mais caro, mas bem à mão.
+458|Mercearia do centro para água, biscoitos e itens básicos.
+459|Pague com notas pequenas.
+460|Minimercado na Santa Catalina Ancha.
+461|Serve para montar a mochila antes de um passeio.
+462|Mercearia na subida para San Cristóbal.
+463|Compre água antes de continuar subindo.
+464|A mercearia de bairro de San Blas.
+465|No Peru, "abarrotes" são os alimentos de mercearia.
+466|Pequeno market a caminho de San Blas.
+467|Útil para o café da manhã.
+468|Rede peruana de lojas de conveniência.
+469|Você vai ver várias pela cidade.
+470|Minimercado perto da avenida El Sol.
+471|Para uma compra rápida.
+472|Supermercado de uma rede de Cusco no centro.
+473|Bons preços de água e lanches.
+474|Filial central de uma das grandes redes do Peru.
+475|Mais variedade que uma mercearia.
+476|Supermercado local na região da avenida La Cultura.
+477|Tem produtos importados.
+478|Hipermercado de rede a caminho do leste.
+479|Vale a pena para estadias longas.
+480|Supermercado grande na avenida La Cultura.
+481|Fica a caminho do aeroporto, pelo lado da universidade.
+482|Supermercado de bairro perto da avenida El Sol.
+483|Para repor água e frutas.
+484|Caminhadas e trekking
+485|A caminhada de vários dias que chega a Machu Picchu pela Porta do Sol.
+486|Só se faz com agência e as vagas são limitadas: reserve com meses de antecedência.
+487|A alternativa de montanha à Trilha Inca, com picos nevados e selva.
+488|Aclimate-se antes de partir.
+489|A subida à montanha que se vê atrás da cidadela.
+490|Exige ingresso à parte, com vagas limitadas.
+491|Trilha muito íngreme em frente à cidadela, com escadas.
+492|Pergunte se está liberado antes de ir.
+493|A caminhada por escadarias da Plaza de Armas até a fortaleza.
+494|Suba devagar e leve água.
+495|Uma subida curta, mas puxada, até uma lagoa turquesa aos pés do nevado.
+496|Faz-se em passeio de um dia.
+497|Descidas de bote pelo rio do Vale Sagrado.
+498|Escolha uma agência com colete, capacete e guia.
+499|Pedalada pelo planalto com nevados ao fundo.
+500|As agências fornecem a bicicleta e o capacete.
+501|Parque de aventura com atrações nas alturas nos arredores.
+502|Piscina municipal aquecida do vale.
+503|Estádios e quadras
+504|O estádio do Cienciano e o futebol de Cusco.
+505|A altitude pesa para os visitantes.
+506|Campo e pista da universidade.
+507|Partidas locais simples.
+508|Piscina pública do distrito.
+509|Pergunte sobre os horários livres.
+510|Área esportiva e de lazer do bairro.
+511|Bom para ver o esporte local.
+512|Quadras de bairro a poucos passos do centro.
+513|Leve uma bola se quiser participar.
+514|Povoado com mercado, praça e igreja aos pés das ruínas.
+515|Reserve pelo menos meio dia.
+516|Um povoado inca ainda habitado, com canais e ruas de pedra.
+517|Passe a noite: à noite é outra coisa.
+518|Povoado de altitude com igreja colonial sobre muros incas e tecelãs.
+519|As ruínas estão incluídas no boleto turístico.
+520|A cidade central do vale, boa base para explorá-lo.
+521|Fica mais baixo que Cusco: ajuda na aclimatação.
+522|Milhares de poços de sal numa encosta, explorados desde antes dos incas.
+523|Pagam-se à parte do boleto turístico.
+524|O povoado aonde se chega de trem e de onde se sobe à cidadela.
+525|Dormir aqui permite subir cedo.
+526|Piscinas de água quente para descansar as pernas.
+527|Trilha com vegetação de selva e uma cachoeira.
+528|Caminha-se ao lado dos trilhos.
+529|A montanha listrada de cores, em grande altitude.
+530|Vá depois de vários dias de aclimatação.
+531|Outra montanha colorida, com menos gente e caminhada mais curta.
+532|Inclui um bosque de pedras.
+533|Lagoa tranquila a caminho de Chinchero.
+534|Há quem ofereça caiaque na margem.
+535|Sul de Cusco
+536|Terraços e canais incas que mostram seu domínio da água.
+537|Uma grande cidade anterior aos incas, da cultura wari.
+538|O templo inca de Wiracocha, com um muro altíssimo.
+539|Fica na rota para Puno.
+540|Fortaleza em forma de chifres sobre o cânion do Apurímac.
+541|É um passeio longo e com caminhada.
+542|cânion
+543|Cultura e shows
+544|Danças e músicas tradicionais da região em um espetáculo noturno.
+545|O teatro da cidade, com peças, concertos e danças.
+546|Veja a programação na porta.
+547|Astronomia inca e observação do céu do sul.
+548|Reserve: costumam te buscar.
+549|Sala da universidade na Plaza de Armas, com atividades culturais.
+550|Veja se há algo aberto ao público.
+551|Complexo de cinema dentro do shopping.
+552|Pergunte pela versão legendada.
+553|Cinema do centro, na rua Cruz Verde.
+554|Programa para uma noite de chuva.
+555|O cinema de Urubamba.
+556|Programação pequena.
+557|Anfiteatro ao ar livre no leste da cidade.
+558|É usado para eventos e festivais.
+559|Um pequeno zoológico da universidade, com fauna da região.
+560|Visita curta com crianças.
+561|Refúgio com condores, pumas e outros animais resgatados.
+562|Fica a caminho de Pisac.
+563|Camelídeos andinos para ver de perto e tecelãs trabalhando.
+564|A entrada é gratuita.
+565|Percurso com cenas em tamanho real das culturas do Peru.
+566|Diverte crianças e adultos.
+567|Relax
+568|Piscinas termais simples do vale.
+569|Leve toalha.
+570|Águas termais no Vale Sagrado.
+571|Pergunte em Calca como chegar.
+572|Caminhadas e visitas
+573|Passeio por conta própria: praça, Hatun Rumiyoc, San Blas e Santa Catalina.
+574|No primeiro dia, caminhe devagar.
+575|Um beco entre paredes incas ao lado da Compañía.
+576|Leva poucos minutos.
+577|Percurso pelo arco de Santa Clara e o mercado de San Pedro.
+578|Faça pela manhã.
+579|Passeios guiados a pé que saem da praça; o pagamento é voluntário.
+580|Confirme o ponto de encontro.
+581|Meio dia pelo Qoricancha, a catedral e as quatro ruínas próximas.
+582|Os ingressos são pagos à parte.
+583|Dia inteiro por Pisac, Ollantaytambo e Chinchero com guia.
+584|Pergunte quanto tempo param em cada local.
+585|Meio dia entre as salineiras e os terraços circulares.
+586|Passeio em ônibus aberto que sobe até o Cristo Branco.
+587|Agasalhe-se: lá em cima venta.
+588|Trens e viagens
+589|O trem de luxo para Machu Picchu, com refeições e música.
+590|Reserva-se com antecedência.
+591|A viagem de trem pelo cânion do Urubamba.
+592|Sente-se do lado do rio.
+593|Os ônibus que sobem a encosta do povoado até a entrada.
+594|Compre a passagem no dia anterior.
+595|Carro com motorista e guia para montar o roteiro no seu ritmo.
+596|Peça o preço total antes de entrar no carro.
+597|Do grão de cacau à barra, em uma aula prática.
+598|Inscreva-se antes: as vagas são limitadas.
+599|Mercado, ceviche e pisco sour em uma aula prática.
+600|Informe suas restrições ao reservar.
+601|Visita a tecelãs de comunidades com uma organização sem fins lucrativos.
+602|Reserve com alguns dias de antecedência.
+603|Academias que ensinam salsa a viajantes.
+604|Boa forma de conhecer gente.
+605|Percurso por uma comunidade vizinha a Urubamba, com suas oficinas caseiras.
+606|Combine antes de ir.
+607|Mirante sobre a cidade, nas alturas.
+608|Chega-se de táxi ou subindo com paciência.
+609|Subida por um paredão de rocha com ancoragens e descida em tirolesas sobre o vale.
+610|Reserve com a empresa operadora e não vá se tiver vertigem.
+611|Spa de hotel com circuito de águas e massagens, aberto a não hóspedes.
+612|Tratamentos e massagens dentro do hotel no antigo convento.
+613|Agende antes.
+614|Massagens nos jardins de um hotel histórico.
+615|Pergunte se atendem não hóspedes.
+616|A versão curta da Trilha Inca, que entra pela Porta do Sol.
+617|As vagas são limitadas: reserva-se com agência.
+618|Um único dia de caminhada que passa por Wiñay Wayna e termina na cidadela.
+619|São necessárias agência e permissão.
+620|Passeio de um dia com o trem de luxo e guia na cidadela.
+621|Trem noturno de luxo entre Cusco, o lago Titicaca e Arequipa.
+622|Tem datas fixas: veja o calendário.
+623|Peru
+624|Passeios e experiências
+625|Prático e bem conectado.
+626|O essencial se você tem só um dia.
+627|Dia 1 · manhã
+628|Dia 1 · meio-dia
+629|Dia 1 · tarde
+630|Dia 2 · manhã
+631|Dia 2 · tarde
+632|Dia 3 · manhã
+633|Dia 3 · tarde
+634|O melhor sem gastar com ingressos.
+635|Um dia pensado para crianças.
+636|A pé: a primeira opção
+637|Aeroporto
+638|Ônibus de longa distância
+639|Polícia
+640|Ambulância (SAMU)
+641|Saúde: orientação
+642|A altitude
+643|Furtos relâmpago
+644|Para entrar no Peru
+645|Requisitos conforme o seu passaporte
+646|Confira no site oficial do consulado qual documento ou visto você precisa antes de comprar as passagens.
+647|Comprovante de entrada
+648|Veja quantos dias lhe deram na entrada e guarde o comprovante, se entregarem.
+649|Ingressos
+650|Sol peruano (PEN), com o símbolo S/.
+651|Cartão e dinheiro
+652|Clima
+653|Bodegas
+654|Ex.: LATAM, Sky, JetSMART…
+655|Cafés
+656|Sol peruano
+657|Valor em soles
+658|Até o centro (Plaza de Armas)
+659|Uma das operadoras de celular do país
+660|Outra das operadoras de celular
+661|Outra opção de chip pré-pago
+662|O mais fácil é um eSIM de viagem comprado antes de sair: você fica conectado assim que pousa.
+663|Você também pode comprar um chip pré-pago nas lojas das operadoras: leve o passaporte.
+664|Há wifi em muitos cafés e hotéis.
+665|Paga-se com cartão em estabelecimentos grandes; em mercados e bodegas convém ter dinheiro.
+666|Confira as notas: às vezes circulam falsas.
+667|Se a maquininha oferecer cobrar na sua moeda, escolha pagar em soles.
+668|Site oficial
+669|Olhe sempre o site oficial: os itinerários e as tarifas mudam.
+670|Avis Perú
+671|Hertz Perú
+672|Budget Perú
+673|No Peru dirige-se pela direita.
+674|Não deixe coisas à vista dentro do carro estacionado.
+675|Para a serra, pergunte sobre o estado da estrada antes de sair.
+676|Táxis e carros com motorista. Você vê o preço antes de pedir.
+677|Carros com motorista e táxis, com preço fechado antes de pedir.
+678|Carros com motorista e táxis, costuma ser o mais barato.
+679|Para se comunicar
+680|Bloqueios, passeatas e greves nas notícias do dia.
+681|⭐ Destaques da semana. Para mais programas, veja as agendas oficiais: confirme antes de ir.
+682|Perú Travel
+683|Já, já
+684|Van ou micro-ônibus do transporte
+685|Para pedir a conta
+686|🛂 Entrada: o que você precisa conforme o seu passaporte
+687|☀️ As estações são ao contrário do hemisfério norte
+688|Ajuda ao turista
+689|Hospitais
+690|Consulados
+691|Aeroportos e estações
+692|Para uma emergência ligue 105.
+693|Para uma emergência ligue 106.
+694|Trâmites e ajuda consular.
+695|Embaixada da Argentina
+696|Embaixada do Brasil
+697|Embaixada do Uruguai
+698|Embaixada do Chile
+699|Consulado da Colômbia
+700|Embaixada do México
+701|Embaixada da Espanha
+702|Embaixada da Itália
+703|Embaixada da França
+704|Embaixada da Alemanha
+705|Embaixada de Portugal
+706|Embaixada dos Estados Unidos
+707|Embaixada do Reino Unido
+708|Embaixada da China
+709|Embaixada do Japão
+710|Embaixada do Canadá
+711|Polícia: 105
+712|Polícia, para emergências.
+713|Ambulância: 106
+714|Emergências médicas.
+715|Farmácias perto, no mapa.
+716|Procura embaixadas no mapa.
+717|Bodega
+718|Banheiro
+719|De mercado em mercado
+720|2 mercados
+721|Mercados e ruas
+722|Passaporte ou documento válido e uma cópia no celular
+723|Conferir no site oficial o que você precisa para entrar de acordo com seu passaporte
+724|Baixar esta guia antes de sair
+725|Conseguir moedas e notas pequenas
+726|Clássicos da cidade
+727|Mirantes
+728|Mercados
+729|shopping
+730|Fevereiro ou março
+731|Carnaval
+732|Maio ou junho
+733|Meados de julho
+734|Emergências
+735|O 106 chama uma ambulância e o 105 chama a polícia.
+736|Medicamentos
+737|Antes de viajar com medicamentos, consulte o site oficial do governo e o da sua embaixada.
+738|Viaje com um seguro que cubra atendimento médico no exterior.
+739|O guia inclui lugares verificados, cada um localizado no mapa.
+740|Usamos níveis ($ a $$$$) em vez de valores porque os preços mudam com frequência. Em muitos lugares o nível é uma estimativa, e isso é indicado.
+741|cantinho
+742|artesanato
+743|Peça para compartilhar.
+744|Reserve antes.
+745|estação
+746|Reserve à noite.
+747|fusion
+748|Lota no almoço.
+749|Ruas para sair
+750|Pubs e cervejarias
+751|Bares
+752|Reserve mesa junto ao parapeito.
+753|Ideal para uma ocasião especial.
+754|Música e baladas
+755|música ao vivo
+756|Hostels
+757|Pede um quarto com vista.
+758|Hotéis centrais
+759|Hotéis de luxo
+760|Pergunte de onde vem cada peça.
+761|comércio justo
+762|Shoppings
+763|galeria
+764|Reserve com antecedência.
+765|Leve touca de natação.
+766|natação
+767|Leve toalha e chinelos.
+768|montanha
+769|astronomia
+770|Cinemas
+771|a pé
+772|Excursões guiadas
+773|Leve protetor solar.
+774|Oficinas
+775|É preciso reservar.
+776|Reserve com muita antecedência.

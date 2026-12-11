@@ -451,7 +451,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Tienda de regalos y recuerdos en Tulum.": "图卢姆的礼品和纪念品店。",
 "Para llevarte algo del viaje.": "带点旅行纪念回家。",
 "Puestos de artesanías en Tulum.": "图卢姆的手工艺品摊位。",
-"Preguntá de dónde viene cada pieza.": "请询问每件物品的产地。",
 "Librería con libros usados y libros sobre la región en Puerto Morelos.": "莫雷洛斯港的书店，有二手书和当地主题书籍。",
 "Buena para llevar lectura a la playa.": "适合挑本书带去海滩看。",
 "Tienda de conveniencia mexicana, la \"tiendita\" de cadena para agua, botanas y básicos.": "墨西哥便利店，即连锁“tiendita”，可买水、零食和日用品。",

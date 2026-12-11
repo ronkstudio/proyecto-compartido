@@ -1095,7 +1095,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Rápido y sabroso para seguir caminando.": "Quick and tasty, to keep you walking.",
 "Preguntá por el nivel de picante.": "Ask about the spice level.",
 "El patio es ideal de día o al atardecer.": "The patio is ideal by day or at sunset.",
-"Pedí la tabla de degustación.": "Order the tasting flight.",
 "Probá el café de la casa con medialunas.": "Try the house coffee with medialunas.",
 "Parada lógica antes o después del Colón.": "A logical stop before or after the Colón.",
 "Al fondo están las mesas de juego.": "The gaming tables are at the back.",

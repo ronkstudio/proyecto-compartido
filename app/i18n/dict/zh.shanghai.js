@@ -423,7 +423,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Buen punto para moverte en metro.": "乘地铁出行很方便。",
 "Hostel conocido en la zona de Jing'an.": "静安一带知名的青年旅舍。",
 "Tiene espacios comunes para conocer gente.": "设有公共空间，方便结识朋友。",
-"Hoteles céntricos": "市中心酒店",
 "Cadena china de hoteles sencillos y prolijos.": "主打简洁整洁的中国连锁酒店。",
 "Confirmá que la sucursal reciba extranjeros.": "请确认该门店是否接待外宾。",
 "Cadena china de categoría media, cómoda.": "舒适的中国中档连锁酒店。",

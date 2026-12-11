@@ -106,7 +106,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Viñas": "Vignobles",
 "pesos chilenos": "pesos chiliens",
 "Monto en pesos chilenos": "Montant en pesos chiliens",
-"Hasta el centro (Plaza de Armas)": "Jusqu'au centre (Plaza de Armas)",
 "Desde el aeropuerto de Santiago (SCL)": "Depuis l'aéroport de Santiago (SCL)",
 "Aeropuerto Arturo Merino Benítez (SCL)": "Aéroport Arturo Merino Benítez (SCL)",
 "Transvip": "Transvip",

@@ -443,7 +443,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Al atardecer es más lindo y fresco.": "No fim da tarde é mais bonito e fresco.",
 "El tren de lujo que recorre la península, con salidas especiales.": "O trem de luxo que percorre a península, com saídas especiais.",
 "Es un viaje de varios días: se reserva con mucha anticipación.": "É uma viagem de vários dias: reserva-se com muita antecedência.",
-"tren de lujo": "trem de luxo",
 "Visita a la fábrica de objetos de peltre y taller para martillar tu propia pieza.": "Visita à fábrica de objetos de estanho e oficina para martelar sua própria peça.",
 "Recorrido guiado para probar la comida callejera con alguien que explica.": "Tour guiado para provar a comida de rua com alguém que explica.",
 "Contá al reservar si hay algo que no comés.": "Ao reservar, avise se há algo que você não come.",

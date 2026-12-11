@@ -511,7 +511,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un restaurante y bar al aire libre en la azotea del Banyan Tree, en el piso 61, con vista abierta para todos lados.": "バンヤンツリー61階の屋上にある屋外レストラン＆バー。全方位が見渡せます。",
 "Si llueve, cierra. Reservá para cenar o andá solo a tomar algo.": "雨の日は閉まります。夕食を予約するか、一杯だけでも。",
 "Una terraza en el piso 33 con cocina peruano-japonesa y vista al Central Park de Bangkok, el parque Benjakitti.": "33階のルーフトップ。ペルー・日本料理と、バンコクのセントラルパーク、ベンジャキッティ公園の眺め。",
-"Reservá mesa junto a la baranda.": "手すり沿いの席を予約しよう。",
 "La terraza del hotel Centara Grand, sobre CentralWorld, con un arco rojo iluminado y vista al centro.": "セントラルワールドの上にあるセンタラ・グランドのルーフトップ。赤く光るアーチと中心街の眺め。",
 "Hay código de vestimenta. Se cierra si llueve.": "ドレスコードあり。雨の日は閉まります。",
 "El bar de jazz del Mandarin Oriental, de 1953, con tragos de autor y música en vivo.": "1953年創業、マンダリン オリエンタルのジャズバー。オリジナルカクテルと生演奏。",

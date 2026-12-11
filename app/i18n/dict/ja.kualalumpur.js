@@ -443,7 +443,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Al atardecer es más lindo y fresco.": "夕暮れ時のほうがきれいで涼しい。",
 "El tren de lujo que recorre la península, con salidas especiales.": "半島を縦断する豪華列車。特別運行日がある。",
 "Es un viaje de varios días: se reserva con mucha anticipación.": "数日間の旅なので、かなり早めの予約が必要。",
-"tren de lujo": "豪華列車",
 "Visita a la fábrica de objetos de peltre y taller para martillar tu propia pieza.": "ピューター工場の見学と、自分の作品を打ち出すワークショップ。",
 "Recorrido guiado para probar la comida callejera con alguien que explica.": "解説を聞きながら屋台料理を味わうガイドツアー。",
 "Contá al reservar si hay algo que no comés.": "食べられないものがあれば予約時に伝えて。",

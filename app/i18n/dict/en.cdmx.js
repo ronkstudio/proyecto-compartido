@@ -453,7 +453,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Música, danza, teatro y arte en lugares históricos del centro.": "Music, dance, theatre and art in historic venues downtown.",
 "Último sábado de junio": "Last Saturday of June",
 "Una marcha muy concurrida por el centro: hay calles cortadas y mucha gente en el metro.": "A very crowded march through downtown: streets are closed and the metro is packed.",
-"Mediados de julio": "Mid-July",
 "Feria de las Flores de San Ángel": "San Ángel Flower Fair",
 "Adornos de flores, muestras y conciertos en el barrio de San Ángel.": "Floral displays, exhibitions and concerts in the San Ángel neighborhood.",
 "Cuarto domingo de agosto": "Fourth Sunday of August",

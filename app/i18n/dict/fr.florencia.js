@@ -492,7 +492,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Se llega con el tranvía.": "On y accède en tramway.",
 "Alimentari de comercio justo.": "Épicerie de commerce équitable.",
 "Tiene productos para llevar.": "Il propose des produits à emporter.",
-"comercio justo": "commerce équitable",
 "Alimentari de productos de comercio justo cerca de San Lorenzo.": "Épicerie de produits du commerce équitable près de San Lorenzo.",
 "Bueno para chocolate y café.": "Bien pour le chocolat et le café.",
 "Alimentari de productos orgánicos en Borgo Pinti.": "Épicerie de produits biologiques à Borgo Pinti.",

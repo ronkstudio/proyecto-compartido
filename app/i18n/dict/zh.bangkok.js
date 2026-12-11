@@ -511,7 +511,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un restaurante y bar al aire libre en la azotea del Banyan Tree, en el piso 61, con vista abierta para todos lados.": "悦榕庄61楼屋顶的露天餐厅和酒吧，四面视野开阔。",
 "Si llueve, cierra. Reservá para cenar o andá solo a tomar algo.": "下雨就关闭。可以订位吃晚餐，也可以只去喝一杯。",
 "Una terraza en el piso 33 con cocina peruano-japonesa y vista al Central Park de Bangkok, el parque Benjakitti.": "33楼的露台，提供秘鲁日本融合料理，可俯瞰曼谷的\"中央公园\"本嘉吉蒂公园。",
-"Reservá mesa junto a la baranda.": "订一张靠栏杆的桌子。",
 "La terraza del hotel Centara Grand, sobre CentralWorld, con un arco rojo iluminado y vista al centro.": "中央世界上方盛泰乐大酒店的露台，有发光的红色拱门，可看市中心。",
 "Hay código de vestimenta. Se cierra si llueve.": "有着装要求。下雨就关闭。",
 "El bar de jazz del Mandarin Oriental, de 1953, con tragos de autor y música en vivo.": "文华东方酒店的爵士酒吧，1953年开业，有招牌鸡尾酒和现场音乐。",

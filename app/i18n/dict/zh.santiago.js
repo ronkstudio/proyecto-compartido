@@ -106,7 +106,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Viñas": "葡萄酒庄",
 "pesos chilenos": "智利比索",
 "Monto en pesos chilenos": "智利比索金额",
-"Hasta el centro (Plaza de Armas)": "至市中心（Plaza de Armas）",
 "Desde el aeropuerto de Santiago (SCL)": "从圣地亚哥机场（SCL）出发",
 "Aeropuerto Arturo Merino Benítez (SCL)": "Arturo Merino Benítez机场（SCL）",
 "Transvip": "Transvip",

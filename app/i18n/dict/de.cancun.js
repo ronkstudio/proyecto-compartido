@@ -451,7 +451,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Tienda de regalos y recuerdos en Tulum.": "Geschenk- und Souvenirladen in Tulum.",
 "Para llevarte algo del viaje.": "Um ein Stück Ihrer Reise mit nach Hause zu nehmen.",
 "Puestos de artesanías en Tulum.": "Kunsthandwerksstände in Tulum.",
-"Preguntá de dónde viene cada pieza.": "Fragen Sie, woher jedes Stück stammt.",
 "Librería con libros usados y libros sobre la región en Puerto Morelos.": "Buchladen in Puerto Morelos mit gebrauchten Büchern und Büchern über die Region.",
 "Buena para llevar lectura a la playa.": "Gut, um sich Strandlektüre zu besorgen.",
 "Tienda de conveniencia mexicana, la \"tiendita\" de cadena para agua, botanas y básicos.": "Mexikanischer Convenience-Store, die \"tiendita\" einer Kette für Wasser, Snacks und das Nötigste.",

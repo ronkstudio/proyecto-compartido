@@ -453,7 +453,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Música, danza, teatro y arte en lugares históricos del centro.": "Musica, danza, teatro e arte in luoghi storici del centro.",
 "Último sábado de junio": "Ultimo sabato di giugno",
 "Una marcha muy concurrida por el centro: hay calles cortadas y mucha gente en el metro.": "Una marcia molto affollata in centro: strade chiuse e tanta gente in metro.",
-"Mediados de julio": "Metà luglio",
 "Feria de las Flores de San Ángel": "Fiera dei fiori di San Ángel",
 "Adornos de flores, muestras y conciertos en el barrio de San Ángel.": "Decorazioni floreali, mostre e concerti nel quartiere di San Ángel.",
 "Cuarto domingo de agosto": "Quarta domenica di agosto",

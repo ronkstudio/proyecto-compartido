@@ -1095,7 +1095,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Rápido y sabroso para seguir caminando.": "早くておいしい、街歩きの燃料に。",
 "Preguntá por el nivel de picante.": "辛さを聞いてみて。",
 "El patio es ideal de día o al atardecer.": "中庭は昼間や夕暮れどきに最高。",
-"Pedí la tabla de degustación.": "飲み比べセットを注文して。",
 "Probá el café de la casa con medialunas.": "自家製コーヒーとメディアルナをぜひ。",
 "Parada lógica antes o después del Colón.": "コロン劇場の前後に寄るのにちょうどいい。",
 "Al fondo están las mesas de juego.": "ゲームテーブルは奥にあります。",
