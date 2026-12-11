@@ -1,0 +1,116 @@
+/* Datos complementarios de Marrakech (tarjeta #412): sellos del pasaporte, niveles de recomendación, colecciones,
+   zonas para armar viajes, fotos y calendario.
+   Las claves son los ids de los lugares (nombre en minúsculas, sin acentos, con guiones). */
+window.CITY_EXTRA = window.CITY_EXTRA || {};
+window.CITY_EXTRA.marrakech = {
+  tz: "Africa/Casablanca",
+
+  /* Pasaporte de Marrakech: sellos que se ganan marcando "Ya fui" en los lugares. Mismo formato que data/caba-extra.js. */
+  stamps: [
+    { id: "primer-paso", icon: "👣", name: "Primer paso", desc: "Visitá tu primer lugar", n: 1 },
+    { id: "imperdibles", icon: "🕌", name: "Lo esencial", desc: "5 imperdibles destacados", n: 5, cat: "ver", q: 3 },
+    { id: "palacios", icon: "🏰", name: "Entre palacios", desc: "3 palacios, tumbas o koubbas", n: 3, sub: "Palacios y tumbas" },
+    { id: "museos", icon: "🏺", name: "De museo en museo", desc: "3 museos", n: 3, sub: "Museos" },
+    { id: "jardines", icon: "🌿", name: "Entre jardines", desc: "2 jardines", n: 2, sub: "Jardines" },
+    { id: "hammam", icon: "🛁", name: "Baño de vapor", desc: "Un hammam", n: 1, sub: "Hammams" },
+    { id: "cafe", icon: "🍵", name: "Hora del té", desc: "2 cafés o terrazas", n: 2, sub: "Cafés y terrazas" },
+    { id: "noche", icon: "🌙", name: "Noctámbulo", desc: "2 salidas de noche", n: 2, cat: "noche" },
+    { id: "zocos", icon: "🛍️", name: "Regateador", desc: "3 mercados o zocos", n: 3, sub: "Mercados y artesanías" },
+    { id: "escapada", icon: "🏔️", name: "Escapada", desc: "Una excursión fuera de la ciudad", n: 1, cat: "escapadas" },
+    { id: "barrios", icon: "🏘️", name: "Explorador de barrios", desc: "Lugares en 5 barrios distintos", n: 5, barrios: true },
+    { id: "honorario", icon: "🇲🇦", name: "Marrakchi honorario", desc: "20 lugares visitados", n: 20 }
+  ],
+
+  /* Nivel de recomendación: 3 = Destacado, 2 = Muy recomendado, 1 = Buena opción.
+     Los marcados como destacados en data/marrakech-lugares.js ya son 3; el resto es 2 salvo lo que se lista acá. */
+  quality: {
+    3: ["dar-yacout", "la-villa-des-orangers", "le-tobsil", "royal-mansour", "palacio-de-la-bahia"],
+    1: ["carre-eden", "menara-mall", "marjane-menara", "oasiria-water-park"]
+  },
+  awards: {
+  },
+
+  /* Lista de preparación del viaje (se tilda y queda guardada en el dispositivo). */
+  checklist: [
+    { title: "Antes de viajar", items: [
+      "Pasaporte vigente y una copia en el celular",
+      "Seguro de viaje con cobertura médica",
+      "Adaptador de enchufe europeo, el de dos patas redondas (220 V)",
+      "Avisar al banco que vas a usar la tarjeta en el exterior",
+      "Reservar el riad y, si querés, las excursiones y el globo con anticipación"
+    ] },
+    { title: "En la valija", items: [
+      "Ropa liviana que cubra hombros y rodillas",
+      "Protector solar, gorra y lentes de sol",
+      "Calzado cómodo para caminar por callejones de piedra",
+      "Un abrigo para la noche y las montañas"
+    ] },
+    { title: "Al llegar", items: [
+      "Acordar el precio del taxi antes de subir o pedir que te busquen del riad",
+      "Comprar un chip prepago o activar la eSIM",
+      "Anotar la dirección de tu embajada o consulado"
+    ] }
+  ],
+
+  /* Colecciones del inicio: cada una es un filtro de Explorar. */
+  collections: [
+    { name: "Palacios y tumbas", icon: "🏰", filter: { cat: "ver", sub: "Palacios y tumbas" }, cover: "palacio-de-la-bahia" },
+    { name: "Marrakech gratis", icon: "💸", filter: { prices: [0] }, cover: "plaza-yamaa-el-fna" },
+    { name: "Jardines", icon: "🌿", filter: { cat: "ver", sub: "Jardines" }, cover: "jardin-majorelle" },
+    { name: "Zocos y artesanías", icon: "🛍️", filter: { q: "zoco" }, cover: "zocos-de-la-medina" },
+    { name: "Hammams", icon: "🛁", filter: { q: "hammam" }, cover: "hammam-nilo" },
+    { name: "Terrazas y té", icon: "🍵", filter: { q: "terraza" }, cover: "cafe-des-epices" },
+    { name: "Excursiones", icon: "🏔️", filter: { cat: "escapadas" }, cover: "cascadas-de-ouzoud" },
+    { name: "Con chicos", icon: "🧒", filter: { q: "chicos" }, cover: "oasiria-water-park" }
+  ],
+
+  /* Zonas para el armado automático de viajes, en orden de prioridad (las dos primeras forman el viaje de un día). */
+  zones: [
+    { name: "La medina y la Kasbah", barrios: ["Medina y Yamaa el Fna", "Kasbah y Mellah"] },
+    { name: "Guéliz y Majorelle", barrios: ["Guéliz", "Majorelle y Palmeraie"] },
+    { name: "Hivernage y Menara", barrios: ["Hivernage", "Menara y aeropuerto"] },
+    { name: "Fuera de Marrakech", barrios: ["Fuera de Marrakech"] }
+  ],
+  zonasDosDias: [["La medina y la Kasbah", [0]], ["Guéliz y Majorelle", [1]]],
+  zonaChicos: 1,
+
+  synonyms: {
+    desayuno: "café", brunch: "café", merienda: "café", cafeteria: "café", te: "té",
+    hotel: "hospedaje", hoteles: "hospedaje", dormir: "hospedaje", alojamiento: "hospedaje", hostal: "hostel", riad: "riads",
+    ninos: "chicos", nenes: "chicos", familia: "chicos", familias: "chicos", barato: "económico", baratos: "económico", gratuito: "gratis",
+    tragos: "bar", cocktail: "bar", rooftop: "terraza", vistas: "vista",
+    kiosco: "hanut", almacen: "hanut", tienda: "hanut", market: "supermercado", super: "supermercado", bazar: "zoco", mercado: "zoco", banos: "hammam", bano: "hammam"
+  },
+
+  /* Calendario: sin fechas confirmadas todavía. */
+  events: [
+  ],
+
+  /* Bloques extra para Info práctica. */
+  practicalMore: [
+    { icon: "🧭", title: "Cómo orientarte en la medina", items: [
+      { t: "Callejones", d: "La medina es un laberinto: muchos callejones sin salida y sin cartel. Llevá el mapa del celular descargado." },
+      { t: "Puntos de referencia", d: "La plaza Yamaa el Fna y el minarete de la Kutubía sirven para volver a ubicarte." },
+      { t: "Quién ayuda", d: "Si te perdés, pedí ayuda en tu riad u hotel." }
+    ] },
+    { icon: "🛁", title: "Hammams", items: [
+      { t: "Qué son", d: "Baños de vapor tradicionales, muchas veces cerca de las mezquitas. Hay al menos una docena dentro de la medina." },
+      { t: "Cuál elegir", d: "Preguntá la tarifa antes de entrar y llevá lo necesario para el baño." }
+    ] },
+    { icon: "🏥", title: "Salud y farmacias", items: [
+      { t: "Urgencias", d: "Llamá al 15 para ambulancia." },
+      { t: "Farmacias", d: "Hay en todos los barrios; se llaman \"pharmacie\"." },
+      { t: "Seguro de viaje", d: "Muy recomendable: la atención privada sale cara." }
+    ] },
+    { icon: "🔍", title: "Cómo elegimos los lugares", items: [
+      { t: "Selección", d: "La guía incluye lugares de guías de viaje abiertas y mapas colaborativos, y solo los que están confirmados." },
+      { t: "Niveles", d: "'Destacado' son los mejores de su categoría, 'Muy recomendado' es una apuesta segura y 'Buena opción' cumple bien pero no es imprescindible." },
+      { t: "Opiniones al día", d: "En cada ficha, el botón 'Opiniones, horarios y fotos' abre el lugar en Google Maps con su puntaje, reseñas, horarios actualizados y fotos." },
+      { t: "Precios", d: "Usamos niveles ($ a $$$$) en vez de montos porque los precios cambian seguido." }
+    ] }
+  ],
+
+  /* Fotos: de Wikimedia Commons con licencia libre (ver docs/fuentes-marrakech.md). Todavía no están. */
+  photos: {
+  }
+};

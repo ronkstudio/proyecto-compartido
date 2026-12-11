@@ -58,14 +58,14 @@ window.CITY_DATA.marrakech = {
       { when: "Día 2 · tarde", ref: "Jardín Majorelle" },
       { when: "Día 2 · tarde", ref: "Museo Yves Saint Laurent" },
       { when: "Día 3 · mañana", ref: "Valle del Ourika", note: "Excursión de día entero." },
-      { when: "Día 3 · noche", ref: "Hammam" }
+      { when: "Día 3 · noche", ref: "Hammam Nilo" }
     ] },
     { id: "lluvia", name: "Día de lluvia o de mucho calor", icon: "🌧️", desc: "Todo bajo techo.", steps: [
       { when: "Mañana", ref: "Museo Yves Saint Laurent" },
       { when: "Mediodía", ref: "Café des Épices" },
       { when: "Tarde", ref: "Museo de Marrakech" },
       { when: "Tarde", ref: "Maison de la Photographie" },
-      { when: "Noche", ref: "Hammam" }
+      { when: "Noche", ref: "Hammam Nilo" }
     ] },
     { id: "gratis", name: "Marrakech gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Zocos de la medina" },
