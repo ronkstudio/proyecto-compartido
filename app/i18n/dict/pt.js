@@ -3488,6 +3488,7 @@ window.I18N_FULL = {
 "Llevá toalla y ojotas.": "Leve toalha e chinelos.",
 "Talleres": "Oficinas",
 "Plaza de Armas": "Plaza de Armas",
+"Cusco": "Cusco",
 "Montevideo": "Montevidéu",
 "Ómnibus": "Ônibus",
 "Viento": "Vento",

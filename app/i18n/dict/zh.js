@@ -3481,6 +3481,7 @@ window.I18N_FULL = {
 "Llevá toalla y ojotas.": "带上毛巾和人字拖。",
 "Talleres": "手作体验",
 "Plaza de Armas": "武器广场",
+"Cusco": "库斯科",
 "Montevideo": "蒙得维的亚",
 "Ómnibus": "公交车",
 "Viento": "风",

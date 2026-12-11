@@ -3481,6 +3481,7 @@ window.I18N_FULL = {
 "Llevá toalla y ojotas.": "Nimm Handtuch und Flip-Flops mit.",
 "Talleres": "Workshops",
 "Plaza de Armas": "Plaza de Armas",
+"Cusco": "Cusco",
 "Montevideo": "Montevideo",
 "Ómnibus": "Busse",
 "Viento": "Wind",
