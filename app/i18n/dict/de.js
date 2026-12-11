@@ -3325,6 +3325,7 @@ window.I18N_FULL = {
 "túnel": "Tunnel",
 "Parques para correr": "Parks zum Laufen",
 "Comprá las entradas antes.": "Kauf die Tickets im Voraus.",
+"Lujiazui": "Lujiazui",
 "Consulado de Perú": "Konsulat von Peru",
 "Elegí un día despejado.": "Wähle einen klaren Tag.",
 "Andá a la mañana.": "Gehen Sie am Vormittag hin.",

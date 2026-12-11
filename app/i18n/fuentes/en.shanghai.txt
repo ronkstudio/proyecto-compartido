@@ -566,269 +566,286 @@
 566|On a clear day, the view is good.
 567|A multi-story market devoted to tea and teapots.
 568|Taste before buying and compare stalls.
-569|Everything you need to explore the city
-570|Tours and experiences
-571|Go early.
-572|Day 1 · morning
-573|Day 1 · afternoon
-574|Day 1 · evening
-575|Day 2 · morning
-576|Day 2 · afternoon
-577|Day 2 · evening
-578|Day 3 · morning
-579|Day 3 · afternoon
-580|Day 3 · evening
-581|Café
-582|The best without paying for tickets.
-583|A day designed for kids.
-584|Acrobatics.
-585|Circular
-586|Alipay and WeChat
-587|Transport card
-588|Single tickets
-589|At the station machines you buy a single-journey ticket: choose the destination station and pay.
-590|Security checks
-591|At every metro station your bag goes through a scanner, like at an airport. Keep it in mind if you're in a hurry.
-592|A huge network
-593|Long transfers
-594|In big stations the corridors between lines are long: allow extra time.
-595|Rush hour
-596|Last train
-597|The metro doesn't run all night. If you stay out late, get back by taxi or with DiDi.
-598|High-speed trains
-599|Stations
-600|Tickets
-601|Bought with your passport, on the official 12306 website and app (in English) or through agencies like Trip.com. On the day of travel you enter by scanning your passport.
-602|Get there early
-603|Stations are huge and there are security and passport checks: arrive with time to spare.
-604|Only take a taxi from the official queue, never from someone offering one inside the airport.
-605|The app to book cars and taxis, in English and with a foreign card. It also works inside Alipay.
-606|Uber
-607|It doesn't work in China.
-608|On foot and by bike
-609|Shared bikes
-610|There are rental bikes on every corner; you unlock them by scanning the code with Alipay.
-611|Be careful
-612|Electric scooters are silent and ride on bike lanes and sometimes on the sidewalk: always look before crossing.
-613|Police
-614|Ambulance
-615|Traffic accidents
-616|A very safe city
-617|Tourist scams
-618|At airports and stations, only take a taxi from the official queue or book it with DiDi.
-619|In markets the first price can be many times the real one: haggle or move on.
-620|Air and weather
-621|Documents and help
-622|If you stay in a private home rather than a hotel, you must register at the local police station within 24 hours of arrival. Hotels do it for you.
-623|Get travel insurance: hospitals with English-speaking care are expensive.
-624|Entering China
-625|Visa-free, for now
-626|Passports from Argentina, Brazil, Chile, Peru, Uruguay, Spain, Italy, France and other countries can enter visa-free for up to 30 days for tourism. China extended this rule until 31 December 2028: if you travel later, check whether it was extended again.
-627|240-hour transit
-628|Other countries
-629|If your country isn't on the list, you need a visa: ask at a Chinese embassy or consulate.
-630|Before you fly
-631|Fill in the arrival card online on China's official immigration website: it saves time at the airport.
-632|Yuan or renminbi (CNY). On the street it's called kuai.
-633|You pay with your phone
-634|In China almost everything is paid with Alipay or WeChat Pay. Both accept foreign cards: add your card in the app before you travel.
-635|Shops must accept banknotes, but many have no change: carry small notes.
-636|ATMs
-637|ATMs of the big banks, such as Bank of China or ICBC, accept foreign cards.
-638|No tipping.
-639|Internet and apps
-640|What doesn't work
-641|On Chinese internet, Google (Maps, Gmail, Translate), WhatsApp, Instagram, Facebook and YouTube don't work.
-642|Your SIM or an eSIM
-643|With your home roaming or a travel eSIM bought abroad, they usually keep working. With a Chinese SIM or hotel wifi, they don't.
-644|Maps
-645|Google Maps works poorly in China: Apple Maps works well on the iPhone, and so do the Chinese apps Amap and Baidu.
-646|Install beforehand
-647|Download Alipay, WeChat, DiDi and a translator before you travel, while everything works.
-648|Bookings with passport
-649|Mondays
-650|People have lunch and dinner early. Many restaurants close their kitchen earlier than you'd expect.
-651|Chinese holidays
-652|During Chinese New Year and the first week of October the whole country travels: everything fills up and tickets sell out.
-653|Autumn
-654|Spring
-655|Summer
-656|Winter
-657|220 V. The three-pin V-shaped sockets are like those in Argentina and Australia, and many also take two flat or round pins.
-658|Don't drink the tap water: buy water or boil it. Hotels have an electric kettle.
-659|Toilets
-660|At the table
-661|Dishes are shared in the middle. Don't stick your chopsticks upright in the rice.
-662|Tea and hot water
-663|In restaurants you're served tea or hot water: it's normal.
-664|Queues and pushing
-665|On the metro and in crowded places people push a little: it isn't rude.
-666|No metro station nearby: better by taxi or DiDi
-667|Yuan
-668|Amount in yuan
-669|Official airports website
-670|China Railway (12306)
-671|Official train tickets, with passport
-672|Cars and taxis by app
-673|Only take a taxi from the official queue or book it with DiDi: don't accept offers inside the airport.
-674|China's largest mobile carrier
-675|With a Chinese SIM or hotel wifi, Google, WhatsApp and Instagram don't work.
-676|Your carrier's roaming or a travel eSIM bought before leaving usually keeps all your apps working.
-677|At the airports there are Chinese SIM cards for tourists: you buy them with your passport.
-678|Before you travel, install Alipay and WeChat and add your card: in China almost everything is paid by phone.
-679|Carry some cash in small notes, in case the app fails.
-680|If the ATM or card reader offers to charge you in your own currency, choose to pay in yuan.
-681|Metro with your bank card, DiDi and trains
-682|Official train tickets
-683|Metro lines
-684|For taxis and shared bikes, use DiDi or Alipay.
-685|Metro, high-speed trains, airports and DiDi
-686|Not worth it: in China the International Driving Permit isn't valid and you need a Chinese permit. To leave the city, better take a train, a tour or a car with driver.
-687|eHi
-688|Car rental (in Chinese)
-689|CAR Inc
-690|China doesn't recognize the International Driving Permit: to drive you need a temporary Chinese permit.
-691|Traffic drives on the right, but it's heavy and electric scooters appear everywhere.
-692|For paying
-693|The payment app used everywhere. It accepts foreign cards and has DiDi, bikes and tickets built in.
-694|com.eg.android.AlipayGphone
-695|Messages and payments: almost every Chinese person uses it.
-696|To book cars and taxis, in English.
-697|Maps and transit directions that work well in China.
-698|Train tickets, hotels and attraction tickets, in English.
-699|Peace of mind
-700|Air quality, to know whether to wear a mask.
-701|To translate
-702|Chinese dictionary: translates signs with the camera.
-703|Changes to transport and attractions.
-704|Closures, storms and shutdowns in today's news.
-705|Hello
-706|Thank you
-707|Sorry, excuse me
-708|Do you speak English?
-709|I want this (pointing)
-710|How much is it?
-711|It's too expensive
-712|Where is…?
-713|Where is the toilet?
-714|Not spicy, please
-715|I don't understand
-716|I need a doctor
-717|📵 Which apps don't work in China and how to prepare
-718|🛂 When you can enter visa-free
-719|Tourist help
-720|Hospitals with emergency room
-721|Consulates
-722|Airports and stations
-723|Consulate of Argentina
-724|Paperwork and consular help.
-725|Consulate of Brazil
-726|Consulate of Chile
-727|Consulate of Colombia
-728|Consulate of Spain
-729|Consulate of Italy
-730|Consulate of Mexico
-731|Consulate of Peru
-732|Embassy of Uruguay
-733|In the Liangmaqiao diplomatic compound.
-734|12345 Hotline
-735|Pharmacies nearby, on the map.
-736|Find consulates on the map.
-737|24-hour convenience store
-738|Toilet
-739|Street food
-740|Pilgrim
-741|3 temples
-742|Temples and churches
-743|Historian
-744|2 museums
-745|From above
-746|3 viewpoints
-747|Viewpoints and skyscrapers
-748|Passport valid for at least 6 months and a copy on your phone
-749|Check whether your passport can enter visa-free or if you need a visa
-750|Fill in the arrival card online on China's immigration website
-751|Install Alipay and WeChat and add your card
-752|Install DiDi, a map that works in China and a translator
-753|Buy a travel eSIM or activate roaming
-754|Download this guide before leaving
-755|Try a small payment with Alipay or WeChat
-756|Get some cash in small notes
-757|Check the day's air quality before going out
-758|Temples
-759|Gardens and parks
-760|Live music and nightclubs
-761|Day trips
-762|January or February
-763|Chinese New Year
-764|February or March
-765|Lantern Festival
-766|March and April
-767|Early May
-768|Labour Day holiday
-769|Several days off across the country: attractions fill up and tickets sell out.
-770|May or June
-771|Dragon Boat Festival
-772|September or October
-773|Mid-Autumn Festival
-774|The full-moon festival: people give and eat mooncakes.
-775|1 to 7 October
-776|Golden Week
-777|October and November
-778|Eating in China
-779|Menus with photos
-780|Many restaurants have menus with photos or a QR code to order from your phone: pointing is fine.
-781|For sharing
-782|Dishes are ordered for the middle of the table. One per person plus rice is enough.
-783|Spicy food
-784|If you don't want it spicy, say "bú yào là" (not spicy).
-785|No tipping. You pay at the counter or by scanning the table's code.
-786|Emergencies
-787|Ambulance: 120. Emergency lines have free interpreters.
-788|Hospitals
-789|Big hospitals have international sections with English-speaking care. They're on the map in Info > Help.
-790|Look for the 药店 (pharmacy) sign. Bring the medicines you take with the prescription and original box.
-791|Highly recommended: care at hospitals for foreigners is expensive.
-792|The guide only includes places with a lasting reputation: official distinctions, recognised guides and good consensus in public reviews.
-793|In each listing, the 'Reviews, hours and photos' button opens the place in Google Maps with its rating, reviews, up-to-date hours and photos. In China it works with your home roaming or a travel eSIM.
-794|Neighborhoods and streets
-795|Pick a clear day.
-796|contemporary
-797|Kids love it.
-798|Go in the morning.
-799|quick
-800|Michelin
-801|Book ahead.
-802|Booking is advisable.
-803|Cuisines of China
-804|Good for going in a group.
-805|Beijing
-806|Go at sunset.
-807|live
-808|Bring your passport.
-809|electronic
-810|Wear comfortable shoes.
-811|on foot
-812|Do it at sunset.
-813|Choose the sunset departure.
-814|technology
-815|Book ahead.
-816|guide
-817|It gets packed at weekends.
-818|galleries
-819|Nearby cities
-820|Hostels
-821|Ask for a high floor.
-822|Hotels with history
-823|art deco
-824|Luxury hotels
-825|Streets and malls
-826|Handy for a quick breakfast.
-827|Bring your own bag.
-828|You get there by metro.
-829|Tickets sell out quickly.
-830|Formula 1
-831|Check the programme.
-832|roller coasters
-833|Open in the warm season.
-834|Indian cuisine.
+569|The Bund and Nanjing Road
+570|People's Square
+571|Old City and Yuyuan
+572|Jing'an
+573|French Concession
+574|Xintiandi and Tianzifang
+575|Xujiahui and West Bund
+576|Lujiazui
+577|Pudong and the east
+578|Hongkou
+579|Changning and Putuo
+580|Outside Shanghai
+581|Rooftops, jazz and nightlife
+582|The Bund, Huangpu
+583|Pudong Airport (PVG)
+584|Hongqiao Airport (SHA)
+585|Tree-lined streets, history, cafés and drinks, all on foot. Tap each stop to see the details.
+586|Everything you need to explore the city
+587|Tours and experiences
+588|Go early.
+589|Day 1 · morning
+590|Day 1 · afternoon
+591|Day 1 · evening
+592|Day 2 · morning
+593|Day 2 · afternoon
+594|Day 2 · evening
+595|Day 3 · morning
+596|Day 3 · afternoon
+597|Day 3 · evening
+598|Café
+599|The best without paying for tickets.
+600|A day designed for kids.
+601|Acrobatics.
+602|Circular
+603|Alipay and WeChat
+604|Transport card
+605|Single tickets
+606|At the station machines you buy a single-journey ticket: choose the destination station and pay.
+607|Security checks
+608|At every metro station your bag goes through a scanner, like at an airport. Keep it in mind if you're in a hurry.
+609|A huge network
+610|Long transfers
+611|In big stations the corridors between lines are long: allow extra time.
+612|Rush hour
+613|Last train
+614|The metro doesn't run all night. If you stay out late, get back by taxi or with DiDi.
+615|High-speed trains
+616|Stations
+617|Tickets
+618|Bought with your passport, on the official 12306 website and app (in English) or through agencies like Trip.com. On the day of travel you enter by scanning your passport.
+619|Get there early
+620|Stations are huge and there are security and passport checks: arrive with time to spare.
+621|Only take a taxi from the official queue, never from someone offering one inside the airport.
+622|The app to book cars and taxis, in English and with a foreign card. It also works inside Alipay.
+623|Uber
+624|It doesn't work in China.
+625|On foot and by bike
+626|Shared bikes
+627|There are rental bikes on every corner; you unlock them by scanning the code with Alipay.
+628|Be careful
+629|Electric scooters are silent and ride on bike lanes and sometimes on the sidewalk: always look before crossing.
+630|Police
+631|Ambulance
+632|Traffic accidents
+633|A very safe city
+634|Tourist scams
+635|At airports and stations, only take a taxi from the official queue or book it with DiDi.
+636|In markets the first price can be many times the real one: haggle or move on.
+637|Air and weather
+638|Documents and help
+639|If you stay in a private home rather than a hotel, you must register at the local police station within 24 hours of arrival. Hotels do it for you.
+640|Get travel insurance: hospitals with English-speaking care are expensive.
+641|Entering China
+642|Visa-free, for now
+643|Passports from Argentina, Brazil, Chile, Peru, Uruguay, Spain, Italy, France and other countries can enter visa-free for up to 30 days for tourism. China extended this rule until 31 December 2028: if you travel later, check whether it was extended again.
+644|240-hour transit
+645|Other countries
+646|If your country isn't on the list, you need a visa: ask at a Chinese embassy or consulate.
+647|Before you fly
+648|Fill in the arrival card online on China's official immigration website: it saves time at the airport.
+649|Yuan or renminbi (CNY). On the street it's called kuai.
+650|You pay with your phone
+651|In China almost everything is paid with Alipay or WeChat Pay. Both accept foreign cards: add your card in the app before you travel.
+652|Shops must accept banknotes, but many have no change: carry small notes.
+653|ATMs
+654|ATMs of the big banks, such as Bank of China or ICBC, accept foreign cards.
+655|No tipping.
+656|Internet and apps
+657|What doesn't work
+658|On Chinese internet, Google (Maps, Gmail, Translate), WhatsApp, Instagram, Facebook and YouTube don't work.
+659|Your SIM or an eSIM
+660|With your home roaming or a travel eSIM bought abroad, they usually keep working. With a Chinese SIM or hotel wifi, they don't.
+661|Maps
+662|Google Maps works poorly in China: Apple Maps works well on the iPhone, and so do the Chinese apps Amap and Baidu.
+663|Install beforehand
+664|Download Alipay, WeChat, DiDi and a translator before you travel, while everything works.
+665|Bookings with passport
+666|Mondays
+667|People have lunch and dinner early. Many restaurants close their kitchen earlier than you'd expect.
+668|Chinese holidays
+669|During Chinese New Year and the first week of October the whole country travels: everything fills up and tickets sell out.
+670|Autumn
+671|Spring
+672|Summer
+673|Winter
+674|220 V. The three-pin V-shaped sockets are like those in Argentina and Australia, and many also take two flat or round pins.
+675|Don't drink the tap water: buy water or boil it. Hotels have an electric kettle.
+676|Toilets
+677|At the table
+678|Dishes are shared in the middle. Don't stick your chopsticks upright in the rice.
+679|Tea and hot water
+680|In restaurants you're served tea or hot water: it's normal.
+681|Queues and pushing
+682|On the metro and in crowded places people push a little: it isn't rude.
+683|No metro station nearby: better by taxi or DiDi
+684|Yuan
+685|Amount in yuan
+686|Official airports website
+687|China Railway (12306)
+688|Official train tickets, with passport
+689|Cars and taxis by app
+690|Only take a taxi from the official queue or book it with DiDi: don't accept offers inside the airport.
+691|China's largest mobile carrier
+692|With a Chinese SIM or hotel wifi, Google, WhatsApp and Instagram don't work.
+693|Your carrier's roaming or a travel eSIM bought before leaving usually keeps all your apps working.
+694|At the airports there are Chinese SIM cards for tourists: you buy them with your passport.
+695|Before you travel, install Alipay and WeChat and add your card: in China almost everything is paid by phone.
+696|Carry some cash in small notes, in case the app fails.
+697|If the ATM or card reader offers to charge you in your own currency, choose to pay in yuan.
+698|Metro with your bank card, DiDi and trains
+699|Official train tickets
+700|Metro lines
+701|For taxis and shared bikes, use DiDi or Alipay.
+702|Metro, high-speed trains, airports and DiDi
+703|Not worth it: in China the International Driving Permit isn't valid and you need a Chinese permit. To leave the city, better take a train, a tour or a car with driver.
+704|eHi
+705|Car rental (in Chinese)
+706|CAR Inc
+707|China doesn't recognize the International Driving Permit: to drive you need a temporary Chinese permit.
+708|Traffic drives on the right, but it's heavy and electric scooters appear everywhere.
+709|For paying
+710|The payment app used everywhere. It accepts foreign cards and has DiDi, bikes and tickets built in.
+711|com.eg.android.AlipayGphone
+712|Messages and payments: almost every Chinese person uses it.
+713|To book cars and taxis, in English.
+714|Maps and transit directions that work well in China.
+715|Train tickets, hotels and attraction tickets, in English.
+716|Peace of mind
+717|Air quality, to know whether to wear a mask.
+718|To translate
+719|Chinese dictionary: translates signs with the camera.
+720|Changes to transport and attractions.
+721|Closures, storms and shutdowns in today's news.
+722|Hello
+723|Thank you
+724|Sorry, excuse me
+725|Do you speak English?
+726|I want this (pointing)
+727|How much is it?
+728|It's too expensive
+729|Where is…?
+730|Where is the toilet?
+731|Not spicy, please
+732|I don't understand
+733|I need a doctor
+734|📵 Which apps don't work in China and how to prepare
+735|🛂 When you can enter visa-free
+736|Tourist help
+737|Hospitals with emergency room
+738|Consulates
+739|Airports and stations
+740|Consulate of Argentina
+741|Paperwork and consular help.
+742|Consulate of Brazil
+743|Consulate of Chile
+744|Consulate of Colombia
+745|Consulate of Spain
+746|Consulate of Italy
+747|Consulate of Mexico
+748|Consulate of Peru
+749|Embassy of Uruguay
+750|In the Liangmaqiao diplomatic compound.
+751|12345 Hotline
+752|Pharmacies nearby, on the map.
+753|Find consulates on the map.
+754|24-hour convenience store
+755|Toilet
+756|Street food
+757|Pilgrim
+758|3 temples
+759|Temples and churches
+760|Historian
+761|2 museums
+762|From above
+763|3 viewpoints
+764|Viewpoints and skyscrapers
+765|Passport valid for at least 6 months and a copy on your phone
+766|Check whether your passport can enter visa-free or if you need a visa
+767|Fill in the arrival card online on China's immigration website
+768|Install Alipay and WeChat and add your card
+769|Install DiDi, a map that works in China and a translator
+770|Buy a travel eSIM or activate roaming
+771|Download this guide before leaving
+772|Try a small payment with Alipay or WeChat
+773|Get some cash in small notes
+774|Check the day's air quality before going out
+775|Temples
+776|Gardens and parks
+777|Live music and nightclubs
+778|Day trips
+779|January or February
+780|Chinese New Year
+781|February or March
+782|Lantern Festival
+783|March and April
+784|Early May
+785|Labour Day holiday
+786|Several days off across the country: attractions fill up and tickets sell out.
+787|May or June
+788|Dragon Boat Festival
+789|September or October
+790|Mid-Autumn Festival
+791|The full-moon festival: people give and eat mooncakes.
+792|1 to 7 October
+793|Golden Week
+794|October and November
+795|Eating in China
+796|Menus with photos
+797|Many restaurants have menus with photos or a QR code to order from your phone: pointing is fine.
+798|For sharing
+799|Dishes are ordered for the middle of the table. One per person plus rice is enough.
+800|Spicy food
+801|If you don't want it spicy, say "bú yào là" (not spicy).
+802|No tipping. You pay at the counter or by scanning the table's code.
+803|Emergencies
+804|Ambulance: 120. Emergency lines have free interpreters.
+805|Hospitals
+806|Big hospitals have international sections with English-speaking care. They're on the map in Info > Help.
+807|Look for the 药店 (pharmacy) sign. Bring the medicines you take with the prescription and original box.
+808|Highly recommended: care at hospitals for foreigners is expensive.
+809|The guide only includes places with a lasting reputation: official distinctions, recognised guides and good consensus in public reviews.
+810|In each listing, the 'Reviews, hours and photos' button opens the place in Google Maps with its rating, reviews, up-to-date hours and photos. In China it works with your home roaming or a travel eSIM.
+811|Neighborhoods and streets
+812|Pick a clear day.
+813|contemporary
+814|Kids love it.
+815|Go in the morning.
+816|quick
+817|Michelin
+818|Book ahead.
+819|Booking is advisable.
+820|Cuisines of China
+821|Good for going in a group.
+822|Beijing
+823|Go at sunset.
+824|live
+825|Bring your passport.
+826|electronic
+827|Wear comfortable shoes.
+828|on foot
+829|Do it at sunset.
+830|Choose the sunset departure.
+831|technology
+832|Book ahead.
+833|guide
+834|It gets packed at weekends.
+835|galleries
+836|Nearby cities
+837|Hostels
+838|Ask for a high floor.
+839|Hotels with history
+840|art deco
+841|Luxury hotels
+842|Streets and malls
+843|Handy for a quick breakfast.
+844|Bring your own bag.
+845|You get there by metro.
+846|Tickets sell out quickly.
+847|Formula 1
+848|Check the programme.
+849|roller coasters
+850|Open in the warm season.
+851|Indian cuisine.

@@ -3325,6 +3325,7 @@ window.I18N_FULL = {
 "túnel": "隧道",
 "Parques para correr": "跑步公园",
 "Comprá las entradas antes.": "请提前购票。",
+"Lujiazui": "陆家嘴",
 "Consulado de Perú": "秘鲁领事馆",
 "Elegí un día despejado.": "选个晴朗的日子。",
 "Andá a la mañana.": "建议上午去。",

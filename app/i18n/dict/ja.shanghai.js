@@ -550,5 +550,21 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un parque de juegos clásico con una vuelta al mundo grande.": "大きな観覧車がある昔ながらの遊園地。",
 "Con día despejado, la vista es buena.": "晴れた日は眺めが良いです。",
 "Un mercado de varios pisos dedicado al té y las teteras.": "お茶と急須を専門に扱う数階建ての市場。",
-"Probá antes de comprar y compará puestos.": "買う前に試飲し、いくつかの店を比べましょう。"
+"Probá antes de comprar y compará puestos.": "買う前に試飲し、いくつかの店を比べましょう。",
+"El Bund y Nanjing Road": "外灘と南京路",
+"Plaza del Pueblo": "人民広場",
+"Ciudad Vieja y Yuyuan": "旧市街と豫園",
+"Jing'an": "静安",
+"Concesión Francesa": "フランス租界",
+"Xintiandi y Tianzifang": "新天地と田子坊",
+"Xujiahui y West Bund": "徐家匯と西岸",
+"Pudong y el este": "浦東と東部",
+"Hongkou": "虹口",
+"Changning y Putuo": "長寧と普陀",
+"Fuera de Shanghái": "上海の外",
+"Terrazas, jazz y noche": "テラス、ジャズ、夜",
+"El Bund, Huangpu": "黄浦区外灘",
+"Aeropuerto de Pudong (PVG)": "浦東空港（PVG）",
+"Aeropuerto de Hongqiao (SHA)": "虹橋空港（SHA）",
+"Calles arboladas, historia, cafés y tragos, todo a pie. Tocá cada parada para ver el detalle.": "並木道、歴史、カフェ、お酒を、すべて徒歩で。各スポットをタップすると詳細が見られます。"
 });

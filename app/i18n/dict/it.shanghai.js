@@ -550,5 +550,21 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un parque de juegos clásico con una vuelta al mundo grande.": "Un luna park classico con una grande ruota panoramica.",
 "Con día despejado, la vista es buena.": "Nelle giornate limpide la vista è bella.",
 "Un mercado de varios pisos dedicado al té y las teteras.": "Un mercato a più piani dedicato al tè e alle teiere.",
-"Probá antes de comprar y compará puestos.": "Assaggia prima di comprare e confronta le bancarelle."
+"Probá antes de comprar y compará puestos.": "Assaggia prima di comprare e confronta le bancarelle.",
+"El Bund y Nanjing Road": "Il Bund e Nanjing Road",
+"Plaza del Pueblo": "Piazza del Popolo",
+"Ciudad Vieja y Yuyuan": "Città Vecchia e Yuyuan",
+"Jing'an": "Jing'an",
+"Concesión Francesa": "Concessione francese",
+"Xintiandi y Tianzifang": "Xintiandi e Tianzifang",
+"Xujiahui y West Bund": "Xujiahui e West Bund",
+"Pudong y el este": "Pudong e l'est",
+"Hongkou": "Hongkou",
+"Changning y Putuo": "Changning e Putuo",
+"Fuera de Shanghái": "Fuori Shanghai",
+"Terrazas, jazz y noche": "Terrazze, jazz e notte",
+"El Bund, Huangpu": "Il Bund, Huangpu",
+"Aeropuerto de Pudong (PVG)": "Aeroporto di Pudong (PVG)",
+"Aeropuerto de Hongqiao (SHA)": "Aeroporto di Hongqiao (SHA)",
+"Calles arboladas, historia, cafés y tragos, todo a pie. Tocá cada parada para ver el detalle.": "Strade alberate, storia, caffè e drink, tutto a piedi. Tocca ogni tappa per vedere i dettagli."
 });

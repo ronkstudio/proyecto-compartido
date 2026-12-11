@@ -3325,6 +3325,7 @@ window.I18N_FULL = {
 "túnel": "トンネル",
 "Parques para correr": "ランニングにおすすめの公園",
 "Comprá las entradas antes.": "チケットは事前に購入しましょう。",
+"Lujiazui": "陸家嘴",
 "Consulado de Perú": "ペルー領事館",
 "Elegí un día despejado.": "晴れた日を選んで。",
 "Andá a la mañana.": "午前中に行きましょう。",

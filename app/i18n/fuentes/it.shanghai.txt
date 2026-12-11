@@ -566,269 +566,286 @@
 566|Nelle giornate limpide la vista è bella.
 567|Un mercato a più piani dedicato al tè e alle teiere.
 568|Assaggia prima di comprare e confronta le bancarelle.
-569|Tutto quello che ti serve per girare la città
-570|Tour ed esperienze
-571|Vai presto.
-572|Giorno 1 · mattina
-573|Giorno 1 · pomeriggio
-574|Giorno 1 · sera
-575|Giorno 2 · mattina
-576|Giorno 2 · pomeriggio
-577|Giorno 2 · sera
-578|Giorno 3 · mattina
-579|Giorno 3 · pomeriggio
-580|Giorno 3 · sera
-581|Caffè
-582|Il meglio senza spendere in biglietti.
-583|Una giornata pensata per i bambini.
-584|Acrobazie.
-585|Circolare
-586|Alipay e WeChat
-587|Tessera dei trasporti
-588|Biglietti singoli
-589|Alle macchinette delle stazioni si compra un biglietto per un viaggio: scegli la stazione di arrivo e paghi.
-590|Controlli
-591|In ogni stazione della metro la borsa passa allo scanner, come in aeroporto. Tienilo presente se vai di fretta.
-592|Una rete enorme
-593|Cambi lunghi
-594|Nelle stazioni grandi i corridoi tra le linee sono lunghi: calcola tempo in più.
-595|Ore di punta
-596|Ultimo treno
-597|La metro non va tutta la notte. Se esci tardi, torna in taxi o con DiDi.
-598|Treni ad alta velocità
-599|Stazioni
-600|Biglietti
-601|Si comprano con il passaporto, sul sito e sull'app ufficiale 12306 (in inglese) o in agenzie come Trip.com. Il giorno del viaggio entri passando il passaporto.
-602|Arriva prima
-603|Le stazioni sono enormi e ci sono controlli di sicurezza e del passaporto: arriva con calma.
-604|Prendi il taxi solo alla fila ufficiale, mai da chi te lo offre dentro l'aeroporto.
-605|L'app per chiamare auto e taxi, in inglese e con carta estera. Funziona anche dentro Alipay.
-606|Uber
-607|Non funziona in Cina.
-608|A piedi e in bici
-609|Bici condivise
-610|Ci sono bici a noleggio a ogni angolo; si sbloccano scansionando il codice con Alipay.
-611|Attenzione
-612|Gli scooter elettrici sono silenziosi e girano sulle piste ciclabili e a volte sul marciapiede: guarda sempre prima di attraversare.
-613|Polizia
-614|Ambulanza
-615|Incidenti stradali
-616|Una città molto sicura
-617|Truffe ai turisti
-618|In aeroporti e stazioni, prendi il taxi solo alla fila ufficiale o chiamalo con DiDi.
-619|Nei mercati il primo prezzo può essere molte volte quello reale: contratta o tira dritto.
-620|Aria e clima
-621|Documenti e aiuto
-622|Se alloggi in una casa privata e non in hotel, devi registrarti al commissariato di zona entro 24 ore dall'arrivo. Gli hotel lo fanno per te.
-623|Fai un'assicurazione di viaggio: gli ospedali con assistenza in inglese sono cari.
-624|Per entrare in Cina
-625|Senza visto, per ora
-626|I passaporti di Argentina, Brasile, Cile, Perù, Uruguay, Spagna, Italia, Francia e altri paesi possono entrare senza visto fino a 30 giorni, per turismo. La Cina ha prorogato questa regola fino al 31 dicembre 2028: se viaggi dopo, controlla se è stata prorogata di nuovo.
-627|Transito di 240 ore
-628|Altri paesi
-629|Se il tuo paese non è nella lista, ti serve il visto: chiedi all'ambasciata o al consolato cinese.
-630|Prima del volo
-631|Compila la carta di arrivo online sul sito ufficiale dell'immigrazione cinese: risparmi tempo in aeroporto.
-632|Yuan o renminbi (CNY). Per strada si dice kuai.
-633|Si paga con il telefono
-634|In Cina quasi tutto si paga con Alipay o WeChat Pay. Entrambe accettano carte estere: carica la carta nell'app prima di partire.
-635|I negozi devono accettare banconote, ma molti non hanno il resto: porta banconote piccole.
-636|Sportelli bancomat
-637|I bancomat delle grandi banche, come Bank of China o ICBC, accettano carte estere.
-638|Non si lascia la mancia.
-639|Internet e app
-640|Cosa non funziona
-641|Con internet cinese non funzionano Google (Maps, Gmail, Traduttore), WhatsApp, Instagram, Facebook e YouTube.
-642|La tua SIM o una eSIM
-643|Con il roaming del tuo paese o una eSIM da viaggio comprata all'estero, di solito continuano a funzionare. Con una SIM cinese o il wifi dell'hotel, no.
-644|Mappe
-645|Google Maps in Cina funziona male: le Mappe di Apple vanno bene sull'iPhone, e anche le app cinesi Amap e Baidu.
-646|Installa prima
-647|Scarica Alipay, WeChat, DiDi e un traduttore prima di partire, finché tutto funziona.
-648|Prenotazioni con passaporto
-649|Lunedì
-650|Si pranza e si cena presto. Molti ristoranti chiudono la cucina prima di quanto ti aspetti.
-651|Festività cinesi
-652|Durante il Capodanno cinese e la prima settimana di ottobre viaggia tutto il paese: tutto si riempie e i biglietti finiscono.
-653|Autunno
-654|Primavera
-655|Estate
-656|Inverno
-657|220 V. Le prese a tre poli a V sono simili a quelle di Argentina e Australia, e molte accettano anche due poli piatti o tondi.
-658|L'acqua del rubinetto non si beve: compra acqua o bollila. Gli hotel hanno il bollitore.
-659|Bagni
-660|A tavola
-661|I piatti si condividono al centro. Non piantare le bacchette dritte nel riso.
-662|Tè e acqua calda
-663|Nei ristoranti ti servono tè o acqua calda: è normale.
-664|Code e spinte
-665|In metro e nei posti affollati si spinge un po': non è maleducazione.
-666|Nessuna stazione della metro vicina: meglio taxi o DiDi
-667|Yuan
-668|Importo in yuan
-669|Sito ufficiale degli aeroporti
-670|Treni della Cina (12306)
-671|Biglietti del treno ufficiali, con passaporto
-672|Auto e taxi tramite app
-673|Prendi il taxi solo alla fila ufficiale o chiamalo con DiDi: non accettare offerte dentro l'aeroporto.
-674|Il più grande operatore mobile della Cina
-675|Con una SIM cinese o il wifi dell'hotel non funzionano Google, WhatsApp e Instagram.
-676|Il roaming del tuo operatore o una eSIM da viaggio comprata prima di partire di solito fa funzionare tutte le tue app.
-677|Negli aeroporti ci sono SIM cinesi per turisti: si comprano con il passaporto.
-678|Prima di partire, installa Alipay e WeChat e carica la carta: in Cina quasi tutto si paga con il telefono.
-679|Porta un po' di contanti in banconote piccole, nel caso l'app non funzioni.
-680|Se il bancomat o il POS ti propone di addebitare nella tua valuta, scegli di pagare in yuan.
-681|Metro con la carta, DiDi e treni
-682|Biglietti del treno ufficiali
-683|Linee della metro
-684|Per taxi e bici condivise, usa DiDi o Alipay.
-685|Metro, treni veloci, aeroporti e DiDi
-686|Non conviene: in Cina la patente internazionale non vale e serve un permesso cinese. Per uscire dalla città, meglio treno, escursione o auto con autista.
-687|eHi
-688|Noleggio auto (in cinese)
-689|CAR Inc
-690|La Cina non riconosce la patente internazionale: per guidare serve un permesso temporaneo cinese.
-691|Si guida a destra, ma il traffico è intenso e gli scooter elettrici spuntano ovunque.
-692|Per pagare
-693|L'app di pagamento che si usa ovunque. Accetta carte estere e ha dentro DiDi, bici e biglietti.
-694|com.eg.android.AlipayGphone
-695|Messaggi e pagamenti: quasi tutti i cinesi la usano.
-696|Per chiamare auto e taxi, in inglese.
-697|Mappe e percorsi con i mezzi che funzionano bene in Cina.
-698|Biglietti del treno, hotel e ingressi, in inglese.
-699|Per stare tranquilli
-700|La qualità dell'aria, per sapere se conviene la mascherina.
-701|Per tradurre
-702|Dizionario di cinese: traduce i cartelli con la fotocamera.
-703|Cambiamenti nei trasporti e nelle attrazioni.
-704|Interruzioni, temporali e chiusure nelle notizie del giorno.
-705|Ciao
-706|Grazie
-707|Scusi, mi scusi
-708|Parla inglese?
-709|Voglio questo (indicando)
-710|Quanto costa?
-711|È troppo caro
-712|Dove si trova…?
-713|Dov'è il bagno?
-714|Non piccante, per favore
-715|Non capisco
-716|Ho bisogno di un medico
-717|📵 Quali app non funzionano in Cina e come prepararsi
-718|🛂 Quando puoi entrare senza visto
-719|Aiuto ai turisti
-720|Ospedali con pronto soccorso
-721|Consolati
-722|Aeroporti e stazioni
-723|Consolato dell'Argentina
-724|Pratiche e assistenza consolare.
-725|Consolato del Brasile
-726|Consolato del Cile
-727|Consolato della Colombia
-728|Consolato di Spagna
-729|Consolato d'Italia
-730|Consolato del Messico
-731|Consolato del Perù
-732|Ambasciata dell'Uruguay
-733|Nel complesso diplomatico di Liangmaqiao.
-734|Linea 12345
-735|Farmacie vicine, sulla mappa.
-736|Trova i consolati sulla mappa.
-737|Minimarket 24 ore
-738|Bagno
-739|Cibo da strada
-740|Pellegrino
-741|3 templi
-742|Templi e chiese
-743|Storico
-744|2 musei
-745|Dall'alto
-746|3 belvedere
-747|Belvedere e grattacieli
-748|Passaporto con almeno 6 mesi di validità e una copia sul telefono
-749|Controllare se il tuo passaporto entra senza visto o se devi richiederlo
-750|Compilare la carta di arrivo online sul sito dell'immigrazione cinese
-751|Installare Alipay e WeChat e caricare la carta
-752|Installare DiDi, una mappa che funzioni in Cina e un traduttore
-753|Comprare una eSIM da viaggio o attivare il roaming
-754|Scaricare questa guida prima di partire
-755|Provare un piccolo pagamento con Alipay o WeChat
-756|Prelevare un po' di contanti in banconote piccole
-757|Controllare la qualità dell'aria del giorno prima di uscire
-758|Templi
-759|Giardini e parchi
-760|Musica dal vivo e discoteche
-761|Gite di un giorno
-762|Gennaio o febbraio
-763|Capodanno cinese
-764|Febbraio o marzo
-765|Festa delle Lanterne
-766|Marzo e aprile
-767|Primi giorni di maggio
-768|Festa dei lavoratori
-769|Diversi giorni di festa in tutto il paese: le attrazioni si riempiono e i biglietti finiscono.
-770|Maggio o giugno
-771|Festa delle barche drago
-772|Settembre o ottobre
-773|Festa di metà autunno
-774|La festa della luna piena: si regalano e si mangiano le torte della luna.
-775|Dall'1 al 7 ottobre
-776|Settimana d'oro
-777|Ottobre e novembre
-778|Mangiare in Cina
-779|Menù con foto
-780|Molti ristoranti hanno il menù con foto o un QR code per ordinare dal telefono: indicare va benissimo.
-781|Da condividere
-782|I piatti si ordinano per il centro del tavolo. Uno a testa e un riso bastano.
-783|Piccante
-784|Se non vuoi il piccante, di' "bú yào là" (non piccante).
-785|Niente mancia. Si paga alla cassa o scansionando il codice del tavolo.
-786|Emergenze
-787|Ambulanza: 120. Le linee di emergenza hanno interpreti gratuiti.
-788|Ospedali
-789|I grandi ospedali hanno reparti internazionali con assistenza in inglese. Sono sulla mappa in Info > Aiuto.
-790|Cerca l'insegna 药店 (farmacia). Porta i farmaci che prendi con la ricetta e la scatola originale.
-791|Molto consigliata: negli ospedali per stranieri l'assistenza è cara.
-792|La guida include solo luoghi con una reputazione solida: riconoscimenti ufficiali, guide autorevoli e buon consenso nelle recensioni pubbliche.
-793|In ogni scheda, il pulsante 'Recensioni, orari e foto' apre il posto su Google Maps con voto, recensioni, orari aggiornati e foto. In Cina funziona con il roaming del tuo paese o una eSIM da viaggio.
-794|Quartieri e strade
-795|Scegli una giornata limpida.
-796|contemporaneo
-797|Ai bambini piace molto.
-798|Vacci al mattino.
-799|veloce
-800|Michelin
-801|Prenota prima.
-802|Conviene prenotare.
-803|Cucine della Cina
-804|Buona per andare in gruppo.
-805|Pechino
-806|Vai al tramonto.
-807|dal vivo
-808|Porta il passaporto.
-809|elettronica
-810|Indossa scarpe comode.
-811|a piedi
-812|Fallo al tramonto.
-813|Scegliete la partenza al tramonto.
-814|tecnologia
-815|Prenota in anticipo.
-816|guida
-817|Si riempie nel fine settimana.
-818|gallerie
-819|Città vicine
-820|Ostelli
-821|Chiedi un piano alto.
-822|Hotel ricchi di storia
-823|art déco
-824|Hotel di lusso
-825|Vie e centri commerciali
-826|Va bene per una colazione veloce.
-827|Porta la tua borsa.
-828|Si arriva in metropolitana.
-829|I biglietti finiscono in fretta.
-830|Formula 1
-831|Guarda la programmazione.
-832|montagne russe
-833|Apre nella stagione calda.
-834|Cucina indiana.
+569|Il Bund e Nanjing Road
+570|Piazza del Popolo
+571|Città Vecchia e Yuyuan
+572|Jing'an
+573|Concessione francese
+574|Xintiandi e Tianzifang
+575|Xujiahui e West Bund
+576|Lujiazui
+577|Pudong e l'est
+578|Hongkou
+579|Changning e Putuo
+580|Fuori Shanghai
+581|Terrazze, jazz e notte
+582|Il Bund, Huangpu
+583|Aeroporto di Pudong (PVG)
+584|Aeroporto di Hongqiao (SHA)
+585|Strade alberate, storia, caffè e drink, tutto a piedi. Tocca ogni tappa per vedere i dettagli.
+586|Tutto quello che ti serve per girare la città
+587|Tour ed esperienze
+588|Vai presto.
+589|Giorno 1 · mattina
+590|Giorno 1 · pomeriggio
+591|Giorno 1 · sera
+592|Giorno 2 · mattina
+593|Giorno 2 · pomeriggio
+594|Giorno 2 · sera
+595|Giorno 3 · mattina
+596|Giorno 3 · pomeriggio
+597|Giorno 3 · sera
+598|Caffè
+599|Il meglio senza spendere in biglietti.
+600|Una giornata pensata per i bambini.
+601|Acrobazie.
+602|Circolare
+603|Alipay e WeChat
+604|Tessera dei trasporti
+605|Biglietti singoli
+606|Alle macchinette delle stazioni si compra un biglietto per un viaggio: scegli la stazione di arrivo e paghi.
+607|Controlli
+608|In ogni stazione della metro la borsa passa allo scanner, come in aeroporto. Tienilo presente se vai di fretta.
+609|Una rete enorme
+610|Cambi lunghi
+611|Nelle stazioni grandi i corridoi tra le linee sono lunghi: calcola tempo in più.
+612|Ore di punta
+613|Ultimo treno
+614|La metro non va tutta la notte. Se esci tardi, torna in taxi o con DiDi.
+615|Treni ad alta velocità
+616|Stazioni
+617|Biglietti
+618|Si comprano con il passaporto, sul sito e sull'app ufficiale 12306 (in inglese) o in agenzie come Trip.com. Il giorno del viaggio entri passando il passaporto.
+619|Arriva prima
+620|Le stazioni sono enormi e ci sono controlli di sicurezza e del passaporto: arriva con calma.
+621|Prendi il taxi solo alla fila ufficiale, mai da chi te lo offre dentro l'aeroporto.
+622|L'app per chiamare auto e taxi, in inglese e con carta estera. Funziona anche dentro Alipay.
+623|Uber
+624|Non funziona in Cina.
+625|A piedi e in bici
+626|Bici condivise
+627|Ci sono bici a noleggio a ogni angolo; si sbloccano scansionando il codice con Alipay.
+628|Attenzione
+629|Gli scooter elettrici sono silenziosi e girano sulle piste ciclabili e a volte sul marciapiede: guarda sempre prima di attraversare.
+630|Polizia
+631|Ambulanza
+632|Incidenti stradali
+633|Una città molto sicura
+634|Truffe ai turisti
+635|In aeroporti e stazioni, prendi il taxi solo alla fila ufficiale o chiamalo con DiDi.
+636|Nei mercati il primo prezzo può essere molte volte quello reale: contratta o tira dritto.
+637|Aria e clima
+638|Documenti e aiuto
+639|Se alloggi in una casa privata e non in hotel, devi registrarti al commissariato di zona entro 24 ore dall'arrivo. Gli hotel lo fanno per te.
+640|Fai un'assicurazione di viaggio: gli ospedali con assistenza in inglese sono cari.
+641|Per entrare in Cina
+642|Senza visto, per ora
+643|I passaporti di Argentina, Brasile, Cile, Perù, Uruguay, Spagna, Italia, Francia e altri paesi possono entrare senza visto fino a 30 giorni, per turismo. La Cina ha prorogato questa regola fino al 31 dicembre 2028: se viaggi dopo, controlla se è stata prorogata di nuovo.
+644|Transito di 240 ore
+645|Altri paesi
+646|Se il tuo paese non è nella lista, ti serve il visto: chiedi all'ambasciata o al consolato cinese.
+647|Prima del volo
+648|Compila la carta di arrivo online sul sito ufficiale dell'immigrazione cinese: risparmi tempo in aeroporto.
+649|Yuan o renminbi (CNY). Per strada si dice kuai.
+650|Si paga con il telefono
+651|In Cina quasi tutto si paga con Alipay o WeChat Pay. Entrambe accettano carte estere: carica la carta nell'app prima di partire.
+652|I negozi devono accettare banconote, ma molti non hanno il resto: porta banconote piccole.
+653|Sportelli bancomat
+654|I bancomat delle grandi banche, come Bank of China o ICBC, accettano carte estere.
+655|Non si lascia la mancia.
+656|Internet e app
+657|Cosa non funziona
+658|Con internet cinese non funzionano Google (Maps, Gmail, Traduttore), WhatsApp, Instagram, Facebook e YouTube.
+659|La tua SIM o una eSIM
+660|Con il roaming del tuo paese o una eSIM da viaggio comprata all'estero, di solito continuano a funzionare. Con una SIM cinese o il wifi dell'hotel, no.
+661|Mappe
+662|Google Maps in Cina funziona male: le Mappe di Apple vanno bene sull'iPhone, e anche le app cinesi Amap e Baidu.
+663|Installa prima
+664|Scarica Alipay, WeChat, DiDi e un traduttore prima di partire, finché tutto funziona.
+665|Prenotazioni con passaporto
+666|Lunedì
+667|Si pranza e si cena presto. Molti ristoranti chiudono la cucina prima di quanto ti aspetti.
+668|Festività cinesi
+669|Durante il Capodanno cinese e la prima settimana di ottobre viaggia tutto il paese: tutto si riempie e i biglietti finiscono.
+670|Autunno
+671|Primavera
+672|Estate
+673|Inverno
+674|220 V. Le prese a tre poli a V sono simili a quelle di Argentina e Australia, e molte accettano anche due poli piatti o tondi.
+675|L'acqua del rubinetto non si beve: compra acqua o bollila. Gli hotel hanno il bollitore.
+676|Bagni
+677|A tavola
+678|I piatti si condividono al centro. Non piantare le bacchette dritte nel riso.
+679|Tè e acqua calda
+680|Nei ristoranti ti servono tè o acqua calda: è normale.
+681|Code e spinte
+682|In metro e nei posti affollati si spinge un po': non è maleducazione.
+683|Nessuna stazione della metro vicina: meglio taxi o DiDi
+684|Yuan
+685|Importo in yuan
+686|Sito ufficiale degli aeroporti
+687|Treni della Cina (12306)
+688|Biglietti del treno ufficiali, con passaporto
+689|Auto e taxi tramite app
+690|Prendi il taxi solo alla fila ufficiale o chiamalo con DiDi: non accettare offerte dentro l'aeroporto.
+691|Il più grande operatore mobile della Cina
+692|Con una SIM cinese o il wifi dell'hotel non funzionano Google, WhatsApp e Instagram.
+693|Il roaming del tuo operatore o una eSIM da viaggio comprata prima di partire di solito fa funzionare tutte le tue app.
+694|Negli aeroporti ci sono SIM cinesi per turisti: si comprano con il passaporto.
+695|Prima di partire, installa Alipay e WeChat e carica la carta: in Cina quasi tutto si paga con il telefono.
+696|Porta un po' di contanti in banconote piccole, nel caso l'app non funzioni.
+697|Se il bancomat o il POS ti propone di addebitare nella tua valuta, scegli di pagare in yuan.
+698|Metro con la carta, DiDi e treni
+699|Biglietti del treno ufficiali
+700|Linee della metro
+701|Per taxi e bici condivise, usa DiDi o Alipay.
+702|Metro, treni veloci, aeroporti e DiDi
+703|Non conviene: in Cina la patente internazionale non vale e serve un permesso cinese. Per uscire dalla città, meglio treno, escursione o auto con autista.
+704|eHi
+705|Noleggio auto (in cinese)
+706|CAR Inc
+707|La Cina non riconosce la patente internazionale: per guidare serve un permesso temporaneo cinese.
+708|Si guida a destra, ma il traffico è intenso e gli scooter elettrici spuntano ovunque.
+709|Per pagare
+710|L'app di pagamento che si usa ovunque. Accetta carte estere e ha dentro DiDi, bici e biglietti.
+711|com.eg.android.AlipayGphone
+712|Messaggi e pagamenti: quasi tutti i cinesi la usano.
+713|Per chiamare auto e taxi, in inglese.
+714|Mappe e percorsi con i mezzi che funzionano bene in Cina.
+715|Biglietti del treno, hotel e ingressi, in inglese.
+716|Per stare tranquilli
+717|La qualità dell'aria, per sapere se conviene la mascherina.
+718|Per tradurre
+719|Dizionario di cinese: traduce i cartelli con la fotocamera.
+720|Cambiamenti nei trasporti e nelle attrazioni.
+721|Interruzioni, temporali e chiusure nelle notizie del giorno.
+722|Ciao
+723|Grazie
+724|Scusi, mi scusi
+725|Parla inglese?
+726|Voglio questo (indicando)
+727|Quanto costa?
+728|È troppo caro
+729|Dove si trova…?
+730|Dov'è il bagno?
+731|Non piccante, per favore
+732|Non capisco
+733|Ho bisogno di un medico
+734|📵 Quali app non funzionano in Cina e come prepararsi
+735|🛂 Quando puoi entrare senza visto
+736|Aiuto ai turisti
+737|Ospedali con pronto soccorso
+738|Consolati
+739|Aeroporti e stazioni
+740|Consolato dell'Argentina
+741|Pratiche e assistenza consolare.
+742|Consolato del Brasile
+743|Consolato del Cile
+744|Consolato della Colombia
+745|Consolato di Spagna
+746|Consolato d'Italia
+747|Consolato del Messico
+748|Consolato del Perù
+749|Ambasciata dell'Uruguay
+750|Nel complesso diplomatico di Liangmaqiao.
+751|Linea 12345
+752|Farmacie vicine, sulla mappa.
+753|Trova i consolati sulla mappa.
+754|Minimarket 24 ore
+755|Bagno
+756|Cibo da strada
+757|Pellegrino
+758|3 templi
+759|Templi e chiese
+760|Storico
+761|2 musei
+762|Dall'alto
+763|3 belvedere
+764|Belvedere e grattacieli
+765|Passaporto con almeno 6 mesi di validità e una copia sul telefono
+766|Controllare se il tuo passaporto entra senza visto o se devi richiederlo
+767|Compilare la carta di arrivo online sul sito dell'immigrazione cinese
+768|Installare Alipay e WeChat e caricare la carta
+769|Installare DiDi, una mappa che funzioni in Cina e un traduttore
+770|Comprare una eSIM da viaggio o attivare il roaming
+771|Scaricare questa guida prima di partire
+772|Provare un piccolo pagamento con Alipay o WeChat
+773|Prelevare un po' di contanti in banconote piccole
+774|Controllare la qualità dell'aria del giorno prima di uscire
+775|Templi
+776|Giardini e parchi
+777|Musica dal vivo e discoteche
+778|Gite di un giorno
+779|Gennaio o febbraio
+780|Capodanno cinese
+781|Febbraio o marzo
+782|Festa delle Lanterne
+783|Marzo e aprile
+784|Primi giorni di maggio
+785|Festa dei lavoratori
+786|Diversi giorni di festa in tutto il paese: le attrazioni si riempiono e i biglietti finiscono.
+787|Maggio o giugno
+788|Festa delle barche drago
+789|Settembre o ottobre
+790|Festa di metà autunno
+791|La festa della luna piena: si regalano e si mangiano le torte della luna.
+792|Dall'1 al 7 ottobre
+793|Settimana d'oro
+794|Ottobre e novembre
+795|Mangiare in Cina
+796|Menù con foto
+797|Molti ristoranti hanno il menù con foto o un QR code per ordinare dal telefono: indicare va benissimo.
+798|Da condividere
+799|I piatti si ordinano per il centro del tavolo. Uno a testa e un riso bastano.
+800|Piccante
+801|Se non vuoi il piccante, di' "bú yào là" (non piccante).
+802|Niente mancia. Si paga alla cassa o scansionando il codice del tavolo.
+803|Emergenze
+804|Ambulanza: 120. Le linee di emergenza hanno interpreti gratuiti.
+805|Ospedali
+806|I grandi ospedali hanno reparti internazionali con assistenza in inglese. Sono sulla mappa in Info > Aiuto.
+807|Cerca l'insegna 药店 (farmacia). Porta i farmaci che prendi con la ricetta e la scatola originale.
+808|Molto consigliata: negli ospedali per stranieri l'assistenza è cara.
+809|La guida include solo luoghi con una reputazione solida: riconoscimenti ufficiali, guide autorevoli e buon consenso nelle recensioni pubbliche.
+810|In ogni scheda, il pulsante 'Recensioni, orari e foto' apre il posto su Google Maps con voto, recensioni, orari aggiornati e foto. In Cina funziona con il roaming del tuo paese o una eSIM da viaggio.
+811|Quartieri e strade
+812|Scegli una giornata limpida.
+813|contemporaneo
+814|Ai bambini piace molto.
+815|Vacci al mattino.
+816|veloce
+817|Michelin
+818|Prenota prima.
+819|Conviene prenotare.
+820|Cucine della Cina
+821|Buona per andare in gruppo.
+822|Pechino
+823|Vai al tramonto.
+824|dal vivo
+825|Porta il passaporto.
+826|elettronica
+827|Indossa scarpe comode.
+828|a piedi
+829|Fallo al tramonto.
+830|Scegliete la partenza al tramonto.
+831|tecnologia
+832|Prenota in anticipo.
+833|guida
+834|Si riempie nel fine settimana.
+835|gallerie
+836|Città vicine
+837|Ostelli
+838|Chiedi un piano alto.
+839|Hotel ricchi di storia
+840|art déco
+841|Hotel di lusso
+842|Vie e centri commerciali
+843|Va bene per una colazione veloce.
+844|Porta la tua borsa.
+845|Si arriva in metropolitana.
+846|I biglietti finiscono in fretta.
+847|Formula 1
+848|Guarda la programmazione.
+849|montagne russe
+850|Apre nella stagione calda.
+851|Cucina indiana.
