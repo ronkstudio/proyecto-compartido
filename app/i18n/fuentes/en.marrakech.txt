@@ -618,93 +618,124 @@
 618|Adjust the itinerary in advance and check what it includes.
 619|Hotel in a mountain kasbah above the Ourika valley, with terraces and views of the Atlas.
 620|Book in advance and ask how to get there.
-621|Tours and experiences
-622|For resting away from the noise.
-623|For a day out
-624|Day 1 · morning
-625|Day 1 · afternoon
-626|Day 1 · evening
-627|Day 2 · morning
-628|Day 2 · afternoon
-629|Day 3 · morning
-630|Day 3 · evening
-631|The best without paying for tickets.
-632|A day designed for kids.
-633|Before boarding
-634|Ambulance and fire brigade
-635|Get travel insurance.
-636|ATMs
-637|Summer
-638|Spring and autumn
-639|Winter
-640|Ramadan
-641|Alcohol
-642|Everyday shopping
-643|Hammams
-644|Official website for the trains
-645|If your phone supports eSIM, you can activate it before travelling: it's the most convenient.
-646|Hertz
-647|Avis
-648|Europcar
-649|Budget
-650|Maps and routes by public transport, on foot and by bike.
-651|⭐ Highlights of the week. Check each venue's page before going.
-652|Thank you
-653|How much is it?
-654|It's too expensive
-655|☀️ Coping with the heat
-656|Tourist information
-657|Hospitals with emergency departments
-658|Embassies and consulates
-659|Citizen services by appointment.
-660|Tourist police
-661|Find embassies and consulates on the map.
-662|Café
-663|Hammam
-664|Police station
-665|From museum to museum
-666|Gardens
-667|A hammam
-668|Night owl
-669|Haggler
-670|Markets and handicrafts
-671|Valid passport and a copy on your phone
-672|In your suitcase
-673|handicrafts
-674|photography
-675|Simple food
-676|Go up to the terrace.
-677|Book ahead.
-678|Go up to the terrace at sunset.
-679|Ask for a table in the garden.
-680|Lebanese
-681|middle eastern
-682|Bars and pubs
-683|Go up for sunset.
-684|Nightclubs
-685|Dress well.
-686|Hostels and simple hotels
-687|Luxury hotels
-688|Shopping centers and arcades
-689|Jewelry and design
-690|arcade
-691|You can browse without buying.
-692|Near the station.
-693|lawn
-694|show
-695|Check what's on.
-696|Parks and walks
-697|swimming
-698|Walks
-699|guide
-700|Wear comfortable shoes.
-701|Cities and towns
-702|Leave early.
-703|ski
-704|excursion
-705|swimming
-706|padel
-707|mountain
-708|Book well in advance.
-709|Check the return times before you set out.
-710|It's a long day: set off early.
+621|Late November and early December
+622|Marrakech International Film Festival
+623|Nine days of films from around the world and a red carpet with film stars, with screenings in different venues across the city.
+624|Terraces and nightlife
+625|Long-distance trains and buses
+626|How to find your way in the medina
+627|The medina is a maze: many dead ends and unsigned alleys. Download the map on your phone beforehand.
+628|Landmarks
+629|Jemaa el-Fna square and the Koutoubia minaret help you get your bearings again.
+630|If you get lost, ask for help at your riad or hotel.
+631|Traditional steam baths, often near mosques. There are at least a dozen inside the medina.
+632|Ask the price before going in and bring what you need for the bath.
+633|Call 15 for an ambulance.
+634|There are some in every neighbourhood; they are called "pharmacie".
+635|Highly recommended: private care is expensive.
+636|The guide includes places from open travel guides and collaborative maps, and only those that are confirmed.
+637|Late January
+638|Marrakech Marathon
+639|An annual race with about five thousand runners through the city streets. Some streets are closed and traffic changes that day.
+640|January 11
+641|Independence Manifesto Day
+642|National holiday: many shops and offices close or open on a different schedule.
+643|Usually played in April (sometimes March)
+644|Grand Prix Hassan II tennis tournament
+645|An ATP 250 tennis tournament on clay. It is the only tournament of the series played in Africa.
+646|July 30
+647|Throne Day
+648|A national holiday commemorating the king's accession to the throne, with ceremonies across the country.
+649|November 6 and 18
+650|Green March and Independence Day
+651|Two national holidays in November: some shops close and there are ceremonies and flags in the streets.
+652|Tours and experiences
+653|For resting away from the noise.
+654|For a day out
+655|Day 1 · morning
+656|Day 1 · afternoon
+657|Day 1 · evening
+658|Day 2 · morning
+659|Day 2 · afternoon
+660|Day 3 · morning
+661|Day 3 · evening
+662|The best without paying for tickets.
+663|A day designed for kids.
+664|Before boarding
+665|Ambulance and fire brigade
+666|Get travel insurance.
+667|ATMs
+668|Summer
+669|Spring and autumn
+670|Winter
+671|Ramadan
+672|Alcohol
+673|Everyday shopping
+674|Hammams
+675|Official website for the trains
+676|If your phone supports eSIM, you can activate it before travelling: it's the most convenient.
+677|Hertz
+678|Avis
+679|Europcar
+680|Budget
+681|Maps and routes by public transport, on foot and by bike.
+682|⭐ Highlights of the week. Check each venue's page before going.
+683|Thank you
+684|How much is it?
+685|It's too expensive
+686|☀️ Coping with the heat
+687|Tourist information
+688|Hospitals with emergency departments
+689|Embassies and consulates
+690|Citizen services by appointment.
+691|Tourist police
+692|Find embassies and consulates on the map.
+693|Café
+694|Hammam
+695|Police station
+696|From museum to museum
+697|Gardens
+698|A hammam
+699|Night owl
+700|Haggler
+701|Markets and handicrafts
+702|Valid passport and a copy on your phone
+703|In your suitcase
+704|handicrafts
+705|photography
+706|Simple food
+707|Go up to the terrace.
+708|Book ahead.
+709|Go up to the terrace at sunset.
+710|Ask for a table in the garden.
+711|Lebanese
+712|middle eastern
+713|Bars and pubs
+714|Go up for sunset.
+715|Nightclubs
+716|Dress well.
+717|Hostels and simple hotels
+718|Luxury hotels
+719|Shopping centers and arcades
+720|Jewelry and design
+721|arcade
+722|You can browse without buying.
+723|Near the station.
+724|lawn
+725|show
+726|Check what's on.
+727|Parks and walks
+728|swimming
+729|Walks
+730|guide
+731|Wear comfortable shoes.
+732|Cities and towns
+733|Leave early.
+734|ski
+735|excursion
+736|swimming
+737|padel
+738|mountain
+739|Book well in advance.
+740|Check the return times before you set out.
+741|It's a long day: set off early.

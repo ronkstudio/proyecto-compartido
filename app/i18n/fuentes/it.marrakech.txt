@@ -618,93 +618,124 @@
 618|Definisci l'itinerario con anticipo e controlla cosa include.
 619|Hotel in una kasbah di montagna sopra la valle dell'Ourika, con terrazze e vista sull'Atlante.
 620|Prenota in anticipo e chiedi come arrivare.
-621|Tour ed esperienze
-622|Per riposare lontano dal rumore.
-623|Per una gita
-624|Giorno 1 · mattina
-625|Giorno 1 · pomeriggio
-626|Giorno 1 · sera
-627|Giorno 2 · mattina
-628|Giorno 2 · pomeriggio
-629|Giorno 3 · mattina
-630|Giorno 3 · sera
-631|Il meglio senza spendere in biglietti.
-632|Una giornata pensata per i bambini.
-633|Prima di salire
-634|Ambulanza e vigili del fuoco
-635|Fai un'assicurazione di viaggio.
-636|Sportelli bancomat
-637|Estate
-638|Primavera e autunno
-639|Inverno
-640|Ramadan
-641|Alcohol
-642|Spesa di tutti i giorni
-643|Hammam
-644|Sito ufficiale dei treni
-645|Se il tuo telefono supporta l'eSIM, puoi attivarla prima di partire: è la cosa più comoda.
-646|Hertz
-647|Avis
-648|Europcar
-649|Budget
-650|Mappe e percorsi con i mezzi, a piedi e in bici.
-651|⭐ In evidenza questa settimana. Verifica sulla pagina di ogni luogo prima di andare.
-652|Grazie
-653|Quanto costa?
-654|È troppo caro
-655|☀️ Come affrontare il caldo
-656|Informazioni turistiche
-657|Ospedali con pronto soccorso
-658|Ambasciate e consolati
-659|Servizi ai cittadini su appuntamento.
-660|Polizia turistica
-661|Trova ambasciate e consolati sulla mappa.
-662|Caffè
-663|Hammam
-664|Stazione di polizia
-665|Di museo in museo
-666|Giardini
-667|Un hammam
-668|Nottambulo
-669|Contrattatore
-670|Mercati e artigianato
-671|Passaporto valido e una copia sul telefono
-672|In valigia
-673|artigianato
-674|fotografia
-675|Cucina semplice
-676|Sali sulla terrazza.
-677|Prenota in anticipo.
-678|Sali in terrazza al tramonto.
-679|Chiedi un tavolo in giardino.
-680|libanese
-681|medio oriente
-682|Bar e pub
-683|Sali per il tramonto.
-684|Discoteche
-685|Vestiti bene.
-686|Ostelli e hotel semplici
-687|Hotel di lusso
-688|Centri e gallerie
-689|Gioielli e design
-690|galleria
-691|Si può guardare senza comprare.
-692|Vicino alla stazione.
-693|prato
-694|spettacolo
-695|Guarda il cartellone.
-696|Parchi e passeggiate
-697|bagno
-698|Passeggiate
-699|guida
-700|Indossa scarpe comode.
-701|Città e borghi
-702|Parti presto.
-703|sci
-704|escursione
-705|nuoto
-706|padel
-707|montagna
-708|Prenota con molto anticipo.
-709|Controlla gli orari di ritorno prima di partire.
-710|È una giornata lunga: parti presto.
+621|Fine novembre e inizio dicembre
+622|Festival internazionale del cinema di Marrakech
+623|Nove giorni di film da tutto il mondo e tappeto rosso con personaggi del cinema, con proiezioni in varie sale della città.
+624|Terrazze e vita notturna
+625|Treni e autobus a lunga percorrenza
+626|Come orientarsi nella medina
+627|La medina è un labirinto: molti vicoli ciechi e senza indicazioni. Scarica la mappa sul cellulare.
+628|Punti di riferimento
+629|La piazza Yamaa el Fna e il minareto della Kutubía aiutano a ritrovare l'orientamento.
+630|Se ti perdi, chiedi aiuto al tuo riad o hotel.
+631|Bagni di vapore tradizionali, spesso vicino alle moschee. Ce ne sono almeno una dozzina dentro la medina.
+632|Chiedi il prezzo prima di entrare e porta il necessario per il bagno.
+633|Chiama il 15 per l'ambulanza.
+634|Ce ne sono in tutti i quartieri; si chiamano «pharmacie».
+635|Molto consigliabile: l'assistenza privata costa cara.
+636|La guida include luoghi tratti da guide di viaggio aperte e mappe collaborative, e solo quelli confermati.
+637|Fine gennaio
+638|Maratona di Marrakech
+639|Una corsa annuale con circa cinquemila corridori per le strade della città. Alcune strade vengono chiuse e il traffico cambia quel giorno.
+640|11 gennaio
+641|Giorno della Proclamazione dell'Indipendenza
+642|Festa nazionale: molti negozi e uffici chiudono o hanno un orario diverso.
+643|Di solito si gioca ad aprile (a volte a marzo)
+644|Grand Prix Hassan II di tennis
+645|Torneo di tennis della serie ATP 250 sulla terra rossa. È l'unico torneo della serie che si gioca in Africa.
+646|30 luglio
+647|Festa del Trono
+648|Festa nazionale che ricorda l'ascesa al trono del re, con cerimonie in tutto il Paese.
+649|6 e 18 novembre
+650|Marcia Verde e Giorno dell'Indipendenza
+651|Due festività nazionali a novembre: alcuni negozi chiudono e ci sono cerimonie e bandiere per le strade.
+652|Tour ed esperienze
+653|Per riposare lontano dal rumore.
+654|Per una gita
+655|Giorno 1 · mattina
+656|Giorno 1 · pomeriggio
+657|Giorno 1 · sera
+658|Giorno 2 · mattina
+659|Giorno 2 · pomeriggio
+660|Giorno 3 · mattina
+661|Giorno 3 · sera
+662|Il meglio senza spendere in biglietti.
+663|Una giornata pensata per i bambini.
+664|Prima di salire
+665|Ambulanza e vigili del fuoco
+666|Fai un'assicurazione di viaggio.
+667|Sportelli bancomat
+668|Estate
+669|Primavera e autunno
+670|Inverno
+671|Ramadan
+672|Alcohol
+673|Spesa di tutti i giorni
+674|Hammam
+675|Sito ufficiale dei treni
+676|Se il tuo telefono supporta l'eSIM, puoi attivarla prima di partire: è la cosa più comoda.
+677|Hertz
+678|Avis
+679|Europcar
+680|Budget
+681|Mappe e percorsi con i mezzi, a piedi e in bici.
+682|⭐ In evidenza questa settimana. Verifica sulla pagina di ogni luogo prima di andare.
+683|Grazie
+684|Quanto costa?
+685|È troppo caro
+686|☀️ Come affrontare il caldo
+687|Informazioni turistiche
+688|Ospedali con pronto soccorso
+689|Ambasciate e consolati
+690|Servizi ai cittadini su appuntamento.
+691|Polizia turistica
+692|Trova ambasciate e consolati sulla mappa.
+693|Caffè
+694|Hammam
+695|Stazione di polizia
+696|Di museo in museo
+697|Giardini
+698|Un hammam
+699|Nottambulo
+700|Contrattatore
+701|Mercati e artigianato
+702|Passaporto valido e una copia sul telefono
+703|In valigia
+704|artigianato
+705|fotografia
+706|Cucina semplice
+707|Sali sulla terrazza.
+708|Prenota in anticipo.
+709|Sali in terrazza al tramonto.
+710|Chiedi un tavolo in giardino.
+711|libanese
+712|medio oriente
+713|Bar e pub
+714|Sali per il tramonto.
+715|Discoteche
+716|Vestiti bene.
+717|Ostelli e hotel semplici
+718|Hotel di lusso
+719|Centri e gallerie
+720|Gioielli e design
+721|galleria
+722|Si può guardare senza comprare.
+723|Vicino alla stazione.
+724|prato
+725|spettacolo
+726|Guarda il cartellone.
+727|Parchi e passeggiate
+728|bagno
+729|Passeggiate
+730|guida
+731|Indossa scarpe comode.
+732|Città e borghi
+733|Parti presto.
+734|sci
+735|escursione
+736|nuoto
+737|padel
+738|montagna
+739|Prenota con molto anticipo.
+740|Controlla gli orari di ritorno prima di partire.
+741|È una giornata lunga: parti presto.
