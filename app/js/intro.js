@@ -311,6 +311,17 @@
       s += '<g class="a-agua" style="' + D(.4) + '" fill="none" stroke="#8fb4d6" stroke-width="4" stroke-linecap="round"><path d="M-40 278q20-10 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0"/></g>';
       return s;
     },
+    /* Cusco (tarjeta #401): el sol inca, las montañas, los andenes de Machu Picchu, un muro de piedras encajadas y una llama. */
+    cusco: () => {
+      let s = '<circle class="a-amanece" style="' + D(0) + '" cx="96" cy="84" r="26" fill="#f2a488" opacity=".95"/>';
+      s += '<g class="a-sube" style="' + D(.12) + '"><path d="M-40 250L60 130L130 200L214 70L262 150L300 112L410 220V262H-40Z" fill="#4b3a5e"/></g>';
+      s += '<g class="a-sube" style="' + D(.24) + '"><path d="M150 262Q214 118 292 262Z" fill="#3f7a55"/>' + [196, 214, 232].map((y, i) => '<path d="M' + (180 - i * 8) + ' ' + y + 'h' + (68 + i * 18) + '" stroke="#d8cbb8" stroke-width="5"/>').join("") + '</g>';
+      s += '<g class="a-sube" style="' + D(.36) + '" fill="#b7a493" stroke="#5c4a3f" stroke-width="2"><path d="M-40 262V222l38-3 5 24-4 19Z"/><path d="M-2 219l44 4 3 16-38 4Z"/><path d="M3 243l42-4 6 23H-1Z"/><path d="M45 223l36-6 6 28-42-6Z"/><path d="M45 239l42 6-2 17H51Z"/><path d="M81 217l34 5-4 22-24 1Z"/></g>';
+      s += '<g class="a-sube" style="' + D(.44) + '" fill="#b4533c">' + [300, 330, 360].map((x, i) => '<path d="M' + x + ' 262v-' + (30 + (i % 2) * 14) + 'l15-12 15 12v' + (30 + (i % 2) * 14) + 'Z"/>').join("") + '</g>';
+      s += '<g class="a-pop" style="' + D(.65) + '"><path d="M118 196h34v-30q0-7 8-7l3 6 7 3-1 8h-8v52h-6v-22h-26v22h-6v-26q-8-3-5-9Z" fill="#f1e6d8" stroke="#5c4a3f" stroke-width="2"/><path d="M128 197h16v10h-16Z" fill="#c8334f"/></g>';
+      s += '<g class="a-agua" style="' + D(.4) + '" fill="none" stroke="#d9d3e6" stroke-width="3" stroke-linecap="round"><path d="M240 96q10-8 20 0t20 0"/><path d="M330 74q10-8 20 0t20 0"/></g>';
+      return s;
+    },
     /* Montevideo (tarjeta #324): el sol sobre el río, el Palacio Salvo, la rambla, un tambor de candombe y un mate. */
     montevideo: () => {
       let s = '<circle class="a-amanece" style="' + D(0) + '" cx="300" cy="88" r="28" fill="#f4b9a8" opacity=".95"/>';
@@ -442,6 +453,7 @@
 
   /* Figuras que salen al tocar la portada. */
   const FIG = {
+    cusco: '<path d="M7 1H13V4H16V7H19V13H16V16H13V19H7V16H4V13H1V7H4V4H7Z" fill="#a8432f" stroke="#fff" stroke-width=".7"/><circle cx="10" cy="10" r="3" fill="#fff"/>',
     shanghai: '<path d="M10 0V19" stroke="#e9f5f3" stroke-width="1.6"/><circle cx="10" cy="14" r="4.6" fill="#e0558c" stroke="#fff" stroke-width=".6"/><circle cx="10" cy="6.5" r="3" fill="#e0558c" stroke="#fff" stroke-width=".6"/><path d="M5 20l5-4 5 4" fill="none" stroke="#e9f5f3" stroke-width="1.4"/>',
     losangeles: '<path d="M10 0l2.4 7h7.4l-6 4.4 2.3 7.1L10 14l-6.1 4.5 2.3-7.1-6-4.4h7.4z" fill="#ff8aa0" stroke="#fff" stroke-width=".6"/>',
     miami: '<path d="M7 19v-6M7 19l2-4" stroke="#ff6f9c" stroke-width="1.4" fill="none"/><ellipse cx="8" cy="11" rx="5.5" ry="3.8" fill="#ff6f9c"/><path d="M11 10q6-1 2-5t3-3" stroke="#ff6f9c" stroke-width="2" fill="none" stroke-linecap="round"/><circle cx="16" cy="3" r="2" fill="#ff6f9c" stroke="#fff" stroke-width=".5"/>',
@@ -505,7 +517,7 @@
     cancun: '<ellipse cx="11" cy="12" rx="7" ry="6" fill="#3f8f5f" stroke="#0b3b2a" stroke-width=".9"/><circle cx="19" cy="11" r="2.600" fill="#6fbf86" stroke="#0b3b2a" stroke-width=".8"/><path d="M6 8L2 5M15 7l3-3M6 16l-4 3M15 17l3 3" stroke="#3f8f5f" stroke-width="2.400" stroke-linecap="round"/><path d="M8 10l3-2 3 2v4l-3 2-3-2Z" fill="none" stroke="#cdeed8" stroke-width=".8"/>'
   };
   /* Cómo se mueven: "cae" (con gravedad, como monedas tiradas), "sube" (como burbujas) o "explota" (para todos lados). */
-  const MOV = { shanghai: "sube", losangeles: "explota", budapest: "sube", cancun: "sube", roma: "cae", rio: "sube", amsterdam: "cae", paris: "explota", madrid: "explota", berlin: "explota", caba: "explota", barcelona: "explota", bogota: "explota", lisboa: "cae", tokio: "cae", pekin: "sube", londres: "sube", bangkok: "explota", nuevayork: "cae", estambul: "cae", dubai: "explota", singapur: "explota", seul: "sube", cdmx: "cae", hongkong: "cae", milan: "sube", kualalumpur: "cae", praga: "sube", viena: "sube", santiago: "cae", lima: "cae", montevideo: "sube", miami: "sube", florencia: "sube", venecia: "sube", atenas: "cae", osaka: "cae", sanpablo: "sube" };
+  const MOV = { cusco: "sube", shanghai: "sube", losangeles: "explota", budapest: "sube", cancun: "sube", roma: "cae", rio: "sube", amsterdam: "cae", paris: "explota", madrid: "explota", berlin: "explota", caba: "explota", barcelona: "explota", bogota: "explota", lisboa: "cae", tokio: "cae", pekin: "sube", londres: "sube", bangkok: "explota", nuevayork: "cae", estambul: "cae", dubai: "explota", singapur: "explota", seul: "sube", cdmx: "cae", hongkong: "cae", milan: "sube", kualalumpur: "cae", praga: "sube", viena: "sube", santiago: "cae", lima: "cae", montevideo: "sube", miami: "sube", florencia: "sube", venecia: "sube", atenas: "cae", osaka: "cae", sanpablo: "sube" };
 
   const nombreCiudad = id => {
     const c = (window.GUIA_CIUDADES || []).find(x => x.id === id);
