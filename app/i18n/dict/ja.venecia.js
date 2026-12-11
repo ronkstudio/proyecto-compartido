@@ -64,7 +64,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Santa Lucia": "Santa Lucia",
 "La estación sobre el Gran Canal, con trenes a toda Italia. No confundir con Venezia Mestre, en tierra firme.": "大運河沿いの駅で、イタリア各地への列車があります。本土のVenezia Mestreと混同しないようにしましょう。",
 "Góndolas y taxis acuáticos": "ゴンドラと水上タクシー",
-"Góndola": "ゴンドラ",
 "Es un paseo, no un transporte: confirmá la tarifa y la duración antes de subir.": "移動手段ではなく遊覧です。乗る前に料金と時間を確認しましょう。",
 "Taxi acuático": "水上タクシー",
 "Lanchas privadas, cómodas pero caras.": "専用のモーターボート。快適ですが高価です。",

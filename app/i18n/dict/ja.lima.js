@@ -270,7 +270,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Restaurante y café de cocina peruana.": "ペルー料理のレストラン兼カフェ。",
 "Sirve a cualquier hora del día.": "一日中いつでも利用できます。",
 "Un clásico de la cocina peruana tradicional.": "伝統的なペルー料理の名店。",
-"Reservá si vas de noche.": "夜に行くなら予約しましょう。",
 "Cocina peruana con aire mediterráneo.": "地中海の趣を加えたペルー料理。",
 "Buen lugar para una cena tranquila.": "落ち着いた夕食にいい場所です。",
 "Un restaurante criollo muy querido en Pueblo Libre.": "Pueblo Libreで親しまれているクリオーリョ料理店。",

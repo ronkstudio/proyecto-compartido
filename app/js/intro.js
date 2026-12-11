@@ -382,6 +382,17 @@
       s += '<g class="a-pop" style="' + D(.75) + '"><ellipse cx="200" cy="270" rx="30" ry="20" fill="#3f8f5f" stroke="#e9f5f4" stroke-width="2"/><circle cx="238" cy="266" r="10" fill="#6fbf86"/><path d="M180 255l-24 -12M216 255l22 -16M180 285l-22 10M216 285l20 12" stroke="#6fbf86" stroke-width="9" stroke-linecap="round"/><path d="M188 262l12 -6 12 6v14l-12 6 -12 -6Z" fill="none" stroke="#cdeed8" stroke-width="2"/></g>';
       return s;
     },
+    /* Los Ángeles (tarjeta #397): el sol del atardecer, reflectores, las colinas con el cartel, palmeras altas y una estrella de la fama. */
+    losangeles: () => {
+      let s = '<circle class="a-amanece" style="' + D(0) + '" cx="200" cy="128" r="66" fill="#ff8f6b" opacity=".95"/>';
+      s += '<g class="a-amanece" style="' + D(.1) + '" stroke="#3b1c55" stroke-width="5">' + [140, 158, 174].map(y => '<path d="M130 ' + y + 'H270"/>').join("") + '</g>';
+      s += [[70, -1, .35], [330, 1, .5]].map(r => '<path class="a-pop" style="' + D(r[2]) + '" d="M' + r[0] + ' 210L' + (r[0] + 70 * r[1]) + ' 20L' + (r[0] + 112 * r[1]) + ' 34Z" fill="#fff" opacity=".16"/>').join("");
+      s += '<g class="a-sube" style="' + D(.15) + '"><path d="M-10 224Q60 150 140 184Q210 120 290 176Q350 150 410 196V260H-10Z" fill="#5a2f6e"/></g>';
+      s += '<g class="a-pop" style="' + D(.55) + '" fill="#fdf6ff">' + [0, 1, 2, 3, 4, 5, 6, 7, 8].map(i => '<rect x="' + (148 + i * 12) + '" y="' + (176 + (i % 2) * 3) + '" width="8" height="14"/>').join("") + '</g>';
+      s += [[40, 118, .3, 1], [86, 150, .45, -1], [352, 108, .4, -1]].map(p => '<g class="a-sube" style="' + D(p[2]) + '" fill="none" stroke-linecap="round"><path d="M' + p[0] + ' 262Q' + (p[0] + 10 * p[3]) + ' 190 ' + (p[0] + 4 * p[3]) + ' ' + p[1] + '" stroke="#1d0f2e" stroke-width="6"/><path d="M' + (p[0] + 4 * p[3]) + ' ' + p[1] + 'q-22 -16 -34 8m34 -8q22 -16 34 8m-34 -8q-6 -26 -28 -18m28 18q6 -26 28 -18" stroke="#1d0f2e" stroke-width="7"/></g>').join("");
+      s += '<g class="a-pop" style="' + D(.75) + '"><path d="M200 214l9 27h28l-23 17 9 27 -23 -17 -23 17 9 -27 -23 -17h28Z" fill="#ff8aa0" stroke="#ffe3ea" stroke-width="3"/></g>';
+      return s;
+    },
     /* Miami (tarjeta #363): el sol sobre el mar, hoteles art déco, palmeras, un flamenco y olas. */
     miami: () => {
       let s = '<circle class="a-amanece" style="' + D(0) + '" cx="200" cy="96" r="52" fill="#ff9db8" opacity=".95"/>';
@@ -419,6 +430,7 @@
 
   /* Figuras que salen al tocar la portada. */
   const FIG = {
+    losangeles: '<path d="M10 0l2.4 7h7.4l-6 4.4 2.3 7.1L10 14l-6.1 4.5 2.3-7.1-6-4.4h7.4z" fill="#ff8aa0" stroke="#fff" stroke-width=".6"/>',
     miami: '<path d="M7 19v-6M7 19l2-4" stroke="#ff6f9c" stroke-width="1.4" fill="none"/><ellipse cx="8" cy="11" rx="5.5" ry="3.8" fill="#ff6f9c"/><path d="M11 10q6-1 2-5t3-3" stroke="#ff6f9c" stroke-width="2" fill="none" stroke-linecap="round"/><circle cx="16" cy="3" r="2" fill="#ff6f9c" stroke="#fff" stroke-width=".5"/>',
     caba: '<circle cx="10" cy="10" r="6" fill="#f0c45a"/><g stroke="#f0c45a" stroke-width="2"><path d="M10 0v3M10 17v3M0 10h3M17 10h3"/></g>',
     berlin: '<rect x="3" y="2" width="14" height="16" fill="#ffd400"/>',
@@ -480,7 +492,7 @@
     cancun: '<ellipse cx="11" cy="12" rx="7" ry="6" fill="#3f8f5f" stroke="#0b3b2a" stroke-width=".9"/><circle cx="19" cy="11" r="2.600" fill="#6fbf86" stroke="#0b3b2a" stroke-width=".8"/><path d="M6 8L2 5M15 7l3-3M6 16l-4 3M15 17l3 3" stroke="#3f8f5f" stroke-width="2.400" stroke-linecap="round"/><path d="M8 10l3-2 3 2v4l-3 2-3-2Z" fill="none" stroke="#cdeed8" stroke-width=".8"/>'
   };
   /* Cómo se mueven: "cae" (con gravedad, como monedas tiradas), "sube" (como burbujas) o "explota" (para todos lados). */
-  const MOV = { budapest: "sube", cancun: "sube", roma: "cae", rio: "sube", amsterdam: "cae", paris: "explota", madrid: "explota", berlin: "explota", caba: "explota", barcelona: "explota", bogota: "explota", lisboa: "cae", tokio: "cae", pekin: "sube", londres: "sube", bangkok: "explota", nuevayork: "cae", estambul: "cae", dubai: "explota", singapur: "explota", seul: "sube", cdmx: "cae", hongkong: "cae", milan: "sube", kualalumpur: "cae", praga: "sube", viena: "sube", santiago: "cae", lima: "cae", montevideo: "sube", miami: "sube", florencia: "sube", venecia: "sube", atenas: "cae", osaka: "cae", sanpablo: "sube" };
+  const MOV = { losangeles: "explota", budapest: "sube", cancun: "sube", roma: "cae", rio: "sube", amsterdam: "cae", paris: "explota", madrid: "explota", berlin: "explota", caba: "explota", barcelona: "explota", bogota: "explota", lisboa: "cae", tokio: "cae", pekin: "sube", londres: "sube", bangkok: "explota", nuevayork: "cae", estambul: "cae", dubai: "explota", singapur: "explota", seul: "sube", cdmx: "cae", hongkong: "cae", milan: "sube", kualalumpur: "cae", praga: "sube", viena: "sube", santiago: "cae", lima: "cae", montevideo: "sube", miami: "sube", florencia: "sube", venecia: "sube", atenas: "cae", osaka: "cae", sanpablo: "sube" };
 
   const nombreCiudad = id => {
     const c = (window.GUIA_CIUDADES || []).find(x => x.id === id);

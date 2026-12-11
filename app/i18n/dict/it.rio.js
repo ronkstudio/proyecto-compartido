@@ -490,7 +490,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Cruzá en la barca desde la Plaza XV.": "Attraversa in traghetto da Praça XV.",
 "Una isla sin autos en la bahía, con calles de tierra, casonas y bicis.": "Un'isola senz'auto nella baia, con strade sterrate, ville e biciclette.",
 "Se llega en barca desde la Plaza XV.": "Ci si arriva in traghetto da Praça XV.",
-"Playas e islas": "Spiagge e isole",
 "Una isla sin autos con selva y playas paradisíacas como Lopes Mendes.": "Un'isola senz'auto con foresta e spiagge paradisiache come Lopes Mendes.",
 "Quedate al menos dos noches.": "Fermati almeno due notti.",
 "Una península con más de veinte playas, la Rua das Pedras y vida nocturna.": "Una penisola con più di venti spiagge, la Rua das Pedras e vita notturna.",

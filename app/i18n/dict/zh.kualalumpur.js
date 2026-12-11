@@ -516,7 +516,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Hotel de diseño cerca de Chow Kit.": "靠近秋杰（Chow Kit）的设计酒店。",
 "Queda cerca del monorriel Medan Tuanku.": "靠近单轨列车Medan Tuanku站。",
 "Hotel con vistas a las Petronas, junto al centro de convenciones.": "可眺望双子塔的酒店，紧邻会议中心。",
-"vista a las torres": "塔景",
 "Hotel moderno pegado a KL Sentral.": "紧邻吉隆坡中央车站（KL Sentral）的现代酒店。",
 "Cómodo para ir y venir del aeropuerto.": "往返机场很方便。",
 "Un hotel histórico en Bukit Bintang.": "位于武吉免登（Bukit Bintang）的历史酒店。",

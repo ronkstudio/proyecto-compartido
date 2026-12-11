@@ -654,7 +654,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Los monumentos de Francia en miniatura, al aire libre.": "France's monuments in miniature, outdoors.",
 "Mejor en día de sol: casi todo es al aire libre.": "Best on a sunny day: almost everything is outdoors.",
 "Parque de diversiones en medio de un desierto de arena, con temática del Lejano Oeste.": "An amusement park in the middle of a sand desert, with a Wild West theme.",
-"Ideal con chicos chicos.": "Ideal with young children.",
 "Un gran bosque con rocas de arenisca famosas para la escalada y senderos para caminar.": "A great forest with sandstone boulders famous for climbing and trails for walking.",
 "Combinalo con el castillo de Fontainebleau.": "Pair it with the Château de Fontainebleau.",
 "Un parque con un castillo y jardines de Le Nôtre, famoso por los cerezos en flor en primavera.": "A park with a château and Le Nôtre gardens, famous for its cherry blossoms in spring.",

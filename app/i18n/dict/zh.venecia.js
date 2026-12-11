@@ -64,7 +64,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Santa Lucia": "Santa Lucia",
 "La estación sobre el Gran Canal, con trenes a toda Italia. No confundir con Venezia Mestre, en tierra firme.": "位于大运河边的车站，有开往意大利各地的火车。不要与大陆上的Venezia Mestre混淆。",
 "Góndolas y taxis acuáticos": "贡多拉和水上出租车",
-"Góndola": "贡多拉",
 "Es un paseo, no un transporte: confirmá la tarifa y la duración antes de subir.": "这是游览项目，不是交通工具：上船前请确认价格和时长。",
 "Taxi acuático": "水上出租车",
 "Lanchas privadas, cómodas pero caras.": "私营快艇，舒适但昂贵。",

@@ -351,7 +351,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "La peatonal iluminada, para caminar antes de entrar a un bar.": "明かりの灯る歩行者天国で、バーに入る前の散策に向いています。",
 "Quedate en las calles con movimiento.": "人通りの多い道を歩きましょう。",
 "La rambla donde la gente se junta con el mate cuando cae el sol.": "日暮れに人々がマテ茶を持って集まるランブラです。",
-"Llevá abrigo.": "上着を持って行きましょう。",
 "La plaza del Entrevero, en pleno 18 de Julio.": "18 de Julio通り沿いのPlaza del Entreveroです。",
 "Fijate si hay milonga al aire libre.": "屋外ミロンガがあるか確認しましょう。",
 "Boliches, baile y casinos": "クラブ、ダンス、カジノ",

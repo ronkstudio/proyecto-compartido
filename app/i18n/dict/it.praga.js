@@ -656,7 +656,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Pileta cubierta en Žižkov.": "Piscina coperta a Žižkov.",
 "Llevá candado para el vestuario.": "Porta un lucchetto per lo spogliatoio.",
 "Baños en tinas de madera con ingredientes de cerveza.": "Bagni in tinozze di legno con ingredienti della birra.",
-"Hay que reservar.": "Bisogna prenotare.",
 "Senderos planos para correr, patinar o andar en bici.": "Percorsi pianeggianti per correre, pattinare o andare in bici.",
 "Compartís el camino con paseantes.": "Si condivide il percorso con chi passeggia.",
 "El camino junto al Moldava, hacia el sur.": "Il percorso lungo la Moldava, verso sud.",

@@ -270,7 +270,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Restaurante y café de cocina peruana.": "Ristorante e caffè di cucina peruviana.",
 "Sirve a cualquier hora del día.": "Va bene a qualsiasi ora del giorno.",
 "Un clásico de la cocina peruana tradicional.": "Un classico della cucina peruviana tradizionale.",
-"Reservá si vas de noche.": "Prenota se vai di sera.",
 "Cocina peruana con aire mediterráneo.": "Cucina peruviana con un tocco mediterraneo.",
 "Buen lugar para una cena tranquila.": "Un buon posto per una cena tranquilla.",
 "Un restaurante criollo muy querido en Pueblo Libre.": "Un ristorante criollo molto amato a Pueblo Libre.",

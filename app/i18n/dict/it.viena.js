@@ -665,7 +665,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Llevá candado y toalla.": "Porta un lucchetto e un asciugamano.",
 "El baño municipal más antiguo en funciones.": "Il più antico bagno comunale ancora in funzione.",
 "Mirá si hay turnos separados.": "Controlla se ci sono turni separati.",
-"pileta municipal": "piscina comunale",
 "Balneario en una isla del viejo Danubio.": "Stabilimento balneare su un'isola del Vecchio Danubio.",
 "Es de verano.": "È un posto estivo.",
 "Las termas de la ciudad, en Oberlaa.": "Le terme della città, a Oberlaa.",

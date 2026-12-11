@@ -1484,3 +1484,47 @@
   }
 }
 :root[data-ciudad="sanpablo"] { font-synthesis: none; }
+
+/* Los Ángeles (tarjeta #397): el violeta del atardecer sobre las colinas, el coral del sol y las estrellas de la fama. */
+:root[data-ciudad="losangeles"] {
+  --accent: #7a2780;
+  --accent-ink: #ffffff;
+  --bg: #fbf6fa;
+  --brand: #2b1442;
+  --hero-bg: linear-gradient(165deg, #1b1238 0%, #45206a 42%, #8a2f77 70%, #b04152 100%);
+  --hero-glow: radial-gradient(circle, rgba(255, 150, 120, .38), rgba(255, 150, 120, 0) 62%);
+  --hero-motif: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='44' viewBox='0 0 44 44' fill='none' stroke='%23fff' stroke-width='1.2'%3E%3Cpath d='M22 6l4 11h12l-10 7 4 12-10-8-10 8 4-12-10-7h12z'/%3E%3C/svg%3E");
+  --hero-motif-op: .11;
+  --hero-motif-size: 44px 44px;
+  --hero-shadow: rgba(43, 20, 66, .32);
+  --ink: #22142f;
+  --ink-2: #4a3a58;
+  --ink-3: #66576f;
+  --line: #eadcea;
+  --radius: 6px;
+  --serif: "Righteous", "Trebuchet MS", sans-serif;
+  --shadow: 3px 3px 0 rgba(122, 39, 128, .13);
+  --sun: #ffdccf;
+  --sun-ink: #7a2410;
+  --surface: #ffffff;
+  --surface-2: #f4eaf4;
+}
+@media (prefers-color-scheme: dark) {
+  :root[data-ciudad="losangeles"] {
+    --accent: #e9a3ef;
+    --accent-ink: #2f0a33;
+    --bg: #130d1a;
+    --brand: #0d0813;
+    --hero-bg: linear-gradient(165deg, #0c0719 0%, #241038 42%, #471840 70%, #5c202b 100%);
+    --hero-glow: radial-gradient(circle, rgba(255, 150, 120, .24), rgba(255, 150, 120, 0) 62%);
+    --hero-shadow: rgba(0, 0, 0, .5);
+    --ink: #f4ebf7;
+    --ink-2: #d2c2d8;
+    --ink-3: #a591ac;
+    --line: #36263f;
+    --shadow: 3px 3px 0 rgba(0, 0, 0, .45);
+    --surface: #1d1427;
+    --surface-2: #2a1d36;
+  }
+}
+:root[data-ciudad="losangeles"] { font-synthesis: none; }

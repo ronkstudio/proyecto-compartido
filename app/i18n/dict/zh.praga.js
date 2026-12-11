@@ -656,7 +656,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Pileta cubierta en Žižkov.": "日什科夫区的室内泳池。",
 "Llevá candado para el vestuario.": "请自带更衣柜挂锁。",
 "Baños en tinas de madera con ingredientes de cerveza.": "在木桶中泡加入啤酒原料的浴。",
-"Hay que reservar.": "需预订。",
 "Senderos planos para correr, patinar o andar en bici.": "平坦小道，适合跑步、轮滑或骑行。",
 "Compartís el camino con paseantes.": "道路与散步者共用。",
 "El camino junto al Moldava, hacia el sur.": "沿伏尔塔瓦河向南的步道。",

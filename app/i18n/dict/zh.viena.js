@@ -665,7 +665,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Llevá candado y toalla.": "请带锁和毛巾。",
 "El baño municipal más antiguo en funciones.": "仍在运营的最古老市立浴场。",
 "Mirá si hay turnos separados.": "请查看是否分时段开放。",
-"pileta municipal": "市立泳池",
 "Balneario en una isla del viejo Danubio.": "老多瑙河小岛上的浴场。",
 "Es de verano.": "夏季开放。",
 "Las termas de la ciudad, en Oberlaa.": "位于Oberlaa的城市温泉。",

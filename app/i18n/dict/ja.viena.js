@@ -665,7 +665,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Llevá candado y toalla.": "南京錠とタオルを持参して。",
 "El baño municipal más antiguo en funciones.": "現役最古の市営浴場。",
 "Mirá si hay turnos separados.": "男女別の時間帯があるか確認を。",
-"pileta municipal": "市営プール",
 "Balneario en una isla del viejo Danubio.": "旧ドナウの島にある水浴場。",
 "Es de verano.": "夏向け。",
 "Las termas de la ciudad, en Oberlaa.": "Oberlaaにある市の温泉施設。",

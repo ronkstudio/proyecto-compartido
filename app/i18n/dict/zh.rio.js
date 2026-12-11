@@ -490,7 +490,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Cruzá en la barca desde la Plaza XV.": "从十五广场坐渡轮过去。",
 "Una isla sin autos en la bahía, con calles de tierra, casonas y bicis.": "海湾里一座无车小岛，有土路、老宅和自行车。",
 "Se llega en barca desde la Plaza XV.": "从十五广场坐渡轮前往。",
-"Playas e islas": "海滩和岛屿",
 "Una isla sin autos con selva y playas paradisíacas como Lopes Mendes.": "一座无车海岛，有雨林和洛佩斯·门德斯这样的天堂海滩。",
 "Quedate al menos dos noches.": "至少住两晚。",
 "Una península con más de veinte playas, la Rua das Pedras y vida nocturna.": "一个拥有二十多处海滩的半岛，有石头街和夜生活。",
