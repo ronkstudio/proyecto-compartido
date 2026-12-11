@@ -3487,6 +3487,7 @@ window.I18N_FULL = {
 "Llevá gorra de baño.": "Leve touca de natação.",
 "Llevá toalla y ojotas.": "Leve toalha e chinelos.",
 "Talleres": "Oficinas",
+"Plaza de Armas": "Plaza de Armas",
 "Montevideo": "Montevidéu",
 "Ómnibus": "Ônibus",
 "Viento": "Vento",

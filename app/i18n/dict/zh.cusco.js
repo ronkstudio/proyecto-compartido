@@ -606,5 +606,16 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Hace falta agencia y permiso.": "需通过旅行社并办理许可证。",
 "Excursión de un día con el tren de lujo y guía en la ciudadela.": "豪华列车一日游，古城内配导游。",
 "Tren nocturno de lujo entre Cusco, el lago Titicaca y Arequipa.": "往返库斯科、的的喀喀湖和阿雷基帕的豪华夜间列车。",
-"Tiene fechas fijas: mirá el calendario.": "班次日期固定：请查看日历。"
+"Tiene fechas fijas: mirá el calendario.": "班次日期固定：请查看日历。",
+"Sacsayhuamán y alrededores": "萨克塞瓦曼及周边",
+"Urubamba y Maras": "乌鲁班巴与马拉斯",
+"Fuera de Cusco": "库斯科以外",
+"Wanchaq y La Cultura": "万查克与文化大道",
+"San Pedro y San Francisco": "圣佩德罗与圣弗朗西斯科",
+"San Cristóbal y Santa Ana": "圣克里斯托瓦尔与圣安娜",
+"Bares, pisco y música en vivo": "酒吧、皮斯科和现场音乐",
+"Pasaje angosto junto a la plaza, lleno de bares chicos y lugares para comer.": "广场旁的一条窄巷，满是小酒吧和小吃店。",
+"Mirá la carta y los precios antes de sentarte.": "入座前先看看菜单和价格。",
+"Día de montaña hasta una laguna color turquesa bajo los nevados.": "一日山地行程，前往雪峰下的绿松石色湖泊。",
+"Salí con abrigo y ya aclimatado.": "带上保暖衣物，适应海拔后再去。"
 });

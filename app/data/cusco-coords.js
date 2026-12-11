@@ -222,5 +222,7 @@ window.CITY_COORDS.cusco = {
   "camino-inca-corto-de-dos-dias": [-13.20000, -72.49000],
   "camino-inca-de-un-dia": [-13.19000, -72.50000],
   "machu-picchu-en-el-tren-hiram-bingham": [-13.49330, -72.04460],
-  "tren-belmond-andean-explorer": [-13.52500, -71.97600]
+  "tren-belmond-andean-explorer": [-13.52500, -71.97600],
+  "calle-procuradores": [-13.51580, -71.97950],
+  "excursion-a-la-laguna-humantay": [-13.34224, -72.56891]
 };

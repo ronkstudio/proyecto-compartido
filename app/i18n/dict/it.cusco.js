@@ -606,5 +606,16 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Hace falta agencia y permiso.": "Servono agenzia e permesso.",
 "Excursión de un día con el tren de lujo y guía en la ciudadela.": "Escursione di un giorno con il treno di lusso e guida alla cittadella.",
 "Tren nocturno de lujo entre Cusco, el lago Titicaca y Arequipa.": "Treno notturno di lusso tra Cusco, il lago Titicaca e Arequipa.",
-"Tiene fechas fijas: mirá el calendario.": "Ha date fisse: guarda il calendario."
+"Tiene fechas fijas: mirá el calendario.": "Ha date fisse: guarda il calendario.",
+"Sacsayhuamán y alrededores": "Sacsayhuaman e dintorni",
+"Urubamba y Maras": "Urubamba e Maras",
+"Fuera de Cusco": "Fuori Cusco",
+"Wanchaq y La Cultura": "Wanchaq e La Cultura",
+"San Pedro y San Francisco": "San Pedro e San Francisco",
+"San Cristóbal y Santa Ana": "San Cristóbal e Santa Ana",
+"Bares, pisco y música en vivo": "Bar, pisco e musica dal vivo",
+"Pasaje angosto junto a la plaza, lleno de bares chicos y lugares para comer.": "Un vicolo stretto accanto alla piazza, pieno di piccoli bar e posti dove mangiare.",
+"Mirá la carta y los precios antes de sentarte.": "Controlla il menù e i prezzi prima di sederti.",
+"Día de montaña hasta una laguna color turquesa bajo los nevados.": "Una giornata in montagna fino a un lago turchese sotto le vette innevate.",
+"Salí con abrigo y ya aclimatado.": "Parti ben coperto e già acclimatato."
 });

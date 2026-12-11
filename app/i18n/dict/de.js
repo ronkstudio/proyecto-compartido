@@ -3480,6 +3480,7 @@ window.I18N_FULL = {
 "Llevá gorra de baño.": "Bring eine Badekappe mit.",
 "Llevá toalla y ojotas.": "Nimm Handtuch und Flip-Flops mit.",
 "Talleres": "Workshops",
+"Plaza de Armas": "Plaza de Armas",
 "Montevideo": "Montevideo",
 "Ómnibus": "Busse",
 "Viento": "Wind",

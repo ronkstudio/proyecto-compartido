@@ -228,7 +228,9 @@
     ["escapadas", "Machu Picchu", "Camino Inca corto de dos días", "Fuera de Cusco", "Chachabamba (km 104)", 4, "La versión breve del Camino Inca, que entra por la Puerta del Sol.", "Tiene cupo: se reserva con agencia.", ["trekking","inca"]],
     ["escapadas", "Machu Picchu", "Camino Inca de un día", "Fuera de Cusco", "Camino a Machu Picchu", 4, "Una sola jornada de caminata que pasa por Wiñay Wayna y termina en la ciudadela.", "Hace falta agencia y permiso.", ["trekking","día"]],
     ["escapadas", "Machu Picchu", "Machu Picchu en el tren Hiram Bingham", "Fuera de Cusco", "Estación de Poroy", 4, "Excursión de un día con el tren de lujo y guía en la ciudadela.", "Reservá con mucha anticipación.", ["tren","lujo","día"]],
-    ["tours", "Trenes y viajes", "Tren Belmond Andean Explorer", "Fuera de Cusco", "Estación de Wanchaq", 4, "Tren nocturno de lujo entre Cusco, el lago Titicaca y Arequipa.", "Tiene fechas fijas: mirá el calendario.", ["tren","lujo"]]
+    ["tours", "Trenes y viajes", "Tren Belmond Andean Explorer", "Fuera de Cusco", "Estación de Wanchaq", 4, "Tren nocturno de lujo entre Cusco, el lago Titicaca y Arequipa.", "Tiene fechas fijas: mirá el calendario.", ["tren","lujo"]],
+    ["noche", "Calles para salir", "Calle Procuradores", "Plaza de Armas", "Calle Procuradores", 0, "Pasaje angosto junto a la plaza, lleno de bares chicos y lugares para comer.", "Mirá la carta y los precios antes de sentarte.", ["noche","calle"]],
+    ["escapadas", "Naturaleza", "Excursión a la laguna Humantay", "Fuera de Cusco", "Soraypampa, Mollepata", 2, "Día de montaña hasta una laguna color turquesa bajo los nevados.", "Salí con abrigo y ya aclimatado.", ["laguna","montaña"]]
   ];
 
   /* Barrios que se ofrecen en el filtro de Explorar. */

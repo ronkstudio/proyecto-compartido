@@ -23,13 +23,13 @@ window.CITY_ZONES.cusco = {
     { id: "p-wanchaq", type: "policia", name: "Comisaría de Wanchaq", address: "Wanchaq", ll: [-13.53212, -71.95954] },
     { id: "p-pisac", type: "policia", name: "Comisaría de Pisac", address: "Pisac", ll: [-13.42319, -71.85105] },
     { id: "p-urubamba", type: "policia", name: "Comisaría de Urubamba", address: "Urubamba", ll: [-13.30556, -72.11942] },
-    { id: "p-ollanta", type: "policia", name: "Comisaría de Ollantaytambo", address: "Ollantaytambo", ll: [-13.25868, -72.26403] },
-    { id: "p-machupicchu", type: "policia", name: "Comisaría de Machu Picchu", address: "Machu Picchu Pueblo", ll: [-13.15427, -72.52610] },
+    { id: "p-ollanta", type: "policia", name: "Comisaría de Ollantaytambo", address: "Ollantaytambo", ll: [-13.25868, -72.26403], far: true },
+    { id: "p-machupicchu", type: "policia", name: "Comisaría de Machu Picchu", address: "Machu Picchu Pueblo", ll: [-13.15427, -72.52610], far: true },
     { id: "s-regional", type: "salud", name: "Hospital Regional del Cusco", address: "Avenida de la Cultura", ll: [-13.52352, -71.95504], note: "Para una urgencia llamá al 106." },
     { id: "s-essalud", type: "salud", name: "Hospital Adolfo Guevara Velasco (EsSalud)", address: "Avenida Anselmo Álvarez", ll: [-13.52532, -71.95935] },
     { id: "s-lorena", type: "salud", name: "Hospital Antonio Lorena", address: "Cusco", ll: [-13.52757, -71.98007] },
     { id: "s-pardo", type: "salud", name: "Clínica Pardo", address: "Avenida de la Cultura 710", ll: [-13.52171, -71.96575] },
-    { id: "s-machupicchu", type: "salud", name: "Centro de Salud de Machu Picchu", address: "Machu Picchu Pueblo", ll: [-13.15538, -72.52485] },
+    { id: "s-machupicchu", type: "salud", name: "Centro de Salud de Machu Picchu", address: "Machu Picchu Pueblo", ll: [-13.15538, -72.52485], far: true },
     { id: "c-bo", type: "consul", name: "Consulado de Bolivia", address: "Avenida Oswaldo Baca Mendoza 101", ll: [-13.52581, -71.94793], note: "Trámites y ayuda consular." },
     { id: "c-es-cusco", type: "consul", name: "Viceconsulado honorario de España", address: "Calle Belén 307", ll: [-13.52151, -71.97889], note: "Trámites y ayuda consular." },
     { id: "c-nl", type: "consul", name: "Consulado honorario de Países Bajos", address: "Calle Lechugal 405", ll: [-13.52255, -71.97845], note: "Trámites y ayuda consular." },
@@ -54,7 +54,7 @@ window.CITY_ZONES.cusco = {
     { id: "t-terminal", type: "transporte", name: "Terminal terrestre de Cusco", address: "Cusco", ll: [-13.53460, -71.96574] },
     { id: "t-wanchaq", type: "transporte", name: "Estación Wanchaq", address: "Cusco", ll: [-13.52544, -71.97116] },
     { id: "t-poroy", type: "transporte", name: "Estación de Poroy", address: "Poroy", ll: [-13.49463, -72.04234] },
-    { id: "t-ollanta", type: "transporte", name: "Estación de Ollantaytambo", address: "Ollantaytambo", ll: [-13.26307, -72.27050] }
+    { id: "t-ollanta", type: "transporte", name: "Estación de Ollantaytambo", address: "Ollantaytambo", ll: [-13.26307, -72.27050], far: true }
   ],
   /* Canales a distancia y búsquedas rápidas "cerca mío" (abren el mapa). */
   channels: [

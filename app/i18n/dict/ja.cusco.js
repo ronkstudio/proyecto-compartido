@@ -606,5 +606,16 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Hace falta agencia y permiso.": "旅行会社の手配と許可証が必要です。",
 "Excursión de un día con el tren de lujo y guía en la ciudadela.": "豪華列車と遺跡のガイドが付く日帰りツアー。",
 "Tren nocturno de lujo entre Cusco, el lago Titicaca y Arequipa.": "クスコ、チチカカ湖、アレキパを結ぶ豪華寝台列車。",
-"Tiene fechas fijas: mirá el calendario.": "運行日は決まっています。カレンダーを確認してください。"
+"Tiene fechas fijas: mirá el calendario.": "運行日は決まっています。カレンダーを確認してください。",
+"Sacsayhuamán y alrededores": "サクサイワマンとその周辺",
+"Urubamba y Maras": "ウルバンバとマラス",
+"Fuera de Cusco": "クスコ郊外",
+"Wanchaq y La Cultura": "ワンチャックとラ・クルトゥーラ通り",
+"San Pedro y San Francisco": "サン・ペドロとサン・フランシスコ",
+"San Cristóbal y Santa Ana": "サン・クリストバルとサンタ・アナ",
+"Bares, pisco y música en vivo": "バー、ピスコ、ライブ音楽",
+"Pasaje angosto junto a la plaza, lleno de bares chicos y lugares para comer.": "広場のそばの狭い路地で、小さなバーや食事処が並びます。",
+"Mirá la carta y los precios antes de sentarte.": "座る前にメニューと値段を確認しましょう。",
+"Día de montaña hasta una laguna color turquesa bajo los nevados.": "雪山のふもとのターコイズブルーの湖まで行く一日がかりの山の旅。",
+"Salí con abrigo y ya aclimatado.": "防寒着を持ち、高地に慣れてから行きましょう。"
 });

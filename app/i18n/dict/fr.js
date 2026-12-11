@@ -3480,6 +3480,7 @@ window.I18N_FULL = {
 "Llevá gorra de baño.": "Apportez un bonnet de bain.",
 "Llevá toalla y ojotas.": "Emportez serviette et tongs.",
 "Talleres": "Ateliers",
+"Plaza de Armas": "Plaza de Armas",
 "Montevideo": "Montevideo",
 "Ómnibus": "Bus",
 "Viento": "Vent",

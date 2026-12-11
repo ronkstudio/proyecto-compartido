@@ -3480,6 +3480,7 @@ window.I18N_FULL = {
 "Llevá gorra de baño.": "水泳帽を持参しましょう。",
 "Llevá toalla y ojotas.": "タオルとビーチサンダルを持参して。",
 "Talleres": "工房体験",
+"Plaza de Armas": "アルマス広場",
 "Montevideo": "モンテビデオ",
 "Ómnibus": "バス",
 "Viento": "風",

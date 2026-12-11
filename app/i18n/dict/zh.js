@@ -3480,6 +3480,7 @@ window.I18N_FULL = {
 "Llevá gorra de baño.": "请带泳帽。",
 "Llevá toalla y ojotas.": "带上毛巾和人字拖。",
 "Talleres": "手作体验",
+"Plaza de Armas": "武器广场",
 "Montevideo": "蒙得维的亚",
 "Ómnibus": "公交车",
 "Viento": "风",

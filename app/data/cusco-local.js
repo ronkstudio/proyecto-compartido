@@ -11,6 +11,7 @@
     limitesMapa: [[-13.58, -72.06], [-13.47, -71.90]],
     zonasBase: [-13, -72],
     fuera: "Fuera de Cusco",
+    regionales: ["Ollantaytambo", "Machu Picchu Pueblo"],   // barrios del destino lejos del centro (para zz-revisar)
     pasaporte: "Pasaporte de Cusco",
     pasaporteSub: "Marcá los lugares que conocés y ganá sellos: ruinas, iglesias, museos, mercados, barrios…",
     trasnoche: "Trasnoche en Cusco",

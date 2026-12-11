@@ -81,7 +81,7 @@
       const sinPunto = p.cat === "tours" || p.barrio === "Varios" || p.mapq || /ruta|bici|sendero|ciclov|anillo|alquiler/i.test(p.name);
       if (!ll) { (sinPunto ? ojo : mal)(sinPunto ? "Sin punto fijo en el mapa (tours, cadenas, rutas): está bien" : "Sin ubicación en el mapa", p._id); return; }
       if (!centro) return;
-      const d = dist(centro, ll), enCiudad = p.barrio !== fuera;
+      const d = dist(centro, ll), enCiudad = p.barrio !== fuera && !(LOC.regionales || []).includes(p.barrio);
       if (enCiudad && d > 40) mal("Ubicación lejos del centro (más de 40 km y no está en \"" + fuera + "\")", p._id + " · " + d.toFixed(0) + " km");
       if (!enCiudad && d > 300) mal("Excursión a más de 300 km", p._id + " · " + d.toFixed(0) + " km");
     });
