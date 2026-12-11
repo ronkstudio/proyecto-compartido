@@ -342,6 +342,16 @@
       s += '<g class="a-agua" style="' + D(.4) + '" fill="none" stroke="#8fd8ff" stroke-width="4" stroke-linecap="round"><path d="M-40 268q20-10 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0"/><path d="M-20 284q20-10 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0"/></g>';
       return s;
     },
+    /* Cartagena de Indias (tarjeta #409): el sol sobre el mar, la Torre del Reloj, la muralla, un balcón con buganvillas y una barca. */
+    cartagena: () => {
+      let s = '<circle class="a-amanece" style="' + D(0) + '" cx="312" cy="80" r="30" fill="#ffc2a1" opacity=".95"/>';
+      s += '<g class="a-sube" style="' + D(.2) + '"><path d="M166 238V150h68v88Z" fill="#f2c14e"/><path d="M176 150v-34h48v34Z" fill="#f7dc8a"/><path d="M186 116v-24h28v24Z" fill="#f2c14e"/><path d="M182 92l18-30 18 30Z" fill="#b8472f"/><circle cx="200" cy="133" r="11" fill="#fff" stroke="#5a1f2b" stroke-width="2"/><path d="M200 133v-7M200 133h5" stroke="#5a1f2b" stroke-width="2"/><path d="M184 238v-34q16-26 32 0v34Z" fill="#5a1f2b"/></g>';
+      s += '<g class="a-sube" style="' + D(.4) + '" fill="#d9a77c" stroke="#a97650" stroke-width="2"><path d="M-40 238V190h26v-14h22v14h22v-14h22v14h22v-14h22v14h30v48Z"/><path d="M234 238V190h30v-14h22v14h22v-14h22v14h22v-14h22v14h66v48Z"/></g>';
+      s += '<g class="a-pop" style="' + D(.6) + '"><path d="M40 150h76v6H40Z" fill="#7c4a2d"/><path d="M44 126h68M48 126v24M60 126v24M72 126v24M84 126v24M96 126v24M108 126v24" stroke="#7c4a2d" stroke-width="4"/>' + [[40, 118], [56, 108], [72, 116], [34, 134], [88, 106], [102, 118]].map(p => '<circle cx="' + p[0] + '" cy="' + p[1] + '" r="9" fill="#e0387f"/>').join("") + '</g>';
+      s += '<g class="a-pop" style="' + D(.75) + '"><path d="M278 250h86l-14 18h-58Z" fill="#12606b"/><path d="M318 250v-52l30 44Z" fill="#fff"/><path d="M314 250v-40l-24 34Z" fill="#ffd9a0"/></g>';
+      s += '<g class="a-agua" style="' + D(.4) + '" fill="none" stroke="#8fe3e0" stroke-width="4" stroke-linecap="round"><path d="M-40 272q20-10 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0"/><path d="M-20 288q20-10 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0"/></g>';
+      return s;
+    },
     /* Montevideo (tarjeta #324): el sol sobre el río, el Palacio Salvo, la rambla, un tambor de candombe y un mate. */
     montevideo: () => {
       let s = '<circle class="a-amanece" style="' + D(0) + '" cx="300" cy="88" r="28" fill="#f4b9a8" opacity=".95"/>';
@@ -473,6 +483,7 @@
 
   /* Figuras que salen al tocar la portada. */
   const FIG = {
+    cartagena: '<path d="M4 19V8h3V4h6v4h3v11Z" fill="#f2c14e" stroke="#5a1f2b" stroke-width=".8"/><path d="M8 19v-5q2-3 4 0v5Z" fill="#5a1f2b"/><circle cx="10" cy="8.500" r="1.800" fill="#fff"/>',
     sidney: '<path d="M2 17Q4 8 10 4Q10 11 8 17Z" fill="#fff" stroke="#07374d" stroke-width=".7"/><path d="M7 17Q10 7 17 3Q16 11 13 17Z" fill="#fff" stroke="#07374d" stroke-width=".7"/><path d="M13 17Q15 11 19 10Q18 14 17 17Z" fill="#fff" stroke="#07374d" stroke-width=".7"/><path d="M1 18h18" stroke="#0a6387" stroke-width="1.5" stroke-linecap="round"/>',
     orlando: '<circle cx="10" cy="11.500" r="8" fill="#ff8a2b" stroke="#fff" stroke-width=".7"/><path d="M10 4q0 -3 2 -4" stroke="#5a3b22" stroke-width="1.200" fill="none"/><path d="M11 2.500q5 -3 7 1q-4 3 -7 -1Z" fill="#3f9b5f"/>',
     cusco: '<path d="M7 1H13V4H16V7H19V13H16V16H13V19H7V16H4V13H1V7H4V4H7Z" fill="#a8432f" stroke="#fff" stroke-width=".7"/><circle cx="10" cy="10" r="3" fill="#fff"/>',
@@ -539,7 +550,7 @@
     cancun: '<ellipse cx="11" cy="12" rx="7" ry="6" fill="#3f8f5f" stroke="#0b3b2a" stroke-width=".9"/><circle cx="19" cy="11" r="2.600" fill="#6fbf86" stroke="#0b3b2a" stroke-width=".8"/><path d="M6 8L2 5M15 7l3-3M6 16l-4 3M15 17l3 3" stroke="#3f8f5f" stroke-width="2.400" stroke-linecap="round"/><path d="M8 10l3-2 3 2v4l-3 2-3-2Z" fill="none" stroke="#cdeed8" stroke-width=".8"/>'
   };
   /* Cómo se mueven: "cae" (con gravedad, como monedas tiradas), "sube" (como burbujas) o "explota" (para todos lados). */
-  const MOV = { sidney: "sube", orlando: "explota", cusco: "sube", shanghai: "sube", losangeles: "explota", budapest: "sube", cancun: "sube", roma: "cae", rio: "sube", amsterdam: "cae", paris: "explota", madrid: "explota", berlin: "explota", caba: "explota", barcelona: "explota", bogota: "explota", lisboa: "cae", tokio: "cae", pekin: "sube", londres: "sube", bangkok: "explota", nuevayork: "cae", estambul: "cae", dubai: "explota", singapur: "explota", seul: "sube", cdmx: "cae", hongkong: "cae", milan: "sube", kualalumpur: "cae", praga: "sube", viena: "sube", santiago: "cae", lima: "cae", montevideo: "sube", miami: "sube", florencia: "sube", venecia: "sube", atenas: "cae", osaka: "cae", sanpablo: "sube" };
+  const MOV = { cartagena: "sube", sidney: "sube", orlando: "explota", cusco: "sube", shanghai: "sube", losangeles: "explota", budapest: "sube", cancun: "sube", roma: "cae", rio: "sube", amsterdam: "cae", paris: "explota", madrid: "explota", berlin: "explota", caba: "explota", barcelona: "explota", bogota: "explota", lisboa: "cae", tokio: "cae", pekin: "sube", londres: "sube", bangkok: "explota", nuevayork: "cae", estambul: "cae", dubai: "explota", singapur: "explota", seul: "sube", cdmx: "cae", hongkong: "cae", milan: "sube", kualalumpur: "cae", praga: "sube", viena: "sube", santiago: "cae", lima: "cae", montevideo: "sube", miami: "sube", florencia: "sube", venecia: "sube", atenas: "cae", osaka: "cae", sanpablo: "sube" };
 
   const nombreCiudad = id => {
     const c = (window.GUIA_CIUDADES || []).find(x => x.id === id);
