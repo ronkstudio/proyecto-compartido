@@ -548,7 +548,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Preguntá por el pase diario.": "Chiedi il pass giornaliero.",
 "Club de barrio junto al Parque Rodó.": "Circolo di quartiere accanto al Parque Rodó.",
 "Ver un partido de básquet es un buen plan.": "Vedere una partita di basket è una bella idea.",
-"Teatros y cines": "Teatri e cinema",
 "El principal teatro de la ciudad.": "Il principale teatro della città.",
 "Sacá entradas con tiempo.": "Compra i biglietti in anticipo.",
 "La sala del ballet y la orquesta nacional.": "La sala del balletto e dell'orchestra nazionali.",

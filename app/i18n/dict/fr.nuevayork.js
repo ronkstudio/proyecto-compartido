@@ -181,7 +181,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "En los puentes y túneles se paga peaje electrónico: preguntá a la agencia cómo se cobra.": "Les ponts et tunnels ont un péage électronique : demande à l'agence comment il est facturé.",
 "La app oficial del subte y los colectivos: recorridos, cambios y cuándo llega el próximo.": "L'appli officielle du métro et des bus : parcours, changements et heure du prochain passage.",
 "Cómo llegar en subte, colectivo, ferry o bici, paso a paso.": "Comment y aller en métro, bus, ferry ou vélo, étape par étape.",
-"Autos por app en toda la ciudad.": "Des VTC dans toute la ville.",
 "Recorridos en subte, colectivo y a pie.": "Itinéraires en métro, en bus et à pied.",
 "MTA: cambios en el servicio": "MTA : modifications du service",
 "Obras y desvíos del subte y los colectivos.": "Travaux et déviations du métro et des bus.",

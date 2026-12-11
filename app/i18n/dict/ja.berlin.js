@@ -246,7 +246,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Tras el Muro": "壁に沿って",
 "3 lugares del Muro de Berlín": "ベルリンの壁ゆかりの場所3か所",
 "2 puestos de currywurst o döner": "カリーヴルストかドネルの屋台2軒",
-"Cafetero": "コーヒー好き",
 "Biergarten": "ビアガーデン",
 "Una cervecería o un biergarten": "ビアホールかビアガーデン1軒",
 "De palacio en palacio": "宮殿めぐり",

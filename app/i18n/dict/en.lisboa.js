@@ -236,7 +236,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Siete colinas": "Seven hills",
 "Saudade": "Saudade",
 "Una noche de fado": "A night of fado",
-"Del mar a la mesa": "From sea to table",
 "Alfacinha honorario": "Honorary alfacinha",
 "Adaptador de enchufe tipo F, el de dos patas redondas (230 V)": "Type F plug adapter, the one with two round pins (230 V)",
 "Calzado cómodo con buena suela, para las subidas y las calles de piedra": "Comfortable shoes with a good grip, for the hills and stone streets",

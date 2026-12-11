@@ -300,7 +300,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Pedí una tabla para probar varias.": "点一套试饮拼盘，多尝几款。",
 "Música en vivo y baile": "现场音乐与舞蹈",
 "Un local conocido por la música en vivo.": "以现场音乐闻名的场所。",
-"Revisá la programación antes de ir.": "去之前先查看节目安排。",
 "Bar de rock y baile en Barranco.": "Barranco 的摇滚舞吧。",
 "Se llena tarde los fines de semana.": "周末到深夜会很拥挤。",
 "Local con música y bailes peruanos.": "有秘鲁音乐和舞蹈的场所。",

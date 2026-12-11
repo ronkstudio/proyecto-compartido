@@ -548,7 +548,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Preguntá por el pase diario.": "1日利用券について尋ねましょう。",
 "Club de barrio junto al Parque Rodó.": "Parque Rodóのそばの地域クラブ。",
 "Ver un partido de básquet es un buen plan.": "バスケットボールの試合観戦もおすすめです。",
-"Teatros y cines": "劇場と映画館",
 "El principal teatro de la ciudad.": "市を代表する劇場。",
 "Sacá entradas con tiempo.": "チケットは早めに購入しましょう。",
 "La sala del ballet y la orquesta nacional.": "国立バレエ団と国立オーケストラの本拠ホール。",

@@ -292,7 +292,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Terminal de cruceros (PTA)": "邮轮码头（PTA）",
 "Donde llegan los cruceros, a un paseo de la estación central.": "邮轮停靠处，从中央车站步行可到。",
 "Las farmacias (apotheek) abiertas, en el mapa.": "地图上营业中的药店（apotheek）。",
-"Policía sin urgencia": "警察非紧急电话",
 "Para denunciar un robo: 0900 8844.": "报失窃：0900 8844。",
 "I amsterdam": "I amsterdam",
 "Entre canales": "运河之间",

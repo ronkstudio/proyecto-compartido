@@ -181,7 +181,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "En los puentes y túneles se paga peaje electrónico: preguntá a la agencia cómo se cobra.": "过桥和隧道需缴电子通行费：问租车公司如何收费。",
 "La app oficial del subte y los colectivos: recorridos, cambios y cuándo llega el próximo.": "地铁和公交的官方应用：线路、变动以及下一班何时到达。",
 "Cómo llegar en subte, colectivo, ferry o bici, paso a paso.": "一步步教你坐地铁、公交、渡轮或骑车到达。",
-"Autos por app en toda la ciudad.": "全市网约车。",
 "Recorridos en subte, colectivo y a pie.": "地铁、公交和步行路线。",
 "MTA: cambios en el servicio": "MTA：服务变更",
 "Obras y desvíos del subte y los colectivos.": "地铁和公交的施工与绕行信息。",

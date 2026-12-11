@@ -27,7 +27,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Compras y noche": "Shopping e vita notturna",
 "El Centro Andino, calles peatonales con bares y discotecas, y el Parque de la 93 cerca.": "Il Centro Andino, strade pedonali con bar e discoteche, e il Parque de la 93 vicino.",
 "Seguro, moderno y con muchos hoteles.": "Sicuro, moderno e con molti hotel.",
-"Elegante y verde": "Elegante e verde",
 "Un parque rodeado de restaurantes y bares, con eventos gratis.": "Un parco circondato da ristoranti e bar, con eventi gratuiti.",
 "Una de las zonas más seguras.": "Una delle zone più sicure.",
 "El antiguo pueblo con su plaza, iglesia, restaurantes en casas viejas y el mercado de pulgas de los domingos.": "L'antico paese con la sua piazza, la chiesa, ristoranti in case antiche e il mercatino delle pulci della domenica.",

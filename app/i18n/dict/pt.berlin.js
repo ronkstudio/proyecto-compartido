@@ -246,7 +246,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Tras el Muro": "Seguindo o Muro",
 "3 lugares del Muro de Berlín": "3 lugares do Muro de Berlim",
 "2 puestos de currywurst o döner": "2 barracas de currywurst ou döner",
-"Cafetero": "Amante de café",
 "Biergarten": "Biergarten",
 "Una cervecería o un biergarten": "Uma cervejaria ou um biergarten",
 "De palacio en palacio": "De palácio em palácio",

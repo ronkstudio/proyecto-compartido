@@ -292,7 +292,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Terminal de cruceros (PTA)": "クルーズターミナル（PTA）",
 "Donde llegan los cruceros, a un paseo de la estación central.": "クルーズ船が着く場所。中央駅から歩いて行ける。",
 "Las farmacias (apotheek) abiertas, en el mapa.": "営業中の薬局（apotheek）を地図で。",
-"Policía sin urgencia": "警察（緊急でない場合）",
 "Para denunciar un robo: 0900 8844.": "盗難の届け出：0900 8844。",
 "I amsterdam": "I amsterdam",
 "Entre canales": "運河めぐり",

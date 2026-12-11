@@ -300,7 +300,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Pedí una tabla para probar varias.": "Order a flight to try several.",
 "Música en vivo y baile": "Live music and dancing",
 "Un local conocido por la música en vivo.": "A venue known for its live music.",
-"Revisá la programación antes de ir.": "Check the schedule before you go.",
 "Bar de rock y baile en Barranco.": "A rock and dance bar in Barranco.",
 "Se llena tarde los fines de semana.": "It fills up late on weekends.",
 "Local con música y bailes peruanos.": "A venue with Peruvian music and dance.",

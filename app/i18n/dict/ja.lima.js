@@ -300,7 +300,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Pedí una tabla para probar varias.": "飲み比べセットを頼んでいくつか試しましょう。",
 "Música en vivo y baile": "生演奏とダンス",
 "Un local conocido por la música en vivo.": "生演奏で知られる店。",
-"Revisá la programación antes de ir.": "行く前にプログラムを確認しましょう。",
 "Bar de rock y baile en Barranco.": "Barrancoのロックとダンスのバー。",
 "Se llena tarde los fines de semana.": "週末は夜遅くに混み合います。",
 "Local con música y bailes peruanos.": "ペルーの音楽と踊りを楽しめる店。",

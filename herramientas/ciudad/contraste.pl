@@ -16,7 +16,7 @@ sub rgb { my $h = shift; $h =~ s/^#//; $h = join "", map { $_ x 2 } split //, $h
 sub lum { my @c = map { $_ <= .03928 ? $_ / 12.92 : (($_ + .055) / 1.055) ** 2.4 } rgb(shift); return .2126 * $c[0] + .7152 * $c[1] + .0722 * $c[2]; }
 sub cr { my ($x, $y) = (lum($_[0]), lum($_[1])); ($x, $y) = ($y, $x) if $y > $x; return sprintf "%.2f", ($x + .05) / ($y + .05); }
 my $malas = 0; my $n = 0;
-while ($temas =~ /:root\[data-ciudad="([\w-]+)"\] \{(.*?)\n\}\n\@media \(prefers-color-scheme: dark\) \{\s*:root\[data-ciudad="[\w-]+"\] \{(.*?)\n  \}/sg) {
+while ($temas =~ /:root\[data-ciudad="([\w-]+)"\] \{\r?\n(.*?)\n\}\n\@media \(prefers-color-scheme: dark\) \{\s*:root\[data-ciudad="[\w-]+"\] \{(.*?)\n  \}/sg) {
   my ($id, $cl, $os) = ($1, $2, $3); next if $solo && $id ne $solo; $n++;
   my %L = (%L0, vars($cl)); my %D = (%D0, vars($cl), vars($os));
   for my $m (['claro', \%L], ['oscuro', \%D]) {

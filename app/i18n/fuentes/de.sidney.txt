@@ -1,0 +1,817 @@
+1|Sydney
+2|Australien
+3|Hafen, Strände und Viertel: alles, was du brauchst
+4|Der Hafen, Museen, Gärten, Strände und Viertel
+5|Meeresfrüchte, Küchen der Welt, Cafés und Restaurants
+6|Pubs, Cocktails, Livemusik und Rooftop-Bars
+7|Spaziergänge, Fähren, Kreuzfahrten und die Brücke
+8|Berge, Strände, Weingüter und Nationalparks
+9|Hostels, Hotels und Apartments
+10|Märkte, Galerien, Buchläden und Supermärkte
+11|Stadien, Meerwasserpools, Surfen und Outdoor
+12|Theater, Kinos, Tiere und Ausflüge mit Kindern
+13|Das Herz der Stadt
+14|Das Opernhaus, die Gärten, Museen, Geschäfte und die Fähren.
+15|Praktisch, um überall hinzukommen.
+16|Das Älteste
+17|Kopfsteinpflaster, alte Pubs, die Brücke und eine neue Uferpromenade.
+18|Schön und mit Aussicht, meist teuer.
+19|Zum Spazieren am Wasser
+20|Aquarium, Zoo, Schifffahrtsmuseum, Theater und der Fischmarkt.
+21|Praktisch mit Kindern.
+22|Cafés und Restaurants
+23|Viertel mit niedrigen Häusern, ideal zum Essen und Ausgehen.
+24|Zentrumsnah und stimmungsvoll.
+25|Kai und alte Häuser
+26|Ein Kai mit Restaurants, Hostels und baumgesäumten Straßen neben Kings Cross.
+27|Für jedes Budget etwas.
+28|Alternativ
+29|Wandbilder, Buchläden, Essen aus aller Welt und Livemusik.
+30|Für alle, die ein echtes Viertel suchen.
+31|Häuser mit schmiedeeisernen Balkonen, Designmarkt, Stadien und ein großer Park.
+32|Ruhig und zum Wohnen.
+33|Strand und Surfen
+34|Bondi, Bronte, Coogee und der Klippenwanderweg.
+35|Zum Aufwachen am Meer; ins Zentrum ist es eine Fahrt.
+36|Strandort
+37|Strand mit Pinien, ruhige Buchten und Wege, eine Fährfahrt vom Zentrum.
+38|Entspannt, mit Urlaubsflair.
+39|Das andere Ufer
+40|Der Zoo, der Vergnügungspark und die besten Blicke auf die Brücke.
+41|Ruhiger und gut angebunden.
+42|Die Blue Mountains, Nationalparks, Weingüter und die Küste.
+43|Als Tagesausflug oder mit einer Übernachtung.
+44|Sydney an 1 Tag
+45|Ein Tag in den Bergen
+46|Der klassische Ausflug in die Blue Mountains.
+47|Sydney gratis
+48|Programme für drinnen.
+49|Central – Circular Quay – Bondi Junction – North Sydney
+50|Zentrum, Kings Cross, Bondi Junction, Newtown und über die Brücke
+51|Überall gleich bezahlen
+52|Halte eine kontaktlose Bankkarte, dein Handy oder die Opal-Karte beim Ein- und Aussteigen in Zug, Metro, Tram, Bus und Fähre an.
+53|Immer dasselbe verwenden
+54|Damit die Preisdeckel greifen, check mit derselben Karte oder demselben Handy ein und aus.
+55|Ab Circular Quay
+56|Sie fahren nach Manly, Taronga, Watsons Bay und Parramatta. Nahverkehr und Ausflug zugleich.
+57|Züge, Metro und Tram
+58|Das größte Netz: für Flughafen, Viertel und Berge.
+59|Sie fährt durchs Zentrum nach Darling Harbour, Surry Hills und in den Südosten.
+60|Nach Bondi
+61|Kein Zug: bis Bondi Junction fahren und dort in den Bus umsteigen.
+62|Kingsford Smith (SYD)
+63|Er liegt nah am Zentrum. Es gibt Zug, Taxis, Fahrdienst-Apps und Shuttles.
+64|Zuschlag beim Zug
+65|Die Flughafenbahnhöfe verlangen zusätzlich zum Fahrpreis eine Gebühr.
+66|In der Stadt unnötig
+67|Parken ist teuer und es gibt Maut. Ein Auto lohnt sich für Ausflüge.
+68|Beim Überqueren der Straße zuerst nach rechts schauen.
+69|Uber und DiDi
+70|Sie fahren in der ganzen Stadt.
+71|Polizei, für Nicht-Notfälle
+72|Lifeline: Hilfe bei psychischen Krisen
+73|Die Stadt ist ruhig, aber pass im Gedränge auf Handy und Rucksack auf.
+74|Lass am Strand keine Wertsachen unbeaufsichtigt.
+75|Nachts in Kings Cross und rund um die Clubs lieber in der Gruppe gehen.
+76|Bade immer zwischen den rot-gelben Flaggen: Dort passen die Rettungsschwimmer auf.
+77|Rippströmungen ziehen aufs Meer hinaus: Wenn dich eine erfasst, schwimm nicht dagegen an und hebe den Arm, um Hilfe zu rufen.
+78|Beachte Haiwarnschilder und -sirenen.
+79|Sonne und Natur
+80|Die Sonne ist sehr stark, auch bei Wolken: Sonnencreme, Hut und Brille.
+81|Im Sommer sind Buschbrände und große Hitze möglich: Prüfe die Warnungen, bevor du in die Berge fährst.
+82|Fass keine Spinnen, Schlangen oder Meerestiere an.
+83|Gesetze und Zoll
+84|Der Zoll ist bei Lebensmitteln, Pflanzen und tierischen Produkten sehr streng: immer deklarieren.
+85|Alkohol ist ab 18, und es kann der Ausweis verlangt werden.
+86|Rauchen und Alkohol sind an vielen Stränden und öffentlichen Orten verboten: Achte auf die Schilder.
+87|Einreise nach Australien
+88|Fast alle brauchen eine Genehmigung
+89|Du brauchst ein Visum oder eine elektronische Genehmigung, beantragt vor der Reise. Welche, hängt von deinem Pass ab.
+90|Wo nachsehen
+91|Auf der offiziellen Website des australischen Department of Home Affairs mit der Endung .gov.au. Mit vielen lateinamerikanischen Pässen, etwa dem argentinischen, wird das Besuchervisum online beantragt.
+92|Manche Seiten verlangen überhöhte Gebühren fürs Ausfüllen: Nutze nur die offizielle.
+93|Australischer Dollar (AUD).
+94|Fast überall wird mit Karte gezahlt, auch kontaktlos. Viele Läden nehmen kein Bargeld mehr.
+95|Keine Pflicht. Man gibt es, wenn der Service sehr gut war.
+96|Zuschläge
+97|Es kann einen Aufschlag bei Kartenzahlung geben und einen weiteren an Sonn- und Feiertagen.
+98|Die Jahreszeiten sind umgekehrt zum Norden
+99|Sommer ist von Dezember bis Februar, Winter von Juni bis August.
+100|Sie sind meist am angenehmsten zum Laufen. Im Winter kann man Wale sehen.
+101|230 V. Australische Stecker mit schrägen Flachstiften. Nimm einen Adapter mit.
+102|Englisch, mit viel lokalem Slang.
+103|Sydney-Pass
+104|Markiere besuchte Orte und sammle Stempel: Museen, Strände, Gärten, Pubs, Fähren…
+105|Spät nachts in Sydney
+106|🍺 Pubs, Cocktails und Livemusik
+107|Zug
+108|Kein Bahnhof in der Nähe: besser mit Bus, Tram oder Fähre
+109|Was suchst du? Strände, Meeresfrüchte, Fähren, Museen…
+110|Z. B.: Sydney Opera House, Bondi Beach, Taronga Zoo…
+111|Z. B.: Manly, Surry Hills, Newtown…
+112|Z. B.: Aerolíneas Argentinas, LATAM, Qantas…
+113|Australischer Dollar
+114|Australische Dollar
+115|Betrag in Australischen Dollar
+116|Ins Zentrum (Circular Quay)
+117|Vom Flughafen Sydney
+118|Flughafen Sydney
+119|Verkehrsbetriebe von New South Wales
+120|Züge, Metro, Busse und Fähren: Routen und Bezahlen
+121|Der Zug ist am schnellsten im Zentrum; die Flughafenbahnhöfe verlangen einen Zuschlag.
+122|Zu mehreren oder mit viel Gepäck kann sich ein Taxi oder Fahrdienst lohnen.
+123|Deklariere Lebensmittel beim Zoll, auch wenn sie verschlossen sind.
+124|Prepaid-SIM-Karten gibt es am Flughafen und in Supermärkten.
+125|Etwas Bargeld reicht: Manche Märkte verlangen es.
+126|Bietet das Kartengerät die Abrechnung in deiner Währung an, wähle Australische Dollar.
+127|Karte oder Handy, Züge und Fähren
+128|Routen und Fahrpläne
+129|Opal
+130|So bezahlst du die Fahrten
+131|Halte die Karte beim Ein- und Aussteigen an.
+132|Die Fähre gehört zum Nahverkehr: Nutze sie, um den Hafen zu sehen.
+133|Am Wochenende kann es Gleisarbeiten geben: Prüfe das vor der Abfahrt.
+134|Züge, Fähren, Tram, Flughafen und Taxis
+135|In Sydney braucht man kaum ein Auto: Es lohnt sich für Ausflüge in die Berge, zu Weingütern und an die Küste.
+136|In Australien herrscht Linksverkehr.
+137|Bei einem anderssprachigen Führerschein wird meist ein internationaler Führerschein oder eine Übersetzung verlangt.
+138|Es gibt elektronische Maut und Blitzer.
+139|Die offizielle Verkehrs-App: Routen und deine Karte.
+140|Fahrpläne für Züge, Fähren und Busse.
+141|Fürs Wetter
+142|Die offizielle Wettervorhersage Australiens.
+143|Verkehr: Meldungen
+144|Ausfälle und Änderungen bei Zügen, Bussen und Fähren.
+145|Störungen, Stürme, Brände und Sperrungen in den Tagesnachrichten.
+146|Sydney Tourismus: Was unternehmen (offizielle Website)
+147|Die Flüge landen am Flughafen Kingsford Smith (SYD), nahe dem Zentrum. Aus Südamerika gibt es meist einen Zwischenstopp in Santiago de Chile, Auckland oder anderen Städten.
+148|⛴️ Unterwegs mit Zug und Fähre
+149|🛂 Visum oder Genehmigung: was du zur Einreise brauchst
+150|🌊 Vorsicht bei Meer und Sonne
+151|Infozentrum Circular Quay
+152|Polizei (Zentrum)
+153|Sydney Hospital
+154|St Vincent's Hospital
+155|Royal Prince Alfred Hospital
+156|Royal North Shore Hospital
+157|Polizei The Rocks
+158|Polizei Surry Hills
+159|Polizei Kings Cross
+160|Polizei Bondi
+161|Polizei Manly
+162|Polizei Newtown
+163|Generalkonsulat von Peru
+164|Botschaft von Mexiko (in Canberra)
+165|Generalkonsulat von Frankreich
+166|Deutsches Generalkonsulat
+167|Portugiesisches Generalkonsulat
+168|Britisches Konsulat
+169|Generalkonsulat der Vereinigten Staaten
+170|Kanadisches Generalkonsulat
+171|Chinesisches Generalkonsulat
+172|Japanisches Generalkonsulat
+173|Südkoreanisches Generalkonsulat
+174|Flughafen Sydney (Kingsford Smith)
+175|Hauptbahnhof (Central Station)
+176|Anleger Circular Quay
+177|Notruf: 000
+178|Polizei, Rettungsdienst und Feuerwehr, auf Englisch und mit Dolmetschern.
+179|Polizei (kein Notfall): 131 444
+180|Für Anzeigen, die kein Notfall sind.
+181|Museen und Galerien
+182|Zwischen den Flaggen
+183|3 Parks und Gärten
+184|2 Lokale für Fisch und Meeresfrüchte
+185|3 Cafés
+186|Von Pub zu Pub
+187|2 historische Pubs
+188|Historische Pubs
+189|Rund um den Hafen
+190|Auf in die Berge
+191|Ein Ausflug in die Berge oder die Natur
+192|Berge und Natur
+193|Ehren-Sydneysider
+194|Visum oder elektronische Einreisegenehmigung für Australien, vor der Abreise beantragt (nur auf der offiziellen Regierungswebsite)
+195|Reservierungen für BridgeClimb, Vorstellungen im Opernhaus und beliebte Restaurants
+196|Sonnencreme, Kappe und Sonnenbrille: Die Sonne ist sehr stark
+197|Bequeme Schuhe zum Laufen
+198|Badekleidung und eine leichte Jacke
+199|Reiseadapter für australische Steckdosen
+200|Lebensmittel sowie tierische und pflanzliche Produkte beim Zoll deklarieren
+201|Vor dem Baden die Strand-Website prüfen
+202|Sydney-Klassiker
+203|Strände und Meer
+204|Aussichten
+205|Hafen und Innenstadt
+206|Darling Harbour und Umgebung
+207|Surry Hills und der Osten
+208|Die Strände im Osten
+209|Der Norden und Manly
+210|Strände und Viertel
+211|Sydney Festival
+212|Theater, Musik und Kunst in der ganzen Stadt während des Sommers.
+213|Mardi Gras
+214|Das große Pride-Festival mit Parade über die Oxford Street.
+215|Royal Easter Show
+216|Landwirtschaftsschau und Rummel im Olympiapark, zu Ostern.
+217|Vivid Sydney
+218|Lichtprojektionen auf das Opernhaus und rund um den Hafen, mit Musik und Vorträgen.
+219|City2Surf
+220|Der beliebte Volkslauf von der Innenstadt nach Bondi.
+221|Sculpture by the Sea
+222|Skulpturen unter freiem Himmel an der Küste von Bondi.
+223|Silvesterfeuerwerk
+224|Die große Feuerwerksshow über der Brücke und dem Opernhaus. Man muss sehr früh da sein.
+225|Essen in Sydney
+226|Meat Pie (Fleischpastete)
+227|Die kleine Fleischpastete für eine Person, der australischste Snack überhaupt.
+228|Der Kaffee ist sehr gut: Am häufigsten bestellt wird der Flat White.
+229|Sonntags und an Feiertagen verlangen viele Lokale einen Aufschlag: Meist steht das auf der Speisekarte.
+230|Convenience Store und Milk Bar
+231|So heißen die kleinen Läden und Tante-Emma-Läden im Viertel.
+232|Woolworths und Coles
+233|Die zwei großen Supermarktketten.
+234|Samstags gibt es in Paddington meist einen Designermarkt
+235|Am Wochenende gibt es in The Rocks meist einen Markt mit Kunsthandwerk und Essen
+236|Wahrzeichen am Hafen
+237|Das Gebäude mit den weißen Segeln am Hafen, das Symbol der Stadt. Außen kann man sich frei bewegen.
+238|Spazieren Sie über den Vorplatz und betrachten Sie es auch von den Gärten aus.
+239|Die große Stahlbrücke über den Hafen. Zu Fuß überquert man sie auf dem Gehweg an der Ostseite.
+240|Gehen Sie von The Rocks aus hinüber und fahren Sie mit Zug oder Fähre zurück.
+241|Der Anleger, von dem die Fähren abfahren, zwischen Opernhaus und Brücke.
+242|Schon die normale Fähre ist eine Hafenrundfahrt.
+243|Aussichtspunkt in einem der Pylonen der Harbour Bridge, mit der Geschichte ihres Baus.
+244|Das ist viel günstiger, als auf die Brücke zu klettern.
+245|Landspitze in den Gärten mit der Steinbank und dem klassischen Foto von Opernhaus und Brücke zusammen.
+246|Der höchste Turm der Innenstadt mit verglaster Aussichtsplattform und Blick in alle Richtungen.
+247|Grashügel mit dem besten freien Blick auf die Brücke, neben der alten Sternwarte.
+248|Nehmen Sie etwas zu essen für die Wiese mit.
+249|Die historische Sternwarte oben in The Rocks, mit Ausstellungen zur Astronomie.
+250|Nachtführungen werden separat gebucht.
+251|Rot-weiß gestreifter Leuchtturm an der Spitze von South Head, an der Hafeneinfahrt.
+252|Von Watsons Bay aus zu Fuß erreichbar.
+253|Die große Kunstgalerie der Stadt mit australischer, aboriginaler und europäischer Kunst. Der Eintritt zur Sammlung ist frei.
+254|Lassen Sie die Säle mit Aboriginal-Kunst nicht aus.
+255|Zeitgenössische Kunst gegenüber vom Circular Quay.
+256|Von der Terrasse hat man einen schönen Blick auf das Opernhaus.
+257|Das Museum für Naturkunde und die Kulturen der First Nations, gegenüber dem Hyde Park.
+258|Sonderausstellungen kosten extra.
+259|Schifffahrtsmuseum in Darling Harbour mit Schiffen und einem U-Boot zum Besichtigen.
+260|Es lohnt sich das Ticket, mit dem man auch an Bord der Schiffe darf.
+261|Museum zur Stadtgeschichte, am Standort des ersten Regierungsgebäudes.
+262|Lässt sich gut mit dem Hafenviertel verbinden.
+263|Museum zur jüdischen Geschichte in Australien und zum Holocaust.
+264|Prüfen Sie vorher, ob es geöffnet ist: Es gab Bauarbeiten.
+265|Ehemalige Sträflingskaserne, die von der Zeit der Strafkolonie erzählt. Sie gehört zum Welterbe.
+266|Fragen Sie nach dem Audioguide.
+267|Alte Arbeiterhäuser in The Rocks samt historischem Laden.
+268|Besichtigung nur mit Führung und in kleinen Gruppen.
+269|Koloniale Villa mit Hafenblick und berühmter Treppe.
+270|Nur an wenigen Tagen geöffnet: vorher prüfen.
+271|Kolonialhaus mit Gärten nahe dem Hafen.
+272|Verbinden Sie den Besuch mit der Wanderung nach Watsons Bay.
+273|Die historische Staatsbibliothek mit Lesesälen und kostenlosen Ausstellungen.
+274|Werfen Sie einen Blick in den alten Lesesaal.
+275|Der Botanische Garten neben dem Opernhaus, ideal für einen Spaziergang am Hafen entlang.
+276|Gehen Sie beim Opernhaus hinein und bei der Kunstgalerie hinaus.
+277|Der Park im Zentrum mit dem Archibald-Brunnen und dem Kriegsdenkmal.
+278|Die beste schattige Abkürzung in der Innenstadt.
+279|Großer Park mit Teichen, Radfahren und Reiten, östlich der Innenstadt.
+280|Leihen Sie sich ein Fahrrad, um ihn zu erkunden.
+281|Sandsteinpark am Wasser mit Aboriginal-Geschichte.
+282|Folgen Sie der Uferpromenade ab Walsh Bay.
+283|Chinesischer Garten mit Teichen und Pavillons neben Darling Harbour.
+284|Eine schöne Verschnaufpause vom Lärm.
+285|Versteckter Garten in Lavender Bay, von Hand neben den Bahngleisen angelegt.
+286|Fahren Sie mit der Fähre bis Milsons Point.
+287|Australiens berühmtester Strand mit Wellen, viel Flair und Rettungsschwimmern.
+288|Baden Sie immer zwischen den rot-gelben Flaggen.
+289|Ruhigerer, familienfreundlicher Strand südlich von Bondi.
+290|Über den Küstenweg von Bondi aus erreichbar.
+291|Kleiner Strand mit Park und Meerwasserpool.
+292|Gut für ein Picknick.
+293|Langer, von Pinien gesäumter Strand, eine Fährfahrt von der Innenstadt entfernt.
+294|Nehmen Sie die Fähre: Die Aussicht lohnt die Fahrt.
+295|Kleiner, ruhiger Strand bei Manly, gut zum Schnorcheln.
+296|Zu Fuß über die Uferpromenade erreichbar.
+297|Kleiner Strand im Hafen, in Watsons Bay, mit ruhigem Wasser.
+298|Verbinden Sie den Besuch mit dem Spaziergang zum Leuchtturm.
+299|Das älteste Viertel mit Kopfsteinpflaster, alten Pubs und Märkten.
+300|Verlieren Sie sich in den Gassen hinter der George Street.
+301|Einkaufspassage vom Ende des 19. Jahrhunderts mit Kuppeln, Buntglasfenstern und Uhren.
+302|Schauen Sie sie sich auch vom Obergeschoss aus an.
+303|Die alternativste Straße: Wandbilder, Buchläden, Secondhandkleidung und Essen aus aller Welt.
+304|Folgen Sie den Wandbildern in die Seitenstraßen.
+305|Die gotische Sandsteinkathedrale gegenüber dem Hyde Park.
+306|Die Krypta hat einen Mosaikboden.
+307|Der alte Vergnügungspark am Fuß der Brücke. Der Eintritt ist frei, die Fahrgeschäfte kosten.
+308|Das riesige Gesicht am Eingang ist ein Pflichtfoto.
+309|Das Restaurant in den Segeln des Opernhauses.
+310|Die Bar ist die günstigste Art, es auszuprobieren.
+311|Elegantes Grillrestaurant in einem historischen Gebäude im Zentrum.
+312|Bestellen Sie die Beilagen zum Teilen.
+313|Berühmtes kantonesisches Restaurant mit großem Saal und Lackente.
+314|Reservieren Sie, vor allem am Wochenende.
+315|Oben im alten Zollhaus, mit Blick auf Circular Quay und die Brücke.
+316|Der Fischmarkt mit Theken für Austern, Sashimi und Frittiertes.
+317|Gehen Sie früh hin und setzen Sie sich ans Wasser.
+318|Ein Fischklassiker direkt am Sandstrand von Watsons Bay.
+319|Kommen Sie zum Mittagessen mit der Fähre.
+320|Fish and Chips in einer kleinen Gasse in The Rocks.
+321|Eine gute Wahl, ohne zu viel auszugeben.
+322|Meeresfrüchte an der Uferpromenade von Cockle Bay.
+323|Die Platte zum Teilen reicht für zwei.
+324|Sehr beliebtes thailändisches Restaurant nahe Chinatown.
+325|Meist gibt es eine Schlange: auf die Liste setzen lassen und warten.
+326|Malaysisches Streetfood: Roti-Fladenbrote, vor Ihren Augen zubereitet.
+327|Am häufigsten bestellt wird Roti mit Curry.
+328|Koreanisches Barbecue in einer Passage im Zentrum.
+329|Bestellen Sie zum Teilen.
+330|Scharfe chinesische Regionalküche in einem Kellerlokal im Zentrum.
+331|Sag Bescheid, wenn du sehr scharfes Essen nicht verträgst.
+332|Argentinisch inspirierter Grill in Surry Hills mit offenem Feuer.
+333|Spannend zum Vergleich mit den Grills zu Hause.
+334|Großer, klassischer Thailänder auf der King Street.
+335|Fleischpasteten-Stand am Kai, eine echte Institution.
+336|Probier die Pastete mit Erbsenpüree.
+337|Australische Küche
+338|Elegantes Restaurant über dem Bondi-Pool mit Blick aufs Meer.
+339|Pfannkuchenhaus mit Süßem und Herzhaftem, gut mit Kindern.
+340|Gut für einen späten Nachmittagssnack.
+341|Café mit Garten in einer alten Fabrik, sehr fotogen.
+342|Geh unter der Woche, um Schlangen zu vermeiden.
+343|Pionier unter den Kaffeeröstereien in Surry Hills.
+344|Probier den Filterkaffee.
+345|Das Café mit dem berühmten Frühstück: Rührei und Ricotta-Pancakes.
+346|Am besten früh.
+347|Spezialitätenkaffee mitten im Zentrum.
+348|Zu Bürozeiten gibt es eine Schlange.
+349|Café und Rösterei mit lateinamerikanisch inspirierten Gerichten.
+350|Gut für ein zwangloses Mittagessen.
+351|Nachbarschaftsbäckerei mit Fleischpasteten und süßem Gebäck.
+352|Nimm dir die Sausage Roll mit.
+353|Die berühmteste Eisdiele der Stadt mit ausgefallenen Sorten.
+354|Französische Patisserie mit Innenhof in The Rocks.
+355|Ideal nach dem Markt.
+356|Eines der ältesten Pubs der Stadt mit eigenem Bier.
+357|Probier die Hausbiere.
+358|Steinpub mit Keller und viel Geschichte, an manchen Tagen Livemusik.
+359|Frag nach dem Tunnel im Keller.
+360|Traditionelles Pub gegenüber vom Circular Quay.
+361|Gut für das erste Bier.
+362|Pub in The Rocks, bekannt für Pizzen mit australischem Fleisch.
+363|Trau dich an die Känguru-Pizza.
+364|Freiluftbar am Fuß des Opernhauses, mit der Brücke im Hintergrund.
+365|Komm vor Sonnenuntergang, um einen Tisch zu bekommen.
+366|In einem Keller versteckte Whiskybar.
+367|Such die Tür in der Gasse.
+368|Kleine Bar mit saisonalen Cocktails nahe Circular Quay.
+369|Die Karte wechselt oft.
+370|Dachterrassen und Aussicht
+371|Drehbare Bar hoch über der Innenstadt.
+372|Eine ganze Drehung dauert eine Weile: keine Eile.
+373|Pub mit Dachterrasse und Blick aufs Opernhaus.
+374|Für die Terrasse früh kommen.
+375|Große Bar am Meer mit Terrasse im Obergeschoss.
+376|Schön bei Sonnenuntergang.
+377|Tische am Sand mit Blick auf die ferne Innenstadt.
+378|Fahr mit der Fähre zurück.
+379|Musik und Shows
+380|Konzert- und Partylocation an der Oxford Street.
+381|Gut für neue Bands.
+382|Altes Theater in Newtown mit Konzerten und Comedy.
+383|Iss vorher in Newtown zu Abend.
+384|Konzertsaal in der Innenstadt.
+385|Nur wenige Schritte von der Town Hall.
+386|Casino mit Bars und Showbühnen in Pyrmont.
+387|Glücksspiel nur für Erwachsene.
+388|Uferpromenade mit Bars und Restaurants am Darling Harbour; Bummeln kostet nichts.
+389|Samstags gibt es in der Saison dort oft Feuerwerk.
+390|Fußgängerstraße in Chinatown mit Essensständen an manchen Abenden.
+391|Prüf, an welchem Abend es stattfindet.
+392|Beleuchteter Weg über dem Wasser mit Blick auf die City.
+393|Geh abends über die Pyrmont Bridge.
+394|Zu Fuß und hoch hinaus
+395|Geführter Rundgang durch Zentrum und The Rocks auf Trinkgeldbasis.
+396|Reservier deinen Platz und nimm etwas Trinkgeld mit.
+397|Führung zu den Geschichten von Sträflingen und Seeleuten im Viertel.
+398|Bequeme Schuhe: es gibt Treppen.
+399|Der Klippenweg zwischen den östlichen Stränden, auf eigene Faust.
+400|Nimm Wasser, Kappe und Sonnencreme mit.
+401|Langer Weg durch Buchten und Busch zwischen Manly und der Spit Bridge.
+402|Plane einen guten Teil des Tages ein.
+403|Führung durch das Innere des Opernhauses und seine Säle.
+404|Geführter, gesicherter Aufstieg auf den Bogen der Harbour Bridge.
+405|Früh buchen; die Ausrüstung wird gestellt.
+406|Spaziergang im Freien oben auf dem Turm, mit Gurt.
+407|Nichts für Leute mit Höhenangst.
+408|Die öffentliche Fähre nach Manly: die günstigste Hafenrundfahrt.
+409|Setz dich draußen hin, auf der Hinfahrt auf der Opernhausseite.
+410|Hafenrundfahrten mit Stopps und Mahlzeiten.
+411|Vergleiche die Rundfahrt mit dem Hop-on-Hop-off-Angebot.
+412|Hafeninsel, einst Gefängnis und Werft; mit der Fähre erreichbar.
+413|Camping möglich: vorher buchen.
+414|Walbeobachtungstouren ab dem Hafen, in der Saison von Winter bis Frühling.
+415|Zieh dich warm an, auch bei Sonne.
+416|Rasante Jetboot-Runde durch den Hafen.
+417|Du wirst nass.
+418|Festung auf einer kleinen Insel gegenüber dem Opernhaus.
+419|Erkundige dich zur Anreise: es fährt nicht immer etwas.
+420|Der klassische Aussichtspunkt der Blue Mountains mit Blick auf die drei Felsen.
+421|Mit dem Zug nach Katoomba und dann mit dem Bus.
+422|Seilbahn, Steilbahn und Stege über dem Tal in Katoomba.
+423|An Feiertagen Tickets im Voraus kaufen.
+424|Wasserfall und Wege mit Aussichtspunkten in den Blue Mountains.
+425|Prüf den Zustand der Wege.
+426|Park mit australischen Tieren auf dem Weg in die Berge.
+427|Guter Zwischenstopp mit Kindern.
+428|Höhlen mit Gesteinsformationen jenseits der Blue Mountains.
+429|Am besten mit Auto oder Tour hin und prüfen, welche Höhlen geöffnet sind.
+430|Einer der ältesten Nationalparks der Welt mit Stränden und Wanderwegen.
+431|Mit dem Auto kostet es Eintritt; per Zug geht man zu Fuß hinein.
+432|Die Nordspitze der Stadt mit Leuchtturm und Wasserblick nach beiden Seiten.
+433|Der Aufstieg ist kurz, aber steil.
+434|Lagune und Strand im Royal National Park.
+435|Im Sommer wird es voll: früh kommen.
+436|Bucht mit Delfinen und großen Dünen, für ein bis zwei Tage.
+437|Mit einer Übernachtung hat man viel mehr davon.
+438|Wein und Orte
+439|Die bekannteste Weinregion bei Sydney, zum Probieren und Genießen.
+440|Nimm eine Tour, wenn du Wein probieren willst.
+441|Bergort mit Gärten, Cafés und Läden.
+442|Verbinde es mit Katoomba.
+443|Großer buddhistischer Tempel an der Südküste.
+444|Der Zug aus der Innenstadt fährt an der Küste entlang.
+445|Großes Hostel gegenüber der Central Station mit Dachpool.
+446|Hostel in The Rocks mit Dachterrasse und Blick aufs Opernhaus.
+447|Der Clou ist die Aussicht von der Terrasse.
+448|Lebhaftes Hostel neben der Central Station.
+449|Für alle, die Stimmung suchen.
+450|Backpacker-Hostel zwischen Zentrum und Kings Cross.
+451|Junge, laute Atmosphäre.
+452|Einfaches Kettenhotel in guter Lage.
+453|Schlichtes Hotel mitten im Zentrum mit Pool auf dem Dach.
+454|Nur wenige Schritte zum Zug.
+455|Klassisches Hotel gegenüber vom Bondi Beach.
+456|Vom Pub kann Lärm kommen.
+457|Hotel direkt am Strand von Manly.
+458|Frag nach Meerblick.
+459|Designhotel in einem historischen Gebäude.
+460|Direkt neben dem Queen Victoria Building.
+461|Modernes Hotel auf dem Kai von Woolloomooloo.
+462|Schön, um zu Fuß in die Gärten zu gehen.
+463|Luxus direkt am Wasser, gegenüber dem Opernhaus.
+464|Die Aussicht kostet: wähl das Zimmer mit Bedacht.
+465|Eleganter Turm am Circular Quay.
+466|Hochhaushotel in The Rocks mit tollen Ausblicken.
+467|Die Bar ganz oben ist einen Besuch wert.
+468|Hotel im alten Schatzamtsgebäude neben den Gärten.
+469|Sehr gut gelegen.
+470|Apartmenthotels
+471|Apartments mit Küche am Darling Harbour.
+472|Gut für Familien.
+473|Apartments in einem Hochhaus im Zentrum.
+474|Die Küche hilft beim Sparen.
+475|Apartments nahe Central und Surry Hills.
+476|Mit Pool.
+477|Wochenendmarkt mit Kunsthandwerk und Essen unter der Brücke.
+478|Geh früh, vor dem Andrang.
+479|Der Samstagsmarkt mit lokalen Designern.
+480|Danach weiter die Oxford Street entlang.
+481|Markthalle in Chinatown, gut für günstige Souvenirs.
+482|Vergleiche die Preise der Stände.
+483|Wochenendmarkt am Bondi Beach.
+484|Verbinde es mit einem Bad im Meer.
+485|Bauernmarkt in alten Eisenbahnwerkstätten.
+486|Findet meist samstags statt.
+487|Einkaufszentren und Läden
+488|Historische Passage mit australischen Designern.
+489|Probier die Pralinen.
+490|Das wichtigste Einkaufszentrum an der Pitt Street.
+491|Food-Courts gibt es im Untergeschoss und oben.
+492|Das klassische große Kaufhaus des Landes.
+493|Schau dir die Lebensmittelabteilung an.
+494|Luxusgeschäft in der Straße der großen Marken.
+495|In der Castlereagh Street liegen mehrere Luxusmarken.
+496|Luxusboutique in einem Gebäude im Zentrum.
+497|Markenoutlet am Fluss.
+498|Mit der Fähre erreichbar.
+499|Einkaufszentrum nahe Newtown und Glebe.
+500|Praktisch, um Fehlendes zu besorgen.
+501|Buchläden und Design
+502|Sehr beliebte unabhängige Buchhandlung in Glebe.
+503|Achten Sie auf Lesungen und Buchvorstellungen.
+504|Buchhandlung in der King Street.
+505|Gute Abteilung mit australischen Autoren.
+506|Riesige Buchhandlung mit viel Material in mehreren Sprachen.
+507|Mit großer Comicabteilung.
+508|Kettenkiosk für Wasser, Kaffee und einen schnellen Snack.
+509|Der Kaffee gehört zu den günstigsten.
+510|Kettenkiosk nahe der Station Wynyard.
+511|Hier kann man die Verkehrskarte aufladen.
+512|Kettenkiosk nahe der Station Bondi Junction.
+513|Für Sonnencreme auf die Schnelle.
+514|Kettenkiosk in der Oxford Street.
+515|Praktisch nach dem Ausgehen.
+516|Kettenkiosk in der King Street.
+517|Die Läden an der Ecke heißen hier convenience store oder milk bar.
+518|Großer Supermarkt einer der beiden führenden Ketten.
+519|Es gibt Selbstbedienungskassen.
+520|Supermarkt der anderen großen Kette im World Square.
+521|Gut, um sich Proviant zusammenzustellen.
+522|Kleiner Supermarkt nahe dem Strand.
+523|Stellen Sie hier Ihr Picknick zusammen.
+524|Supermarkt im Viertel.
+525|Günstiger als die Kioske.
+526|Genossenschaftssupermarkt im Zentrum von Manly.
+527|Führt auch regionale und unverpackte Produkte.
+528|Supermarkt im Zentrum von Manly.
+529|Praktisch vor dem Strandbesuch.
+530|Das historische Stadion für Cricket und Australian Football.
+531|Ein Spiel der Swans ist ein tolles Erlebnis.
+532|Cricket
+533|Australian Football
+534|Rugby- und Fußballstadion im Moore Park.
+535|Das Olympiastadion der Spiele von 2000.
+536|Mit dem Zug bis Olympic Park.
+537|Schwimmen und Surfen
+538|Das berühmte Meerwasserbecken auf den Felsen von Bondi.
+539|Ein Tag pro Woche Reinigungspause: bitte vorab prüfen.
+540|Salzwasserbecken mit Blick auf die Boote, neben den Gärten.
+541|In der warmen Jahreszeit geöffnet.
+542|Historisches Schwimmbad am Fuß der Brücke.
+543|Prüfen Sie, ob nach den Bauarbeiten wieder geöffnet ist.
+544|Altes Meeresbecken in Coogee.
+545|Bargeld und Handtuch mitbringen.
+546|Surfschule in Bondi für absolute Anfänger.
+547|Buchen Sie den Kurs am Vormittag.
+548|Fahrradverleih für eine Tour durch den Park.
+549|Es gibt einen Parcours für Kinder.
+550|Kurzer Spaziergang mit Stränden und Leuchtturm an der Hafeneinfahrt.
+551|Schön am späten Nachmittag.
+552|Tiere
+553|Aquarium mit Haien und australischen Arten.
+554|Das Kombiticket mit anderen Attraktionen lohnt sich mehr.
+555|Kleiner Zoo mit australischer Tierwelt in Darling Harbour.
+556|Praktisch, wenn die Zeit für Taronga fehlt.
+557|Kostenloser Wasserspielplatz in Darling Harbour.
+558|Wechselkleidung für die Kinder mitnehmen.
+559|Prunkvoller Saal aus den 1920ern mit Shows und Führungen.
+560|Allein das Foyer lohnt sich.
+561|Das Haus für die großen Musicals.
+562|Karten rechtzeitig besorgen.
+563|Musicaltheater in Pyrmont.
+564|Direkt neben dem Casino.
+565|Hoch angesehenes unabhängiges Theater.
+566|Die Vorstellungen sind oft ausverkauft.
+567|Art-déco-Kino mit Orgel in Cremorne.
+568|Schauen Sie, ob es eine Vorstellung mit Orgelspiel gibt.
+569|Art déco
+570|Kleines Kino mit Bar in einem Keller in Surry Hills.
+571|Reservieren: Es gibt nur wenige Plätze.
+572|Gelände mit Kinos, Spielen und Märkten neben dem Moore Park.
+573|Kreative Fischküche, eine der renommiertesten des Landes.
+574|Küche aus dem Holzofen in einem schlichten Gastraum in Chippendale.
+575|Lassen Sie sich vom Menü des Küchenchefs leiten.
+576|Holzfeuer
+577|Mediterran inspirierte Küche mit Holzofen.
+578|mediterran
+579|Restaurant in Woollahra, umgeben vom eigenen Gemüsegarten.
+580|Schön für ein ausgedehntes Mittagessen.
+581|Klassisches Restaurant direkt am Wasser in Rose Bay.
+582|Asiatische Küche mit Meeresfrüchten am Woolloomooloo-Kai.
+583|Verbinden Sie es mit einem Spaziergang durch die Gärten.
+584|Hotel in einem Art-déco-Gebäude nahe dem Hyde Park.
+585|Mit Pool auf der Dachterrasse.
+586|Farbenfrohes, praktisches Hotel nahe Hyde Park und Central.
+587|Gute Wahl für wenige Nächte.
+588|Kleines Hostel nahe Redfern und Central.
+589|Für ein Hostel ruhige Atmosphäre.
+590|Supermarkt mit viel Obst, Aufschnitt und regionalen Produkten.
+591|Wachsfigurenkabinett in Darling Harbour.
+592|Online kaufen.
+593|Der Zoo am Hafen mit australischen Tieren und Blick auf die Stadt.
+594|Fahren Sie mit der Fähre ab Circular Quay.
+595|Zoo westlich der Stadt mit Tieren aus Australien und anderen Kontinenten.
+596|Park mit Reptilien und australischen Tieren an der Central Coast.
+597|Beachten Sie die Zeiten der Vorträge.
+598|Spielbereich im Freien für Kinder im Centennial Park.
+599|Wechselkleidung mitnehmen: Es gibt Wasser und Sand.
+600|Kino in der King Street mit Neustarts und Autorenfilmen.
+601|An manchen Tagen gibt es Ermäßigungen.
+602|Modernes Kino in Chippendale mit Festivalreihen.
+603|Schön für einen Regentag.
+604|Die Fahrgeschäfte des Freizeitparks am Fuß der Brücke, mit Pass zu bezahlen.
+605|Hügel mit Fernblick auf das gesamte Zentrum und die Brücke.
+606|Schön bei Sonnenuntergang.
+607|Die australischen Hüte mit breiter Krempe.
+608|Probieren Sie mehrere Größen an.
+609|Buchhandlung mit neuen, gebrauchten und seltenen Büchern in der Oxford Street.
+610|Oben gibt es ein Café.
+611|Großer Park mit Hügeln, Radwegen und Skatepark.
+612|Steigen Sie auf die Hügel, um das Zentrum zu sehen.
+613|Uferrundweg um eine Bucht zum Joggen oder Radfahren.
+614|Stellenweise kein Schatten: Wasser mitnehmen.
+615|Öffentlicher Golfplatz nahe dem Zentrum.
+616|Mit Driving Range.
+617|Ruder- und Kajakclub am Fluss, bei der Bucht.
+618|Fragen Sie nach Touren für Anfänger.
+619|Meeresarm mit Steg, Picknickplätzen und Wanderwegen im Ku-ring-gai-Chase-Nationalpark.
+620|Mit dem Auto ist Parkeintritt fällig.
+621|Grünes Tal mit historischer Brücke und Fluss zum Rudern.
+622|Am besten mit dem Auto.
+623|Ein Tag mit Tierpark und Stränden nördlich der Stadt.
+624|Küstenort mit einem Blowhole zwischen den Felsen.
+625|Hängt vom Wellengang ab: Es spritzt nicht immer.
+626|Der Opern- und Ballettsaal des Opera House.
+627|Karten im Voraus kaufen.
+628|Dinnershow bei einer Fahrt durch den Hafen.
+629|Winzige Mezcal- und Cocktailbar in einer Gasse.
+630|Nur Platz für wenige Gäste.
+631|Cocktailbar mit hausgemachten Limonaden.
+632|Fragen Sie nach der Saisonkarte.
+633|Die Fähre, die flussaufwärts nach Parramatta fährt.
+634|Eine gemütliche, günstige Fahrt.
+635|Hafenrundfahrt mit Essen an Bord.
+636|Kettenkiosk im Zentrum von Manly.
+637|Für Getränke auf dem Weg zum Strand.
+638|Apartments mit Küche nahe Central und Chinatown.
+639|Fragen Sie nach einer Waschmaschine.
+640|Tandemflug mit dem Drachen vom Aussichtspunkt Bald Hill über die Südküste.
+641|Auch ohne Flug lohnt die Aussicht den Halt.
+642|Drachenfliegen
+643|Nächtlicher Besuch der Sternwarte mit Blick in den Südhimmel durch Teleskope.
+644|Reservieren und Wetterbericht prüfen.
+645|Kneipen im Viertel
+646|Riesiger Pub wenige Schritte vom Bahnhof Newtown, zu fairen Preisen.
+647|Achten Sie auf Angebote für Bierkrüge.
+648|Schnörkellose Viertelkneipe, ganz in der Hand der Leute aus Newtown.
+649|Gut, um die lokale Atmosphäre zu erleben.
+650|Nachbarschaftsclub, wo man etwas trinkt und barfuß Lawn Bowls spielt.
+651|Am besten an einem sonnigen Nachmittag in der Gruppe.
+652|Sehr beliebter Pub und Club in Erskineville, bekannt für seine Shows.
+653|Theater im Zentrum mit großen Musicals und Bühnenstücken.
+654|Tandem-Fallschirmsprung über der Küste mit Landung am Meer.
+655|Fragen Sie nach dem Transfer ab dem Zentrum.
+656|Fallschirm
+657|Ballonfahrt bei Sonnenaufgang über das Land südwestlich von Sydney.
+658|Kann wetterbedingt ausfallen: Halten Sie einen Tag frei.
+659|Segeltörns im Hafen und Segelkurse.
+660|Warme Kleidung und Sonnencreme mitnehmen.
+661|Zentrum & Circular Quay
+662|The Rocks & Barangaroo
+663|Darling Harbour & Pyrmont
+664|Surry Hills & Darlinghurst
+665|Potts Point & Woolloomooloo
+666|Newtown & Glebe
+667|Paddington & Moore Park
+668|Bondi & Oststrände
+669|North Sydney & Mosman
+670|Pubs, Cocktails und Livemusik
+671|Der klassische Ausflug in die Blue Mountains. Tippe auf jeden Halt für Details.
+672|Pläne für drinnen. Tippe auf jeden Halt für Details.
+673|Touren und Erlebnisse
+674|Elegant und grün
+675|Für einen ganzen Tag
+676|Tag 1 · Vormittag
+677|Tag 1 · Nachmittag
+678|Tag 1 · Abend
+679|Tag 2 · Vormittag
+680|Tag 2 · Nachmittag
+681|Tag 3 · Vormittag
+682|Tag 3 · Mittag
+683|Tag 3 · Nachmittag
+684|Das Beste, ohne für Eintritte zu zahlen.
+685|Regentag
+686|Ein Tag für Kinder.
+687|Das Wichtigste zuerst
+688|11. Dezember 2026. Bei Abweichungen gelten die Schilder und offiziellen Websites.
+689|Fähren
+690|Straßenbahn
+691|Flughafen
+692|Auto, Taxis und Apps
+693|Es herrscht Linksverkehr
+694|Polizei, Rettungsdienst und Feuerwehr
+695|Giftnotruf: Vergiftungen
+696|Die üblichen Vorsichtsmaßnahmen
+697|Das Meer
+698|Gefälschte Websites
+699|Frühling und Herbst
+700|Das Leitungswasser ist trinkbar.
+701|Strände
+702|Offizielle Website des Flughafens
+703|Nimm Taxis nur am offiziellen Stand: Nimm nie Fahrten an, die dir im Terminal angeboten werden.
+704|Einer der großen Mobilfunkanbieter
+705|Ein weiterer großer Anbieter, mit Prepaid-Tarifen
+706|Am einfachsten ist eine Reise-eSIM, die du vor der Abreise kaufst: Damit bist du gleich nach der Landung online.
+707|WLAN gibt es in vielen Cafés, Bibliotheken und Einkaufszentren.
+708|Fast alles lässt sich kontaktlos mit Karte zahlen, auch der Nahverkehr.
+709|Linien
+710|Hertz
+711|Avis
+712|Europcar
+713|Beim Parken nichts sichtbar liegen lassen.
+714|Fahrdienste per App in der ganzen Stadt.
+715|Noch eine App, um Fahrten zu bestellen.
+716|Routen mit Nahverkehr, Auto und zu Fuß.
+717|Zum Essen
+718|Für Tischreservierungen in Restaurants.
+719|Um mit deiner Unterkunft und deinen Mitreisenden zu sprechen.
+720|Zum Übersetzen
+721|Um mit Menschen zu sprechen, die deine Sprache nicht sprechen: übersetzt, was du sagst, Texte und Schilder mit der Kamera.
+722|⭐ Highlights der Woche. Vor dem Besuch auf der Seite des jeweiligen Ortes prüfen.
+723|Hallo
+724|Danke
+725|Entschuldigung
+726|Sprechen Sie Spanisch?
+727|Wie viel kostet das?
+728|Kann ich mit Karte zahlen?
+729|Wo ist…?
+730|Wo ist die Toilette?
+731|Zum Mitnehmen, bitte
+732|Ich verstehe nicht
+733|Hilfe!
+734|🛬 Vom Flughafen zu deiner Unterkunft
+735|Hilfe für Touristen
+736|Polizei
+737|Krankenhäuser
+738|Konsulate
+739|Flughäfen und Bahnhöfe
+740|Prince of Wales Hospital
+741|Generalkonsulat von Argentinien
+742|Generalkonsulat von Uruguay
+743|Generalkonsulat von Brasilien
+744|Generalkonsulat von Chile
+745|Formalitäten und konsularische Hilfe.
+746|Konsulat von Kolumbien
+747|Konsulat von Bolivien
+748|Generalkonsulat von Spanien
+749|Generalkonsulat von Italien
+750|Apotheken in der Nähe, auf der Karte.
+751|Konsulate auf der Karte finden.
+752|Kiosk (Convenience Store)
+753|Toilette
+754|Museumsfan
+755|4 Museen
+756|3 Strände
+757|Im Freien
+758|Parks und Gärten
+759|Vom Meer auf den Tisch
+760|Fisch und Meeresfrüchte
+761|Kaffeeliebhaber
+762|Cafés
+763|Eine Bootsfahrt
+764|Mit dem Boot
+765|Gültiger Reisepass und eine Kopie auf dem Handy
+766|Im Koffer
+767|Die Adresse deines Konsulats notieren
+768|Museen und Kunst
+769|Lebensmittelladen
+770|Februar und März
+771|März und April
+772|Mai und Juni
+773|Oktober und November
+774|31. Dezember
+775|Café
+776|Alltagseinkäufe
+777|Wahrzeichen
+778|Geh zum Sonnenuntergang hin.
+779|Aussichtspunkte
+780|Wähle einen klaren Tag.
+781|Viertel und Straßen
+782|Frag nach einem Tisch auf der Terrasse.
+783|Abends besser reservieren.
+784|Die Schlange geht schnell voran.
+785|Cocktailbars
+786|zu Fuß
+787|Buche über die offizielle Website.
+788|Berg
+789|Seilbahn
+790|Strände und Küste
+791|Hostels
+792|Im Sommer früh buchen.
+793|Hotels
+794|Frag nach einem hohen Stockwerk.
+795|praktisch
+796|Luxushotels
+797|Bitte um ein Zimmer mit Hafenblick.
+798|Märkte
+799|Galerie
+800|Frag nach der Steuerrückerstattung für Touristen.
+801|Supermarkt
+802|Stadien
+803|Schau vor der Reise in den Kalender.
+804|olympisch
+805|Parks und Kinder
+806|Theater und Kinos
+807|Bummeln ist kostenlos.
+808|Lange im Voraus reservieren.
+809|Frag nach einem Tisch draußen.
+810|asiatisch
+811|Gut, um ein Picknick zusammenzustellen.
+812|Am besten mit dem Auto.
+813|Abends kommen die Lichter schön zur Geltung.
+814|Fahr früh los.
+815|Reservier vorher.
+816|Astronomie
+817|Prüfe vor dem Besuch das Programm.

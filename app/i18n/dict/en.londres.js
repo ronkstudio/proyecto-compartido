@@ -300,7 +300,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Denunciar un robo": "Report a theft",
 "Denuncias online a la Policía Metropolitana, para lo que no es urgente.": "Online reports to the Metropolitan Police, for non-urgent matters.",
 "Una pinta, por favor": "A pint, please",
-"2 pubs": "2 pubs",
 "La hora del té": "Teatime",
 "Un té de la tarde": "An afternoon tea",
 "Té de la tarde": "Afternoon tea",

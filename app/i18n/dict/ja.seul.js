@@ -386,7 +386,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Centro comercial subterráneo en Samseong-dong.": "三成洞にある地下ショッピングモール。",
 "Está conectado con el metro.": "地下鉄と直結しています。",
 "Cadena de grandes tiendas fundada en 1979, con casa central en Sogong-dong.": "1979年創業の百貨店チェーンで、本店は小公洞にあります。",
-"Preguntá por la devolución de impuestos para turistas.": "観光客向けの税金還付について尋ねましょう。",
 "Cadena coreana de grandes tiendas con sede en Seúl.": "ソウルに本社を置く韓国の百貨店チェーン。",
 "Tiene marcas de lujo; preguntá por la devolución de impuestos.": "高級ブランドがあります。税金還付について尋ねましょう。",
 "Centro comercial de moda junto al DDP.": "DDPの隣にあるファッションビル。価格帯は推定です。",

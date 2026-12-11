@@ -181,7 +181,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "En los puentes y túneles se paga peaje electrónico: preguntá a la agencia cómo se cobra.": "Bridges and tunnels have electronic tolls: ask the rental agency how they're charged.",
 "La app oficial del subte y los colectivos: recorridos, cambios y cuándo llega el próximo.": "The official subway and bus app: routes, changes and when the next one arrives.",
 "Cómo llegar en subte, colectivo, ferry o bici, paso a paso.": "How to get there by subway, bus, ferry or bike, step by step.",
-"Autos por app en toda la ciudad.": "Ride-hailing cars all over the city.",
 "Recorridos en subte, colectivo y a pie.": "Routes by subway, bus and on foot.",
 "MTA: cambios en el servicio": "MTA: service changes",
 "Obras y desvíos del subte y los colectivos.": "Subway and bus construction and detours.",

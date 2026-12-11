@@ -300,7 +300,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Denunciar un robo": "盗難を届け出る",
 "Denuncias online a la Policía Metropolitana, para lo que no es urgente.": "緊急でない件は、ロンドン警視庁にオンラインで届け出できる。",
 "Una pinta, por favor": "1パイントください",
-"2 pubs": "パブ2軒",
 "La hora del té": "ティータイム",
 "Un té de la tarde": "アフタヌーンティー1回",
 "Té de la tarde": "アフタヌーンティー",

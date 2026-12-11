@@ -300,7 +300,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Pedí una tabla para probar varias.": "Bestell ein Probierbrett, um mehrere zu kosten.",
 "Música en vivo y baile": "Livemusik und Tanz",
 "Un local conocido por la música en vivo.": "Ein Lokal, das für seine Livemusik bekannt ist.",
-"Revisá la programación antes de ir.": "Prüfe vor dem Besuch das Programm.",
 "Bar de rock y baile en Barranco.": "Rock- und Tanzbar in Barranco.",
 "Se llena tarde los fines de semana.": "Am Wochenende wird es spät voll.",
 "Local con música y bailes peruanos.": "Lokal mit peruanischer Musik und Tänzen.",

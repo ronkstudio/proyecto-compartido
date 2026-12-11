@@ -536,7 +536,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Bueno para una tarde de lluvia.": "Ideale per un pomeriggio di pioggia.",
 "Un teatro de la ciudad con funciones locales.": "Un teatro cittadino con spettacoli locali.",
 "Mirá la cartelera antes.": "Guarda prima il programma.",
-"Parques y chicos": "Parchi e bambini",
 "Parque de barrio con actividades en Playa del Carmen.": "Parco di quartiere con attività a Playa del Carmen.",
 "La plaza central del pueblo, frente al mar.": "La piazza centrale del paese, di fronte al mare.",
 "Hay juegos y puestos.": "Ci sono giochi e bancarelle.",
