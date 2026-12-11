@@ -262,7 +262,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "La sucursal milanesa de la célebre pizzería de Nápoles.": "ナポリの名店ピッツェリアのミラノ支店。",
 "Puede haber espera.": "待つこともある。",
 "Porciones de pizza alta, para comer al paso cerca del Duomo.": "ドゥオーモ近くで食べ歩きできる厚焼きの切り売りピザ。",
-"Ideal para un almuerzo rápido.": "手早いランチに最適。",
 "Pizzería napolitana cerca del parque.": "公園近くのナポリピッツェリア。",
 "Pizzería de masa liviana y propuestas de autor.": "軽い生地と創作ピザが自慢のピッツェリア。",
 "Compartí un par de variedades.": "数種類をシェアしよう。",

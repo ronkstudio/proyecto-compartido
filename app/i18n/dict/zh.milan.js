@@ -262,7 +262,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "La sucursal milanesa de la célebre pizzería de Nápoles.": "那不勒斯著名披萨店的米兰分店。",
 "Puede haber espera.": "可能需要等位。",
 "Porciones de pizza alta, para comer al paso cerca del Duomo.": "大教堂附近的厚底切块披萨，适合边走边吃。",
-"Ideal para un almuerzo rápido.": "适合快速解决午餐。",
 "Pizzería napolitana cerca del parque.": "公园附近的那不勒斯披萨店。",
 "Pizzería de masa liviana y propuestas de autor.": "饼底轻盈、有创意口味的披萨店。",
 "Compartí un par de variedades.": "点两三种口味分享。",

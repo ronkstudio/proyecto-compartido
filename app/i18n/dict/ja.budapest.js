@@ -408,7 +408,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "En invierno arman iglús calentitos.": "冬は暖かいイグルーが設置される。",
 "Terraza con vista a la cúpula de la basílica.": "大聖堂のドームが見えるテラス。",
 "Bar en la terraza del hotel Clark, frente al Puente de las Cadenas.": "鎖橋を正面に望むHotel Clarkの屋上バー。",
-"Andá al caer la tarde.": "日暮れ時に行こう。",
 "En barco, tranvía y tren": "船、トラム、電車で",
 "Paseo en barco con el Parlamento y el Castillo desde el agua.": "水上から国会議事堂と王宮を眺めるクルーズ。",
 "De noche es la versión más linda.": "夜が一番きれい。",

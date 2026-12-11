@@ -623,7 +623,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Ópera dentro de un palacio sobre el Gran Canal, sala por sala.": "Opera inside a palace on the Grand Canal, room by room.",
 "Cupo muy chico: reservá.": "Very limited places: book.",
 "Un teatro muy chico en un antiguo taller.": "A very small theatre in a former workshop.",
-"Preguntá cómo reservar.": "Ask how to book.",
 "La iglesia ligada a Vivaldi, que ofrece conciertos.": "The church linked to Vivaldi, which holds concerts.",
 "Mirá el calendario.": "Check the calendar.",
 "Cine y exposiciones": "Cinema and exhibitions",

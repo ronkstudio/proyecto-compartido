@@ -623,7 +623,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Ópera dentro de un palacio sobre el Gran Canal, sala por sala.": "De l'opéra dans un palais sur le Grand Canal, de salle en salle.",
 "Cupo muy chico: reservá.": "Places très limitées : réservez.",
 "Un teatro muy chico en un antiguo taller.": "Un tout petit théâtre dans un ancien atelier.",
-"Preguntá cómo reservar.": "Demandez comment réserver.",
 "La iglesia ligada a Vivaldi, que ofrece conciertos.": "L'église liée à Vivaldi, qui propose des concerts.",
 "Mirá el calendario.": "Consultez le calendrier.",
 "Cine y exposiciones": "Cinéma et expositions",

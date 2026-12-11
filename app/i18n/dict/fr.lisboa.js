@@ -485,7 +485,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Una caminata por los monumentos de los descubrimientos con alguien que te cuenta la historia.": "Une balade parmi les monuments des Grandes Découvertes avec quelqu'un qui vous raconte l'histoire.",
 "Combinalo con la entrada a los Jerónimos.": "Combinez avec l'entrée aux Hiéronymites.",
 "Un paseo en tuk-tuk eléctrico por los miradores y las callecitas, sin subir caminando.": "Une balade en tuk-tuk électrique par les belvédères et les ruelles, sans monter à pied.",
-"Acordá el recorrido y el precio antes de subir.": "Convenez de l'itinéraire et du prix avant de monter.",
 "Un paseo en velero por el río, con vista a Belém, el puente y la ciudad desde el agua.": "Une balade en voilier sur le fleuve, avec vue sur Belém, le pont et la ville depuis l'eau.",
 "El barco de línea que cruza el río a Cacilhas: el paseo más barato con vista a Lisboa.": "Le bateau de ligne qui traverse le fleuve jusqu'à Cacilhas : la balade la moins chère avec vue sur Lisbonne.",
 "Del otro lado hay marisquerías con vista.": "De l'autre côté, il y a des restaurants de fruits de mer avec vue.",

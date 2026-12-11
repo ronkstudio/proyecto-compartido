@@ -572,7 +572,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Preguntá por el pase por el día.": "Chiedi il pass giornaliero.",
 "Muro de escalada tipo boulder.": "Parete di arrampicata boulder.",
 "Canchas de pádel cerca de Bellavista.": "Campi da padel vicino a Bellavista.",
-"pádel": "padel",
 "Club de golf tradicional.": "Storico circolo di golf.",
 "Esquiar a poca distancia de la ciudad, en temporada de invierno.": "Sciare a poca distanza dalla città, nella stagione invernale.",
 "Alquilá el equipo y reservá transporte.": "Noleggia l'attrezzatura e prenota il trasporto.",

@@ -485,7 +485,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Una caminata por los monumentos de los descubrimientos con alguien que te cuenta la historia.": "大航海時代のモニュメントを、歴史を話してくれるガイドと歩きます。",
 "Combinalo con la entrada a los Jerónimos.": "ジェロニモス修道院の入場と組み合わせて。",
 "Un paseo en tuk-tuk eléctrico por los miradores y las callecitas, sin subir caminando.": "電動トゥクトゥクで展望台や路地をめぐる。坂を歩かずにすみます。",
-"Acordá el recorrido y el precio antes de subir.": "乗る前にルートと料金を決めて。",
 "Un paseo en velero por el río, con vista a Belém, el puente y la ciudad desde el agua.": "帆船で川を巡り、水上からベレン、橋、街を眺めます。",
 "El barco de línea que cruza el río a Cacilhas: el paseo más barato con vista a Lisboa.": "対岸カシーリャスへの定期船。リスボンを眺めるいちばん安い船旅。",
 "Del otro lado hay marisquerías con vista.": "対岸には眺めのいいシーフード店があります。",

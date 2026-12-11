@@ -1,0 +1,749 @@
+1|Cartagena
+2|Cartagena de Indias
+3|City walls, sea and heat: everything you need
+4|City walls, forts, squares, museums and beaches
+5|Seafood, Cartagena cuisine, cafés and ice cream
+6|Salsa, champeta, cocktail bars and rooftops
+7|Walks, boat trips, sunsets and workshops
+8|Islands, Barú, mud volcano and villages
+9|Hostels, colonial houses and beach hotels
+10|Handicrafts, emeralds, shops and supermarkets
+11|Diving, kitesurfing, golf and stadiums
+12|Theaters, cinemas, parks and beach clubs
+13|The colonial old town
+14|Streets with flower-filled balconies, squares, churches, museums and the city walls.
+15|Very pretty and central; usually pricey and noisy at night.
+16|Quiet and elegant
+17|The northern part of the walled city, with mansions, squares and good restaurants.
+18|For walking everywhere and sleeping better.
+19|Neighborhood and street life
+20|Murals, streets hung with umbrellas, Plaza de la Trinidad, salsa and hostels.
+21|The area with the most budget options.
+22|Towers and beach
+23|The modern area, with high-rise hotels, Avenida San Martín and city beaches.
+24|For those who want to walk to the beach.
+25|Mansions and fortresses
+26|San Felipe Castle, La Popa hill, the sailboat harbor and old houses.
+27|Residential and quieter.
+28|Long beaches
+29|El Cabrero, Marbella, Crespo, La Boquilla and the resorts on the Vía al Mar.
+30|Near the airport and away from the noise.
+31|Turquoise water
+32|Tierra Bomba, Barú, the Rosario and San Bernardo islands.
+33|For sleeping by the sea, away from the city.
+34|Outside Cartagena
+35|For a day out
+36|The Totumo mud volcano, Palenque, Mompox, Santa Marta and Barranquilla.
+37|For excursions.
+38|Cartagena in 1 day
+39|Early, before the heat gets strong.
+40|The sun sets over the sea.
+41|A full day by boat.
+42|Free Cartagena
+43|Pedro de Heredia trunk line
+44|From downtown toward Bazurto and the eastern neighborhoods, with a dedicated lane
+45|In Cartagena taxis don't use meters: agree on the fare before getting in.
+46|Where to catch them
+47|In the walled city, it's best to walk a few blocks to the outer avenue.
+48|There may be a surcharge at night and in high season.
+49|Many travelers book cars by app to know the price before leaving.
+50|Transcaribe
+51|The bus system with a dedicated lane along Avenida Pedro de Heredia, with enclosed stations.
+52|Card
+53|You pay with a card that you buy and top up at the stations.
+54|Neighborhood buses
+55|They're cheap but slow: they stop at every corner.
+56|Boats
+57|Boats to the Rosario Islands and Tierra Bomba leave from there.
+58|Ask what the price includes, the return time and whether the pier or park fee is extra.
+59|Rafael Núñez (CTG)
+60|The airport is right next to the city, a few minutes from downtown.
+61|At the taxi stand they give you a slip with the fare for your destination.
+62|Old town
+63|Downtown, San Diego and Getsemaní are best explored on foot.
+64|The heat
+65|Walk early or at sunset, with water and a cap.
+66|On the beach, don't leave your things unattended.
+67|In markets and on Transcaribe, wear your backpack in front.
+68|Beach and vendors
+69|Ask the price before accepting a massage, food or an umbrella.
+70|If you don't want something, say "no, gracias" and keep walking.
+71|Don't buy emeralds on the street: go to jewelers that provide a certificate.
+72|Taxis: agree on the price before getting in.
+73|Accepted at restaurants, hotels and shops; at markets, in taxis and small stores, cash is better.
+74|Hot and humid all year: this is the Caribbean.
+75|Dry season
+76|From December to April it usually rains less; it's also the busiest time.
+77|Light clothing, a hat, sunscreen and something for the rain.
+78|Choose bottled or filtered water.
+79|There are pharmacies in all tourist areas. Emergencies: 123.
+80|Eating in Cartagena
+81|Arepa de huevo, carimañola, shrimp cocktail, posta cartagenera, coconut rice, patacones and cocadas.
+82|Juices
+83|Caribbean fruit juices are a delight: lulo, passion fruit, corozo.
+84|Many restaurants close: check before you go.
+85|That's what the neighborhood kiosk or grocery store is called.
+86|Ara, D1, Olímpica and Carulla
+87|The most common supermarket chains.
+88|Cartagena Passport
+89|Check off the places you've visited and earn stamps: walls, museums, beaches, salsa, islands…
+90|Late night in Cartagena
+91|No Transcaribe station nearby: better on foot, by taxi or by app
+92|What are you looking for? Walls, ceviche, islands, salsa…
+93|E.g.: San Felipe Castle, Clock Tower, Getsemaní…
+94|E.g.: San Diego, Bocagrande, Manga…
+95|E.g.: Avianca, LATAM, Copa…
+96|To downtown (Clock Tower)
+97|From Rafael Núñez Airport
+98|Rafael Núñez Airport
+99|Official Transcaribe website
+100|Taxis, apps and boats
+101|The historic center is explored on foot.
+102|Taxis, Transcaribe, boats and apps
+103|Renting a car isn't worth it within Cartagena: streets are narrow and parking is hard. It's useful for going to the northern zone or Barú.
+104|Which bus to take, with live schedules.
+105|Transcaribe: service today
+106|Strikes, heavy rain and closures in today's news.
+107|Cartagena Tourism (official website)
+108|Cartagena has one airport, Rafael Núñez (CTG), very close to downtown. From South America there's usually a layover in Bogotá or Panama.
+109|Coastal greeting and all-purpose phrase: "¿y entonces?"
+110|Coastal expression of surprise or complaint
+111|The neighborhood kiosk or grocery store
+112|🚕 Getting around by taxi, apps and boats
+113|🏖️ Staying safe on the beach and at night
+114|☀️ Coping with the heat
+115|Tourist information booth
+116|Police · Crime reporting office
+117|That's where you file a report if you're robbed. For emergencies, call 123.
+118|CAI El Limbo
+119|Bocagrande CAI (police post)
+120|Crespo CAI (police post)
+121|Nuevo Hospital de Bocagrande
+122|Caribbean University Hospital
+123|Cartagena Naval Hospital
+124|Manga Surgical Clinic
+125|Rafael Núñez International Airport
+126|Cartagena Bus Terminal
+127|Cartagena Tourism
+128|Tienda (corner shop)
+129|Ceviche
+130|Guardian of the walls
+131|3 walls and forts
+132|Walls and forts
+133|2 beaches
+134|Cafés and ice cream
+135|2 cafés or ice cream shops
+136|Salsa and live music
+137|On the water
+138|A boat trip
+139|Honorary Cartagena native
+140|Bookings in high season: hotel, restaurants and island trips
+141|Swimsuit and light clothing
+142|Mosquito repellent
+143|Comfortable shoes for walking on cobblestones
+144|Sunsets
+145|Salsa and dancing
+146|Seafood and ceviche
+147|The walled city
+148|Getsemaní and the castle
+149|Bocagrande and the beaches
+150|The islands
+151|International Music Festival
+152|Classical music in the old city's theaters, churches and squares.
+153|Hay Festival
+154|Talks and readings with writers from all over the world.
+155|Candelaria festivities
+156|Processions and a climb up La Popa hill in honor of the patron saint.
+157|The city's film festival, with screenings and premieres.
+158|Sweets Festival
+159|Stalls selling traditional sweets from the coast.
+160|November, around the 11th
+161|Parades, music and dance troupes in Getsemaní and downtown. Coincides with the national beauty pageant.
+162|Jazz Under the Moon Festival
+163|Open-air jazz concerts.
+164|Streets with names
+165|In the old city almost every block has its own name: ask for the street name.
+166|Outside downtown, addresses use calle and carrera numbers.
+167|Stay hydrated
+168|Drink plenty of water and seek shade at midday.
+169|Sun
+170|The sun is very strong: sunscreen, cap and sunglasses.
+171|Call 123.
+172|On weekends Plaza de la Trinidad fills with food stalls and music
+173|The great fortress on San Lázaro hill, with tunnels and views over the whole city.
+174|Bring water and a cap: there's hardly any shade.
+175|The walls and bastions around the historic center, a World Heritage Site.
+176|Walk them at sunset, looking out to sea.
+177|The main gate of the walled city, with its yellow tower.
+178|It's the easiest meeting point.
+179|One of the bastions facing the sea, ideal for watching the sunset.
+180|Arrive a little before sunset.
+181|Fort at the mouth of the bay, on Tierra Bomba island, reached by boat.
+182|Arrange the boat back before getting off.
+183|Old fort on Manga island, next to the sailboat harbor.
+184|Combine it with a stroll past the Manga mansions.
+185|Squares and corners
+186|The square that greets you just past the Clock Tower, surrounded by colonial houses.
+187|Stop by the Portal de los Dulces.
+188|Large triangular square with the old customs house, now the mayor's office.
+189|It's next to San Pedro Claver.
+190|Leafy square with the statue of Bolívar, between museums and the cathedral.
+191|Nice shade for a rest at midday.
+192|The heart of Getsemaní, where locals and travelers gather in the street.
+193|Quiet square surrounded by bars and restaurants.
+194|It livens up at night, especially on weekends.
+195|Pier with two large winged horses, between downtown and Getsemaní.
+196|Great photo with the old city behind.
+197|Monument to India Catalina, one of the city's symbols.
+198|It's on the way to the castle.
+199|Church and convent holding the remains of the saint who helped enslaved people.
+200|Take your time touring the cloister.
+201|The city's three-nave cathedral, next to Plaza de Bolívar.
+202|Cover your shoulders.
+203|The city's oldest church, facing a square full of tables.
+204|Look for the crooked tower the guides talk about.
+205|The church of the Getsemaní neighborhood, facing its square.
+206|Go in if you find it open.
+207|Colonial convent atop the city's highest hill, with the best view.
+208|Go up by taxi, not on foot.
+209|Museum in the former Inquisition tribunal house, covering the city's history.
+210|Combine it with the Gold Museum across the way.
+211|Gold and ceramic pieces of the Zenú peoples, on Plaza de Bolívar.
+212|It's free and cool: ideal during the hot hours.
+213|Museum on the city's maritime history, in a former Jesuit college.
+214|It's behind San Pedro Claver.
+215|Wooden house of the poet and president who wrote the national anthem's lyrics.
+216|It's in El Cabrero, near the city wall.
+217|Works by Colombian artists next to Plaza de San Pedro Claver.
+218|It's a short visit: add it to your stroll.
+219|Small museum on how the city was defended, next to Las Bóvedas.
+220|Then go up and walk the wall.
+221|The best-known city beach, with dark sand, facing the hotels.
+222|Watch your belongings and ask the price before accepting any service.
+223|Beach in the residential neighborhood, usually quieter than Bocagrande.
+224|Go early to walk along the shore.
+225|Open beach next to the old city, with waves.
+226|Swim carefully when there are waves.
+227|Beach by the fishing village north of the city, with a more local feel.
+228|Reached by taxi along the coastal road (Vía al Mar).
+229|Animals and nature
+230|Huge bird park on Barú, with more than two thousand birds among mangroves and forest.
+231|Allow half a day and go early.
+232|Sea aquarium in the Rosario Islands, with local fish and animals.
+233|Visited on the boat trip to the islands.
+234|Park by the lagoon, with mangroves and short trails.
+235|A nice stroll in the late afternoon.
+236|The tourist pier where boats leave for the islands.
+237|Buy your ticket from a reputable operator.
+238|Colombian Caribbean cuisine with little-known ingredients, honored on international lists.
+239|Book several days in advance.
+240|Highly recommended downtown restaurant with a carefully crafted menu.
+241|Ask for a table on the patio.
+242|The French and Caribbean restaurant of the Santa Clara hotel.
+243|Restaurant of the Casa San Agustín hotel, serving Colombian cuisine.
+244|A lovely choice for a special dinner.
+245|Cartagena and Caribbean cuisine
+246|Cold and hot ceviches on a very popular corner.
+247|Queue early or off-peak.
+248|Traditional Cartagena cooking with music and dancing in the dining room.
+249|Try the posta cartagenera.
+250|Homestyle Caribbean lunches, with a menu that changes daily.
+251|Order the dish of the day with coconut rice.
+252|A Getsemaní classic for fish, stews and seafood.
+253|A good place for cazuela.
+254|Fish and seafood with a touch of fusion.
+255|Try the shrimp with passion fruit.
+256|Regional and seafood cooking in a small Getsemaní spot.
+257|The place is small: book ahead.
+258|Hearty everyday Colombian food, downtown.
+259|Go at midday, when everything is freshly made.
+260|Colombian cuisine with seafood in an elegant San Diego dining room.
+261|Seafood facing the bay, inside the Pastelillo fort.
+262|Ask for a waterside table at sunset.
+263|Argentine-style grill.
+264|For when you miss a good asado.
+265|Cuban-style venue with live music, among the best known downtown.
+266|Indian cuisine and pasta in Getsemaní.
+267|A good option for a change.
+268|Neighborhood Italian trattoria.
+269|Order pizza to share.
+270|Peruvian cuisine downtown.
+271|Try the Peruvian ceviche and compare.
+272|International and seafood cuisine in a refined dining room.
+273|Simple food
+274|Simple, cheap local lunch.
+275|Get there before the set menu runs out.
+276|Hearty local food in Getsemaní.
+277|Order what you see on the other tables.
+278|Homestyle Caribbean cooking at a good price.
+279|Caribbean
+280|The Colombian burger chain.
+281|Quick and familiar, to get by.
+282|No-frills regional food.
+283|Ask about the catch of the day.
+284|The Colombian coffee chain, with several branches.
+285|Try an iced coffee when the heat hits.
+286|Single-origin Colombian coffee, with tastings.
+287|Ask about the tasting.
+288|Ice cream shop with many exotic fruit flavors.
+289|Try a fruit you don't know.
+290|Café for breakfast or a break.
+291|A good place to escape the sun.
+292|Specialty coffee in Getsemaní.
+293|Pair it with the walk past the murals.
+294|Rooftops and sunset
+295|Bar on the city wall, facing the sea: the classic sunset spot.
+296|Arrive early to get a table.
+297|Rooftop with views of the old center and live music.
+298|A good plan after dinner.
+299|Rooftop of a boutique hotel in the center.
+300|For a quiet drink overlooking the rooftops.
+301|Hotel rooftop with a pool and views of the walled city.
+302|Rooftop bar in Bocagrande, with views of the bay and the towers.
+303|Take a taxi back.
+304|Cocktail lounges and bars
+305|Multi-story cocktail bar in an old mansion, on the World's Best Bars list.
+306|Head up to the top-floor terrace.
+307|Café and cocktail bar facing Plaza de San Pedro Claver.
+308|Sit outside and watch the square go by.
+309|Craft beer bar.
+310|Try a Colombian beer.
+311|Craft beer in Getsemaní.
+312|Ask for the tasting flight if they offer one.
+313|Irish-style pub.
+314|For watching a match.
+315|Small bar on a corner of Plaza Fernández de Madrid.
+316|Grab a sidewalk table and watch the street.
+317|Getsemaní's most famous salsa and Cuban music bar.
+318|Salsa bar under the arcades, next to the Torre del Reloj.
+319|Order a beer and listen from the square.
+320|Salsa and son in a hall facing Parque Centenario.
+321|It's usually quieter on weekdays.
+322|Live champeta and Caribbean rhythms.
+323|Nightclubs
+324|Club with a tree-shaded terrace in the center.
+325|An Arsenal classic where people dance on the tables.
+326|Weekends are when it gets busiest.
+327|Club in the Arsenal area, facing the bay.
+328|Ask whether you need to book a table.
+329|Club in the center, near Plaza de Santo Domingo.
+330|Head back by app-booked car or taxi.
+331|Squares by night
+332|At night the square fills with food stalls, performers and people.
+333|Try something from the food carts.
+334|Outdoor tables and street musicians in front of the church.
+335|Check the price before sitting down.
+336|The nightclub strip, facing the bay.
+337|Strolling is free; venues charge separately.
+338|The illuminated city gateway, with vendors and musicians.
+339|Pair it with Donde Fidel.
+340|Live music bar in the center.
+341|Check who's playing that night.
+342|Walks
+343|Pay-what-you-want guided walk through the murals and the neighborhood's history.
+344|Book on the website and pay with a tip.
+345|Self-guided route through the painted streets and alleys with umbrellas and flowers.
+346|Start on Calle de la Sierpe.
+347|Self-guided walk along the city walls, from bastion to bastion.
+348|Head out in the late afternoon, when it's cooler.
+349|Colorful open-air bus that tours the city at night with music.
+350|Book at the hotels in Bocagrande.
+351|Carriage ride through the streets of the center.
+352|Bike rental on Media Luna for getting around Getsemaní and the center.
+353|Boat trip across the bay to the forts of Tierra Bomba.
+354|Boats leave from La Bodeguita.
+355|Boat that cruises the bay as the sun sets over the city walls.
+356|Leaves from La Bodeguita: arrive with time to spare.
+357|Full-day boat trip through the islands, with swimming stops.
+358|Park entry and the pier fee are paid separately.
+359|Sailboat or yacht charter with skipper from the Club Náutico de Manga.
+360|Get what's included in writing.
+361|Private ride on a restored wooden boat, arranged by the hotel.
+362|Check availability well in advance.
+363|Ride through the lagoon channels with local guides.
+364|Go early and bring repellent.
+365|Workshops and classes
+366|Workshop to learn coastal dishes from the person who cooks them.
+367|Some include shopping at the market.
+368|Salsa, merengue and bachata classes for beginners or those looking to improve.
+369|Beginner classes are on weekends.
+370|Spanish courses for foreigners, from just a few days.
+371|Useful if you're traveling with someone who doesn't speak Spanish.
+372|Multi-course cooking class, small group or private.
+373|Book ahead and tell them what you don't eat.
+374|Guided or audio-guided tour through the tunnels and batteries.
+375|Ask for the audio guide at the entrance.
+376|Islands and beaches
+377|Beach with pale sand and turquoise water, the most famous in the area.
+378|It's best enjoyed after the afternoon boats leave.
+379|Archipelago of reef-fringed islands within a national park.
+380|Bring reef-safe sunscreen.
+381|The island facing Bocagrande, with beaches a few minutes away by boat.
+382|Arrange the trip there and back before setting off.
+383|Island in the San Bernardo archipelago, with calm waters and mangroves.
+384|It's worth staying at least one night.
+385|Beach in the village of Punta Arena, a crossing from Bocagrande.
+386|Ask the boat fare before getting on.
+387|Small mud volcano where people bathe floating in the mud.
+388|Bring a change of clothes and flip-flops.
+389|Garden with trails and collections of Caribbean plants, in Turbaco.
+390|Caribbean jungle and beaches, near Santa Marta.
+391|It's far: give it at least two days.
+392|Mangroves and a fishing village right next to the city.
+393|Pair it with a fish lunch on the beach.
+394|Village founded by people who escaped slavery, with its own language.
+395|Go with a guide from the village.
+396|Colonial city by the sea, gateway to Tayrona.
+397|It's several hours by road.
+398|The great city of Colombia's Caribbean coast, famous for its carnival.
+399|During carnival, book everything months ahead.
+400|Colonial riverside town, a World Heritage Site.
+401|Stay overnight: a day trip isn't worth it.
+402|Calm bay where boats gather to spend the afternoon.
+403|There's lots of music and activity.
+404|Tiny, densely populated islet, visited by boat.
+405|It's a neighborhood, not an attraction: ask before taking photos.
+406|Well-known hostel on Media Luna, good for meeting people.
+407|Ask for a room with air conditioning.
+408|Viajero chain hostel in the center.
+409|Simple backpacker lodging in Getsemaní.
+410|For those looking to spend little.
+411|Hostel inside the walled city.
+412|Ask to be away from the courtyard if you want to sleep.
+413|Hostel with a courtyard in Getsemaní.
+414|Book ahead during holidays and festivals.
+415|Youthful hostel and hotel with coworking spaces.
+416|Ask what activities are on that week.
+417|Guesthouses and small hotels
+418|Simple house right in the center.
+419|Very convenient location.
+420|Well-kept house with air conditioning and friendly service.
+421|Good value for comfort.
+422|Small hotel with a courtyard in the San Diego neighborhood.
+423|Quiet area for walking at night.
+424|Restored mansion, a small and highly recommended hotel.
+425|Ask for the rooftop with the small pool.
+426|Small colonial hotel in San Diego.
+427|Everything is within walking distance.
+428|Boutique and luxury hotels
+429|Luxury hotel in a former convent, with a large pool.
+430|Even if you're not staying, stop by to see the cloister.
+431|Five-star hotel in a restored convent, with a rooftop pool.
+432|The terrace overlooks the city wall.
+433|Luxury boutique hotel in joined colonial houses.
+434|In high demand: book well ahead.
+435|Luxury hotel in the center, with a terrace and pool.
+436|Ask about the rooftop.
+437|Boutique hotel on a pretty street in the center.
+438|Ask for an interior room.
+439|Boutique hotel combining old architecture and modern comforts.
+440|A lovely option for couples.
+441|Small hotel next to Las Bóvedas, with access to the Santa Clara's services.
+442|A quiet part of San Diego.
+443|Beach hotels
+444|Four-star hotel facing Bocagrande beach.
+445|Four-star hotel in Bocagrande.
+446|Handy for walking to the beach.
+447|Five-star beachfront resort in the north of the city.
+448|It's far from the center: factor in the taxi.
+449|Hotel in one of Bocagrande's tall towers, with a pool.
+450|The views from the upper floors are worth it.
+451|Hotel at the tip of Bocagrande.
+452|A beach option without spending too much.
+453|Old military vaults turned into handicraft shops.
+454|Compare prices between shops.
+455|Stalls of traditional sweets under the arches.
+456|Try the cocadas.
+457|The city's big public market, intense and chaotic.
+458|Go with someone who knows it and with no valuables on show.
+459|Handicraft shop in the neighborhood.
+460|Ask which region each piece comes from.
+461|Shop selling Colombian design objects.
+462|A good place for a different kind of gift.
+463|Bookshop with a café and lots of books about the city.
+464|Look for a García Márquez novel.
+465|Neighborhood shop with fresh fruit in Getsemaní.
+466|Buy ready-to-eat fruit.
+467|Neighborhood shop for water, drinks and everyday items.
+468|Ask for really cold water.
+469|Deli and grocery in Getsemaní.
+470|For putting together a picnic.
+471|Kiosk with coffee, sweets and drinks.
+472|A quick stop on the way to Media Luna.
+473|Neighborhood shop on Manga island.
+474|To restock on water during your walk.
+475|Small supermarket inside the historic center.
+476|It has air conditioning: a good refuge from the heat.
+477|Coastal supermarket chain, in the center.
+478|Good prices on drinks.
+479|Discount supermarket near the center.
+480|Large, well-stocked supermarket in Bocagrande.
+481|Handy if you're staying in the area.
+482|Discount supermarket in Bocagrande.
+483|Limited range and low prices.
+484|Olímpica branch in Bocagrande.
+485|Buy your sunscreen here before heading to the beach.
+486|Shopping center in an old wooden bullring.
+487|Bocagrande shopping center with shops and a cinema.
+488|A good option when it rains.
+489|Large, popular shopping center.
+490|Cheaper than the center.
+491|Modern shopping center at the foot of the castle.
+492|Combine it with a visit to San Felipe.
+493|Jewelry and design
+494|Emerald jewelry store with a guided explanation.
+495|Ask for a certificate for each stone.
+496|Colombian emeralds for sale.
+497|Don't buy stones on the street.
+498|Colombian fashion and design store.
+499|Step in to see the local labels.
+500|Jewelry store and workshop for filigree, the craft of silver and gold threads.
+501|Watch how they work.
+502|Colombian swimwear brand.
+503|A good place if you forgot your swimsuit.
+504|Another Colombian beachwear brand.
+505|Check out the sales.
+506|Arcade of stalls selling all sorts of things in Bocagrande.
+507|Check the quality carefully before paying.
+508|The natural route for a jog, with sea views.
+509|Very early, before the heat.
+510|Park by the bay where people walk and exercise.
+511|Tree-lined streets on Manga island, for strolling among old mansions.
+512|The city's baseball stadium.
+513|During the league season you get a great atmosphere.
+514|The ground where Real Cartagena plays.
+515|Check the fixtures and go by taxi.
+516|Gym where combat sports are practiced.
+517|Ask if there are any boxing nights.
+518|Racket sports courts in the sports district.
+519|Clubs and courts
+520|Padel courts on the coast road, booked by app.
+521|Bring plenty of water.
+522|18-hole golf course designed by Nicklaus Design, by the sea.
+523|Book a tee time.
+524|Another 18-hole golf course with Caribbean views, further north.
+525|Allow for the trip from the center.
+526|The sailboats' base in Manga.
+527|For those who sail or want to charter a boat with a skipper.
+528|Diving center with day trips to the Rosario Islands.
+529|Leave a day between diving and flying.
+530|Diving school on the islands.
+531|Message them beforehand to arrange it.
+532|Kitesurfing schools on La Boquilla beach.
+533|The first months of the year tend to be windier.
+534|Outing to see fish and coral in shallow water.
+535|Don't touch or step on the coral.
+536|On the beach you can rent jet skis for short sessions.
+537|Agree on price and time beforehand.
+538|jet ski
+539|The city's grand theater, horseshoe-shaped, with wooden boxes.
+540|Check the festival calendar.
+541|Small theater with a season of local companies.
+542|Check the week's listings.
+543|Cinemas with new releases and air conditioning.
+544|Look for original-language screenings.
+545|Movie theaters in the Caribe Plaza shopping center.
+546|A plan for a rainy afternoon.
+547|Beach clubs
+548|Beach club on Tierra Bomba, with pool and music.
+549|Reached by boat from Bocagrande or Manga.
+550|Day pass at a private beach on Tierra Bomba.
+551|Ask what's included and the return time.
+552|day pass
+553|Limited-capacity beach club, with lunch and boat.
+554|Day pass with lunch at a beach club across from the city.
+555|Bring cash for extras.
+556|Beach club a few minutes away by boat.
+557|Go early to pick your spot.
+558|Wooded park with monkeys, between the center and Getsemaní.
+559|Look up into the treetops and don't feed them.
+560|Tree-shaded square in San Diego, with artisans and shaded benches.
+561|A nice mid-afternoon break.
+562|Promenade by the bay, near the Naval Museum.
+563|A good spot to watch the boats go by.
+564|Banco de la República library, with a cool reading room and activities.
+565|Check out the free exhibitions and talks.
+566|The writer's house facing the city wall, visible from the street.
+567|Combine it with a walk around San Diego.
+568|Beach house on Tierra Bomba to spend the day.
+569|Book with the boat included.
+570|Family theater with a small puppet collection.
+571|Large event center facing the bay, hosting fairs and shows.
+572|Check the schedule before you travel.
+573|In January there's a classical music festival that uses theaters, churches and squares.
+574|Some performances sell out quickly.
+575|Neighborhood bar in Getsemaní, the kind that serves on the sidewalk.
+576|For a beer without spending much.
+577|Simple bar in the heart of Getsemaní.
+578|Combine it with Plaza de la Trinidad.
+579|Long beach next to the fishing village, near the airport.
+580|Have fish for lunch at the beach shacks.
+581|Self-guided stroll past the old houses of the early twentieth century.
+582|Bay waters, calmer than the open sea.
+583|Ask the locals where to swim.
+584|Tours and experiences
+585|Day 1 · morning
+586|Day 1 · afternoon
+587|Day 1 · evening
+588|Day 2 · morning
+589|Day 2 · evening
+590|Day 3 · morning
+591|Day 3 · afternoon
+592|Day 3 · evening
+593|Rainy day
+594|The best without paying for tickets.
+595|A day designed for kids.
+596|No taximeter
+597|Surcharges
+598|Before boarding
+599|Airport
+600|Official taxi
+601|Single emergency line: police, ambulance and fire brigade
+602|Violence against women
+603|Civil defence
+604|Colombian Foreign Ministry
+605|Don't walk with your phone in your hand, and don't leave it on the table.
+606|Typical scams and risks
+607|Scopolamine (burundanga): a drug slipped into your drink or blown at you. Don't accept drinks from strangers and don't leave your glass unattended.
+608|Fake police officers asking to see your money: real police don't do that.
+609|With these precautions, the vast majority of visits go by without any trouble.
+610|Carry only what you need for the day: one card, some cash and a copy of your passport.
+611|If you're robbed, call 123 and report it online on the National Police website or at a police station.
+612|Get travel insurance.
+613|Colombian peso (COP). Prices have lots of zeros: check carefully before paying.
+614|ATMs
+615|Use ATMs inside banks or shopping centres, during the day. If they offer to charge you in your currency, choose pesos.
+616|In restaurants a 10% service charge is suggested on the bill: they ask if you want to include it. It's voluntary.
+617|What to bring
+618|110 V. Type A and B sockets (flat pins): if you're coming from Argentina, bring an adapter.
+619|For data, the simplest option is an eSIM or a local SIM card.
+620|Sundays
+621|Everyday shopping
+622|💃 Salsa and nightlife
+623|Beaches
+624|Colombian pesos
+625|Amount in Colombian pesos
+626|Official airport website
+627|Use the official taxi rank: you get a printed slip with your destination and the fare, which is what you have to pay.
+628|You can also order a car by app (Uber, Cabify or DiDi) from the marked area.
+629|Don't accept rides from people offering you a car in the arrivals hall.
+630|If your phone supports eSIM, you can activate it before travelling: it's the most convenient.
+631|To buy a SIM card you'll be asked for your passport. They're sold at the carriers' shops and in shopping centres.
+632|Many cafés, restaurants and shopping centres have free Wi-Fi.
+633|You can pay by card in almost all restaurants, hotels and shops.
+634|Bring some cash for taxis, markets and small stalls.
+635|If the ATM or card reader offers to charge you in your currency, choose to pay in Colombian pesos.
+636|Taxis don't use a meter: agree on the fare before getting in.
+637|Localiza
+638|Budget
+639|Hertz
+640|Avis
+641|As a tourist you can drive with your country's licence; also bring an International Driving Permit just in case.
+642|Leave nothing in sight when you park.
+643|Cars with drivers. You see the price before ordering.
+644|Cars with drivers, with a fixed price before you order.
+645|Cars with drivers and taxis, usually the cheapest.
+646|Maps and routes by public transport, on foot and by bike.
+647|For eating out
+648|The Colombian app for food, groceries and pharmacy delivery.
+649|In Colombia it's used for everything: bookings, questions and orders.
+650|Station closures and diversions due to works, marches or events.
+651|⭐ Highlights of the week. Check each venue's page before going.
+652|The polite way to ask for something in a shop, even if you're paying for it
+653|How great!
+654|Vendors say it: "how can I help you?"
+655|A small black coffee, not red wine
+656|A night out, a party
+657|A little bit
+658|Sorry, excuse me
+659|To ask for the bill; they'll ask if you want to add the tip
+660|Tourist information
+661|Hospitals with emergency departments
+662|Embassies and consulates
+663|Airport and terminal
+664|Tourist information centre
+665|Consulate of Brazil
+666|Consulate of France
+667|Consulate of Italy
+668|Consulate of Mexico
+669|Consulate of Switzerland
+670|Argentina · Embassy (consular section)
+671|Passports, paperwork and help if your documents are stolen.
+672|Chile · Embassy (consular section)
+673|Paperwork and consular help.
+674|The consulate is a few blocks from the embassy (Calle 92 # 12-68).
+675|Uruguay · Embassy (consular section)
+676|Address from Uruguay's official consular map.
+677|Peru · Consulate General
+678|Citizen services by appointment.
+679|Pharmacies (droguerías)
+680|Open pharmacies on the map. Many offer home delivery.
+681|National Police
+682|Emergencies: 123. On the website, how to file a report.
+683|The city's official tourist information.
+684|Find embassies and consulates on the map.
+685|From museum to museum
+686|Toes in the sand
+687|Let's dance salsa
+688|A salsa bar
+689|Valid passport and a copy on your phone
+690|Type A or B plug adapter, the one with flat pins (110 V)
+691|In your suitcase
+692|Sunscreen, hat and sunglasses: the sun is very strong
+693|Take a taxi from the official airport rank, with the fare slip
+694|Write down your consulate's address
+695|Beaches and islands
+696|Museums and art
+697|volcano
+698|January or February
+699|March or April
+700|Film Festival
+701|Independence celebrations
+702|How to read an address
+703|Calles and carreras
+704|They're called "droguerías". There are many and several deliver.
+705|Highly recommended: without cover, private care is expensive.
+706|The guide only includes places with a lasting reputation: official distinctions, recognised guides and good consensus in public reviews.
+707|icon
+708|Go at dusk.
+709|Churches and convents
+710|Dress smartly and book ahead.
+711|fusion
+712|Book for dinner.
+713|bay
+714|Ideal for a quick lunch.
+715|Go at sunset.
+716|live music
+717|Go ready to dance.
+718|Dress smartly.
+719|City tours
+720|Agree on the route and price before you get in.
+721|Avoid the sunniest hours.
+722|guide
+723|Towns and cities
+724|Hostels
+725|Book in high season.
+726|Ask for a sea view.
+727|Markets and handicrafts
+728|Bring a bag.
+729|Shopping malls
+730|Go up to the terrace.
+731|Outdoors
+732|Lovely at sunset.
+733|Leave early.
+734|Stadiums
+735|Ask how to book.
+736|padel
+737|boating
+738|In the sea
+739|Theatres and cinemas
+740|Book ahead.
+741|Parks and walks
+742|Ideal with kids.
+743|Go in the morning.
+744|Manga and Pie de la Popa
+745|Islands and Barú
+746|Bocagrande and Castillogrande
+747|North zone and La Boquilla
+748|Plaza de la Aduana
+749|Plaza de los Coches

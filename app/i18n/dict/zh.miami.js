@@ -538,7 +538,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El autódromo de Homestead, al sur de Miami.": "位于 Miami 以南的 Homestead 赛车场。",
 "Mirá el calendario de carreras.": "请查看赛程表。",
 "El sendero junto a la playa, para correr o andar en bici.": "海滩旁的步道，可跑步或骑车。",
-"Evitá las horas de más sol.": "避开日晒最强的时段。",
 "Un parque grande del condado con espacios para hacer deporte.": "设有运动场地的大型郡立公园。",
 "Algunas canchas se reservan aparte.": "部分场地需另行预订。",
 "Parque de South Beach con canchas de tenis, básquet y otras.": "South Beach 的公园，设有网球、篮球等场地。",

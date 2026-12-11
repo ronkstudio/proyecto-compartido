@@ -405,7 +405,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Las cajitas surtidas son el regalo típico de Pekín.": "Les petites boîtes assorties sont le cadeau typique de Pékin.",
 "Una librería enorme con café y ventanales hacia la puerta de Qianmen.": "Une immense librairie avec café et grandes baies vitrées face à la porte de Qianmen.",
 "Hay libros en inglés y lindos cuadernos chinos.": "Il y a des livres en anglais et de jolis carnets chinois.",
-"Cerveza artesanal": "Bière artisanale",
 "La primera cervecería artesanal de Pekín, en un patio escondido de un hutong, con cervezas hechas con té y pimienta de Sichuan.": "La première brasserie artisanale de Pékin, dans une cour cachée de hutong, avec des bières au thé et au poivre du Sichuan.",
 "Es difícil de encontrar: seguí el número 6 del callejón.": "C'est difficile à trouver : cherchez le numéro 6 de la ruelle.",
 "Cervecería pekinesa con muchas canillas y comida, conocida por sus cervezas con ingredientes chinos.": "Brasserie pékinoise avec beaucoup de tireuses et de quoi manger, connue pour ses bières aux ingrédients chinois.",

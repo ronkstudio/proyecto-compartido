@@ -538,7 +538,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El autódromo de Homestead, al sur de Miami.": "Miami の南にある Homestead のサーキット。",
 "Mirá el calendario de carreras.": "レースの日程を確認しましょう。",
 "El sendero junto a la playa, para correr o andar en bici.": "ビーチ沿いの道。ランニングや自転車に。",
-"Evitá las horas de más sol.": "日差しの強い時間帯は避けましょう。",
 "Un parque grande del condado con espacios para hacer deporte.": "スポーツ施設のある広い郡立公園。",
 "Algunas canchas se reservan aparte.": "一部のコートは別途予約が必要です。",
 "Parque de South Beach con canchas de tenis, básquet y otras.": "テニスやバスケットボールなどのコートがある South Beach の公園。",

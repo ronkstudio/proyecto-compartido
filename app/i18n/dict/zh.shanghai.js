@@ -311,7 +311,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Cocina cantonesa de lujo en el hotel Langham Xintiandi, con dos estrellas Michelin.": "新天地朗廷酒店的高端粤菜，米其林二星。",
 "Imprescindible reservar.": "务必提前预订。",
 "El restaurante cantonés del hotel Peninsula, con estrella Michelin.": "半岛酒店的粤菜餐厅，米其林一星。",
-"Vestí prolijo y reservá.": "注意着装得体，并提前预订。",
 "Un pionero de la cocina occidental con terraza frente al río.": "西餐先行者，拥有临江露台。",
 "Cocina francesa moderna para compartir, en un edificio del Bund.": "外滩建筑里适合分享的现代法餐。",
 "Reservá del lado de las ventanas.": "预订靠窗的位置。",

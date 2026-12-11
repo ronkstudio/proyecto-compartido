@@ -465,7 +465,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Puestos bajo una galería junto a la fuente del jabalí.": "野猪喷泉旁拱廊下的摊位。",
 "La costumbre es tocarle el hocico.": "习俗是摸一摸它的鼻子。",
 "Feria de barrio de las Cure, lejos del circuito turístico.": "Le Cure街区的集市，远离游客路线。",
-"Andá de mañana.": "建议上午去。",
 "La calle de las grandes marcas de lujo.": "奢侈大牌云集的街道。",
 "El espacio de Gucci frente al Palazzo Vecchio, con tienda y exposición.": "Palazzo Vecchio对面的Gucci空间，设有商店和展览。",
 "Tiene piezas que no se venden en otras tiendas.": "有其他门店买不到的单品。",

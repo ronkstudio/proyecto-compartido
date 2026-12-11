@@ -563,7 +563,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "En el casco antiguo; se llega al centro en tranvía.": "Es liegt in der Altstadt; das Zentrum erreicht man mit der Straßenbahn.",
 "Una antigua mansión de madera, antes Hotel Yeşil Ev, en Sultanahmet, hoy hotel boutique.": "Ein ehemaliges Holzhaus, früher das Hotel Yeşil Ev, in Sultanahmet, heute ein Boutiquehotel.",
 "Reservá con tiempo: es de los hoteles más buscados del barrio.": "Buche rechtzeitig: Es gehört zu den gefragtesten Hotels des Viertels.",
-"Hoteles boutique": "Boutiquehotels",
 "Un hotel del centro de Estambul.": "Ein Hotel im Zentrum von Istanbul.",
 "Mirá las reseñas y la ubicación en el mapa antes de reservar; reservá directo en su web oficial.": "Sieh dir vor dem Buchen die Bewertungen und die Lage auf der Karte an; buche direkt auf der offiziellen Website.",
 "Un hostel del centro de Estambul para viajar con poco presupuesto.": "Ein Hostel im Zentrum von Istanbul für Reisen mit kleinem Budget.",

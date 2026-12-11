@@ -485,7 +485,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Una caminata por los monumentos de los descubrimientos con alguien que te cuenta la historia.": "Uma caminhada pelos monumentos dos Descobrimentos com alguém que te conta a história.",
 "Combinalo con la entrada a los Jerónimos.": "Combina com a entrada nos Jerónimos.",
 "Un paseo en tuk-tuk eléctrico por los miradores y las callecitas, sin subir caminando.": "Um passeio de tuk-tuk elétrico pelos miradouros e ruelas, sem subir a pé.",
-"Acordá el recorrido y el precio antes de subir.": "Combina o percurso e o preço antes de subir.",
 "Un paseo en velero por el río, con vista a Belém, el puente y la ciudad desde el agua.": "Um passeio de veleiro pelo rio, com vista para Belém, a ponte e a cidade a partir da água.",
 "El barco de línea que cruza el río a Cacilhas: el paseo más barato con vista a Lisboa.": "O barco de carreira que atravessa o rio até Cacilhas: o passeio mais barato com vista para Lisboa.",
 "Del otro lado hay marisquerías con vista.": "Do outro lado há marisqueiras com vista.",

@@ -485,7 +485,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Una caminata por los monumentos de los descubrimientos con alguien que te cuenta la historia.": "Ein Spaziergang zu den Denkmälern der Entdeckungen mit jemandem, der die Geschichte erzählt.",
 "Combinalo con la entrada a los Jerónimos.": "Kombiniere es mit dem Eintritt ins Hieronymus-Kloster.",
 "Un paseo en tuk-tuk eléctrico por los miradores y las callecitas, sin subir caminando.": "Eine Fahrt im Elektro-Tuk-Tuk zu den Aussichtspunkten und durch die Gassen, ohne hochzulaufen.",
-"Acordá el recorrido y el precio antes de subir.": "Vereinbare Route und Preis, bevor du einsteigst.",
 "Un paseo en velero por el río, con vista a Belém, el puente y la ciudad desde el agua.": "Eine Segeltour auf dem Fluss mit Blick auf Belém, die Brücke und die Stadt vom Wasser aus.",
 "El barco de línea que cruza el río a Cacilhas: el paseo más barato con vista a Lisboa.": "Die Linienfähre über den Fluss nach Cacilhas: die günstigste Fahrt mit Blick auf Lissabon.",
 "Del otro lado hay marisquerías con vista.": "Auf der anderen Seite gibt es Meeresfrüchte-Restaurants mit Aussicht.",

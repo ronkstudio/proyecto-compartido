@@ -572,7 +572,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Preguntá por el pase por el día.": "1日利用券について聞いてみよう。",
 "Muro de escalada tipo boulder.": "ボルダリングのクライミングウォール。",
 "Canchas de pádel cerca de Bellavista.": "Bellavista近くのパデルコート。",
-"pádel": "パデル",
 "Club de golf tradicional.": "伝統あるゴルフクラブ。",
 "Esquiar a poca distancia de la ciudad, en temporada de invierno.": "冬季には街からほど近い場所でスキーができる。",
 "Alquilá el equipo y reservá transporte.": "用具をレンタルし、送迎を予約しよう。",

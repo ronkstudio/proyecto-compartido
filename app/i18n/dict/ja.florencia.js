@@ -465,7 +465,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Puestos bajo una galería junto a la fuente del jabalí.": "イノシシの噴水のそば、回廊の下に並ぶ屋台。",
 "La costumbre es tocarle el hocico.": "鼻先をなでるのが習わしです。",
 "Feria de barrio de las Cure, lejos del circuito turístico.": "観光ルートから離れたLe Cure地区の市。",
-"Andá de mañana.": "午前中に行きましょう。",
 "La calle de las grandes marcas de lujo.": "高級ブランドが並ぶ通り。",
 "El espacio de Gucci frente al Palazzo Vecchio, con tienda y exposición.": "Palazzo Vecchioの向かいにあるGucciの施設で、ショップと展示があります。",
 "Tiene piezas que no se venden en otras tiendas.": "他の店舗では買えない品があります。",

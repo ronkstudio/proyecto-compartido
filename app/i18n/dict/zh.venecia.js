@@ -623,7 +623,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Ópera dentro de un palacio sobre el Gran Canal, sala por sala.": "在大运河畔的宫殿中逐厅欣赏歌剧。",
 "Cupo muy chico: reservá.": "名额很少，请预订。",
 "Un teatro muy chico en un antiguo taller.": "由旧作坊改成的迷你剧场。",
-"Preguntá cómo reservar.": "请询问预订方式。",
 "La iglesia ligada a Vivaldi, que ofrece conciertos.": "与 Vivaldi 有渊源的教堂，会举办音乐会。",
 "Mirá el calendario.": "请查看日程表。",
 "Cine y exposiciones": "电影与展览",
