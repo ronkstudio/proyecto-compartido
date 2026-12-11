@@ -95,7 +95,7 @@ window.CITY_DATA.cartagena = {
       { t: "Recargos", d: "Puede haber recargo de noche y en temporada alta." },
       { t: "Apps", d: "Muchos viajeros piden autos por app para saber el precio antes de salir." }
     ] },
-    { icon: "🚌", title: "Colectivos y Transcaribe", items: [
+    { icon: "🚌", title: "Transcaribe", items: [
       { t: "Transcaribe", d: "El sistema de colectivos con carril propio por la avenida Pedro de Heredia, con estaciones cerradas." },
       { t: "Tarjeta", d: "Se paga con una tarjeta que se compra y se carga en las estaciones." },
       { t: "Colectivos de barrio", d: "Son baratos pero lentos: paran en cada esquina." }

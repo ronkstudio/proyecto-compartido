@@ -12,7 +12,7 @@ window.CITY_ZONES.cartagena = {
   helpTypes: {
     info: { name: "Información turística", icon: "ℹ️", color: "#1a73c8" },
     policia: { name: "Policía y denuncias", icon: "👮", color: "#364fc7" },
-    salud: { name: "Hospitales con urgencias 24 h", icon: "🏥", color: "#e03131" },
+    salud: { name: "Hospitales con urgencias", icon: "🏥", color: "#e03131" },
     consul: { name: "Embajadas y consulados", icon: "🛂", color: "#0b7285" },
     transporte: { name: "Aeropuerto y terminal", icon: "🚉", color: "#5f3dc4" }
   },
