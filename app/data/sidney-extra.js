@@ -135,7 +135,6 @@ window.CITY_EXTRA.sidney = {
     "newtown-king-street": "c/c8/King_Street_Newtown.jpg",
     "st-mary-s-cathedral": "3/39/St._Mary's_Cathedral,_Sídney-Australia42.jpg",
     "luna-park-sydney": "9/9a/03.01.2009-luna_entrance2.jpg",
-    "sydney-fish-market": "2/2e/Sydney_Fish_Market_view_from_Glebe.JPG",
     "the-lord-nelson-brewery-hotel": "5/57/Lord_Nelson_Hotel_and_Former_Oswald_Bond_and_Free_Store_on_the_corner_of_Kent_Street_and_Argyle_Place,_Millers_Point.jpg",
     "the-hero-of-waterloo": "7/71/Hero_of_Waterloo_Hotel_-_Miller's_Point,_Sydney,_NSW_(7875802778).jpg",
     "the-fortune-of-war": "f/fe/Fortune_of_War_Hotel_-_The_Rocks_NSW_(12865635455).jpg",
