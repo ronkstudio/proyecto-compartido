@@ -580,5 +580,13 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "La antigua estación de tren del centro, en la calle más histórica.": "位于市中心最具历史感街道上的老火车站。",
 "Está al lado de la parada de SunRail.": "紧邻SunRail车站。",
 "Parque acuático de SeaWorld con toboganes y playa artificial.": "设有滑道和人造沙滩的SeaWorld水上乐园。",
-"Mirá si combina con la entrada de SeaWorld.": "看看能否与SeaWorld门票组合购买。"
+"Mirá si combina con la entrada de SeaWorld.": "看看能否与SeaWorld门票组合购买。",
+"Disney Springs y alrededores": "迪士尼温泉及周边",
+"Kissimmee y Celebration": "基西米和 Celebration",
+"Centro de Orlando": "奥兰多市中心",
+"Mills 50 y Loch Haven": "Mills 50 和 Loch Haven",
+"Dr. Phillips y Sand Lake": "Dr. Phillips 和 Sand Lake",
+"Millenia y Florida Mall": "Millenia 和 Florida Mall",
+"Bares, música y cenas con show": "酒吧、音乐和晚餐秀",
+"La Orlando de los lagos y los museos. Tocá cada parada para ver el detalle.": "湖泊与博物馆的奥兰多。点按每一站查看详情。"
 });

@@ -580,5 +580,13 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "La antigua estación de tren del centro, en la calle más histórica.": "Der alte Bahnhof der Innenstadt, in der historischsten Straße.",
 "Está al lado de la parada de SunRail.": "Direkt neben der SunRail-Haltestelle.",
 "Parque acuático de SeaWorld con toboganes y playa artificial.": "SeaWorld-Wasserpark mit Rutschen und künstlichem Strand.",
-"Mirá si combina con la entrada de SeaWorld.": "Prüfe, ob es sich mit dem SeaWorld-Ticket kombinieren lässt."
+"Mirá si combina con la entrada de SeaWorld.": "Prüfe, ob es sich mit dem SeaWorld-Ticket kombinieren lässt.",
+"Disney Springs y alrededores": "Disney Springs und Umgebung",
+"Kissimmee y Celebration": "Kissimmee und Celebration",
+"Centro de Orlando": "Innenstadt von Orlando",
+"Mills 50 y Loch Haven": "Mills 50 und Loch Haven",
+"Dr. Phillips y Sand Lake": "Dr. Phillips und Sand Lake",
+"Millenia y Florida Mall": "Millenia und Florida Mall",
+"Bares, música y cenas con show": "Bars, Musik und Dinnershows",
+"La Orlando de los lagos y los museos. Tocá cada parada para ver el detalle.": "Das Orlando der Seen und Museen. Tippe auf jede Station für Details."
 });

@@ -580,5 +580,13 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "La antigua estación de tren del centro, en la calle más histórica.": "ダウンタウンで最も歴史ある通りに立つ旧鉄道駅。",
 "Está al lado de la parada de SunRail.": "SunRailの駅のすぐ隣です。",
 "Parque acuático de SeaWorld con toboganes y playa artificial.": "スライダーと人工ビーチのあるSeaWorldのウォーターパーク。",
-"Mirá si combina con la entrada de SeaWorld.": "SeaWorldの入場券と組み合わせられるか確認しましょう。"
+"Mirá si combina con la entrada de SeaWorld.": "SeaWorldの入場券と組み合わせられるか確認しましょう。",
+"Disney Springs y alrededores": "ディズニー・スプリングス周辺",
+"Kissimmee y Celebration": "キシミーとセレブレーション",
+"Centro de Orlando": "オーランドのダウンタウン",
+"Mills 50 y Loch Haven": "ミルズ50とロックヘイブン",
+"Dr. Phillips y Sand Lake": "ドクター・フィリップスとサンドレイク",
+"Millenia y Florida Mall": "ミレニアとフロリダ・モール",
+"Bares, música y cenas con show": "バー、音楽、ディナーショー",
+"La Orlando de los lagos y los museos. Tocá cada parada para ver el detalle.": "湖と博物館のオーランド。各スポットをタップすると詳細が見られます。"
 });
