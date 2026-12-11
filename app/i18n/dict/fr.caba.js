@@ -1035,7 +1035,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Tiene una pileta chica en la terraza.": "Il y a une petite piscine sur la terrasse.",
 "Bien ubicado entre los parques y Palermo Soho.": "Bien situé entre les parcs et Palermo Soho.",
 "Algunos días hay funciones a precio popular.": "Certains jours, il y a des séances à prix populaire.",
-"Mirá la cartelera de la semana.": "Consultez l'affiche de la semaine.",
 "Recitales y musicales grandes.": "Concerts et grandes comédies musicales.",
 "Buen lugar para decidir a último momento qué ver.": "Bon endroit pour choisir au dernier moment quoi voir.",
 "Entradas más baratas que en las cadenas.": "Billets moins chers que dans les chaînes.",

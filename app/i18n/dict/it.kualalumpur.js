@@ -610,7 +610,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Senderos de selva muy cuidados al lado del centro.": "Sentieri nella giungla molto curati accanto al centro.",
 "La selva que queda en pleno centro, al pie de la torre, con pasarelas en altura.": "La giungla rimasta in pieno centro, ai piedi della torre, con passerelle sopraelevate.",
 "Con lluvia las pasarelas pueden cerrar.": "Con la pioggia le passerelle possono chiudere.",
-"puentes colgantes": "ponti sospesi",
 "El cerro preferido para andar en bici de montaña y caminar entre árboles.": "La collina preferita per andare in mountain bike e camminare tra gli alberi.",
 "Andá de día y con compañía.": "Vai di giorno e in compagnia.",
 "Golf y aventura": "Golf e avventura",

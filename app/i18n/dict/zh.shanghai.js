@@ -529,7 +529,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "La mejor foto de la Perla Oriental sale desde acá.": "这里能拍到最美的东方明珠。",
 "Cantina mexicana en la zona de la antigua Concesión.": "原租界一带的墨西哥餐吧。",
 "Buena para cambiar de sabores.": "换换口味的好选择。",
-"Pedí pan naan para acompañar.": "可以点馕饼搭配。",
 "Un local sencillo con heladeras llenas de cervezas para elegir.": "陈设简单的小店，冰柜里摆满可自选的啤酒。",
 "Tomás ahí mismo, en mesas simples.": "就在店里的简易桌椅上喝。",
 "Bar informal de tragos y cervezas, muy concurrido.": "人气很旺的休闲酒吧，供应调酒和啤酒。",

@@ -722,7 +722,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Teatro junto al MuseumsQuartier.": "Teatro ao lado do MuseumsQuartier.",
 "Su bar es un buen lugar.": "O bar é um bom lugar.",
 "El teatro más antiguo en actividad de la ciudad.": "O teatro mais antigo em atividade na cidade.",
-"teatro histórico": "teatro histórico",
 "La casa de los grandes musicales.": "A casa dos grandes musicais.",
 "Sala enorme de los años sesenta.": "Sala enorme dos anos 1960.",
 "sala años 60": "sala dos anos 60",

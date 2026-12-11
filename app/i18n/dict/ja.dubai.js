@@ -173,7 +173,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "2 rascacielos o miradores": "高層ビルまたは展望台を2か所",
 "Rascacielos y miradores": "高層ビルと展望台",
 "Una playa o paseo de la costa": "ビーチまたは海沿いの散歩道を1か所",
-"Playas y costa": "ビーチと海岸",
 "En abra": "アブラに乗る",
 "Un paseo en abra por el Creek": "クリークでアブラに乗る",
 "Barcos, abras y buses acuáticos": "ボート、アブラ、ウォーターバス",

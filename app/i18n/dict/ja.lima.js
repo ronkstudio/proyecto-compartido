@@ -327,7 +327,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Sacá el boleto en el puesto del parque.": "公園内の売り場でチケットを買いましょう。",
 "Paseos en bicicleta por Miraflores, Barranco y San Isidro.": "Miraflores、Barranco、San Isidroを巡るサイクリング。",
 "Un paseo corto en trencito desde el parque de Barranco.": "Barrancoの公園から出るミニトレインの短い周遊。",
-"Va bien con chicos.": "子ども連れにおすすめ。",
 "Caminata libre por los parques sobre el acantilado.": "崖の上の公園を自由に散策。",
 "De Miraflores se puede seguir hasta Barranco.": "MirafloresからBarrancoまで歩き続けることもできます。",
 "Comida y cultura": "食と文化",

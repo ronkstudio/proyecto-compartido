@@ -152,7 +152,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "San Marco y Castello": "San Marco e Castello",
 "Cannaregio, Rialto y Dorsoduro": "Cannaregio, Rialto e Dorsoduro",
 "Máscaras, desfiles y fiestas por toda la ciudad.": "Máscaras, desfiles e festas por toda a cidade.",
-"San Marcos": "São Marcos",
 "Fiesta del patrono; la costumbre es regalar un pimpollo de rosa.": "Festa do padroeiro; o costume é presentear um botão de rosa.",
 "El domingo de la Ascensión": "O domingo da Ascensão",
 "Festa della Sensa": "Festa della Sensa",

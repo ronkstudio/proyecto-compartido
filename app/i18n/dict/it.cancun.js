@@ -358,7 +358,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Ciudad colonial de Yucatán, buena base para Chichén Itzá y cenotes.": "Città coloniale dello Yucatán, buona base per Chichén Itzá e i cenote.",
 "La plaza principal es el punto de partida.": "La piazza principale è il punto di partenza.",
 "La ciudad amarilla de Yucatán, con convento y pirámides.": "La città gialla dello Yucatán, con convento e piramidi.",
-"Queda lejos: salí muy temprano.": "È lontano: parti molto presto.",
 "La capital de Yucatán, con centro histórico y mucha comida regional.": "La capitale dello Yucatán, con centro storico e tanta cucina regionale.",
 "Mejor para dos días que para uno.": "Meglio due giorni che uno.",
 "Pueblo de pescadores en una reserva con flamencos y paseos en lancha.": "Villaggio di pescatori in una riserva con fenicotteri e gite in barca.",

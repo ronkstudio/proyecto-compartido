@@ -554,7 +554,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Recorrido con escenas a tamaño real de las culturas del Perú.": "Percurso com cenas em tamanho real das culturas do Peru.",
 "Entretiene a chicos y grandes.": "Diverte crianças e adultos.",
 "Piletas termales sencillas del valle.": "Piscinas termais simples do vale.",
-"Llevá toalla.": "Leve toalha.",
 "Aguas termales en el Valle Sagrado.": "Águas termais no Vale Sagrado.",
 "Preguntá cómo llegar en Calca.": "Pergunte em Calca como chegar.",
 "Caminatas y visitas": "Caminhadas e visitas",

@@ -529,7 +529,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "La mejor foto de la Perla Oriental sale desde acá.": "東方明珠のベストショットはここから撮れます。",
 "Cantina mexicana en la zona de la antigua Concesión.": "旧租界エリアにあるメキシコ料理の店。",
 "Buena para cambiar de sabores.": "味を変えたいときにおすすめ。",
-"Pedí pan naan para acompañar.": "ナンを一緒に注文しましょう。",
 "Un local sencillo con heladeras llenas de cervezas para elegir.": "冷蔵庫に並ぶたくさんのビールから選べる素朴な店。",
 "Tomás ahí mismo, en mesas simples.": "その場の簡素なテーブルで飲めます。",
 "Bar informal de tragos y cervezas, muy concurrido.": "カクテルやビールを楽しめる、にぎやかなカジュアルバー。",

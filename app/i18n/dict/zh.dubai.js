@@ -173,7 +173,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "2 rascacielos o miradores": "2 座摩天大楼或观景台",
 "Rascacielos y miradores": "摩天大楼与观景台",
 "Una playa o paseo de la costa": "一处海滩或海滨步道",
-"Playas y costa": "海滩与海岸",
 "En abra": "乘坐 abra",
 "Un paseo en abra por el Creek": "乘坐 abra 游览 Creek",
 "Barcos, abras y buses acuáticos": "船、abra 与水上巴士",

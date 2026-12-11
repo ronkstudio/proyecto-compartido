@@ -173,7 +173,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "2 rascacielos o miradores": "2 Wolkenkratzer oder Aussichtspunkte",
 "Rascacielos y miradores": "Wolkenkratzer und Aussichtspunkte",
 "Una playa o paseo de la costa": "Ein Strand oder eine Küstenpromenade",
-"Playas y costa": "Strände und Küste",
 "En abra": "Mit dem Abra",
 "Un paseo en abra por el Creek": "Eine Abra-Fahrt auf dem Creek",
 "Barcos, abras y buses acuáticos": "Boote, Abras und Wasserbusse",

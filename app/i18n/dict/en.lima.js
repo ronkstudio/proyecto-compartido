@@ -327,7 +327,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Sacá el boleto en el puesto del parque.": "Buy your ticket at the stand in the park.",
 "Paseos en bicicleta por Miraflores, Barranco y San Isidro.": "Bike rides through Miraflores, Barranco and San Isidro.",
 "Un paseo corto en trencito desde el parque de Barranco.": "A short ride on a little train from Barranco's park.",
-"Va bien con chicos.": "Works well with kids.",
 "Caminata libre por los parques sobre el acantilado.": "A free stroll through the clifftop parks.",
 "De Miraflores se puede seguir hasta Barranco.": "From Miraflores you can carry on to Barranco.",
 "Comida y cultura": "Food and culture",

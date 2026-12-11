@@ -554,7 +554,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Recorrido con escenas a tamaño real de las culturas del Perú.": "A tour with life-size scenes of the cultures of Peru.",
 "Entretiene a chicos y grandes.": "Fun for children and adults alike.",
 "Piletas termales sencillas del valle.": "Simple thermal pools in the valley.",
-"Llevá toalla.": "Bring a towel.",
 "Aguas termales en el Valle Sagrado.": "Hot springs in the Sacred Valley.",
 "Preguntá cómo llegar en Calca.": "Ask in Calca how to get there.",
 "Caminatas y visitas": "Walks and visits",

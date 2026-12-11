@@ -610,7 +610,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Senderos de selva muy cuidados al lado del centro.": "Very well-kept jungle trails right next to the centre.",
 "La selva que queda en pleno centro, al pie de la torre, con pasarelas en altura.": "The jungle that survives right downtown, at the foot of the tower, with elevated walkways.",
 "Con lluvia las pasarelas pueden cerrar.": "The walkways may close when it rains.",
-"puentes colgantes": "suspension bridges",
 "El cerro preferido para andar en bici de montaña y caminar entre árboles.": "The favourite hill for mountain biking and walking among the trees.",
 "Andá de día y con compañía.": "Go in daylight and with company.",
 "Golf y aventura": "Golf and adventure",

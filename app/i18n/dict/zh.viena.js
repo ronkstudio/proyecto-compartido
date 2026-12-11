@@ -722,7 +722,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Teatro junto al MuseumsQuartier.": "MuseumsQuartier旁的剧院。",
 "Su bar es un buen lugar.": "它的酒吧是个好去处。",
 "El teatro más antiguo en actividad de la ciudad.": "市内现存仍在运营的最古老剧院。",
-"teatro histórico": "历史剧院",
 "La casa de los grandes musicales.": "大型音乐剧的殿堂。",
 "Sala enorme de los años sesenta.": "20世纪60年代的超大场馆。",
 "sala años 60": "60年代场馆",

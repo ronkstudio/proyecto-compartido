@@ -722,7 +722,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Teatro junto al MuseumsQuartier.": "MuseumsQuartier隣の劇場。",
 "Su bar es un buen lugar.": "併設のバーはおすすめ。",
 "El teatro más antiguo en actividad de la ciudad.": "市内で現役最古の劇場。",
-"teatro histórico": "歴史ある劇場",
 "La casa de los grandes musicales.": "大型ミュージカルの本拠地。",
 "Sala enorme de los años sesenta.": "1960年代の巨大ホール。",
 "sala años 60": "60年代のホール",

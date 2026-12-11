@@ -415,7 +415,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Ideal para ver un partido.": "Ideal, um ein Spiel zu schauen.",
 "Elídio Bar, Rua Isabel Dias 57, São Paulo": "Elídio Bar, Rua Isabel Dias 57, São Paulo",
 "Un pub típico alemán con una de las mejores cervezas de la ciudad.": "Ein typisch deutscher Pub mit einem der besten Biere der Stadt.",
-"Probá la cerveza de la casa.": "Probier das Hausbier.",
 "Un club de música electrónica en el corazón de la calle de la noche paulista.": "Ein Club für elektronische Musik im Herzen der Nachtmeile von São Paulo.",
 "Se llena de madrugada.": "Es füllt sich in den frühen Morgenstunden.",
 "Mezcla de restaurante, karaoke y snooker, repleto los jueves y viernes.": "Eine Mischung aus Restaurant, Karaoke und Snooker, donnerstags und freitags brechend voll.",

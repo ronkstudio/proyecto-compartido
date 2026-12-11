@@ -554,7 +554,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Recorrido con escenas a tamaño real de las culturas del Perú.": "ペルーの諸文化を実物大の場面で巡る展示。",
 "Entretiene a chicos y grandes.": "子どもも大人も楽しめます。",
 "Piletas termales sencillas del valle.": "谷にある素朴な温泉プール。",
-"Llevá toalla.": "タオルを持参しましょう。",
 "Aguas termales en el Valle Sagrado.": "聖なる谷の温泉。",
 "Preguntá cómo llegar en Calca.": "行き方はカルカで尋ねてください。",
 "Caminatas y visitas": "散策と見学",

@@ -1035,7 +1035,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Tiene una pileta chica en la terraza.": "It has a small rooftop pool.",
 "Bien ubicado entre los parques y Palermo Soho.": "Well placed between the parks and Palermo Soho.",
 "Algunos días hay funciones a precio popular.": "On some days there are performances at reduced prices.",
-"Mirá la cartelera de la semana.": "Check the week's listings.",
 "Recitales y musicales grandes.": "Big concerts and musicals.",
 "Buen lugar para decidir a último momento qué ver.": "A good place to decide at the last minute what to see.",
 "Entradas más baratas que en las cadenas.": "Cheaper tickets than at the chains.",

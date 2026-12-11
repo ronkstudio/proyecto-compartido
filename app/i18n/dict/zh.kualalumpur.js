@@ -610,7 +610,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Senderos de selva muy cuidados al lado del centro.": "紧邻市中心、维护得很好的雨林步道。",
 "La selva que queda en pleno centro, al pie de la torre, con pasarelas en altura.": "市中心仅存的雨林，位于塔脚下，设有高空步道。",
 "Con lluvia las pasarelas pueden cerrar.": "下雨时高空步道可能关闭。",
-"puentes colgantes": "吊桥",
 "El cerro preferido para andar en bici de montaña y caminar entre árboles.": "最受欢迎的山地骑行和林间徒步小山。",
 "Andá de día y con compañía.": "请在白天结伴前往。",
 "Golf y aventura": "高尔夫与冒险",
