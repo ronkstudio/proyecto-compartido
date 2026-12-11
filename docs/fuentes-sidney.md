@@ -5,7 +5,7 @@ Leídas el 11/12/2026.
 - **Lugares y ubicaciones:** OpenStreetMap (Overpass y Nominatim): existencia, coordenadas y direcciones. Datos © colaboradores de OpenStreetMap (ODbL). Algunas coordenadas salen de Wikivoyage.
 - **Qué es cada lugar:** Wikivoyage en inglés: Sydney y sus páginas de City Centre, The Rocks, Darling Harbour, Darlinghurst, Kings Cross, Surry Hills, Newtown, Glebe, Inner West, Manly, Mosman, North Shore, Northern Beaches y Parramatta, además de Blue Mountains, Katoomba, Hunter Valley, Port Stephens, Royal National Park y Wollongong (CC BY-SA).
 - **Webs oficiales abiertas:** skydive.com.au (salto en Wollongong), balloonaloft.com (globo en Camden y su punto de encuentro), sydneybysail.com (velero, amarra en Darling Harbour), theatreroyalsydney.com.
-- **Consulados:** OpenStreetMap (`office=diplomatic`). Chile: web del Consulado General (chile.gob.cl/sydney). México no figura con consulado en Sídney: va la sección consular de la embajada en Canberra (embamex.sre.gob.mx/australia).
+- **Consulados:** OpenStreetMap (`office=diplomatic`). Chile: la dirección sale de una búsqueda sobre la web del Consulado General (chile.gob.cl/sydney), que no se abrió; el punto en el mapa es el del edificio (44 Market Street), tomado del consulado de Argentina. México no figura con consulado en Sídney: va la sección consular de la embajada en Canberra (embamex.sre.gob.mx/australia).
 - **Apps:** número del App Store por la búsqueda de iTunes y ficha de Google Play comprobada.
 
 ## Límites
