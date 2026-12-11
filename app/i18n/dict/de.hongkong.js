@@ -194,7 +194,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un mes de música, danza y teatro de varios países.": "Ein Monat Musik, Tanz und Theater aus verschiedenen Ländern.",
 "Hong Kong Sevens": "Hong Kong Sevens",
 "El gran torneo de rugby de siete. Las entradas vuelan: comprá con mucho tiempo.": "Das große Siebener-Rugby-Turnier. Die Tickets sind schnell weg: früh kaufen.",
-"Festival Internacional de Cine": "Internationales Filmfestival",
 "Tres semanas de funciones en distintos cines.": "Drei Wochen Vorführungen in verschiedenen Kinos.",
 "Fiesta de Tin Hau": "Tin-Hau-Fest",
 "Celebración de la diosa del mar en los templos de Tin Hau.": "Feier zu Ehren der Meeresgöttin in den Tin-Hau-Tempeln.",

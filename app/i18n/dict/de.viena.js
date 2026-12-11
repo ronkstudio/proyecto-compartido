@@ -487,7 +487,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "free tour": "Free Tour",
 "Paseos temáticos con guías habilitados, sobre historia, arte y barrios.": "Themenspaziergänge mit staatlich geprüften Guides zu Geschichte, Kunst und Vierteln.",
 "Elegí por tema en su agenda.": "Wähl im Programm nach Thema aus.",
-"guías oficiales": "offizielle Guides",
 "En barco, tranvía y coche": "Mit Schiff, Straßenbahn und Kutsche",
 "Con boleto común, los tranvías muestran casi todo el bulevar.": "Mit normalem Fahrschein sieht man von der Straßenbahn fast den ganzen Ring.",
 "Combiná los dos para dar la vuelta.": "Kombinier beide für die ganze Runde.",

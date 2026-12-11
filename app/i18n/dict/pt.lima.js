@@ -272,7 +272,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Probá las pastas.": "Prove as massas.",
 "Comida de Medio Oriente en Miraflores.": "Comida do Oriente Médio em Miraflores.",
 "Sirve para variar un día.": "Serve para variar um dia.",
-"medio oriente": "oriente médio",
 "Parrilla y vinos en San Isidro.": "Churrasco e vinhos em San Isidro.",
 "Compartí un corte grande.": "Compartilhe um corte grande.",
 "Café frente al parque Kennedy.": "Café em frente ao parque Kennedy.",

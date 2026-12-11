@@ -149,7 +149,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Comprar la entrada de Machu Picchu y el tren con anticipación": "提前购买马丘比丘门票和火车票",
 "Consultar a un médico si tenés dudas por la altura": "如对高原环境有疑虑，请咨询医生",
 "Descansar el primer día por la altura": "因海拔高，第一天要休息",
-"Acordar el precio del taxi antes de subir": "上车前先谈好出租车价格",
 "Plaza de Armas y San Blas": "武器广场与圣布拉斯区",
 "San Pedro y El Sol": "圣佩德罗与太阳大道",
 "Las alturas del Cusco": "库斯科高处",

@@ -59,7 +59,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Río en 1 día": "Rio in 1 giorno",
 "Lo más temprano posible, antes de que se nuble.": "Il prima possibile, prima che si annuvoli.",
 "Un café en la confitería de 1894.": "Un caffè nella pasticceria del 1894.",
-"Subí para el atardecer.": "Sali per il tramonto.",
 "Una caipirinha en un quiosco de la playa.": "Una caipirinha in un chiosco sulla spiaggia.",
 "El atardecer más aplaudido de Río.": "Il tramonto più applaudito di Rio.",
 "Chopp y bolinhos en Leblon.": "Chopp e bolinhos a Leblon.",

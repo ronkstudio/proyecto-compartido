@@ -59,7 +59,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Río en 1 día": "里约一日游",
 "Lo más temprano posible, antes de que se nuble.": "尽早去，趁还没起云。",
 "Un café en la confitería de 1894.": "在1894年开业的甜品店喝杯咖啡。",
-"Subí para el atardecer.": "上去看日落。",
 "Una caipirinha en un quiosco de la playa.": "在海滩小亭来一杯凯匹林纳。",
 "El atardecer más aplaudido de Río.": "里约最受掌声欢迎的日落。",
 "Chopp y bolinhos en Leblon.": "在莱布伦喝生啤配炸丸子。",

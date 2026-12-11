@@ -17,7 +17,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Más barato, sin playa a pie.": "价格更低，但步行到不了海滩。",
 "Isla tranquila": "宁静海岛",
 "Playas calmas y calles de pueblo, a un viaje corto en ferry.": "平静的海滩和小镇街道，乘渡轮很快就到。",
-"Para descansar lejos del ruido.": "适合远离喧嚣、放松休息。",
 "Plaza frente al mar y un arrecife protegido, al sur del aeropuerto.": "临海广场和受保护的珊瑚礁，位于机场以南。",
 "Tranquilo y relajado.": "安静悠闲。",
 "Fuera de Cancún": "坎昆周边",

@@ -149,7 +149,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Comprar la entrada de Machu Picchu y el tren con anticipación": "マチュピチュの入場券と列車は早めに購入する",
 "Consultar a un médico si tenés dudas por la altura": "高地に不安があれば医師に相談する",
 "Descansar el primer día por la altura": "高地なので初日は休む",
-"Acordar el precio del taxi antes de subir": "タクシー料金は乗る前に決める",
 "Plaza de Armas y San Blas": "アルマス広場とサン・ブラス",
 "San Pedro y El Sol": "サン・ペドロとエル・ソル通り",
 "Las alturas del Cusco": "クスコの高台",

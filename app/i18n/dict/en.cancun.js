@@ -17,7 +17,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Más barato, sin playa a pie.": "Cheaper, with no beach within walking distance.",
 "Isla tranquila": "A quiet island",
 "Playas calmas y calles de pueblo, a un viaje corto en ferry.": "Calm beaches and small-town streets, a short ferry ride away.",
-"Para descansar lejos del ruido.": "For resting away from the noise.",
 "Plaza frente al mar y un arrecife protegido, al sur del aeropuerto.": "A seafront square and a protected reef, south of the airport.",
 "Tranquilo y relajado.": "Quiet and relaxed.",
 "Fuera de Cancún": "Outside Cancún",

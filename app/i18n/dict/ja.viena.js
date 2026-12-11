@@ -487,7 +487,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "free tour": "フリーツアー",
 "Paseos temáticos con guías habilitados, sobre historia, arte y barrios.": "歴史・芸術・地区をテーマにした公認ガイドの散策。",
 "Elegí por tema en su agenda.": "日程表からテーマで選ぼう。",
-"guías oficiales": "公認ガイド",
 "En barco, tranvía y coche": "船・路面電車・馬車で",
 "Con boleto común, los tranvías muestran casi todo el bulevar.": "普通乗車券の路面電車で大通りのほぼ全体が見られます。",
 "Combiná los dos para dar la vuelta.": "2路線を組み合わせれば一周できます。",
