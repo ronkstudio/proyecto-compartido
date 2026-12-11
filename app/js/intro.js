@@ -382,6 +382,18 @@
       s += '<g class="a-pop" style="' + D(.75) + '"><ellipse cx="200" cy="270" rx="30" ry="20" fill="#3f8f5f" stroke="#e9f5f4" stroke-width="2"/><circle cx="238" cy="266" r="10" fill="#6fbf86"/><path d="M180 255l-24 -12M216 255l22 -16M180 285l-22 10M216 285l20 12" stroke="#6fbf86" stroke-width="9" stroke-linecap="round"/><path d="M188 262l12 -6 12 6v14l-12 6 -12 -6Z" fill="none" stroke="#cdeed8" stroke-width="2"/></g>';
       return s;
     },
+    /* Shanghái (tarjeta #399): la luna, los rascacielos de Lujiazui con la Perla Oriental, el río y un barco con luces. */
+    shanghai: () => {
+      let s = '<circle class="a-amanece" style="' + D(0) + '" cx="86" cy="70" r="28" fill="#f7e9ef" opacity=".95"/>';
+      s += '<g class="a-sube" style="' + D(.15) + '">' + [[34, 168, 34], [74, 140, 28], [150, 186, 32], [316, 150, 30], [352, 178, 36]].map(b => '<path d="M' + b[0] + ' 246V' + b[1] + 'h' + b[2] + 'V246Z" fill="#12333d"/>').join("") + '</g>';
+      s += '<g class="a-sube" style="' + D(.3) + '"><path d="M204 246C196 180 200 100 216 44C226 38 236 42 238 48C228 104 232 180 244 246Z" fill="#7fb8b4"/><path d="M214 70q16 -8 20 -2M208 120q16 -8 24 -2M205 170q18 -8 30 -2" stroke="#e9f5f3" stroke-width="3" fill="none"/></g>';
+      s += '<g class="a-sube" style="' + D(.4) + '"><path d="M262 246L268 96L282 78L296 96L302 246Z" fill="#4e8f93"/><path d="M274 98h16v22q-8 8 -16 0Z" fill="#081416"/></g>';
+      s += '<g class="a-sube" style="' + D(.5) + '" stroke="#e9f5f3" stroke-width="4" fill="none"><path d="M124 40V246M108 246L124 196L140 246"/></g>';
+      s += '<g class="a-pop" style="' + D(.7) + '" fill="#e0558c" stroke="#fbd9e8" stroke-width="2"><circle cx="124" cy="190" r="22"/><circle cx="124" cy="112" r="16"/><circle cx="124" cy="62" r="7"/></g>';
+      s += '<g class="a-agua" style="' + D(.4) + '" fill="none" stroke="#6fd8cc" stroke-width="4" stroke-linecap="round"><path d="M-40 260q20-10 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0"/><path d="M-20 296q20-10 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0"/></g>';
+      s += '<g class="a-pop" style="' + D(.85) + '"><path d="M150 272H268L252 290H168Z" fill="#8c2c5c"/><path d="M174 272V260H244V272Z" fill="#f7e9ef"/>' + [186, 204, 222].map(x => '<rect x="' + x + '" y="263" width="8" height="6" fill="#0b6660"/>').join("") + '</g>';
+      return s;
+    },
     /* Los Ángeles (tarjeta #397): el sol del atardecer, reflectores, las colinas con el cartel, palmeras altas y una estrella de la fama. */
     losangeles: () => {
       let s = '<circle class="a-amanece" style="' + D(0) + '" cx="200" cy="128" r="66" fill="#ff8f6b" opacity=".95"/>';
@@ -430,6 +442,7 @@
 
   /* Figuras que salen al tocar la portada. */
   const FIG = {
+    shanghai: '<path d="M10 0V19" stroke="#e9f5f3" stroke-width="1.6"/><circle cx="10" cy="14" r="4.6" fill="#e0558c" stroke="#fff" stroke-width=".6"/><circle cx="10" cy="6.5" r="3" fill="#e0558c" stroke="#fff" stroke-width=".6"/><path d="M5 20l5-4 5 4" fill="none" stroke="#e9f5f3" stroke-width="1.4"/>',
     losangeles: '<path d="M10 0l2.4 7h7.4l-6 4.4 2.3 7.1L10 14l-6.1 4.5 2.3-7.1-6-4.4h7.4z" fill="#ff8aa0" stroke="#fff" stroke-width=".6"/>',
     miami: '<path d="M7 19v-6M7 19l2-4" stroke="#ff6f9c" stroke-width="1.4" fill="none"/><ellipse cx="8" cy="11" rx="5.5" ry="3.8" fill="#ff6f9c"/><path d="M11 10q6-1 2-5t3-3" stroke="#ff6f9c" stroke-width="2" fill="none" stroke-linecap="round"/><circle cx="16" cy="3" r="2" fill="#ff6f9c" stroke="#fff" stroke-width=".5"/>',
     caba: '<circle cx="10" cy="10" r="6" fill="#f0c45a"/><g stroke="#f0c45a" stroke-width="2"><path d="M10 0v3M10 17v3M0 10h3M17 10h3"/></g>',
@@ -492,7 +505,7 @@
     cancun: '<ellipse cx="11" cy="12" rx="7" ry="6" fill="#3f8f5f" stroke="#0b3b2a" stroke-width=".9"/><circle cx="19" cy="11" r="2.600" fill="#6fbf86" stroke="#0b3b2a" stroke-width=".8"/><path d="M6 8L2 5M15 7l3-3M6 16l-4 3M15 17l3 3" stroke="#3f8f5f" stroke-width="2.400" stroke-linecap="round"/><path d="M8 10l3-2 3 2v4l-3 2-3-2Z" fill="none" stroke="#cdeed8" stroke-width=".8"/>'
   };
   /* Cómo se mueven: "cae" (con gravedad, como monedas tiradas), "sube" (como burbujas) o "explota" (para todos lados). */
-  const MOV = { losangeles: "explota", budapest: "sube", cancun: "sube", roma: "cae", rio: "sube", amsterdam: "cae", paris: "explota", madrid: "explota", berlin: "explota", caba: "explota", barcelona: "explota", bogota: "explota", lisboa: "cae", tokio: "cae", pekin: "sube", londres: "sube", bangkok: "explota", nuevayork: "cae", estambul: "cae", dubai: "explota", singapur: "explota", seul: "sube", cdmx: "cae", hongkong: "cae", milan: "sube", kualalumpur: "cae", praga: "sube", viena: "sube", santiago: "cae", lima: "cae", montevideo: "sube", miami: "sube", florencia: "sube", venecia: "sube", atenas: "cae", osaka: "cae", sanpablo: "sube" };
+  const MOV = { shanghai: "sube", losangeles: "explota", budapest: "sube", cancun: "sube", roma: "cae", rio: "sube", amsterdam: "cae", paris: "explota", madrid: "explota", berlin: "explota", caba: "explota", barcelona: "explota", bogota: "explota", lisboa: "cae", tokio: "cae", pekin: "sube", londres: "sube", bangkok: "explota", nuevayork: "cae", estambul: "cae", dubai: "explota", singapur: "explota", seul: "sube", cdmx: "cae", hongkong: "cae", milan: "sube", kualalumpur: "cae", praga: "sube", viena: "sube", santiago: "cae", lima: "cae", montevideo: "sube", miami: "sube", florencia: "sube", venecia: "sube", atenas: "cae", osaka: "cae", sanpablo: "sube" };
 
   const nombreCiudad = id => {
     const c = (window.GUIA_CIUDADES || []).find(x => x.id === id);

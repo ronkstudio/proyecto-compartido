@@ -61,7 +61,7 @@ window.GUIA_CIUDADES = [
     files: ["budapest", "budapest-coords", "budapest-extra", "budapest-zones", "budapest-lugares", "budapest-hoy", "budapest-local"] },
   { id: "losangeles", name: "Los Ángeles", country: "Estados Unidos", flag: "🇺🇸", letra: "Righteous",
     files: ["losangeles", "losangeles-coords", "losangeles-extra", "losangeles-zones", "losangeles-lugares", "losangeles-hoy", "losangeles-local"] },
-  { id: "shanghai", name: "Shanghái", country: "China", flag: "🇨🇳", letra: "Poiret+One",
+  { id: "shanghai", name: "Shanghái", country: "China", flag: "🇨🇳", letra: "Federo",
     files: ["shanghai", "shanghai-coords", "shanghai-extra", "shanghai-zones", "shanghai-lugares", "shanghai-hoy", "shanghai-local"] },
   { id: "santiago", name: "Santiago de Chile", country: "Chile", flag: "🇨🇱", letra: "Domine:wght@600;700",
     files: ["santiago", "santiago-coords", "santiago-extra", "santiago-zones", "santiago-lugares", "santiago-hoy", "santiago-local"] },
