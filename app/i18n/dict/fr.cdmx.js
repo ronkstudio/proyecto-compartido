@@ -387,7 +387,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Autódromo del oriente de la ciudad, construido en 1959.": "Circuit automobile de l'est de la ville, construit en 1959.",
 "Las entradas de las grandes carreras se agotan con meses de anticipación.": "Les billets des grandes courses sont épuisés des mois à l'avance.",
 "Recinto de pelota vasca inaugurado en 1929, frente al Monumento a la Revolución.": "Salle de pelote basque inaugurée en 1929, face au Monumento a la Revolución.",
-"Mirá la cartelera antes de ir.": "Consultez le programme avant d'y aller.",
 "jai alai": "jai alai",
 "pelota vasca": "pelote basque",
 "El estadio de la UNAM en Ciudad Universitaria.": "Le stade de l'UNAM à Ciudad Universitaria.",

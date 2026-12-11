@@ -575,7 +575,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un centro comercial con 291 tiendas, en el barrio de İstinye.": "Um shopping com 291 lojas, no bairro de İstinye.",
 "Es grande y queda lejos del casco antiguo.": "É grande e fica longe da cidade velha.",
 "Un moderno centro comercial en Şişli.": "Um shopping moderno em Şişli.",
-"Se llega en metro.": "Chega-se de metrô.",
 "Un centro comercial del barrio de Etiler, en Beşiktaş.": "Um shopping do bairro de Etiler, em Beşiktaş.",
 "Es un centro comercial clásico de la ciudad.": "É um shopping clássico da cidade.",
 "Una calle comercial de Estambul, cerca del Gran Bazar.": "Uma rua comercial de Istambul, perto do Grande Bazar.",

@@ -654,7 +654,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Los monumentos de Francia en miniatura, al aire libre.": "露天微缩版法国名胜。",
 "Mejor en día de sol: casi todo es al aire libre.": "晴天去最好：几乎都在户外。",
 "Parque de diversiones en medio de un desierto de arena, con temática del Lejano Oeste.": "位于沙漠中的游乐园，以美国西部为主题。",
-"Ideal con chicos chicos.": "适合带小小孩。",
 "Un gran bosque con rocas de arenisca famosas para la escalada y senderos para caminar.": "一大片森林，砂岩巨石以攀岩闻名，还有步道。",
 "Combinalo con el castillo de Fontainebleau.": "可以和枫丹白露宫一起安排。",
 "Un parque con un castillo y jardines de Le Nôtre, famoso por los cerezos en flor en primavera.": "有城堡和勒诺特尔花园的公园，以春天的樱花闻名。",

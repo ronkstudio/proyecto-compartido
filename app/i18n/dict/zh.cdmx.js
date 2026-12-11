@@ -387,7 +387,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Autódromo del oriente de la ciudad, construido en 1959.": "城东的赛车场，建于1959年。",
 "Las entradas de las grandes carreras se agotan con meses de anticipación.": "大型赛事的门票会提前数月售罄。",
 "Recinto de pelota vasca inaugurado en 1929, frente al Monumento a la Revolución.": "1929年启用的巴斯克回力球场馆，正对革命纪念碑（Monumento a la Revolución）。",
-"Mirá la cartelera antes de ir.": "前往前查看节目安排。",
 "jai alai": "回力球（jai alai）",
 "pelota vasca": "巴斯克回力球",
 "El estadio de la UNAM en Ciudad Universitaria.": "UNAM 位于大学城（Ciudad Universitaria）的体育场。",

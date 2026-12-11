@@ -270,7 +270,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Restaurante y café de cocina peruana.": "供应秘鲁菜的餐厅兼咖啡馆。",
 "Sirve a cualquier hora del día.": "全天任何时段都适合。",
 "Un clásico de la cocina peruana tradicional.": "传统秘鲁菜的经典老店。",
-"Reservá si vas de noche.": "晚上去请预订。",
 "Cocina peruana con aire mediterráneo.": "带有地中海风味的秘鲁菜。",
 "Buen lugar para una cena tranquila.": "适合安静地享用晚餐。",
 "Un restaurante criollo muy querido en Pueblo Libre.": "Pueblo Libre一家深受喜爱的克里奥尔餐厅。",

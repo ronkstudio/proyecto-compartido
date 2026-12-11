@@ -516,7 +516,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Hotel de diseño cerca de Chow Kit.": "チョウキット近くのデザインホテル。",
 "Queda cerca del monorriel Medan Tuanku.": "モノレールのメダン・トゥアンク駅の近くです。",
 "Hotel con vistas a las Petronas, junto al centro de convenciones.": "ペトロナスタワーを望むホテル。コンベンションセンターの隣です。",
-"vista a las torres": "タワービュー",
 "Hotel moderno pegado a KL Sentral.": "KLセントラル駅に隣接するモダンなホテル。",
 "Cómodo para ir y venir del aeropuerto.": "空港との行き来に便利です。",
 "Un hotel histórico en Bukit Bintang.": "ブキッ・ビンタンにある歴史あるホテル。",

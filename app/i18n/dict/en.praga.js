@@ -656,7 +656,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Pileta cubierta en Žižkov.": "Indoor pool in Žižkov.",
 "Llevá candado para el vestuario.": "Bring a padlock for the changing room.",
 "Baños en tinas de madera con ingredientes de cerveza.": "Baths in wooden tubs with beer ingredients.",
-"Hay que reservar.": "Booking required.",
 "Senderos planos para correr, patinar o andar en bici.": "Flat paths for running, skating or cycling.",
 "Compartís el camino con paseantes.": "You share the path with walkers.",
 "El camino junto al Moldava, hacia el sur.": "The path along the Vltava, heading south.",

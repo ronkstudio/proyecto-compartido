@@ -387,7 +387,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Autódromo del oriente de la ciudad, construido en 1959.": "1959年建設の市東部にあるサーキット。",
 "Las entradas de las grandes carreras se agotan con meses de anticipación.": "大きなレースのチケットは数か月前に売り切れます。",
 "Recinto de pelota vasca inaugurado en 1929, frente al Monumento a la Revolución.": "1929年開場のバスク・ペロタ競技場。革命記念塔（Monumento a la Revolución）の向かいにあります。",
-"Mirá la cartelera antes de ir.": "行く前にスケジュールを確認しましょう。",
 "jai alai": "ハイアライ",
 "pelota vasca": "バスク・ペロタ",
 "El estadio de la UNAM en Ciudad Universitaria.": "大学都市（Ciudad Universitaria）にあるUNAMのスタジアム。",

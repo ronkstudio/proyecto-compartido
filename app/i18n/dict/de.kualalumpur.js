@@ -516,7 +516,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Hotel de diseño cerca de Chow Kit.": "Designhotel in der Nähe von Chow Kit.",
 "Queda cerca del monorriel Medan Tuanku.": "Es liegt nahe der Monorail-Station Medan Tuanku.",
 "Hotel con vistas a las Petronas, junto al centro de convenciones.": "Hotel mit Blick auf die Petronas Towers, neben dem Kongresszentrum.",
-"vista a las torres": "Blick auf die Türme",
 "Hotel moderno pegado a KL Sentral.": "Modernes Hotel direkt an KL Sentral.",
 "Cómodo para ir y venir del aeropuerto.": "Praktisch für die Fahrt vom und zum Flughafen.",
 "Un hotel histórico en Bukit Bintang.": "Ein historisches Hotel in Bukit Bintang.",

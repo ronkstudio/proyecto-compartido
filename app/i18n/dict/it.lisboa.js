@@ -311,7 +311,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "La historia del fado, la música de Lisboa, con guitarras, discos y grabaciones para escuchar.": "La storia del fado, la musica di Lisbona, con chitarre, dischi e registrazioni da ascoltare.",
 "Ideal antes de ir a una casa de fado a la noche.": "Ideale prima di andare in una casa di fado la sera.",
 "Una de las colecciones de carruajes reales más importantes del mundo.": "Una delle collezioni di carrozze reali più importanti al mondo.",
-"Gusta mucho a los chicos.": "Ai bambini piace molto.",
 "La vieja cárcel política de la dictadura, hoy museo de la resistencia y la Revolución de los Claveles.": "La vecchia prigione politica della dittatura, oggi museo della resistenza e della Rivoluzione dei Garofani.",
 "Arriba tiene una terraza con vista a la Sé.": "In cima c'è una terrazza con vista sulla Sé.",
 "El mirador más alto de la ciudad, con el castillo, la Baixa y el río a tus pies.": "Il belvedere più alto della città, con il castello, la Baixa e il fiume ai tuoi piedi.",

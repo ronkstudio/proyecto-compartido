@@ -575,7 +575,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un centro comercial con 291 tiendas, en el barrio de İstinye.": "位于伊斯蒂涅街区的购物中心，共有291家商店。",
 "Es grande y queda lejos del casco antiguo.": "规模很大，离老城区很远。",
 "Un moderno centro comercial en Şişli.": "位于希什利的现代购物中心。",
-"Se llega en metro.": "乘地铁可到。",
 "Un centro comercial del barrio de Etiler, en Beşiktaş.": "位于贝西克塔什埃蒂勒街区的购物中心。",
 "Es un centro comercial clásico de la ciudad.": "这是城中的一座经典购物中心。",
 "Una calle comercial de Estambul, cerca del Gran Bazar.": "伊斯坦布尔的一条商业街，靠近大巴扎。",

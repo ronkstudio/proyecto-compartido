@@ -351,7 +351,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "La peatonal iluminada, para caminar antes de entrar a un bar.": "La via pedonale illuminata, per passeggiare prima di entrare in un bar.",
 "Quedate en las calles con movimiento.": "Resta nelle strade frequentate.",
 "La rambla donde la gente se junta con el mate cuando cae el sol.": "La rambla dove la gente si ritrova con il mate al calar del sole.",
-"Llevá abrigo.": "Porta qualcosa di pesante.",
 "La plaza del Entrevero, en pleno 18 de Julio.": "La Plaza del Entrevero, in piena 18 de Julio.",
 "Fijate si hay milonga al aire libre.": "Controlla se c'è una milonga all'aperto.",
 "Boliches, baile y casinos": "Discoteche, ballo e casinò",

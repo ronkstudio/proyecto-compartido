@@ -490,7 +490,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Cruzá en la barca desde la Plaza XV.": "プラサ・キンゼからフェリーで渡って。",
 "Una isla sin autos en la bahía, con calles de tierra, casonas y bicis.": "湾に浮かぶ車のない島。土の道、古い邸宅、自転車。",
 "Se llega en barca desde la Plaza XV.": "プラサ・キンゼからフェリーで行けます。",
-"Playas e islas": "ビーチと島",
 "Una isla sin autos con selva y playas paradisíacas como Lopes Mendes.": "森とロペス・メンデスのような楽園のビーチがある車のない島。",
 "Quedate al menos dos noches.": "最低2泊を。",
 "Una península con más de veinte playas, la Rua das Pedras y vida nocturna.": "20以上のビーチ、ルア・ダス・ペドラス、ナイトライフのある半島。",

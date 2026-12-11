@@ -351,7 +351,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "La peatonal iluminada, para caminar antes de entrar a un bar.": "灯火通明的步行街，进酒吧前可以逛一逛。",
 "Quedate en las calles con movimiento.": "请走人流较多的街道。",
 "La rambla donde la gente se junta con el mate cuando cae el sol.": "日落时分人们带着马黛茶聚集的滨海大道。",
-"Llevá abrigo.": "带件保暖外套。",
 "La plaza del Entrevero, en pleno 18 de Julio.": "位于18 de Julio大街中段的Plaza del Entrevero。",
 "Fijate si hay milonga al aire libre.": "留意是否有露天探戈舞会。",
 "Boliches, baile y casinos": "夜店、舞蹈与赌场",

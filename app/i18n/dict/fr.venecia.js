@@ -64,7 +64,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Santa Lucia": "Santa Lucia",
 "La estación sobre el Gran Canal, con trenes a toda Italia. No confundir con Venezia Mestre, en tierra firme.": "La gare sur le Grand Canal, avec des trains pour toute l'Italie. À ne pas confondre avec Venezia Mestre, sur la terre ferme.",
 "Góndolas y taxis acuáticos": "Gondoles et bateaux-taxis",
-"Góndola": "Gondole",
 "Es un paseo, no un transporte: confirmá la tarifa y la duración antes de subir.": "C'est une balade, pas un moyen de transport : confirmez le tarif et la durée avant de monter.",
 "Taxi acuático": "Bateau-taxi",
 "Lanchas privadas, cómodas pero caras.": "Vedettes privées, confortables mais chères.",

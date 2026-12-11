@@ -311,7 +311,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "La historia del fado, la música de Lisboa, con guitarras, discos y grabaciones para escuchar.": "リスボンの音楽ファドの歴史。ギターやレコード、聴ける音源も。",
 "Ideal antes de ir a una casa de fado a la noche.": "夜にファドの店へ行く前にぴったり。",
 "Una de las colecciones de carruajes reales más importantes del mundo.": "世界有数の王室馬車コレクション。",
-"Gusta mucho a los chicos.": "子どもに大人気。",
 "La vieja cárcel política de la dictadura, hoy museo de la resistencia y la Revolución de los Claveles.": "独裁時代の政治犯収容所。今は抵抗運動とカーネーション革命の博物館。",
 "Arriba tiene una terraza con vista a la Sé.": "上にはセー大聖堂を望むテラス。",
 "El mirador más alto de la ciudad, con el castillo, la Baixa y el río a tus pies.": "市内でいちばん高い展望台。城、バイシャ、川が足元に広がります。",

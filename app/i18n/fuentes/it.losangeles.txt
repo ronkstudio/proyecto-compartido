@@ -1,0 +1,884 @@
+1|Los Angeles
+2|Cinema, musei, spiagge e quartieri
+3|Tacos, classici, cucine del mondo e caffè
+4|Studios, barche e passeggiate a piedi
+5|Disneyland, il deserto, la costa e i paesi vicini
+6|Ostelli, hotel storici e lusso
+7|Centri commerciali, mercati, negozi e supermercati
+8|Stadi, sport all'aperto e golf
+9|Teatri, cinema, comicità e attività con i bambini
+10|Hollywood
+11|Cinema e star
+12|La Walk of Fame, i cinema storici, i teatri e le colline con la scritta.
+13|Comodo in metro e vicino alle mete più richieste.
+14|Grattacieli, musei e mercati
+15|La Walt Disney Concert Hall, i musei, Little Tokyo, Grand Central Market e Olvera Street.
+16|Ben collegato; di sera conviene muoversi con le app.
+17|Santa Monica
+18|Molo e spiaggia
+19|Il molo, l'ampia spiaggia, l'area pedonale e gli hotel sul mare.
+20|La scelta di mare più comoda senza auto.
+21|Venice e Marina del Rey
+22|Spiaggia e arte
+23|Il lungomare con gli artisti, i canali, Abbot Kinney e le gite in barca nel porto turistico.
+24|Più informale; attenzione sul lungomare di notte.
+25|Beverly Hills e West Hollywood
+26|Lusso e vita notturna
+27|Rodeo Drive, le ville e il Sunset Strip con i suoi locali.
+28|Centrale per girare in auto; di solito è caro.
+29|Griffith e Silver Lake
+30|Colline e vita di quartiere
+31|L'osservatorio, il Griffith Park, Los Feliz, Silver Lake ed Echo Park.
+32|Atmosfera di quartiere; meglio auto o app.
+33|Mid-Wilshire e Koreatown
+34|Musei e cibo
+35|Il LACMA, il museo del cinema, il Farmers Market, The Grove e la cucina coreana.
+36|Al centro di tutto e più economico.
+37|Westside e Westwood
+38|Getty, UCLA e Culver City
+39|Il Getty, il campus universitario, gli studios di Culver City e gli stadi di Inglewood.
+40|Vicino all'aeroporto e alle spiagge.
+41|Burbank e la Valley
+42|Studi cinematografici
+43|Universal Studios, Warner Bros. e l'area pedonale di Burbank.
+44|Pratico se vai agli studios.
+45|Pasadena
+46|Giardini e arte
+47|Il centro storico, l'Huntington, il Norton Simon e il Rose Bowl.
+48|Tranquillo e alberato; la metro arriva in centro.
+49|Los Angeles in 1 giorno
+50|Una giornata di cinema
+51|Studios, star e museo del cinema.
+52|Prenota in anticipo l'orario di ingresso.
+53|Los Angeles gratis
+54|Long Beach – Pomona
+55|Long Beach, Watts Towers, il centro e Pasadena
+56|Union Station – North Hollywood
+57|Pershing Square, Koreatown, Hollywood e Universal City
+58|Norwalk – costa sud
+59|Collegamento con la zona dell'aeroporto
+60|Union Station – Wilshire
+61|Il centro, Koreatown e l'asse di Wilshire
+62|East Los Angeles – Santa Monica
+63|Little Tokyo, Exposition Park, Culver City e la spiaggia di Santa Monica
+64|Expo/Crenshaw – Redondo Beach
+65|Inglewood e la zona dell'aeroporto
+66|Carta TAP o contactless
+67|Sulla Metro si paga avvicinando una carta TAP, oppure una carta o un telefono contactless, ai lettori di stazioni e autobus.
+68|Tetto giornaliero
+69|Con la stessa carta c'è un massimo al giorno e alla settimana: dopo alcune corse pagate, le altre non vengono addebitate.
+70|10 dicembre 2026, dal sito ufficiale di Metro. Se qualcosa non coincide, fanno fede i cartelli nelle stazioni.
+71|Metro Rail
+72|Metropolitana e treni leggeri identificati da lettere, che collegano il centro con Hollywood, Santa Monica, Pasadena e Long Beach.
+73|Da Union Station partono Metrolink e Amtrak per Santa Barbara, Orange County e San Diego.
+74|Ci sono molte linee
+75|Sono di Metro e di altre aziende e arrivano dove il treno non va. Controlla nell'app quanto manca.
+76|Internazionale (LAX)
+77|C'è un bus gratuito tra i terminal e la stazione LAX/Metro Transit Center, e i bus LAX FlyAway per il centro e la Valley.
+78|Burbank, Long Beach e Ontario
+79|Ci sono altri aeroporti più piccoli: controlla qual è il tuo prima di prenotare il transfer.
+80|L'auto aiuta molto
+81|La città è enorme e il traffico è intenso: calcola sempre del tempo in più ed evita le ore di punta.
+82|Parcheggio
+83|In centro e al mare è caro. Leggi i cartelli in strada prima di lasciare l'auto.
+84|Informazioni comunali (non per emergenze)
+85|Skid Row, a est del centro, è una zona da evitare.
+86|L'acqua del mare è fredda e possono esserci correnti: fai il bagno dove ci sono i bagnini.
+87|Incendi e terremoti
+88|Nei giorni di vento secco possono scoppiare incendi sulle colline: segui gli avvisi ufficiali.
+89|In caso di terremoto, allontanati da vetri e oggetti che possono cadere e aspetta che passi.
+90|Controlla se la mancia è già inclusa nel conto prima di pagare.
+91|Molte persone parlano spagnolo oltre all'inglese.
+92|Le zone turistiche sono lontane tra loro: conviene organizzare ogni giornata per zona.
+93|Il clima è mite e piove poco. A inizio estate le mattine sulla costa sono spesso nuvolose.
+94|È alta stagione: lontano dal mare fa caldo e i parchi si riempiono.
+95|Inglese, con molto spagnolo.
+96|Fuori Los Angeles
+97|Passaporto di Los Angeles
+98|Segna i posti che conosci e guadagna timbri: cinema, spiagge, musei, tacos, belvedere…
+99|Notte fonda a Los Angeles
+100|🎸 Rock, bar e terrazze
+101|Cosa cerchi? Spiaggia, cinema, tacos, belvedere…
+102|Es.: Hollywood Boulevard, Santa Monica Pier, Griffith…
+103|Es.: Santa Monica, Hollywood, Downtown…
+104|Verso il centro (Union Station)
+105|Dall'aeroporto internazionale (LAX)
+106|Dall'aeroporto di Burbank
+107|Aeroporto LAX
+108|Metrolink
+109|Treni per le città dei dintorni
+110|Da LAX, un servizio gratuito ti porta alla stazione LAX/Metro Transit Center per prendere il treno.
+111|I bus LAX FlyAway vanno dai terminal a Union Station e alla Valley.
+112|Il traffico può essere molto intenso: parti con largo anticipo per tornare in aeroporto.
+113|Metro, autobus, auto e app
+114|Carta TAP
+115|La carta dei trasporti
+116|Passi avvicinando la carta contactless, il telefono o la carta TAP.
+117|Il treno arriva a Hollywood, Santa Monica, Pasadena e Long Beach.
+118|Per le spiagge di Malibu, i parchi e il deserto, meglio l'auto o un'escursione.
+119|Metro, autobus, aeroporti, auto e taxi
+120|A Los Angeles l'auto aiuta tantissimo: le distanze sono enormi. Il traffico è intenso e parcheggiare può essere caro.
+121|Alcune corsie autostradali sono per auto con due o più persone: entra ed esci solo dove è consentito.
+122|L'app ufficiale dei trasporti: percorsi, orari di arrivo e avvisi.
+123|Per ricaricare e usare la carta TAP dal telefono.
+124|Metro: avvisi
+125|Modifiche a treni e autobus.
+126|Interruzioni, incendi e chiusure nelle notizie del giorno.
+127|Turismo di Los Angeles: cosa fare (sito ufficiale)
+128|La maggior parte dei voli internazionali arriva a LAX. Ci sono voli anche per Burbank, Long Beach, Ontario e Orange County. Controlla dove atterra il tuo volo: cambia come raggiungi l'hotel.
+129|🌊 Attenzione a mare, sole, incendi e terremoti
+130|Los Angeles Visitor Information Center
+131|Polizia di Los Angeles (centrale)
+132|Polizia di Santa Monica
+133|Polizia di Beverly Hills
+134|Cedars-Sinai Medical Center
+135|Ronald Reagan UCLA Medical Center
+136|Los Angeles General Medical Center
+137|Providence Saint John's Health Center
+138|Hollywood Presbyterian Medical Center
+139|Consolato generale della Bolivia
+140|Consolato generale dell'Uruguay (a Miami)
+141|Aeroporto internazionale di Los Angeles (LAX)
+142|Un servizio gratuito porta alla stazione LAX/Metro Transit Center.
+143|Aeroporto Hollywood Burbank
+144|Metro, Metrolink e Amtrak.
+145|Porto crociere di Long Beach
+146|Città di Los Angeles: 311
+147|Informazioni comunali (non per emergenze).
+148|Cinefilo
+149|3 luoghi di cinema e studios
+150|Cinema e studios
+151|Amante dei tacos
+152|3 locali di cucina messicana
+153|Messicana
+154|Montagne russe
+155|Un parco divertimenti
+156|Angeleno onorario
+157|Scarpe comode per camminare e per i sentieri
+158|Controllare il traffico prima di muoversi
+159|Classici di Los Angeles
+160|Itinerario del cinema
+161|Tacos e cucina messicana
+162|Arte e architettura
+163|Santa Monica e Venice
+164|Centro e Griffith
+165|Beverly Hills e musei
+166|Getty e Westside
+167|Burbank e Pasadena
+168|Hollywood e il centro
+169|Santa Monica, Venice e il Getty
+170|Parata delle Rose
+171|Carri coperti di fiori a Pasadena, a inizio anno.
+172|Premi Oscar
+173|La grande notte del cinema a Hollywood: ci sono strade chiuse intorno al Dolby Theatre.
+174|Gran Premio di Long Beach
+175|Un weekend di gare automobilistiche per le strade di Long Beach.
+176|Stagione dell'Hollywood Bowl
+177|I concerti estivi all'aperto.
+178|LA Pride
+179|La festa dell'orgoglio, con parata.
+180|Carnevale di Halloween di West Hollywood
+181|Un'enorme festa in maschera per strada.
+182|Mangiare a Los Angeles
+183|Tacos
+184|Ci sono chioschi e furgoni di tacos in tutta la città: la cucina messicana fa parte dell'identità locale.
+185|Convenience store e liquor store
+186|Trader Joe's e Ralphs
+187|Due catene di supermercati molto diffuse, con cibo pronto da asporto.
+188|Gente che si allena all'aperto e artisti sul lungomare di Venice
+189|Banchi di cibo da tutto il mondo al mercato del centro
+190|Le lettere bianche del monte Lee, il simbolo più famoso della città.
+191|Si vede bene da Griffith e da Ovation Hollywood.
+192|I marciapiedi con le stelle dedicate a personaggi del cinema, della musica e della televisione.
+193|Si trova tra Hollywood Boulevard e Vine; attenzione agli effetti personali.
+194|Il cinema delle prime, con le impronte delle star nel cemento del cortile.
+195|Il cortile con le impronte si può vedere senza entrare.
+196|Il teatro dove si consegnano i premi Oscar, con visite guidate.
+197|Controllate il calendario: nella stagione dei premi chiude.
+198|Oscar
+199|Studio cinematografico e parco a tema insieme: attrazioni e tour dei set.
+200|Comprate il biglietto in anticipo e andate presto.
+201|Visita guidata in uno degli studi cinematografici più antichi, a Burbank.
+202|Si prenota con giorno e orario.
+203|L'unico grande studio rimasto a Hollywood, con visite guidate.
+204|Prenotate per tempo e portate un documento.
+205|Museo dedicato al cinema, sul Miracle Mile, accanto al LACMA.
+206|Abbinatelo al LACMA e ai pozzi di catrame.
+207|Ricordi del cinema di un tempo: costumi, oggetti e foto.
+208|A due passi dalla Walk of Fame.
+209|Museo d'arte su una collina, con giardini e vista su tutta la città.
+210|L'ingresso è gratuito ma il parcheggio no.
+211|La villa in stile romano del Getty, dedicata all'arte antica, di fronte al mare.
+212|L'ingresso gratuito va prenotato.
+213|Il grande museo d'arte della città, con opere da tutto il mondo.
+214|Fate una foto all'installazione di lampioni all'ingresso.
+215|Museo d'arte contemporanea accanto alla Walt Disney Concert Hall.
+216|Prenotate l'ingresso gratuito prima di andare.
+217|Oltre cento auto d'epoca e rare in un edificio molto appariscente.
+218|Consigliatissimo agli appassionati di auto.
+219|Pozzi di catrame dove affiorano fossili, con un museo accanto.
+220|fossili
+221|Il museo di storia naturale della contea, a Exposition Park.
+222|Abbinatelo al California Science Center, che è lì accanto.
+223|Un enorme museo interattivo della scienza a Exposition Park.
+224|L'ingresso generale è gratuito; alcune sale sono a pagamento.
+225|Museo d'arte legato alla UCLA, a Westwood.
+226|Piccolo e tranquillo, si visita in poco tempo.
+227|La storia della comunità giapponese negli Stati Uniti, a Little Tokyo.
+228|Poi mangiate qualcosa nel quartiere.
+229|Collezione di arte europea e asiatica, con giardino di sculture.
+230|Lasciate tempo per il giardino.
+231|Museo sulla storia dell'Olocausto e della discriminazione.
+232|Chiedete se bisogna prenotare prima.
+233|Centro culturale sulle colline con mostre di storia e arte ebraica.
+234|Per arrivarci serve l'auto o un'app di trasporto.
+235|La sala da concerto in acciaio curvo progettata da Frank Gehry.
+236|Salite al giardino sul tetto.
+237|Gehry
+238|Osservatorio art déco con vista sulla scritta Hollywood e su tutta la città.
+239|Andate al tramonto; parcheggiare in cima è difficile.
+240|Edificio del 1893 con un cortile interno in ferro e luce naturale.
+241|Si visita solo il piano terra.
+242|La grande stazione ferroviaria del 1939, con la sala d'attesa in stile spagnolo e art déco.
+243|Da qui partono i treni per Santa Barbara e San Diego.
+244|La torre art déco del 1928 vista in tanti film.
+245|Chiedete se il belvedere è aperto.
+246|La casa che Frank Lloyd Wright progettò per Aline Barnsdall, nel Barnsdall Art Park.
+247|Wright
+248|Villa della famiglia Doheny circondata da un parco pubblico.
+249|I giardini si visitano gratis.
+250|Una breve funicolare a due vagoni che sale a Bunker Hill.
+251|È proprio di fronte al Grand Central Market.
+252|La via dei marchi di lusso di Beverly Hills.
+253|Si gode guardando le vetrine, senza comprare nulla.
+254|La via pedonale più antica, con bancarelle e cucina messicana, a El Pueblo.
+255|Un buon posto per capire le origini della città.
+256|Il quartiere giapponese, con la piazza delle lanterne, ristoranti e negozi.
+257|Fate un salto in una pasticceria giapponese.
+258|Canali con ponticelli e belle case, a pochi isolati dalla spiaggia.
+259|Passeggiate con rispetto: ci vive gente.
+260|La via di Venice con negozi di design, caffè e murales.
+261|Parcheggiare è difficile: andate presto.
+262|Il tratto di Sunset Boulevard dei cartelloni, dei locali e degli hotel famosi.
+263|Si apprezza di più di notte.
+264|Il molo con la ruota panoramica, le giostre e la vista sulla costa.
+265|Dove finisce la Route 66: cercate il cartello.
+266|Un'ampia spiaggia su entrambi i lati del molo.
+267|L'acqua è fredda; portate qualcosa di caldo per la sera.
+268|La spiaggia degli artisti di strada, degli skater e della palestra all'aperto.
+269|Un parco enorme sulle colline, con sentieri, osservatorio e panorami.
+270|Portate acqua sui sentieri.
+271|Sentiero sulle colline molto frequentato per camminare, con vista su Hollywood.
+272|Evitate le ore più calde.
+273|Un lago urbano con vista sui grattacieli del centro.
+274|Si possono noleggiare pedalò.
+275|Spiaggia di Malibu con rocce e grotte, bella per foto al tramonto.
+276|Per scendere ci sono delle scale.
+277|Malibu
+278|Biblioteca, museo ed enormi giardini botanici a San Marino.
+279|Prenotate il biglietto e dedicategli mezza giornata.
+280|Un giardino botanico di oltre cinquanta ettari, a nord di Pasadena.
+281|Molto bello in primavera.
+282|Arboreto e giardino storico ad Arcadia, con pavoni in libertà.
+283|È vicino alle montagne: portate un cappello.
+284|Lo zoo della città, all'estremità nord di Griffith Park.
+285|Arrivate presto, quando gli animali sono più attivi.
+286|Uno degli acquari più grandi del paese, a Long Beach.
+287|Abbinatelo alla Queen Mary.
+288|Giardino botanico gratuito nel campus della UCLA.
+289|Una pausa tranquilla a Westwood.
+290|Cucina di Oaxaca, famosa per i suoi mole.
+291|Provate le tlayudas da condividere.
+292|Uno dei ristoranti messicani classici della città, aperto da decenni.
+293|C'è un'altra sede a Santa Monica.
+294|Ristorante messicano con arredi colorati e ottimi margarita.
+295|Un classico della zona est della città, famoso per i suoi enormi burritos.
+296|Un burrito basta per due.
+297|Chiosco di tacos tradizionale a Culver City, sempre con la coda.
+298|La coda scorre veloce.
+299|Cucina messicana veloce e di quartiere.
+300|Ideale per uno spuntino veloce.
+301|Classici americani
+302|Un ristorante classico della vecchia Hollywood.
+303|Prenotate e vestitevi un po' più eleganti.
+304|Il chiosco di hot dog più famoso della città, dal 1939.
+305|C'è quasi sempre la coda.
+306|Diner in stile anni Cinquanta: hamburger e frappè.
+307|Ordinate il frappè.
+308|Hamburger e torte a un bancone attivo dal 1947.
+309|Provate la torta di mele.
+310|Famoso per i suoi panini al pastrami.
+311|Ordinate il pastrami numero 19.
+312|Un deli in stile ebraico su Fairfax, con vetrina di dolci.
+313|Aperto fino a tardissimo.
+314|Il locale più antico della catena ancora in piedi, degli anni Cinquanta.
+315|Bella per una pausa dopo gli studi.
+316|Burbank
+317|Hamburger con chili dal 1946.
+318|Si mangia in piedi.
+319|Pesce e frutti di mare con vista sul molo di Santa Monica.
+320|Chiosco e tavoli all'aperto di fronte al mare a Malibu.
+321|Andate prima di mezzogiorno se volete evitare la coda.
+322|Pesce fresco in un locale informale lungo la costa.
+323|Il pesce si sceglie al banco.
+324|Ristorante e bar a tema surf sulla spiaggia.
+325|Pesce e frutti di mare con vista sul porto di Long Beach.
+326|Gastronomia italiana con panini molto richiesti.
+327|Chiedete il pane appena sfornato.
+328|Griglia coreana classica a Koreatown.
+329|I vestiti restano con l'odore di brace.
+330|Zuppe di tofu coreane, con contorni.
+331|Buona scelta quando è tardi.
+332|Cucina thailandese semplice e gustosa.
+333|Puoi scegliere quanto piccante vuoi.
+334|Cucina persiana con porzioni abbondanti, a Westwood.
+335|Prova il riso allo zafferano.
+336|Cucina cubana nel Westside, famosa per il pollo all'aglio.
+337|Ordina il pollo con salsa all'aglio.
+338|Cucina giapponese moderna a Hollywood.
+339|Mercato gastronomico con banchi da tutto il mondo dal 1917.
+340|Scegli diversi banchi per condividere.
+341|Caffè specialty a Sunset Junction.
+342|Buona sosta prima di passeggiare per Silver Lake.
+343|Sandwich di gelato e biscotti, amatissimi dagli studenti.
+344|Di giorno la coda è breve.
+345|Gelato artigianale al Brentwood Country Mart.
+346|Chiedi i gusti di stagione.
+347|Caffè specialty nell'Arts District.
+348|Abbinalo a un giro tra i murales.
+349|Caffè e piatti leggeri con dehors, a West Hollywood.
+350|Il dehors si riempie a mezzogiorno.
+351|Cupcake molto noti di Beverly Hills.
+352|Si comprano da asporto.
+353|Il ristorante di punta dello chef Wolfgang Puck.
+354|Puck
+355|Menu degustazione di cucina francese moderna.
+356|Il primo ristorante dello chef Nobu Matsuhisa.
+357|Ordina ciò che consiglia lo chef.
+358|Panetteria, bar e ristorante in un edificio antico.
+359|Al mattino è famosa per la panetteria.
+360|Un ristorante molto noto per i tavoli dei VIP.
+361|Chiedi il tavolo sul marciapiede se vuoi guardare.
+362|Un piccolo bar d'epoca accanto al teatro Pantages.
+363|Porta un documento: lo chiedono all'ingresso.
+364|Bar e ristorante storico a West Hollywood.
+365|Tante birre tra cui scegliere.
+366|Un minuscolo tiki bar pieno di decorazioni.
+367|C'è poco spazio: vai presto.
+368|I bar dello storico hotel Roosevelt.
+369|Prova un cocktail nel salone della lobby.
+370|Bar con jukebox e giochi d'epoca in centro.
+371|Ha un cortile.
+372|Un pub britannico vicino alla spiaggia.
+373|Si riempie quando c'è il calcio europeo.
+374|Piccola sala storica dove hanno esordito molti artisti.
+375|Il rock club più famoso del Sunset Strip.
+376|In alcune serate è richiesta la maggiore età.
+377|Sala rock del Sunset Strip.
+378|Si entra con biglietto e documento.
+379|Teatro art déco oggi sala concerti.
+380|Un salone art déco per grandi concerti.
+381|Quasi tutti i concerti sono in piedi.
+382|Discoteca in un teatro con decorazioni maya.
+383|Bar e pista molto noti di West Hollywood, punto di riferimento della scena gay.
+384|Discoteca di musica elettronica a Hollywood.
+385|Compra il biglietto in anticipo.
+386|Storica sala e discoteca di fronte alla Capitol Records.
+387|Controlla chi suona prima di andare.
+388|Bar e ristorante al quindicesimo piano, con vista sul centro.
+389|Prenota per il tramonto.
+390|Ristorante giapponese in collina, con giardini e panorama.
+391|Arriva prima che faccia buio.
+392|Ristorante e bar al diciottesimo piano, di fronte al mare.
+393|Tramonto bellissimo.
+394|Terrazza informale con giochi e vista sulle colline.
+395|Vai presto per trovare un tavolo.
+396|L'incrocio di Silver Lake pieno di bar e caffè.
+397|Si gira a piedi.
+398|Via con bar, birrerie e negozi vicino alla spiaggia.
+399|Il venerdì è molto animata.
+400|La zona pedonale di Burbank con bar, cinema e ristoranti.
+401|Più tranquilla di Hollywood.
+402|Il centro storico di Pasadena, con bar e negozi in edifici d'epoca.
+403|Si percorre a piedi da un capo all'altro.
+404|Segui le stelle tra Hollywood Boulevard e Vine Street.
+405|Parti dal TCL Chinese Theatre.
+406|Sentiero sulle colline da Bronson Canyon con vista sulla scritta.
+407|Un breve giro sulle passerelle dei canali.
+408|Meglio al mattino.
+409|La pista ciclabile lungo la sabbia; le bici si noleggiano in spiaggia.
+410|Si può andare fino a Venice e tornare.
+411|Noleggio bici per girare la marina e la costa.
+412|Ci sono tandem.
+413|Visite per vedere l'opera di Gehry dall'interno.
+414|Chiedi nell'atrio quali visite ci sono quel giorno.
+415|Visita alla casa di Frank Lloyd Wright.
+416|Bisogna prenotare il biglietto.
+417|Visita guidata allo stadio di baseball.
+418|Nei giorni di partita il percorso cambia.
+419|Un giro di due ore negli studi di Culver City.
+420|Servono prenotazione e documento.
+421|Visite gratuite dell'edificio municipale, quando ci sono.
+422|Informati prima all'ufficio visite.
+423|Visite al transatlantico storico ormeggiato a Long Beach.
+424|Controlla quali zone sono aperte.
+425|Gondole nei canali del quartiere Naples a Long Beach.
+426|Si prenota con almeno un giorno di anticipo.
+427|gondola
+428|Il battello veloce per l'isola di Catalina.
+429|Prenota andata e ritorno.
+430|Volo trainato da un motoscafo sopra la baia.
+431|Si fa in due o in tre.
+432|Cena in navigazione tra la marina e la costa.
+433|Barche private per girare il porto e vedere il tramonto.
+434|Conviene dividere il costo in più persone.
+435|Noleggio e lezioni di kayak e SUP in acque tranquille.
+436|In estate prenota in anticipo.
+437|Il parco Disney originale, aperto nel 1955, ad Anaheim.
+438|Pianifica con l'app ufficiale e arriva presto.
+439|Disney
+440|Il parco Disney dedicato ai film, alla Pixar e alla California.
+441|Si può abbinare a Disneyland.
+442|Classico parco divertimenti a Buena Park.
+443|Di solito è più tranquillo di Disney.
+444|Il parco delle montagne russe, a Santa Clarita.
+445|Per chi cerca adrenalina.
+446|montagne russe
+447|Parco a tema Lego a Carlsbad, sulla strada per San Diego.
+448|Isola con il paese di Avalon, raggiungibile in barca.
+449|Si può andare e tornare in giornata.
+450|Una delle spiagge più lunghe e popolari della contea.
+451|Porta cibo e qualcosa per fare ombra.
+452|Parco costiero con spiaggia, rocce e sentieri.
+453|Con la bassa marea si vedono le pozze tra le rocce.
+454|Laguna e spiaggia alla foce del Malibu Creek.
+455|Si vedono uccelli.
+456|Città in stile spagnolo sul mare, a qualche ora di auto o treno.
+457|Il belvedere del tribunale è gratuito.
+458|Città portuale con acquario, la Queen Mary e il lungomare.
+459|Un paesino in stile danese nella valle di Santa Ynez.
+460|Prova i dolci danesi.
+461|Paese tranquillo in una valle a nord-ovest della città.
+462|Abbinalo a Santa Barbara.
+463|Città nel deserto con architettura di metà Novecento.
+464|In estate fa caldissimo.
+465|Parco nazionale nel deserto, con alberi di Joshua e rocce enormi.
+466|Porta molta acqua e fai benzina prima.
+467|Sentiero facile sulle montagne di Santa Monica.
+468|Dopo gli incendi chiedi se è aperto.
+469|Osservatorio storico in montagna, con vista sulla valle.
+470|La strada può chiudere con il maltempo.
+471|Montagne e sentieri a nord della città.
+472|Non andare da solo sui sentieri lunghi.
+473|Ostello economico nel centro di Venice, vicino alla spiaggia.
+474|Chiedi una camera lontana dalla strada.
+475|Hotel e ostello in un vecchio edificio del centro, con piscina sul tetto.
+476|Chiedi dei posti letto in camera condivisa.
+477|Camere private e condivise vicino al lungomare.
+478|Verifica se chiedono un documento.
+479|Ostello vicino alla Walk of Fame.
+480|Comodo per spostarsi in metro.
+481|Hotel sul lungomare di Venice.
+482|Di notte il lungomare può essere rumoroso.
+483|Boutique hotel vicino alla spiaggia, con terrazza.
+484|La terrazza è un buon posto per il tramonto.
+485|Piccolo hotel di fronte al lungomare di Santa Monica.
+486|Hotel moderno e informale a Hollywood.
+487|A due passi dalla metro.
+488|Hotel confortevole vicino alla Capitol Records.
+489|Chiedi la vista sulle colline.
+490|Hotel ricchi di storia
+491|Hotel del 1923 di fronte a Pershing Square.
+492|Anche se non ci dormi, guarda il salone principale.
+493|Hotel storico accanto a L.A. Live.
+494|La piscina è molto bella.
+495|Hotel art déco del 1933 di fronte al mare.
+496|Hotel storico in Hollywood Boulevard.
+497|Ha piscina e bar.
+498|Hotel del 1924, monumento storico di Culver City.
+499|Bel quartiere per mangiare.
+500|L'hotel rosa, uno dei più famosi al mondo.
+501|Il salone della piscina è molto richiesto.
+502|Hotel storico all'angolo tra Wilshire e Rodeo Drive.
+503|Ideale per chi vuole passeggiare a Beverly Hills.
+504|Un hotel a forma di castello, molto legato al mondo del cinema.
+505|Attenzione alle foto: qui si rispetta la privacy.
+506|Hotel di lusso direttamente sulla spiaggia di Santa Monica.
+507|In estate prenota in anticipo.
+508|Passeggiata all'aperto con negozi, cinema e fontane.
+509|Abbinalo al Farmers Market, proprio accanto.
+510|Centro commerciale su otto livelli con tantissime marche.
+511|Parcheggiare all'interno è comodo.
+512|Centro commerciale in parte aperto e in parte coperto, accanto all'isola pedonale.
+513|Ha una terrazza panoramica.
+514|Grande e moderno centro commerciale all'aperto.
+515|Tante scelte per mangiare.
+516|Centro commerciale con quasi duecento negozi.
+517|Pratico per abbigliamento e capi basic.
+518|Outlet di marche sulla strada verso sud.
+519|Si risparmia parecchio sull'abbigliamento.
+520|Mercato storico con banchi fin dagli anni Trenta.
+521|Per curiosare, mangiare e comprare qualcosa.
+522|L'isola pedonale di Santa Monica, con negozi e artisti.
+523|Attaccata al molo.
+524|Vicolo di bancarelle di vestiti e accessori nel Fashion District.
+525|Occhio al portafoglio e contratta.
+526|Il mercato all'ingrosso dei fiori della città.
+527|Meglio visitarlo presto.
+528|Bancarelle di artigianato messicano e souvenir.
+529|Cerca le ceramiche.
+530|Un enorme negozio di dischi indipendente.
+531|Dai un'occhiata all'usato.
+532|Una libreria con un tunnel di libri e un piano superiore di usato.
+533|Una delle foto classiche del centro.
+534|Piccola libreria sul lungomare di Venice.
+535|Un buon riparo dal sole.
+536|Complesso di negozi e ristoranti accanto alla Walk of Fame.
+537|Dalle terrazze si vede la scritta.
+538|Via di piccole boutique, quasi senza catene.
+539|Bella da percorrere a piedi.
+540|Negozio storico di cristalleria e regali di lusso.
+541|Da guardare prima di comprare.
+542|Grande magazzino di marche di lusso su Wilshire.
+543|Abbinalo a Rodeo Drive.
+544|Stradina pedonale con negozi di lusso in stile europeo.
+545|Ottima per le foto.
+546|Lo stadio di baseball dei Dodgers.
+547|Prendi il tipico hot dog della casa.
+548|La casa dei Lakers e dei Kings.
+549|Compra i biglietti in anticipo.
+550|Lo stadio di football americano di Los Angeles, a Inglewood.
+551|Controlla come arrivare: il parcheggio è a pagamento.
+552|L'arena coperta dei Clippers.
+553|È accanto al SoFi.
+554|Lo stadio di calcio della città, a Exposition Park.
+555|Ottima idea per gli appassionati di calcio.
+556|Stadio storico di Pasadena, sede di grandi partite.
+557|Tutt'intorno ci sono sentieri per camminare.
+558|La palestra all'aperto più famosa della città.
+559|Skate park in riva al mare.
+560|C'è sempre qualcuno che fa acrobazie.
+561|Chilometri di sentieri per camminare e correre.
+562|In estate vai presto.
+563|Parco al porticciolo per fare kayak o paddle.
+564|In estate ci sono concerti.
+565|Spiaggia classica per imparare o guardare il surf.
+566|L'onda è migliore in estate.
+567|Campo da golf comunale ricco di storia.
+568|Prenota l'orario online.
+569|Campi da golf comunali all'interno del parco.
+570|Noleggiano le mazze.
+571|Campo a 18 buche a Long Beach.
+572|Accanto c'è un campo corto.
+573|Storico circolo di tennis.
+574|Chiedi informazioni sulle visite.
+575|Teatri e spettacoli
+576|Il più famoso anfiteatro all'aperto, con concerti estivi.
+577|Si può portare il picnic.
+578|Teatro art déco del 1930 con musical di Broadway.
+579|Anfiteatro all'aperto nel Griffith Park.
+580|Porta una giacca: la sera rinfresca.
+581|La sala della Filarmonica di Los Angeles.
+582|In alto ci sono biglietti più economici.
+583|Teatro della UCLA a Westwood.
+584|Spettacoli di qualità.
+585|Cinema storico del 1926 dove la Disney presenta le sue prime.
+586|A volte c'è uno spettacolo prima del film.
+587|Sala del 1922 con decorazioni egizie.
+588|Propone rassegne di film classici.
+589|Cinema monosala a Los Feliz.
+590|Si riempie per le proiezioni speciali.
+591|Cinema art déco con torre, a Westwood.
+592|Viene usato per le anteprime.
+593|Mitico locale di stand-up sul Sunset Strip.
+594|Gli spettacoli sono in inglese.
+595|Comedy club con comici famosi.
+596|È richiesta una consumazione minima.
+597|Teatro di improvvisazione e sketch.
+598|Da qui sono usciti molti comici famosi.
+599|improvvisazione
+600|Commedia improvvisata a Hollywood.
+601|Biglietti economici.
+602|Treni d'epoca da vedere e su cui salire, gratis.
+603|C'è un trenino per fare un giro.
+604|Giostra del 1926 con organo.
+605|Funziona solo in alcuni giorni.
+606|Il luna park sopra il molo.
+607|Le giostre si pagano singolarmente o con il braccialetto.
+608|Museo dove i bambini possono toccare e giocare.
+609|Ideale per la tarda mattinata.
+610|Un bar di quartiere della vecchia Hollywood, con drink economici.
+611|Un buon posto per iniziare la serata a Koreatown.
+612|Bar semplice di Echo Park, con gente di ogni tipo.
+613|Paese intorno a una missione spagnola, sulla strada per San Diego.
+614|Ci si può andare in treno.
+615|missione
+616|Parco faunistico con grandi spazi aperti, a Escondido.
+617|Dedicagli una giornata intera.
+618|La piscina comunale di Culver City.
+619|Controlla la stagione di apertura.
+620|Percorso tra case storiche salvate e trasferite sul posto.
+621|Di solito apre nei fine settimana.
+622|Torri di ferro e mosaico che Simon Rodia innalzò a mano.
+623|Molti programmi cercano pubblico e i biglietti sono gratuiti.
+624|Ci si iscrive in anticipo sul sito di ogni programma.
+625|Un angolo ombreggiato con museo naturalistico nel Griffith Park.
+626|Abbinalo a una breve passeggiata.
+627|Un trenino in miniatura che fa un giro di un chilometro e mezzo.
+628|I bambini di solito vogliono fare due giri.
+629|Convenience store, il minimarket locale, a due passi dalla Walk of Fame.
+630|Utile per comprare acqua prima di camminare.
+631|Convenience store vicino a Ovation Hollywood.
+632|Più economico che comprare nelle attrazioni.
+633|Convenience store a West Hollywood.
+634|Questi negozi si chiamano convenience store o corner store.
+635|Convenience store in centro, vicino alla metro.
+636|Utile per un acquisto veloce.
+637|Convenience store accanto a Little Tokyo.
+638|Per una bibita fresca prima di una passeggiata.
+639|Convenience store su Wilshire Boulevard.
+640|Convenience store sulla strada per la spiaggia di Venice.
+641|Porta dell'acqua per il lungomare.
+642|Convenience store nella zona della UCLA.
+643|Molto frequentato dagli studenti.
+644|Convenience store di quartiere su Sunset Boulevard.
+645|Pratico se alloggi in zona.
+646|Supermercato con marche proprie a Hollywood.
+647|Ottimo per snack e piatti pronti.
+648|Uno dei supermercati più diffusi in città.
+649|Con la carta fedeltà ci sono sconti.
+650|Supermercato ben fornito in centro.
+651|Supermercato con prodotti freschi e cibo da asporto.
+652|Il banco dei piatti pronti salva la cena.
+653|Supermercato a pochi isolati dal molo.
+654|Compra lì il necessario per la spiaggia.
+655|Supermercato di catena a Santa Monica.
+656|Molti punti vendita hanno la farmacia.
+657|Supermercato con prodotti freschi sulla Lincoln.
+658|Ci sono tavoli per mangiare.
+659|Supermercato sul Sunset Strip.
+660|Nelle ore di punta parcheggiare è un problema.
+661|Supermercato accanto al campus della UCLA.
+662|Si raggiunge a piedi da Westwood Village.
+663|Supermercato di catena su Sunset Boulevard.
+664|Utile per chi affitta un appartamento.
+665|Tutto quello che ti serve per girare la città
+666|Musica dal vivo, bar, terrazze e discoteche
+667|Tour ed esperienze
+668|Downtown
+669|Giorno 1 · mattina
+670|Giorno 1 · mezzogiorno
+671|Giorno 1 · pomeriggio
+672|Giorno 1 · sera
+673|Giorno 2 · mattina
+674|Giorno 2 · mezzogiorno
+675|Giorno 2 · pomeriggio
+676|Giorno 2 · tramonto
+677|Giorno 3 · mattina
+678|Giorno 3 · sera
+679|Il meglio senza spendere in biglietti.
+680|Una giornata pensata per i bambini.
+681|Metro
+682|Treni per altre città
+683|Prendi il taxi solo alla fila ufficiale.
+684|Auto, taxi e app
+685|Uber e Lyft
+686|Funzionano in tutta la zona.
+687|Polizia, ambulanza e vigili del fuoco
+688|Linea di aiuto per crisi di salute mentale
+689|Centro antiveleni: intossicazioni e avvelenamenti
+690|Le solite precauzioni
+691|Nelle zone turistiche c'è molta gente: attenzione a cellulare e portafoglio.
+692|Non lasciare borse o valigie in vista nell'auto.
+693|Di notte, spostati con un'app o in taxi se non conosci la zona.
+694|Mare e sole
+695|Il sole è molto forte: crema solare, cappellino e acqua.
+696|Leggi e truffe
+697|Per bere alcolici bisogna avere 21 anni: in bar e discoteche chiedono un documento.
+698|Porta con te il passaporto o una copia.
+699|Per entrare negli Stati Uniti
+700|Paesi del Visa Waiver Program
+701|Spagna, Italia, Cile e altri paesi del programma entrano senza visto fino a 90 giorni, per turismo, con un'autorizzazione ESTA da richiedere online prima del viaggio, sul sito ufficiale del governo degli Stati Uniti.
+702|Visto turistico
+703|La maggior parte dei paesi dell'America Latina (tra cui Argentina, Brasile, Colombia, Messico, Perù e Uruguay) ha bisogno del visto turistico, da richiedere su appuntamento all'ambasciata o al consolato degli Stati Uniti. Controlla i requisiti sul loro sito prima di partire.
+704|Siti falsi
+705|Molti siti fanno pagare di più l'ESTA o la compilazione del modulo per il visto: usa solo quelli ufficiali, che finiscono in .gov.
+706|Dollaro statunitense (USD).
+707|Si paga con carta quasi ovunque, anche contactless.
+708|Tasse
+709|I prezzi in vetrina e sui menu non includono le tasse: si aggiungono al momento di pagare.
+710|In ristoranti e bar si lascia la mancia, che fa parte dello stipendio di chi ti serve. Controlla se è già inclusa nel conto.
+711|Supplemento giornaliero dell'hotel
+712|Molti hotel aggiungono un supplemento giornaliero alla tariffa: chiedi prima di prenotare.
+713|Si parla spagnolo
+714|Distanze
+715|L'aria condizionata
+716|Nei negozi e sui mezzi di solito è molto forte: porta un capo leggero.
+717|Estate
+718|120 V. Le prese hanno due lamelle piatte (e a volte una tonda). Porta un adattatore.
+719|L'acqua del rubinetto si può bere.
+720|Nessuna stazione vicina: meglio autobus, app o taxi
+721|Es.: Aerolíneas Argentinas, American, LATAM…
+722|Spiaggia
+723|dollari
+724|Importo in dollari
+725|Sito ufficiale dell'aeroporto
+726|Percorsi, modifiche e come pagare
+727|Prendi il taxi solo alla fila ufficiale: non accettare mai chi ti offre un passaggio dentro il terminal.
+728|Uno dei grandi operatori di telefonia mobile
+729|Un altro grande operatore, con piani prepagati
+730|La cosa più facile è una eSIM da viaggio comprata prima di partire: sei connesso appena atterri.
+731|Nei negozi degli operatori e in alcune farmacie vendono SIM prepagate.
+732|C'è il wifi in molti bar, biblioteche e centri commerciali.
+733|Quasi tutto si paga con carta contactless, anche i trasporti.
+734|Tieni un po' di contanti per le mance e le bancarelle.
+735|Se il lettore ti propone di addebitare nella tua valuta, scegli di pagare in dollari.
+736|Sito ufficiale
+737|Linee
+738|Hertz
+739|Avis
+740|Sixt
+741|Enterprise
+742|Negli Stati Uniti si guida a destra.
+743|Per guidare basta la tua patente valida per un periodo; molte agenzie chiedono anche il Permesso Internazionale di Guida.
+744|Non lasciare nulla in vista quando parcheggi.
+745|Come arrivare in treno, autobus, bici o a piedi, passo dopo passo.
+746|Auto tramite app in tutta la zona.
+747|Un'altra app per chiamare un'auto.
+748|Percorsi con i mezzi, in auto e a piedi.
+749|Per mangiare
+750|Per prenotare un tavolo al ristorante.
+751|Per parlare con il tuo alloggio e con chi viaggia con te.
+752|Per tradurre
+753|Per parlare con chi non parla la tua lingua: traduce quello che dici, testi e cartelli con la fotocamera.
+754|⭐ In evidenza questa settimana. Verifica sulla pagina di ogni luogo prima di andare.
+755|Ciao
+756|Grazie
+757|Scusi, mi scusi
+758|Parla spagnolo?
+759|Quanto costa?
+760|Posso pagare con la carta?
+761|Dove si trova…?
+762|Dov'è il bagno?
+763|Da asporto, per favore
+764|Non capisco
+765|Aiuto!
+766|🛬 Come arrivare dall'aeroporto al tuo alloggio
+767|💳 Come pagare i trasporti con la carta o il cellulare
+768|🛂 Visto o ESTA: cosa ti serve per entrare
+769|Aiuto ai turisti
+770|Polizia
+771|Ospedali
+772|Consolati
+773|Aeroporti e stazioni
+774|Consolato generale d'Argentina
+775|Consolato generale del Brasile
+776|Consolato generale del Cile
+777|Consolato generale di Colombia
+778|Consolato Generale dell'Ecuador
+779|Consolato generale di Spagna
+780|Consolato generale d'Italia
+781|Consolato generale del Messico
+782|Consolato Generale del Paraguay
+783|Consolato generale del Perù
+784|Pratiche e assistenza consolare.
+785|Il porto delle crociere.
+786|Emergenze: 911
+787|Polizia, ambulanza e vigili del fuoco, in inglese e con interpreti in spagnolo.
+788|Farmacie vicine, sulla mappa.
+789|Trova i consolati sulla mappa.
+790|Minimarket (convenience store)
+791|Bagno
+792|Topo da museo
+793|4 musei
+794|Piedi nella sabbia
+795|3 parchi o spiagge
+796|Parchi e spiagge
+797|Serata con musica
+798|Un locale con musica dal vivo
+799|Sull'acqua
+800|Un giro in barca o in volo
+801|In barca e in volo
+802|All'aperto
+803|Un'uscita nella natura
+804|Parchi di divertimento
+805|Passaporto valido e una copia sul telefono
+806|Visto turistico o autorizzazione ESTA, a seconda del passaporto (solo sui siti .gov)
+807|Assicurazione di viaggio con copertura medica: le cure negli Stati Uniti sono molto care
+808|Prenotare auto e hotel e chiedere del supplemento giornaliero dell'hotel
+809|In valigia
+810|Crema solare, cappellino e costume da bagno
+811|Una giacca leggera per l'aria condizionata
+812|Adattatore per la presa, se serve
+813|Scaricare le app di trasporto
+814|Annotare l'indirizzo del tuo consolato
+815|Spiagge
+816|alimentari
+817|Giugno
+818|31 ottobre
+819|Mancia e tasse
+820|Al prezzo del menù si aggiungono tasse e mancia. Controlla se la mancia è già inclusa nel conto.
+821|Prenotazioni
+822|I ristoranti di moda si riempiono, soprattutto in alta stagione.
+823|Spesa di tutti i giorni
+824|Così si chiamano i piccoli chioschi e minimarket: vendono bibite, snack e prodotti di base.
+825|contemporaneo
+826|Ai bambini piace molto.
+827|Architettura e monumenti
+828|stazione
+829|Si visita su prenotazione.
+830|villa
+831|Quartieri e strade
+832|Meglio di giorno.
+833|Giardini e animali
+834|Nel weekend si riempie.
+835|Pesce e frutti di mare
+836|Ideale per il tramonto.
+837|panini
+838|thailandese
+839|Prenota se vai di sera.
+840|Caffè e gelaterie
+841|Bisogna prenotare.
+842|Bar
+843|Compra il biglietto in anticipo.
+844|Guardate il programma prima di andare.
+845|art déco
+846|C'è un codice di abbigliamento.
+847|Si riempie nel fine settimana.
+848|LGBT
+849|elettronica
+850|Dehors
+851|Strade per uscire
+852|A piedi e in bici
+853|Porta acqua e scarpe comode.
+854|Visite guidate
+855|Porta qualcosa di pesante.
+856|Ideale con bambini piccoli.
+857|Lego
+858|Spiagge e isole
+859|Paesi e città
+860|Si arriva in metropolitana.
+861|parco nazionale
+862|montagna
+863|Ostelli
+864|Hotel
+865|Chiedi delle camere con vista.
+866|Chiedi una camera con vista.
+867|Hotel di lusso
+868|Centri commerciali
+869|Mercati e strade
+870|Negozi
+871|Stadi
+872|football americano
+873|Guardare è gratis.
+874|Golf e tennis
+875|Guarda il cartellone.
+876|musica classica
+877|Cinema
+878|Commedia
+879|Porta contanti, non si sa mai.
+880|nuoto
+881|Vacci di giorno.
+882|televisione
+883|Compra lì il necessario per la spiaggia.
+884|Pratique pour préparer un pique-nique.
