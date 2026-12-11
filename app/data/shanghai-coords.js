@@ -180,5 +180,6 @@ window.CITY_COORDS.shanghai = {
   "magic-rock-climbing": [31.23790, 121.47921],
   "climbing-factor": [31.34745, 121.46593],
   "sendero-de-west-bund": [31.17500, 121.45900],
-  "jinjiang-action-park": [31.14113, 121.40424]
+  "jinjiang-action-park": [31.14113, 121.40424],
+  "mercado-de-te-tianshan": [31.21484, 121.40700]
 };

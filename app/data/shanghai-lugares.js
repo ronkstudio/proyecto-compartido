@@ -100,7 +100,7 @@
     ["tours", "Paseos en barco y a pie", "Ferry del río Huangpu", "El Bund y Nanjing Road", "Zhongshan East 2nd Road", 1, "El cruce en lancha pública entre el Bund y Pudong: corto y con vista.", "Es la forma más sencilla de cruzar.", ["barco","transporte","imperdible"], 1],
     ["tours", "Experiencias", "Túnel turístico del Bund", "El Bund y Nanjing Road", "Zhongshan East 1st Road", 2, "Vagonetas que cruzan por debajo del río entre luces de colores.", "Divertido con chicos; muy corto.", ["chicos","túnel"]],
     ["tours", "Experiencias", "Tren Maglev", "Pudong y el este", "Longyang Road", 2, "El tren de levitación magnética que une la ciudad con el aeropuerto de Pudong.", "Mirá la pantalla con la velocidad.", ["tren","tecnología","imperdible"], 1],
-    ["tours", "Experiencias", "Clase de cocina china", "Concesión Francesa", "Concesión Francesa", 3, "Cursos de cocina, algunos con recorrida previa por el mercado.", "Reservá y avisá si tenés alergias.", ["cocina","curso"]],
+    ["tours", "Experiencias", "Clase de cocina china", "Concesión Francesa", "Concesión Francesa", 3, "Cursos de cocina, algunos con recorrida previa por el mercado.", "Reservá con anticipación.", ["cocina","curso"]],
     ["tours", "Experiencias", "Excursión guiada a un pueblo de agua", "Plaza del Pueblo", "Plaza del Pueblo", 3, "Salida de un día con guía a Zhujiajiao o Zhouzhuang desde el centro.", "Compará qué incluye cada agencia.", ["guía","pueblos"]],
     ["tours", "Experiencias", "Metro Museum de Shanghái", "Pudong y el este", "Pudong y el este", 1, "Un museo chico sobre la historia y la técnica del metro.", "Para fanáticos de los trenes.", ["metro","chicos"]],
     ["escapadas", "Pueblos de agua", "Zhujiajiao", "Fuera de Shanghái", "Zhujiajiao", 1, "El pueblo de agua más cercano, con canales y el puente Fangsheng.", "Se llega en metro; tomá un bote.", ["canales","día","imperdible"], 1],
@@ -188,7 +188,8 @@
     ["deporte", "Estadios y deportes", "Magic Rock Climbing", "El Bund y Nanjing Road", "El Bund y Nanjing Road", 2, "Un gimnasio de escalada en interiores.", "Se puede alquilar el calzado.", ["escalada"]],
     ["deporte", "Estadios y deportes", "Climbing Factor", "Hongkou", "长江西路", 2, "Otro centro de escalada bajo techo.", "Preguntá por la clase de prueba.", ["escalada"]],
     ["deporte", "Parques para correr", "Sendero de West Bund", "Xujiahui y West Bund", "Longteng Avenue", 0, "Pista junto al río para correr y andar en bici.", "Hay tramos con skate park y muro de escalada.", ["correr","río","gratis"]],
-    ["ocio", "Parques, acuarios y zoo", "Jinjiang Action Park", "Xujiahui y West Bund", "Xujiahui y West Bund", 2, "Un parque de juegos clásico con una vuelta al mundo grande.", "Con día despejado, la vista es buena.", ["parque","chicos"]]
+    ["ocio", "Parques, acuarios y zoo", "Jinjiang Action Park", "Xujiahui y West Bund", "Xujiahui y West Bund", 2, "Un parque de juegos clásico con una vuelta al mundo grande.", "Con día despejado, la vista es buena.", ["parque","chicos"]],
+    ["compras", "Mercados y antigüedades", "Mercado de té Tianshan", "Changning y Putuo", "Zhongshan West Road", 2, "Un mercado de varios pisos dedicado al té y las teteras.", "Probá antes de comprar y compará puestos.", ["té","mercado"]]
   ];
 
   /* Barrios que se ofrecen en el filtro de Explorar. */
