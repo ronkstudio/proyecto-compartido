@@ -42,7 +42,7 @@ window.CITY_ZONES.orlando = {
     { id: "c-uruguay", type: "consul", name: "Consulado General de Uruguay", address: "2103 Coral Way", ll: [25.75086, -80.22840], far: true, note: "Trámites y ayuda consular." },
     { id: "c-ecuador", type: "consul", name: "Consulado General de Ecuador", address: "117 Northwest 42nd Avenue", ll: [25.77290, -80.26346], far: true, note: "Trámites y ayuda consular." },
     { id: "t-mco", type: "transporte", name: "Aeropuerto Internacional de Orlando", address: "1 Jeff Fuqua Boulevard", ll: [28.43143, -81.30590] },
-    { id: "t-sfb", type: "transporte", name: "Aeropuerto de Orlando Sanford", address: "Sanford", ll: [28.77542, -81.24353] },
+    { id: "t-sfb", type: "transporte", name: "Aeropuerto de Orlando Sanford", address: "Sanford", ll: [28.77542, -81.24353], far: true },
     { id: "t-church", type: "transporte", name: "Estación Church Street (SunRail)", address: "West Church Street", ll: [28.53990, -81.38060] }
   ],
   channels: [

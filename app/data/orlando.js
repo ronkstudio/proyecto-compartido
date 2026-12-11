@@ -94,8 +94,10 @@ window.CITY_DATA.orlando = {
     ] },
     { icon: "🚌", title: "Colectivos y trolley", items: [
       { t: "Lynx", d: "Los colectivos de la ciudad. Salen del aeropuerto hacia el centro, International Drive y la zona de Disney." },
-      { t: "I-Ride Trolley", d: "Trolley turístico que recorre International Drive." },
-      { t: "SunRail", d: "Tren que une el centro con Winter Park y Kissimmee. Fijate qué días circula." }
+      { t: "I-Ride Trolley", d: "Trolley turístico que recorre International Drive." }
+    ] },
+    { icon: "🚇", title: "SunRail", items: [
+      { t: "Tren de cercanías", d: "Une el centro con Winter Park y Kissimmee. Fijate qué días circula." }
     ] },
     { icon: "✈️", title: "Aeropuertos", items: [
       { t: "Orlando (MCO)", d: "El principal. Hay autos de alquiler, taxis, apps, colectivos y traslados." },
