@@ -646,5 +646,10 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Supermercado junto al campus de la UCLA.": "UCLA 校园旁的超市。",
 "Se llega caminando desde Westwood Village.": "从 Westwood Village 步行可达。",
 "Supermercado de cadena sobre Sunset Boulevard.": "Sunset Boulevard 上的连锁超市。",
-"Útil para quien alquila un departamento.": "对租住公寓的人很实用。"
+"Útil para quien alquila un departamento.": "对租住公寓的人很实用。",
+"Rock, bares y terrazas": "摇滚、酒吧与露台",
+"Estudios, estrellas y museo del cine. Tocá cada parada para ver el detalle.": "制片厂、星光大道与电影博物馆。点击每一站查看详情。",
+"Del Mar": "Del Mar",
+"Wilshire/La Cienega": "Wilshire/La Cienega",
+"Wilshire/La Brea": "Wilshire/La Brea"
 });

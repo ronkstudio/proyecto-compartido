@@ -646,5 +646,10 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Supermercado junto al campus de la UCLA.": "UCLA キャンパス隣のスーパー。",
 "Se llega caminando desde Westwood Village.": "Westwood Village から歩いて行ける。",
 "Supermercado de cadena sobre Sunset Boulevard.": "Sunset Boulevard 沿いのチェーンスーパー。",
-"Útil para quien alquila un departamento.": "アパートを借りる人に便利。"
+"Útil para quien alquila un departamento.": "アパートを借りる人に便利。",
+"Rock, bares y terrazas": "ロック、バー、テラス",
+"Estudios, estrellas y museo del cine. Tocá cada parada para ver el detalle.": "スタジオ、スターの星、映画博物館。各スポットをタップすると詳細が見られます。",
+"Del Mar": "Del Mar",
+"Wilshire/La Cienega": "Wilshire/La Cienega",
+"Wilshire/La Brea": "Wilshire/La Brea"
 });

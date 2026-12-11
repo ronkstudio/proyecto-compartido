@@ -646,5 +646,10 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Supermercado junto al campus de la UCLA.": "Supermarkt neben dem UCLA-Campus.",
 "Se llega caminando desde Westwood Village.": "Von Westwood Village zu Fuß erreichbar.",
 "Supermercado de cadena sobre Sunset Boulevard.": "Supermarktkette am Sunset Boulevard.",
-"Útil para quien alquila un departamento.": "Praktisch für alle, die eine Wohnung mieten."
+"Útil para quien alquila un departamento.": "Praktisch für alle, die eine Wohnung mieten.",
+"Rock, bares y terrazas": "Rock, Bars und Dachterrassen",
+"Estudios, estrellas y museo del cine. Tocá cada parada para ver el detalle.": "Studios, Sterne und Filmmuseum. Tippe auf jeden Stopp für Details.",
+"Del Mar": "Del Mar",
+"Wilshire/La Cienega": "Wilshire/La Cienega",
+"Wilshire/La Brea": "Wilshire/La Brea"
 });
