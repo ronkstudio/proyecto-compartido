@@ -174,7 +174,6 @@ window.CITY_EXTRA.losangeles = {
     "observatorio-de-mount-wilson": "2/20/Chara-2000-09-15.JPG",
     "venice-beach-hotel-and-hostel": "9/9a/Venice_Beach_Hostel,_Los_Angeles,_California,_US.jpg",
     "hotel-erwin": "a/a0/Hotel_Erwin_in_Venice,_Los_Angeles,_California,_US.jpg",
-    "ocean-view-hotel-santa-monica": "1/1f/Hotel_Shangri-La_Santa_Monica.jpg",
     "millennium-biltmore-hotel": "e/ea/Millenniumbiltmore.jpg",
     "hotel-figueroa": "3/36/Los_Angeles,_California_(September_9,_2022)_-_380.jpg",
     "the-georgian-hotel": "d/d2/The_Georgian_Hotel_-_Santa_Mónica.jpg",
