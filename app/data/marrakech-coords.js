@@ -162,5 +162,8 @@ window.CITY_COORDS.marrakech = {
   "merzouga-y-el-sahara": [31.09992, -4.01409],
   "jardin-anima": [31.40135, -7.82662],
   "essaouira": [31.51183, -9.76209],
-  "amizmiz": [31.21710, -8.23328]
+  "amizmiz": [31.21710, -8.23328],
+  "estadio-harti": [31.62763, -8.00934],
+  "cine-eden": [31.62541, -7.98630],
+  "agadir": [30.42052, -9.58385]
 };
