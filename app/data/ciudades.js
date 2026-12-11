@@ -73,6 +73,8 @@ window.GUIA_CIUDADES = [
     files: ["orlando", "orlando-coords", "orlando-extra", "orlando-zones", "orlando-lugares", "orlando-hoy", "orlando-local"] },
   { id: "sidney", name: "Sídney", country: "Australia", flag: "🇦🇺", letra: "Urbanist:wght@600;700",
     files: ["sidney", "sidney-coords", "sidney-extra", "sidney-zones", "sidney-lugares", "sidney-hoy", "sidney-local"] },
+  { id: "cartagena", name: "Cartagena", country: "Colombia", flag: "🇨🇴", letra: "Sansita:wght@700",
+    files: ["cartagena", "cartagena-coords", "cartagena-extra", "cartagena-zones", "cartagena-lugares", "cartagena-hoy", "cartagena-local"] },
   { id: "montevideo", name: "Montevideo", country: "Uruguay", flag: "🇺🇾", letra: "Bitter:wght@600;700",
     files: ["montevideo", "montevideo-coords", "montevideo-extra", "montevideo-zones", "montevideo-lugares", "montevideo-hoy", "montevideo-local"] },
   { id: "miami", name: "Miami", country: "Estados Unidos", flag: "🇺🇸", letra: "Quicksand:wght@600;700",
