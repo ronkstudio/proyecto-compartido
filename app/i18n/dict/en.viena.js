@@ -635,7 +635,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Las peatonales elegantes del centro.": "The elegant pedestrian streets of the center.",
 "De noche las vidrieras están iluminadas.": "At night the shop windows are lit up.",
 "Las obleas vienesas de envoltorio rosa.": "The Viennese wafers in pink wrapping.",
-"Manner": "Manner",
 "Bombones diminutos en cajas que son un objeto de diseño.": "Tiny chocolates in boxes that are design objects.",
 "Las cajas con forma de mueble son un clásico.": "The furniture-shaped boxes are a classic.",
 "Chocolatería con producción propia.": "Chocolate shop that makes its own products.",

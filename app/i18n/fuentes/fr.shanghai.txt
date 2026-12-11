@@ -1,0 +1,851 @@
+1|Shanghai
+2|Le Bund, gratte-ciel, jardins, temples et musées
+3|Xiaolongbao, cuisine de Shanghai et de toute la Chine
+4|Terrasses avec vue, cocktails, jazz et balades illuminées
+5|Bateaux, balades à pied, Maglev et cuisine chinoise
+6|Villages d'eau, Suzhou et Hangzhou
+7|Auberges de jeunesse, hôtels historiques et de luxe
+8|Rue de Nankin, marchés, tissus et art
+9|Football, Formule 1 et parcs pour courir
+10|Acrobaties, théâtres, aquarium et Disney
+11|La carte postale de Shanghai
+12|La promenade au bord du fleuve avec ses bâtiments historiques, la rue de Nankin et les hôtels les plus célèbres.
+13|Le quartier le plus central et le plus beau ; cher et très fréquenté.
+14|Le centre-ville
+15|Le parc du Peuple, le musée de Shanghai, le Grand Théâtre et le métro avec le plus de correspondances.
+16|Idéal pour aller partout en métro.
+17|Le vieux Shanghai
+18|Le jardin Yu, le temple du dieu de la Ville, le bazar et les quais du fleuve.
+19|À visiter ; peu d'hôtels et le quartier se vide le soir.
+20|Temple et centres commerciaux de luxe
+21|Le temple Jing'an, la rue de Nankin Ouest avec ses centres commerciaux et les musées des sciences.
+22|Pratique, avec des restaurants et un bon métro.
+23|Platanes et vieilles demeures
+24|Rues arborées comme Wukang, cafés, bars à cocktails et parcs.
+25|Le quartier le plus agréable pour se promener et sortir.
+26|Ruelles restaurées
+27|Maisons shikumen transformées en restaurants, boutiques et ateliers.
+28|Joli et bien desservi.
+29|L'art au bord du fleuve
+30|La cathédrale, les musées des berges et le stade.
+31|Plus calme, avec un métro direct vers le centre.
+32|Les gratte-ciel
+33|La tour de Shanghai, la Perle de l'Orient, l'aquarium et les centres commerciaux.
+34|Hôtels de luxe avec vue ; moins d'animation le soir.
+35|Parcs et Disney
+36|Le parc du Siècle, des musées, le parc safari et Shanghai Disneyland.
+37|Pratique si vous venez pour Disney ou pour l'aéroport.
+38|Histoire et points de vue
+39|Le musée des réfugiés juifs, le parc Lu Xun et les terrasses du Bund Nord.
+40|Moins touristique et à bons prix.
+41|L'ouest
+42|Le temple du Bouddha de jade, le quartier artistique M50 et le zoo.
+43|Près de l'aéroport et de la gare de Hongqiao.
+44|Shanghai en 1 jour
+45|Une journée dans la Concession française
+46|Rues arborées, histoire, cafés et verres, le tout à pied.
+47|La photo depuis le coin de la rue.
+48|Shanghai gratuit
+49|Sur réservation et avec passeport.
+50|Fujin Road – Xinzhuang
+51|People's Square, Hengshan Road, Xujiahui et la gare de Shanghai
+52|Aéroport de Pudong – Panxiang Road
+53|Lujiazui, East Nanjing Road, People's Square, Jing'an Temple et les deux aéroports
+54|North Jiangyang Road – Gare de Shanghai-Sud
+55|Hongkou Football Stadium et Zhongshan Park
+56|Fait le tour de tout le centre : utile pour changer sans passer par People's Square
+57|Gangcheng Road – Oriental Sports Center
+58|L'est de Pudong
+59|Meilan Lake – Huamu Road
+60|Jing'an Temple et Longyang Road (train Maglev)
+61|Shiguang Road – Shendu Highway
+62|People's Square, Laoximen et le stade de Hongkou
+63|Gare de Songjiang – Caolu
+64|Xujiahui, Qibao et Sheshan
+65|Hongqiao – Jilong Road
+66|Yuyuan Garden, East Nanjing Road, Xintiandi et les deux terminaux de l'aéroport de Hongqiao
+67|North Jiading – Disney Resort
+68|Xujiahui, le West Bund et Shanghai Disneyland
+69|Qixin Road – Jinhai Road
+70|West Nanjing Road, Concession française et Hongkou
+71|Jinyun Road – Zhangjiang Road
+72|Xintiandi et le musée d'Histoire naturelle
+73|Fengbang – Guiqiao Road
+74|Yuyuan Garden, Lujiazui et Jing'an Temple
+75|Les deux applis de paiement chinoises acceptent les cartes étrangères et servent à presque tout : métro, taxis, repas et billets. Installez-les et testez-les avant de partir.
+76|La carte de transport de Shanghai s'achète dans les stations et sert dans le métro, les bus, les ferries et les taxis.
+77|11 décembre 2026. En cas de différence, fiez-vous aux panneaux du métro.
+78|Métro de Shanghai
+79|C'est l'un des plus grands au monde, avec panneaux et annonces en chinois et en anglais. Chaque ligne a un numéro et une couleur.
+80|Tôt le matin et à la sortie du travail, les rames sont bondées.
+81|Shanghai Hongqiao est la principale gare à grande vitesse : des trains en partent pour Suzhou, Hangzhou et Pékin.
+82|Pudong (PVG)
+83|Le principal aéroport pour les vols internationaux, à l'est. Il est sur la ligne 2 du métro et relié par le train Maglev à la station Longyang Road.
+84|Hongqiao (SHA)
+85|Plus proche du centre, surtout pour les vols intérieurs en Chine. Il est desservi par les lignes 2 et 10 du métro.
+86|Entre les aéroports
+87|La ligne 2 du métro relie les deux, mais le trajet est long : comptez deux heures.
+88|Ils fonctionnent au compteur. Presque aucun chauffeur ne parle anglais : montrez le nom du lieu en chinois ou la carte de l'hôtel.
+89|La Concession française et le Bund se savourent à pied. Ailleurs, les distances sont grandes.
+90|Ligne d'assistance de la ville de Shanghai (pas pour les urgences)
+91|Shanghai est très sûre pour marcher, même la nuit.
+92|Surveillez tout de même votre téléphone et votre portefeuille dans le métro, rue de Nankin et dans les lieux bondés.
+93|Sur les quais, ne courez pas pour monter quand les portes se ferment.
+94|La plus courante : des jeunes sympathiques qui veulent pratiquer leur anglais vous invitent dans une maison de thé, une galerie ou un karaoké. À la fin arrive une addition énorme. Refusez poliment.
+95|Dans les temples, si on vous propose de l'encens ou un vœu, demandez d'abord le prix.
+96|Certains jours d'hiver sont pollués : consultez l'indice de qualité de l'air (AQI) dans l'appli météo.
+97|En été, il fait très chaud et humide, et des typhons sont possibles : consultez les prévisions.
+98|En été, il fait très chaud : buvez beaucoup d'eau.
+99|Ayez toujours votre passeport : on le demande dans les musées, les trains et les hôtels.
+100|En cas de vol ou de perte du passeport, déposez plainte à la police et rendez-vous à votre consulat : ils figurent sur la carte dans Infos > Aide.
+101|Si vous continuez vers un pays tiers, de nombreuses nationalités peuvent rester jusqu'à 10 jours sans visa à Shanghai et dans les provinces voisines. La demande se fait à l'arrivée, avec le billet de sortie.
+102|Horaires à Shanghai
+103|De nombreux musées exigent une réservation préalable, à votre nom et avec le numéro de passeport.
+104|De nombreux musées ferment le lundi.
+105|D'octobre à novembre, c'est la meilleure période : températures agréables et moins de pluie.
+106|De mars à mai, c'est joli, avec des fleurs, même s'il pleut souvent.
+107|Très chaud et humide, avec de fortes pluies et parfois des typhons.
+108|Froid et humide ; le ressenti est plus froid que ce qu'indique le thermomètre.
+109|On parle mandarin et shanghaïen, et peu de gens parlent anglais. Montrez le nom du lieu en chinois.
+110|Il y a des toilettes publiques gratuites un peu partout. Emportez des mouchoirs en papier : beaucoup n'en ont pas.
+111|Xiaolongbao, shengjianbao, porc braisé au rouge, crabe poilu en automne, nouilles à la ciboule et gâteaux de riz.
+112|Passeport de Shanghai
+113|Cochez les lieux que vous connaissez et gagnez des tampons : le Bund, gratte-ciel, xiaolongbao, jardins et villages d'eau…
+114|Nuits blanches à Shanghai
+115|🍸 Terrasses, jazz et soirées
+116|Que cherchez-vous ? Xiaolongbao, le Bund, jardins, villages d'eau…
+117|Ex. : le Bund, jardin Yu, tour de Shanghai…
+118|Ex. : Lujiazui, Xintiandi, Jing'an…
+119|Ex. : China Eastern, Iberia, Air France…
+120|Xiaolongbao
+121|Villages d'eau
+122|Vers le centre (place du Peuple)
+123|Depuis l'aéroport de Pudong
+124|Depuis l'aéroport de Hongqiao
+125|Aéroports de Shanghai
+126|Depuis Pudong, le train Maglev rejoint la station Longyang Road, où l'on prend la correspondance avec le métro.
+127|La ligne 2 du métro relie les aéroports de Pudong et de Hongqiao au centre.
+128|Avec de gros bagages, le taxi est souvent plus confortable : montrez l'adresse en chinois.
+129|Le site officiel de la ville en anglais
+130|Dans le métro, on paie avec Alipay, avec la carte de transport ou avec des billets achetés aux automates.
+131|Pour les villages d'eau et d'autres excursions, de nombreuses agences proposent une voiture avec chauffeur à la journée.
+132|Gouvernement de Shanghai : actualités
+133|⭐ À la une cette semaine. Pour d'autres idées, consultez le site officiel de la ville : vérifiez avant d'y aller.
+134|Meet in Shanghai : événements
+135|Shanghai a deux aéroports : Pudong (PVG), le principal pour les vols internationaux, et Hongqiao (SHA), plus proche du centre. Vérifiez où arrive votre vol : cela change la façon de rejoindre l'hôtel.
+136|🛬 Comment rejoindre votre hébergement depuis les aéroports de Pudong ou Hongqiao
+137|💳 Comment payer avec Alipay ou WeChat dans le métro et dans la rue
+138|Centre d'information touristique du Bund
+139|Renseignements et plans pour les touristes au bord du fleuve.
+140|Commissariat du Bund
+141|Le commissariat du secteur du Bund.
+142|Commissariat de la place du Peuple
+143|Dans le secteur de la place et des musées.
+144|Commissariat de Nanjing East Road
+145|Près de la rue piétonne.
+146|Commissariat de Jing'an
+147|Dans le district de Jing'an.
+148|Commissariat de Dapuqiao
+149|Près de Tianzifang.
+150|Hôpital Huashan
+151|Grand hôpital réputé, près de la Concession française.
+152|Hôpital Ruijin
+153|Grand hôpital public, près de Xintiandi.
+154|Hôpital Zhongshan
+155|Grand hôpital universitaire.
+156|Premier Hôpital populaire de Shanghai
+157|Hôpital public au nord du centre-ville.
+158|Hôpital Renji
+159|À deux pas de la rue de Nankin et du Bund.
+160|Aéroport de Pudong
+161|Ligne 2 du métro et train Maglev.
+162|Aéroport de Hongqiao
+163|Lignes 2 et 10 du métro.
+164|Gare de Shanghai Hongqiao
+165|La principale gare des trains à grande vitesse.
+166|Gare de Shanghai
+167|Gare historique, desservie par les lignes 1, 3 et 4 du métro.
+168|Station Longyang Road
+169|C'est là que s'arrête le train Maglev.
+170|La ligne d'assistance de la ville. Pas pour les urgences.
+171|Meet in Shanghai
+172|Le site touristique de la ville, en anglais.
+173|Palais de Shanghai
+174|3 adresses de xiaolongbao et de bouchées
+175|Xiaolongbao et bouchées
+176|1 table gastronomique
+177|Navigateur
+178|Un village d'eau
+179|Shanghaïen d'honneur
+180|Réserver avec le passeport les musées et attractions qui l'exigent
+181|Acheter une carte SIM ou activer l'eSIM à l'aéroport
+182|Les classiques de Shanghai
+183|Cuisine de Shanghai
+184|Terrasses avec vue
+185|Bars avec vue
+186|Jazz et musique
+187|Le Bund et la Vieille Ville
+188|Lujiazui et Pudong
+189|Jing'an et l'ouest
+190|West Bund et Xujiahui
+191|Le Bund, la Vieille Ville et la Concession française
+192|Lujiazui et Jing'an
+193|fondue chinoise
+194|La plus grande fête de Chine : lanternes rouges et beaucoup de monde en voyage ; certains commerces ferment.
+195|La clôture du Nouvel An chinois, avec des lanternes au jardin Yu et des boulettes de riz sucrées.
+196|Pêchers en fleurs à Nanhui
+197|Dans le sud de Pudong, les pêchers fleurissent et une fête permet de les admirer.
+198|On mange des zongzi, du riz gluant enveloppé dans des feuilles.
+199|Le plus long congé national : le Bund et la rue de Nankin sont bondés. Évitez ces dates si possible.
+200|Saison du crabe
+201|Le crabe poilu arrive sur les tables de Shanghai.
+202|Les immeubles du Bund et les gratte-ciel de Lujiazui s'illuminent
+203|Départ des croisières sur le Huangpu : achetez votre billet à l'avance
+204|Le marché aux mariages se tient au parc du Peuple
+205|La promenade au bord du fleuve, avec ses édifices de l'époque coloniale et la vue sur les gratte-ciel de Lujiazui.
+206|Allez-y de jour et revenez le soir, quand les lumières s'allument.
+207|La rue commerçante la plus célèbre de la ville, avec un tronçon piéton plein de boutiques et d'enseignes au néon.
+208|Elle va de la place du Peuple jusqu'aux abords du Bund.
+209|Un dédale de ruelles aux maisons shikumen transformées en ateliers, boutiques et cafés.
+210|Les ruelles sont étroites : mieux vaut y aller tôt.
+211|Des maisons shikumen restaurées avec restaurants, bars et boutiques.
+212|Associez la visite au site du premier congrès du Parti communiste.
+213|Une rue arborée de l'ancienne Concession française, avec de belles demeures, des cafés et de petites boutiques.
+214|Parcourez-la depuis l'immeuble Wukang en direction du nord.
+215|Une rue piétonne de Hongkou liée aux écrivains des années trente.
+216|Elle se parcourt rapidement.
+217|Un village d'eau au sein de la ville, avec canaux, ponts et stands de nourriture.
+218|On y accède en métro ; c'est bondé le week-end.
+219|Le plus haut bâtiment de Chine, avec un observatoire très haut perché.
+220|La tour de télévision aux sphères roses, symbole de Lujiazui, avec des observatoires et un plancher de verre.
+221|En bas se trouve le musée d'histoire de la ville.
+222|Le gratte-ciel en forme de décapsuleur, avec des observatoires au sommet.
+223|Vérifiez la météo avant d'acheter votre billet.
+224|Un gratte-ciel inspiré des pagodes, avec un hôtel et un observatoire.
+225|L'atrium de l'hôtel se découvre de l'intérieur.
+226|Une immense collection d'art chinois ancien : bronzes, céramiques, peinture et calligraphie.
+227|Réservez à l'avance et apportez votre passeport.
+228|L'histoire de la ville dans le bâtiment de l'ancien club hippique, à côté du parc du Peuple.
+229|Montez voir la tour de l'horloge.
+230|Une maquette géante de la ville et des expositions sur sa croissance.
+231|Idéal pour se repérer avant d'explorer.
+232|L'ancien pavillon de la Chine de l'Expo 2010, aujourd'hui un musée d'art.
+233|Entrez avec votre passeport.
+234|Expo
+235|Musée d'art contemporain dans une ancienne centrale électrique au bord du fleuve.
+236|La cheminée au thermomètre se voit de loin.
+237|Musée d'art privé dans un bâtiment en béton au bord du fleuve.
+238|Ensuite, promenez-vous le long des berges.
+239|West Bund
+240|L'histoire des Juifs réfugiés à Shanghai, dans l'ancienne synagogue Ohel Moishe.
+241|Parcourez aussi les rues alentour.
+242|Le musée des sciences naturelles, avec squelettes et animaux, à côté du parc de sculptures.
+243|Un grand musée interactif, avec des salles où toucher et expérimenter.
+244|Prévoyez une demi-journée.
+245|L'histoire du cinéma chinois, qui a en grande partie débuté ici.
+246|C'est près de Xujiahui.
+247|Architecture et histoire
+248|La maison où fut fondé le Parti communiste chinois en 1921, aujourd'hui un musée.
+249|Réservation obligatoire, passeport à présenter.
+250|La maison où vécut l'artisan de la République de Chine.
+251|Associez la visite au parc Fuxing.
+252|L'immeuble en forme de proue de navire à un angle de la Concession française.
+253|La meilleure photo se prend depuis le trottoir d'en face.
+254|Un ancien abattoir en béton aux rampes et couloirs labyrinthiques.
+255|Idéal pour les photos.
+256|Un temple bouddhiste célèbre pour ses deux statues de Bouddha sculptées dans le jade.
+257|Respectez le silence et demandez avant de prendre des photos.
+258|Un grand temple bouddhiste aux toits dorés au milieu des gratte-ciel.
+259|Il se trouve juste à la sortie du métro Jing'an Temple.
+260|Un temple taoïste au cœur de la Vieille Ville, entouré d'échoppes.
+261|Visitez-le en même temps que le jardin Yu.
+262|taoïsme
+263|L'un des plus anciens temples de la ville, flanqué d'une pagode.
+264|Il est à l'écart du circuit le plus touristique et reste paisible.
+265|La cathédrale catholique en brique rouge à deux tours.
+266|Entrez en respectant les messes.
+267|Un jardin classique de l'époque Ming avec bassins, rochers, pavillons et ponts en zigzag.
+268|Allez-y tôt pour en profiter sans la foule.
+269|Ming
+270|Le parc central de la ville, à côté de la place du Peuple.
+271|Le week-end s'y tient le marché aux mariages.
+272|Un parc à la française où les habitants pratiquent le tai-chi et dansent.
+273|tai-chi
+274|Le plus grand parc de la ville, avec lacs et vélos.
+275|Une bonne idée pour une journée ensoleillée.
+276|Un parc de quartier abritant la tombe et le musée de l'écrivain Lu Xun.
+277|Le matin, il est rempli de gens qui font de l'exercice.
+278|Un grand jardin botanique avec bonsaïs et roseraie.
+279|Joli au printemps.
+280|La plus célèbre maison de xiaolongbao, à côté du jardin Yu.
+281|Il y a souvent la queue : demandez les salles à l'étage.
+282|La chaîne taïwanaise célèbre pour ses xiaolongbao à la pâte fine.
+283|Une bonne option pour commencer sans surprises.
+284|Une petite adresse populaire de brioches vapeur au bouillon.
+285|Commandez au comptoir et partagez la table.
+286|La chaîne de shengjianbao, des brioches poêlées pleines de bouillon.
+287|Croquez avec précaution : le bouillon est brûlant.
+288|Une maison traditionnelle de shengjianbao.
+289|On mange debout ou à des tables simples.
+290|Le stand de galettes à la ciboule cuites sur la plaque.
+291|Il y a souvent la queue : venez tôt.
+292|Une vieille maison de douceurs au riz et d'en-cas sur la rue de Nankin.
+293|Commandez des qingtuan ou des gâteaux de riz.
+294|Une adresse simple de xiaolongbao farcis au porc et au crabe.
+295|Demandez les produits de saison.
+296|Cuisine classique de Shanghai dans un restaurant historique de la vieille ville.
+297|Goûtez le porc braisé au rouge.
+298|Restaurant traditionnel près du pont en zigzag du jardin Yu.
+299|Commandez les dim sum de la maison.
+300|Une maison historique de cuisine shanghaïenne, étoilée au Michelin.
+301|Goûtez les crevettes sautées.
+302|Un classique populaire pour les nouilles et les plats maison.
+303|Commandez les nouilles avec leurs garnitures.
+304|Un restaurant de quartier réputé pour ses charcuteries et plats cuits à emporter.
+305|La file dans la rue est pour la vente à emporter.
+306|Une cuisine familiale shanghaïenne très appréciée, dans une petite salle.
+307|Des plats du Shanghai d'autrefois dans une ambiance d'époque ; une étoile Michelin.
+308|La chaîne de fondue chinoise (hot pot) réputée pour son service.
+309|L'attente peut être longue : prenez un ticket.
+310|Cuisine épicée du Hunan, la province de Mao.
+311|Commandez les travers au cumin.
+312|Hunan
+313|Chaîne de cuisine du nord-ouest de la Chine : agneau, pains et nouilles d'avoine.
+314|La succursale de la maison pékinoise célèbre pour son canard laqué.
+315|À deux, commandez un demi-canard.
+316|Cuisine du Sichuan et de Canton dans une salle élégante.
+317|Précisez si vous ne voulez pas trop épicé.
+318|Sichuan
+319|La version moderne du canard laqué, étoilée au Michelin.
+320|Cuisine cantonaise de luxe à l'hôtel Langham Xintiandi, deux étoiles Michelin.
+321|Réservation indispensable.
+322|Le restaurant cantonais de l'hôtel Peninsula, étoilé au Michelin.
+323|Habillez-vous avec soin et réservez.
+324|Un pionnier de la cuisine occidentale, avec terrasse face au fleuve.
+325|Demandez une table en terrasse.
+326|Cuisine française moderne à partager, dans un immeuble du Bund.
+327|Réservez côté fenêtres.
+328|Chaîne locale de salades, sandwichs et pâtes.
+329|Pratique pour un repas rapide et léger.
+330|Burgers et viandes grillées à l'occidentale.
+331|Il y a plusieurs adresses en ville.
+332|Cafés et boulangeries
+333|Boulangerie-café à l'occidentale pour le petit-déjeuner.
+334|Un délice pour commencer la journée dans la Concession.
+335|La chaîne locale de café à emporter, très populaire.
+336|On commande sur son téléphone ou au guichet.
+337|Café de spécialité né dans la ville.
+338|Goûtez les cafés d'origine du Yunnan.
+339|La chaîne japonaise de café de spécialité, près du Bund.
+340|Prenez votre café et marchez jusqu'au fleuve.
+341|Bar et piste de danse avec terrasse face à Lujiazui.
+342|Demandez s'il y a un code vestimentaire.
+343|Bar en hauteur avec l'une des plus belles vues sur le fleuve et ses deux rives.
+344|La terrasse du Ritz-Carlton à Pudong, à côté de la Perle de l'Orient.
+345|Réservez une table dehors.
+346|Un bar sans prétention sur un toit près du Bund.
+347|Belle vue sans avoir à se mettre sur son trente-et-un.
+348|Cocktails et bars à bière
+349|Un bar à cocktails caché derrière une boutique d'ustensiles de bar.
+350|Cherchez la porte dérobée.
+351|Le long comptoir classique de l'ancien club britannique du Bund.
+352|Pour un verre chargé d'histoire.
+353|Bund
+354|Brasserie artisanale de quartier avec de nombreuses pressions.
+355|Goûtez une bière artisanale chinoise.
+356|Brasserie artisanale avec cuisine américaine.
+357|Partagez un plateau de dégustation.
+358|Une cour en contrebas remplie de bars côte à côte.
+359|Faites un tour avant de choisir.
+360|Un pub tranquille dans la Concession française.
+361|Pour discuter sans crier.
+362|Un classique du jazz en direct.
+363|Arrivez avant que le groupe commence.
+364|Bar de jazz et de blues à deux pas du Bund.
+365|Demandez quel groupe joue.
+366|La salle de jazz liée au Lincoln Center de New York.
+367|Réservez votre table à l'avance.
+368|Salle de rock et de musique indépendante locale.
+369|Consultez la programmation avant d'y aller.
+370|Une grande boîte de nuit de musique électronique.
+371|La promenade nocturne gratuite : les deux rives du fleuve illuminées.
+372|Les lumières s'éteignent généralement avant minuit.
+373|Les enseignes au néon de la rue piétonne, un classique nocturne.
+374|Ensuite, continuez à pied jusqu'au Bund.
+375|Les cours avec terrasses et lumières, agréables à parcourir même sans consommer.
+376|Regardez les prix sur la carte avant de vous asseoir.
+377|Balades en bateau et à pied
+378|Balade libre entre platanes, villas et cafés, à partir de l'immeuble Wukang.
+379|Balade libre le long des bâtiments historiques jusqu'au vieux pont de fer.
+380|Promenade au bord de l'eau entre musées et espaces en plein air.
+381|Vous pouvez louer un vélo en libre-service.
+382|La croisière classique pour admirer le Bund et Pudong depuis l'eau.
+383|La traversée en bac public entre le Bund et Pudong : courte et avec vue.
+384|C'est la façon la plus simple de traverser.
+385|Expériences
+386|Des wagonnets qui passent sous le fleuve au milieu de lumières colorées.
+387|Amusant avec des enfants ; très court.
+388|tunnel
+389|Le train à sustentation magnétique qui relie la ville à l'aéroport de Pudong.
+390|Surveillez l'écran qui affiche la vitesse.
+391|Cours de cuisine, certains avec visite préalable du marché.
+392|Excursion guidée d'une journée à Zhujiajiao ou Zhouzhuang depuis le centre.
+393|Comparez les prestations de chaque agence.
+394|Un petit musée sur l'histoire et la technique du métro.
+395|Pour les passionnés de trains.
+396|La ville d'eau la plus proche, avec ses canaux et le pont Fangsheng.
+397|On y va en métro ; faites un tour en barque.
+398|L'une des villes d'eau les plus célèbres du Jiangsu.
+399|Village de canaux très soigné, idéal pour y passer la nuit.
+400|Le secteur ouest est le plus beau la nuit.
+401|Village aux longues galeries couvertes au bord de l'eau.
+402|Connue pour être apparue dans un film de Hollywood.
+403|Une ville d'eau avec des demeures de marchands de soie.
+404|Plus calme que les autres.
+405|Village aux ponts de pierre avec le jardin de la Retraite et de la Réflexion.
+406|Se combine avec Suzhou.
+407|Ville d'eau aux confins de Shanghai, moins fréquentée.
+408|On y accède par le train de Jinshan puis un bus.
+409|Le plus grand jardin classique de Suzhou, inscrit au patrimoine mondial.
+410|Suzhou est tout près en train à grande vitesse.
+411|La vieille rue le long d'un canal, avec maisons basses et ponts.
+412|Près du musée de Suzhou.
+413|Musée conçu par I. M. Pei à côté des jardins.
+414|Réservez votre billet à l'avance.
+415|Une colline avec une très ancienne pagode penchée.
+416|Il faut pas mal marcher.
+417|Le lac le plus célèbre de Chine, avec ses digues, ponts et pagodes.
+418|Hangzhou est accessible en train à grande vitesse.
+419|Un grand temple bouddhiste au milieu des forêts et de grottes sculptées.
+420|Associez-le aux plantations de thé.
+421|Nature et jardins
+422|Les terrasses de thé vert les plus célèbres de Chine.
+423|Ils se visitent à pied.
+424|Un parc de zones humides avec des canaux que l'on parcourt en bateau.
+425|Joli en automne.
+426|Deux collines avec une basilique et un observatoire dans l'ouest de la ville.
+427|On y va en métro par la ligne 9.
+428|Un jardin classique à Nanxiang, le bourg des xiaolongbao.
+429|Combinez-le avec la vieille ville.
+430|Nanxiang
+431|Auberge de jeunesse à courte distance du Bund.
+432|Demandez si la chambre choisie accepte les étrangers.
+433|Auberge de jeunesse classique derrière le Bund, avec bar sur le toit.
+434|L'emplacement est son meilleur atout.
+435|Auberge de jeunesse près de la place du Peuple et de la rue de Nankin.
+436|Bon point de départ pour se déplacer en métro.
+437|Auberge de jeunesse réputée dans le quartier de Jing'an.
+438|Elle dispose d'espaces communs pour faire des rencontres.
+439|Hôtels du centre
+440|Chaîne chinoise d'hôtels simples et soignés.
+441|Vérifiez que l'établissement accepte les étrangers.
+442|Chaîne chinoise de moyenne gamme, confortable.
+443|Réservez avec votre passeport sous la main.
+444|Hôtel d'une chaîne française, simple et central.
+445|Vérifiez la distance jusqu'au métro.
+446|Grand hôtel-tour face au parc du Peuple.
+447|Hôtel de chaîne dans le secteur de Hongqiao.
+448|Pratique si vous arrivez à cet aéroport.
+449|L'hôtel Art déco le plus célèbre du Bund.
+450|Même sans y dormir, allez voir le hall.
+451|Le gratte-ciel de 1934 face au parc du Peuple.
+452|Conçu par Hudec.
+453|Hôtel des années 1920 sur la rue de Nankin.
+454|Demandez une chambre côté façade.
+455|L'immeuble de 1934 près du pont Waibaidu.
+456|La vue sur le fleuve est son point fort.
+457|Hôtel historique dans la Concession française, avec jardins.
+458|Parcourez les bâtiments anciens.
+459|Le luxe au bord du fleuve, à l'extrémité nord du Bund.
+460|Réservez avec vue sur Pudong.
+461|Hôtel de luxe installé dans l'ancien club britannique.
+462|Le Long Bar se trouve à l'intérieur.
+463|Hôtel design près de la rue de Nankin Ouest.
+464|Bon quartier pour manger et faire des achats.
+465|Hôtel aux étages élevés de la tour de Shanghai.
+466|Pour s'offrir un luxe exceptionnel.
+467|Centre commercial de marques de luxe à Lujiazui.
+468|Pratique pour échapper à la chaleur ou à la pluie.
+469|Les grandes marques de luxe sur la rue de Nankin Ouest.
+470|Entrez, ne serait-ce que pour regarder.
+471|Un immense centre commercial près de la Perle de l'Orient.
+472|On y trouve de nombreux endroits où manger.
+473|Centre commercial élégant sur la rue Huaihai.
+474|Il communique avec le métro.
+475|Avenue commerçante avec des marques en tout genre.
+476|Plus calme que la rue de Nankin.
+477|Boutiques centenaires d'alimentation, de soie et de souvenirs où flâner et acheter.
+478|Méfiez-vous de quiconque vous invite à une cérémonie du thé : c'est une arnaque connue.
+479|Le marché de souvenirs et de nourriture autour du jardin Yu.
+480|Marchandez aux étals.
+481|Marchés et antiquités
+482|Un bâtiment avec des stands d'antiquités et de curiosités.
+483|Presque tout se marchande et beaucoup d'objets sont des copies.
+484|Des tailleurs qui confectionnent des vêtements sur mesure.
+485|Commandez dès votre arrivée pour avoir le temps de faire les essayages.
+486|Anciennes usines textiles avec galeries et ateliers.
+487|L'entrée est libre dans la plupart.
+488|Boutique presque toujours ouverte, pour l'eau, les repas rapides et les recharges.
+489|En Chine, on les appelle bianli dian.
+490|Supérette de quartier.
+491|La chaîne japonaise de supérettes.
+492|On paie avec Alipay ou WeChat.
+493|Pour des boissons et des plats préparés près des points de vue.
+494|Mieux que d'acheter à l'intérieur des tours.
+495|Supérette proposant des plats chauds.
+496|On trouve à proximité des batteries externes à louer pour le téléphone.
+497|Supermarché avec de nombreux produits importés.
+498|Utile si quelque chose de chez vous vous manque.
+499|Supermarché haut de gamme dans les centres commerciaux.
+500|Bonne charcuterie-traiteur et bons fruits.
+501|Le supermarché d'Alibaba, où l'on paie avec son téléphone.
+502|Regardez les chariots qui circulent au plafond.
+503|La chaîne allemande, avec sa propre marque et des prix bas.
+504|Bien pour faire des provisions.
+505|Hypermarché où l'on trouve de tout.
+506|Stades et sports
+507|Le stade de football du Shanghai Shenhua.
+508|Les billets s'achètent avec le passeport.
+509|Le grand stade de Xujiahui, qui accueille matchs et concerts.
+510|Consultez la programmation.
+511|Le stade du Shanghai Port.
+512|Le circuit du Grand Prix de Chine de Formule 1.
+513|Parcs pour courir
+514|Allée au bord du fleuve pour courir avec vue sur le Bund.
+515|Il y a moins de monde tôt le matin.
+516|Un grand parc où l'on court et pratique le tai-chi.
+517|Joignez-vous à eux le matin.
+518|Un parc forestier au nord, avec sentiers et kayak.
+519|Une escapade verte en pleine ville.
+520|Acrobatie et théâtre
+521|Le grand spectacle d'acrobatie chinoise sous un chapiteau en forme de dôme.
+522|Achetez vos billets à l'avance.
+523|Acrobatie chinoise dans un théâtre de la rue de Nankin Ouest.
+524|Idéal pour une soirée tranquille.
+525|Représentations d'opéra traditionnel chinois.
+526|Certaines sont surtitrées en anglais.
+527|Opéra, ballet et concerts dans un théâtre au toit incurvé.
+528|Salles de concert et théâtre à Pudong.
+529|Vu d'en haut, il ressemble à une fleur.
+530|Parcs, aquariums et zoo
+531|Le parc Disney, avec des attractions propres à la Chine.
+532|Utilisez l'application officielle et achetez à l'avance.
+533|La promenade de boutiques et de restaurants à côté du parc, sans billet.
+534|On peut y aller sans entrer dans le parc.
+535|Parc d'attractions avec montagnes russes à Songjiang.
+536|Une journée entière.
+537|Le parc aquatique à côté de Happy Valley.
+538|Un grand aquarium avec un long tunnel sous les requins.
+539|Il est à côté de la Perle de l'Orient.
+540|Un vaste zoo, avec des pandas.
+541|Les pandas sont plus actifs le matin.
+542|Un parc de type safari dans le sud de Pudong.
+543|Parcourez la zone en bus.
+544|Une passerelle circulaire surélevée entre les gratte-ciel, gratuite.
+545|C'est d'ici qu'on prend la plus belle photo de la Perle de l'Orient.
+546|Cantine mexicaine dans le secteur de l'ancienne Concession.
+547|Idéal pour changer de saveurs.
+548|Commandez un naan en accompagnement.
+549|Un local simple avec des frigos remplis de bières au choix.
+550|On boit sur place, à des tables toutes simples.
+551|Bar décontracté à cocktails et bières, très fréquenté.
+552|Ambiance d'étudiants et d'étrangers.
+553|Le grand magasin historique de la rue de Nankin.
+554|Bon endroit pour découvrir des marques chinoises.
+555|Immeuble du Bund avec boutiques de luxe et restaurants.
+556|Admirez l'architecture intérieure.
+557|Le grand magasin japonais dans le secteur de Hongqiao.
+558|Agréable pour son espace gourmand en sous-sol.
+559|Une salle d'escalade en intérieur.
+560|On peut louer les chaussons.
+561|Un autre centre d'escalade en salle.
+562|Renseignez-vous sur le cours d'essai.
+563|Piste au bord du fleuve pour courir et faire du vélo.
+564|Certains tronçons ont un skatepark et un mur d'escalade.
+565|Un parc d'attractions classique avec une grande roue.
+566|Par temps clair, la vue est belle.
+567|Un marché sur plusieurs étages consacré au thé et aux théières.
+568|Goûtez avant d'acheter et comparez les stands.
+569|Le Bund et Nanjing Road
+570|Place du Peuple
+571|Vieille ville et Yuyuan
+572|Jing'an
+573|Concession française
+574|Xintiandi et Tianzifang
+575|Xujiahui et West Bund
+576|Lujiazui
+577|Pudong et l'est
+578|Hongkou
+579|Changning et Putuo
+580|Hors de Shanghai
+581|Terrasses, jazz et nuit
+582|Le Bund, Huangpu
+583|Aéroport de Pudong (PVG)
+584|Aéroport de Hongqiao (SHA)
+585|Rues arborées, histoire, cafés et verres, le tout à pied. Touchez chaque étape pour voir le détail.
+586|Tout ce qu'il vous faut pour parcourir la ville
+587|Visites et expériences
+588|Allez-y tôt.
+589|Jour 1 · matin
+590|Jour 1 · après-midi
+591|Jour 1 · soir
+592|Jour 2 · matin
+593|Jour 2 · après-midi
+594|Jour 2 · soir
+595|Jour 3 · matin
+596|Jour 3 · après-midi
+597|Jour 3 · soir
+598|Café
+599|Le meilleur sans payer d'entrées.
+600|Une journée pensée pour les enfants.
+601|Acrobaties.
+602|Circulaire
+603|Alipay et WeChat
+604|Carte de transport
+605|Billets à l'unité
+606|Aux distributeurs des stations, on achète un billet pour un trajet : choisissez la station d'arrivée et payez.
+607|Contrôles
+608|Dans chaque station de métro, votre sac passe au scanner, comme à l'aéroport. Pensez-y si vous êtes pressé.
+609|Un réseau immense
+610|Longues correspondances
+611|Dans les grandes stations, les couloirs entre lignes sont longs : prévoyez du temps.
+612|Heures de pointe
+613|Dernier train
+614|Le métro ne roule pas toute la nuit. Si vous sortez tard, rentrez en taxi ou avec DiDi.
+615|Trains à grande vitesse
+616|Gares
+617|Billets
+618|Ils s'achètent avec le passeport, sur le site et l'appli officiels 12306 (en anglais) ou via des agences comme Trip.com. Le jour du voyage, on entre en présentant son passeport.
+619|Arrivez en avance
+620|Les gares sont immenses, avec contrôles de sécurité et de passeport : arrivez en avance.
+621|Ne prenez un taxi qu'à la file officielle, jamais avec quelqu'un qui vous le propose dans l'aéroport.
+622|L'appli pour réserver voitures et taxis, en anglais et avec une carte étrangère. Elle marche aussi depuis Alipay.
+623|Uber
+624|Il ne fonctionne pas en Chine.
+625|À pied et à vélo
+626|Vélos en libre-service
+627|Il y a des vélos en libre-service à chaque coin de rue ; on les déverrouille en scannant le code avec Alipay.
+628|Attention
+629|Les scooters électriques sont silencieux et roulent sur les pistes cyclables, parfois sur le trottoir : regardez toujours avant de traverser.
+630|Police
+631|Ambulance
+632|Accidents de la route
+633|Une ville très sûre
+634|Arnaques aux touristes
+635|Dans les aéroports et les gares, ne prenez un taxi qu'à la file officielle ou via DiDi.
+636|Sur les marchés, le premier prix peut être plusieurs fois le vrai : marchandez ou passez votre chemin.
+637|Air et climat
+638|Documents et aide
+639|Si vous logez chez un particulier et non à l'hôtel, vous devez vous enregistrer au commissariat du quartier dans les 24 heures suivant votre arrivée. Les hôtels s'en chargent pour vous.
+640|Prenez une assurance voyage : les hôpitaux où l'on parle anglais sont chers.
+641|Pour entrer en Chine
+642|Sans visa, pour l'instant
+643|Les passeports d'Argentine, du Brésil, du Chili, du Pérou, d'Uruguay, d'Espagne, d'Italie, de France et d'autres pays peuvent entrer sans visa jusqu'à 30 jours, pour le tourisme. La Chine a prolongé cette règle jusqu'au 31 décembre 2028 : si vous voyagez après, vérifiez si elle a de nouveau été prolongée.
+644|Transit de 240 heures
+645|Autres pays
+646|Si votre pays n'est pas sur la liste, il vous faut un visa : renseignez-vous auprès d'une ambassade ou d'un consulat de Chine.
+647|Avant le vol
+648|Remplissez la carte d'arrivée en ligne sur le site officiel de l'immigration chinoise : vous gagnerez du temps à l'aéroport.
+649|Yuan ou renminbi (CNY). Dans la rue, on dit kuai.
+650|On paie avec le téléphone
+651|En Chine, presque tout se paie avec Alipay ou WeChat Pay. Les deux acceptent les cartes étrangères : ajoutez votre carte dans l'appli avant de partir.
+652|Les commerces doivent accepter les billets, mais beaucoup n'ont pas de monnaie : ayez des petites coupures.
+653|Distributeurs
+654|Les distributeurs des grandes banques, comme Bank of China ou ICBC, acceptent les cartes étrangères.
+655|On ne laisse pas de pourboire.
+656|Internet et applis
+657|Ce qui ne marche pas
+658|Avec un accès internet chinois, Google (Maps, Gmail, Traduction), WhatsApp, Instagram, Facebook et YouTube ne fonctionnent pas.
+659|Votre SIM ou une eSIM
+660|Avec l'itinérance de votre pays ou une eSIM de voyage achetée à l'étranger, ils marchent en général. Avec une SIM chinoise ou le wifi de l'hôtel, non.
+661|Cartes
+662|Google Maps fonctionne mal en Chine : Plans d'Apple marche bien sur iPhone, tout comme les applis chinoises Amap et Baidu.
+663|Installez avant
+664|Téléchargez Alipay, WeChat, DiDi et un traducteur avant de partir, tant que tout fonctionne.
+665|Réservations avec passeport
+666|Lundis
+667|On déjeune et dîne tôt. Beaucoup de restaurants ferment la cuisine plus tôt qu'on ne le pense.
+668|Jours fériés chinois
+669|Au Nouvel An chinois et la première semaine d'octobre, tout le pays voyage : tout est plein et les billets s'épuisent.
+670|Automne
+671|Printemps
+672|Été
+673|Hiver
+674|220 V. Les prises à trois broches en V ressemblent à celles d'Argentine et d'Australie, et beaucoup acceptent aussi deux broches plates ou rondes.
+675|L'eau du robinet ne se boit pas : achetez de l'eau ou faites-la bouillir. Les hôtels ont une bouilloire.
+676|Toilettes
+677|À table
+678|Les plats se partagent au centre. Ne plantez pas vos baguettes debout dans le riz.
+679|Thé et eau chaude
+680|Au restaurant, on vous sert du thé ou de l'eau chaude : c'est normal.
+681|Files et bousculades
+682|Dans le métro et la foule, on se bouscule un peu : ce n'est pas impoli.
+683|Pas de station de métro à proximité : mieux vaut le taxi ou DiDi
+684|Yuan
+685|Montant en yuans
+686|Site officiel des aéroports
+687|Trains chinois (12306)
+688|Billets de train officiels, avec passeport
+689|Voitures et taxis par appli
+690|Ne prenez un taxi qu'à la file officielle ou via DiDi : refusez les offres dans l'aéroport.
+691|Le plus grand opérateur mobile de Chine
+692|Avec une SIM chinoise ou le wifi de l'hôtel, Google, WhatsApp et Instagram ne marchent pas.
+693|L'itinérance de votre opérateur ou une eSIM de voyage achetée avant le départ permet en général de garder toutes vos applis.
+694|Dans les aéroports, il y a des cartes SIM chinoises pour touristes : elles s'achètent avec le passeport.
+695|Avant de partir, installez Alipay et WeChat et ajoutez votre carte : en Chine, presque tout se paie avec le téléphone.
+696|Ayez un peu d'argent liquide en petites coupures, au cas où l'appli ne marche pas.
+697|Si le distributeur ou le terminal propose de vous débiter dans votre devise, choisissez de payer en yuans.
+698|Métro avec la carte bancaire, DiDi et trains
+699|Billets de train officiels
+700|Lignes de métro
+701|Pour les taxis et les vélos partagés, utilisez DiDi ou Alipay.
+702|Métro, trains à grande vitesse, aéroports et DiDi
+703|Ce n'est pas conseillé : en Chine, le permis de conduire international n'est pas valable et il faut un permis chinois. Pour quitter la ville, mieux vaut le train, une excursion ou une voiture avec chauffeur.
+704|eHi
+705|Location de voitures (en chinois)
+706|CAR Inc
+707|La Chine ne reconnaît pas le permis international : pour conduire, il faut un permis temporaire chinois.
+708|On roule à droite, mais la circulation est dense et les scooters électriques surgissent de partout.
+709|Pour payer
+710|L'appli de paiement utilisée partout. Elle accepte les cartes étrangères et intègre DiDi, les vélos et les billets.
+711|com.eg.android.AlipayGphone
+712|Messages et paiements : presque tous les Chinois l'utilisent.
+713|Pour réserver voitures et taxis, en anglais.
+714|Cartes et itinéraires en transports qui marchent bien en Chine.
+715|Billets de train, hôtels et entrées, en anglais.
+716|Pour être tranquille
+717|La qualité de l'air, pour savoir s'il faut porter un masque.
+718|Pour traduire
+719|Dictionnaire de chinois : traduit les panneaux avec l'appareil photo.
+720|Changements dans les transports et les sites.
+721|Coupures, tempêtes et fermetures dans l'actualité du jour.
+722|Bonjour
+723|Merci
+724|Pardon, excusez-moi
+725|Parlez-vous anglais ?
+726|Je veux ceci (en montrant)
+727|Combien ça coûte ?
+728|C'est trop cher
+729|Où se trouve… ?
+730|Où sont les toilettes ?
+731|Pas épicé, s'il vous plaît
+732|Je ne comprends pas
+733|J'ai besoin d'un médecin
+734|📵 Quelles applis ne marchent pas en Chine et comment s'y préparer
+735|🛂 Quand vous pouvez entrer sans visa
+736|Aide aux touristes
+737|Hôpitaux avec urgences
+738|Consulats
+739|Aéroports et gares
+740|Consulat d'Argentine
+741|Démarches et aide consulaire.
+742|Consulat du Brésil
+743|Consulat du Chili
+744|Consulat de Colombie
+745|Consulat d'Espagne
+746|Consulat d'Italie
+747|Consulat du Mexique
+748|Consulat du Pérou
+749|Ambassade d'Uruguay
+750|Dans le complexe diplomatique de Liangmaqiao.
+751|Ligne 12345
+752|Pharmacies à proximité, sur la carte.
+753|Trouvez les consulats sur la carte.
+754|Supérette 24 h/24
+755|Toilettes
+756|Street food
+757|Pèlerin
+758|3 temples
+759|Temples et églises
+760|Historien
+761|2 musées
+762|D'en haut
+763|3 belvédères
+764|Points de vue et gratte-ciel
+765|Passeport valable au moins 6 mois et une copie sur le téléphone
+766|Vérifier si votre passeport permet d'entrer sans visa ou s'il faut en demander un
+767|Remplir la carte d'arrivée en ligne sur le site de l'immigration chinoise
+768|Installer Alipay et WeChat et y ajouter votre carte
+769|Installer DiDi, une carte qui fonctionne en Chine et un traducteur
+770|Acheter une eSIM de voyage ou activer l'itinérance
+771|Télécharger ce guide avant de partir
+772|Faire un petit paiement test avec Alipay ou WeChat
+773|Retirer un peu de liquide en petites coupures
+774|Consulter la qualité de l'air du jour avant de sortir
+775|Temples
+776|Jardins et parcs
+777|Musique live et clubs
+778|Excursions d'une journée
+779|Janvier ou février
+780|Nouvel An chinois
+781|Février ou mars
+782|Fête des lanternes
+783|Mars et avril
+784|Début mai
+785|Congé de la fête du Travail
+786|Plusieurs jours fériés dans tout le pays : les sites sont bondés et les billets épuisés.
+787|Mai ou juin
+788|Fête des bateaux-dragons
+789|Septembre ou octobre
+790|Fête de la mi-automne
+791|La fête de la pleine lune : on offre et on mange des gâteaux de lune.
+792|Du 1er au 7 octobre
+793|Semaine d'or
+794|Octobre et novembre
+795|Manger en Chine
+796|Cartes avec photos
+797|Beaucoup de restaurants ont une carte avec photos ou un QR code pour commander sur le téléphone : montrer du doigt, c'est permis.
+798|À partager
+799|Les plats se commandent pour le milieu de la table. Un par personne et un riz suffisent.
+800|Épicé
+801|Si vous ne voulez pas épicé, dites « bú yào là » (pas épicé).
+802|Pas de pourboire. On paie à la caisse ou en scannant le code de la table.
+803|Urgences
+804|Ambulance : 120. Les numéros d'urgence ont des interprètes gratuits.
+805|Hôpitaux
+806|Les grands hôpitaux ont des services internationaux où l'on parle anglais. Ils sont sur la carte dans Info > Aide.
+807|Cherchez le panneau 药店 (pharmacie). Emportez vos médicaments avec l'ordonnance et la boîte d'origine.
+808|Vivement conseillée : les soins dans les hôpitaux pour étrangers sont chers.
+809|Le guide ne retient que des lieux à la réputation durable : distinctions officielles, guides reconnus et bon consensus dans les avis publics.
+810|Dans chaque fiche, le bouton « Avis, horaires et photos » ouvre le lieu dans Google Maps avec sa note, ses avis, ses horaires à jour et ses photos. En Chine, il marche avec l'itinérance de votre pays ou une eSIM de voyage.
+811|Quartiers et rues
+812|Choisissez un jour dégagé.
+813|contemporain
+814|Les enfants adorent.
+815|Allez-y le matin.
+816|rapide
+817|Michelin
+818|Réserve à l'avance.
+819|Mieux vaut réserver.
+820|Cuisines de Chine
+821|Bien pour y aller en groupe.
+822|Pékin
+823|Allez-y au coucher du soleil.
+824|en direct
+825|Apportez votre passeport.
+826|électro
+827|Portez des chaussures confortables.
+828|à pied
+829|Faites-le au coucher du soleil.
+830|Choisissez le départ au coucher du soleil.
+831|technologie
+832|Réservez à l'avance.
+833|guide
+834|C'est bondé le week-end.
+835|galeries
+836|Villes voisines
+837|Auberges de jeunesse
+838|Demandez un étage élevé.
+839|Hôtels chargés d'histoire
+840|Art déco
+841|Hôtels de luxe
+842|Rues et centres commerciaux
+843|Pratique pour un petit-déjeuner rapide.
+844|Apportez votre sac.
+845|On y va en métro.
+846|Les billets partent vite.
+847|Formule 1
+848|Consultez la programmation.
+849|montagnes russes
+850|Ouvert à la belle saison.
+851|Cuisine indienne.

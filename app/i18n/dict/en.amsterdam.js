@@ -329,7 +329,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Zuid y los estadios": "Zuid and the stadiums",
 "Centro, canales y Jordaan": "Centre, canals and Jordaan",
 "Museos, Vondelpark y De Pijp": "Museums, Vondelpark and De Pijp",
-"Marzo a mayo": "March to May",
 "Temporada de tulipanes": "Tulip season",
 "Los campos de flores se llenan de colores y abre el Keukenhof, unas ocho semanas.": "The flower fields fill with colour and Keukenhof opens for about eight weeks.",
 "27 de abril": "27 April",

@@ -451,7 +451,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Combinalo con la iglesia del Redentore.": "Mit der Redentore-Kirche kombinieren.",
 "Un circuito de iglesias con obras de arte, con entrada propia o pase.": "Ein Rundgang durch Kirchen mit Kunstwerken, mit Einzeleintritt oder Pass.",
 "Mirá la lista de iglesias en la web de Chorus.": "Die Liste der Kirchen steht auf der Website von Chorus.",
-"Ciudades cercanas": "Städte in der Nähe",
 "La capilla pintada por Giotto, la universidad y plazas con mercado.": "Die von Giotto ausgemalte Kapelle, die Universität und Marktplätze.",
 "La capilla Scrovegni se reserva antes.": "Die Scrovegni-Kapelle muss vorab reserviert werden.",
 "El anfiteatro romano, la casa de Julieta y un centro precioso.": "Das römische Amphitheater, Julias Haus und ein wunderschönes Zentrum.",

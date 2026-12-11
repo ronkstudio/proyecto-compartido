@@ -305,7 +305,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Cocina peruana en Manuel Montt.": "Manuel Montt のペルー料理。",
 "Probá el ceviche.": "セビーチェを試してみて。",
 "Restaurante peruano en Bellavista.": "Bellavista のペルー料理店。",
-"Cocina de la India.": "インド料理。",
 "Cocina vietnamita.": "ベトナム料理。",
 "Una buena pausa de lo local.": "地元料理の合間のよい息抜きに。",
 "Cocina vasca y española.": "バスク料理とスペイン料理。",

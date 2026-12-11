@@ -159,7 +159,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Metro de San Pablo": "サンパウロ地下鉄",
 "Líneas, estado del servicio y avisos.": "路線、運行状況、お知らせ。",
 "Buscalo en el mapa y confirmá la dirección y los días de atención en su web oficial.": "地図で探し、公式サイトで住所と営業日を確認してください。",
-"Consulado de Perú": "ペルー領事館",
 "3 museos y centros culturales": "美術館・文化センター3か所",
 "Museos y centros culturales": "美術館・文化センター",
 "2 parques o miradores": "公園・展望台2か所",

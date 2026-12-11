@@ -159,7 +159,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Metro de San Pablo": "São Paulo Metro",
 "Líneas, estado del servicio y avisos.": "Lines, service status and notices.",
 "Buscalo en el mapa y confirmá la dirección y los días de atención en su web oficial.": "Look it up on the map and confirm the address and opening days on its official website.",
-"Consulado de Perú": "Consulate of Peru",
 "3 museos y centros culturales": "3 museums and cultural centers",
 "Museos y centros culturales": "Museums and cultural centers",
 "2 parques o miradores": "2 parks or viewpoints",

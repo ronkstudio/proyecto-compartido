@@ -251,7 +251,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "La cadena peruana de hamburguesas.": "La chaîne péruvienne de hamburgers.",
 "Probá las salsas locales.": "Goûtez les sauces locales.",
 "Panadería y comida al paso en Miraflores.": "Boulangerie et en-cas sur le pouce à Miraflores.",
-"Sirve para un desayuno rápido.": "Pratique pour un petit-déjeuner rapide.",
 "Cebichería conocida de Miraflores.": "Cevicherie réputée de Miraflores.",
 "El cebiche es plato de mediodía: andá temprano.": "Le cebiche est un plat de midi : allez-y tôt.",
 "Cebichería sencilla del centro.": "Cevicherie toute simple du centre.",

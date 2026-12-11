@@ -151,7 +151,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Ambulancia y bomberos: 119": "Ambulância e bombeiros: 119",
 "Tienda de conveniencia (pyeonuijeom)": "Loja de conveniência (pyeonuijeom)",
 "Vida de palacio": "Vida de palácio",
-"Templos e iglesias": "Templos e igrejas",
 "2 templos, mezquitas o iglesias": "2 templos, mesquitas ou igrejas",
 "Mesa coreana": "Mesa coreana",
 "3 lugares de cocina coreana": "3 lugares de cozinha coreana",

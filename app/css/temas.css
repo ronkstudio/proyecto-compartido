@@ -1528,3 +1528,47 @@
   }
 }
 :root[data-ciudad="losangeles"] { font-synthesis: none; }
+
+/* Shanghái (tarjeta #399): el jade, el azul de la noche sobre el río y el rosa de la Perla Oriental, con abanicos art déco. */
+:root[data-ciudad="shanghai"] {
+  --accent: #0b6660;
+  --accent-ink: #ffffff;
+  --bg: #f4f9f8;
+  --brand: #082a33;
+  --hero-bg: linear-gradient(180deg, #061c29 0%, #0a3d48 45%, #0d655e 78%, #8c2c5c 100%);
+  --hero-glow: radial-gradient(circle, rgba(255, 120, 180, .34), rgba(255, 120, 180, 0) 62%);
+  --hero-motif: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='24' viewBox='0 0 48 24' fill='none' stroke='%23fff' stroke-width='1'%3E%3Cpath d='M0 24a24 24 0 0 1 48 0M8 24a16 16 0 0 1 32 0M16 24a8 8 0 0 1 16 0M24 24V0'/%3E%3C/svg%3E");
+  --hero-motif-op: .12;
+  --hero-motif-size: 48px 24px;
+  --hero-shadow: rgba(8, 42, 51, .3);
+  --ink: #0f2427;
+  --ink-2: #35504f;
+  --ink-3: #516765;
+  --line: #d3e6e3;
+  --radius: 3px;
+  --serif: "Federo", "Trebuchet MS", sans-serif;
+  --shadow: 0 3px 0 rgba(11, 102, 96, .16);
+  --sun: #fbd9e8;
+  --sun-ink: #7c1d4b;
+  --surface: #ffffff;
+  --surface-2: #e6f2f0;
+}
+@media (prefers-color-scheme: dark) {
+  :root[data-ciudad="shanghai"] {
+    --accent: #6fd8cc;
+    --accent-ink: #04201e;
+    --bg: #081416;
+    --brand: #051013;
+    --hero-bg: linear-gradient(180deg, #030f17 0%, #06232a 45%, #083a37 78%, #4a1632 100%);
+    --hero-glow: radial-gradient(circle, rgba(255, 120, 180, .22), rgba(255, 120, 180, 0) 62%);
+    --hero-shadow: rgba(0, 0, 0, .5);
+    --ink: #e9f5f3;
+    --ink-2: #bcd4d1;
+    --ink-3: #88a3a0;
+    --line: #1d3739;
+    --shadow: 0 3px 0 rgba(0, 0, 0, .45);
+    --surface: #102124;
+    --surface-2: #172d30;
+  }
+}
+:root[data-ciudad="shanghai"] { font-synthesis: none; }
