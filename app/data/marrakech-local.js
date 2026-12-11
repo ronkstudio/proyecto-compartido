@@ -16,7 +16,7 @@
     pasaporteSub: "Marcá los lugares que conocés y ganá sellos: palacios, zocos, jardines, hammams, desierto…",
     trasnoche: "Trasnoche en Marrakech",
     interesNoche: "🌙 Terrazas y noche",
-    metro: "Autobuses",                          // igual al título del bloque de transporte donde van las líneas
+    metro: "Tren y buses de larga distancia",                          // igual al título del bloque de transporte donde van las líneas
     sinEstacion: "Sin parada de bus cerca: mejor a pie o en taxi petit",
     buscarEj: "¿Qué buscás? Palacios, tajín, hammam, jardines…",
     rutaEj: "Ej.: Plaza Yamaa el Fna, Jardín Majorelle, Palacio de la Bahía…",

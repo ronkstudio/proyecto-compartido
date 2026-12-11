@@ -159,7 +159,6 @@ window.CITY_COORDS.marrakech = {
   "oukaimeden": [31.20528, -7.86132],
   "cascadas-de-ouzoud": [32.01549, -6.71947],
   "desierto-de-agafay": [31.43737, -8.14359],
-  "merzouga-y-el-sahara": [31.09992, -4.01409],
   "jardin-anima": [31.40135, -7.82662],
   "essaouira": [31.51183, -9.76209],
   "amizmiz": [31.21710, -8.23328],

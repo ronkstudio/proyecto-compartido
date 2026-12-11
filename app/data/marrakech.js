@@ -82,8 +82,10 @@ window.CITY_DATA.marrakech = {
   ],
 
   /* ───────────── TRANSPORTE ───────────── */
-  /* Marrakech no tiene metro: no hay líneas de subte. */
-  subte: [],
+  /* Marrakech no tiene metro: se listan las estaciones de tren y buses de larga distancia. */
+  subte: [
+    { line: "Trenes y buses de larga distancia", color: "#0b7285", route: "Estación de tren, terminal de buses, CTM y aeropuerto", useful: "Trenes a Casablanca y Rabat; buses a Essaouira y Agadir" }
+  ],
   transport: [
     /* Revisado el 11/12/2026 con Wikivoyage. */
     { icon: "🚕", title: "Taxis y apps", items: [
