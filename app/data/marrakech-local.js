@@ -73,7 +73,9 @@
     },
     apps: [
       ["🚌", "Para moverse", [        ["Moovit", "Qué bus tomar, con horarios en vivo.", 498477945, "com.tranzmate"],
-        ["Google Maps", "Mapas y recorridos en transporte, a pie y en bici.", 585027354, "com.google.android.apps.maps"]
+        ["Google Maps", "Mapas y recorridos en transporte, a pie y en bici.", 585027354, "com.google.android.apps.maps"],
+        ["MAPS.ME", "Mapas que funcionan sin internet: útiles en los callejones de la medina.", 510623322, "com.mapswithme.maps.pro"],
+        ["inDrive", "Pedís un auto y proponés el precio del viaje.", 780125801, "sinet.startup.inDriver"]
       ]],
       ["💬", "Para comunicarte", [
         ["WhatsApp", "Se usa para reservas, consultas y avisos con riads y guías.", 310633997, "com.whatsapp"],

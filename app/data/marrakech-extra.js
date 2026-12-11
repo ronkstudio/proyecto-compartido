@@ -74,6 +74,11 @@ window.CITY_EXTRA.marrakech = {
   zonasDosDias: [["La medina y la Kasbah", [0]], ["Guéliz y Majorelle", [1]]],
   zonaChicos: 1,
 
+  /* Estaciones y terminales (ubicaciones de OpenStreetMap, 11/12/2026). */
+  stations: {
+    "Trenes y buses de larga distancia": [["Estación de tren de Marrakech", 31.63043, -8.01767], ["Terminal de buses de larga distancia", 31.63607, -7.99896], ["Estación CTM", 31.62676, -8.02028], ["Aeropuerto Marrakech-Menara", 31.60587, -8.03246]]
+  },
+
   synonyms: {
     desayuno: "café", brunch: "café", merienda: "café", cafeteria: "café", te: "té",
     hotel: "hospedaje", hoteles: "hospedaje", dormir: "hospedaje", alojamiento: "hospedaje", hostal: "hostel", riad: "riads",
@@ -82,8 +87,14 @@ window.CITY_EXTRA.marrakech = {
     kiosco: "hanut", almacen: "hanut", tienda: "hanut", market: "supermercado", super: "supermercado", bazar: "zoco", mercado: "zoco", banos: "hammam", bano: "hammam"
   },
 
-  /* Calendario: sin fechas confirmadas todavía. */
+  /* Calendario (fechas de Wikipedia, 11/12/2026). */
   events: [
+    { m: [1], when: "Fines de enero", icon: "🏃", name: "Maratón de Marrakech", desc: "Una carrera anual de unos cinco mil corredores por las calles de la ciudad. Algunas calles se cortan y el tránsito cambia ese día." },
+    { m: [1], when: "11 de enero", icon: "🇲🇦", name: "Día de la Proclamación de la Independencia", desc: "Feriado nacional: muchos comercios y oficinas cierran o abren con otro horario." },
+    { m: [3, 4], when: "Suele jugarse en abril (a veces en marzo)", icon: "🎾", name: "Grand Prix Hassan II de tenis", desc: "Torneo de tenis de la serie ATP 250 sobre polvo de ladrillo. Es el único torneo de la serie que se juega en África." },
+    { m: [7], when: "30 de julio", icon: "👑", name: "Fiesta del Trono", desc: "Feriado nacional que recuerda la entronización del rey, con actos en todo el país." },
+    { m: [11], when: "6 y 18 de noviembre", icon: "🎉", name: "Marcha Verde y Día de la Independencia", desc: "Dos feriados nacionales en noviembre: algunos comercios cierran y hay actos y banderas en las calles." },
+    { m: [11, 12], when: "Fines de noviembre y principios de diciembre", icon: "🎬", name: "Festival Internacional de Cine de Marrakech", desc: "Nueve días de películas de todo el mundo y alfombra roja con figuras del cine, con funciones en distintas salas de la ciudad." }
   ],
 
   /* Bloques extra para Info práctica. */
