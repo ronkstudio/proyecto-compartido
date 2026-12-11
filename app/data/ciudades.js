@@ -75,6 +75,8 @@ window.GUIA_CIUDADES = [
     files: ["sidney", "sidney-coords", "sidney-extra", "sidney-zones", "sidney-lugares", "sidney-hoy", "sidney-local"] },
   { id: "cartagena", name: "Cartagena", country: "Colombia", flag: "🇨🇴", letra: "Sansita:wght@700",
     files: ["cartagena", "cartagena-coords", "cartagena-extra", "cartagena-zones", "cartagena-lugares", "cartagena-hoy", "cartagena-local"] },
+  { id: "marrakech", name: "Marrakech", country: "Marruecos", flag: "🇲🇦", letra: "Marcellus:wght@400",
+    files: ["marrakech", "marrakech-coords", "marrakech-extra", "marrakech-zones", "marrakech-lugares", "marrakech-hoy", "marrakech-local"] },
   { id: "montevideo", name: "Montevideo", country: "Uruguay", flag: "🇺🇾", letra: "Bitter:wght@600;700",
     files: ["montevideo", "montevideo-coords", "montevideo-extra", "montevideo-zones", "montevideo-lugares", "montevideo-hoy", "montevideo-local"] },
   { id: "miami", name: "Miami", country: "Estados Unidos", flag: "🇺🇸", letra: "Quicksand:wght@600;700",
