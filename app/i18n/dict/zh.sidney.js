@@ -638,5 +638,17 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Vuelo en globo al amanecer sobre el campo del suroeste de Sídney.": "日出时分乘热气球飞越悉尼西南郊野。",
 "Puede suspenderse por el clima: dejá un día libre.": "可能因天气取消，请预留一天。",
 "Salidas en velero por el puerto y cursos de navegación.": "海港帆船出游和航海课程。",
-"Llevá abrigo y protector solar.": "请带保暖衣物和防晒霜。"
+"Llevá abrigo y protector solar.": "请带保暖衣物和防晒霜。",
+"Centro y Circular Quay": "市中心与环形码头",
+"The Rocks y Barangaroo": "岩石区与巴兰加鲁",
+"Darling Harbour y Pyrmont": "达令港与派尔蒙",
+"Surry Hills y Darlinghurst": "萨里山与达令赫斯特",
+"Potts Point y Woolloomooloo": "波茨角与伍尔卢姆卢",
+"Newtown y Glebe": "新城与格利布",
+"Paddington y Moore Park": "帕丁顿与摩尔公园",
+"Bondi y playas del este": "邦迪与东部海滩",
+"North Sydney y Mosman": "北悉尼与莫斯曼",
+"Pubs, cócteles y música en vivo": "酒吧、鸡尾酒与现场音乐",
+"La salida clásica a las Blue Mountains. Tocá cada parada para ver el detalle.": "经典的蓝山一日游。点击各站查看详情。",
+"Planes bajo techo. Tocá cada parada para ver el detalle.": "室内行程。点击各站查看详情。"
 });

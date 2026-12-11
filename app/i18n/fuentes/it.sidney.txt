@@ -658,148 +658,160 @@
 658|Può essere annullato per il meteo: tieni un giorno libero.
 659|Uscite in barca a vela nella baia e corsi di vela.
 660|Porta un capo pesante e la crema solare.
-661|Tour ed esperienze
-662|Elegante e verde
-663|Per una giornata intera
-664|Giorno 1 · mattina
-665|Giorno 1 · pomeriggio
-666|Giorno 1 · sera
-667|Giorno 2 · mattina
-668|Giorno 2 · pomeriggio
-669|Giorno 3 · mattina
-670|Giorno 3 · mezzogiorno
-671|Giorno 3 · pomeriggio
-672|Il meglio senza spendere in biglietti.
-673|Giorno di pioggia
-674|Una giornata pensata per i bambini.
-675|Prima di tutto
-676|11 dicembre 2026. Se qualcosa non coincide, valgono i cartelli e i siti ufficiali.
-677|Traghetti
-678|Tram
-679|Aeroporto
-680|Auto, taxi e app
-681|Si guida a sinistra
-682|Polizia, ambulanza e vigili del fuoco
-683|Centro antiveleni: intossicazioni e avvelenamenti
-684|Le solite precauzioni
-685|Il mare
-686|Siti falsi
-687|Primavera e autunno
-688|L'acqua del rubinetto si può bere.
-689|Spiagge
-690|Sito ufficiale dell'aeroporto
-691|Prendi il taxi solo alla fila ufficiale: non accettare mai chi ti offre un passaggio dentro il terminal.
-692|Uno dei grandi operatori di telefonia mobile
-693|Un altro grande operatore, con piani prepagati
-694|La cosa più facile è una eSIM da viaggio comprata prima di partire: sei connesso appena atterri.
-695|C'è il wifi in molti bar, biblioteche e centri commerciali.
-696|Quasi tutto si paga con carta contactless, anche i trasporti.
-697|Linee
-698|Hertz
-699|Avis
-700|Europcar
-701|Non lasciare nulla in vista quando parcheggi.
-702|Auto con app in tutta la città.
-703|Un'altra app per chiamare un'auto.
-704|Percorsi con i mezzi, in auto e a piedi.
-705|Per mangiare
-706|Per prenotare un tavolo al ristorante.
-707|Per parlare con il tuo alloggio e con chi viaggia con te.
-708|Per tradurre
-709|Per parlare con chi non parla la tua lingua: traduce quello che dici, testi e cartelli con la fotocamera.
-710|⭐ In evidenza questa settimana. Verifica sulla pagina di ogni luogo prima di andare.
-711|Ciao
-712|Grazie
-713|Scusi, mi scusi
-714|Parla spagnolo?
-715|Quanto costa?
-716|Posso pagare con la carta?
-717|Dove si trova…?
-718|Dov'è il bagno?
-719|Da asporto, per favore
-720|Non capisco
-721|Aiuto!
-722|🛬 Come arrivare dall'aeroporto al tuo alloggio
-723|Aiuto ai turisti
-724|Polizia
-725|Ospedali
-726|Consolati
-727|Aeroporti e stazioni
-728|Prince of Wales Hospital
-729|Consolato generale d'Argentina
-730|Consolato generale dell'Uruguay
-731|Consolato generale del Brasile
-732|Consolato generale del Cile
-733|Pratiche e assistenza consolare.
-734|Consolato della Colombia
-735|Consolato della Bolivia
-736|Consolato generale di Spagna
-737|Consolato generale d'Italia
-738|Farmacie vicine, sulla mappa.
-739|Trova i consolati sulla mappa.
-740|Minimarket (convenience store)
-741|Bagno
-742|Topo da museo
-743|4 musei
-744|3 spiagge
-745|All'aperto
-746|Parchi e giardini
-747|Dal mare alla tavola
-748|Pesce e frutti di mare
-749|Amante del caffè
-750|Caffè
-751|Un giro in barca
-752|In barca
-753|Passaporto valido e una copia sul telefono
-754|In valigia
-755|Annotare l'indirizzo del tuo consolato
-756|Musei e arte
-757|alimentari
-758|Febbraio e marzo
-759|Marzo e aprile
-760|Maggio e giugno
-761|Ottobre e novembre
-762|31 dicembre
-763|Caffè
-764|Spesa di tutti i giorni
-765|icona
-766|Vai al tramonto.
-767|Belvedere
-768|Scegli una giornata limpida.
-769|Quartieri e strade
-770|Chiedi un tavolo in terrazza.
-771|Conviene prenotare la sera.
-772|La coda scorre veloce.
-773|Cocktail bar
-774|a piedi
-775|Prenota sul sito ufficiale.
-776|montagna
-777|funivia
-778|Spiagge e costa
-779|Ostelli
-780|In estate prenota presto.
-781|Hotel
-782|Chiedi un piano alto.
-783|pratico
-784|Hotel di lusso
-785|Chiedete una camera con vista sul porto.
-786|Mercati
-787|galleria
-788|Chiedi del rimborso delle tasse per i turisti.
-789|supermercato
-790|Stadi
-791|Controlla il calendario prima di partire.
-792|olimpico
-793|Parchi e bambini
-794|Teatri e cinema
-795|Passeggiare è gratis.
-796|Prenota con molto anticipo.
-797|Chiedi un tavolo fuori.
-798|asiatica
-799|Ottimo per preparare un picnic.
-800|Mieux vaut y aller en voiture.
-801|La sera le luci danno spettacolo.
-802|Parti presto.
-803|Prenota prima.
-804|astronomia
-805|Controlla il programma prima di andare.
+661|Centro e Circular Quay
+662|The Rocks e Barangaroo
+663|Darling Harbour e Pyrmont
+664|Surry Hills e Darlinghurst
+665|Potts Point e Woolloomooloo
+666|Newtown e Glebe
+667|Paddington e Moore Park
+668|Bondi e spiagge a est
+669|North Sydney e Mosman
+670|Pub, cocktail e musica dal vivo
+671|La classica gita alle Blue Mountains. Tocca ogni tappa per i dettagli.
+672|Idee al coperto. Tocca ogni tappa per i dettagli.
+673|Tour ed esperienze
+674|Elegante e verde
+675|Per una giornata intera
+676|Giorno 1 · mattina
+677|Giorno 1 · pomeriggio
+678|Giorno 1 · sera
+679|Giorno 2 · mattina
+680|Giorno 2 · pomeriggio
+681|Giorno 3 · mattina
+682|Giorno 3 · mezzogiorno
+683|Giorno 3 · pomeriggio
+684|Il meglio senza spendere in biglietti.
+685|Giorno di pioggia
+686|Una giornata pensata per i bambini.
+687|Prima di tutto
+688|11 dicembre 2026. Se qualcosa non coincide, valgono i cartelli e i siti ufficiali.
+689|Traghetti
+690|Tram
+691|Aeroporto
+692|Auto, taxi e app
+693|Si guida a sinistra
+694|Polizia, ambulanza e vigili del fuoco
+695|Centro antiveleni: intossicazioni e avvelenamenti
+696|Le solite precauzioni
+697|Il mare
+698|Siti falsi
+699|Primavera e autunno
+700|L'acqua del rubinetto si può bere.
+701|Spiagge
+702|Sito ufficiale dell'aeroporto
+703|Prendi il taxi solo alla fila ufficiale: non accettare mai chi ti offre un passaggio dentro il terminal.
+704|Uno dei grandi operatori di telefonia mobile
+705|Un altro grande operatore, con piani prepagati
+706|La cosa più facile è una eSIM da viaggio comprata prima di partire: sei connesso appena atterri.
+707|C'è il wifi in molti bar, biblioteche e centri commerciali.
+708|Quasi tutto si paga con carta contactless, anche i trasporti.
+709|Linee
+710|Hertz
+711|Avis
+712|Europcar
+713|Non lasciare nulla in vista quando parcheggi.
+714|Auto con app in tutta la città.
+715|Un'altra app per chiamare un'auto.
+716|Percorsi con i mezzi, in auto e a piedi.
+717|Per mangiare
+718|Per prenotare un tavolo al ristorante.
+719|Per parlare con il tuo alloggio e con chi viaggia con te.
+720|Per tradurre
+721|Per parlare con chi non parla la tua lingua: traduce quello che dici, testi e cartelli con la fotocamera.
+722|⭐ In evidenza questa settimana. Verifica sulla pagina di ogni luogo prima di andare.
+723|Ciao
+724|Grazie
+725|Scusi, mi scusi
+726|Parla spagnolo?
+727|Quanto costa?
+728|Posso pagare con la carta?
+729|Dove si trova…?
+730|Dov'è il bagno?
+731|Da asporto, per favore
+732|Non capisco
+733|Aiuto!
+734|🛬 Come arrivare dall'aeroporto al tuo alloggio
+735|Aiuto ai turisti
+736|Polizia
+737|Ospedali
+738|Consolati
+739|Aeroporti e stazioni
+740|Prince of Wales Hospital
+741|Consolato generale d'Argentina
+742|Consolato generale dell'Uruguay
+743|Consolato generale del Brasile
+744|Consolato generale del Cile
+745|Pratiche e assistenza consolare.
+746|Consolato della Colombia
+747|Consolato della Bolivia
+748|Consolato generale di Spagna
+749|Consolato generale d'Italia
+750|Farmacie vicine, sulla mappa.
+751|Trova i consolati sulla mappa.
+752|Minimarket (convenience store)
+753|Bagno
+754|Topo da museo
+755|4 musei
+756|3 spiagge
+757|All'aperto
+758|Parchi e giardini
+759|Dal mare alla tavola
+760|Pesce e frutti di mare
+761|Amante del caffè
+762|Caffè
+763|Un giro in barca
+764|In barca
+765|Passaporto valido e una copia sul telefono
+766|In valigia
+767|Annotare l'indirizzo del tuo consolato
+768|Musei e arte
+769|alimentari
+770|Febbraio e marzo
+771|Marzo e aprile
+772|Maggio e giugno
+773|Ottobre e novembre
+774|31 dicembre
+775|Caffè
+776|Spesa di tutti i giorni
+777|icona
+778|Vai al tramonto.
+779|Belvedere
+780|Scegli una giornata limpida.
+781|Quartieri e strade
+782|Chiedi un tavolo in terrazza.
+783|Conviene prenotare la sera.
+784|La coda scorre veloce.
+785|Cocktail bar
+786|a piedi
+787|Prenota sul sito ufficiale.
+788|montagna
+789|funivia
+790|Spiagge e costa
+791|Ostelli
+792|In estate prenota presto.
+793|Hotel
+794|Chiedi un piano alto.
+795|pratico
+796|Hotel di lusso
+797|Chiedete una camera con vista sul porto.
+798|Mercati
+799|galleria
+800|Chiedi del rimborso delle tasse per i turisti.
+801|supermercato
+802|Stadi
+803|Controlla il calendario prima di partire.
+804|olimpico
+805|Parchi e bambini
+806|Teatri e cinema
+807|Passeggiare è gratis.
+808|Prenota con molto anticipo.
+809|Chiedi un tavolo fuori.
+810|asiatica
+811|Ottimo per preparare un picnic.
+812|Mieux vaut y aller en voiture.
+813|La sera le luci danno spettacolo.
+814|Parti presto.
+815|Prenota prima.
+816|astronomia
+817|Controlla il programma prima di andare.

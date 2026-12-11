@@ -638,5 +638,17 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Vuelo en globo al amanecer sobre el campo del suroeste de Sídney.": "シドニー南西部の田園を夜明けに飛ぶ熱気球。",
 "Puede suspenderse por el clima: dejá un día libre.": "天候で中止になることがあるので予備日を。",
 "Salidas en velero por el puerto y cursos de navegación.": "湾内のセーリング体験と帆走講座。",
-"Llevá abrigo y protector solar.": "上着と日焼け止めを持参しましょう。"
+"Llevá abrigo y protector solar.": "上着と日焼け止めを持参しましょう。",
+"Centro y Circular Quay": "中心部とサーキュラー・キー",
+"The Rocks y Barangaroo": "ロックスとバランガルー",
+"Darling Harbour y Pyrmont": "ダーリングハーバーとピアモント",
+"Surry Hills y Darlinghurst": "サリーヒルズとダーリングハースト",
+"Potts Point y Woolloomooloo": "ポッツ・ポイントとウルムルー",
+"Newtown y Glebe": "ニュータウンとグリーブ",
+"Paddington y Moore Park": "パディントンとムーアパーク",
+"Bondi y playas del este": "ボンダイと東部のビーチ",
+"North Sydney y Mosman": "ノースシドニーとモスマン",
+"Pubs, cócteles y música en vivo": "パブ、カクテル、ライブ音楽",
+"La salida clásica a las Blue Mountains. Tocá cada parada para ver el detalle.": "定番のブルーマウンテンズ日帰り旅行。各スポットをタップすると詳細が表示されます。",
+"Planes bajo techo. Tocá cada parada para ver el detalle.": "屋内で楽しむプラン。各スポットをタップすると詳細が表示されます。"
 });

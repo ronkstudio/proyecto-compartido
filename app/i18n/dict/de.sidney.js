@@ -638,5 +638,17 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Vuelo en globo al amanecer sobre el campo del suroeste de Sídney.": "Ballonfahrt bei Sonnenaufgang über das Land südwestlich von Sydney.",
 "Puede suspenderse por el clima: dejá un día libre.": "Kann wetterbedingt ausfallen: Halten Sie einen Tag frei.",
 "Salidas en velero por el puerto y cursos de navegación.": "Segeltörns im Hafen und Segelkurse.",
-"Llevá abrigo y protector solar.": "Warme Kleidung und Sonnencreme mitnehmen."
+"Llevá abrigo y protector solar.": "Warme Kleidung und Sonnencreme mitnehmen.",
+"Centro y Circular Quay": "Zentrum & Circular Quay",
+"The Rocks y Barangaroo": "The Rocks & Barangaroo",
+"Darling Harbour y Pyrmont": "Darling Harbour & Pyrmont",
+"Surry Hills y Darlinghurst": "Surry Hills & Darlinghurst",
+"Potts Point y Woolloomooloo": "Potts Point & Woolloomooloo",
+"Newtown y Glebe": "Newtown & Glebe",
+"Paddington y Moore Park": "Paddington & Moore Park",
+"Bondi y playas del este": "Bondi & Oststrände",
+"North Sydney y Mosman": "North Sydney & Mosman",
+"Pubs, cócteles y música en vivo": "Pubs, Cocktails und Livemusik",
+"La salida clásica a las Blue Mountains. Tocá cada parada para ver el detalle.": "Der klassische Ausflug in die Blue Mountains. Tippe auf jeden Halt für Details.",
+"Planes bajo techo. Tocá cada parada para ver el detalle.": "Pläne für drinnen. Tippe auf jeden Halt für Details."
 });
