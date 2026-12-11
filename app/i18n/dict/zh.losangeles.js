@@ -474,7 +474,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Está a pasos del metro.": "离地铁站几步之遥。",
 "Hotel cómodo cerca de Capitol Records.": "Capitol Records附近的舒适酒店。",
 "Pedí vista a las colinas.": "可要求山景房。",
-"Hoteles con historia": "有故事的酒店",
 "Hotel de 1923 frente a Pershing Square.": "位于潘兴广场对面、建于1923年的酒店。",
 "Aunque no duermas, mirá el salón principal.": "即使不住宿，也值得看看主厅。",
 "Hotel histórico junto a L.A. Live.": "L.A. Live旁的历史酒店。",

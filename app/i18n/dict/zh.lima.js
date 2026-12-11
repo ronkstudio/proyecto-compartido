@@ -251,7 +251,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "La cadena peruana de hamburguesas.": "秘鲁的汉堡连锁店。",
 "Probá las salsas locales.": "尝尝当地酱料。",
 "Panadería y comida al paso en Miraflores.": "Miraflores的面包房兼快餐店。",
-"Sirve para un desayuno rápido.": "适合快速解决早餐。",
 "Cebichería conocida de Miraflores.": "Miraflores知名的cebiche海鲜店。",
 "El cebiche es plato de mediodía: andá temprano.": "cebiche是午餐菜肴：请早点去。",
 "Cebichería sencilla del centro.": "市中心一家朴素的cebiche店。",

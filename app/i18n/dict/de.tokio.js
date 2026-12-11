@@ -732,7 +732,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El teatro del kabuki, con actores maquillados y vestuario espectacular.": "Das Kabuki-Theater mit geschminkten Schauspielern und spektakulären Kostümen.",
 "Si no querés la obra entera, hay entradas para un solo acto (makumi).": "Wenn du nicht das ganze Stück willst, gibt es Tickets für einen einzelnen Akt (Makumi).",
 "El teatro musical donde todos los papeles los hacen mujeres, con un vestuario de fantasía.": "Das Musiktheater, in dem alle Rollen von Frauen gespielt werden, mit Fantasiekostümen.",
-"Las entradas se agotan rápido.": "Tickets sind schnell ausverkauft.",
 "Una cadena de karaoke con cuartos privados por hora, en el centro de Shibuya.": "Eine Karaoke-Kette mit privaten Räumen auf Stundenbasis, mitten in Shibuya.",
 "Hay muchas canciones en inglés.": "Es gibt viele Songs auf Englisch.",
 "Un parque de juegos de realidad virtual y atracciones bajo techo.": "Ein Indoor-Park mit Virtual-Reality-Spielen und Attraktionen.",

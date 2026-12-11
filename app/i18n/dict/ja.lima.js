@@ -251,7 +251,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "La cadena peruana de hamburguesas.": "ペルーのハンバーガーチェーン。",
 "Probá las salsas locales.": "地元のソースを試してみましょう。",
 "Panadería y comida al paso en Miraflores.": "Mirafloresのパン屋兼軽食店。",
-"Sirve para un desayuno rápido.": "手早い朝食に便利です。",
 "Cebichería conocida de Miraflores.": "Mirafloresの有名なセビチェ店。",
 "El cebiche es plato de mediodía: andá temprano.": "セビチェは昼の料理です。早めに行きましょう。",
 "Cebichería sencilla del centro.": "中心部の素朴なセビチェ店。",

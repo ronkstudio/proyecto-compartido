@@ -329,7 +329,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Zuid y los estadios": "ザウトとスタジアム",
 "Centro, canales y Jordaan": "中心部、運河地区、ヨルダーン",
 "Museos, Vondelpark y De Pijp": "美術館、フォンデル公園、デ・パイプ",
-"Marzo a mayo": "3月〜5月",
 "Temporada de tulipanes": "チューリップの季節",
 "Los campos de flores se llenan de colores y abre el Keukenhof, unas ocho semanas.": "花畑が色とりどりになり、キューケンホフ公園が約8週間開園。",
 "27 de abril": "4月27日",

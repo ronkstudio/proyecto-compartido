@@ -451,7 +451,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Combinalo con la iglesia del Redentore.": "Redentore教会と組み合わせましょう。",
 "Un circuito de iglesias con obras de arte, con entrada propia o pase.": "美術作品のある教会を巡るコースで、個別入場券か共通パスがあります。",
 "Mirá la lista de iglesias en la web de Chorus.": "教会の一覧はChorusのサイトで確認を。",
-"Ciudades cercanas": "近郊の街",
 "La capilla pintada por Giotto, la universidad y plazas con mercado.": "ジョット装飾の礼拝堂、大学、市の立つ広場。",
 "La capilla Scrovegni se reserva antes.": "Scrovegni礼拝堂は事前予約制です。",
 "El anfiteatro romano, la casa de Julieta y un centro precioso.": "ローマ時代の円形闘技場、ジュリエットの家、美しい中心街。",

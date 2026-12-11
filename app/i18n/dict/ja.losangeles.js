@@ -474,7 +474,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Está a pasos del metro.": "地下鉄駅からすぐ。",
 "Hotel cómodo cerca de Capitol Records.": "キャピトル・レコード近くの快適なホテル。",
 "Pedí vista a las colinas.": "丘が見える部屋を頼みましょう。",
-"Hoteles con historia": "歴史あるホテル",
 "Hotel de 1923 frente a Pershing Square.": "パーシング・スクエアの向かいにある1923年のホテル。",
 "Aunque no duermas, mirá el salón principal.": "宿泊しなくてもメインホールは必見。",
 "Hotel histórico junto a L.A. Live.": "L.A.ライブ隣の歴史あるホテル。",

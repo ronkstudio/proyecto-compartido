@@ -305,7 +305,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Cocina peruana en Manuel Montt.": "Peruvian cuisine on Manuel Montt.",
 "Probá el ceviche.": "Try the ceviche.",
 "Restaurante peruano en Bellavista.": "Peruvian restaurant in Bellavista.",
-"Cocina de la India.": "Indian cuisine.",
 "Cocina vietnamita.": "Vietnamese cuisine.",
 "Una buena pausa de lo local.": "A nice break from local food.",
 "Cocina vasca y española.": "Basque and Spanish cuisine.",

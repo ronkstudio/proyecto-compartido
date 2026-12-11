@@ -474,7 +474,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Está a pasos del metro.": "Steps from the metro.",
 "Hotel cómodo cerca de Capitol Records.": "Comfortable hotel near Capitol Records.",
 "Pedí vista a las colinas.": "Ask for a view of the hills.",
-"Hoteles con historia": "Hotels with history",
 "Hotel de 1923 frente a Pershing Square.": "1923 hotel facing Pershing Square.",
 "Aunque no duermas, mirá el salón principal.": "Even if you don't stay, take a look at the main hall.",
 "Hotel histórico junto a L.A. Live.": "Historic hotel next to L.A. Live.",

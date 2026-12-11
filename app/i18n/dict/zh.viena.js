@@ -635,7 +635,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Las peatonales elegantes del centro.": "市中心优雅的步行街。",
 "De noche las vidrieras están iluminadas.": "夜晚橱窗灯火通明。",
 "Las obleas vienesas de envoltorio rosa.": "粉色包装的维也纳威化饼。",
-"Manner": "Manner",
 "Bombones diminutos en cajas que son un objeto de diseño.": "装在设计感十足盒子里的迷你巧克力。",
 "Las cajas con forma de mueble son un clásico.": "家具造型的盒子是经典款。",
 "Chocolatería con producción propia.": "自产自销的巧克力店。",

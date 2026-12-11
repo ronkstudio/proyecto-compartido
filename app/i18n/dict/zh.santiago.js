@@ -305,7 +305,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Cocina peruana en Manuel Montt.": "位于 Manuel Montt 的秘鲁菜。",
 "Probá el ceviche.": "尝尝酸橘汁腌鱼（ceviche）。",
 "Restaurante peruano en Bellavista.": "位于 Bellavista 的秘鲁餐厅。",
-"Cocina de la India.": "印度菜。",
 "Cocina vietnamita.": "越南菜。",
 "Una buena pausa de lo local.": "换换本地口味的好选择。",
 "Cocina vasca y española.": "巴斯克和西班牙菜。",

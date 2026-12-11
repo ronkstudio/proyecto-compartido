@@ -732,7 +732,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El teatro del kabuki, con actores maquillados y vestuario espectacular.": "化粧をした役者と豪華な衣装の歌舞伎の劇場。",
 "Si no querés la obra entera, hay entradas para un solo acto (makumi).": "通しで見なくても、一幕だけの幕見席がある。",
 "El teatro musical donde todos los papeles los hacen mujeres, con un vestuario de fantasía.": "すべての役を女性が演じる、きらびやかな衣装のミュージカル劇場。",
-"Las entradas se agotan rápido.": "チケットはすぐ売り切れる。",
 "Una cadena de karaoke con cuartos privados por hora, en el centro de Shibuya.": "渋谷の中心にある、時間制の個室カラオケチェーン。",
 "Hay muchas canciones en inglés.": "英語の曲も多い。",
 "Un parque de juegos de realidad virtual y atracciones bajo techo.": "VRゲームとアトラクションの屋内テーマパーク。",

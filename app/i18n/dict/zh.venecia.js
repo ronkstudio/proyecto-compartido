@@ -451,7 +451,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Combinalo con la iglesia del Redentore.": "可与 Redentore 教堂一起游览。",
 "Un circuito de iglesias con obras de arte, con entrada propia o pase.": "收藏艺术品的教堂线路，可单独购票或用通票。",
 "Mirá la lista de iglesias en la web de Chorus.": "请在 Chorus 官网查看教堂名单。",
-"Ciudades cercanas": "周边城市",
 "La capilla pintada por Giotto, la universidad y plazas con mercado.": "乔托绘制壁画的礼拜堂、大学以及集市广场。",
 "La capilla Scrovegni se reserva antes.": "Scrovegni 礼拜堂需提前预订。",
 "El anfiteatro romano, la casa de Julieta y un centro precioso.": "古罗马圆形剧场、朱丽叶故居和美丽的老城。",

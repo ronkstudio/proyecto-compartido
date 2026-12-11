@@ -159,7 +159,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Metro de San Pablo": "圣保罗地铁",
 "Líneas, estado del servicio y avisos.": "线路、运营状态和通知。",
 "Buscalo en el mapa y confirmá la dirección y los días de atención en su web oficial.": "请在地图上查找,并到其官方网站确认地址和开放日期。",
-"Consulado de Perú": "秘鲁领事馆",
 "3 museos y centros culturales": "3个博物馆和文化中心",
 "Museos y centros culturales": "博物馆和文化中心",
 "2 parques o miradores": "2个公园或观景台",

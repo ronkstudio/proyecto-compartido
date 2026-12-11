@@ -635,7 +635,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Las peatonales elegantes del centro.": "中心部の上品な歩行者天国。",
 "De noche las vidrieras están iluminadas.": "夜はショーウィンドウがライトアップされる。",
 "Las obleas vienesas de envoltorio rosa.": "ピンクの包装のウィーン名物ウエハース。",
-"Manner": "Manner",
 "Bombones diminutos en cajas que son un objeto de diseño.": "デザイン作品のような箱に入った極小のチョコレート。",
 "Las cajas con forma de mueble son un clásico.": "家具の形をした箱は定番。",
 "Chocolatería con producción propia.": "自家製造のチョコレート店。",

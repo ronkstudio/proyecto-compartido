@@ -635,7 +635,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Las peatonales elegantes del centro.": "Os calçadões elegantes do centro.",
 "De noche las vidrieras están iluminadas.": "À noite as vitrines ficam iluminadas.",
 "Las obleas vienesas de envoltorio rosa.": "Os wafers vienenses de embalagem rosa.",
-"Manner": "Manner",
 "Bombones diminutos en cajas que son un objeto de diseño.": "Bombons minúsculos em caixas que são objetos de design.",
 "Las cajas con forma de mueble son un clásico.": "As caixas em forma de móvel são um clássico.",
 "Chocolatería con producción propia.": "Chocolateria com produção própria.",
