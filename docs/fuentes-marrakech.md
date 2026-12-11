@@ -10,4 +10,4 @@ Todas leídas el 11/12/2026. La guía no copia textos: los datos se reescribiero
 ## Pendiente de confirmar
 - Niveles de precio de hoteles de lujo, clubes y galerías: estimados por categoría; confirmar con webs oficiales.
 - Fotos: todavía no están.
-- Compras con precio 4, tours con precio 1, 3 y 4, deporte con precio 0 y 2, y ocio con precio 4: faltan lugares para cumplir la regla de #260.
+- Hecho el 11/12/2026: canchas, piscinas y gimnasios, spas, casino y galería (OpenStreetMap); pueblos, ksares, kasbahs y estadías del Atlas y Agafay (Nominatim, hoteles y campamentos existentes en OpenStreetMap); excursiones armadas desde Wikivoyage (minibuses desde Jardín Sidi Mimoun, Ouzoud, Agafay, Essaouira, Merzouga, globo). Los niveles de precio de estas filas son estimados.
