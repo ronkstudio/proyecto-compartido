@@ -405,7 +405,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Las cajitas surtidas son el regalo típico de Pekín.": "糕点礼盒是北京的经典伴手礼。",
 "Una librería enorme con café y ventanales hacia la puerta de Qianmen.": "一家很大的书店，带咖啡馆，大窗户正对前门。",
 "Hay libros en inglés y lindos cuadernos chinos.": "有英文书和好看的中式笔记本。",
-"Cerveza artesanal": "精酿啤酒",
 "La primera cervecería artesanal de Pekín, en un patio escondido de un hutong, con cervezas hechas con té y pimienta de Sichuan.": "北京第一家精酿啤酒馆，藏在胡同院子里，有用茶叶和花椒酿的啤酒。",
 "Es difícil de encontrar: seguí el número 6 del callejón.": "不太好找：找胡同里的6号。",
 "Cervecería pekinesa con muchas canillas y comida, conocida por sus cervezas con ingredientes chinos.": "北京本土精酿，酒头多也有餐食，以加入中国食材的啤酒出名。",

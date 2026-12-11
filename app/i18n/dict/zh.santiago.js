@@ -572,7 +572,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Preguntá por el pase por el día.": "可询问单日通行票。",
 "Muro de escalada tipo boulder.": "抱石攀岩墙。",
 "Canchas de pádel cerca de Bellavista.": "Bellavista附近的板式网球场。",
-"pádel": "板式网球",
 "Club de golf tradicional.": "传统高尔夫俱乐部。",
 "Esquiar a poca distancia de la ciudad, en temporada de invierno.": "冬季可在离城不远处滑雪。",
 "Alquilá el equipo y reservá transporte.": "租赁装备并预订交通。",

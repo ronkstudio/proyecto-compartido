@@ -262,7 +262,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "La sucursal milanesa de la célebre pizzería de Nápoles.": "La sede milanese della celebre pizzeria di Napoli.",
 "Puede haber espera.": "Può esserci attesa.",
 "Porciones de pizza alta, para comer al paso cerca del Duomo.": "Tranci di pizza alta da mangiare al volo vicino al Duomo.",
-"Ideal para un almuerzo rápido.": "Ideale per un pranzo veloce.",
 "Pizzería napolitana cerca del parque.": "Pizzeria napoletana vicino al parco.",
 "Pizzería de masa liviana y propuestas de autor.": "Pizzeria dall'impasto leggero e con proposte d'autore.",
 "Compartí un par de variedades.": "Condividete un paio di varietà.",

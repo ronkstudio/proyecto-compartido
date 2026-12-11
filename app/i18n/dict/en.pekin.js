@@ -405,7 +405,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Las cajitas surtidas son el regalo típico de Pekín.": "The assorted little boxes are the classic gift from Beijing.",
 "Una librería enorme con café y ventanales hacia la puerta de Qianmen.": "A huge bookstore with a café and big windows facing Qianmen gate.",
 "Hay libros en inglés y lindos cuadernos chinos.": "There are books in English and lovely Chinese notebooks.",
-"Cerveza artesanal": "Craft beer",
 "La primera cervecería artesanal de Pekín, en un patio escondido de un hutong, con cervezas hechas con té y pimienta de Sichuan.": "Beijing's first craft brewery, in a hidden hutong courtyard, with beers brewed with tea and Sichuan pepper.",
 "Es difícil de encontrar: seguí el número 6 del callejón.": "It's hard to find: look for number 6 in the alley.",
 "Cervecería pekinesa con muchas canillas y comida, conocida por sus cervezas con ingredientes chinos.": "A Beijing brewery with lots of taps and food, known for beers with Chinese ingredients.",

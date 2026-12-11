@@ -623,7 +623,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Ópera dentro de un palacio sobre el Gran Canal, sala por sala.": "大運河沿いの宮殿で、部屋を移りながら楽しむオペラ。",
 "Cupo muy chico: reservá.": "定員がとても少ないので予約を。",
 "Un teatro muy chico en un antiguo taller.": "旧工房を利用したごく小さな劇場。",
-"Preguntá cómo reservar.": "予約方法を問い合わせましょう。",
 "La iglesia ligada a Vivaldi, que ofrece conciertos.": "Vivaldi ゆかりの教会で、コンサートも開かれます。",
 "Mirá el calendario.": "日程表を確認しましょう。",
 "Cine y exposiciones": "映画と展覧会",

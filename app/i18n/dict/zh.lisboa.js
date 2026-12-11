@@ -485,7 +485,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Una caminata por los monumentos de los descubrimientos con alguien que te cuenta la historia.": "参观大航海时代古迹，有人为你讲解历史。",
 "Combinalo con la entrada a los Jerónimos.": "可与热罗尼莫斯修道院门票一起安排。",
 "Un paseo en tuk-tuk eléctrico por los miradores y las callecitas, sin subir caminando.": "坐电动嘟嘟车游观景台和小巷，不用爬坡。",
-"Acordá el recorrido y el precio antes de subir.": "上车前谈好路线和价格。",
 "Un paseo en velero por el río, con vista a Belém, el puente y la ciudad desde el agua.": "乘帆船游河，从水上看贝伦、大桥和城市。",
 "El barco de línea que cruza el río a Cacilhas: el paseo más barato con vista a Lisboa.": "横渡河流到卡西利亚斯的班轮：看里斯本最便宜的方式。",
 "Del otro lado hay marisquerías con vista.": "对岸有带景观的海鲜餐厅。",

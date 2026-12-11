@@ -408,7 +408,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "En invierno arman iglús calentitos.": "No inverno montam iglus quentinhos.",
 "Terraza con vista a la cúpula de la basílica.": "Terraço com vista para a cúpula da basílica.",
 "Bar en la terraza del hotel Clark, frente al Puente de las Cadenas.": "Bar no terraço do hotel Clark, em frente à Ponte das Correntes.",
-"Andá al caer la tarde.": "Vá ao entardecer.",
 "En barco, tranvía y tren": "De barco, bonde e trem",
 "Paseo en barco con el Parlamento y el Castillo desde el agua.": "Passeio de barco com o Parlamento e o Castelo vistos da água.",
 "De noche es la versión más linda.": "À noite é a versão mais bonita.",

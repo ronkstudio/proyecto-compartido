@@ -465,7 +465,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Puestos bajo una galería junto a la fuente del jabalí.": "Barracas sob uma galeria junto à fonte do javali.",
 "La costumbre es tocarle el hocico.": "O costume é tocar o focinho dele.",
 "Feria de barrio de las Cure, lejos del circuito turístico.": "Feira de bairro de Le Cure, longe do circuito turístico.",
-"Andá de mañana.": "Vá de manhã.",
 "La calle de las grandes marcas de lujo.": "A rua das grandes marcas de luxo.",
 "El espacio de Gucci frente al Palazzo Vecchio, con tienda y exposición.": "O espaço da Gucci em frente ao Palazzo Vecchio, com loja e exposição.",
 "Tiene piezas que no se venden en otras tiendas.": "Tem peças que não são vendidas em outras lojas.",

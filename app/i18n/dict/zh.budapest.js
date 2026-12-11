@@ -408,7 +408,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "En invierno arman iglús calentitos.": "冬季会搭起温暖的冰屋帐篷。",
 "Terraza con vista a la cúpula de la basílica.": "可观圣殿穹顶的露台。",
 "Bar en la terraza del hotel Clark, frente al Puente de las Cadenas.": "Clark酒店屋顶酒吧，正对链子桥。",
-"Andá al caer la tarde.": "傍晚时去最好。",
 "En barco, tranvía y tren": "乘船、电车和火车",
 "Paseo en barco con el Parlamento y el Castillo desde el agua.": "乘船从水上观赏国会大厦和城堡。",
 "De noche es la versión más linda.": "夜游最美。",

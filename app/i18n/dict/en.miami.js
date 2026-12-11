@@ -538,7 +538,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El autódromo de Homestead, al sur de Miami.": "The Homestead racetrack, south of Miami.",
 "Mirá el calendario de carreras.": "Check the race calendar.",
 "El sendero junto a la playa, para correr o andar en bici.": "The path along the beach, for running or cycling.",
-"Evitá las horas de más sol.": "Avoid the sunniest hours.",
 "Un parque grande del condado con espacios para hacer deporte.": "A large county park with spaces for sports.",
 "Algunas canchas se reservan aparte.": "Some courts are booked separately.",
 "Parque de South Beach con canchas de tenis, básquet y otras.": "South Beach park with tennis, basketball and other courts.",

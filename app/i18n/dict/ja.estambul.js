@@ -563,7 +563,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "En el casco antiguo; se llega al centro en tranvía.": "旧市街にあり、トラムで中心部に行けます。",
 "Una antigua mansión de madera, antes Hotel Yeşil Ev, en Sultanahmet, hoy hotel boutique.": "スルタンアフメットにある旧木造の邸宅で、以前はホテル・イェシル・エヴ（Hotel Yeşil Ev）、今はブティックホテルです。",
 "Reservá con tiempo: es de los hoteles más buscados del barrio.": "早めに予約しましょう。この地区で最も人気のあるホテルのひとつです。",
-"Hoteles boutique": "ブティックホテル",
 "Un hotel del centro de Estambul.": "イスタンブール中心部のホテルです。",
 "Mirá las reseñas y la ubicación en el mapa antes de reservar; reservá directo en su web oficial.": "予約する前に口コミと地図上の位置を確認し、公式サイトから直接予約しましょう。",
 "Un hostel del centro de Estambul para viajar con poco presupuesto.": "イスタンブール中心部のホステルで、予算を抑えた旅行に向いています。",

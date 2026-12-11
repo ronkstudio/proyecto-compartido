@@ -485,7 +485,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Una caminata por los monumentos de los descubrimientos con alguien que te cuenta la historia.": "A walk around the Age of Discovery monuments with someone telling you the story.",
 "Combinalo con la entrada a los Jerónimos.": "Combine it with a ticket to the Jerónimos.",
 "Un paseo en tuk-tuk eléctrico por los miradores y las callecitas, sin subir caminando.": "A ride in an electric tuk-tuk around the viewpoints and alleys, without walking up.",
-"Acordá el recorrido y el precio antes de subir.": "Agree on the route and price before you get in.",
 "Un paseo en velero por el río, con vista a Belém, el puente y la ciudad desde el agua.": "A sailing trip on the river, with views of Belém, the bridge and the city from the water.",
 "El barco de línea que cruza el río a Cacilhas: el paseo más barato con vista a Lisboa.": "The regular ferry across the river to Cacilhas: the cheapest trip with a view of Lisbon.",
 "Del otro lado hay marisquerías con vista.": "On the other side there are seafood restaurants with a view.",
