@@ -8,6 +8,7 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 
 ## Últimos cambios
 
+- 11/12 · #407 · Sídney, ciudad 41: 215 lugares con Bondi, Manly, las Blue Mountains y Hunter Valley, trenes y ferries, 84 fotos, identidad e intro propias y 8 idiomas.
 - 11/12 · #405 · Orlando, ciudad 40: 205 lugares con parques temáticos, Kissimmee, Winter Park y escapadas al centro espacial y las playas, 55 fotos, identidad e intro propias y 8 idiomas.
 - 11/12 · #401 · Cusco, ciudad 39: 223 lugares con el Valle Sagrado y Machu Picchu, tren a Machu Picchu, 54 fotos, identidad e intro propias y 8 idiomas.
 - 11/12 · #399 · Shanghái, ciudad 38: 182 lugares con Suzhou, Hangzhou y los pueblos de agua, 13 líneas de metro, 50 fotos, identidad e intro propias y 8 idiomas.
@@ -17,7 +18,6 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 - 09/12 · #384 · Revisión de Berlín y París: 80 lugares revisados, 1 cambiado (Mustafa's, se mudó), 0 sacados; 77 quedan sin confirmar porque no se pudieron abrir las webs ni OpenStreetMap. Sin mirar en el navegador.
 - 08/12 · #388 · San Pablo, ciudad 35: 210 lugares con excursiones a la costa y la sierra, metro de 5 líneas, 49 fotos, identidad e intro propias y 8 idiomas.
 - 08/12 · #381 · Osaka, ciudad 34: 189 lugares con Nara, Kioto, Kobe y Himeji, metro de 9 líneas, 59 fotos, identidad e intro propias y 8 idiomas.
-- 08/12 · #385 · El aviso de trabajo automático parado mira la tarjeta del lote de ciudades abierto (antes solo #271, ya cerrada, y no avisaba).
 
 ## Decidido
 
@@ -86,6 +86,7 @@ Todas tienen la misma estructura: lugares en 9 categorías, mapa con puntos de a
 | Shanghái (`shanghai`) | 182 | Agenda fija | `docs/fuentes-shanghai.md` | Fotos de 132 lugares; niveles de precio estimados (sin opciones suficientes de $$$ y $$$$ en deportes, entretenimiento y tours); consulado de Uruguay en Pekín; celular real |
 | Cusco (`cusco`) | 223 | Agenda fija | `docs/fuentes-cusco.md` | Fotos de 54 lugares; niveles de precio estimados; embajadas en Lima; webs de hoteles y comercios sin abrir una por una; celular real |
 | Orlando (`orlando`) | 205 | Agenda fija | `docs/fuentes-orlando.md` | Fotos de 55 lugares; niveles de precio estimados; webs de hoteles y comercios sin abrir una por una; juegos de los parques sin cargar uno por uno; celular real |
+| Sídney (`sidney`) | 215 | Agenda fija | `docs/fuentes-sidney.md` | Fotos de 131 lugares; niveles de precio estimados; webs de hoteles, bares y comercios sin abrir una por una; celular real |
 
 La cantidad de lugares se contó el 19/11/2026 desde `data/` (lista `places` de cada ciudad). Las agendas automáticas las baja `.github/workflows/publicar-guia.yml` dos veces por día con los scripts de `herramientas/`. Solo Buenos Aires tiene las 6 capas de zonas del mapa.
 
