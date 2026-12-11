@@ -35,6 +35,8 @@ window.CITY_ZONES.sidney = {
     { id: "c-uruguay", type: "consul", name: "Consulado General de Uruguay", address: "44 Market Street", ll: [-33.87063, 151.20588] },
     { id: "c-brasil", type: "consul", name: "Consulado General de Brasil", address: "45 Clarence Street", ll: [-33.86462, 151.20444] },
     { id: "c-peru", type: "consul", name: "Consulado General de Perú", address: "84 Pitt Street", ll: [-33.86683, 151.20900] },
+    { id: "c-chile", type: "consul", name: "Consulado General de Chile", address: "44 Market Street", ll: [-33.87060, 151.20593] },
+    { id: "c-mexico", type: "consul", name: "Embajada de México (en Canberra)", address: "14 Perth Avenue, Yarralumla", ll: [-35.30555, 149.11750], far: true, note: "Trámites y ayuda consular." },
     { id: "c-colombia", type: "consul", name: "Consulado de Colombia", address: "213 Miller Street", ll: [-33.83606, 151.20787] },
     { id: "c-bolivia", type: "consul", name: "Consulado de Bolivia", address: "84 Pitt Street", ll: [-33.86701, 151.20877] },
     { id: "c-espana", type: "consul", name: "Consulado General de España", address: "31 Market Street", ll: [-33.87117, 151.20597] },

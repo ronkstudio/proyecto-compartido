@@ -2,6 +2,14 @@
    Sale de OpenStreetMap y Wikivoyage, 11/12/2026. */
 window.CITY_COORDS = window.CITY_COORDS || {};
 window.CITY_COORDS.sidney = {
+  "bank-hotel": [-33.89747, 151.17918],
+  "town-hall-hotel": [-33.89804, 151.17863],
+  "marrickville-bowling-and-recreation-club": [-33.91039, 151.16397],
+  "imperial-hotel-erskineville": [-33.89917, 151.18262],
+  "theatre-royal-sydney": [-33.86872, 151.20887],
+  "skydive-australia-wollongong": [-34.5611, 150.7888],
+  "balloon-aloft-camden": [-34.09142, 150.69447],
+  "sydney-by-sail": [-33.8693, 151.1986],
   "sydney-opera-house": [-33.85712, 151.21516],
   "sydney-harbour-bridge": [-33.85289, 151.20947],
   "circular-quay": [-33.86082, 151.21149],

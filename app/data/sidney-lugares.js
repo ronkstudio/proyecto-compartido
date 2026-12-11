@@ -164,7 +164,6 @@
     ["deporte", "Nadar y surf", "North Sydney Olympic Pool", "North Sydney y Mosman", "4 Alfred Street South", 2, "Pileta histórica al pie del puente.", "Confirmá que haya reabierto después de las obras.", ["pileta","puente"]],
     ["deporte", "Nadar y surf", "Wylie's Baths", "Bondi y playas del este", "4B Neptune Street", 1, "Pileta de mar antigua en Coogee.", "Llevá efectivo y toalla.", ["pileta","coogee"]],
     ["deporte", "Nadar y surf", "Let's Go Surfing Bondi", "Bondi y playas del este", "Bondi y playas del este", 3, "Escuela de surf en Bondi para empezar de cero.", "Reservá la clase de la mañana.", ["surf","clases"]],
-    ["deporte", "Al aire libre", "Spit to Manly Kayak", "Fuera del centro", "Fuera del centro", 3, "Salida en kayak por las bahías de Middle Harbour.", "Revisá el viento.", ["kayak","naturaleza"]],
     ["deporte", "Al aire libre", "Bike en Centennial Park", "Paddington y Moore Park", "Paddington y Moore Park", 2, "Alquiler de bicis para recorrer el parque.", "Hay circuito para chicos.", ["bici","parque"]],
     ["deporte", "Al aire libre", "Coastal Walk en South Head", "Fuera del centro", "Fuera del centro", 0, "Caminata corta con playas y faro en la entrada del puerto.", "Linda al caer la tarde.", ["caminata","gratis"]],
     ["ocio", "Animales", "SEA LIFE Sydney Aquarium", "Darling Harbour y Pyrmont", "1-5 King Street Offramp", 3, "Acuario con tiburones y especies de Australia.", "El combo con otras atracciones sale mejor.", ["acuario","chicos"]],
@@ -215,7 +214,15 @@
     ["compras", "Almacenes y kioscos", "EzyMart Manly", "Manly", "Manly", 1, "Quiosco de cadena en el centro de Manly.", "Para bebidas camino a la playa.", ["kiosco","convenience store"]],
     ["dormir", "Apart hoteles", "Meriton Suites Campbell Street", "Surry Hills y Darlinghurst", "6-10 Campbell Street", 2, "Departamentos con cocina cerca de Central y Chinatown.", "Preguntá por lavarropas.", ["apart"]],
     ["escapadas", "Playas y costa", "Ala delta en Stanwell Tops", "Fuera del centro", "Stanwell Tops", 4, "Vuelo biplaza en ala delta desde el mirador de Bald Hill, sobre la costa sur.", "Aunque no vueles, la vista vale la parada.", ["ala delta","vistas"]],
-    ["ocio", "Parques y chicos", "Sydney Observatory de noche", "The Rocks y Barangaroo", "1003 Upper Fort Street", 2, "Visita nocturna del observatorio para mirar el cielo del sur con telescopios.", "Reservá y mirá el pronóstico.", ["astronomía","chicos"]]
+    ["ocio", "Parques y chicos", "Sydney Observatory de noche", "The Rocks y Barangaroo", "1003 Upper Fort Street", 2, "Visita nocturna del observatorio para mirar el cielo del sur con telescopios.", "Reservá y mirá el pronóstico.", ["astronomía","chicos"]],
+    ["noche", "Pubs de barrio", "Bank Hotel", "Newtown y Glebe", "324 King Street", 1, "Pub enorme a pasos de la estación de Newtown, de precios amables.", "Mirá las promos de jarra de cerveza.", ["pub","newtown"]],
+    ["noche", "Pubs de barrio", "Town Hall Hotel", "Newtown y Glebe", "Newtown y Glebe", 1, "Pub de barrio sin vueltas, muy de la gente de Newtown.", "Buen lugar para ver el ambiente local.", ["pub","newtown"]],
+    ["noche", "Pubs de barrio", "Marrickville Bowling and Recreation Club", "Fuera del centro", "Marrickville", 1, "Club de barrio donde se toma algo y se juega a las bochas descalzo.", "Andá una tarde de sol, con grupo.", ["club","bochas"]],
+    ["noche", "Pubs de barrio", "Imperial Hotel Erskineville", "Newtown y Glebe", "Erskineville Road", 2, "Pub y boliche muy querido de Erskineville, conocido por sus shows.", "Revisá la programación antes de ir.", ["pub","shows"]],
+    ["ocio", "Teatros y cines", "Theatre Royal Sydney", "Centro y Circular Quay", "108 King Street", 4, "Teatro céntrico donde se presentan grandes musicales y obras.", "Reservá con tiempo.", ["teatro","musicales"]],
+    ["deporte", "Al aire libre", "Skydive Australia Wollongong", "Fuera del centro", "Shellharbour", 4, "Salto en paracaídas en tándem sobre la costa, con llegada junto al mar.", "Preguntá por el traslado desde el centro.", ["paracaídas","aventura"]],
+    ["deporte", "Al aire libre", "Balloon Aloft Camden", "Fuera del centro", "290 Remembrance Drive", 4, "Vuelo en globo al amanecer sobre el campo del suroeste de Sídney.", "Puede suspenderse por el clima: dejá un día libre.", ["globo","amanecer"]],
+    ["deporte", "Al aire libre", "Sydney by Sail", "Darling Harbour y Pyrmont", "2 Murray Street", 4, "Salidas en velero por el puerto y cursos de navegación.", "Llevá abrigo y protector solar.", ["vela","puerto"]],
   ];
 
   /* Barrios que se ofrecen en el filtro de Explorar. */
