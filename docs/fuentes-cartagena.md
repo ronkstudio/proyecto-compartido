@@ -22,3 +22,6 @@ Teléfonos de emergencia, seguridad y datos del país: los mismos de Bogotá (do
 ## Por confirmar
 - Algunas fichas de excursiones, clubes de playa y talleres usan ubicación aproximada (zona), porque no tienen un punto en el mapa.
 - Los horarios y precios de operadores cambian: confirmar antes de ir.
+
+## Fotos
+- 40 fotos de Wikimedia Commons con licencia libre (búsqueda en Wikidata y Commons), revisadas a ojo.

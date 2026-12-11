@@ -17,8 +17,8 @@ window.CITY_ZONES.cartagena = {
     transporte: { name: "Aeropuerto y terminal", icon: "🚉", color: "#5f3dc4" }
   },
   help: [
-    { id: "i-centro", type: "info", name: "Centro de información turística", address: "Plaza de la Aduana", ll: [10.42231, -75.55059] },
-    { id: "i-coches", type: "info", name: "Caseta de información turística", address: "Plaza de los Coches", ll: [10.42336, -75.54889] },
+    { id: "i-centro", type: "info", name: "Info turística · Aduana", address: "Plaza de la Aduana", ll: [10.42231, -75.55059] },
+    { id: "i-coches", type: "info", name: "Info turística · Los Coches", address: "Plaza de los Coches", ll: [10.42336, -75.54889] },
     { id: "p-denuncias", type: "policia", name: "Policía · Sala de denuncias", address: "Manga", ll: [10.42264, -75.54136],
       note: "Ahí se hace la denuncia si te roban. Para emergencias, llamá al 123." },
     { id: "p-limbo", type: "policia", name: "CAI El Limbo", address: "Centro", ll: [10.41652, -75.55147] },

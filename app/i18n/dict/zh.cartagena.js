@@ -573,5 +573,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Bocagrande y Castillogrande": "博卡格兰德和卡斯蒂略格兰德",
 "Zona norte y La Boquilla": "北区与拉博基亚",
 "Plaza de la Aduana": "Aduana广场",
-"Plaza de los Coches": "Coches广场"
+"Plaza de los Coches": "Coches广场",
+"Info turística · Aduana": "游客信息 · Aduana",
+"Info turística · Los Coches": "游客信息 · Los Coches"
 });

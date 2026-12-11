@@ -573,5 +573,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Bocagrande y Castillogrande": "Bocagrande and Castillogrande",
 "Zona norte y La Boquilla": "North zone and La Boquilla",
 "Plaza de la Aduana": "Plaza de la Aduana",
-"Plaza de los Coches": "Plaza de los Coches"
+"Plaza de los Coches": "Plaza de los Coches",
+"Info turística · Aduana": "Tourist info · Aduana",
+"Info turística · Los Coches": "Tourist info · Los Coches"
 });
