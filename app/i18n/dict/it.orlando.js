@@ -588,5 +588,9 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Dr. Phillips y Sand Lake": "Dr. Phillips e Sand Lake",
 "Millenia y Florida Mall": "Millenia e Florida Mall",
 "Bares, música y cenas con show": "Bar, musica e cene con spettacolo",
-"La Orlando de los lagos y los museos. Tocá cada parada para ver el detalle.": "L'Orlando dei laghi e dei musei. Tocca ogni tappa per i dettagli."
+"La Orlando de los lagos y los museos. Tocá cada parada para ver el detalle.": "L'Orlando dei laghi e dei musei. Tocca ogni tappa per i dettagli.",
+"Convenience store sobre una de las avenidas principales de Kissimmee.": "Minimarket su una delle strade principali di Kissimmee.",
+"Sirve para el desayuno rápido antes del parque.": "Comodo per una colazione veloce prima del parco.",
+"Recorrido guiado en grupo con acceso preferencial a juegos y shows y contacto con animales.": "Tour guidato di gruppo con accesso prioritario ad attrazioni e spettacoli e incontri con gli animali.",
+"Se reserva en la web oficial de SeaWorld.": "Si prenota sul sito ufficiale di SeaWorld."
 });

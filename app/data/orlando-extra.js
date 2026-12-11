@@ -23,7 +23,7 @@ window.CITY_EXTRA.orlando = {
   quality: {
     3: ["magic-kingdom", "epcot", "universal-studios-florida", "universal-islands-of-adventure", "universal-epic-universe", "disney-s-animal-kingdom",
       "disney-springs", "kennedy-space-center", "charles-hosmer-morse-museum-of-american-art", "winter-park-scenic-boat-tour", "wekiwa-springs-state-park", "park-avenue-de-winter-park"],
-    1: ["circle-k-de-kissimmee", "motel-6-international-drive", "super-8-maingate"]
+    1: ["wawa-de-vine-street", "motel-6-international-drive", "super-8-maingate"]
   },
   awards: {
   },

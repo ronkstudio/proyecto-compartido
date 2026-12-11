@@ -6,7 +6,7 @@
   const X = window.CITY_EXTRA && window.CITY_EXTRA.orlando;
   if (!X) return;
   X.agenda = [
-    { dias: [6], franja: "dia", lugar: "winter-garden-farmers-market", que: "Los sábados suele haber mercado de productores en Winter Garden", fuente: "Wikivoyage, 11/12/2026" }
+    { dias: [6], franja: "dia", lugar: "winter-garden-farmers-market", que: "Los sábados suele haber mercado de productores en Winter Garden", fuente: "web oficial del mercado, 11/12/2026" }
   ];
   X.destacados = [];
 })();

@@ -588,5 +588,9 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Dr. Phillips y Sand Lake": "ドクター・フィリップスとサンドレイク",
 "Millenia y Florida Mall": "ミレニアとフロリダ・モール",
 "Bares, música y cenas con show": "バー、音楽、ディナーショー",
-"La Orlando de los lagos y los museos. Tocá cada parada para ver el detalle.": "湖と博物館のオーランド。各スポットをタップすると詳細が見られます。"
+"La Orlando de los lagos y los museos. Tocá cada parada para ver el detalle.": "湖と博物館のオーランド。各スポットをタップすると詳細が見られます。",
+"Convenience store sobre una de las avenidas principales de Kissimmee.": "キシミーの主要な通り沿いにあるコンビニ。",
+"Sirve para el desayuno rápido antes del parque.": "パークに行く前の手早い朝食に便利です。",
+"Recorrido guiado en grupo con acceso preferencial a juegos y shows y contacto con animales.": "アトラクションやショーへの優先入場と動物とのふれあいが付いたグループガイドツアー。",
+"Se reserva en la web oficial de SeaWorld.": "シーワールドの公式サイトで予約します。"
 });

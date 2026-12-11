@@ -588,5 +588,9 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Dr. Phillips y Sand Lake": "Dr. Phillips 和 Sand Lake",
 "Millenia y Florida Mall": "Millenia 和 Florida Mall",
 "Bares, música y cenas con show": "酒吧、音乐和晚餐秀",
-"La Orlando de los lagos y los museos. Tocá cada parada para ver el detalle.": "湖泊与博物馆的奥兰多。点按每一站查看详情。"
+"La Orlando de los lagos y los museos. Tocá cada parada para ver el detalle.": "湖泊与博物馆的奥兰多。点按每一站查看详情。",
+"Convenience store sobre una de las avenidas principales de Kissimmee.": "位于基西米一条主干道上的便利店。",
+"Sirve para el desayuno rápido antes del parque.": "适合入园前快速吃个早餐。",
+"Recorrido guiado en grupo con acceso preferencial a juegos y shows y contacto con animales.": "团体导览，可优先体验游乐项目和表演，并与动物互动。",
+"Se reserva en la web oficial de SeaWorld.": "在海洋世界官网预订。"
 });

@@ -10,6 +10,8 @@ Leídas el 11/12/2026.
 - **Webs oficiales que respondieron:** flyorlando.com, golynx.com, sunrail.com, flysfb.com, visitorlando.com, disneyworld.disney.go.com, universalorlando.com, hertz.com.
 - **Apps:** número del App Store por la búsqueda de iTunes y nombre en Google Play comprobado.
 
+- **Comprobados uno por uno en su web oficial:** Wild Africa Trek y Behind the Seeds (disneyworld.disney.go.com), Ultimate VIP Tour (seaworld.com/orlando/tours), The Orlando Eye (iconparkorlando.com), Winter Garden Farmers Market (wintergardenfarmersmarket.com).
+
 ## Límites
 
 - Los niveles de precio son estimados a partir de Wikivoyage y del tipo de lugar.
