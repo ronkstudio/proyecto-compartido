@@ -492,7 +492,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Se llega con el tranvía.": "可乘有轨电车前往。",
 "Alimentari de comercio justo.": "公平贸易食品店。",
 "Tiene productos para llevar.": "有可带走的商品。",
-"comercio justo": "公平贸易",
 "Alimentari de productos de comercio justo cerca de San Lorenzo.": "San Lorenzo附近的公平贸易食品店。",
 "Bueno para chocolate y café.": "适合买巧克力和咖啡。",
 "Alimentari de productos orgánicos en Borgo Pinti.": "位于Borgo Pinti的有机食品店。",

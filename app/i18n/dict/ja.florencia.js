@@ -492,7 +492,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Se llega con el tranvía.": "トラムで行けます。",
 "Alimentari de comercio justo.": "フェアトレードの食料品店。",
 "Tiene productos para llevar.": "持ち帰り用の商品があります。",
-"comercio justo": "フェアトレード",
 "Alimentari de productos de comercio justo cerca de San Lorenzo.": "San Lorenzo近くのフェアトレード食料品店。",
 "Bueno para chocolate y café.": "チョコレートとコーヒーがおすすめ。",
 "Alimentari de productos orgánicos en Borgo Pinti.": "Borgo Pintiにあるオーガニック食料品店。",

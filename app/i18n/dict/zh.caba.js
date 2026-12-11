@@ -1095,7 +1095,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Rápido y sabroso para seguir caminando.": "又快又好吃，吃完继续走。",
 "Preguntá por el nivel de picante.": "问一下辣度。",
 "El patio es ideal de día o al atardecer.": "白天或日落时坐在庭院里最好。",
-"Pedí la tabla de degustación.": "点品鉴套餐。",
 "Probá el café de la casa con medialunas.": "试试店里的咖啡配羊角面包。",
 "Parada lógica antes o después del Colón.": "去科隆剧院前后顺路的一站。",
 "Al fondo están las mesas de juego.": "游戏桌在后面。",

@@ -14,7 +14,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Muy lindo de día; de noche conviene quedarse en las calles con movimiento.": "Very pleasant by day; at night it is best to stick to busy streets.",
 "Centro y Cordón": "Centro and Cordón",
 "La avenida principal, con comercios, teatros, galerías y la feria de Tristán Narvaja.": "The main avenue, with shops, theatres, galleries and the Tristán Narvaja street fair.",
-"Práctico y bien conectado.": "Practical and well connected.",
 "Parque Rodó y Punta Carretas": "Parque Rodó and Punta Carretas",
 "Verde y rambla": "Greenery and rambla",
 "El parque, el museo de artes visuales, el faro y muchos lugares para comer.": "The park, the visual arts museum, the lighthouse and lots of places to eat.",

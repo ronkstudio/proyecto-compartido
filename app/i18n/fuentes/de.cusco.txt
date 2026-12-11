@@ -1,0 +1,789 @@
+1|Die Inka-Hauptstadt, das Heilige Tal und Machu Picchu
+2|Plätze, Inka-Stätten, Kirchen, Museen und Aussichtspunkte
+3|Küche aus Cusco, Autorenküche, Weltküche und Cafés
+4|Bars, Pisco, Livemusik und Clubs
+5|Spaziergänge, geführte Touren, Züge und Workshops
+6|Heiliges Tal, Machu Picchu und Regenbogenberge
+7|Hostels, Gasthäuser und Hotels
+8|Märkte, Textilien, Alpaka, Lebensmittelläden und Supermärkte
+9|Trekking, Rafting, Radfahren und Fußball in der Höhe
+10|Tänze, Kinos, Planetarium, Kinder und Entspannung
+11|Das Herz von Cusco
+12|Kathedrale, Arkaden, Museen, Restaurants und fast alles zu Fuß.
+13|Sehr zentral und lebhaft, auch nachts.
+14|Kunsthandwerk und Boheme
+15|Steile Gassen mit weißen Häusern, Werkstätten, Cafés und Aussichtspunkten.
+16|Schön zum Übernachten, mit vielen Treppen.
+17|Markt und Alltagsleben
+18|Der große Markt, das Kloster San Francisco und Geschäftsstraßen.
+19|Zentrumsnah und günstiger; nachts aufmerksam sein.
+20|Die Höhen über dem Zentrum
+21|Viertel am Hang mit Aussicht und vielen Hostels.
+22|Mach dich aufs Treppensteigen gefasst.
+23|Sonnentempel und Banken
+24|Qoricancha, Textilien, Banken und Wechselstuben.
+25|Das alltägliche Cusco
+26|Stadion, Einkaufszentren, Supermärkte und Busterminals.
+27|Ruhiger und günstiger, eine kurze Fahrt vom Zentrum.
+28|Ruinen oberhalb der Stadt
+29|Die Festung, Qenko, Tambomachay und der Cristo Blanco.
+30|Tagsüber besuchen.
+31|Markt und Terrassen
+32|Ort im Heiligen Tal mit Ruinen am Berg.
+33|Ruhig und ein guter Ausgangspunkt für das Tal.
+34|Tal, Salz und Land
+35|Das Zentrum des Heiligen Tals, die Salinen, Moray und Chinchero.
+36|Tiefer als Cusco gelegen, gut zum Akklimatisieren.
+37|Lebendige Inka-Stadt
+38|Inka-Gassen, die Festung und der Bahnhof.
+39|Ideal, um früh den Zug zu nehmen.
+40|Am Fuß der Zitadelle
+41|Auch Aguas Calientes genannt: Zug, Thermen und Busse nach Machu Picchu.
+42|Eine Übernachtung lohnt sich, um früh hochzufahren.
+43|Berge und Wege
+44|Regenbogenberge, Lagunen, Ruinen im Süden und die Inka-Pfade.
+45|Ausflüge von einem Tag oder länger.
+46|Cusco in 1 Tag
+47|Cusco gratis
+48|Von Poroy, Ollantaytambo oder Urubamba nach Machu Picchu Pueblo
+49|PeruRail und Inca Rail
+50|Das Zentrum erkundet man zu Fuß
+51|Zwischen Plaza de Armas, San Blas und San Pedro geht man zu Fuß, wegen der Höhe gemächlich.
+52|Treppen
+53|Viele Straßen sind steil und gepflastert: Trage bequeme Schuhe.
+54|Vorher vereinbaren
+55|Taxis haben kein Taxameter: Frag vor dem Einsteigen nach dem Preis.
+56|Lass dir das Taxi in der Unterkunft oder im Lokal rufen.
+57|Sammelbusse und Sammeltaxis
+58|Sie fahren je nach Ziel von verschiedenen Haltestellen nach Pisac, Urubamba, Ollantaytambo und Chinchero.
+59|Zug nach Machu Picchu
+60|Frühzeitig kaufen
+61|Tickets gelten für eine feste Zeit und sind in der Hochsaison schnell ausverkauft. Reisepass mitnehmen.
+62|Abfahrtsort
+63|Je nach Jahreszeit und Anbieter ab Poroy, Ollantaytambo oder Urubamba: Schau auf dein Ticket.
+64|Velasco Astete (CUZ)
+65|Er liegt im Stadtgebiet, eine kurze Taxifahrt vom Zentrum.
+66|Busbahnhof
+67|Busse nach Lima, Puno, Arequipa und Bolivien. Prüfe, von welchem Terminal dein Anbieter fährt.
+68|Cusco liegt auf etwa 3400 Metern: Am ersten Tag ausruhen, leicht essen und Wasser trinken.
+69|Bei Herz- oder Lungenproblemen vor der Reise ärztlichen Rat einholen.
+70|Bei starken Kopfschmerzen, Atemnot oder Verwirrtheit ärztliche Hilfe suchen.
+71|Pass auf Rucksack und Handy auf: auf dem Markt, in Sammelbussen und im Gedränge.
+72|Nachts mit dem Taxi zurück, wenn der Weg dunkel ist oder viele Treppen hat.
+73|Geldautomaten und Geldscheine
+74|Nutze Geldautomaten in Banken und achte darauf, dass dir niemand folgt.
+75|Prüfe die Scheine: Es kann Falschgeld im Umlauf sein.
+76|Agenturen und Eintrittskarten
+77|Buche Touren bei etablierten Agenturen und lass dir die Leistungen schriftlich geben.
+78|Kaufe die Tickets für Machu Picchu auf der offiziellen Website oder über deine Agentur.
+79|Ein Ticket für mehrere Stätten und Museen in Cusco und im Heiligen Tal; komplett oder teilweise.
+80|Begrenzte Plätze pro Tag und feste Einlasszeiten: im Voraus kaufen.
+81|In größeren Geschäften zahlt man mit Karte; auf Märkten, in Sammelbussen und Läden besser bar.
+82|Trinkgeld ist nicht Pflicht; in Restaurants und für Guides gibt man üblicherweise etwas.
+83|Zwei Jahreszeiten
+84|Von Mai bis Oktober trocken, mit sonnigen Tagen und kalten Nächten. Von November bis April regnet es mehr.
+85|Warme Kleidung und Sonne
+86|Zieh dich im Zwiebellook an: Die Sonne ist stark, im Schatten ist es kalt.
+87|Man spricht Spanisch und auch Quechua.
+88|Kleine Nachbarschaftsläden verkaufen Wasser, Brot und das Nötigste.
+89|Cusco-Pass
+90|Markiere die Orte, die du kennst, und sammle Stempel: Ruinen, Kirchen, Museen, Märkte, Viertel…
+91|Nachtleben in Cusco
+92|🌃 Bars, Pisco und Livemusik
+93|Kein Bahnhof in der Nähe: am besten zu Fuß oder per Taxi
+94|Was suchst du? Ruinen, Museen, Märkte, Alpaka…
+95|Z. B.: Plaza de Armas, San Blas, Sacsayhuamán…
+96|Z. B.: Pisac, Urubamba, Ollantaytambo…
+97|Inka-Stätten
+98|Vom Flughafen Cusco (CUZ)
+99|PeruRail
+100|Zug nach Machu Picchu, Puno und Arequipa
+101|Inca Rail
+102|Tickets für Machu Picchu
+103|Offizieller Verkauf des Kulturministeriums
+104|Vereinbare den Taxipreis vor dem Einsteigen oder bitte deine Unterkunft um einen Transfer.
+105|Nach der Landung langsam machen: Die Höhe ist spürbar.
+106|Der Flughafen liegt in der Stadt, die Fahrt ins Zentrum ist kurz.
+107|Zug nach Machu Picchu, Sammelbusse, Taxis und Flughafen
+108|Kaufe das Zugticket nach Machu Picchu im Voraus.
+109|Bei Taxis wird der Preis vor dem Einsteigen vereinbart.
+110|Zug, Sammelbusse, Taxis und Flughafen
+111|Im Zentrum nicht ratsam: enge Straßen, wenig Platz. Fürs Heilige Tal besser Sammelbus, Tour oder Auto mit Fahrer.
+112|Touren mit dem Bus und zu Fuß.
+113|EMUFEC: Feste in Cusco
+114|Cusco hat einen Flughafen, Velasco Astete (CUZ), in der Stadt. Viele Reisen führen zuerst über Lima.
+115|Wie geht's? (auf Quechua)
+116|Mir geht's gut (auf Quechua)
+117|Danke (auf Quechua)
+118|Danke, unter Bekannten (auf Quechua)
+119|Ja / Nein (auf Quechua)
+120|Die Höhenkrankheit
+121|Das Ticket für mehrere Stätten
+122|⛰️ Die ersten Tage in der Höhe meistern
+123|🚆 So kommst du nach Machu Picchu
+124|iPerú, Touristeninformation (Zentrum)
+125|Touristeninformation Pisac
+126|Touristeninformation Urubamba
+127|Polizeiwache Cusco
+128|Polizeiwache Wanchaq
+129|Polizeiwache Pisac
+130|Polizeiwache Urubamba
+131|Polizeiwache Ollantaytambo
+132|Polizeiwache Machu Picchu
+133|Regionalkrankenhaus Cusco
+134|Krankenhaus Adolfo Guevara Velasco (EsSalud)
+135|Krankenhaus Antonio Lorena
+136|Klinik Pardo
+137|Gesundheitszentrum Machu Picchu
+138|Konsulat von Bolivien
+139|Honorar-Vizekonsulat von Spanien
+140|Honorarkonsulat der Niederlande
+141|Konsulat der Schweiz
+142|Flughafen Velasco Astete (CUZ)
+143|Der Flughafen der Stadt.
+144|Busbahnhof Cusco
+145|Bahnhof Wanchaq
+146|Inka-Spur
+147|4 Inka-Stätten
+148|Glocken und Kreuzgänge
+149|3 Kirchen oder Klöster
+150|Kirchen und Klöster
+151|Geschmack von Cusco
+152|2 Lokale mit Küche aus Cusco
+153|Küche aus Cusco
+154|Ehren-Cusqueño
+155|Eintritt für Machu Picchu und Zug im Voraus kaufen
+156|Bei Zweifeln wegen der Höhe ärztlichen Rat einholen
+157|Wegen der Höhe am ersten Tag ausruhen
+158|Den Taxipreis vor dem Einsteigen vereinbaren
+159|Plaza de Armas und San Blas
+160|San Pedro und El Sol
+161|Die Höhen von Cusco
+162|Das Zentrum und seine Höhen
+163|Heiliges Tal und Machu Picchu
+164|machu picchu
+165|Tanzgruppen, Wasser und Schaum in Straßen und Dörfern.
+166|Karmontag
+167|Herr der Erdbeben
+168|Die große Prozession des Stadtpatrons in der Karwoche.
+169|Vor Fronleichnam
+170|Qoyllur Rit'i
+171|Andine Wallfahrt zum Berg mit Tänzen.
+172|Fronleichnam
+173|Die Heiligenfiguren der Pfarreien ziehen über die Plaza de Armas.
+174|24. Juni
+175|Inti Raymi
+176|Das Sonnenfest, vom Qoricancha bis Sacsayhuamán. Weit im Voraus buchen.
+177|Jungfrau vom Berge Karmel von Paucartambo
+178|Tage voller Tänze und Masken im Ort Paucartambo.
+179|24. Dezember
+180|Santurantikuy
+181|Weihnachtlicher Kunsthandwerksmarkt auf der Plaza de Armas.
+182|Der Hauptplatz mit der Kathedrale, der Kirche der Compañía de Jesús und Arkaden voller Balkone.
+183|Komm abends wieder, wenn Kirchen und Hügel beleuchtet sind.
+184|Eine Gasse mit Inkamauern und dem berühmten zwölfeckigen Stein.
+185|Nur ansehen, nicht anfassen.
+186|Der kleine Platz im Handwerkerviertel mit Brunnen und steilen Gassen ringsum.
+187|Geh zu Fuß über die Cuesta de San Blas hinauf.
+188|Ein ruhiger Platz mit Bäumen, wenige Schritte von der Plaza de Armas.
+189|Ein guter Ort, um kurz zu verweilen.
+190|Platz mit Gärten vor dem Kloster, auf dem Weg zum San-Pedro-Markt.
+191|Geh von hier weiter bis zum Santa-Clara-Bogen.
+192|Ein steinerner Winkel mit kolonialen Herrenhäusern, heute Museen und Hotels.
+193|Von der Kathedrale aus bergauf.
+194|Der große Sonnentempel der Inka, darauf errichtet das Kloster Santo Domingo.
+195|Eintritt am Eingang, nicht im Touristenticket enthalten.
+196|Die Festung aus riesigen Steinen hoch über der Stadt.
+197|Im Touristenticket enthalten; wegen der Höhe langsam hinaufgehen.
+198|In den Fels gehauenes Inka-Heiligtum mit Kanälen und Gängen.
+199|Lässt sich zu Fuß mit Sacsayhuamán verbinden.
+200|Reste eines rötlichen Inka-Postens an der Straße nach Pisac.
+201|Liegt auf derselben Route wie Tambomachay.
+202|Steinerne Inka-Brunnen, in denen noch immer Wasser fließt.
+203|Die entlegenste Stätte der Gruppe: hier beginnen und zu Fuß hinuntergehen.
+204|Inka-Festung und Tempel mit Terrassen, die den Berg hinaufsteigen.
+205|Früh hineingehen, um den Gruppen zu entgehen.
+206|Die Inka-Speicher am Hang gegenüber den Ruinen, mit Blick über den ganzen Ort.
+207|Der Pfad ist steil: gutes Schuhwerk tragen.
+208|Terrassen, Wohnviertel und Tempel der Inka auf der Höhe über dem Ort.
+209|Mit dem Taxi hinauf und zu Fuß hinunter.
+210|Vertiefte Rundterrassen, die vermutlich Anbauversuchen dienten.
+211|Mit den Salzterrassen von Maras kombinieren.
+212|Die Inkastadt in den Bergen, Perus berühmteste Sehenswürdigkeit.
+213|Tickets sind datumsgebunden und begrenzt: im Voraus kaufen.
+214|Die koloniale Kathedrale voller Gemälde der Schule von Cusco.
+215|Such das Abendmahlbild mit einem Meerschweinchen auf dem Tisch.
+216|Barocke Steinfassade zum Platz hin und ein großer vergoldeter Altar.
+217|Wenn offen, von der Empore auf den Platz schauen.
+218|Koloniale Kreuzgänge und eine Sammlung religiöser Malerei.
+219|Frag nach der Führung.
+220|Nonnenkloster, errichtet auf dem einstigen Haus der auserwählten Frauen des Inka.
+221|Lässt sich am selben Vormittag mit dem Qoricancha verbinden.
+222|Steinerner Kreuzgang und eine kunstvoll gearbeitete Monstranz im Museum.
+223|Einen halben Block von der Plaza de Armas entfernt.
+224|Kleine Kirche mit einer geschnitzten Holzkanzel, die ein Meisterwerk ist.
+225|Allein die Kanzel lohnt den Besuch.
+226|Die weiße Kirche auf dem Hügel mit einem der besten Blicke aufs Zentrum.
+227|Wenn offen, auf den Glockenturm steigen.
+228|Jesuitenkirche mit vollständig bemalten Decken und Wänden.
+229|Liegt an der Strecke nach Puno: mit Tipón und Pikillacta verbinden.
+230|Die umfassendste Sammlung zu den Vor-Inka-Kulturen und zum Reich.
+231|Plane ausreichend Zeit ein.
+232|Funde aus Machu Picchu in einem kolonialen Herrenhaus.
+233|Ideal vor dem Besuch der Zitadelle.
+234|Keramik, Gold und Holz der Kulturen des alten Peru, sehr schön ausgeleuchtet.
+235|Liegt an der Plazoleta de las Nazarenas.
+236|Die Geschichte der Region im Haus des Inca Garcilaso de la Vega.
+237|Im Touristenticket enthalten.
+238|Andine Textilien und Weberinnen, denen man bei der Arbeit zusehen kann.
+239|Eintritt frei; der Laden unterstützt die Gemeinschaften.
+240|Ein unterirdisches Museum mit Keramik und Funden aus dem Sonnentempel.
+241|Kunsthandwerk und Volkskunst der Region.
+242|Das Museum am Fuß des Wegs nach Machu Picchu über Bau und Wiederentdeckung.
+243|Vom Ort aus zu Fuß erreichbar.
+244|Die Statue über der Stadt mit Blick auf die roten Dächer Cuscos.
+245|Zum Sonnenuntergang hingehen und etwas Warmes mitnehmen.
+246|Natürlicher Balkon vor der Kirche San Cristóbal.
+247|Vom Zentrum führen Treppengassen hinauf.
+248|Terrasse oben im Viertel mit Blick auf die Plaza de Armas.
+249|Langsam hinaufgehen: die Höhe macht sich bemerkbar.
+250|Andine Küche in einem Innenhof in San Blas, mit Gerichten aus dem Lehmofen.
+251|Für den Abend reservieren; im Innenhof ist es kühl.
+252|Regionalküche von Perus berühmtestem Koch.
+253|Eine klassische Quinta mit Küche aus Cusco im Freien.
+254|Eher etwas für mittags als für abends.
+255|Picantería mit üppigen regionalen Gerichten und einheimischem Flair.
+256|Zum Mittagessen hingehen, und zwar hungrig.
+257|picantería
+258|Ein Klassiker unter den Arkaden mit peruanischer Küche und Andengerichten.
+259|Ein guter Ort, um Alpaka zu probieren.
+260|Peruanische Gerichte und Buffet auf einem Balkon über der Plaza de Armas.
+261|Um einen Tisch am Balkon bitten.
+262|Balkon
+263|Autorenküche im verglasten Innenhof des Museo de Arte Precolombino.
+264|Tapas, Pasta und eigene Kreationen in einem alten Herrenhaus.
+265|Unten gibt es ein Café für etwas Schnelleres.
+266|Peruanische Klassiker, schön angerichtet, direkt am Platz.
+267|In der Hochsaison besser reservieren.
+268|Fisch, Ceviche und peruanisch-japanische Fusion unter den Arkaden.
+269|Bestell einen Pisco Sour des Hauses.
+270|Fleisch vom heißen Stein und peruanische Gerichte.
+271|Gut für ein gemütliches Abendessen.
+272|Riesige Frühstücke und internationale Gerichte, bei Reisenden sehr beliebt.
+273|Zur Frühstückszeit gibt es eine Schlange.
+274|Indische Küche als Abwechslung zur Andenkost.
+275|Frag, wie scharf jedes Gericht ist.
+276|Chifa: die peruanische Variante der chinesischen Küche, in gehobener Form.
+277|Probier den Arroz Chaufa.
+278|Gemüse- und Andengetreideküche in einem entspannten Innenhof.
+279|Das Mittagsmenü ist sehr ergiebig.
+280|Schlichtes Lokal mit Tagesmenü und Salatbar.
+281|Günstig und reichlich.
+282|Menü
+283|Imbiss und Pizza
+284|Holzofenpizza, ein Klassiker unter Backpackern.
+285|Ein schönes, ruhiges Abendessen nach dem Laufen.
+286|Essstände mit Säften, Brühen und Hausmannskost in der Markthalle.
+287|Setz dich dorthin, wo die meisten Einheimischen sitzen.
+288|Traditionelles Lokal mit Chicha de Jora und kreolischen Gerichten.
+289|Probier die Chicha zu einem Chicharrón.
+290|Schweine-Chicharrón mit Mote und Salsa criolla nach Art von Cusco.
+291|Etwas für ein kräftiges Frühstück oder Mittagessen.
+292|Chicharrón
+293|Cafés und Schokolade
+294|Alteingesessenes Café mit Frischmilch, Süßem und Sandwiches.
+295|Probier die Lengua de Suspiro.
+296|Spezialitätenkaffee mit peruanischen Bohnen.
+297|Lass dir eine Herkunft empfehlen.
+298|Kaffee und hausgemachter Kuchen in einem alten Haus.
+299|Schön für eine Pause auf dem Weg hinauf nach San Blas.
+300|Café und Schokoladenladen mit peruanischem Kakao.
+301|Bestell die heiße Schokolade.
+302|Autorenküche in einem Haus mit Garten in Urubamba.
+303|In der Hochsaison reservieren.
+304|Café und andine Fusionsküche am Platz von Pisac.
+305|Eine gute Rast nach dem Markt.
+306|Terrasse mit Salaten, Pizzen und hausgemachten Desserts.
+307|Geh auf die Dachterrasse.
+308|Ein buntes Café am Platz mit Frühstück und Menü.
+309|Bestell das Mittagsmenü.
+310|Restaurant am Bahnhof mit Produkten aus dem eigenen Garten.
+311|Ideal vor der Zugfahrt.
+312|Café am Platz, dessen Erlöse Kinderprojekte unterstützen.
+313|Mit Blick auf die Festung.
+314|Peruanische Gerichte und üppige Sandwiches im Ortszentrum.
+315|Gut für die Mittagspause.
+316|Französisch-peruanische Küche in einem Raum voller Gegenstände von Reisenden.
+317|Buffet des Hotels direkt am Eingang zur Zitadelle.
+318|Essensstände im Markt mit einfachen Gerichten für ganz normale Leute.
+319|Die günstige Option im Ort.
+320|Die beleuchteten Arkaden mit Barbalkonen über dem Platz.
+321|Erst herumschlendern, dann entscheiden, wo man einkehrt.
+322|Die Straße mit Bars, Musik und Agenturen, wenige Schritte vom Platz.
+323|Abends sind Anwerber unterwegs: in Ruhe auswählen.
+324|Kopfsteinpflastergassen mit kleinen Bars und viel Bohème-Flair.
+325|Auf beleuchteten Straßen zurückgehen.
+326|Irish Pub mit Balkon direkt beim Platz.
+327|Gut, um Spiele anzuschauen.
+328|Taproom einer Craft-Brauerei aus dem Tal.
+329|Ruhiger, günstiger Pub im Zentrum.
+330|Für ein Bier ohne Lärm.
+331|Peruanische Craft-Biere.
+332|Eines mit Zutaten aus den Anden probieren.
+333|Bar rund um den Pisco, mit Verkostungen und Musik.
+334|Nach einer geführten Verkostung fragen und wegen der Höhe langsam trinken.
+335|Pisco-Cocktails in einem großzügigen Raum.
+336|Den Chilcano probieren.
+337|Bohemienhafte Bar-Lounge mit Sesseln und Essen.
+338|Gut zum Plaudern.
+339|Restobar mit einem der schönsten Blicke auf die beleuchtete Stadt.
+340|Die Bar des Hotels im ehemaligen Kloster San Agustín.
+341|Auch ohne dort zu wohnen, kann man auf einen Drink vorbeikommen.
+342|Bar eines Luxushotels in einem ehemaligen Priesterseminar, mit Pisco-Verkostungen.
+343|Cocktailbar in einem alten Herrenhaus gegenüber dem Qoricancha.
+344|Nach dem Tempelbesuch vorbeischauen.
+345|Klassische Backpacker-Tanzfläche in den Arkaden.
+346|Früh am Abend ist der Eintritt meist frei.
+347|Livemusik und Party, von Rock bis Cumbia.
+348|Nachschauen, wer an dem Abend spielt.
+349|Club im Zentrum mit gemischter Musik.
+350|Auf der Tanzfläche auf die Sachen achten.
+351|Ein Jazzclub in einem alten Haus im Zentrum.
+352|Zum Sitzen und Zuhören.
+353|Großes, lebhaftes Hostel in einem Herrenhaus, zwei Blocks vom Platz.
+354|Wer früh schlafen will, bittet um ein Zimmer abseits des Innenhofs.
+355|Party-Hostel in einem historischen Gebäude am Anstieg nach Santa Ana.
+356|Für alle, die Action wollen.
+357|Geselliges Hostel mit eigener Bar.
+358|Man lernt sofort Leute kennen.
+359|Einfaches, herzliches Hostel in der Straße Choquechaca.
+360|Gut gelegen, um zu Fuß nach San Blas zu gehen.
+361|Hostel mit Innenhof und Kamin.
+362|Nach Privatzimmern fragen.
+363|Häuser und Gasthäuser
+364|Kolonialer Gasthof mit Innenhof und schöner Aussicht in San Blas.
+365|Es gibt Treppen: mit leichtem Gepäck reisen.
+366|Kleines altes Haus im Handwerkerviertel.
+367|Hotel mit sozialem Zweck, das Kinder der Stadt unterstützt.
+368|Man tritt durch ein Inka-Steinportal ein, drinnen liegen Gärten.
+369|Um ein Zimmer mit Heizung bitten.
+370|Hotel einer peruanischen Kette, wenige Schritte vom Platz.
+371|Praktisch bei später Ankunft.
+372|Hotel in einem restaurierten kolonialen Herrenhaus.
+373|Um ein Zimmer im alten Teil bitten.
+374|Modernes Hotel am Zentrum, mit dem Komfort einer Hotelkette.
+375|Praktisch für den Weg zum Qoricancha.
+376|Hotel mit kolonialem Innenhof in der Straße San Agustín.
+377|Zwischen altem und modernem Flügel wählen.
+378|Gepflegtes, ruhiges Hotel einer peruanischen Kette.
+379|Gute Balance zwischen Lage und Komfort.
+380|Ein ehemaliges Priesterseminar mit Kreuzgang und Kapelle, heute ein Hotel.
+381|Auch ohne Übernachtung lohnt ein Blick in die Kapelle.
+382|Suiten in einem ehemaligen Kloster, mit Pool.
+383|Eines der exklusivsten der Stadt.
+384|Über einem Kloster errichtetes Hotel mit sichtbaren archäologischen Resten.
+385|Nach den Fundstücken im Untergeschoss fragen.
+386|Intimes koloniales Herrenhaus an der Plaza Nazarenas.
+387|Nur wenige Suiten: früh buchen.
+388|intim
+389|Großes Herrenhaus mit Inkamauern und Kolonialkunst gegenüber dem Qoricancha.
+390|Ein Rundgang durch die Säle lohnt sich.
+391|Backpacker-Hostel im Ort am Fuß der Zitadelle.
+392|Rucksäcke werden aufbewahrt, während man oben ist.
+393|Eine klassische Unterkunft im Ort, direkt am Platz.
+394|Um ein Zimmer abseits der Gleise bitten.
+395|Holzhütten am Hang zwischen Bäumen.
+396|Die oberen Zimmer haben die bessere Aussicht.
+397|Das einzige Hotel am Eingang zur Zitadelle.
+398|So kommt man früher hinein als die meisten.
+399|Gasthof mit Terrassengärten gegenüber der Festung.
+400|Im Garten einen Kaffee bestellen.
+401|Ruhiger Gasthof in den Inkagässchen des Ortes.
+402|Zugang nur zu Fuß.
+403|Hotel mit Gärten auf dem Weg zum Bahnhof.
+404|Praktisch, wenn man den Frühzug nimmt.
+405|Häuschen mit Gärten, Pool und Pferden im Heiligen Tal.
+406|Zwei Nächte bleiben, um es zu genießen.
+407|Hotel in einer ehemaligen Hacienda am Fluss.
+408|Im Tal zu übernachten hilft beim Akklimatisieren.
+409|Der große Markt im Zentrum: Obst, Käse, Blumen, Stoffe und Essensstände.
+410|Am Vormittag hingehen und auf die Sachen achten.
+411|Kleiner, freundlicher Markt mit Säften und Kunsthandwerksständen.
+412|Gut für ein Frühstück vor dem Loslaufen.
+413|Viertelmarkt ohne Touristen.
+414|Um zu sehen, wie die Leute aus Cusco einkaufen.
+415|Stände mit Kunsthandwerk, Textilien und Essen im Ort Pisac.
+416|Freundlich handeln.
+417|Markt des Weberdorfs, hoch oben auf Höhe der Berge.
+418|Mit der Kirche von Chinchero verbinden.
+419|Kunsthandwerk und Textilien
+420|Große Halle mit Souvenir- und Kunsthandwerksständen am Ende der Avenida El Sol.
+421|Vor dem Kauf mehrere Stände vergleichen.
+422|Kunsthandwerksstände wenige Schritte vom Platz.
+423|Gut für kleine Souvenirs.
+424|Kunsthandwerksladen am Aufstieg nach San Blas.
+425|Handgefertigte Textilien von Gemeinschaften der Region.
+426|Sie sind teuer, weil wochenlange Arbeit darin steckt.
+427|Vorführung des Färbens und Webens mit Direktverkauf.
+428|Beim Zuschauen bei der Vorführung ein Trinkgeld geben.
+429|Vorführung
+430|Alpaka und Mode
+431|Peruanische Marke für feine Kleidung aus Alpaka und Vikunja.
+432|Das Materialetikett prüfen.
+433|Designermode aus Alpaka.
+434|Es gibt mehrere Filialen in Platznähe.
+435|Alpakakleidung in modernem Schnitt.
+436|Vorher mit anderen Läden vergleichen.
+437|Pullover und Schals aus Alpaka.
+438|Den Stoff befühlen: Gutes Alpaka ist weich und kühl.
+439|Schokolade und Kaffee
+440|Handgemachte Schokolade aus peruanischem Kakao.
+441|Ein schönes Geschenk, wenn es die Reise übersteht.
+442|Handgemachte Pralinen mit lokalen Aromen.
+443|Vor der Auswahl um eine Kostprobe bitten.
+444|Kleine handwerkliche Chocolaterie.
+445|Nach den Füllungen mit Andenfrüchten fragen.
+446|Kaffee von peruanischen Erzeugern zum Trinken und Mitnehmen.
+447|Eine Packung ganze Bohnen mitnehmen.
+448|Das größte Einkaufszentrum mit Markenläden, Kino und Food-Court.
+449|Nützlich für alles, was man vergessen hat.
+450|Einfache Ladenpassagen, in denen es alles gibt.
+451|Tagsüber hingehen und wenig Bargeld mitnehmen.
+452|Einkaufspassage im Zentrum.
+453|Gut für schnelle Besorgungen.
+454|Passage an der Avenida de la Cultura.
+455|Liegt auf dem Weg zur Universität.
+456|Minimarkt (hier „bodega“ oder „market“ genannt) direkt am Platz.
+457|Etwas teurer, aber sehr praktisch gelegen.
+458|Kleiner Laden im Zentrum für Wasser, Kekse und das Nötigste.
+459|Mit kleinen Scheinen bezahlen.
+460|Minimarkt in der Santa Catalina Ancha.
+461|Gut, um vor einem Ausflug den Rucksack zu füllen.
+462|Kleiner Laden am Aufstieg nach San Cristóbal.
+463|Vor dem weiteren Aufstieg Wasser kaufen.
+464|Der Nachbarschaftsladen von San Blas.
+465|In Peru bezeichnet „abarrotes“ Lebensmittel.
+466|Kleiner Minimarkt auf dem Weg nach San Blas.
+467|Nützlich fürs Frühstück.
+468|Peruanische Convenience-Store-Kette.
+469|Du siehst mehrere davon in der Stadt.
+470|Minimarkt nahe der Avenida El Sol.
+471|Für einen schnellen Einkauf.
+472|Supermarkt einer Kette aus Cusco im Zentrum.
+473|Gute Preise für Wasser und Snacks.
+474|Zentrale Filiale einer der großen Ketten Perus.
+475|Größere Auswahl als im Eckladen.
+476|Lokaler Supermarkt im Bereich der Avenida La Cultura.
+477|Führt importierte Produkte.
+478|Verbrauchermarkt einer Kette Richtung Osten.
+479|Praktisch für längere Aufenthalte.
+480|Großer Supermarkt an der Avenida La Cultura.
+481|Liegt auf dem Weg zum Flughafen, auf der Seite der Universität.
+482|Nachbarschaftssupermarkt nahe der Avenida El Sol.
+483|Zum Auffüllen von Wasser und Obst.
+484|Wandern und Trekking
+485|Die mehrtägige Wanderung, die durch das Sonnentor nach Machu Picchu führt.
+486|Nur mit Agentur möglich und die Plätze sind begrenzt: Buche Monate im Voraus.
+487|Die Bergalternative zum Inka-Pfad, mit Schneegipfeln und Dschungel.
+488|Akklimatisiere dich, bevor du losgehst.
+489|Der Aufstieg auf den Berg, den man hinter der Zitadelle sieht.
+490|Separates Ticket nötig, Plätze begrenzt.
+491|Sehr steiler Pfad gegenüber der Zitadelle, mit Treppen.
+492|Frag vorher nach, ob er geöffnet ist.
+493|Der Treppenweg von der Plaza de Armas hinauf zur Festung.
+494|Geh langsam hinauf und nimm Wasser mit.
+495|Ein kurzer, aber anspruchsvoller Aufstieg zu einer türkisfarbenen Lagune am Fuß des Schneebergs.
+496|Als Tagestour machbar.
+497|Raftingfahrten auf dem Fluss im Heiligen Tal.
+498|Wähle eine Agentur mit Schwimmweste, Helm und Guide.
+499|Radtour über die Hochebene mit Schneegipfeln im Hintergrund.
+500|Die Agenturen stellen Fahrrad und Helm.
+501|Abenteuerpark mit Höhenattraktionen am Stadtrand.
+502|Beheiztes städtisches Schwimmbad im Tal.
+503|Stadien und Sportplätze
+504|Das Stadion von Cienciano und der Fußball in Cusco.
+505|Die Höhe macht den Gästeteams zu schaffen.
+506|Spielfeld und Laufbahn der Universität.
+507|Einfache lokale Spiele.
+508|Öffentliches Schwimmbad des Bezirks.
+509|Frag nach den freien Zeiten.
+510|Sport- und Freizeitgelände des Viertels.
+511|Gut, um den lokalen Sport zu erleben.
+512|Bolzplätze nur wenige Schritte vom Zentrum.
+513|Nimm einen Ball mit, wenn du mitspielen willst.
+514|Ort mit Markt, Platz und Kirche am Fuß der Ruinen.
+515|Plane mindestens einen halben Tag ein.
+516|Ein noch bewohnter Inka-Ort mit Wasserkanälen und Steingassen.
+517|Bleib über Nacht: Abends ist es ganz anders.
+518|Hochgelegenes Dorf mit Kolonialkirche auf Inkamauern und Weberinnen.
+519|Die Ruinen sind im Touristenticket enthalten.
+520|Die zentrale Stadt des Tals, eine gute Basis zum Erkunden.
+521|Liegt tiefer als Cusco: hilft beim Akklimatisieren.
+522|Tausende Salzbecken an einem Hang, bewirtschaftet seit der Zeit vor den Inka.
+523|Werden zusätzlich zum Touristenticket bezahlt.
+524|Der Ort, den man mit dem Zug erreicht und von dem es zur Zitadelle hinaufgeht.
+525|Wer hier übernachtet, kann früh hinauffahren.
+526|Warmwasserbecken zum Ausruhen der Beine.
+527|Pfad mit Dschungelvegetation und einem Wasserfall.
+528|Man geht an den Gleisen entlang.
+529|Der bunt gestreifte Berg in großer Höhe.
+530|Geh erst nach mehreren Tagen Akklimatisierung hin.
+531|Ein weiterer bunter Berg, mit weniger Leuten und kürzerem Fußweg.
+532|Mit einem Steinwald.
+533|Ruhige Lagune auf dem Weg nach Chinchero.
+534|Am Ufer bieten manche Kajakfahrten an.
+535|Südlich von Cusco
+536|Inka-Terrassen und Kanäle, die ihre Wasserbaukunst zeigen.
+537|Eine große Stadt der Wari-Kultur aus der Zeit vor den Inka.
+538|Der Inka-Tempel von Wiracocha mit einer sehr hohen Mauer.
+539|Liegt an der Strecke nach Puno.
+540|Hornförmige Festung über dem Apurímac-Canyon.
+541|Ein langer Ausflug mit Wanderung.
+542|Canyon
+543|Kultur und Shows
+544|Traditionelle Tänze und Musik der Region in einer Abendshow.
+545|Das Theater der Stadt mit Stücken, Konzerten und Tanz.
+546|Schau dir den Spielplan am Eingang an.
+547|Inka-Astronomie und Beobachtung des Südhimmels.
+548|Reserviere: Meist wirst du abgeholt.
+549|Saal der Universität an der Plaza de Armas mit Kulturprogramm.
+550|Schau, ob etwas öffentlich zugänglich ist.
+551|Kinokomplex im Einkaufszentrum.
+552|Frag nach der Fassung mit Untertiteln.
+553|Kino im Zentrum, in der Calle Cruz Verde.
+554|Eine Idee für einen Regenabend.
+555|Das Kino von Urubamba.
+556|Kleines Programm.
+557|Freilichtbühne im Osten der Stadt.
+558|Wird für Veranstaltungen und Festivals genutzt.
+559|Ein kleiner Zoo der Universität mit Tieren der Region.
+560|Kurzer Besuch mit Kindern.
+561|Auffangstation mit Kondoren, Pumas und anderen geretteten Tieren.
+562|Liegt auf dem Weg nach Pisac.
+563|Anden-Kamele aus nächster Nähe und Weberinnen bei der Arbeit.
+564|Der Eintritt ist frei.
+565|Rundgang mit lebensgroßen Szenen aus den Kulturen Perus.
+566|Unterhaltsam für Groß und Klein.
+567|Entspannung
+568|Einfache Thermalbecken im Tal.
+569|Nimm ein Handtuch mit.
+570|Thermalquellen im Heiligen Tal.
+571|Frag in Calca nach dem Weg.
+572|Spaziergänge und Besichtigungen
+573|Rundgang auf eigene Faust: Platz, Hatun Rumiyoc, San Blas und Santa Catalina.
+574|Geh am ersten Tag langsam.
+575|Eine Gasse zwischen Inkamauern neben der Compañía.
+576|Dauert nur wenige Minuten.
+577|Route über den Santa-Clara-Bogen und den San-Pedro-Markt.
+578|Mach das am Vormittag.
+579|Geführte Stadtrundgänge ab dem Platz, Bezahlung nach eigenem Ermessen.
+580|Kläre den Treffpunkt vorab.
+581|Ein halber Tag: Qoricancha, Kathedrale und die vier nahen Ruinen.
+582|Die Eintritte werden separat bezahlt.
+583|Ganztagestour nach Pisac, Ollantaytambo und Chinchero mit Guide.
+584|Frag, wie lange man an jeder Stätte bleibt.
+585|Ein halber Tag zwischen Salzterrassen und kreisförmigen Terrassen.
+586|Rundfahrt im offenen Bus hinauf zum Cristo Blanco.
+587|Zieh dich warm an: Oben ist es windig.
+588|Züge und Reisen
+589|Der Luxuszug nach Machu Picchu, mit Essen und Musik.
+590|Muss im Voraus gebucht werden.
+591|Die Zugfahrt durch den Urubamba-Canyon.
+592|Setz dich auf die Flussseite.
+593|Die Busse, die vom Ort den Hang hinauf zum Eingang fahren.
+594|Kauf das Ticket am Vortag.
+595|Auto mit Fahrer und Guide für eine Route in deinem Tempo.
+596|Frag vor dem Einsteigen nach dem Gesamtpreis.
+597|Von der Kakaobohne zur Tafel, in einem Praxiskurs.
+598|Melde dich vorher an: Die Plätze sind begrenzt.
+599|Markt, Ceviche und Pisco Sour in einem Praxiskurs.
+600|Gib bei der Buchung deine Einschränkungen an.
+601|Besuch bei Weberinnen aus den Dorfgemeinschaften mit einer gemeinnützigen Organisation.
+602|Reserviere ein paar Tage vorher.
+603|Tanzschulen, die Reisenden Salsa beibringen.
+604|Eine gute Art, Leute kennenzulernen.
+605|Rundgang durch eine Gemeinde bei Urubamba mit ihren Heimwerkstätten.
+606|Sprich dich vorher ab.
+607|Ein Balkon über der Stadt, hoch oben.
+608|Mit dem Taxi oder zu Fuß mit etwas Geduld erreichbar.
+609|Aufstieg an einer Felswand mit Sicherungsankern und Abfahrt per Seilrutschen über dem Tal.
+610|Buche beim Betreiber und geh nicht, wenn du Höhenangst hast.
+611|Hotel-Spa mit Wasserparcours und Massagen, auch für externe Gäste.
+612|Anwendungen und Massagen im Hotel im ehemaligen Kloster.
+613|Vereinbare vorher einen Termin.
+614|Massagen in den Gärten eines historischen Hotels.
+615|Frag, ob auch externe Gäste bedient werden.
+616|Die Kurzversion des Inka-Pfads, die durch das Sonnentor führt.
+617|Begrenzte Plätze: Buchung über eine Agentur.
+618|Eine Tageswanderung über Wiñay Wayna, die an der Zitadelle endet.
+619|Agentur und Genehmigung erforderlich.
+620|Tagesausflug mit dem Luxuszug und Führung in der Zitadelle.
+621|Luxus-Nachtzug zwischen Cusco, dem Titicacasee und Arequipa.
+622|Feste Termine: Sieh im Kalender nach.
+623|Peru
+624|Touren und Erlebnisse
+625|Praktisch und gut angebunden.
+626|Das Wichtigste, wenn du nur einen Tag hast.
+627|Tag 1 · Vormittag
+628|Tag 1 · Mittag
+629|Tag 1 · Nachmittag
+630|Tag 2 · Vormittag
+631|Tag 2 · Nachmittag
+632|Tag 3 · Vormittag
+633|Tag 3 · Nachmittag
+634|Das Beste, ohne für Eintritte zu zahlen.
+635|Ein Tag für Kinder.
+636|Zu Fuß: die erste Wahl
+637|Flughafen
+638|Fernbusse
+639|Polizei
+640|Rettungswagen (SAMU)
+641|Gesundheit: Orientierung
+642|Die Höhe
+643|Entreißdiebstähle
+644|Einreise nach Peru
+645|Anforderungen je nach Reisepass
+646|Prüf vor dem Ticketkauf auf der offiziellen Website des Konsulats, welches Dokument oder Visum du brauchst.
+647|Einreisebeleg
+648|Prüfen Sie, wie viele Tage Ihnen bei der Einreise gewährt wurden, und bewahren Sie den Beleg auf, falls Sie einen erhalten.
+649|Eintrittskarten
+650|Peruanischer Sol (PEN), mit dem Symbol S/.
+651|Karte und Bargeld
+652|Wetter
+653|Bodegas
+654|Z. B.: LATAM, Sky, JetSMART…
+655|Cafés
+656|Peruanischer Sol
+657|Betrag in Soles
+658|Bis ins Zentrum (Plaza de Armas)
+659|Einer der Mobilfunkanbieter des Landes
+660|Ein weiterer Mobilfunkanbieter
+661|Weitere Option für eine Prepaid-SIM
+662|Am einfachsten ist eine Reise-eSIM, die du vor der Abreise kaufst: Damit bist du gleich nach der Landung online.
+663|Sie können auch in den Läden der Anbieter eine Prepaid-SIM kaufen: Reisepass mitbringen.
+664|In vielen Cafés und Hotels gibt es WLAN.
+665|In größeren Geschäften kann man mit Karte zahlen; auf Märkten und in Bodegas sollte man Bargeld haben.
+666|Prüfen Sie die Scheine: Manchmal ist Falschgeld im Umlauf.
+667|Bietet das Kartengerät die Abrechnung in Ihrer Währung an, wählen Sie Zahlung in Soles.
+668|Offizielle Website
+669|Schau immer auf die offizielle Website: Strecken und Tarife ändern sich.
+670|Avis Perú
+671|Hertz Perú
+672|Budget Perú
+673|In Peru herrscht Rechtsverkehr.
+674|Lassen Sie im geparkten Auto nichts sichtbar liegen.
+675|Für Fahrten ins Hochland vorab nach dem Straßenzustand fragen.
+676|Taxis und Mietwagen mit Fahrer. Du siehst den Preis vor der Bestellung.
+677|Fahrdienste und Taxis, mit Festpreis vor der Bestellung.
+678|Autos mit Fahrer und Taxis, meist am günstigsten.
+679|Zum Kommunizieren
+680|Sperrungen, Demonstrationen und Streiks in den Tagesnachrichten.
+681|⭐ Highlights der Woche. Für weitere Ideen schau in die offiziellen Veranstaltungskalender: Bestätige vor dem Besuch.
+682|Perú Travel
+683|Sofort
+684|Kleinbus des Nahverkehrs
+685|Um die Rechnung zu bitten
+686|🛂 Einreise: was du je nach Reisepass brauchst
+687|☀️ Die Jahreszeiten sind umgekehrt zur Nordhalbkugel
+688|Hilfe für Touristen
+689|Krankenhäuser
+690|Konsulate
+691|Flughäfen und Bahnhöfe
+692|Im Notfall 105 anrufen.
+693|Im Notfall 106 anrufen.
+694|Formalitäten und konsularische Hilfe.
+695|Botschaft von Argentinien
+696|Botschaft von Brasilien
+697|Botschaft von Uruguay
+698|Botschaft von Chile
+699|Konsulat von Kolumbien
+700|Botschaft von Mexiko
+701|Botschaft von Spanien
+702|Botschaft von Italien
+703|Französische Botschaft
+704|Deutsche Botschaft
+705|Portugiesische Botschaft
+706|Botschaft der Vereinigten Staaten
+707|Britische Botschaft
+708|Chinesische Botschaft
+709|Japanische Botschaft
+710|Botschaft von Kanada
+711|Polizei: 105
+712|Polizei, für Notfälle.
+713|Rettungswagen: 106
+714|Medizinische Notfälle.
+715|Apotheken in der Nähe, auf der Karte.
+716|Sucht Botschaften auf der Karte.
+717|Bodega
+718|Toilette
+719|Von Markt zu Markt
+720|2 Märkte
+721|Märkte und Straßen
+722|Gültiger Reisepass oder Ausweis und eine Kopie auf dem Handy
+723|Auf der offiziellen Website prüfen, was du je nach Reisepass für die Einreise brauchst
+724|Diesen Guide vor der Abreise herunterladen
+725|Münzen und kleine Scheine besorgen
+726|Klassiker der Stadt
+727|Aussichtspunkte
+728|Märkte
+729|Einkaufszentrum
+730|Februar oder März
+731|Karneval
+732|Mai oder Juni
+733|Mitte Juli
+734|Notfälle
+735|Unter 106 ruft man einen Krankenwagen und unter 105 die Polizei.
+736|Medikamente
+737|Bevor du mit Medikamenten reist, informiere dich auf der offiziellen Website der Regierung und deiner Botschaft.
+738|Reise mit einer Versicherung, die ärztliche Behandlung im Ausland abdeckt.
+739|Der Führer enthält geprüfte Orte, jeder auf der Karte verortet.
+740|Wir verwenden Stufen ($ bis $$$$) statt Beträge, weil sich die Preise oft ändern. An vielen Orten ist die Stufe eine Schätzung, und das wird angegeben.
+741|Winkel
+742|Kunsthandwerk
+743|Bestell zum Teilen.
+744|Reservier vorher.
+745|Bahnhof
+746|Abends reservieren.
+747|Fusion
+748|Mittags ist es voll.
+749|Straßen zum Ausgehen
+750|Pubs und Brauereien
+751|Bars
+752|Reservier einen Tisch an der Brüstung.
+753|Ideal für einen besonderen Anlass.
+754|Musik und Clubs
+755|Livemusik
+756|Hostels
+757|Frag nach einem Zimmer mit Aussicht.
+758|Zentrale Hotels
+759|Luxushotels
+760|Fragen Sie, woher jedes Stück stammt.
+761|fairer Handel
+762|Einkaufszentren
+763|Galerie
+764|Rechtzeitig reservieren.
+765|Bring eine Badekappe mit.
+766|Schwimmen
+767|Nimm Handtuch und Flip-Flops mit.
+768|Berg
+769|Astronomie
+770|Kinos
+771|zu Fuß
+772|Geführte Ausflüge
+773|Nimm Sonnencreme mit.
+774|Workshops
+775|Reservierung erforderlich.
+776|Lange im Voraus reservieren.
+777|Plaza de Armas
+778|Sacsayhuamán und Umgebung
+779|Urubamba und Maras
+780|Außerhalb von Cusco
+781|Wanchaq und La Cultura
+782|San Pedro und San Francisco
+783|San Cristóbal und Santa Ana
+784|Bars, Pisco und Livemusik
+785|Eine schmale Gasse neben dem Platz voller kleiner Bars und Lokale.
+786|Schau dir Karte und Preise an, bevor du dich setzt.
+787|Ein Tagesausflug in die Berge zu einem türkisfarbenen See unter verschneiten Gipfeln.
+788|Zieh dich warm an und fahr erst, wenn du an die Höhe gewöhnt bist.
+789|Cusco

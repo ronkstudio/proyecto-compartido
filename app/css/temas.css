@@ -1158,6 +1158,50 @@
 }
 :root[data-ciudad="lima"] { font-synthesis: none; }
 
+/* Cusco (tarjeta #401): la piedra de los muros incas, las tejas rojas y los tintes de los telares. */
+:root[data-ciudad="cusco"] {
+  --accent: #66368a;
+  --accent-ink: #ffffff;
+  --bg: #faf6f2;
+  --brand: #40221c;
+  --hero-bg: linear-gradient(165deg, #251a3a 0%, #55295a 40%, #8c3a2c 76%, #6b3a2e 100%);
+  --hero-glow: radial-gradient(circle, rgba(246, 196, 170, .30), rgba(246, 196, 170, 0) 62%);
+  --hero-motif: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='40' viewBox='0 0 60 40' fill='none' stroke='%23fff' stroke-width='1.2'%3E%3Cpath d='M0 2L18 0L31 3L60 2M0 21L12 18L26 22L44 19L60 21M18 0L16 10L12 18M31 3L34 13L26 22M47 2L44 19M12 18L14 40M26 22L29 31L27 40M44 19L47 40'/%3E%3C/svg%3E");
+  --hero-motif-op: .14;
+  --hero-motif-size: 60px 40px;
+  --hero-shadow: rgba(64, 34, 28, .32);
+  --ink: #221a18;
+  --ink-2: #4a3e3a;
+  --ink-3: #6b5c56;
+  --line: #e9ddd3;
+  --radius: 5px;
+  --serif: "Almendra", Georgia, serif;
+  --shadow: 0 2px 0 rgba(64, 34, 28, .12), 0 8px 20px rgba(64, 34, 28, .07);
+  --sun: #f4cfc0;
+  --sun-ink: #4a1d12;
+  --surface: #ffffff;
+  --surface-2: #f3eae3;
+}
+@media (prefers-color-scheme: dark) {
+  :root[data-ciudad="cusco"] {
+    --accent: #cfa8ee;
+    --accent-ink: #2b0f42;
+    --bg: #140f0e;
+    --brand: #170c09;
+    --hero-bg: linear-gradient(165deg, #0f0a1a 0%, #29132c 40%, #431b15 76%, #301a15 100%);
+    --hero-glow: radial-gradient(circle, rgba(246, 196, 170, .20), rgba(246, 196, 170, 0) 62%);
+    --hero-shadow: rgba(0, 0, 0, .5);
+    --ink: #f2ebe7;
+    --ink-2: #d1c4be;
+    --ink-3: #a79790;
+    --line: #3b2e29;
+    --shadow: 0 2px 0 rgba(0, 0, 0, .35), 0 8px 22px rgba(0, 0, 0, .35);
+    --surface: #1f1816;
+    --surface-2: #2b211e;
+  }
+}
+:root[data-ciudad="cusco"] { font-synthesis: none; }
+
 /* Montevideo (tarjeta #324): el celeste, el río color plata y el granito rosado de la rambla. */
 :root[data-ciudad="montevideo"] {
   --accent: #1b5c8f;

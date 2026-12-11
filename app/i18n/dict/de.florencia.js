@@ -492,7 +492,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Se llega con el tranvía.": "Mit der Straßenbahn erreichbar.",
 "Alimentari de comercio justo.": "Fairtrade-Lebensmittelladen.",
 "Tiene productos para llevar.": "Mit Produkten zum Mitnehmen.",
-"comercio justo": "fairer Handel",
 "Alimentari de productos de comercio justo cerca de San Lorenzo.": "Lebensmittelladen mit Fairtrade-Produkten nahe San Lorenzo.",
 "Bueno para chocolate y café.": "Gut für Schokolade und Kaffee.",
 "Alimentari de productos orgánicos en Borgo Pinti.": "Bio-Lebensmittelladen im Borgo Pinti.",

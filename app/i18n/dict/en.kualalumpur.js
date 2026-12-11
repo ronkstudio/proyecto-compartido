@@ -443,7 +443,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Al atardecer es más lindo y fresco.": "At sunset it's prettier and cooler.",
 "El tren de lujo que recorre la península, con salidas especiales.": "The luxury train that travels the peninsula, on special departures.",
 "Es un viaje de varios días: se reserva con mucha anticipación.": "It's a multi-day journey: book very far in advance.",
-"tren de lujo": "luxury train",
 "Visita a la fábrica de objetos de peltre y taller para martillar tu propia pieza.": "A visit to the pewter factory and a workshop to hammer your own piece.",
 "Recorrido guiado para probar la comida callejera con alguien que explica.": "A guided tour to try street food with someone who explains it.",
 "Contá al reservar si hay algo que no comés.": "When booking, mention anything you don't eat.",

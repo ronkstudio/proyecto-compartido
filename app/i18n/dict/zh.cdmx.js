@@ -453,7 +453,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Música, danza, teatro y arte en lugares históricos del centro.": "在市中心历史场所举行的音乐、舞蹈、戏剧和艺术活动。",
 "Último sábado de junio": "6月最后一个星期六",
 "Una marcha muy concurrida por el centro: hay calles cortadas y mucha gente en el metro.": "市中心的大型游行：部分道路封闭，地铁很挤。",
-"Mediados de julio": "7月中旬",
 "Feria de las Flores de San Ángel": "圣安赫尔花卉节",
 "Adornos de flores, muestras y conciertos en el barrio de San Ángel.": "圣安赫尔区的花卉装饰、展览和音乐会。",
 "Cuarto domingo de agosto": "8月第四个星期日",

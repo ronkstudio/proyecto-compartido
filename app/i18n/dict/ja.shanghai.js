@@ -423,7 +423,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Buen punto para moverte en metro.": "地下鉄での移動に便利な拠点です。",
 "Hostel conocido en la zona de Jing'an.": "静安エリアで知られたホステル。",
 "Tiene espacios comunes para conocer gente.": "交流できる共用スペースがあります。",
-"Hoteles céntricos": "中心部のホテル",
 "Cadena china de hoteles sencillos y prolijos.": "シンプルで清潔な中国のホテルチェーン。",
 "Confirmá que la sucursal reciba extranjeros.": "その支店が外国人を受け入れるか確認しましょう。",
 "Cadena china de categoría media, cómoda.": "快適な中級クラスの中国チェーン。",

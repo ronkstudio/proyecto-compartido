@@ -14,7 +14,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Muy lindo de día; de noche conviene quedarse en las calles con movimiento.": "Tagsüber sehr schön; nachts besser auf belebten Straßen bleiben.",
 "Centro y Cordón": "Centro und Cordón",
 "La avenida principal, con comercios, teatros, galerías y la feria de Tristán Narvaja.": "Die Hauptstraße mit Geschäften, Theatern, Passagen und dem Straßenmarkt Tristán Narvaja.",
-"Práctico y bien conectado.": "Praktisch und gut angebunden.",
 "Parque Rodó y Punta Carretas": "Parque Rodó und Punta Carretas",
 "Verde y rambla": "Grün und Rambla",
 "El parque, el museo de artes visuales, el faro y muchos lugares para comer.": "Der Park, das Museum für bildende Kunst, der Leuchtturm und viele Lokale.",

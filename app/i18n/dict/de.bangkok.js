@@ -511,7 +511,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un restaurante y bar al aire libre en la azotea del Banyan Tree, en el piso 61, con vista abierta para todos lados.": "Ein Open-Air-Restaurant mit Bar auf dem Dach des Banyan Tree im 61. Stock, mit freier Sicht in alle Richtungen.",
 "Si llueve, cierra. Reservá para cenar o andá solo a tomar algo.": "Bei Regen geschlossen. Zum Abendessen reservieren oder nur auf einen Drink vorbeischauen.",
 "Una terraza en el piso 33 con cocina peruano-japonesa y vista al Central Park de Bangkok, el parque Benjakitti.": "Eine Dachterrasse im 33. Stock mit peruanisch-japanischer Küche und Blick auf Bangkoks Central Park, den Benjakitti-Park.",
-"Reservá mesa junto a la baranda.": "Reservier einen Tisch an der Brüstung.",
 "La terraza del hotel Centara Grand, sobre CentralWorld, con un arco rojo iluminado y vista al centro.": "Die Dachterrasse des Hotels Centara Grand über CentralWorld, mit beleuchtetem roten Bogen und Blick aufs Zentrum.",
 "Hay código de vestimenta. Se cierra si llueve.": "Es gibt einen Dresscode. Bei Regen geschlossen.",
 "El bar de jazz del Mandarin Oriental, de 1953, con tragos de autor y música en vivo.": "Die Jazzbar des Mandarin Oriental von 1953, mit Signature-Cocktails und Livemusik.",

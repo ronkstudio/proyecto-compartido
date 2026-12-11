@@ -14,7 +14,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Muy lindo de día; de noche conviene quedarse en las calles con movimiento.": "白天很漂亮；晚上最好待在人多的街道。",
 "Centro y Cordón": "Centro与Cordón",
 "La avenida principal, con comercios, teatros, galerías y la feria de Tristán Narvaja.": "主干道上有商店、剧院、画廊以及Tristán Narvaja集市。",
-"Práctico y bien conectado.": "实用且交通便利。",
 "Parque Rodó y Punta Carretas": "Parque Rodó与Punta Carretas",
 "Verde y rambla": "绿地与滨河大道",
 "El parque, el museo de artes visuales, el faro y muchos lugares para comer.": "公园、视觉艺术博物馆、灯塔和众多餐饮店。",

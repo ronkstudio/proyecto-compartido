@@ -8,6 +8,7 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 
 ## Últimos cambios
 
+- 11/12 · #401 · Cusco, ciudad 39: 223 lugares con el Valle Sagrado y Machu Picchu, tren a Machu Picchu, 54 fotos, identidad e intro propias y 8 idiomas.
 - 11/12 · #399 · Shanghái, ciudad 38: 182 lugares con Suzhou, Hangzhou y los pueblos de agua, 13 líneas de metro, 50 fotos, identidad e intro propias y 8 idiomas.
 - 11/12 · #397 · Los Ángeles, ciudad 37: 243 lugares con Disney, Santa Bárbara, San Diego y Palm Springs, metro y tren ligero, 115 fotos, identidad e intro propias y 8 idiomas.
 - 10/12 · #393 · Budapest, ciudad 36: 223 lugares con excursiones, metro de 4 líneas, 104 fotos, identidad e intro propias y 8 idiomas.
@@ -17,7 +18,6 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 - 08/12 · #381 · Osaka, ciudad 34: 189 lugares con Nara, Kioto, Kobe y Himeji, metro de 9 líneas, 59 fotos, identidad e intro propias y 8 idiomas.
 - 08/12 · #385 · El aviso de trabajo automático parado mira la tarjeta del lote de ciudades abierto (antes solo #271, ya cerrada, y no avisaba).
 - 08/12 · #382 · Revisión automática de la guía: lista de pendientes (`herramientas/ciudad/pendientes.js`), agente `actualizador` y skill `actualizar-guia`, en la nube lunes, miércoles y viernes. Prueba en Pekín: el ingreso sin visa, extendido al 31/12/2028; 4 lugares corregidos y 4 sacados por cierre, con fuente.
-- 06/12 · #378 · Cancún, ciudad 33: 205 lugares con Playa del Carmen, Cozumel, Tulum y excursiones, ferries a las islas, 28 fotos, identidad e intro propias y 8 idiomas.
 
 ## Decidido
 
@@ -84,6 +84,7 @@ Todas tienen la misma estructura: lugares en 9 categorías, mapa con puntos de a
 | Budapest (`budapest`) | 223 | Agenda fija | `docs/fuentes-budapest.md` | Fotos de 104 lugares; niveles de precio estimados (faltan lugares en $$$$ de deportes, entretenimiento e imperdibles); celular real |
 | Los Ángeles (`losangeles`) | 243 | Agenda fija | `docs/fuentes-losangeles.md` | Fotos de 115 lugares; niveles de precio estimados (sin fuente para 3 opciones $$$$ en noche, deportes y entretenimiento); consulado de Uruguay en Miami; celular real |
 | Shanghái (`shanghai`) | 182 | Agenda fija | `docs/fuentes-shanghai.md` | Fotos de 132 lugares; niveles de precio estimados (sin opciones suficientes de $$$ y $$$$ en deportes, entretenimiento y tours); consulado de Uruguay en Pekín; celular real |
+| Cusco (`cusco`) | 223 | Agenda fija | `docs/fuentes-cusco.md` | Fotos de 54 lugares; niveles de precio estimados; embajadas en Lima; webs de hoteles y comercios sin abrir una por una; celular real |
 
 La cantidad de lugares se contó el 19/11/2026 desde `data/` (lista `places` de cada ciudad). Las agendas automáticas las baja `.github/workflows/publicar-guia.yml` dos veces por día con los scripts de `herramientas/`. Solo Buenos Aires tiene las 6 capas de zonas del mapa.
 

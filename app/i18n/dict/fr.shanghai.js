@@ -423,7 +423,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Buen punto para moverte en metro.": "Bon point de départ pour se déplacer en métro.",
 "Hostel conocido en la zona de Jing'an.": "Auberge de jeunesse réputée dans le quartier de Jing'an.",
 "Tiene espacios comunes para conocer gente.": "Elle dispose d'espaces communs pour faire des rencontres.",
-"Hoteles céntricos": "Hôtels du centre",
 "Cadena china de hoteles sencillos y prolijos.": "Chaîne chinoise d'hôtels simples et soignés.",
 "Confirmá que la sucursal reciba extranjeros.": "Vérifiez que l'établissement accepte les étrangers.",
 "Cadena china de categoría media, cómoda.": "Chaîne chinoise de moyenne gamme, confortable.",

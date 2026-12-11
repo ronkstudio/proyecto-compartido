@@ -443,7 +443,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Al atardecer es más lindo y fresco.": "傍晚更美也更凉爽。",
 "El tren de lujo que recorre la península, con salidas especiales.": "纵贯马来半岛的豪华列车，不定期发班。",
 "Es un viaje de varios días: se reserva con mucha anticipación.": "行程为期数天：需很早预订。",
-"tren de lujo": "豪华列车",
 "Visita a la fábrica de objetos de peltre y taller para martillar tu propia pieza.": "参观锡器工厂，并在工作坊亲手敲制自己的作品。",
 "Recorrido guiado para probar la comida callejera con alguien que explica.": "有人讲解的街头美食试吃导览团。",
 "Contá al reservar si hay algo que no comés.": "预订时说明你的忌口。",

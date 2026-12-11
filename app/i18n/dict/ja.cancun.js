@@ -451,7 +451,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Tienda de regalos y recuerdos en Tulum.": "トゥルムのギフトと土産の店。",
 "Para llevarte algo del viaje.": "旅の思い出を持ち帰りましょう。",
 "Puestos de artesanías en Tulum.": "トゥルムの工芸品の屋台。",
-"Preguntá de dónde viene cada pieza.": "それぞれの品の産地を尋ねましょう。",
 "Librería con libros usados y libros sobre la región en Puerto Morelos.": "プエルト・モレロスにある古本と地域の本の書店。",
 "Buena para llevar lectura a la playa.": "ビーチで読む本探しに最適です。",
 "Tienda de conveniencia mexicana, la \"tiendita\" de cadena para agua, botanas y básicos.": "メキシコのコンビニ。水、スナック、日用品が買えるチェーンの\"tiendita\"。",

@@ -492,7 +492,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Se llega con el tranvía.": "You can get there by tram.",
 "Alimentari de comercio justo.": "Fair trade food shop.",
 "Tiene productos para llevar.": "It has products to take away.",
-"comercio justo": "fair trade",
 "Alimentari de productos de comercio justo cerca de San Lorenzo.": "Food shop with fair trade products near San Lorenzo.",
 "Bueno para chocolate y café.": "Good for chocolate and coffee.",
 "Alimentari de productos orgánicos en Borgo Pinti.": "Organic food shop on Borgo Pinti.",

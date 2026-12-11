@@ -67,6 +67,8 @@ window.GUIA_CIUDADES = [
     files: ["santiago", "santiago-coords", "santiago-extra", "santiago-zones", "santiago-lugares", "santiago-hoy", "santiago-local"] },
   { id: "lima", name: "Lima", country: "Perú", flag: "🇵🇪", letra: "Vollkorn:wght@600;700",
     files: ["lima", "lima-coords", "lima-extra", "lima-zones", "lima-lugares", "lima-hoy", "lima-local"] },
+  { id: "cusco", name: "Cusco", country: "Perú", flag: "🇵🇪", letra: "Almendra:wght@700",
+    files: ["cusco", "cusco-coords", "cusco-extra", "cusco-zones", "cusco-lugares", "cusco-hoy", "cusco-local"] },
   { id: "montevideo", name: "Montevideo", country: "Uruguay", flag: "🇺🇾", letra: "Bitter:wght@600;700",
     files: ["montevideo", "montevideo-coords", "montevideo-extra", "montevideo-zones", "montevideo-lugares", "montevideo-hoy", "montevideo-local"] },
   { id: "miami", name: "Miami", country: "Estados Unidos", flag: "🇺🇸", letra: "Quicksand:wght@600;700",

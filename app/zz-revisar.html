@@ -30,7 +30,7 @@
   const cargar = src => new Promise(ok => { const s = document.createElement("script"); s.src = src; s.onload = ok; s.onerror = () => { R.global.push("No carga " + src); ok(); }; document.head.appendChild(s); });
   const R = { global: [], ciudades: {} };
   const PAISES = ["Argentina", "Brasil", "Chile", "Colombia", "España", "Italia", "México", "Perú", "Uruguay", "Estados Unidos"];
-  const ANFITRION = { shanghai: "China", losangeles: "Estados Unidos", budapest: "Hungría", sanpablo: "Brasil", osaka: "Japón", cancun: "México", atenas: "Grecia", venecia: "Italia", miami: "Estados Unidos", caba: "Argentina", rio: "Brasil", bogota: "Colombia", madrid: "España", barcelona: "España", roma: "Italia", nuevayork: "Estados Unidos", estambul: "Turquía", dubai: "Emiratos Árabes Unidos", singapur: "Singapur", seul: "Corea del Sur", cdmx: "México", hongkong: "China", milan: "Italia", kualalumpur: "Malasia", praga: "República Checa", viena: "Austria", santiago: "Chile", lima: "Perú", montevideo: "Uruguay", florencia: "Italia" };
+  const ANFITRION = { cusco: "Perú", shanghai: "China", losangeles: "Estados Unidos", budapest: "Hungría", sanpablo: "Brasil", osaka: "Japón", cancun: "México", atenas: "Grecia", venecia: "Italia", miami: "Estados Unidos", caba: "Argentina", rio: "Brasil", bogota: "Colombia", madrid: "España", barcelona: "España", roma: "Italia", nuevayork: "Estados Unidos", estambul: "Turquía", dubai: "Emiratos Árabes Unidos", singapur: "Singapur", seul: "Corea del Sur", cdmx: "México", hongkong: "China", milan: "Italia", kualalumpur: "Malasia", praga: "República Checa", viena: "Austria", santiago: "Chile", lima: "Perú", montevideo: "Uruguay", florencia: "Italia" };
   const FUENTE = /wikipedia|wikivoyage|wikidata|openstreetmap|según la fuente/i;
   const HORA = /\d{1,2}( ?h\b|:\d\d| de la)|\blas \d{1,2}\b(?! horas)|\bde \d{1,2} a \d{1,2}\b(?! (días|años|horas|°))/;
   const SALUD = /sin tacc|cel[ií]ac|gluten|\bvegan|\bvegetarian|kosher|halal|alerg|lactosa|remedio|medicament/i;
@@ -81,7 +81,7 @@
       const sinPunto = p.cat === "tours" || p.barrio === "Varios" || p.mapq || /ruta|bici|sendero|ciclov|anillo|alquiler/i.test(p.name);
       if (!ll) { (sinPunto ? ojo : mal)(sinPunto ? "Sin punto fijo en el mapa (tours, cadenas, rutas): está bien" : "Sin ubicación en el mapa", p._id); return; }
       if (!centro) return;
-      const d = dist(centro, ll), enCiudad = p.barrio !== fuera;
+      const d = dist(centro, ll), enCiudad = p.barrio !== fuera && !(LOC.regionales || []).includes(p.barrio);
       if (enCiudad && d > 40) mal("Ubicación lejos del centro (más de 40 km y no está en \"" + fuera + "\")", p._id + " · " + d.toFixed(0) + " km");
       if (!enCiudad && d > 300) mal("Excursión a más de 300 km", p._id + " · " + d.toFixed(0) + " km");
     });
