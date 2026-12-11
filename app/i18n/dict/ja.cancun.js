@@ -17,7 +17,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Más barato, sin playa a pie.": "より安いが、歩いて行けるビーチはありません。",
 "Isla tranquila": "のんびりした島",
 "Playas calmas y calles de pueblo, a un viaje corto en ferry.": "穏やかなビーチと町の路地。フェリーですぐです。",
-"Para descansar lejos del ruido.": "喧騒を離れて休みたい人向け。",
 "Plaza frente al mar y un arrecife protegido, al sur del aeropuerto.": "海辺の広場と保護されたサンゴ礁。空港の南にあります。",
 "Tranquilo y relajado.": "静かでのんびり。",
 "Fuera de Cancún": "カンクン郊外",

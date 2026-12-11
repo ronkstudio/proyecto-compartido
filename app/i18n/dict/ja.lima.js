@@ -272,7 +272,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Probá las pastas.": "パスタを試してみましょう。",
 "Comida de Medio Oriente en Miraflores.": "Mirafloresにある中東料理。",
 "Sirve para variar un día.": "たまに違うものを食べたい日に便利。",
-"medio oriente": "中東",
 "Parrilla y vinos en San Isidro.": "San Isidroの炭火焼きとワイン。",
 "Compartí un corte grande.": "大きな肉をシェアしましょう。",
 "Café frente al parque Kennedy.": "Kennedy公園の向かいにあるカフェ。",

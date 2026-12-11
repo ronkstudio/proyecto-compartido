@@ -149,7 +149,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Comprar la entrada de Machu Picchu y el tren con anticipación": "Comprare in anticipo il biglietto di Machu Picchu e il treno",
 "Consultar a un médico si tenés dudas por la altura": "Consultare un medico se hai dubbi sull'altitudine",
 "Descansar el primer día por la altura": "Riposare il primo giorno per via dell'altitudine",
-"Acordar el precio del taxi antes de subir": "Concordare il prezzo del taxi prima di salire",
 "Plaza de Armas y San Blas": "Plaza de Armas e San Blas",
 "San Pedro y El Sol": "San Pedro ed El Sol",
 "Las alturas del Cusco": "Le alture di Cusco",

@@ -342,6 +342,16 @@
       s += '<g class="a-agua" style="' + D(.4) + '" fill="none" stroke="#8fd8ff" stroke-width="4" stroke-linecap="round"><path d="M-40 268q20-10 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0"/><path d="M-20 284q20-10 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0"/></g>';
       return s;
     },
+    /* Marrakech (tarjeta #412): el sol sobre la medina, el minarete de la Kutubía, la muralla roja, palmeras y un tajín humeante. */
+    marrakech: () => {
+      let s = '<circle class="a-amanece" style="' + D(0) + '" cx="318" cy="84" r="30" fill="#ffd9a0" opacity=".95"/>';
+      s += '<g class="a-sube" style="' + D(.2) + '"><path d="M176 238V108h48v130Z" fill="#c9683b"/><path d="M184 108V92h32v16Z" fill="#d97b4a"/><path d="M192 92V78h16v14Z" fill="#c9683b"/><path d="M200 78V58" stroke="#7a2e1a" stroke-width="3"/><circle cx="200" cy="54" r="5" fill="#ffd9a0"/><path d="M188 132h24M188 160h24M188 188h24" stroke="#f6c9a4" stroke-width="5" stroke-dasharray="7 5"/><path d="M194 238v-20q6-10 12 0v20Z" fill="#7a2e1a"/></g>';
+      s += '<g class="a-sube" style="' + D(.4) + '" fill="#b5532f" stroke="#8a3a1e" stroke-width="2"><path d="M-40 238V196h20v-10h20v10h20v-10h20v10h20v-10h20v10h20v-10h20v10h14v42Z"/><path d="M236 238V196h18v-10h20v10h20v-10h20v10h20v-10h20v10h20v-10h20v10h40v42Z"/></g>';
+      s += '<g class="a-pop" style="' + D(.6) + '"><path d="M52 238V150" stroke="#6b3a1f" stroke-width="5"/><path d="M52 150q-20-4-30 10M52 150q-14-16-34-10M52 150q4-20-6-34M52 150q14-16 34-12M52 150q20-2 28 12" stroke="#1f7a4d" stroke-width="5" fill="none" stroke-linecap="round"/></g>';
+      s += '<g class="a-pop" style="' + D(.75) + '"><path d="M268 262h78l-8 14h-62Z" fill="#1f4fa8"/><path d="M276 262q24-34 62 0Z" fill="#e8b84a"/><circle cx="307" cy="226" r="5" fill="#e8b84a"/><path d="M300 214q-6-10 2-18M312 214q8-10 0-20" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" opacity=".8"/></g>';
+      s += '<g class="a-agua" style="' + D(.4) + '" fill="none" stroke="#f1c27a" stroke-width="4" stroke-linecap="round"><path d="M-40 272q20-8 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0"/></g>';
+      return s;
+    },
     /* Cartagena de Indias (tarjeta #409): el sol sobre el mar, la Torre del Reloj, la muralla, un balcón con buganvillas y una barca. */
     cartagena: () => {
       let s = '<circle class="a-amanece" style="' + D(0) + '" cx="312" cy="80" r="30" fill="#ffc2a1" opacity=".95"/>';
@@ -483,6 +493,7 @@
 
   /* Figuras que salen al tocar la portada. */
   const FIG = {
+    marrakech: '<path d="M7 20V9h10v11Z" fill="#c9683b" stroke="#6e2412" stroke-width=".8"/><path d="M10 9V6h4v3Z" fill="#d97b4a"/><path d="M12 6V3" stroke="#6e2412" stroke-width=".9"/><path d="M10.500 20v-4q1.500-2.500 3 0v4Z" fill="#6e2412"/><circle cx="12" cy="2.600" r="1" fill="#1f4fa8"/>',
     cartagena: '<path d="M4 19V8h3V4h6v4h3v11Z" fill="#f2c14e" stroke="#5a1f2b" stroke-width=".8"/><path d="M8 19v-5q2-3 4 0v5Z" fill="#5a1f2b"/><circle cx="10" cy="8.500" r="1.800" fill="#fff"/>',
     sidney: '<path d="M2 17Q4 8 10 4Q10 11 8 17Z" fill="#fff" stroke="#07374d" stroke-width=".7"/><path d="M7 17Q10 7 17 3Q16 11 13 17Z" fill="#fff" stroke="#07374d" stroke-width=".7"/><path d="M13 17Q15 11 19 10Q18 14 17 17Z" fill="#fff" stroke="#07374d" stroke-width=".7"/><path d="M1 18h18" stroke="#0a6387" stroke-width="1.5" stroke-linecap="round"/>',
     orlando: '<circle cx="10" cy="11.500" r="8" fill="#ff8a2b" stroke="#fff" stroke-width=".7"/><path d="M10 4q0 -3 2 -4" stroke="#5a3b22" stroke-width="1.200" fill="none"/><path d="M11 2.500q5 -3 7 1q-4 3 -7 -1Z" fill="#3f9b5f"/>',
@@ -550,7 +561,7 @@
     cancun: '<ellipse cx="11" cy="12" rx="7" ry="6" fill="#3f8f5f" stroke="#0b3b2a" stroke-width=".9"/><circle cx="19" cy="11" r="2.600" fill="#6fbf86" stroke="#0b3b2a" stroke-width=".8"/><path d="M6 8L2 5M15 7l3-3M6 16l-4 3M15 17l3 3" stroke="#3f8f5f" stroke-width="2.400" stroke-linecap="round"/><path d="M8 10l3-2 3 2v4l-3 2-3-2Z" fill="none" stroke="#cdeed8" stroke-width=".8"/>'
   };
   /* Cómo se mueven: "cae" (con gravedad, como monedas tiradas), "sube" (como burbujas) o "explota" (para todos lados). */
-  const MOV = { cartagena: "sube", sidney: "sube", orlando: "explota", cusco: "sube", shanghai: "sube", losangeles: "explota", budapest: "sube", cancun: "sube", roma: "cae", rio: "sube", amsterdam: "cae", paris: "explota", madrid: "explota", berlin: "explota", caba: "explota", barcelona: "explota", bogota: "explota", lisboa: "cae", tokio: "cae", pekin: "sube", londres: "sube", bangkok: "explota", nuevayork: "cae", estambul: "cae", dubai: "explota", singapur: "explota", seul: "sube", cdmx: "cae", hongkong: "cae", milan: "sube", kualalumpur: "cae", praga: "sube", viena: "sube", santiago: "cae", lima: "cae", montevideo: "sube", miami: "sube", florencia: "sube", venecia: "sube", atenas: "cae", osaka: "cae", sanpablo: "sube" };
+  const MOV = { marrakech: "sube", cartagena: "sube", sidney: "sube", orlando: "explota", cusco: "sube", shanghai: "sube", losangeles: "explota", budapest: "sube", cancun: "sube", roma: "cae", rio: "sube", amsterdam: "cae", paris: "explota", madrid: "explota", berlin: "explota", caba: "explota", barcelona: "explota", bogota: "explota", lisboa: "cae", tokio: "cae", pekin: "sube", londres: "sube", bangkok: "explota", nuevayork: "cae", estambul: "cae", dubai: "explota", singapur: "explota", seul: "sube", cdmx: "cae", hongkong: "cae", milan: "sube", kualalumpur: "cae", praga: "sube", viena: "sube", santiago: "cae", lima: "cae", montevideo: "sube", miami: "sube", florencia: "sube", venecia: "sube", atenas: "cae", osaka: "cae", sanpablo: "sube" };
 
   const nombreCiudad = id => {
     const c = (window.GUIA_CIUDADES || []).find(x => x.id === id);

@@ -272,7 +272,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Probá las pastas.": "尝尝意面。",
 "Comida de Medio Oriente en Miraflores.": "Miraflores 的中东菜。",
 "Sirve para variar un día.": "哪天想换换口味时很合适。",
-"medio oriente": "中东",
 "Parrilla y vinos en San Isidro.": "San Isidro 的烤肉与葡萄酒。",
 "Compartí un corte grande.": "分享一大块肉排。",
 "Café frente al parque Kennedy.": "Kennedy 公园对面的咖啡馆。",

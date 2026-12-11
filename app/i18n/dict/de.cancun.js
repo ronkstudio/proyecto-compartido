@@ -17,7 +17,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Más barato, sin playa a pie.": "Günstiger, aber ohne Strand in Gehweite.",
 "Isla tranquila": "Ruhige Insel",
 "Playas calmas y calles de pueblo, a un viaje corto en ferry.": "Ruhige Strände und dörfliche Gassen, eine kurze Fährfahrt entfernt.",
-"Para descansar lejos del ruido.": "Zum Erholen fernab vom Lärm.",
 "Plaza frente al mar y un arrecife protegido, al sur del aeropuerto.": "Ein Platz am Meer und ein geschütztes Riff, südlich des Flughafens.",
 "Tranquilo y relajado.": "Ruhig und entspannt.",
 "Fuera de Cancún": "Außerhalb von Cancún",

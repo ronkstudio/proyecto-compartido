@@ -1,0 +1,741 @@
+1|Marrakech
+2|Marocco
+3|Suq, riad e palazzi: tutto quello che ti serve
+4|Piazze, palazzi, giardini, tombe e musei
+5|Tajine, cuscus, bancarelle della piazza e caffè
+6|Terrazze, bar con musica e tè al tramonto
+7|Passeggiate, corsi di cucina, hammam e mongolfiere
+8|Atlante, Essaouira, cascate e deserto
+9|Alloggio
+10|Riad, hotel, ostelli e resort
+11|Suq, tappeti, pelle, spezie e supermercati
+12|Golf, mongolfiera, parapendio, bici e stadio
+13|Spettacoli, spa, cinema e parchi
+14|Medina e Jemaa el-Fna
+15|Suq e piazza
+16|La città murata: la piazza, i suq, le moschee e la maggior parte dei riad.
+17|Il più tipico; vicoli stretti e a volte rumoroso.
+18|Kasbah e Mellah
+19|Palazzi e tombe
+20|Il sud della medina: tombe saadiane, palazzi, il quartiere ebraico e il cimitero.
+21|Più tranquillo, vicino ai palazzi.
+22|Città nuova
+23|Il quartiere moderno di viali, caffè, negozi, gallerie e ristoranti.
+24|Comodo per i taxi e per uscire la sera.
+25|Hotel e vita notturna
+26|Grandi hotel, giardini, ristoranti e locali notturni vicino alla medina.
+27|Vicino a tutto, con più lusso.
+28|Majorelle e Palmeraie
+29|Giardini e resort
+30|Il giardino Majorelle a nord e la palmeta di resort, golf e piscine.
+31|Menara e aeroporto
+32|Giardini e arrivo
+33|Il giardino della Menara, la stazione ferroviaria e l'aeroporto.
+34|Pratico se arrivi o parti presto.
+35|Fuori Marrakech
+36|Valle dell'Ourika, Imlil, Essaouira, Ouarzazate, Ouzoud e il deserto di Agafay.
+37|Per escursioni di un giorno o più.
+38|Marrakech in 1 giorno
+39|Presto, prima che si riempia.
+40|Escursione di una giornata intera.
+41|Giorno di pioggia o di caldo intenso
+42|Marrakech gratis
+43|Stazione ferroviaria, terminal degli autobus, CTM e aeroporto
+44|Treni per Casablanca e Rabat; autobus per Essaouira e Agadir
+45|Petit taxi
+46|Sono i taxi piccoli della città: portano fino a tre passeggeri e devono usare il tassametro.
+47|Grand taxi
+48|Sono auto più grandi, senza tassametro: il prezzo si concorda prima di salire.
+49|Vicino alla stazione o al terminal
+50|Quelli che aspettano all'uscita di solito chiedono troppo: cammina fino alla strada e fermane uno lì.
+51|Ci sono app di auto per sapere il prezzo prima di partire.
+52|Autobus urbani
+53|Quasi tutti si fermano in piazza Jemaa el-Fna; il biglietto costa pochissimo e l'autista dà il resto.
+54|Linea 19
+55|L'espresso per l'aeroporto, con poche fermate e partenze ogni mezz'ora.
+56|Autobus turistico
+57|Un autobus scoperto con audioguida in vari lingue, che parte da piazza de Foucauld.
+58|Carrozze
+59|Carrozza
+60|Giro in carrozza a cavalli dalla piazza de Foucauld.
+61|Concorda il prezzo e la durata del giro prima di partire.
+62|Treno e autobus a lunga percorrenza
+63|Stazione ferroviaria
+64|Marrakech è l'ultima fermata a sud: da qui partono treni per Casablanca, Rabat, Tangeri e Fez.
+65|Il nuovo terminal ha sostituito quello di Bab Doukkala; CTM e Alsa collegano con Essaouira, Agadir e Ouarzazate.
+66|Comprare il biglietto
+67|Fallo alla biglietteria, non da chi te lo offre per strada.
+68|Marrakech-Menara (RAK)
+69|È a pochi chilometri dal centro, con due terminal nello stesso edificio.
+70|Come arrivare
+71|L'espresso 19 arriva in piazza; il taxi dell'aeroporto costa più di uno fermato per strada.
+72|La medina
+73|Si gira a piedi: i vicoli sono stretti e in molti le auto non entrano.
+74|Moto e carretti
+75|Fai attenzione: nei vicoli passano moto e carretti a mano.
+76|Polizia (nelle zone urbane)
+77|Gendarmeria (strade di montagna e tra le città)
+78|SOS dal cellulare: ti mette in contatto con la polizia
+79|Finte guide e "è chiuso"
+80|Se uno sconosciuto ti dice che una strada o un luogo è chiuso, quasi sempre è per portarti in un negozio: continua a camminare.
+81|Le guide ufficiali non ti fermano per strada: chiedilo al tuo riad o hotel e chiedi di vedere il tesserino.
+82|Concorda il percorso e se include soste nei negozi prima di cominciare.
+83|Contrattazione e venditori
+84|Nei suq si contratta: parti basso e non comprare di fretta.
+85|Chiedi il prezzo prima di fotografare gli incantatori di serpenti o gli artisti della piazza.
+86|Nelle concerie la visita è gratuita: non accettare un "tour gratis" che finisce per chiedere soldi.
+87|Furti e precauzioni
+88|Porta solo il necessario per la giornata, ben riposto e a tracolla.
+89|Di notte evita i vicoli bui e poco frequentati.
+90|Se viaggi da sola o da solo, non accettare bevande da sconosciuti e non lasciare il bicchiere incustodito.
+91|La città ha una polizia turistica nella medina e in piazza; la grande maggioranza delle visite si svolge senza problemi.
+92|Vestiti con rispetto: spalle e ginocchia coperte aiutano molto, soprattutto nella medina.
+93|Se ti succede qualcosa, chiama il 19 e fai la denuncia al commissariato.
+94|Dirham marocchino (MAD). È una valuta chiusa: conviene cambiare o prelevare ai bancomat e non portarne troppi.
+95|Nei suq, sui taxi e alle bancarelle si paga in contanti: porta banconote piccole.
+96|Usa i bancomat delle banche, di giorno. Alcuni funzionano solo in francese.
+97|Si lascia una mancia nei ristoranti, nei caffè e a chi aiuta con le valigie.
+98|Da giugno a settembre fa molto caldo: visita presto e al tramonto.
+99|È la stagione migliore per camminare nella medina.
+100|Di giorno è piacevole ma di notte rinfresca; alcune case non hanno il riscaldamento.
+101|In quelle settimane gli orari cambiano e molti locali aprono tardi; di sera la città si riempie.
+102|220 V. Prese europee a due spinotti tondi: se vieni dall'Argentina, porta un adattatore.
+103|Bevi acqua in bottiglia e controlla che il tappo sia sigillato; chiedi le bevande senza ghiaccio.
+104|La cosa più semplice è una eSIM o una SIM locale.
+105|Ci sono farmacie in ogni quartiere. Emergenze: 15.
+106|Mangiare a Marrakech
+107|Tajine, cuscus (molti lo fanno il venerdì), pastilla, harira, kefta e tè alla menta.
+108|La piazza di notte
+109|Le bancarelle di Jemaa el-Fna fanno parte della passeggiata: guarda dove mangia la gente e chiedi prima il prezzo.
+110|È un paese musulmano: l'alcol si vende in locali autorizzati, non in qualsiasi negozio.
+111|Così si chiama il negozietto o chiosco di quartiere.
+112|Carrefour, Marjane, Acima e Label'Vie sono catene comuni, soprattutto a Guéliz.
+113|Passaporto di Marrakech
+114|Segna i luoghi che hai visitato e guadagna timbri: palazzi, suq, giardini, hammam, deserto…
+115|Notte fonda a Marrakech
+116|🌙 Terrazze e notte
+117|Nessuna fermata dell'autobus vicina: meglio a piedi o in petit taxi
+118|Cosa cerchi? Palazzi, tajine, hammam, giardini…
+119|Es.: piazza Jemaa el-Fna, giardino Majorelle, Palazzo della Bahia…
+120|Es.: Medina, Guéliz, Hivernage…
+121|Es.: Royal Air Maroc, Ryanair, Air Arabia…
+122|Dirham marocchino
+123|dirham marocchini
+124|Importo in dirham marocchini
+125|Fino al centro (piazza Jemaa el-Fna)
+126|Dall'aeroporto Marrakech-Menara
+127|Aeroporto Marrakech-Menara
+128|Sito ufficiale degli aeroporti del Marocco
+129|ONCF (treni)
+130|Concorda il prezzo del taxi prima di salire: il taxi grande dell'aeroporto fa una tariffa fissa e di solito costa più di uno piccolo preso per strada.
+131|L'autobus espresso dell'aeroporto arriva in centro ed è l'opzione più economica.
+132|Chiedi al tuo riad o hotel di mandare qualcuno a prenderti: nella medina le auto non arrivano fino alla porta e qualcuno ti accompagna con le valigie.
+133|Per comprare una SIM ti chiedono il passaporto. Si comprano nei negozi degli operatori.
+134|Molti caffè, riad e hotel hanno il Wi-Fi gratuito.
+135|Il dirham è una valuta chiusa: si cambia o si preleva ai bancomat nel paese.
+136|Se il bancomat o il lettore di carte ti propone di addebitarti nella tua valuta, scegli di pagare in dirham.
+137|Taxi, autobus e carrozze
+138|I taxi piccoli hanno il tassametro, ma molti autisti non lo usano: chiedi di accenderlo o concorda il prezzo prima di salire.
+139|La medina si gira a piedi.
+140|Taxi, autobus, carrozze e a piedi
+141|Dentro la medina non conviene noleggiare un'auto: le strade sono strette e quasi non si può parcheggiare. Serve per andare sull'Atlante o sulla costa.
+142|Porta anche la patente internazionale.
+143|Sulle strade di montagna guida piano: ci sono curve strette e animali.
+144|Quale autobus prendere, con orari in tempo reale.
+145|Mappe che funzionano senza internet: utili nei vicoli della medina.
+146|Chiedi un'auto e proponi il prezzo della corsa.
+147|sinet.startup.inDriver
+148|Si usa per prenotazioni, richieste e avvisi con riad e guide.
+149|Traduce dall'arabo e dal francese, con la fotocamera.
+150|Chiusure, cortei e meteo nelle notizie del giorno.
+151|Turismo del Marocco (sito ufficiale)
+152|Marrakech ha un aeroporto, Marrakech-Menara (RAK), a pochi chilometri dal centro. Dal Sud America di solito c'è uno scalo a Madrid, Lisbona, Parigi o Casablanca.
+153|Ciao (la risposta è "Aleikum salam")
+154|No, grazie: serve con i venditori
+155|Si dice prima di mangiare
+156|Dai, andiamo
+157|Nessun problema
+158|Il negozietto o chiosco di quartiere
+159|Ciao in francese: lo capiscono in tutta la città
+160|Per chiedere il conto; in francese "l'addition, s'il vous plaît"
+161|🛬 Come uscire dall'aeroporto e arrivare al tuo riad
+162|🚕 Come muoversi in taxi, bus e a piedi
+163|🕵️ Come evitare le false guide
+164|Aeroporto, treno e autobus
+165|Informazioni turistiche · Guéliz
+166|Polizia turistica · Jemaa el-Fna
+167|È qui che si fa la denuncia se ti derubano nella medina. Per le emergenze, chiama il 19.
+168|Commissariato di Guéliz
+169|Prefettura di Polizia
+170|Ospedale Ibn Tofail
+171|Ospedale Ibn Zohr
+172|Ospedale El Antaki
+173|Centro Ospedaliero Universitario Mohammed VI
+174|Policlinico del Sud
+175|Argentina · Ambasciata a Rabat
+176|Passaporti, pratiche e aiuto se ti rubano i documenti. Si trova a qualche ora da Marrakech.
+177|Brasile · Ambasciata a Rabat
+178|Pratiche e assistenza consolare.
+179|Colombia · Ambasciata a Rabat
+180|Italia · Ambasciata a Rabat
+181|Messico · Ambasciata a Rabat
+182|Pratiche e assistenza consolare. Conferma l'indirizzo sul sito dell'ambasciata.
+183|Uruguay · Ambasciata a Rabat
+184|Cile · Ambasciata a Rabat
+185|Spagna · Ambasciata a Rabat
+186|Per le pratiche consolari, controlla prima il sito dell'ambasciata.
+187|Perù · Ambasciata a Rabat
+188|Stati Uniti · Consolato Generale a Casablanca
+189|Fermata del bus 19 per l'aeroporto
+190|Stazione ferroviaria di Marrakech
+191|Terminal degli autobus a lunga percorrenza
+192|Stazione CTM
+193|Le farmacie aperte sono sulla mappa. Ce ne sono in tutti i quartieri.
+194|Emergenze: 19. Nella medina c'è la polizia turistica.
+195|Turismo del Marocco
+196|Informazioni turistiche ufficiali del paese.
+197|Negozio (hanut)
+198|Tra i palazzi
+199|3 palazzi, tombe o koubba
+200|Tra i giardini
+201|2 giardini
+202|Bagno di vapore
+203|L'ora del tè
+204|2 caffè o terrazze
+205|Caffè e terrazze
+206|3 mercati o zoco
+207|Marrakchi onorario
+208|Adattatore per presa europea, quello a due spinotti tondi (220 V)
+209|Prenotare il riad e, se vuoi, le escursioni e la mongolfiera con anticipo
+210|Abiti leggeri che coprano spalle e ginocchia
+211|Crema solare, cappellino e occhiali da sole
+212|Scarpe comode per camminare nei vicoli di pietra
+213|Un giubbotto per la sera e per le montagne
+214|Concordare il prezzo del taxi prima di salire o chiedere al riad di chiamarne uno
+215|Annotare l'indirizzo della tua ambasciata o consolato
+216|Zoco e artigianato
+217|Terrazze e tè
+218|La medina e la Kasbah
+219|Guéliz e Majorelle
+220|Hivernage e Menara
+221|Piazze e zoco
+222|La grande piazza della medina, con musicisti, ballerini e narratori, e bancarelle di cibo di notte.
+223|Torna di sera: è allora che la piazza si anima.
+224|Il labirinto di mercati accanto alla piazza, dove si vende di tutto, dalle spezie alle scarpe e dalle teiere ai caffettani.
+225|Contratta con calma e porta banconote piccole.
+226|Il quartiere dove si lavora la pelle da secoli, con vasche di tintura in vista.
+227|Porta qualcosa per l'odore e diffida di chi ti offre un tour gratis.
+228|L'ingresso più imponente delle mura, che dà sulla Kasbah.
+229|Un buon punto di partenza per girare il sud della medina.
+230|Piccola piazza del zoco con bancarelle di spezie ed erbe.
+231|Entra all'ora del tè per sentire il profumo di ciò che si vende.
+232|Piazza della Kasbah dove si lavora il metallo e si vendono lanterne.
+233|Abbinala al Palazzo El Badi, a pochi passi.
+234|Palazzo dell'Ottocento con cortili, giardini e sale dipinte nel cuore della Kasbah.
+235|Vai presto per visitarlo senza folla.
+236|Complesso in rovina con cortili, passaggi sotterranei e una terrazza con vista sulla medina e sull'Atlante.
+237|Sali sulla terrazza a fine pomeriggio.
+238|Necropoli della dinastia saadiana del Cinquecento, con la Sala delle Dodici Colonne.
+239|È piccola e si riempie: vai presto.
+240|Piccolo padiglione con cupola del XII secolo, l'unico resto religioso almoravide della città.
+241|Si visita in poco tempo, insieme alla Madrasa Ben Youssef.
+242|almoravide
+243|Moschee, sinagoghe e madrase
+244|La moschea della città, con un minareto visibile da lontano che ha dato il nome al mercato dei librai che c'era lì.
+245|Si vede e si fotografa dai giardini; è una moschea in uso.
+246|Una delle più grandi scuole coraniche del Nord Africa, con cortile di marmo e stucco intagliato.
+247|Entra all'apertura per fare foto senza gente.
+248|Moschea costruita per la prima volta nell'XI secolo e ricostruita quasi per intero in seguito.
+249|È una moschea in uso: si guarda da fuori.
+250|Sinagoga con cortile aperto e mostre sulla storia degli ebrei in Marocco.
+251|Abbinala al cimitero ebraico, che è vicino.
+252|Il più grande cimitero ebraico del Marocco, con tombe bianche e di sabbia.
+253|Chi vende i biglietti di solito racconta la storia del luogo.
+254|Museo nel palazzo Dar Menebhi, della fine dell'Ottocento.
+255|È accanto alla Madrasa Ben Youssef: si può vedere tutto insieme.
+256|Museo in un antico palazzo con giardini, che conserva oggetti di tutto il Marocco.
+257|È un po' consumato, ma vale la visita.
+258|Museo dedicato allo stilista, accanto al giardino Majorelle.
+259|Compra il biglietto online: non si vende sul posto.
+260|Piccolo museo di fotografia con una delle terrazze più alte della medina.
+261|Il biglietto vale anche per il Museo della Musica di Mouassine.
+262|Museo della cucina marocchina, con audiovisivi, ingredienti e tecniche da toccare e annusare.
+263|Ideale se ti interessa il cibo.
+264|Museo della cultura amazigh dentro il giardino Majorelle, con gioielli, costumi e oggetti di uso quotidiano.
+265|Il biglietto si aggiunge a quello del giardino.
+266|Piccolo museo dedicato ai profumi e alle essenze del Marocco.
+267|Per una breve sosta tra un zoco e l'altro.
+268|Museo delle culture del sud del Marocco, in una casa antica vicino al Palazzo della Bahia.
+269|Si può aggiungere alla visita del palazzo, a pochi passi.
+270|Museo dedicato all'artista contemporaneo Farid Belkahia e alle sue diverse epoche.
+271|È nella Palmeraie: abbinalo a un altro programma della zona.
+272|Giardino di piante e colori intensi creato dall'artista Jacques Majorelle, una pausa dal rumore della città.
+273|Arriva presto: si riempie di gente.
+274|Uliveti e orti attorno a una vasca con un padiglione centrale, da cartolina.
+275|Meglio a fine pomeriggio, con l'Atlante sullo sfondo.
+276|Appezzamenti di aranci, limoni, fichi e melograni uniti da sentieri con ulivi, parte del patrimonio della medina.
+277|Servono per sfuggire al rumore dei zoco.
+278|Giardino con cortili e piante nascosto nel cuore della medina.
+279|Si visita in poco tempo, tra un zoco e l'altro.
+280|Giardini ai piedi della moschea Kutubiyya, ideali per sedersi a guardare il minareto.
+281|Un buon posto per aspettare il tramonto.
+282|File di bancarelle sotto tendoni bianchi con tajín, couscous, spiedini e zuppe; si allestiscono ogni sera.
+283|Guarda dove mangia la gente e controlla il prezzo sul menu.
+284|Couscous abbondante in una piazza del zoco.
+285|I prezzi salgono se ti siedi in terrazza.
+286|marocchina
+287|couscous
+288|Tajine, pizze e spiedini con un ottimo servizio e poca varietà.
+289|Ordina gli spiedini, anche se non sono sul menu.
+290|tajín
+291|Ricette marocchine tradizionali cucinate da una cuoca molto umile.
+292|Ideale per provare il tajín in un localino.
+293|Caffè-ristorante in un vicolo a pochi passi dalla piazza; il tajín di vitello con prugne e mandorle è tra i preferiti.
+294|Siediti in terrazza.
+295|Caffè con terrazza nella piazza delle spezie, ideale per un tè alla menta.
+296|Chiedi un tavolo al piano di sopra.
+297|Piccolo caffè su tre piani con facciata in legno intagliato, per tè o caffè.
+298|Caffè con terrazza e bella vista; servono menu marocchini del giorno con tè e succo.
+299|Abbinalo a una visita ai palazzi.
+300|Caffè con libreria, in stile occidentale, nella città nuova.
+301|Per una pausa con wifi e libri.
+302|guéliz
+303|Caffè marocchino vicino a Jemaa el-Fna.
+304|Prova il tè alla menta.
+305|Cucina marocchina
+306|Ristorante su tre piani con cortile; ci sono due cuochi, uno marocchino e uno italiano, e due menu.
+307|Ordina in terrazza.
+308|Cucina marocchina in un locale caldo gestito da donne; servono vino a bottiglia.
+309|Prenota per la sera.
+310|Ristorante con terrazza nella piazza delle spezie, di cucina marocchina attuale.
+311|Cercate un tavolo in terrazza.
+312|Cucina fresca del giorno in un riad boutique.
+313|Meglio prenotare.
+314|Pranzo simile a quello delle case marocchine, in un'associazione che offre formazione alle donne in cambio del pasto.
+315|Si mangia bene e si aiuta l'associazione.
+316|Uno dei ristoranti più eleganti della piazza, con terrazza su Yamaa el Fna.
+317|Chiedete un tavolo con vista sul tramonto.
+318|Ristorante elegante in uno degli edifici più antichi della medina.
+319|Prenotate e vestitevi un po' meglio.
+320|Ristorante di cucina regionale marocchina in una casa antica.
+321|Per una cena tranquilla.
+322|Cucina marocchina gourmet con terrazza sulla medina.
+323|Cucina francese gourmet in un ambiente tranquillo, con sale in legno scuro.
+324|Buona scelta per una cena d'occasione.
+325|gourmet
+326|Ristorante di cucina marocchina in un riad della medina.
+327|Cucina marocchina ed europea con terrazza sul tetto e bar.
+328|Cucina marocchina tradizionale e moderna in una sala con colonne bianche; servono vino marocchino.
+329|Cucina libanese nella medina.
+330|Provate il mezze da condividere.
+331|Ristorante di cucina internazionale a Guéliz.
+332|Buona scelta se volete qualcosa di diverso dal tajín.
+333|Bistrot con carni, buoni vini e un bar con birra, aperitivi e cocktail.
+334|Per una cena informale a Guéliz.
+335|Caffè con terrazza di fronte al palazzo El Badi.
+336|Abbinatelo alla visita.
+337|Piazze e passeggiate serali
+338|Il momento più vivo della piazza: musica, ballerini e bancarelle di cibo sotto le luci.
+339|Fate attenzione alle vostre cose e chiedete il prezzo prima di scattare foto.
+340|Giardini ai piedi del minareto, tranquilli al calare della notte.
+341|Bella passeggiata dopo la piazza.
+342|Terrazza dell'area ristorazione con vista sulle montagne dell'Atlante.
+343|Salite nell'ora d'oro.
+344|Parco centrale di Guéliz, circondato da caffè e vita notturna.
+345|Per iniziare la serata nella città nuova.
+346|Pub di stile inglese con birra marocchina e patio con piscina e palme; clientela soprattutto locale.
+347|Ordinate la birra marocchina.
+348|Bar pubblico di un hotel, con birra e vino a prezzi non troppo alti.
+349|Buona tappa se volete bere qualcosa vicino alla piazza.
+350|Piccolo bar vicino alla piazza.
+351|Per un drink prima o dopo cena.
+352|Fila di venditori di tè alla menta e spremuta d'arancia fresca davanti alle bancarelle di cibo.
+353|Confermate il prezzo e pagate prima di bere.
+354|Ristorante e bar con un patio con fuoco al centro e tetto aperto.
+355|Chiedete un posto nel patio.
+356|Bar con terrazza all'aperto.
+357|Per vedere il tramonto con un drink.
+358|Wine bar a Guéliz.
+359|Per una serata tranquilla.
+360|Terrazze e lounge
+361|Locale molto turistico con shisha, danza del ventre e camerieri con il fez, con musica occidentale all'ultimo piano.
+362|È molto turistico, ma divertente.
+363|Lounge bar e ristorante formale a Hivernage.
+364|Per una serata più elegante.
+365|Lounge moderno sul tetto di un hotel.
+366|Musica latina e brasiliana, con ristorante affacciato sulla pista da ballo.
+367|Per una serata di balli.
+368|Cocktail bar e discoteca; il dress code richiede eleganza.
+369|Discoteca a Hivernage.
+370|Arrivate tardi: apre quando si fa notte.
+371|Discoteca a Hivernage.
+372|Arrivate tardi e vestitevi bene.
+373|Discoteca con terrazza sul tetto.
+374|Discoteca nella zona della Menara.
+375|Per una lunga notte.
+376|Riad e case
+377|Casa con patio di sabbia e banano, quattro camere doppie e una suite familiare, in centro.
+378|Ha una biblioteca e una terrazza.
+379|Riad semplice e essenziale nella medina, con personale gentile.
+380|Può essere difficile da trovare: chiedete che vengano a prendervi.
+381|Riad con cinque camere doppie con bagno.
+382|Buona opzione, piccola e tranquilla.
+383|Antico riad con quattro camere, buona cucina e colazione inclusa.
+384|Cenare lì è una buona idea.
+385|Riad restaurato con grande cura, che presta un cellulare locale e un tablet; servono cene in terrazza.
+386|Chiedete consigli su cosa vedere.
+387|Riad con cinque camere con nomi di fiori, nel quartiere degli antiquari.
+388|Scegliete quella che dà sul patio.
+389|Riad con jacuzzi in terrazza, sette camere con aria condizionata e buona cucina.
+390|Prenotate la cena nel ristorante del riad.
+391|Quattro ampie camere con aria condizionata in un riad restaurato di circa trecento anni.
+392|A dieci minuti a piedi dalla piazza.
+393|aria condizionata
+394|Hotel con letti in camere con bagno, dormitori condivisi e materassi in terrazza.
+395|Include una colazione cucinata.
+396|Hotel semplice, dipinto con colori tradizionali, nel quartiere degli hotel economici a sud della piazza.
+397|Cercate camere con bagno privato.
+398|Ostello per backpacker nella medina, con terrazza sul tetto e docce calde.
+399|È a un minuto dalla piazza.
+400|Ostello nella medina.
+401|Per conoscere altri viaggiatori solitari.
+402|Per budget ridotti.
+403|Hotel di Guéliz e hotel moderni
+404|Hotel economico con camere intorno a due patii tranquilli.
+405|Senza lussi, ma pulito.
+406|Hotel di catena europea, pulito e silenzioso, a una breve corsa in taxi da tutto.
+407|Comodo se arrivate in treno.
+408|Hotel colorato che somiglia più a una casa che a un blocco di camere.
+409|Chiedete le camere interne.
+410|Hotel di prezzo medio vicino alla stazione ferroviaria della città nuova.
+411|Utile se partite presto.
+412|Hotel storico del 1929 che combina architettura marocchina e art déco, con giardini.
+413|Prendete un tè anche se non soggiornate.
+414|Hotel di lusso vicino alla Kutubía.
+415|Per una fuga speciale.
+416|Hotel a cinque stelle con giardini a Hivernage.
+417|Ideale per riposare a bordo piscina.
+418|Hotel a cinque stelle accanto alla moschea Kutubía.
+419|Chiedete una camera con vista sul minareto.
+420|Kutubía
+421|Hotel con più di duecento camere, piano bar, discoteca e ristorante.
+422|Utile per viaggi di gruppo o soggiorni lunghi.
+423|Hotel a quattro stelle con giardini.
+424|Per chi cerca riposo e piscina.
+425|Hotel boutique su quasi due ettari di giardini di fronte all'Atlante.
+426|È fuori città: serve un taxi.
+427|Vicolo della medina dove si vendono tappeti e arazzi.
+428|Per guardare senza impegno; contrattate se vi interessa.
+429|Bancarelle di borse, cinture e calzature in pelle.
+430|Controllate che le suole non contengano carta.
+431|Vicolo dove sono appese matasse tinte di vari colori.
+432|Chiedete il permesso prima di fotografare.
+433|tintura
+434|Zoco della medina dove si vendono tessuti e abiti.
+435|Contrattate sempre.
+436|Mercato coperto della città nuova con frutta, verdura e prodotti freschi.
+437|Più tranquillo degli zoco.
+438|Laboratorio di borse e accessori fatti con pneumatici riciclati.
+439|Chiedete come vengono fabbricati.
+440|Minuscolo laboratorio di sciarpe di lana, cotone e lino, accanto alla Maison de la Photographie.
+441|Si può vedere come vengono tessute.
+442|Negozio di artigianato della medina.
+443|Confrontate i prezzi prima di comprare.
+444|Boutique specializzata in caftani marocchini tradizionali.
+445|Chiedete che ve li adattino su misura.
+446|caftano
+447|Galleria di gioiellerie vicino alla piazza.
+448|Contrattate e confrontate.
+449|Gioielleria nella Kasbah.
+450|Ideale per un ricordo speciale.
+451|Galleria d'arte nella medina.
+452|Chiedete degli artisti locali.
+453|Centro commerciale con area ristorazione e terrazza con vista sull'Atlante.
+454|Buona opzione nelle giornate calde.
+455|Centro commerciale a Guéliz.
+456|Per i negozi di marca.
+457|Grande ipermercato in periferia.
+458|Ci si arriva in taxi.
+459|Hanut, il negozio di quartiere, per acqua, snack e cose di tutti i giorni.
+460|Chiedete l'acqua fredda.
+461|Hanut con prodotti di base e bevande, a Guéliz.
+462|Sempre vicino per uno snack.
+463|Emporio di quartiere con prodotti di tutti i giorni, nella zona sud.
+464|Per acqua e snack.
+465|Hanut di quartiere a ovest della medina.
+466|Per uno spuntino.
+467|Hanut di Guéliz per acqua, snack e le cose essenziali.
+468|Accettano soprattutto contanti.
+469|Negozio di alimentari di quartiere vicino al giardino Majorelle.
+470|Per portare acqua al giardino.
+471|Supermercato di catena a Guéliz.
+472|Buona scelta per acqua e snack.
+473|Grande supermercato a Guéliz.
+474|C'è di tutto da portare via.
+475|Supermercato Acima nella città nuova.
+476|Supermercato di catena vicino al giardino Majorelle.
+477|Comodo se alloggi a nord.
+478|Supermercato a prezzi bassi nella città nuova.
+479|Per provviste semplici.
+480|Stadi e avventura
+481|Stadio di calcio da circa 41.000 spettatori, casa del Kawkab, che ha ospitato partite della Coppa d'Africa.
+482|Controlla il calendario delle partite prima di andare.
+483|Campo da golf nella zona di Menara.
+484|Campo da golf vicino alla città.
+485|Vai presto per il caldo.
+486|Campo da golf con vista sull'Atlante.
+487|Controlla la stagione.
+488|Campo da golf nella Palmeraie.
+489|Prenota il posto in anticipo.
+490|Voli all'alba sulla campagna, con vista sull'Atlante, in ceste condivise, con trasferimento andata e ritorno e colazione.
+491|Scegli un'azienda affidabile.
+492|Salto in tandem tra le montagne dell'Atlante, offerto da molte aziende.
+493|Confronta le aziende.
+494|Spettacolo serale con acrobati a cavallo, spari in aria e danza del ventre in un castello finto.
+495|È molto turistico, ma spettacolare.
+496|Cinema tradizionale.
+497|Teatro e sala spettacoli a Guéliz.
+498|Guarda il programma del mese.
+499|Parco della medina dove sedersi all'ombra.
+500|Ottimo per riposare tra un palazzo e l'altro.
+501|Parco di Guéliz.
+502|Bel posto per camminare.
+503|Giardino pubblico vicino alla piazza, circondato da banche e cambiavalute.
+504|Una pausa dal rumore della piazza.
+505|Parco acquatico nella zona sud.
+506|Ideale con i bambini in estate.
+507|Hammam di quartiere nella medina, tra i bagni tradizionali.
+508|Chiedi le tariffe prima.
+509|Hammam di quartiere nel nord di Guéliz.
+510|Porta asciugamano e sandali.
+511|Hammam di quartiere.
+512|Ce ne sono per uomini e per donne.
+513|Bagno pubblico della medina.
+514|Chiedi dei massaggi.
+515|Giro per i vicoli della medina, verso la Kasbah e gli zoco, con i loro bazar e le loro botteghe.
+516|Tieni la mappa sul cellulare: è facile perdersi.
+517|Giro più tranquillo nel quartiere della Kasbah, con piccoli bazar, bancarelle di cibo e ristoranti.
+518|Ideale al mattino.
+519|Passeggiata nell'antico quartiere ebraico, con il cimitero e la sinagoga.
+520|Abbinala al cimitero ebraico.
+521|Passeggiata nella città nuova, con caffè, gallerie e viali.
+522|Siediti su una terrazza.
+523|Visite guidate della medina, da richiedere al riad o prenotare online.
+524|Chiedi una guida autorizzata e accordati prima se include soste nei negozi.
+525|Montagna e valli
+526|Valle di montagna con cascate, una cooperativa di donne che lavora l'argan e una casa berbera.
+527|Le escursioni spesso si fermano nei negozi: chiedi prima.
+528|Paese in fondo alla valle dell'Ourika, con camminata fino alle cascate.
+529|Paese rurale sulle montagne dell'Atlante.
+530|Tappa tipica sulla strada per Imlil.
+531|Paese base per escursioni nell'Alto Atlante, raggiungibile in minibus da Marrakech.
+532|Stazione sciistica dal sapore marocchino, con una seggiovia ad alta quota.
+533|Controlla prima le condizioni della neve.
+534|Cascate a tre salti di quasi cento metri, le più alte del Marocco, tra rocce verdi e rosa.
+535|È un viaggio di un'intera giornata.
+536|Deserto roccioso, meno sabbioso, molto visitato dai locali come gita di un giorno.
+537|Alternativa breve ai grandi viaggi nel Sahara.
+538|Escursioni di più giorni nel deserto; conviene trascorrere almeno una notte vicino alla destinazione.
+539|Confronta le aziende e controlla che includano pasti e acqua.
+540|Giardino creato da André Heller, un'oasi lontana dal rumore della medina.
+541|Prenota il trasporto ufficiale di andata e ritorno, gratuito.
+542|Incantevole città costiera a qualche ora di distanza, con capre sugli alberi di argan lungo la strada.
+543|Viaggio di un'intera giornata in pullman o in auto.
+544|Paese con uno dei più grandi zoco berberi dell'Alto Atlante, il martedì.
+545|È uno zoco di cose d'uso quotidiano, non di souvenir.
+546|Stadio di calcio a Hivernage, vicino al centro.
+547|Cinema tradizionale nella medina, a pochi passi dalla piazza.
+548|Guarda la programmazione del giorno.
+549|Città costiera a qualche ora di pullman da Marrakech.
+550|Conviene dormire una notte.
+551|Galleria d'arte contemporanea a Guéliz, con artisti marocchini e internazionali.
+552|Guarda la mostra del momento e chiedi degli artisti.
+553|Campi, piscine e palestre
+554|Campo da calcio aperto, di quartiere, a nord della città.
+555|Molto usato nel pomeriggio; unisciti alle partite se ti invitano.
+556|Campo da calcio a 5 all'aperto in un quartiere del sud-ovest.
+557|Porta il tuo pallone: di solito non ce n'è da prestare.
+558|Complesso di campi all'aperto per vari sport.
+559|Vai di giorno, quando c'è più gente che gioca.
+560|Piscina pubblica comunale del quartiere di M'Hamid, per nuotare in estate.
+561|Porta cuffia e ciabatte; di solito è piena nei giorni caldi.
+562|Complesso sportivo con campi da padel e da calcio, palestra e studio di pilates.
+563|Prenota il campo in anticipo tramite i loro social.
+564|Palestra e club sportivo con corsi e attività.
+565|Chiedi degli ingressi giornalieri.
+566|Palestra con sale di allenamento e corsi a Hivernage.
+567|Chiedi degli ingressi giornalieri se sei di passaggio.
+568|Spa
+569|Spa e hammam nella medina, con massaggi e trattamenti.
+570|Prenota in anticipo e chiedi cosa include ogni pacchetto.
+571|Spa con hammam e trattamenti di bellezza nel cuore della medina.
+572|Prenota un appuntamento in anticipo, soprattutto in alta stagione.
+573|Casinò di Hivernage con giochi da tavolo e slot machine, parte di un hotel di lusso.
+574|Porta un documento: chiedono l'identificazione per entrare.
+575|Spa e hammam di lusso nella medina, con trattamenti e lunghi massaggi.
+576|È un lusso per le occasioni speciali: prenota con anticipo.
+577|Casa dei bagni e spa di lusso nella medina, con hammam e massaggi.
+578|Prenota il turno e chiedi cosa include il rituale.
+579|Hammam e spa in stile tradizionale con rituali di bagno e massaggi.
+580|Prenota in anticipo e porta qualcosa per cambiarti.
+581|Paese d'ingresso all'Alto Atlante, con zoco settimanale e molto via vai di gente dalle valli.
+582|Serve da sosta sulla strada per le valli di montagna.
+583|Lago alla periferia di Marrakech, con passeggiate sulla riva e vista sulle montagne.
+584|Va bene per un pomeriggio lontano dal caldo della città.
+585|Passo di montagna dell'Alto Atlante, sulla strada verso il sud e il deserto.
+586|Porta un cappotto: in alto fa più freddo che in città.
+587|Ksar fortificato di mattoni crudi del sud del Marocco, noto per le case di terra e le scenografie cinematografiche.
+588|Conviene dormire una notte in zona e partire presto.
+589|Città del sud, porta d'ingresso al deserto e ai ksar.
+590|È un viaggio lungo: meglio andare con una notte di alloggio.
+591|Antica kasbah di mattoni crudi sulla strada verso sud, con sale decorate.
+592|Si abbina al passo di Tizi n'Tichka.
+593|Soggiorni di charme
+594|Hotel di lusso in una kasbah sulle montagne dell'Atlante, con vista sulla valle.
+595|Campo di lusso nel deserto di Agafay, con tende e cena sotto le stelle.
+596|Prenota in anticipo e chiedi se include il trasferimento.
+597|Luogo dove soggiornare e cenare nel deserto di Agafay, con tende e vista sul tramonto.
+598|Porta un cappotto per la notte.
+599|I minibus condivisi partono da una fermata accanto al giardino Sidi Mimoun verso Asni, Imlil e l'Alto Atlante.
+600|Chiedi quando parte e quanto costa prima di salire.
+601|minibus
+602|Si arriva alla valle dell'Ourika in minibus condiviso dalla stessa fermata, senza tour organizzato.
+603|Parti presto per avere tempo nella valle.
+604|Si può andare a Essaouira in pullman di linea da Marrakech e tornare in giornata.
+605|Gita di un giorno nel deserto roccioso di Agafay, più vicino di quello di Merzouga e molto scelto dai locali.
+606|Se puoi, dormi una notte nel deserto.
+607|Gita di un giorno alle cascate di Ouzoud in taxi o minivan, che si possono richiedere vicino a Yamaa el Fna.
+608|Escursione di due giorni ad Aït Benhaddou, attraversando il passo di Tizi n'Tichka.
+609|Chiedi se trasferimento, alloggio e pasti sono inclusi.
+610|due giorni
+611|Gita di un giorno a Essaouira con trasferimento e guida, passando dalle capre sugli alberi di argan.
+612|Confronta cosa include ogni proposta.
+613|Viaggio privato in auto con autista ad Aït Benhaddou, con soste a tua scelta.
+614|Concorda il percorso e le soste prima di partire.
+615|Uscita privata con notte in un campo di lusso nel deserto di Agafay.
+616|Chiedi che includa il trasferimento di andata e ritorno.
+617|Viaggio privato di più giorni alle dune di Merzouga, con notti lungo il percorso.
+618|Definisci l'itinerario con anticipo e controlla cosa include.
+619|Hotel in una kasbah di montagna sopra la valle dell'Ourika, con terrazze e vista sull'Atlante.
+620|Prenota in anticipo e chiedi come arrivare.
+621|Fine novembre e inizio dicembre
+622|Festival internazionale del cinema di Marrakech
+623|Nove giorni di film da tutto il mondo e tappeto rosso con personaggi del cinema, con proiezioni in varie sale della città.
+624|Terrazze e vita notturna
+625|Treni e autobus a lunga percorrenza
+626|Come orientarsi nella medina
+627|La medina è un labirinto: molti vicoli ciechi e senza indicazioni. Scarica la mappa sul cellulare.
+628|Punti di riferimento
+629|La piazza Yamaa el Fna e il minareto della Kutubía aiutano a ritrovare l'orientamento.
+630|Se ti perdi, chiedi aiuto al tuo riad o hotel.
+631|Bagni di vapore tradizionali, spesso vicino alle moschee. Ce ne sono almeno una dozzina dentro la medina.
+632|Chiedi il prezzo prima di entrare e porta il necessario per il bagno.
+633|Chiama il 15 per l'ambulanza.
+634|Ce ne sono in tutti i quartieri; si chiamano «pharmacie».
+635|Molto consigliabile: l'assistenza privata costa cara.
+636|La guida include luoghi tratti da guide di viaggio aperte e mappe collaborative, e solo quelli confermati.
+637|Fine gennaio
+638|Maratona di Marrakech
+639|Una corsa annuale con circa cinquemila corridori per le strade della città. Alcune strade vengono chiuse e il traffico cambia quel giorno.
+640|11 gennaio
+641|Giorno della Proclamazione dell'Indipendenza
+642|Festa nazionale: molti negozi e uffici chiudono o hanno un orario diverso.
+643|Di solito si gioca ad aprile (a volte a marzo)
+644|Grand Prix Hassan II di tennis
+645|Torneo di tennis della serie ATP 250 sulla terra rossa. È l'unico torneo della serie che si gioca in Africa.
+646|30 luglio
+647|Festa del Trono
+648|Festa nazionale che ricorda l'ascesa al trono del re, con cerimonie in tutto il Paese.
+649|6 e 18 novembre
+650|Marcia Verde e Giorno dell'Indipendenza
+651|Due festività nazionali a novembre: alcuni negozi chiudono e ci sono cerimonie e bandiere per le strade.
+652|Tour ed esperienze
+653|Per riposare lontano dal rumore.
+654|Per una gita
+655|Giorno 1 · mattina
+656|Giorno 1 · pomeriggio
+657|Giorno 1 · sera
+658|Giorno 2 · mattina
+659|Giorno 2 · pomeriggio
+660|Giorno 3 · mattina
+661|Giorno 3 · sera
+662|Il meglio senza spendere in biglietti.
+663|Una giornata pensata per i bambini.
+664|Prima di salire
+665|Ambulanza e vigili del fuoco
+666|Fai un'assicurazione di viaggio.
+667|Sportelli bancomat
+668|Estate
+669|Primavera e autunno
+670|Inverno
+671|Ramadan
+672|Alcohol
+673|Spesa di tutti i giorni
+674|Hammam
+675|Sito ufficiale dei treni
+676|Se il tuo telefono supporta l'eSIM, puoi attivarla prima di partire: è la cosa più comoda.
+677|Hertz
+678|Avis
+679|Europcar
+680|Budget
+681|Mappe e percorsi con i mezzi, a piedi e in bici.
+682|⭐ In evidenza questa settimana. Verifica sulla pagina di ogni luogo prima di andare.
+683|Grazie
+684|Quanto costa?
+685|È troppo caro
+686|☀️ Come affrontare il caldo
+687|Informazioni turistiche
+688|Ospedali con pronto soccorso
+689|Ambasciate e consolati
+690|Servizi ai cittadini su appuntamento.
+691|Polizia turistica
+692|Trova ambasciate e consolati sulla mappa.
+693|Caffè
+694|Hammam
+695|Stazione di polizia
+696|Di museo in museo
+697|Giardini
+698|Un hammam
+699|Nottambulo
+700|Contrattatore
+701|Mercati e artigianato
+702|Passaporto valido e una copia sul telefono
+703|In valigia
+704|artigianato
+705|fotografia
+706|Cucina semplice
+707|Sali sulla terrazza.
+708|Prenota in anticipo.
+709|Sali in terrazza al tramonto.
+710|Chiedi un tavolo in giardino.
+711|libanese
+712|medio oriente
+713|Bar e pub
+714|Sali per il tramonto.
+715|Discoteche
+716|Vestiti bene.
+717|Ostelli e hotel semplici
+718|Hotel di lusso
+719|Centri e gallerie
+720|Gioielli e design
+721|galleria
+722|Si può guardare senza comprare.
+723|Vicino alla stazione.
+724|prato
+725|spettacolo
+726|Guarda il cartellone.
+727|Parchi e passeggiate
+728|bagno
+729|Passeggiate
+730|guida
+731|Indossa scarpe comode.
+732|Città e borghi
+733|Parti presto.
+734|sci
+735|escursione
+736|nuoto
+737|padel
+738|montagna
+739|Prenota con molto anticipo.
+740|Controlla gli orari di ritorno prima di partire.
+741|È una giornata lunga: parti presto.

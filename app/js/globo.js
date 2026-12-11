@@ -20,7 +20,7 @@
   "use strict";
 
   /* Ubicación de cada ciudad: [longitud, latitud]. */
-  const GEO = { cartagena: [-75.55, 10.42], sidney: [151.21, -33.87], orlando: [-81.38, 28.54], cusco: [-71.98, -13.52], shanghai: [121.47, 31.23], losangeles: [-118.24, 34.05], budapest: [19.04, 47.50], sanpablo: [-46.63, -23.55], osaka: [135.50, 34.69], miami: [-80.19, 25.77], caba: [-58.38, -34.60], berlin: [13.40, 52.52], paris: [2.35, 48.86], madrid: [-3.70, 40.42], roma: [12.50, 41.90], barcelona: [2.17, 41.39], amsterdam: [4.90, 52.37], rio: [-43.20, -22.91], bogota: [-74.07, 4.71], lisboa: [-9.14, 38.72], tokio: [139.69, 35.69], pekin: [116.40, 39.90], londres: [-0.13, 51.51], bangkok: [100.50, 13.75], nuevayork: [-74.01, 40.71], estambul: [28.98, 41.01], dubai: [55.27, 25.20], singapur: [103.85, 1.29], seul: [126.98, 37.57], cdmx: [-99.13, 19.43], hongkong: [114.17, 22.32], milan: [9.19, 45.46], kualalumpur: [101.69, 3.14], praga: [14.42, 50.09], viena: [16.37, 48.21], santiago: [-70.65, -33.45], lima: [-77.04, -12.05], montevideo: [-56.19, -34.91], florencia: [11.26, 43.77], venecia: [12.34, 45.44], atenas: [23.73, 37.98], cancun: [-86.85, 21.16] };
+  const GEO = { marrakech: [-7.99, 31.63], cartagena: [-75.55, 10.42], sidney: [151.21, -33.87], orlando: [-81.38, 28.54], cusco: [-71.98, -13.52], shanghai: [121.47, 31.23], losangeles: [-118.24, 34.05], budapest: [19.04, 47.50], sanpablo: [-46.63, -23.55], osaka: [135.50, 34.69], miami: [-80.19, 25.77], caba: [-58.38, -34.60], berlin: [13.40, 52.52], paris: [2.35, 48.86], madrid: [-3.70, 40.42], roma: [12.50, 41.90], barcelona: [2.17, 41.39], amsterdam: [4.90, 52.37], rio: [-43.20, -22.91], bogota: [-74.07, 4.71], lisboa: [-9.14, 38.72], tokio: [139.69, 35.69], pekin: [116.40, 39.90], londres: [-0.13, 51.51], bangkok: [100.50, 13.75], nuevayork: [-74.01, 40.71], estambul: [28.98, 41.01], dubai: [55.27, 25.20], singapur: [103.85, 1.29], seul: [126.98, 37.57], cdmx: [-99.13, 19.43], hongkong: [114.17, 22.32], milan: [9.19, 45.46], kualalumpur: [101.69, 3.14], praga: [14.42, 50.09], viena: [16.37, 48.21], santiago: [-70.65, -33.45], lima: [-77.04, -12.05], montevideo: [-56.19, -34.91], florencia: [11.26, 43.77], venecia: [12.34, 45.44], atenas: [23.73, 37.98], cancun: [-86.85, 21.16] };
   /* Ciudades que vienen: se ven en el globo con un círculo vacío y "pronto". Madrid se sumó en la tarjeta #100: ya no hay ninguna. */
   const PRONTO = [];
 
@@ -35,6 +35,7 @@
     { name: "Montevideo", id: "montevideo", p: [-56.19, -34.91], tz: ["America/Montevideo"] },
     { name: "Orlando", id: "orlando", p: [-81.38, 28.54], tz: ["America/New_York"] },
     { name: "Cartagena", id: "cartagena", p: [-75.55, 10.42], tz: [] },
+    { name: "Marrakech", id: "marrakech", p: [-7.99, 31.63], tz: ["Africa/Casablanca"] },
     { name: "Sídney", id: "sidney", p: [151.21, -33.87], tz: ["Australia/Sydney"] },
     { name: "Miami", id: "miami", p: [-80.19, 25.77], tz: ["America/New_York"] },
     { name: "Bogotá", p: [-74.07, 4.71], tz: ["America/Bogota"] },

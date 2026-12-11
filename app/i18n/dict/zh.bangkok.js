@@ -293,8 +293,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "2 casas de mariscos de Chinatown": "2家唐人街海鲜店",
 "Mariscos de Chinatown": "唐人街海鲜",
 "Sobre el agua": "水上",
-"Regateador": "砍价高手",
-"3 mercados": "3个市场",
 "Una terraza en un rascacielos": "摩天大楼上的露台",
 "Terrazas en las alturas": "高空酒吧",
 "Ring de muay thai": "泰拳擂台",

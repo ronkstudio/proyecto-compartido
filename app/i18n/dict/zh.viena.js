@@ -487,7 +487,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "free tour": "免费导览",
 "Paseos temáticos con guías habilitados, sobre historia, arte y barrios.": "持证导游带领的历史、艺术与街区主题步行游。",
 "Elegí por tema en su agenda.": "在其日程表中按主题挑选。",
-"guías oficiales": "官方导游",
 "En barco, tranvía y coche": "乘船、电车和马车游览",
 "Con boleto común, los tranvías muestran casi todo el bulevar.": "用普通车票乘电车即可看遍大道大部分。",
 "Combiná los dos para dar la vuelta.": "两线搭配即可绕行一圈。",

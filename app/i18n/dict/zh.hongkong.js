@@ -194,7 +194,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un mes de música, danza y teatro de varios países.": "为期一个月的多国音乐、舞蹈和戏剧演出。",
 "Hong Kong Sevens": "香港国际七人榄球赛",
 "El gran torneo de rugby de siete. Las entradas vuelan: comprá con mucho tiempo.": "盛大的七人制橄榄球赛事。门票很快售罄：请尽早购买。",
-"Festival Internacional de Cine": "国际电影节",
 "Tres semanas de funciones en distintos cines.": "在多家影院放映三周。",
 "Fiesta de Tin Hau": "天后诞",
 "Celebración de la diosa del mar en los templos de Tin Hau.": "在天后庙庆祝海神诞辰。",
