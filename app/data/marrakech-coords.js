@@ -197,7 +197,5 @@ window.CITY_COORDS.marrakech = {
   "essaouira-con-guia-y-traslado": [31.51183, -9.76209],
   "excursion-privada-a-ait-benhaddou": [31.04685, -7.12962],
   "noche-privada-en-el-desierto-de-agafay": [31.43737, -8.14359],
-  "merzouga-en-privado": [31.09992, -4.01409],
-  "kasbah-bab-ourika": [31.35868, -7.76316],
-  "merzouga-y-el-sahara": [31.09992, -4.01409]
+  "kasbah-bab-ourika": [31.35868, -7.76316]
 };
