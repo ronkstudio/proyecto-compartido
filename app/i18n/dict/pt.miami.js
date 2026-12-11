@@ -25,7 +25,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Ocean Drive, los edificios art déco, Lincoln Road y la playa más famosa.": "Ocean Drive, os prédios art déco, Lincoln Road e a praia mais famosa.",
 "La zona más buscada para una primera visita; ruidosa de noche.": "A região mais procurada para a primeira visita; barulhenta à noite.",
 "Mid y North Beach": "Mid e North Beach",
-"Playa más tranquila": "Praia mais tranquila",
 "Los grandes hoteles de Collins Avenue, el paseo junto a la arena y Bal Harbour.": "Os grandes hotéis da Collins Avenue, o calçadão junto à areia e Bal Harbour.",
 "Para descansar frente al mar.": "Para descansar de frente para o mar.",
 "Coral Gables y Coconut Grove": "Coral Gables e Coconut Grove",

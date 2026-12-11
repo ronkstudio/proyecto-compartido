@@ -132,7 +132,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Hospital Antonio Lorena": "Hospital Antonio Lorena",
 "Clínica Pardo": "Clínica Pardo",
 "Centro de Salud de Machu Picchu": "Centro de Saúde de Machu Picchu",
-"Consulado de Bolivia": "Consulado da Bolívia",
 "Viceconsulado honorario de España": "Vice-consulado honorário da Espanha",
 "Consulado honorario de Países Bajos": "Consulado honorário dos Países Baixos",
 "Consulado de Suiza": "Consulado da Suíça",

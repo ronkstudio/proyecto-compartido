@@ -181,7 +181,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "En los puentes y túneles se paga peaje electrónico: preguntá a la agencia cómo se cobra.": "橋やトンネルは電子料金所です。レンタカー会社に請求方法を確認しましょう。",
 "La app oficial del subte y los colectivos: recorridos, cambios y cuándo llega el próximo.": "地下鉄とバスの公式アプリ：路線、運行変更、次の便の到着時刻。",
 "Cómo llegar en subte, colectivo, ferry o bici, paso a paso.": "地下鉄、バス、フェリー、自転車での行き方をステップごとに案内します。",
-"Autos por app en toda la ciudad.": "市内全域で使える配車アプリ。",
 "Recorridos en subte, colectivo y a pie.": "地下鉄・バス・徒歩でのルートです。",
 "MTA: cambios en el servicio": "MTA：運行の変更",
 "Obras y desvíos del subte y los colectivos.": "地下鉄とバスの工事・迂回情報です。",

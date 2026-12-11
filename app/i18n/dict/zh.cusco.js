@@ -132,7 +132,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Hospital Antonio Lorena": "安东尼奥·洛雷纳医院",
 "Clínica Pardo": "帕尔多诊所",
 "Centro de Salud de Machu Picchu": "马丘比丘卫生中心",
-"Consulado de Bolivia": "玻利维亚领事馆",
 "Viceconsulado honorario de España": "西班牙名誉副领事馆",
 "Consulado honorario de Países Bajos": "荷兰名誉领事馆",
 "Consulado de Suiza": "瑞士领事馆",

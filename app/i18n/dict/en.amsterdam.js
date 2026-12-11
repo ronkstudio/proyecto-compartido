@@ -292,7 +292,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Terminal de cruceros (PTA)": "Cruise terminal (PTA)",
 "Donde llegan los cruceros, a un paseo de la estación central.": "Where cruise ships arrive, a walk from the central station.",
 "Las farmacias (apotheek) abiertas, en el mapa.": "Open pharmacies (apotheek) on the map.",
-"Policía sin urgencia": "Police non-emergency",
 "Para denunciar un robo: 0900 8844.": "To report a theft: 0900 8844.",
 "I amsterdam": "I amsterdam",
 "Entre canales": "Among the canals",

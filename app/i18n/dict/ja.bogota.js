@@ -27,7 +27,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Compras y noche": "ショッピングとナイトライフ",
 "El Centro Andino, calles peatonales con bares y discotecas, y el Parque de la 93 cerca.": "セントロ・アンディーノ、バーやクラブの並ぶ歩行者通り、近くに93公園。",
 "Seguro, moderno y con muchos hoteles.": "安全でモダン、ホテルが多い。",
-"Elegante y verde": "上品で緑豊か",
 "Un parque rodeado de restaurantes y bares, con eventos gratis.": "レストランやバーに囲まれた公園。無料イベントも。",
 "Una de las zonas más seguras.": "最も安全なエリアのひとつ。",
 "El antiguo pueblo con su plaza, iglesia, restaurantes en casas viejas y el mercado de pulgas de los domingos.": "広場と教会、古い家のレストラン、日曜の蚤の市がある昔の村。",

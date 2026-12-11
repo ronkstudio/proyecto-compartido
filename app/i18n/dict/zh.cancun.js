@@ -536,7 +536,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Bueno para una tarde de lluvia.": "适合下雨的午后。",
 "Un teatro de la ciudad con funciones locales.": "上演本地剧目的城市剧院。",
 "Mirá la cartelera antes.": "请事先查看节目单。",
-"Parques y chicos": "公园与儿童",
 "Parque de barrio con actividades en Playa del Carmen.": "卡门海滩有活动项目的社区公园。",
 "La plaza central del pueblo, frente al mar.": "面朝大海的小镇中心广场。",
 "Hay juegos y puestos.": "有游乐设施和摊位。",

@@ -25,7 +25,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Ocean Drive, los edificios art déco, Lincoln Road y la playa más famosa.": "オーシャン・ドライブ、アールデコ建築、リンカーン・ロード、そして一番有名なビーチ。",
 "La zona más buscada para una primera visita; ruidosa de noche.": "初めての滞在で一番人気のエリア。夜はにぎやか。",
 "Mid y North Beach": "ミッドビーチとノースビーチ",
-"Playa más tranquila": "静かめのビーチ",
 "Los grandes hoteles de Collins Avenue, el paseo junto a la arena y Bal Harbour.": "コリンズ・アベニューの大型ホテル、砂浜沿いの遊歩道、バル・ハーバー。",
 "Para descansar frente al mar.": "海を前にのんびりしたい人に。",
 "Coral Gables y Coconut Grove": "コーラルゲーブルズとココナッツグローブ",

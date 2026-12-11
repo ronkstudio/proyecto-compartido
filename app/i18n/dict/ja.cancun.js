@@ -536,7 +536,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Bueno para una tarde de lluvia.": "雨の午後におすすめです。",
 "Un teatro de la ciudad con funciones locales.": "地元の公演を行う市内の劇場。",
 "Mirá la cartelera antes.": "事前に上演スケジュールを確認しましょう。",
-"Parques y chicos": "公園と子ども向け",
 "Parque de barrio con actividades en Playa del Carmen.": "プラヤ・デル・カルメンの、催しもある地域の公園。",
 "La plaza central del pueblo, frente al mar.": "海に面した町の中央広場。",
 "Hay juegos y puestos.": "遊具や屋台があります。",

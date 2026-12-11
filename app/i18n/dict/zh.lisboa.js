@@ -236,7 +236,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Siete colinas": "七座山丘",
 "Saudade": "Saudade",
 "Una noche de fado": "一个法朵之夜",
-"Del mar a la mesa": "从海洋到餐桌",
 "Alfacinha honorario": "荣誉里斯本人",
 "Adaptador de enchufe tipo F, el de dos patas redondas (230 V)": "F型插头转换器，两个圆脚（230 V）",
 "Calzado cómodo con buena suela, para las subidas y las calles de piedra": "舒适防滑的鞋，应付上坡和石板路",

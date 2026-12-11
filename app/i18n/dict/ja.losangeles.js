@@ -284,7 +284,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Clásico del este de la ciudad, famoso por sus burritos enormes.": "巨大なブリトーで有名な、街の東側の名店。",
 "Un burrito alcanza para dos.": "ブリトー1本で2人分あります。",
 "Puesto de tacos tradicional en Culver City, siempre con cola.": "カルバーシティの昔ながらのタコス屋台。いつも行列です。",
-"La cola avanza rápido.": "列は早く進みます。",
 "Comida mexicana rápida y de barrio.": "地元の気軽なメキシカン・ファストフード。",
 "Ideal para algo al paso.": "手早く食べたい時にぴったり。",
 "Un restaurante clásico del viejo Hollywood.": "古き良きハリウッドの名レストラン。",

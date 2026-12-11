@@ -284,7 +284,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Clásico del este de la ciudad, famoso por sus burritos enormes.": "Un classico della zona est della città, famoso per i suoi enormi burritos.",
 "Un burrito alcanza para dos.": "Un burrito basta per due.",
 "Puesto de tacos tradicional en Culver City, siempre con cola.": "Chiosco di tacos tradizionale a Culver City, sempre con la coda.",
-"La cola avanza rápido.": "La coda scorre veloce.",
 "Comida mexicana rápida y de barrio.": "Cucina messicana veloce e di quartiere.",
 "Ideal para algo al paso.": "Ideale per uno spuntino veloce.",
 "Un restaurante clásico del viejo Hollywood.": "Un ristorante classico della vecchia Hollywood.",

@@ -284,7 +284,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Clásico del este de la ciudad, famoso por sus burritos enormes.": "城东的经典老店，以超大卷饼闻名。",
 "Un burrito alcanza para dos.": "一个卷饼够两个人吃。",
 "Puesto de tacos tradicional en Culver City, siempre con cola.": "卡尔弗城的传统塔可摊，总是排着队。",
-"La cola avanza rápido.": "队伍前进得很快。",
 "Comida mexicana rápida y de barrio.": "街坊风味的墨西哥快餐。",
 "Ideal para algo al paso.": "适合顺路快速解决一餐。",
 "Un restaurante clásico del viejo Hollywood.": "老好莱坞的经典餐厅。",

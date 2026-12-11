@@ -548,7 +548,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Preguntá por el pase diario.": "可询问单日通行票。",
 "Club de barrio junto al Parque Rodó.": "Parque Rodó旁的社区俱乐部。",
 "Ver un partido de básquet es un buen plan.": "看一场篮球赛是个不错的安排。",
-"Teatros y cines": "剧院和电影院",
 "El principal teatro de la ciudad.": "城中最主要的剧院。",
 "Sacá entradas con tiempo.": "请提前购票。",
 "La sala del ballet y la orquesta nacional.": "国家芭蕾舞团和国家乐团的演出场所。",
