@@ -8,6 +8,7 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 
 ## Últimos cambios
 
+- 22/12 · #416 · Globo de inicio más fluido (se proyectan solo los pedazos de continente que se ven, sin desenfoques caros, ruta y ciudades en una capa aparte), la ruta roja llega siempre justo a los puntos, no se traba con toques rápidos ni al cambiar de pestaña, y 3 detalles: brillo del borde más suave, ciudades que laten despacito y un destello que recorre la ruta.
 - 20/12 · #39 · Las dos zonas de "Armá tu viaje" de Roma ("Roma antigua y centro histórico" y "Vaticano, Plaza de España y Trastevere") se ven traducidas en los 7 idiomas; tres puntos de turismo de Berlín, con su nombre completo en las listas.
 - 15/12 · #404 · Osaka (+28), San Pablo (+21) y Shanghái (+16): más lugares para completar los niveles de precio, con fuente; la Catedral da Sé de San Pablo vuelve a su lugar en el mapa.
 - 11/12 · #412 · Marrakech, ciudad 43: 198 lugares con la medina, los zocos, la Kutubía, el Atlas, Ouzoud, Agadir y el desierto de Merzouga, 30 fotos, identidad e intro propias y 8 idiomas.
@@ -17,7 +18,6 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 - 11/12 · #401 · Cusco, ciudad 39: 223 lugares con el Valle Sagrado y Machu Picchu, tren a Machu Picchu, 54 fotos, identidad e intro propias y 8 idiomas.
 - 11/12 · #399 · Shanghái, ciudad 38: 182 lugares con Suzhou, Hangzhou y los pueblos de agua, 13 líneas de metro, 50 fotos, identidad e intro propias y 8 idiomas.
 - 11/12 · #397 · Los Ángeles, ciudad 37: 243 lugares con Disney, Santa Bárbara, San Diego y Palm Springs, metro y tren ligero, 115 fotos, identidad e intro propias y 8 idiomas.
-- 10/12 · #393 · Budapest, ciudad 36: 223 lugares con excursiones, metro de 4 líneas, 104 fotos, identidad e intro propias y 8 idiomas.
 
 ## Decidido
 
