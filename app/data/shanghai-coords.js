@@ -181,5 +181,21 @@ window.CITY_COORDS.shanghai = {
   "climbing-factor": [31.34745, 121.46593],
   "sendero-de-west-bund": [31.17500, 121.45900],
   "jinjiang-action-park": [31.14113, 121.40424],
-  "mercado-de-te-tianshan": [31.21484, 121.40700]
+  "mercado-de-te-tianshan": [31.21484, 121.40700],
+  "bus-turistico-de-lujiazui": [31.23214, 121.50044],
+  "tour-de-desayunos-untour": [31.21906, 121.45209],
+  "vuelo-en-helicoptero-desde-longhua": [31.17130, 121.44999],
+  "hengdian-world-studios": [29.14536, 120.31044],
+  "songcheng-hangzhou": [30.17215, 120.09416],
+  "piscina-de-shanghai": [31.18120, 121.43605],
+  "estadio-de-tenis-de-qizhong": [31.04209, 121.35552],
+  "partido-de-los-shanghai-sharks": [31.18336, 121.43355],
+  "l-snow-esqui-bajo-techo": [30.92175, 121.90207],
+  "parque-changfeng": [31.22714, 121.39475],
+  "mercado-matrimonial-del-parque-del-pueblo": [31.23401, 121.46880],
+  "jardin-botanico-de-chenshan": [31.07798, 121.17852],
+  "parque-gucun": [31.34741, 121.38448],
+  "shanghai-film-park": [31.01204, 121.30837],
+  "legoland-shanghai": [30.88598, 121.09116],
+  "haichang-ocean-park": [30.91558, 121.90160]
 };
