@@ -8,6 +8,7 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 
 ## Últimos cambios
 
+- 15/12 · #404 · Osaka (+28), San Pablo (+21) y Shanghái (+16): más lugares para completar los niveles de precio, con fuente; la Catedral da Sé de San Pablo vuelve a su lugar en el mapa.
 - 11/12 · #412 · Marrakech, ciudad 43: 198 lugares con la medina, los zocos, la Kutubía, el Atlas, Ouzoud, Agadir y el desierto de Merzouga, 30 fotos, identidad e intro propias y 8 idiomas.
 - 11/12 · #409 · Cartagena de Indias, ciudad 42: 207 lugares con las islas del Rosario, Barú, Palenque y Mompox, Transcaribe, 40 fotos, identidad e intro propias y 8 idiomas.
 - 11/12 · #407 · Sídney, ciudad 41: 215 lugares con Bondi, Manly, las Blue Mountains y Hunter Valley, trenes y ferries, 83 fotos, identidad e intro propias y 8 idiomas.
@@ -17,7 +18,6 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 - 11/12 · #397 · Los Ángeles, ciudad 37: 243 lugares con Disney, Santa Bárbara, San Diego y Palm Springs, metro y tren ligero, 115 fotos, identidad e intro propias y 8 idiomas.
 - 10/12 · #393 · Budapest, ciudad 36: 223 lugares con excursiones, metro de 4 líneas, 104 fotos, identidad e intro propias y 8 idiomas.
 - 10/12 · #394 · Banderas propias dibujadas en SVG (js/banderas.js), redondas y con brillo, en el globo y en la lista de ciudades: chau emojis de bandera.
-- 09/12 · #384 · Revisión de Berlín y París: 80 lugares revisados, 1 cambiado (Mustafa's, se mudó), 0 sacados; 77 quedan sin confirmar porque no se pudieron abrir las webs ni OpenStreetMap. Sin mirar en el navegador.
 
 ## Decidido
 
