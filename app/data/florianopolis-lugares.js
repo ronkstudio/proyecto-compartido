@@ -194,6 +194,7 @@
     ["deporte", "Deportes en la laguna", "Kitesurf en la Lagoa da Conceição", "Lagoa y Este", "Lagoa da Conceição", 2, "Kitesurf en la laguna.", "Mirá el pronóstico.", ["kitesurf","laguna"]],
     ["deporte", "Deportes en la laguna", "Buceo en Ingleses", "Norte", "Praia dos Ingleses", 3, "Buceo en la costa norte.", "Elegí un centro habilitado.", ["buceo","mar"]],
     ["deporte", "Deportes en la laguna", "Parapente en la Rampa de Voo Livre", "Lagoa y Este", "Lagoa da Conceição", 3, "Vuelo libre sobre la laguna.", "Se hace con escuela.", ["parapente","aventura"]],
+    ["deporte", "Surf y mar", "Sandboard en las dunas de la Joaquina", "Lagoa y Este", "Dunas de la Joaquina", 1, "Se baja en tabla por las dunas más famosas de la isla; hay puestos que alquilan la tabla por hora.", "Llevá protector solar y agua: en las dunas no hay sombra.", ["sandboard","dunas","aventura"]],
     /* ───────────── OCIO ───────────── */
     ["ocio", "Parques y espectáculos", "Água Show Park", "Norte", "Norte de la isla", 2, "Parque acuático del norte de la isla.", "Llevá protector.", ["parque","agua","familias"]],
     ["ocio", "Parques y espectáculos", "Teatro Ademir Rosa (Teatro do CIC)", "Centro", "Av. Irineu Bornhausen, 5600", 1, "Teatro cultural del centro.", "Mirá la cartelera.", ["teatro","espectáculo"]],
