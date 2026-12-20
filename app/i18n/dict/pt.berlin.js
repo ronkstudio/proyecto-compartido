@@ -1139,5 +1139,8 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un vuelo corto en helicóptero desde el aeródromo de Strausberg para ver la ciudad desde el aire.": "Um voo curto de helicóptero a partir do aeródromo de Strausberg para ver a cidade do alto.",
 "Se reserva por internet y el aeródromo queda en las afueras: calculá bien el viaje hasta allá.": "A reserva é pela internet e o aeródromo fica nos arredores: calcule bem o trajeto até lá.",
 "Cierra los lunes. Cumplió 150 años en 2026.": "Fecha às segundas-feiras. Completou 150 anos em 2026.",
-"El döner más famoso de la ciudad: pollo con verduras asadas, queso feta, limón y salsas, servido al paso en su local frente a la estación Mehringdamm.": "O döner mais famoso da cidade: frango com legumes grelhados, queijo feta, limão e molhos, servido para levar na sua loja em frente à estação Mehringdamm."
+"El döner más famoso de la ciudad: pollo con verduras asadas, queso feta, limón y salsas, servido al paso en su local frente a la estación Mehringdamm.": "O döner mais famoso da cidade: frango com legumes grelhados, queijo feta, limão e molhos, servido para levar na sua loja em frente à estação Mehringdamm.",
+"Berlin Tourist Info · Estación central": "Berlin Tourist Info · Estação central",
+"Berlin Tourist Info · Puerta de Brandeburgo": "Berlin Tourist Info · Portão de Brandemburgo",
+"Berlin Brandenburg WelcomeCenter · Aeropuerto BER": "Berlin Brandenburg WelcomeCenter · Aeroporto BER"
 });
