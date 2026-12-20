@@ -796,5 +796,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Hotel de tres estrellas y pocas habitaciones en un antiguo claustro del siglo XVII, a pasos de la plaza de Santa Maria in Trastevere.": "十七世紀の修道院回廊を改装した客室の少ない三つ星ホテル。サンタ・マリア・イン・トラステヴェレ広場からすぐ。",
 "Sirve si querés tener a mano la vida nocturna de Trastevere. Reservá con tiempo: es chico.": "トラステヴェレの夜を身近に楽しみたい人に。小さいので早めの予約を。",
 "Una plaza amplia del rione Regola, a un paso de Campo de' Fiori y más tranquila.": "レーゴラ地区の広々とした広場。カンポ・デ・フィオーリのすぐそばで、より静かです。",
-"Pasear no cuesta. Combinala con una vuelta por Campo de' Fiori.": "散歩は無料です。カンポ・デ・フィオーリの散策と合わせてどうぞ。"
+"Pasear no cuesta. Combinala con una vuelta por Campo de' Fiori.": "散歩は無料です。カンポ・デ・フィオーリの散策と合わせてどうぞ。",
+"Roma antigua y centro histórico": "古代ローマと歴史中心部",
+"Vaticano, Plaza de España y Trastevere": "ヴァチカン、スペイン広場、トラステヴェレ"
 });

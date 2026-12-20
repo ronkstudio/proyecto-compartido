@@ -796,5 +796,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Hotel de tres estrellas y pocas habitaciones en un antiguo claustro del siglo XVII, a pasos de la plaza de Santa Maria in Trastevere.": "Un hôtel trois étoiles de quelques chambres dans un ancien cloître du XVIIe siècle, à deux pas de la place Santa Maria in Trastevere.",
 "Sirve si querés tener a mano la vida nocturna de Trastevere. Reservá con tiempo: es chico.": "Pratique pour avoir la vie nocturne du Trastevere à portée. Réservez tôt : c'est petit.",
 "Una plaza amplia del rione Regola, a un paso de Campo de' Fiori y más tranquila.": "Une vaste place du rione Regola, à deux pas du Campo de' Fiori et plus calme.",
-"Pasear no cuesta. Combinala con una vuelta por Campo de' Fiori.": "Se promener ne coûte rien. Associez-la à un tour au Campo de' Fiori."
+"Pasear no cuesta. Combinala con una vuelta por Campo de' Fiori.": "Se promener ne coûte rien. Associez-la à un tour au Campo de' Fiori.",
+"Roma antigua y centro histórico": "Rome antique et centre historique",
+"Vaticano, Plaza de España y Trastevere": "Vatican, place d'Espagne et Trastevere"
 });
