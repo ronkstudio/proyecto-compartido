@@ -82,7 +82,7 @@ window.CITY_COORDS.santiago = {
   "cafe-literario-balmaceda": [-33.43426, -70.62868],
   "cafe-de-la-candelaria": [-33.44782, -70.62481],
   "eric-kayser": [-33.39420, -70.58144],
-  "borago": [-33.38485, -70.55342],
+  "borago": [-33.38273, -70.58404],
   "la-mar": [-33.39556, -70.59771],
   "rubaiyat": [-33.39640, -70.59712],
   "dondoh": [-33.39764, -70.59735],

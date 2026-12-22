@@ -609,5 +609,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Bar de champán en el antiguo salón de baile del club histórico de los años treinta, dentro del hotel Four Seasons de Surfside, con una de las cartas de champán más grandes de Miami.": "位于瑟夫赛德四季酒店内、由1930年代历史俱乐部旧舞厅改建的香槟酒吧，香槟酒单是迈阿密最丰富的之一。",
 "Andá al atardecer y dejate recomendar una copa por el barman.": "傍晚时分去，让调酒师为你推荐一杯。",
 "Programas guiados para nadar con delfines o lobos marinos en un parque marino de los Cayos, que también tiene shows y playa en una laguna.": "在佛罗里达群岛的一座海洋公园参加有人带领的项目，与海豚或海狮一起游泳；园内还有表演和潟湖沙滩。",
-"Reservá el nado con anticipación: incluye la entrada al parque, y quien no nada puede mirar desde el borde.": "请提前预订游泳项目：已含公园门票，不下水的同伴可以在池边观看。"
+"Reservá el nado con anticipación: incluye la entrada al parque, y quien no nada puede mirar desde el borde.": "请提前预订游泳项目：已含公园门票，不下水的同伴可以在池边观看。",
+"900 South Miami Avenue": "900 South Miami Avenue"
 });

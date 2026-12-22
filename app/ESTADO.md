@@ -8,6 +8,7 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 
 ## Últimos cambios
 
+- 22/12 · #424 · Revisión de locales en 28 ciudades: salen 10 que cerraron (Bar Luiz, Musicbox, Ruszwurm, entre otros) y se corrigen 49 ubicaciones (29 en San Pablo, que estaban hasta 25 km corridas) y 6 barrios.
 - 22/12 · #426 · Punta Cana, ciudad 45: 175 lugares con las playas de Bávaro, Cap Cana, Macao y Uvero Alto, los resorts, Santo Domingo, las islas y las cuevas, 10 fotos, identidad e intro propias y 8 idiomas.
 - 22/12 · #415 · Florianópolis, ciudad 44: 184 lugares con las playas de la isla, la Lagoa, las fortalezas, el sur y las escapadas a Balneário Camboriú y Blumenau, 19 fotos, identidad e intro propias y 8 idiomas; faltan lugares con fuente en varios niveles de precio.
 - 22/12 · #422 · Clima del inicio: si está despejado pero se espera lluvia, dice "Se espera lluvia" y muestra el porcentaje, en vez de "Hay lluvia"; en 8 idiomas.
@@ -17,7 +18,6 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 - 15/12 · #404 · Osaka (+28), San Pablo (+21) y Shanghái (+16): más lugares para completar los niveles de precio, con fuente; la Catedral da Sé de San Pablo vuelve a su lugar en el mapa.
 - 11/12 · #412 · Marrakech, ciudad 43: 198 lugares con la medina, los zocos, la Kutubía, el Atlas, Ouzoud, Agadir y el desierto de Merzouga, 30 fotos, identidad e intro propias y 8 idiomas.
 - 11/12 · #409 · Cartagena de Indias, ciudad 42: 207 lugares con las islas del Rosario, Barú, Palenque y Mompox, Transcaribe, 40 fotos, identidad e intro propias y 8 idiomas.
-- 11/12 · #407 · Sídney, ciudad 41: 215 lugares con Bondi, Manly, las Blue Mountains y Hunter Valley, trenes y ferries, 83 fotos, identidad e intro propias y 8 idiomas.
 
 ## Decidido
 

@@ -185,7 +185,6 @@
     ["compras", "Cueros, lanas, arte y libros", "Manos del Uruguay", "Parque Rodó y Punta Carretas", "Punta Carretas", 3, "Tejidos y objetos hechos por artesanas de todo el país.", "Las prendas de lana son su fuerte.", ["lanas","artesanías"]],
     ["compras", "Cueros, lanas, arte y libros", "Montevideo Leather Factory", "Ciudad Vieja", "Plaza Independencia 832", 4, "Fábrica y venta de prendas de cuero.", "Probate antes de elegir.", ["cuero"]],
     ["compras", "Cueros, lanas, arte y libros", "Acatrás del Mercado", "Ciudad Vieja", "Yacaré 1595", 4, "Galería de cerámica y arte uruguayo.", "Queda a pasos del Mercado del Puerto.", ["cerámica","arte"]],
-    ["compras", "Cueros, lanas, arte y libros", "Puro Verso", "Ciudad Vieja", "Sarandí 675", 2, "Una librería en un edificio hermoso de la peatonal.", "Subí a mirar el interior.", ["libros"]],
     ["compras", "Cueros, lanas, arte y libros", "Galería de las Misiones", "Ciudad Vieja", "Ciudad Vieja", 4, "Galería de arte y antigüedades.", "Preguntá por el envío de obras.", ["arte","antigüedades"]],
     ["compras", "Centros comerciales", "Punta Carretas Shopping", "Parque Rodó y Punta Carretas", "José Ellauri 350", 3, "Un centro comercial en una antigua cárcel.", "Tiene cines y patio de comidas.", ["centro comercial"]],
     ["compras", "Centros comerciales", "Montevideo Shopping", "Pocitos y Buceo", "Luis Alberto de Herrera 1290", 3, "Centro comercial grande junto al World Trade Center.", "Está cerca del puerto del Buceo.", ["centro comercial"]],

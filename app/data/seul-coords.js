@@ -74,7 +74,6 @@ window.CITY_COORDS.seul = {
   "soap-seoul": [37.53359, 126.99492],
   "all-that-jazz": [37.53511, 126.99446],
   "club-evans": [37.55022, 126.92285],
-  "once-in-a-blue-moon": [37.52543, 127.04001],
   "calles-de-hongdae-de-noche": [37.55530, 126.92330],
   "cheonggyecheon-de-noche": [37.56900, 126.97800],
   "fuente-del-puente-banpo-de-noche": [37.51310, 126.99610],
