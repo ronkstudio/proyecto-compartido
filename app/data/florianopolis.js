@@ -62,7 +62,9 @@ window.CITY_DATA.florianopolis = {
   ],
 
   /* ───────────── TRANSPORTE ───────────── */
-  subte: [],
+  subte: [
+    { line: "Terminales", color: "#2f7fd1", route: "Terminal de micros de larga distancia y aeropuerto", useful: "Terminal Rita Maria, Aeropuerto Hercílio Luz" }
+  ],
   transport: [
     /* Revisado el 22/12/2026 con Diário do Transporte, NSC Total y guiafloripa.com.br. */
     { icon: "💳", title: "Cómo pagar: lo primero", items: [

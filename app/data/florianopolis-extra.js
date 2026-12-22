@@ -135,6 +135,9 @@ window.CITY_EXTRA.florianopolis = {
   ],
 
   /* Fotos: de Wikimedia Commons con licencia libre (ver docs/fuentes-florianopolis.md). Todavía sin cargar. */
+  stations: {
+    "Terminales": [["Terminal Rita Maria", -27.59717, -48.55803], ["Aeropuerto Hercílio Luz", -27.67006, -48.54499]]
+  },
   photos: {
   }
 };

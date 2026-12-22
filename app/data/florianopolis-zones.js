@@ -18,6 +18,8 @@ window.CITY_ZONES.florianopolis = {
     transporte: { name: "Aeropuerto y terminales", icon: "🚉", color: "#5f3dc4" }
   },
   help: [
+    { id: "i-cat", type: "info", name: "CAT Florianópolis (Mercado Público)", address: "Box 79, Mercado Público, Rua Deodoro, Centro", ll: [-27.59733, -48.55306],
+      note: "El centro de atención al turista de la ciudad, dentro del Mercado Público." },
     { id: "p-dpt", type: "policia", name: "Delegacia de Proteção ao Turista", address: "Avenida Paulo Fontes 1101, Centro", ll: [-27.59709, -48.55924],
       note: "La comisaría para turistas, en la terminal de micros Rita Maria. Para denunciar un robo o una pérdida." },
     { id: "p-1dp", type: "policia", name: "1ª Delegacia de Polícia · Centro", address: "Avenida Prefeito Osmar Cunha 263, Centro", ll: [-27.59322, -48.55146],

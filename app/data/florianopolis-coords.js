@@ -156,5 +156,10 @@ window.CITY_COORDS.florianopolis = {
   "sandboard-en-las-dunas-de-la-joaquina": [-27.63453, -48.45872],
   "agua-show-park": [-27.44473, -48.41943],
   "teatro-ademir-rosa-teatro-do-cic": [-27.57743, -48.52643],
-  "spa-del-costao-do-santinho": [-27.46497, -48.38035]
+  "spa-del-costao-do-santinho": [-27.46497, -48.38035],
+  "beach-clubs-con-show-en-jurere": [-27.43490, -48.49818],
+  "cine-en-villa-romana-shopping": [-27.59009, -48.51497],
+  "kitesurf-en-la-lagoa-da-conceicao": [-27.56972, -48.45158],
+  "surf-en-praia-da-joaquina": [-27.63447, -48.45320],
+  "windsurf-en-la-lagoa-da-conceicao": [-27.56972, -48.45158]
 };
