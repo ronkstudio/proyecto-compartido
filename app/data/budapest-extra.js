@@ -156,7 +156,6 @@ window.CITY_EXTRA.budapest = {
     "gundel": "5/56/Gundel_restaurant.JPG",
     "cafe-new-york": "c/cd/New-york-kavehaz-budapest-2.jpg",
     "gerbeaud": "2/23/Gerbeaud_Budapest_2005_078.jpg",
-    "ruszwurm": "7/78/Szentháromság_utca_7,_Budapest,_Будапешт_xx_01.jpg",
     "auguszt-cukraszda": "5/57/Auguszt.jpg",
     "daubner-cukraszda": "c/c3/Daubner_cukrászda_front_door.jpg",
     "szimpla-kert": "f/f7/Romkocsma_Szimpla_Kert_Budapest.jpg",

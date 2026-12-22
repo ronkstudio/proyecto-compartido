@@ -154,7 +154,7 @@
     ["dormir", "Hostels y económicos", "AS City Hostel", "Otros barrios", "Γεωργίου Καφαντάρη 27", 1, "Hostel económico.", "Mirá las opiniones sobre la habitación.", ["hostel"]],
     ["dormir", "Hostels y económicos", "Pella Inn", "Monastiraki y Psiri", "Ερμού 104", 1, "Hostel sobre la calle Ermou.", "Bien ubicado para moverse a pie.", ["hostel","monastiraki"]],
     ["dormir", "Hostels y económicos", "Cosmopolit", "Exarchia y Omonia", "Κοτοπούλη 7", 1, "Hotel de dos estrellas cerca de Omonia.", "De noche volvé por calles con movimiento.", ["dos estrellas"]],
-    ["dormir", "Hostels y económicos", "Medousa Hotel", "Exarchia y Omonia", "Ευριπίδου 4", 1, "Hotel de dos estrellas en la calle Evripidou.", "Zona de mercados: ruidosa de día.", ["dos estrellas"]],
+    ["dormir", "Hostels y económicos", "Medousa Hotel", "Pireo y la costa", "Ευριπίδου 4", 1, "Hotel de dos estrellas en la calle Evripidou.", "Zona de mercados: ruidosa de día.", ["dos estrellas"]],
     ["dormir", "Hoteles de gama media", "Hotel Omiros", "Syntagma y centro", "Απόλλωνος 18", 2, "Hotel de tres estrellas en Apollonos, entre Syntagma y Plaka.", "Preguntá por la terraza.", ["tres estrellas"]],
     ["dormir", "Hoteles de gama media", "Hermes Hotel", "Syntagma y centro", "Απόλλωνος 19", 2, "Hotel de tres estrellas en la calle Apollonos.", "Muy práctico para ir a pie.", ["tres estrellas"]],
     ["dormir", "Hoteles de gama media", "Jason Inn", "Monastiraki y Psiri", "Αγίων Ασωμάτων 12", 2, "Hotel de tres estrellas junto a Psiri y Thiseio.", "La zona tiene vida nocturna.", ["tres estrellas","psiri"]],

@@ -609,5 +609,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Bar de champán en el antiguo salón de baile del club histórico de los años treinta, dentro del hotel Four Seasons de Surfside, con una de las cartas de champán más grandes de Miami.": "サーフサイドのフォーシーズンズホテル内、1930年代の歴史あるクラブの旧ボールルームにあるシャンパンバー。マイアミ屈指のシャンパンリストを誇ります。",
 "Andá al atardecer y dejate recomendar una copa por el barman.": "夕暮れどきに行き、バーテンダーにおすすめの一杯を選んでもらいましょう。",
 "Programas guiados para nadar con delfines o lobos marinos en un parque marino de los Cayos, que también tiene shows y playa en una laguna.": "フロリダキーズの海洋パークで、イルカやアシカと一緒に泳げるガイド付きプログラム。ショーやラグーンのビーチもあります。",
-"Reservá el nado con anticipación: incluye la entrada al parque, y quien no nada puede mirar desde el borde.": "スイムは早めに予約を。入園料込みで、泳がない人はプールサイドから見学できます。"
+"Reservá el nado con anticipación: incluye la entrada al parque, y quien no nada puede mirar desde el borde.": "スイムは早めに予約を。入園料込みで、泳がない人はプールサイドから見学できます。",
+"900 South Miami Avenue": "900 South Miami Avenue"
 });

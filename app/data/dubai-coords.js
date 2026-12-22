@@ -254,7 +254,7 @@ window.CITY_COORDS.dubai = {
   "jumeirah-beach-hotel": [25.14163, 55.19055],
   "jw-marriott-marquis-dubai": [25.18560, 55.25660],
   "palazzo-versace-dubai": [25.22730, 55.34192],
-  "fairmont-the-palm": [25.18361, 55.23611],
+  "fairmont-the-palm": [25.11020, 55.14121],
   "waldorf-astoria-dubai-palm-jumeirah": [25.13462, 55.15069],
   "grand-hyatt-dubai": [25.22833, 55.32750],
   "shangri-la-dubai": [25.20819, 55.27184],

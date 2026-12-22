@@ -199,7 +199,6 @@ window.CITY_EXTRA.rio = {
     "lagoa-rodrigo-de-freitas": "d/d9/Lagoa_Rodrigo_de_Freitas.jpg",
     "morro-da-urca": "3/33/Morro_da_Urca_-_Pan_de_Azucar_Rio_de_Janeiro_Brasil_-_panoramio_(98).jpg",
     "urca": "2/22/Bondinho_descendo_o_Morro_da_Urca.jpg",
-    "bar-luiz": "1/1f/Bar_Luiz.jpg",
     "casa-cave": "d/d9/Casa_cave_centro_rio.jpg",
     "feira-de-sao-cristovao": "d/d8/Mercado_by_Diego_Baravelli.jpg",
     "circo-voador": "1/17/At_Rio_de_Janeiro_2019_140.jpg",
