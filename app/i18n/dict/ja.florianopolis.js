@@ -579,5 +579,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Mirá si la consumición mínima se descuenta completa antes de pagar.": "支払う前に、最低消費額が全額差し引かれるか確認しましょう。",
 "beach club": "ビーチクラブ",
 "Spa del resort.": "リゾートのスパ。",
-"1ª Delegacia de Polícia · Centro": "1ª Delegacia de Polícia · Centro"
+"1ª Delegacia de Polícia · Centro": "1ª Delegacia de Polícia · Centro",
+"Lagoa y Este ·": "ラゴア・東部 ·",
+"Bares de playa y noche": "ビーチバーとナイトライフ"
 });

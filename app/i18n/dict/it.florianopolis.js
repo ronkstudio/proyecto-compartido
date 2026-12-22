@@ -579,5 +579,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Mirá si la consumición mínima se descuenta completa antes de pagar.": "Controlla se la consumazione minima viene detratta per intero prima di pagare.",
 "beach club": "beach club",
 "Spa del resort.": "Spa del resort.",
-"1ª Delegacia de Polícia · Centro": "1ª Delegacia de Polícia · Centro"
+"1ª Delegacia de Polícia · Centro": "1ª Delegacia de Polícia · Centro",
+"Lagoa y Este ·": "Lagoa ed Est ·",
+"Bares de playa y noche": "Bar sulla spiaggia e vita notturna"
 });

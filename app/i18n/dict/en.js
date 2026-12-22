@@ -3915,6 +3915,7 @@ window.I18N_FULL = {
 "Se paga al bajar.": "You pay when you get off.",
 "pingüinos": "penguins",
 "Resorts": "Resorts",
+"Praia de Botafogo 228, Botafogo": "Praia de Botafogo 228, Botafogo",
 "carne": "meat",
 "reserva": "booking needed",
 "clásico": "classic",

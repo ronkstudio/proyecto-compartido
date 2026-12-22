@@ -3922,6 +3922,7 @@ window.I18N_FULL = {
 "Se paga al bajar.": "Paga-se ao descer.",
 "pingüinos": "pinguins",
 "Resorts": "Resorts",
+"Praia de Botafogo 228, Botafogo": "Praia de Botafogo 228, Botafogo",
 "carne": "carne",
 "reserva": "reserva",
 "clásico": "clássico",

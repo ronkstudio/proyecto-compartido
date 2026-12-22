@@ -3915,6 +3915,7 @@ window.I18N_FULL = {
 "Se paga al bajar.": "下船时付费。",
 "pingüinos": "企鹅",
 "Resorts": "度假村",
+"Praia de Botafogo 228, Botafogo": "Praia de Botafogo 228, Botafogo",
 "carne": "肉",
 "reserva": "需预订",
 "clásico": "经典",

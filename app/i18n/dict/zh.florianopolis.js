@@ -579,5 +579,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Mirá si la consumición mínima se descuenta completa antes de pagar.": "付款前请确认最低消费是否可全额抵扣。",
 "beach club": "海滩俱乐部",
 "Spa del resort.": "度假村的水疗中心。",
-"1ª Delegacia de Polícia · Centro": "1ª Delegacia de Polícia · Centro"
+"1ª Delegacia de Polícia · Centro": "1ª Delegacia de Polícia · Centro",
+"Lagoa y Este ·": "拉戈阿及东部 ·",
+"Bares de playa y noche": "海滩酒吧与夜生活"
 });

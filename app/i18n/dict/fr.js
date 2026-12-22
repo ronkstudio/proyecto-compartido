@@ -3915,6 +3915,7 @@ window.I18N_FULL = {
 "Se paga al bajar.": "On paie en descendant.",
 "pingüinos": "manchots",
 "Resorts": "Resorts",
+"Praia de Botafogo 228, Botafogo": "Praia de Botafogo 228, Botafogo",
 "carne": "viande",
 "reserva": "sur réservation",
 "clásico": "classique",

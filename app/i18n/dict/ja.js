@@ -3915,6 +3915,7 @@ window.I18N_FULL = {
 "Se paga al bajar.": "降りるときに支払います。",
 "pingüinos": "ペンギン",
 "Resorts": "リゾート",
+"Praia de Botafogo 228, Botafogo": "Praia de Botafogo 228, Botafogo",
 "carne": "肉",
 "reserva": "要予約",
 "clásico": "定番",
