@@ -291,7 +291,7 @@
     const MINZ = 0.45, MAXZ = 9;        // relativos a cover
     let lon = 0, lat = 0, vLon = 0, vLat = 0;
     let glide = null, zoomAnim = null;
-    let focus = null, hover = null, dirty = true, started = false, lowFx = false, drawAvg = 0;
+    let focus = null, hover = null, dirty = true, started = false, lowFx = false;   // lowFx: ya no hace falta apagar nada (sin desenfoques); queda por si se necesita
     let stars = [], intro = null, route = null, pulses = [], skyWarp = 1, raf = 0, vivo = true;
     let fxDirty = true, fxLast = 0, focoLast = 0, focoPend = false, seMovia = false, mouse = null, relayout = false, vista = "";
     const trip = { origin: null, guessed: false, dest: null, phase: "elegir" };
@@ -641,7 +641,6 @@
       }
     }
     function draw(enMovimiento) {
-      const t0 = performance.now();
       applyView();
       proyectar(enMovimiento);
       sphereTop = proj.translate()[1] + rawTop * proj.scale();
@@ -650,9 +649,6 @@
       drawGlobe();
       for (const c of CONTS.slice().sort((a, b) => (a.glow + a.hov * 0.01) - (b.glow + b.hov * 0.01))) drawCont(c);
       ctx.strokeStyle = "rgba(200,222,255,0.6)"; ctx.lineWidth = 1.2; ctx.stroke(capa.sphere);
-      const ms = performance.now() - t0;
-      drawAvg = drawAvg ? drawAvg * 0.9 + ms * 0.1 : ms;
-      lowFx = drawAvg > 18;   // en celulares lentos se apaga el brillo más ancho (vuelve si mejora)
     }
     function drawFx(now) {
       fxLast = now;
@@ -1094,8 +1090,9 @@
         if (Math.abs(gl - c.glow) > 0.0005 || Math.abs(hv - c.hov) > 0.0005 || Math.abs(c.kv) > 0.0005 || Math.abs(target - c.k) > 0.0005) dirty = true;
         c.glow = gl; c.hov = hv;
       }
+      const redibujo = dirty;
       if (dirty) { draw(anim); dirty = false; fxDirty = true; }
-      drawSky(now, moved);
+      drawSky(now, moved || (reduced && redibujo));   // sin animaciones, el cielo se dibuja solo cuando cambia algo
       // la capa de arriba (ruta, ciudades, pulsos) late sola, a unos 30 cuadros por segundo si el globo está quieto
       if (fxDirty || route || pulses.length || (!reduced && now - fxLast > 33)) { fxDirty = false; drawFx(now); }
     }

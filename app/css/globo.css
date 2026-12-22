@@ -193,7 +193,7 @@ html.globo-llega body::after {
 
 @media (max-height: 640px) { .globo-sub { display: none; } .globo-dest { grid-template-rows: auto; } }
 @media (prefers-reduced-motion: reduce) {
-  .globo, .globo-map, .globo-fx, .globo-hero, .globo-panel { transition: none; }
+  .globo, .globo-map, .globo-fx, .globo-hero, .globo-panel, .globo-hero.out, .globo-panel.out { transition: none; }
   .globo-flash.go, .globo-stage.shake, html.globo-llega body::after { animation: none; }
   html.globo-llega body::after { opacity: 0; }
 }
