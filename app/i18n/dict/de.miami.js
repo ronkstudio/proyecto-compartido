@@ -546,7 +546,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Salidas al arrecife de coral desde Key Largo.": "Ausfahrten zum Korallenriff ab Key Largo.",
 "Usá protector solar que no dañe el coral.": "Verwende Sonnenschutz, der die Korallen nicht schädigt.",
 "Cancha de golf en Miami Beach.": "Golfplatz in Miami Beach.",
-"Reservá el turno con anticipación.": "Reserviere die Startzeit im Voraus.",
 "Cancha de golf pública en Key Biscayne.": "Öffentlicher Golfplatz auf Key Biscayne.",
 "La cancha del hotel Biltmore, en Coral Gables.": "Der Golfplatz des Hotels Biltmore in Coral Gables.",
 "Canchas de tenis para alquilar en South Beach.": "Tennisplätze zum Mieten in South Beach.",
@@ -606,5 +605,9 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un teatro íntimo con espectáculos en vivo, dentro del hotel Faena.": "Ein intimes Theater mit Live-Shows im Hotel Faena.",
 "Reservá con tiempo y mirá cómo hay que ir vestido.": "Früh buchen und auf den Dresscode achten.",
 "Bahía de Biscayne": "Biscayne Bay",
-"2555 Ponce de Leon Boulevard, Coral Gables": "2555 Ponce de Leon Boulevard, Coral Gables"
+"2555 Ponce de Leon Boulevard, Coral Gables": "2555 Ponce de Leon Boulevard, Coral Gables",
+"Bar de champán en el antiguo salón de baile del club histórico de los años treinta, dentro del hotel Four Seasons de Surfside, con una de las cartas de champán más grandes de Miami.": "Eine Champagnerbar im ehemaligen Ballsaal des historischen Clubs aus den 1930er-Jahren im Four Seasons Hotel in Surfside, mit einer der größten Champagnerkarten Miamis.",
+"Andá al atardecer y dejate recomendar una copa por el barman.": "Komm zum Sonnenuntergang und lass dir vom Barkeeper ein Glas empfehlen.",
+"Programas guiados para nadar con delfines o lobos marinos en un parque marino de los Cayos, que también tiene shows y playa en una laguna.": "Geführte Programme zum Schwimmen mit Delfinen oder Seelöwen in einem Meerespark auf den Keys, der auch Shows und einen Lagunenstrand bietet.",
+"Reservá el nado con anticipación: incluye la entrada al parque, y quien no nada puede mirar desde el borde.": "Buch das Schwimmen im Voraus: Der Parkeintritt ist inbegriffen, und wer nicht schwimmt, kann vom Beckenrand aus zuschauen."
 });

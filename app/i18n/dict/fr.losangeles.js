@@ -644,5 +644,14 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Estudios, estrellas y museo del cine. Tocá cada parada para ver el detalle.": "Studios, étoiles et musée du cinéma. Touchez chaque étape pour voir le détail.",
 "Del Mar": "Del Mar",
 "Wilshire/La Cienega": "Wilshire/La Cienega",
-"Wilshire/La Brea": "Wilshire/La Brea"
+"Wilshire/La Brea": "Wilshire/La Brea",
+"Bar y restaurante con paredes de nogal y pianista, en el antiguo departamento de Bugsy Siegel dentro del hotel art déco Sunset Tower.": "Un bar-restaurant aux murs de noyer, avec pianiste, dans l'ancien appartement de Bugsy Siegel à l'intérieur de l'hôtel Art déco Sunset Tower.",
+"No se admiten bermudas, gorras ni ojotas, y no se sacan fotos.": "Shorts, casquettes et tongs sont interdits, et les photos aussi.",
+"El legendario bar y restaurante del Beverly Hills Hotel, con reservados verdes sobre fondo rosado.": "Le légendaire bar-restaurant du Beverly Hills Hotel, avec ses banquettes vertes sur fond rose.",
+"Reservá con tiempo, sobre todo los fines de semana.": "Réservez tôt, surtout le week-end.",
+"Dos campos de golf diseñados por Tom Fazio con vista al Pacífico, en Newport Coast.": "Deux parcours de golf dessinés par Tom Fazio avec vue sur le Pacifique, à Newport Coast.",
+"Un campo de golf público sobre los acantilados de Palos Verdes, con vista al Pacífico desde todos los hoyos.": "Un parcours de golf public sur les falaises de Palos Verdes, avec vue sur le Pacifique depuis chaque trou.",
+"Reservá el turno en la web oficial del club.": "Réservez votre départ sur le site officiel du club.",
+"Cena con espectáculo de caballeros, justas y caballos dentro de un castillo.": "Un dîner-spectacle avec chevaliers, joutes et chevaux dans un château.",
+"Reservá antes: algunas funciones se agotan.": "Réservez à l'avance : certaines séances affichent complet."
 });

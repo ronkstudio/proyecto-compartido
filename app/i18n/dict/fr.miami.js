@@ -546,7 +546,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Salidas al arrecife de coral desde Key Largo.": "Sorties vers le récif corallien depuis Key Largo.",
 "Usá protector solar que no dañe el coral.": "Utilisez une crème solaire qui n'abîme pas le corail.",
 "Cancha de golf en Miami Beach.": "Terrain de golf à Miami Beach.",
-"Reservá el turno con anticipación.": "Réservez votre créneau à l'avance.",
 "Cancha de golf pública en Key Biscayne.": "Golf public à Key Biscayne.",
 "La cancha del hotel Biltmore, en Coral Gables.": "Le golf de l'hôtel Biltmore, à Coral Gables.",
 "Canchas de tenis para alquilar en South Beach.": "Courts de tennis à louer à South Beach.",
@@ -606,5 +605,9 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un teatro íntimo con espectáculos en vivo, dentro del hotel Faena.": "Un théâtre intime avec des spectacles en direct, dans l'hôtel Faena.",
 "Reservá con tiempo y mirá cómo hay que ir vestido.": "Réservez à l'avance et vérifiez la tenue exigée.",
 "Bahía de Biscayne": "Baie de Biscayne",
-"2555 Ponce de Leon Boulevard, Coral Gables": "2555 Ponce de Leon Boulevard, Coral Gables"
+"2555 Ponce de Leon Boulevard, Coral Gables": "2555 Ponce de Leon Boulevard, Coral Gables",
+"Bar de champán en el antiguo salón de baile del club histórico de los años treinta, dentro del hotel Four Seasons de Surfside, con una de las cartas de champán más grandes de Miami.": "Un bar à champagne dans l'ancienne salle de bal du club historique des années 1930, au sein de l'hôtel Four Seasons de Surfside, avec l'une des plus grandes cartes de champagnes de Miami.",
+"Andá al atardecer y dejate recomendar una copa por el barman.": "Venez au coucher du soleil et laissez le barman vous conseiller une coupe.",
+"Programas guiados para nadar con delfines o lobos marinos en un parque marino de los Cayos, que también tiene shows y playa en una laguna.": "Des programmes encadrés pour nager avec des dauphins ou des otaries dans un parc marin des Keys, qui propose aussi des spectacles et une plage sur un lagon.",
+"Reservá el nado con anticipación: incluye la entrada al parque, y quien no nada puede mirar desde el borde.": "Réservez la nage à l'avance : elle inclut l'entrée au parc, et ceux qui ne nagent pas peuvent regarder depuis le bord."
 });

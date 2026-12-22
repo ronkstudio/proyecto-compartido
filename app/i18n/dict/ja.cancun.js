@@ -546,5 +546,9 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El Embarcadero": "エル・エンバルカデロ",
 "Turismo (Playa del Carmen)": "観光案内（プラヤ・デル・カルメン）",
 "Policía turística (Playa del Carmen)": "観光警察（プラヤ・デル・カルメン）",
-"Tres días de playa, ruinas mayas e isla. Tocá cada parada para ver el detalle.": "ビーチ、マヤ遺跡、島をめぐる3日間。各スポットをタップすると詳細が見られます。"
+"Tres días de playa, ruinas mayas e isla. Tocá cada parada para ver el detalle.": "ビーチ、マヤ遺跡、島をめぐる3日間。各スポットをタップすると詳細が見られます。",
+"Bar de varios pisos en la zona de fiesta, con DJ, mucho baile y filas de conga entre la gente.": "パーティーエリアにある数フロアのバー。DJがいて、みんなで踊り、人混みの中をコンガの列が練り歩きます。",
+"Andá con ganas de bailar: la conga arranca cuando el bar se llena.": "踊る気満々で行きましょう。店が混んでくるとコンガが始まります。",
+"Parque de aventura en la selva con tirolesas, vehículos anfibios, balsas por cavernas y nado en un río subterráneo, con buffet incluido.": "ジャングルのアドベンチャーパーク。ジップライン、水陸両用車、洞窟いかだ、地底川での遊泳があり、ビュッフェ付きです。",
+"Comprá antes en la web oficial y llevá ropa que se pueda mojar.": "公式サイトで事前に購入し、濡れてもいい服を持っていきましょう。"
 });

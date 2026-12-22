@@ -24,3 +24,7 @@ Leídas el 5/12/2026.
 ## Quedó sin completar (no se encontró con fuente suficiente)
 - Opciones por precio: noche $$$$ (hay 2), entretenimiento $$$$ (2) y excursiones $$$$ (2). Se buscó en las guías de Wikivoyage de Miami, Miami Beach, los Cayos (Key Largo, Islamorada, Key West), Fort Lauderdale y Everglades, y en Wikipedia.
 - Sin datos de dieta ni premios.
+
+## Más opciones por precio (tarjeta #404, 15/12/2026)
+- Champagne Bar de The Surf Club: https://www.townofsurfsidefl.gov/departments-services/visit-surfside/food-and-beverage/the-champagne-bar-at-the-surf-club (nombre "Champagne Bar at The Surf Club", 9011 Collins Avenue, en el antiguo salón de baile del club de los años treinta, la mayor selección de champanes de Miami) ; coordenadas: Nominatim (Four Seasons Hotel at The Surf Club, 9011 Collins Avenue)
+- Nado con delfines en Theater of the Sea: https://theaterofthesea.com/ (abierto todo el año, 84721 Overseas Hwy, Islamorada; programas de nado con delfines y lobos marinos que incluyen la entrada general; los acompañantes miran desde el borde; shows y playa en la laguna) ; coordenadas: Nominatim (Theater of the Sea, 84721 Overseas Highway)

@@ -213,5 +213,8 @@ window.CITY_COORDS.florencia = {
   "la-specola": [43.76458, 11.24712],
   "autodromo-del-mugello": [43.99938, 11.37236],
   "visarno-arena": [43.78175, 11.22102],
-  "teatro-puccini": [43.78621, 11.22539]
+  "teatro-puccini": [43.78621, 11.22539],
+  "grotta-giusti": [43.8656434, 10.8291419],
+  "hidron": [43.8201416, 11.1206976],
+  "golf-club-le-pavoniere": [43.8394835, 11.0538472]
 };
