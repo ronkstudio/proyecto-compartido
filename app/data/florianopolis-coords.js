@@ -161,5 +161,15 @@ window.CITY_COORDS.florianopolis = {
   "cine-en-villa-romana-shopping": [-27.59009, -48.51497],
   "kitesurf-en-la-lagoa-da-conceicao": [-27.56972, -48.45158],
   "surf-en-praia-da-joaquina": [-27.63447, -48.45320],
-  "windsurf-en-la-lagoa-da-conceicao": [-27.56972, -48.45158]
+  "windsurf-en-la-lagoa-da-conceicao": [-27.56972, -48.45158],
+  "trilha-da-boa-vista": [-27.58470, -48.42483],
+  "parapente-en-la-rampa-de-voo-livre": [-27.59146, -48.47161],
+  "pier-54": [-27.58685, -48.55343],
+  "restaurante-canto-azul": [-27.59337, -48.55554],
+  "mein-haus-churrascaria": [-27.59088, -48.61018],
+  "patio-floriparadise": [-27.43383, -48.45612],
+  "submarino-hostel": [-27.59826, -48.46441],
+  "hostel-way2go": [-27.60341, -48.46365],
+  "el-divino-beach": [-27.44030, -48.50270],
+  "pacha-florianopolis": [-27.44030, -48.50270]
 };
