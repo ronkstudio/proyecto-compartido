@@ -1835,3 +1835,43 @@
   }
 }
 :root[data-ciudad="florianopolis"] { font-synthesis: none; }
+
+/* Punta Cana (tarjeta #426): el turquesa del Caribe, la arena blanca, el verde de las palmeras y el coral de los atardeceres. */
+:root[data-ciudad="puntacana"] {
+  --accent: #007a80;
+  --accent-ink: #ffffff;
+  --bg: #f6faf8;
+  --brand: #063c42;
+  --hero-bg: linear-gradient(170deg, #04323a 0%, #08585f 50%, #0c7078 82%, #a8452f 100%);
+  --hero-glow: radial-gradient(circle, rgba(255, 224, 178, .38), rgba(255, 224, 178, 0) 66%);
+  --hero-motif: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='28' viewBox='0 0 44 28' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M0 20q11-18 22 0M22 20q11-18 22 0'/%3E%3C/svg%3E");
+  --hero-motif-op: .1;
+  --hero-motif-size: 44px 28px;
+  --hero-shadow: rgba(6, 60, 66, .3);
+  --ink: #10292b;
+  --ink-2: #324b4d;
+  --ink-3: #566e70;
+  --line: #d6e6e3;
+  --radius: 20px;
+  --serif: "Fredoka", "Trebuchet MS", sans-serif;
+  --shadow: 0 6px 18px rgba(6, 60, 66, .12);
+  --sun: #f2a27c;
+  --sun-ink: #3a1a0e;
+  --surface: #ffffff;
+  --surface-2: #e3f2ef;
+}
+@media (prefers-color-scheme: dark) {
+  :root[data-ciudad="puntacana"] {
+    --accent: #5fdcd2;
+    --accent-ink: #04302f;
+    --bg: #09191b;
+    --brand: #041213;
+    --ink: #e8f4f2;
+    --ink-2: #bfd5d2;
+    --ink-3: #94adaa;
+    --line: #20393b;
+    --surface: #102426;
+    --surface-2: #183336;
+  }
+}
+:root[data-ciudad="puntacana"] { font-synthesis: none; }
