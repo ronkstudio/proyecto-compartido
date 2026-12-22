@@ -92,5 +92,7 @@ window.GUIA_CIUDADES = [
   { id: "osaka", name: "Osaka", country: "Japón", flag: "🇯🇵", letra: "Dela+Gothic+One",
     files: ["osaka", "osaka-coords", "osaka-extra", "osaka-zones", "osaka-lugares", "osaka-hoy", "osaka-local"] },
   { id: "sanpablo", name: "San Pablo", country: "Brasil", flag: "🇧🇷", letra: "Archivo+Black",
-    files: ["sanpablo", "sanpablo-coords", "sanpablo-extra", "sanpablo-zones", "sanpablo-lugares", "sanpablo-hoy", "sanpablo-local"] }
+    files: ["sanpablo", "sanpablo-coords", "sanpablo-extra", "sanpablo-zones", "sanpablo-lugares", "sanpablo-hoy", "sanpablo-local"] },
+  { id: "florianopolis", name: "Florianópolis", country: "Brasil", flag: "🇧🇷", letra: "Quicksand:wght@600;700",
+    files: ["florianopolis", "florianopolis-coords", "florianopolis-extra", "florianopolis-zones", "florianopolis-lugares", "florianopolis-hoy", "florianopolis-local"] }
 ];
