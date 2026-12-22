@@ -135,10 +135,20 @@ window.CITY_EXTRA.puntacana = {
     ] }
   ],
 
-  /* Fotos: de Wikimedia Commons con licencia libre (ver docs/fuentes-puntacana.md). Todavía sin cargar. */
+  /* Fotos: de Wikimedia Commons con licencia libre (ver docs/fuentes-puntacana.md). Solo las que se encontraron con ubicación y nombre coincidente. */
   stations: {
     "Terminales": [["Aeropuerto Internacional de Punta Cana", 18.5706, -68.3665]]
   },
   photos: {
+    "playa-arena-gorda": "2/2a/Playa_arena_gorda_La_Sabana_Vargas_2.JPG",
+    "playa-macao": "7/7c/Playa_Macao_Dominican_Republic.jpg",
+    "basilica-de-nuestra-senora-de-la-altagracia-higuey": "e/e3/BasílicaHigüey.jpg",
+    "altos-de-chavon": "e/ec/Dominicana-Altos_de_Chavon.jpg",
+    "catedral-primada-de-america": "2/25/Dominikanische_Republik_Santo_Domingo_Basilica_Catedral_Menor_de_Santa_Maria_02.jpg",
+    "alcazar-de-colon": "8/8f/Santo_Domingo_-_Alcazar_de_Colon_02.JPG",
+    "fortaleza-ozama": "a/ad/Fortaleza_Ozama_RD_11_2017_6493.jpg",
+    "los-tres-ojos": "a/a7/LosTresOjos.JPG",
+    "cueva-de-las-maravillas": "a/ae/Cuevas_de_las_Maravillas.jpg",
+    "club-med-punta-cana": "4/48/Club_Med_(Punta_Cana).jpg",
   }
 };
