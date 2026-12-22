@@ -556,5 +556,11 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Mirá la programación y las puertas de entrada.": "プログラムと入場ゲートを確認しましょう。",
 "Sala dedicada sobre todo a espectáculos cómicos y de sátira.": "主にコメディや風刺の公演を行うホール。",
 "Tranvía de Florencia": "フィレンツェのトラム",
-"La Marmora Orto Botanico": "La Marmora Orto Botanico"
+"La Marmora Orto Botanico": "La Marmora Orto Botanico",
+"Spa termal de Monsummano Terme con una gruta natural de vapor, un lago subterráneo tibio y una pileta termal al aire libre.": "モンスンマーノ・テルメの温泉スパ。天然の蒸気洞窟、温かい地底湖、屋外の温泉プールがあります。",
+"La entrada a la pileta termal no incluye la gruta: reservá aparte el baño de vapor.": "温泉プールの入場券に洞窟は含まれません。蒸気浴は別途予約しましょう。",
+"Un gran centro deportivo en Campi Bisenzio, con piletas, un parque acuático cubierto y otro al aire libre en verano.": "カンピ・ビゼンツィオの大型スポーツセンター。プールと屋内ウォーターパークがあり、夏は屋外ウォーターパークも開きます。",
+"Mirá en la web qué parque acuático está abierto según la temporada.": "季節によってどちらのウォーターパークが営業しているか、公式サイトで確認しましょう。",
+"Campo de golf de dieciocho hoyos diseñado por Arnold Palmer, en una antigua finca de los Medici cerca de Prato.": "アーノルド・パーマー設計の18ホールのゴルフコース。プラート近郊、かつてのメディチ家の領地にあります。",
+"Reservá la salida y preguntá si están habilitados los dieciocho hoyos.": "スタート時間を予約し、18ホールすべてがプレーできるか確認しましょう。"
 });

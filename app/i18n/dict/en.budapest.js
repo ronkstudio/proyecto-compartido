@@ -645,5 +645,21 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Es de diciembre.": "December only.",
 "Calles tranquilas y miradores iluminados sobre Pest.": "Quiet streets and lit-up viewpoints over Pest.",
 "Subí en bus o a pie.": "Go up by bus or on foot.",
-"Bares en ruinas y noche": "Ruin bars and nightlife"
+"Bares en ruinas y noche": "Ruin bars and nightlife",
+"Una caminata de media jornada con guía por mercados, puestos y bodegas para probar comida y vinos húngaros.": "A guided half-day walk through markets, stalls and wine bars to taste Hungarian food and wines.",
+"Andá con hambre: son muchas paradas de degustación.": "Go hungry: there are lots of tasting stops.",
+"Una cena a la luz de las velas con música en vivo, a bordo de un barco vidriado que recorre el Danubio.": "A candlelit dinner with live music aboard a glass-roofed boat cruising the Danube.",
+"De noche se ven el Parlamento y los puentes iluminados.": "At night you see the Parliament and the bridges lit up.",
+"Vuelos panorámicos en helicóptero sobre el Parlamento, el Castillo y el Danubio.": "Scenic helicopter flights over the Parliament, the Castle and the Danube.",
+"Depende del clima: dejá algún día de margen.": "It depends on the weather: leave a spare day.",
+"Un pueblo junto a un brazo del Danubio, con la única iglesia ortodoxa serbia de estilo gótico del país y el palacio barroco de Eugenio de Saboya.": "A town on an arm of the Danube, with the country's only Gothic-style Serbian Orthodox church and the baroque mansion of Prince Eugene of Savoy.",
+"Se llega en tren suburbano desde Vágóhíd.": "You get there by suburban train from Vágóhíd.",
+"Un pueblo al oeste de la ciudad con las ruinas de una gran iglesia medieval.": "A village west of the city with the ruins of a large medieval church.",
+"Se llega en bus desde Széll Kálmán tér.": "You get there by bus from Széll Kálmán tér.",
+"Un castillo romántico con parque a la inglesa y un pequeño museo dedicado a Beethoven.": "A romantic castle with an English-style park and a small museum devoted to Beethoven.",
+"En verano hay conciertos de Beethoven al aire libre en el parque.": "In summer there are open-air Beethoven concerts in the park.",
+"El autódromo donde se corre el Gran Premio de Hungría de Fórmula 1.": "The racetrack that hosts the Formula 1 Hungarian Grand Prix.",
+"Para el fin de semana de la carrera, comprá la entrada con mucha anticipación.": "For race weekend, buy your ticket well in advance.",
+"Un campo de golf de 18 hoyos en un valle con lagos y bosques, al oeste de la ciudad.": "An 18-hole golf course in a valley with lakes and woods, west of the city.",
+"Se puede jugar sin ser socio, pero conviene reservar el turno.": "You can play without being a member, but it's best to book a tee time."
 });

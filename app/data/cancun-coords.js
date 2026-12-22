@@ -206,5 +206,7 @@ window.CITY_COORDS.cancun = {
   "parque-la-ceiba": [20.62788, -87.08723],
   "jardin-principal-de-puerto-morelos": [20.84782, -86.87610],
   "parque-de-la-fuente-glorieta-de-las-americas": [21.14665, -86.82125],
-  "parque-ecologico-ombligo-verde": [21.15811, -86.84177]
+  "parque-ecologico-ombligo-verde": [21.15811, -86.84177],
+  "congo-bar": [21.1333311, -86.7471176],
+  "xplor": [20.5938187, -87.1224711]
 };

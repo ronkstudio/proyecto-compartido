@@ -546,7 +546,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Salidas al arrecife de coral desde Key Largo.": "Key Largo から出るサンゴ礁ツアー。",
 "Usá protector solar que no dañe el coral.": "サンゴに害のない日焼け止めを使いましょう。",
 "Cancha de golf en Miami Beach.": "Miami Beach のゴルフ場。",
-"Reservá el turno con anticipación.": "スタート時間は早めに予約を。",
 "Cancha de golf pública en Key Biscayne.": "Key Biscayne の公共ゴルフ場。",
 "La cancha del hotel Biltmore, en Coral Gables.": "Coral Gables の Biltmore ホテルのゴルフコース。",
 "Canchas de tenis para alquilar en South Beach.": "South Beach のレンタルテニスコート。",
@@ -606,5 +605,9 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un teatro íntimo con espectáculos en vivo, dentro del hotel Faena.": "ホテル・ファエナ内の、ライブ公演を行う小劇場。",
 "Reservá con tiempo y mirá cómo hay que ir vestido.": "早めに予約し、服装の決まりを確認しましょう。",
 "Bahía de Biscayne": "ビスケーン湾",
-"2555 Ponce de Leon Boulevard, Coral Gables": "2555 Ponce de Leon Boulevard, Coral Gables"
+"2555 Ponce de Leon Boulevard, Coral Gables": "2555 Ponce de Leon Boulevard, Coral Gables",
+"Bar de champán en el antiguo salón de baile del club histórico de los años treinta, dentro del hotel Four Seasons de Surfside, con una de las cartas de champán más grandes de Miami.": "サーフサイドのフォーシーズンズホテル内、1930年代の歴史あるクラブの旧ボールルームにあるシャンパンバー。マイアミ屈指のシャンパンリストを誇ります。",
+"Andá al atardecer y dejate recomendar una copa por el barman.": "夕暮れどきに行き、バーテンダーにおすすめの一杯を選んでもらいましょう。",
+"Programas guiados para nadar con delfines o lobos marinos en un parque marino de los Cayos, que también tiene shows y playa en una laguna.": "フロリダキーズの海洋パークで、イルカやアシカと一緒に泳げるガイド付きプログラム。ショーやラグーンのビーチもあります。",
+"Reservá el nado con anticipación: incluye la entrada al parque, y quien no nada puede mirar desde el borde.": "スイムは早めに予約を。入園料込みで、泳がない人はプールサイドから見学できます。"
 });

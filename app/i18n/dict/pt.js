@@ -3424,6 +3424,7 @@ window.I18N_FULL = {
 "Golf y tenis": "Golfe e tênis",
 "Comprá ahí lo de playa.": "Compre lá as coisas para a praia.",
 "Sirve para armar un picnic.": "Serve para montar um piquenique.",
+"Reservá el turno con anticipación.": "Reserve o horário com antecedência.",
 "Shanghái": "Xangai",
 "El oeste": "O oeste",
 "Muchos museos cierran los lunes.": "Muitos museus fecham às segundas.",

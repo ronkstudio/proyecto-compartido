@@ -3417,6 +3417,7 @@ window.I18N_FULL = {
 "Golf y tenis": "ゴルフとテニス",
 "Comprá ahí lo de playa.": "ビーチ用品はそこで買いましょう。",
 "Sirve para armar un picnic.": "ピクニックの買い出しに便利。",
+"Reservá el turno con anticipación.": "ティータイムは早めに予約しよう。",
 "Shanghái": "上海",
 "El oeste": "市の西部",
 "Muchos museos cierran los lunes.": "多くの博物館は月曜休館です。",

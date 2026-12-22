@@ -546,7 +546,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Salidas al arrecife de coral desde Key Largo.": "Saídas para o recife de coral a partir de Key Largo.",
 "Usá protector solar que no dañe el coral.": "Use protetor solar que não prejudique os corais.",
 "Cancha de golf en Miami Beach.": "Campo de golfe em Miami Beach.",
-"Reservá el turno con anticipación.": "Reserve o horário com antecedência.",
 "Cancha de golf pública en Key Biscayne.": "Campo de golfe público em Key Biscayne.",
 "La cancha del hotel Biltmore, en Coral Gables.": "O campo do hotel Biltmore, em Coral Gables.",
 "Canchas de tenis para alquilar en South Beach.": "Quadras de tênis para alugar em South Beach.",
@@ -606,5 +605,9 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un teatro íntimo con espectáculos en vivo, dentro del hotel Faena.": "Um teatro intimista com espetáculos ao vivo, dentro do hotel Faena.",
 "Reservá con tiempo y mirá cómo hay que ir vestido.": "Reserve com antecedência e veja o traje exigido.",
 "Bahía de Biscayne": "Baía de Biscayne",
-"2555 Ponce de Leon Boulevard, Coral Gables": "2555 Ponce de Leon Boulevard, Coral Gables"
+"2555 Ponce de Leon Boulevard, Coral Gables": "2555 Ponce de Leon Boulevard, Coral Gables",
+"Bar de champán en el antiguo salón de baile del club histórico de los años treinta, dentro del hotel Four Seasons de Surfside, con una de las cartas de champán más grandes de Miami.": "Bar de champanhe no antigo salão de baile do histórico clube dos anos 1930, dentro do hotel Four Seasons de Surfside, com uma das maiores cartas de champanhe de Miami.",
+"Andá al atardecer y dejate recomendar una copa por el barman.": "Vá ao entardecer e deixe o barman recomendar uma taça.",
+"Programas guiados para nadar con delfines o lobos marinos en un parque marino de los Cayos, que también tiene shows y playa en una laguna.": "Programas guiados para nadar com golfinhos ou leões-marinhos num parque marinho das Keys, que também tem shows e praia numa lagoa.",
+"Reservá el nado con anticipación: incluye la entrada al parque, y quien no nada puede mirar desde el borde.": "Reserve o nado com antecedência: inclui a entrada no parque, e quem não nada pode assistir da borda."
 });

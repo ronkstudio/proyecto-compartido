@@ -224,5 +224,13 @@ window.CITY_COORDS.budapest = {
   "fuente-musical-de-la-isla-margarita": [47.51879, 19.04482],
   "gran-plaza-de-juegos-de-varosliget": [47.51487, 19.08437],
   "mercado-navideno-de-vorosmarty": [47.49708, 19.05038],
-  "paseo-nocturno-por-el-barrio-del-castillo": [47.50184, 19.03344]
+  "paseo-nocturno-por-el-barrio-del-castillo": [47.50184, 19.03344],
+  "caminata-gastronomica-de-taste-hungary": [47.48667, 19.05889],
+  "crucero-con-cena-de-legenda": [47.49558, 19.04829],
+  "budapest-flyride": [47.45083, 18.98056],
+  "rackeve": [47.13116, 18.94747],
+  "zsambek": [47.55018, 18.71488],
+  "castillo-brunszvik-de-martonvasar": [47.31607, 18.78538],
+  "hungaroring": [47.58222, 19.25111],
+  "botaniq-mariavolgyi-golf-klub": [47.42650, 18.62714]
 };

@@ -645,5 +645,21 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Es de diciembre.": "12月限定。",
 "Calles tranquilas y miradores iluminados sobre Pest.": "静かな通りと、ペストを望むライトアップされた展望台。",
 "Subí en bus o a pie.": "バスか徒歩で上ろう。",
-"Bares en ruinas y noche": "廃墟バーとナイトライフ"
+"Bares en ruinas y noche": "廃墟バーとナイトライフ",
+"Una caminata de media jornada con guía por mercados, puestos y bodegas para probar comida y vinos húngaros.": "市場や屋台、ワインバーを巡り、ハンガリー料理とワインを味わう半日のガイド付き散策。",
+"Andá con hambre: son muchas paradas de degustación.": "試食ポイントが多いので、お腹をすかせて行こう。",
+"Una cena a la luz de las velas con música en vivo, a bordo de un barco vidriado que recorre el Danubio.": "ガラス張りの船でドナウ川を巡りながら、生演奏とともに楽しむキャンドルディナー。",
+"De noche se ven el Parlamento y los puentes iluminados.": "夜はライトアップされた国会議事堂や橋が見える。",
+"Vuelos panorámicos en helicóptero sobre el Parlamento, el Castillo y el Danubio.": "国会議事堂、王宮、ドナウ川の上空を飛ぶヘリコプター遊覧飛行。",
+"Depende del clima: dejá algún día de margen.": "天候次第なので、予備日を取っておこう。",
+"Un pueblo junto a un brazo del Danubio, con la única iglesia ortodoxa serbia de estilo gótico del país y el palacio barroco de Eugenio de Saboya.": "ドナウ川の支流沿いの町。国内唯一のゴシック様式のセルビア正教会と、サヴォイア公オイゲンのバロック様式の館がある。",
+"Se llega en tren suburbano desde Vágóhíd.": "ヴァーゴーヒード駅から郊外電車で行ける。",
+"Un pueblo al oeste de la ciudad con las ruinas de una gran iglesia medieval.": "市の西にある町で、中世の大きな教会の廃墟が残る。",
+"Se llega en bus desde Széll Kálmán tér.": "セール・カールマーン広場からバスで行ける。",
+"Un castillo romántico con parque a la inglesa y un pequeño museo dedicado a Beethoven.": "イギリス式庭園とベートーヴェンの小さな記念館がある、ロマン主義様式の城。",
+"En verano hay conciertos de Beethoven al aire libre en el parque.": "夏には庭園でベートーヴェンの野外コンサートが開かれる。",
+"El autódromo donde se corre el Gran Premio de Hungría de Fórmula 1.": "F1ハンガリーグランプリが開かれるサーキット。",
+"Para el fin de semana de la carrera, comprá la entrada con mucha anticipación.": "レースの週末はかなり早めにチケットを買おう。",
+"Un campo de golf de 18 hoyos en un valle con lagos y bosques, al oeste de la ciudad.": "市の西、湖と森のある谷に広がる18ホールのゴルフコース。",
+"Se puede jugar sin ser socio, pero conviene reservar el turno.": "会員でなくてもプレーできるが、ティータイムは予約しておこう。"
 });

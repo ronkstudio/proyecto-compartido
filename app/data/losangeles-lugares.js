@@ -250,7 +250,13 @@
     ["compras", "Supermercados", "Whole Foods Market de Venice", "Venice y Marina del Rey", "225 Lincoln Boulevard", 1, "Supermercado con productos frescos sobre Lincoln.", "Tiene mesas para comer.", ["supermercado"]],
     ["compras", "Supermercados", "Trader Joe's de West Hollywood", "Beverly Hills y West Hollywood", "8000 West Sunset Boulevard", 1, "Supermercado en el Sunset Strip.", "Estacionar cuesta en horas pico.", ["supermercado"]],
     ["compras", "Supermercados", "Trader Joe's de Westwood", "Westside y Westwood", "1000 Glendon Avenue", 1, "Supermercado junto al campus de la UCLA.", "Se llega caminando desde Westwood Village.", ["supermercado"]],
-    ["compras", "Supermercados", "Vons de Sunset en Los Feliz", "Griffith y Silver Lake", "4520 West Sunset Boulevard", 1, "Supermercado de cadena sobre Sunset Boulevard.", "Útil para quien alquila un departamento.", ["supermercado"]]
+    ["compras", "Supermercados", "Vons de Sunset en Los Feliz", "Griffith y Silver Lake", "4520 West Sunset Boulevard", 1, "Supermercado de cadena sobre Sunset Boulevard.", "Útil para quien alquila un departamento.", ["supermercado"]],
+    /* Más opciones por nivel de precio (tarjeta #404, fuentes en docs/fuentes-losangeles.md) */
+    ["noche", "Bares", "Tower Bar", "Beverly Hills y West Hollywood", "8358 Sunset Boulevard", 4, "Bar y restaurante con paredes de nogal y pianista, en el antiguo departamento de Bugsy Siegel dentro del hotel art déco Sunset Tower.", "No se admiten bermudas, gorras ni ojotas, y no se sacan fotos.", ["hotel","tragos","art déco"]],
+    ["noche", "Bares", "Polo Lounge", "Beverly Hills y West Hollywood", "9641 Sunset Boulevard", 4, "El legendario bar y restaurante del Beverly Hills Hotel, con reservados verdes sobre fondo rosado.", "Reservá con tiempo, sobre todo los fines de semana.", ["hotel","clásico","lujo"]],
+    ["deporte", "Golf y tenis", "Pelican Hill Golf Club", "Fuera de Los Ángeles", "22701 Pelican Hill Road South", 4, "Dos campos de golf diseñados por Tom Fazio con vista al Pacífico, en Newport Coast.", "Reservá el turno con anticipación.", ["golf","costa","lujo"]],
+    ["deporte", "Golf y tenis", "Trump National Golf Club Los Angeles", "Fuera de Los Ángeles", "One Trump National Drive", 4, "Un campo de golf público sobre los acantilados de Palos Verdes, con vista al Pacífico desde todos los hoyos.", "Reservá el turno en la web oficial del club.", ["golf","costa","mar"]],
+    ["ocio", "Con chicos", "Medieval Times Buena Park", "Fuera de Los Ángeles", "7662 Beach Boulevard", 4, "Cena con espectáculo de caballeros, justas y caballos dentro de un castillo.", "Reservá antes: algunas funciones se agotan.", ["chicos","cena"]]
   ];
 
   /* Barrios que se ofrecen en el filtro de Explorar. */

@@ -645,5 +645,21 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Es de diciembre.": "En décembre uniquement.",
 "Calles tranquilas y miradores iluminados sobre Pest.": "Rues calmes et belvédères illuminés dominant Pest.",
 "Subí en bus o a pie.": "Montez en bus ou à pied.",
-"Bares en ruinas y noche": "Ruin bars et vie nocturne"
+"Bares en ruinas y noche": "Ruin bars et vie nocturne",
+"Una caminata de media jornada con guía por mercados, puestos y bodegas para probar comida y vinos húngaros.": "Une balade guidée d'une demi-journée entre marchés, échoppes et bars à vin pour goûter la cuisine et les vins hongrois.",
+"Andá con hambre: son muchas paradas de degustación.": "Venez le ventre vide : les arrêts dégustation sont nombreux.",
+"Una cena a la luz de las velas con música en vivo, a bordo de un barco vidriado que recorre el Danubio.": "Un dîner aux chandelles avec musique live à bord d'un bateau vitré qui parcourt le Danube.",
+"De noche se ven el Parlamento y los puentes iluminados.": "La nuit, on voit le Parlement et les ponts illuminés.",
+"Vuelos panorámicos en helicóptero sobre el Parlamento, el Castillo y el Danubio.": "Des vols panoramiques en hélicoptère au-dessus du Parlement, du Château et du Danube.",
+"Depende del clima: dejá algún día de margen.": "Cela dépend de la météo : gardez un jour de marge.",
+"Un pueblo junto a un brazo del Danubio, con la única iglesia ortodoxa serbia de estilo gótico del país y el palacio barroco de Eugenio de Saboya.": "Une petite ville sur un bras du Danube, avec la seule église orthodoxe serbe de style gothique du pays et le palais baroque du prince Eugène de Savoie.",
+"Se llega en tren suburbano desde Vágóhíd.": "On y va en train de banlieue depuis Vágóhíd.",
+"Un pueblo al oeste de la ciudad con las ruinas de una gran iglesia medieval.": "Un village à l'ouest de la ville avec les ruines d'une grande église médiévale.",
+"Se llega en bus desde Széll Kálmán tér.": "On y va en bus depuis Széll Kálmán tér.",
+"Un castillo romántico con parque a la inglesa y un pequeño museo dedicado a Beethoven.": "Un château romantique avec un parc à l'anglaise et un petit musée consacré à Beethoven.",
+"En verano hay conciertos de Beethoven al aire libre en el parque.": "En été, des concerts Beethoven en plein air ont lieu dans le parc.",
+"El autódromo donde se corre el Gran Premio de Hungría de Fórmula 1.": "Le circuit où se court le Grand Prix de Hongrie de Formule 1.",
+"Para el fin de semana de la carrera, comprá la entrada con mucha anticipación.": "Pour le week-end de course, achetez votre billet longtemps à l'avance.",
+"Un campo de golf de 18 hoyos en un valle con lagos y bosques, al oeste de la ciudad.": "Un parcours de golf de 18 trous dans une vallée de lacs et de bois, à l'ouest de la ville.",
+"Se puede jugar sin ser socio, pero conviene reservar el turno.": "On peut jouer sans être membre, mais mieux vaut réserver son départ."
 });

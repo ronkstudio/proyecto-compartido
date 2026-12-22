@@ -3417,6 +3417,7 @@ window.I18N_FULL = {
 "Golf y tenis": "高尔夫与网球",
 "Comprá ahí lo de playa.": "去海滩要用的东西可在那里买。",
 "Sirve para armar un picnic.": "适合采购野餐食品。",
+"Reservá el turno con anticipación.": "请提前预订开球时间。",
 "Shanghái": "上海",
 "El oeste": "城西",
 "Muchos museos cierran los lunes.": "许多博物馆周一闭馆。",

@@ -546,7 +546,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Salidas al arrecife de coral desde Key Largo.": "Uscite alla barriera corallina da Key Largo.",
 "Usá protector solar que no dañe el coral.": "Usa una crema solare che non danneggi il corallo.",
 "Cancha de golf en Miami Beach.": "Campo da golf a Miami Beach.",
-"Reservá el turno con anticipación.": "Prenota l'orario in anticipo.",
 "Cancha de golf pública en Key Biscayne.": "Campo da golf pubblico a Key Biscayne.",
 "La cancha del hotel Biltmore, en Coral Gables.": "Il campo da golf dell'hotel Biltmore, a Coral Gables.",
 "Canchas de tenis para alquilar en South Beach.": "Campi da tennis a noleggio a South Beach.",
@@ -606,5 +605,9 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un teatro íntimo con espectáculos en vivo, dentro del hotel Faena.": "Un teatro raccolto con spettacoli dal vivo, dentro l'hotel Faena.",
 "Reservá con tiempo y mirá cómo hay que ir vestido.": "Prenota in anticipo e controlla il dress code.",
 "Bahía de Biscayne": "Baia di Biscayne",
-"2555 Ponce de Leon Boulevard, Coral Gables": "2555 Ponce de Leon Boulevard, Coral Gables"
+"2555 Ponce de Leon Boulevard, Coral Gables": "2555 Ponce de Leon Boulevard, Coral Gables",
+"Bar de champán en el antiguo salón de baile del club histórico de los años treinta, dentro del hotel Four Seasons de Surfside, con una de las cartas de champán más grandes de Miami.": "Un bar di champagne nell'antica sala da ballo dello storico club degli anni Trenta, dentro l'hotel Four Seasons di Surfside, con una delle carte di champagne più grandi di Miami.",
+"Andá al atardecer y dejate recomendar una copa por el barman.": "Vai al tramonto e lasciati consigliare un calice dal barman.",
+"Programas guiados para nadar con delfines o lobos marinos en un parque marino de los Cayos, que también tiene shows y playa en una laguna.": "Programmi guidati per nuotare con delfini o leoni marini in un parco marino delle Keys, che ha anche spettacoli e una spiaggia sulla laguna.",
+"Reservá el nado con anticipación: incluye la entrada al parque, y quien no nada puede mirar desde el borde.": "Prenota la nuotata in anticipo: include l'ingresso al parco, e chi non nuota può guardare dal bordo."
 });

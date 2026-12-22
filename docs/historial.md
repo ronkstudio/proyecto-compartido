@@ -306,3 +306,4 @@ Hasta el 13/11 estuvo en `ronkstudio/menu-3d-publico/guia-buenos-aires/`. Ese re
 - 09/12 · #384 · Revisión de Berlín y París: 80 lugares revisados, 1 cambiado (Mustafa's, se mudó), 0 sacados; 77 quedan sin confirmar porque no se pudieron abrir las webs ni OpenStreetMap. Sin mirar en el navegador.
 - 10/12 · #394 · Banderas propias dibujadas en SVG (js/banderas.js), redondas y con brillo, en el globo y en la lista de ciudades: chau emojis de bandera.
 - 10/12 · #393 · Budapest, ciudad 36: 223 lugares con excursiones, metro de 4 líneas, 104 fotos, identidad e intro propias y 8 idiomas.
+- 11/12 · #397 · Los Ángeles, ciudad 37: 243 lugares con Disney, Santa Bárbara, San Diego y Palm Springs, metro y tren ligero, 115 fotos, identidad e intro propias y 8 idiomas.

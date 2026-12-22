@@ -644,5 +644,14 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Estudios, estrellas y museo del cine. Tocá cada parada para ver el detalle.": "スタジオ、スターの星、映画博物館。各スポットをタップすると詳細が見られます。",
 "Del Mar": "Del Mar",
 "Wilshire/La Cienega": "Wilshire/La Cienega",
-"Wilshire/La Brea": "Wilshire/La Brea"
+"Wilshire/La Brea": "Wilshire/La Brea",
+"Bar y restaurante con paredes de nogal y pianista, en el antiguo departamento de Bugsy Siegel dentro del hotel art déco Sunset Tower.": "アール・デコ様式のホテル、サンセット・タワーにあるバグジー・シーゲルの旧居を使ったバー兼レストラン。クルミ材の壁にピアノの生演奏。",
+"No se admiten bermudas, gorras ni ojotas, y no se sacan fotos.": "短パン、キャップ、ビーチサンダルは不可で、写真撮影も禁止。",
+"El legendario bar y restaurante del Beverly Hills Hotel, con reservados verdes sobre fondo rosado.": "ビバリーヒルズ・ホテルの伝説的なバー兼レストラン。ピンクを背景に緑のボックス席が並ぶ。",
+"Reservá con tiempo, sobre todo los fines de semana.": "早めに予約を。特に週末は。",
+"Dos campos de golf diseñados por Tom Fazio con vista al Pacífico, en Newport Coast.": "ニューポート・コーストにある、トム・ファジオ設計の太平洋を望む2つのゴルフコース。",
+"Un campo de golf público sobre los acantilados de Palos Verdes, con vista al Pacífico desde todos los hoyos.": "パロス・バーデスの断崖に広がるパブリックのゴルフコースで、全ホールから太平洋が見える。",
+"Reservá el turno en la web oficial del club.": "ティータイムはクラブの公式サイトで予約を。",
+"Cena con espectáculo de caballeros, justas y caballos dentro de un castillo.": "城の中で騎士や馬上槍試合、馬のショーを見ながら食事を楽しむ。",
+"Reservá antes: algunas funciones se agotan.": "売り切れる回もあるので予約を。"
 });

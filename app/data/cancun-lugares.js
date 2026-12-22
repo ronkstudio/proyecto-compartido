@@ -221,7 +221,10 @@
     ["ocio", "Parques y chicos", "Parque La Ceiba", "Fuera de Cancún", "Playa del Carmen", 0, "Parque de barrio con actividades en Playa del Carmen.", "Para ir con chicos.", ["parque","familia"]],
     ["ocio", "Parques y chicos", "Jardín Principal de Puerto Morelos", "Puerto Morelos", "Puerto Morelos", 0, "La plaza central del pueblo, frente al mar.", "Hay juegos y puestos.", ["plaza","familia"]],
     ["ocio", "Parques y chicos", "Parque de la fuente: Glorieta de las Américas", "Centro", "Av. Tulum", 0, "Una glorieta con fuente en la avenida Tulum.", "De paso si caminás por el centro.", ["paseo"]],
-    ["ocio", "Parques y chicos", "Parque Ecológico Ombligo Verde", "Centro", "Centro", 0, "Un parque arbolado en medio de la ciudad.", "Para una pausa a la sombra.", ["parque","naturaleza"]]
+    ["ocio", "Parques y chicos", "Parque Ecológico Ombligo Verde", "Centro", "Centro", 0, "Un parque arbolado en medio de la ciudad.", "Para una pausa a la sombra.", ["parque","naturaleza"]],
+    /* Más opciones por nivel de precio (tarjeta #404, fuentes en docs/fuentes-cancun.md) */
+    ["noche", "Música y baile", "Congo Bar", "Zona Hotelera", "Blvd. Kukulcán km 9.5", 3, "Bar de varios pisos en la zona de fiesta, con DJ, mucho baile y filas de conga entre la gente.", "Andá con ganas de bailar: la conga arranca cuando el bar se llena.", ["fiesta","baile","musica"]],
+    ["tours", "Paseos en la naturaleza", "Xplor", "Fuera de Cancún", "Carretera Chetumal-Puerto Juárez km 282", 4, "Parque de aventura en la selva con tirolesas, vehículos anfibios, balsas por cavernas y nado en un río subterráneo, con buffet incluido.", "Comprá antes en la web oficial y llevá ropa que se pueda mojar.", ["aventura","selva","familia"]]
   ];
 
   /* Barrios que se ofrecen en el filtro de Explorar. */

@@ -10,3 +10,8 @@ Leídas el 5/12/2026.
 - Alertas de clima: zona de MeteoAlarm IT009 (Toscana) en herramientas/armar-avisos.ps1.
 - Los niveles de precio son estimaciones.
 - Quedaron afuera por no encontrar una fuente que se pudiera leer: SE·STO on Arno, La Terrazza Continentale, Hotel Romagna, Ad Astra, Hotel Casci, J and J, Palazzo Magnani Feroni (como hotel) y el rafting urbano.
+
+## Más opciones por precio (tarjeta #404, 15/12/2026)
+- Grotta Giusti: https://www.grottagiustispa.com/ , https://terme.grottagiustispa.com/ , https://terme.grottagiustispa.com/en/thermal-pool/ (gruta termal con vapor y lago subterráneo; Day Spa para visitantes externos; pileta termal abierta también en invierno; la gruta se ofrece aparte de la pileta; Via Grotta Giusti 1411, Monsummano Terme) ; coordenadas: Nominatim (Grotta Giusti, Monsummano Terme)
+- Hidron: https://www.hidron.it/ (centro deportivo con piletas, parque acuático cubierto y exterior de temporada; Via di Gramignano, Campi Bisenzio) ; coordenadas: Nominatim (Hidron, water_park)
+- Golf Club Le Pavoniere: https://www.visittuscany.com/es/atracciones/club-de-golf-le-pavoniere/ (18 hoyos, par 72, diseño de Arnold Palmer, 1995, finca de Leopoldo de Medici, Via Traversa Il Crocifisso, Prato) ; coordenadas: Nominatim (Golf Club Le Pavoniere, golf_course)

@@ -556,5 +556,11 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Mirá la programación y las puertas de entrada.": "Veja a programação e os portões de entrada.",
 "Sala dedicada sobre todo a espectáculos cómicos y de sátira.": "Sala dedicada sobretudo a espetáculos de comédia e sátira.",
 "Tranvía de Florencia": "Bonde de Florença",
-"La Marmora Orto Botanico": "La Marmora Orto Botanico"
+"La Marmora Orto Botanico": "La Marmora Orto Botanico",
+"Spa termal de Monsummano Terme con una gruta natural de vapor, un lago subterráneo tibio y una pileta termal al aire libre.": "Spa termal em Monsummano Terme com uma gruta natural de vapor, um lago subterrâneo morno e uma piscina termal ao ar livre.",
+"La entrada a la pileta termal no incluye la gruta: reservá aparte el baño de vapor.": "A entrada na piscina termal não inclui a gruta: reserve o banho de vapor à parte.",
+"Un gran centro deportivo en Campi Bisenzio, con piletas, un parque acuático cubierto y otro al aire libre en verano.": "Um grande centro esportivo em Campi Bisenzio, com piscinas, um parque aquático coberto e outro ao ar livre no verão.",
+"Mirá en la web qué parque acuático está abierto según la temporada.": "Veja no site qual parque aquático está aberto em cada temporada.",
+"Campo de golf de dieciocho hoyos diseñado por Arnold Palmer, en una antigua finca de los Medici cerca de Prato.": "Campo de golfe de dezoito buracos projetado por Arnold Palmer, numa antiga propriedade dos Medici perto de Prato.",
+"Reservá la salida y preguntá si están habilitados los dieciocho hoyos.": "Reserve o horário de saída e pergunte se os dezoito buracos estão liberados."
 });

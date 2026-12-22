@@ -546,5 +546,9 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El Embarcadero": "El Embarcadero",
 "Turismo (Playa del Carmen)": "旅游咨询（Playa del Carmen）",
 "Policía turística (Playa del Carmen)": "旅游警察（Playa del Carmen）",
-"Tres días de playa, ruinas mayas e isla. Tocá cada parada para ver el detalle.": "海滩、玛雅遗迹与海岛的三天行程。点击每个站点查看详情。"
+"Tres días de playa, ruinas mayas e isla. Tocá cada parada para ver el detalle.": "海滩、玛雅遗迹与海岛的三天行程。点击每个站点查看详情。",
+"Bar de varios pisos en la zona de fiesta, con DJ, mucho baile y filas de conga entre la gente.": "位于派对区的多层酒吧，有DJ打碟，大家尽情跳舞，还会排成康加舞长龙穿梭人群。",
+"Andá con ganas de bailar: la conga arranca cuando el bar se llena.": "带着跳舞的兴致去吧：酒吧一满，康加舞就开始了。",
+"Parque de aventura en la selva con tirolesas, vehículos anfibios, balsas por cavernas y nado en un río subterráneo, con buffet incluido.": "丛林中的探险公园，有高空滑索、水陆两栖车、洞穴漂流和地下河游泳，含自助餐。",
+"Comprá antes en la web oficial y llevá ropa que se pueda mojar.": "请提前在官网购票，并带上可以弄湿的衣服。"
 });
