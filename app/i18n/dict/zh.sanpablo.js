@@ -135,7 +135,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "🌧️ Qué hacer con las tormentas de verano": "🌧️ 夏季暴风雨怎么应对",
 "Información turística de la Avenida Paulista": "保利斯塔大道旅游信息处",
 "Central de Información Turística República": "共和国旅游信息中心",
-"1ª Delegacia de Polícia": "第1警察局",
 "Para una urgencia llamá al 190.": "遇到紧急情况请拨打190。",
 "3ª Delegacia de Polícia": "第3警察局",
 "Base Comunitaria de Seguridad": "社区安全站",

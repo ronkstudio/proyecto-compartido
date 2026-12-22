@@ -459,7 +459,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Wong en San Isidro.": "サン・イシドロのWong。",
 "Tienda de la marca peruana de platería y joyas.": "ペルーの銀製品・宝飾ブランドの店。",
 "Es un buen regalo y entra en cualquier valija.": "贈り物に最適で、どんなスーツケースにも収まります。",
-"Surf y mar": "サーフィンと海",
 "Un club de surf histórico en la Costa Verde.": "コスタ・ベルデにある歴史あるサーフクラブ。",
 "Es un club privado: preguntá antes.": "会員制クラブなので、事前に確認を。",
 "Playa de piedras donde se practica surf.": "サーフィンが行われる石の浜。",

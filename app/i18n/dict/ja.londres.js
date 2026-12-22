@@ -118,7 +118,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Cuidado con el espacio entre el tren y el andén: en algunas estaciones es grande.": "電車とホームのすき間に注意。駅によっては広い。",
 "Rojos y de dos pisos": "赤い2階建て",
 "Recorren toda la ciudad, y muchas líneas también de noche (las que tienen una N adelante).": "市内全域を走り、夜間に走る路線も多い（番号の前にNが付くもの）。",
-"Sin efectivo": "現金不可",
 "No se paga con plata: solo con tarjeta sin contacto, celular u Oyster. Se apoya al subir.": "現金では払えない。タッチ決済のカード、スマホ、オイスターのみ。乗るときにかざす。",
 "Tarifa Hopper": "ホッパー運賃",
 "Con la misma tarjeta, durante una hora después del primer colectivo podés tomar otros sin pagar de nuevo.": "同じカードなら、最初のバスから1時間以内は追加料金なしで別のバスに乗れる。",

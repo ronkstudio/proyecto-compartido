@@ -128,7 +128,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "3 taquerías o puestos": "タコス店または屋台3軒",
 "Puestos y taquerías": "屋台とタコス店",
 "Explorador de la costa": "海岸の探検家",
-"Lugares en 4 zonas distintas": "4つの異なるエリアのスポット",
 "Alma caribeña": "カリブの魂",
 "Ponerte protector solar y tomar agua": "日焼け止めを塗り、水を飲む",
 "Mirar las banderas antes de entrar al mar": "海に入る前に旗を確認する",
