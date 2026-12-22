@@ -459,7 +459,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Wong en San Isidro.": "Wong in San Isidro.",
 "Tienda de la marca peruana de platería y joyas.": "Store of the Peruvian silverware and jewelry brand.",
 "Es un buen regalo y entra en cualquier valija.": "It makes a good gift and fits in any suitcase.",
-"Surf y mar": "Surf and sea",
 "Un club de surf histórico en la Costa Verde.": "A historic surf club on the Costa Verde.",
 "Es un club privado: preguntá antes.": "It's a private club: ask first.",
 "Playa de piedras donde se practica surf.": "Pebble beach where people surf.",

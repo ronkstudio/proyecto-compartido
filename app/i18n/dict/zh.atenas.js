@@ -530,7 +530,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "La gran tienda por departamentos de la avenida Panepistimiou.": "Panepistimiou大道上的大型百货商店。",
 "Buena para resguardarse del calor.": "适合避暑。",
 "Centro comercial de Marousi con marcas de lujo, cafés y restaurantes.": "位于Marousi的购物中心，有奢侈品牌、咖啡馆和餐厅。",
-"Queda lejos del centro.": "离市中心较远。",
 "Productos griegos, joyas y antigüedades": "希腊特产、珠宝和古董",
 "Tienda de la marca griega de cosméticos.": "希腊化妆品品牌专卖店。",
 "Buen regalo y liviano de llevar.": "是不错的礼物，携带也轻便。",

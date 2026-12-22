@@ -118,7 +118,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Cuidado con el espacio entre el tren y el andén: en algunas estaciones es grande.": "注意列车和站台之间的空隙：有些车站空隙很大。",
 "Rojos y de dos pisos": "红色双层巴士",
 "Recorren toda la ciudad, y muchas líneas también de noche (las que tienen una N adelante).": "线路遍布全城，很多线路夜间也运行（编号前有 N 的）。",
-"Sin efectivo": "不收现金",
 "No se paga con plata: solo con tarjeta sin contacto, celular u Oyster. Se apoya al subir.": "不能付现金：只能用非接触式银行卡、手机或 Oyster 卡。上车时刷卡。",
 "Tarifa Hopper": "Hopper 票价",
 "Con la misma tarjeta, durante una hora después del primer colectivo podés tomar otros sin pagar de nuevo.": "用同一张卡，在第一次乘公交后的一小时内换乘其他公交无需再付费。",

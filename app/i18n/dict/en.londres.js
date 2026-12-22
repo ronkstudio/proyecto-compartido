@@ -118,7 +118,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Cuidado con el espacio entre el tren y el andén: en algunas estaciones es grande.": "Mind the gap between the train and the platform: at some stations it's wide.",
 "Rojos y de dos pisos": "Red and double-decker",
 "Recorren toda la ciudad, y muchas líneas también de noche (las que tienen una N adelante).": "They cover the whole city, and many routes also run at night (the ones with an N in front).",
-"Sin efectivo": "No cash",
 "No se paga con plata: solo con tarjeta sin contacto, celular u Oyster. Se apoya al subir.": "You can't pay in cash: only with a contactless card, phone or Oyster. Tap when you get on.",
 "Tarifa Hopper": "Hopper fare",
 "Con la misma tarjeta, durante una hora después del primer colectivo podés tomar otros sin pagar de nuevo.": "With the same card, for an hour after your first bus you can take others without paying again.",

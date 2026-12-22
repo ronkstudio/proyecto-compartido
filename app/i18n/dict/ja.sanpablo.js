@@ -135,7 +135,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "🌧️ Qué hacer con las tormentas de verano": "🌧️ 夏の嵐への対処法",
 "Información turística de la Avenida Paulista": "パウリスタ大通りの観光案内所",
 "Central de Información Turística República": "レプブリカ観光案内センター",
-"1ª Delegacia de Polícia": "第1警察署",
 "Para una urgencia llamá al 190.": "緊急の場合は190に電話してください。",
 "3ª Delegacia de Polícia": "第3警察署",
 "Base Comunitaria de Seguridad": "コミュニティ防犯拠点",

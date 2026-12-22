@@ -128,7 +128,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "3 taquerías o puestos": "3 taco shops or stalls",
 "Puestos y taquerías": "Stalls and taco shops",
 "Explorador de la costa": "Coast explorer",
-"Lugares en 4 zonas distintas": "Places in 4 different areas",
 "Alma caribeña": "Caribbean soul",
 "Ponerte protector solar y tomar agua": "Put on sunscreen and drink water",
 "Mirar las banderas antes de entrar al mar": "Check the flags before going into the sea",

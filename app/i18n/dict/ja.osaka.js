@@ -224,7 +224,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El barrio de la moda joven y las tiendas de ropa usada, con muchos cafés y arte callejero.": "ヤングファッションと古着屋の街で、カフェやストリートアートもたくさんあります。",
 "Es mejor a la tarde, cuando abren todas las tiendas.": "すべてのお店が開く午後のほうがおすすめです。",
 "Un museo de grabados ukiyoe, los clásicos grabados japoneses en madera.": "日本の伝統的な木版画、浮世絵の博物館です。",
-"Es chico: alcanza con una hora.": "小さな館なので、1時間あれば十分です。",
 "Un museo chico de grabados ukiyoe en Namba, con interior de estilo de casa antigua.": "難波にある小さな浮世絵の博物館で、内装は古い家のような雰囲気です。",
 "Queda al lado de Hozenji Yokocho.": "法善寺横丁のすぐ隣です。",
 "Un callejón de piedra con restaurantes y bares chicos, al lado del templo Hozenji.": "法善寺のすぐ横にある石畳の路地で、小さな飲食店やバーが並んでいます。",

@@ -530,7 +530,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "La gran tienda por departamentos de la avenida Panepistimiou.": "Il grande magazzino di viale Panepistimiou.",
 "Buena para resguardarse del calor.": "Ottimo per ripararsi dal caldo.",
 "Centro comercial de Marousi con marcas de lujo, cafés y restaurantes.": "Centro commerciale di Marousi con marchi di lusso, caffè e ristoranti.",
-"Queda lejos del centro.": "È lontano dal centro.",
 "Productos griegos, joyas y antigüedades": "Prodotti greci, gioielli e antiquariato",
 "Tienda de la marca griega de cosméticos.": "Negozio del marchio greco di cosmetici.",
 "Buen regalo y liviano de llevar.": "Un bel regalo, leggero da portare.",

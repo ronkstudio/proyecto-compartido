@@ -128,7 +128,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "3 taquerías o puestos": "3 家塔可店或摊位",
 "Puestos y taquerías": "摊位和塔可店",
 "Explorador de la costa": "海岸探索者",
-"Lugares en 4 zonas distintas": "4 个不同区域的地点",
 "Alma caribeña": "加勒比之魂",
 "Ponerte protector solar y tomar agua": "涂防晒霜并多喝水",
 "Mirar las banderas antes de entrar al mar": "下海前先看警示旗",

@@ -1795,3 +1795,43 @@
     --sun-ink: #ffe3c4;
   }
 }
+
+/* Florianópolis (tarjeta #415): el azul de la bahía, la arena clara, el coral del atardecer y la Ponte Hercílio Luz. */
+:root[data-ciudad="florianopolis"] {
+  --accent: #0b6a8c;
+  --accent-ink: #ffffff;
+  --bg: #f4f8f8;
+  --brand: #0a3347;
+  --hero-bg: linear-gradient(170deg, #07283a 0%, #0b5a7a 52%, #137a8c 82%, #b4553a 100%);
+  --hero-glow: radial-gradient(circle, rgba(255, 214, 170, .36), rgba(255, 214, 170, 0) 66%);
+  --hero-motif: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='24' viewBox='0 0 40 24' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M0 12q5-6 10 0t10 0 10 0 10 0'/%3E%3C/svg%3E");
+  --hero-motif-op: .1;
+  --hero-motif-size: 40px 24px;
+  --hero-shadow: rgba(10, 51, 71, .3);
+  --ink: #12262e;
+  --ink-2: #33474f;
+  --ink-3: #566a72;
+  --line: #d9e5e7;
+  --radius: 18px;
+  --serif: "Quicksand", "Trebuchet MS", sans-serif;
+  --shadow: 0 6px 18px rgba(10, 51, 71, .12);
+  --sun: #f4a77f;
+  --sun-ink: #3a1b0e;
+  --surface: #ffffff;
+  --surface-2: #e6f1f2;
+}
+@media (prefers-color-scheme: dark) {
+  :root[data-ciudad="florianopolis"] {
+    --accent: #6fcde6;
+    --accent-ink: #052633;
+    --bg: #0b1a22;
+    --brand: #06121a;
+    --ink: #eaf3f5;
+    --ink-2: #c3d4d9;
+    --ink-3: #98adb4;
+    --line: #223943;
+    --surface: #12262f;
+    --surface-2: #1a3440;
+  }
+}
+:root[data-ciudad="florianopolis"] { font-synthesis: none; }

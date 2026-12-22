@@ -459,7 +459,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Wong en San Isidro.": "San Isidro 的 Wong 超市。",
 "Tienda de la marca peruana de platería y joyas.": "秘鲁银器与珠宝品牌的门店。",
 "Es un buen regalo y entra en cualquier valija.": "是很好的礼物，任何行李箱都装得下。",
-"Surf y mar": "冲浪与大海",
 "Un club de surf histórico en la Costa Verde.": "Costa Verde 上历史悠久的冲浪俱乐部。",
 "Es un club privado: preguntá antes.": "这是私人俱乐部：请先询问。",
 "Playa de piedras donde se practica surf.": "可冲浪的卵石海滩。",

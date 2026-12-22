@@ -224,7 +224,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El barrio de la moda joven y las tiendas de ropa usada, con muchos cafés y arte callejero.": "Il quartiere della moda giovane e dei negozi di abiti usati, con molti caffè e street art.",
 "Es mejor a la tarde, cuando abren todas las tiendas.": "È meglio il pomeriggio, quando tutti i negozi sono aperti.",
 "Un museo de grabados ukiyoe, los clásicos grabados japoneses en madera.": "Un museo di stampe ukiyoe, le classiche xilografie giapponesi.",
-"Es chico: alcanza con una hora.": "È piccolo: basta un'ora.",
 "Un museo chico de grabados ukiyoe en Namba, con interior de estilo de casa antigua.": "Un piccolo museo di stampe ukiyoe a Namba, con interni in stile casa antica.",
 "Queda al lado de Hozenji Yokocho.": "Si trova accanto a Hozenji Yokocho.",
 "Un callejón de piedra con restaurantes y bares chicos, al lado del templo Hozenji.": "Un vicolo di pietra con piccoli ristoranti e bar, accanto al tempio Hozenji.",

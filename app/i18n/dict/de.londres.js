@@ -118,7 +118,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Cuidado con el espacio entre el tren y el andén: en algunas estaciones es grande.": "Vorsicht beim Spalt zwischen Zug und Bahnsteig: An manchen Stationen ist er groß.",
 "Rojos y de dos pisos": "Rot und doppelstöckig",
 "Recorren toda la ciudad, y muchas líneas también de noche (las que tienen una N adelante).": "Sie fahren durch die ganze Stadt, viele Linien auch nachts (die mit einem N davor).",
-"Sin efectivo": "Kein Bargeld",
 "No se paga con plata: solo con tarjeta sin contacto, celular u Oyster. Se apoya al subir.": "Bar zahlen geht nicht: nur mit kontaktloser Karte, Handy oder Oyster. Beim Einsteigen ans Lesegerät halten.",
 "Tarifa Hopper": "Hopper-Tarif",
 "Con la misma tarjeta, durante una hora después del primer colectivo podés tomar otros sin pagar de nuevo.": "Mit derselben Karte kannst du eine Stunde lang nach dem ersten Bus weitere nehmen, ohne erneut zu zahlen.",

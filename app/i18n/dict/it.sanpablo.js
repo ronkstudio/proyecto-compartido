@@ -135,7 +135,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "🌧️ Qué hacer con las tormentas de verano": "🌧️ Cosa fare con i temporali estivi",
 "Información turística de la Avenida Paulista": "Informazioni turistiche dell'Avenida Paulista",
 "Central de Información Turística República": "Centro di informazioni turistiche República",
-"1ª Delegacia de Polícia": "1ª stazione di polizia",
 "Para una urgencia llamá al 190.": "Per un'emergenza chiama il 190.",
 "3ª Delegacia de Polícia": "3ª stazione di polizia",
 "Base Comunitaria de Seguridad": "Base Comunitaria di Sicurezza",

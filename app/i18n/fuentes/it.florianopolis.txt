@@ -1,0 +1,729 @@
+1|Tutto ciò che serve per girare l'isola
+2|Spiagge, dune, lagune, belvedere e villaggi di pescatori
+3|Frutti di mare, ostriche, pesce e cucina brasiliana
+4|Bar sulla spiaggia, discoteche e musica dal vivo
+5|Gite in barca, surf, immersioni e avventura
+6|Fortezze, spiagge sulla terraferma e città vicine
+7|Ostelli, pousadas, hotel e resort
+8|Mercato pubblico, centri commerciali e pizzo dell'isola
+9|Surf, sentieri, kitesurf e parapendio
+10|Parchi, beach club e attività con i bambini
+11|La Praça XV con il suo fico centenario, la Cattedrale, il Mercato Pubblico, il Palazzo Cruz e Sousa e il Ponte Hercílio Luz.
+12|Comodo per i trasporti e i musei, ma senza spiaggia e con poca vita notturna.
+13|Laguna, dune e surf
+14|La Lagoa da Conceição con i suoi bar, le spiagge Mole, Joaquina e Barra da Lagoa, e le dune dove fare sandboard.
+15|La base preferita di giovani e surfisti: vita notturna e spiagge vicine.
+16|Sud
+17|Villaggi di pescatori e natura
+18|Campeche con la sua isola, Ribeirão da Ilha, la Lagoa do Peri, Armação e i sentieri verso Naufragados.
+19|Tranquillo e più rustico; conviene avere un'auto o un'app per spostarsi.
+20|Nord
+21|Spiagge tranquille e vita estiva
+22|Canasvieiras, Jurerê, Ingleses, Santinho e Praia Brava: acque più calme e molta scelta di hotel e resort.
+23|Ideale per famiglie e per l'estate; molto affollato tra dicembre e febbraio.
+24|Fuori da Florianópolis
+25|Escursioni sulla terraferma
+26|Garopaba, Bombinhas, Balneário Camboriú e Blumenau, per una gita di un giorno o più.
+27|Sono altre città: vedi Escursioni.
+28|Floripa in 1 giorno
+29|Il ponte sospeso, la cartolina della città.
+30|Frutti di mare e cachaça al mercato storico.
+31|Spiaggia dei surfisti con le dune accanto.
+32|Sandboard sulle dune.
+33|Un drink di fronte alla laguna.
+34|Villaggio azoriano, ideale per ammirare il tramonto e mangiare ostriche.
+35|Ostriche fresche nel villaggio di pescatori.
+36|Terminal degli autobus a lunga percorrenza e aeroporto
+37|Terminal Rita Maria, Aeroporto Hercílio Luz
+38|Niente contanti sull'autobus
+39|Da gennaio 2026 gli autobus urbani non accettano più contanti a bordo: si paga con la tessera dei trasporti, con Pix o con l'app. Il contante serve solo per ricaricare la tessera alle biglietterie dei terminal.
+40|Pix al tornello
+41|Se non hai la tessera, su molti autobus si paga con un codice QR Pix sul lettore. Questo biglietto singolo non include l'integrazione tra le linee.
+42|Integrazione
+43|La tessera dei trasporti permette di combinare più linee in poco tempo senza pagare di nuovo; il biglietto singolo no.
+44|Le app Floripa no Ponto e Cittamobi mostrano dov'è l'autobus e servono per ricaricare la tessera.
+45|22 dicembre 2026. Prezzi e regole cambiano: se qualcosa non corrisponde, valgono i cartelli del terminal.
+46|Partono dal terminal del Centro (TICEN) e da altri terminal verso le spiagge e i quartieri. Si paga salendo.
+47|Da dicembre a febbraio sono pieni e le spiagge più lontane hanno pochi orari: pianifica il ritorno.
+48|Google Maps e Moovit mostrano le linee; nell'app della città vedi l'autobus in tempo reale.
+49|Hercílio Luz (FLN)
+50|L'aeroporto si trova a sud dell'isola, a circa 12 km dal centro.
+51|In autobus
+52|Le linee 183 e 186 arrivano al TICEN; gli autobus non entrano nel terminal dell'aeroporto, bisogna camminare fino alla fermata. La 186 non circola la domenica.
+53|App o taxi
+54|Uber, 99 o un taxi della fila ufficiale: più veloce e più caro dell'autobus. Uber non offre una tariffa fissa dall'aeroporto.
+55|Uber e 99 funzionano in tutta l'isola e mostrano il prezzo prima di richiedere la corsa.
+56|Per tornare dalle spiagge o dalla Lagoa a notte fonda, la cosa normale è chiamare un'auto con l'app.
+57|Controlla che la targa e il conducente corrispondano prima di salire.
+58|Auto e moto
+59|Molti visitatori noleggiano un'auto per girare le spiagge del sud e dell'est, che hanno pochi autobus.
+60|Ci sono pochi ponti e accessi tra la terraferma e l'isola: in estate si formano lunghe code, soprattutto al ritorno.
+61|Nelle spiagge molto affollate il posto si riempie presto a gennaio.
+62|Il centro storico si visita a piedi.
+63|Ci sono piste ciclabili sulla Beira-Mar e intorno alla Lagoa da Conceição.
+64|L'isola è lunga: tra il centro e le spiagge del nord o del sud ci vuole più di un'ora.
+65|Polizia Civile (denunce)
+66|Il più comune: furti al volo
+67|Il problema più frequente è il furto di cellulari e oggetti sulle spiagge e nelle auto parcheggiate.
+68|In spiaggia porta solo lo stretto necessario e non lasciare zaini o cellulari incustoditi mentre fai il bagno.
+69|Non lasciare nulla in vista dentro l'auto.
+70|Il centro di notte e la domenica, quando è vuoto.
+71|I sentieri poco frequentati, meglio con una guida e in gruppo.
+72|Le strade buie intorno alle spiagge dopo la festa: torna in auto o con l'app.
+73|Ci sono forti correnti su diverse spiagge: fai il bagno dove ci sono i bagnini e rispetta le bandiere.
+74|Le spiagge del surf (Joaquina, Mole, Moçambique) hanno onde grandi: per nuotare scegli quelle del nord o quelle calme.
+75|Se subisci un furto, fai la denuncia al commissariato o online presso la Polizia Civile di Santa Catarina.
+76|Si paga con carta quasi ovunque, anche contactless. I brasiliani usano molto Pix; alcuni piccoli locali accettano solo Pix o contanti.
+77|Nei ristoranti si aggiunge il 10 % di servizio al conto: è facoltativo, ma quasi sempre si paga.
+78|Orari dell'isola
+79|Si pranza a mezzogiorno e si cena la sera. Molti ristoranti sulla spiaggia chiudono presto fuori stagione.
+80|Stagione
+81|Da dicembre a febbraio tutto è aperto e pieno; in inverno molti locali in spiaggia aprono meno giorni.
+82|Caldo e spiagge piene, prezzi alti e molta gente, soprattutto a Capodanno e a Carnevale.
+83|Ottimo periodo: meno gente, bel tempo e mare adatto al surf.
+84|Fresco e con piogge, ma tranquillo; stagione delle balene franche nel sud.
+85|Il caldo torna e l'isola si prepara all'estate.
+86|127 V o 220 V a seconda della zona. Prese di tipo N con tre spinotti tondi: porta un adattatore.
+87|Meglio comprare acqua minerale in bottiglia.
+88|Le farmacie restano aperte fino a tardi. Emergenze: 192.
+89|Tra conoscenti, uno o due baci sulla guancia. I manezinhos (così si chiamano gli isolani) sono calorosi e informali.
+90|Si noleggiano sedie e ombrelloni, e passano venditori con di tutto.
+91|Ostriche di Ribeirão da Ilha e Santo Antônio de Lisboa, gamberi, pirão de peixe, tainha, pão de queijo e caipirinha.
+92|Passaporto di Floripa
+93|Segna i luoghi che conosci e vinci i timbri: spiagge, dune, ostriche, surf, esploratore di quartieri…
+94|Floripa dopo mezzanotte
+95|🍹 Bar sulla spiaggia e vita notturna
+96|Lontano dai terminal: meglio in app, in auto o a piedi
+97|Cosa cerchi? Spiagge, ostriche, surf, dune, Lagoa…
+98|Es.: Joaquina, Lagoa da Conceição, Mercato Pubblico…
+99|Es.: Centro, Lagoa, Campeche…
+100|Ostriche
+101|Fino al centro
+102|Dall'aeroporto Hercílio Luz
+103|Aeroporto Hercílio Luz: come arrivare in città
+104|Sito dell'aeroporto
+105|Mappa degli autobus della città
+106|Linee di trasporto su Google Maps
+107|L'aeroporto si trova a sud dell'isola, a circa 12 km dal centro. Il modo più semplice è chiamare un'auto con l'app (Uber o 99) o prendere un taxi dalla fila ufficiale.
+108|In autobus arrivi in centro con le linee 183 e 186, ma bisogna camminare fino alla fermata fuori dal terminal e la 186 non circola la domenica.
+109|Se il tuo alloggio è a nord o a est dell'isola, il viaggio in auto è lungo: avvisa chi ti accoglie a che ora arrivi.
+110|Autobus con tessera o Pix, e app
+111|Autobus e pagamenti
+112|Come si paga e come si combinano le linee
+113|Uber e 99
+114|Per tornare dalle spiagge di notte
+115|Dal 2026 gli autobus urbani non accettano più contanti: si paga con la tessera dei trasporti, con Pix o con l'app.
+116|L'isola è lunga e di notte ci sono pochi autobus verso le spiagge: per tornare, meglio con l'app.
+117|Autobus, app e auto
+118|A Floripa molti noleggiano un'auto: le spiagge del sud e dell'est hanno pochi autobus. In estate il traffico e il parcheggio vicino alle spiagge sono complicati, e le code sui ponti sono lunghe. L'auto serve anche per andare a Garopaba, Bombinhas o Balneário Camboriú.
+119|Usa Waze o Google Maps, ma di notte evita le scorciatoie su strade sterrate o vie che non conosci.
+120|Percorsi degli autobus, con orari in tempo reale.
+121|Scioperi (greve), blocchi stradali e manifestazioni nelle notizie del giorno.
+122|⭐ In evidenza della settimana. Il calendario della città è sul sito del turismo: controlla prima di andare.
+123|Floripa: cosa fare (sito del turismo)
+124|Florianópolis ha un solo aeroporto passeggeri: l'Hercílio Luz (FLN), nel sud dell'isola. Controlla sul biglietto che la destinazione sia questa.
+125|💳 Come pagare l'autobus senza contanti
+126|🌊 Come fare il bagno in sicurezza in mare e nelle lagune
+127|Aeroporto e terminal
+128|CAT Florianópolis (Mercado Público)
+129|Il centro di assistenza ai turisti della città, dentro il Mercado Público.
+130|Delegacia de Proteção ao Turista
+131|Il commissariato per turisti, al terminal degli autobus Rita Maria. Per denunciare un furto o uno smarrimento.
+132|Commissariato della Polizia Civile del Centro.
+133|5ª Delegacia de Polícia · Trindade
+134|Commissariato della Polizia Civile di Trindade, vicino all'università.
+135|7ª Delegacia de Polícia · Canasvieiras
+136|Commissariato della Polizia Civile per le spiagge del nord.
+137|Hospital Governador Celso Ramos
+138|Ospedale pubblico con pronto soccorso, nel Centro.
+139|Hospital Universitário (UFSC)
+140|Ospedale pubblico universitario, a Trindade.
+141|Hospital Infantil Joana de Gusmão
+142|Ospedale pubblico per bambini e adolescenti.
+143|Hospital Florianópolis
+144|Ospedale privato, sulla terraferma. Chiedi l'assicurazione di viaggio prima di essere visitato.
+145|Argentina · Consolato a Florianópolis
+146|Passaporti, pratiche e aiuto se ti rubano i documenti. Telefono +55 48 3024-3035. Indirizzo dal sito del ministero degli Esteri argentino.
+147|Bolivia · Consolato Generale a Rio
+148|Si trova a Rio de Janeiro, a più di 1.000 km. Telefono +55 21 2551-1796. Indirizzo dall'elenco ufficiale di Riotur.
+149|Colombia · Consolato Generale a Rio
+150|Si trova a Rio de Janeiro, a più di 1.000 km. Nello stesso edificio del consolato argentino. Indirizzo dall'elenco ufficiale di Riotur.
+151|Cile · Consolato Generale a Rio
+152|Si trova a Rio de Janeiro, a più di 1.000 km. Indirizzo dall'elenco ufficiale di Riotur.
+153|Spagna · Consolato Generale a Rio
+154|Si trova a Rio de Janeiro, a più di 1.000 km. Nella Torre do Rio Sul. Indirizzo dall'elenco ufficiale di Riotur.
+155|Francia · Consolato Generale a Rio
+156|Italia · Consolato Generale a Rio
+157|Messico · Consolato Generale a Rio
+158|Paraguay · Consolato Generale a Rio
+159|Si trova a Rio de Janeiro, a più di 1.000 km. Telefono +55 21 2553-2294. Indirizzo dall'elenco ufficiale di Riotur.
+160|Perù · Consolato Generale a Rio
+161|Si trova a Rio de Janeiro, a più di 1.000 km. Telefono +55 21 2551-4496. Indirizzo dall'elenco ufficiale di Riotur.
+162|Uruguay · Consolato Generale a Rio
+163|Si trova a Rio de Janeiro, a più di 1.000 km. Nello stesso edificio del consolato messicano. Indirizzo dall'elenco ufficiale di Riotur.
+164|Stati Uniti · Consolato Generale a Rio
+165|Si trova a Rio de Janeiro, a più di 1.000 km. Assistenza ai cittadini su appuntamento. Indirizzo dal sito ufficiale dell'ambasciata.
+166|Aeroporto Hercílio Luz (FLN)
+167|L'aeroporto, nel sud dell'isola, a circa 12 km dal Centro.
+168|Terminal degli autobus Rita Maria
+169|5 spiagge
+170|L'isola vista dall'alto
+171|Le ostriche dell'isola
+172|2 posti di frutti di mare e ostriche
+173|Frutti di mare e ostriche
+174|Sandboard sulle dune
+175|Un'idea sulle dune
+176|Surfista
+177|2 posti per il surf
+178|Storia azzorriana
+179|3 luoghi di storia e musei
+180|Storia e musei
+181|Un'escursione fuori dall'isola
+182|Manezinho onorario
+183|Prenota con largo anticipo se vai tra dicembre e febbraio
+184|Ricarica la tessera dei trasporti o scarica l'app degli autobus
+185|Controlla le bandiere e le correnti prima di entrare in mare
+186|I classici di Floripa
+187|Floripa gratis
+188|Ostriche e frutti di mare
+189|Surf e avventura
+190|Villaggi di pescatori
+191|Lagoa, dune e spiagge dell'est
+192|Campeche e il sud
+193|Spiagge del nord
+194|Centro e Lagoa
+195|Sud e nord dell'isola
+196|Da dicembre a febbraio
+197|Piena estate: spiagge, bar e autobus sono pieni e gli alloggi costano di più. Conviene prenotare con molto anticipo.
+198|Capodanno in spiaggia
+199|Il nuovo anno si festeggia sulle spiagge, con concerti e fuochi d'artificio, soprattutto a Jurerê e Canasvieiras.
+200|Balli e cortei di strada nel Centro e sulle spiagge, con molta gente di passaggio.
+201|Festa dell'ostrica
+202|I villaggi di pescatori del sud celebrano la raccolta delle ostriche con degustazioni e musica; la data cambia ogni anno.
+203|Piatti di mais, quentão e quadriglia nei quartieri, nelle scuole e nelle chiese.
+204|Da maggio a settembre
+205|Stagione delle balene
+206|Nell'inverno australe si possono vedere le balene franche vicino alla costa sud e a Garopaba.
+207|Da settembre a novembre
+208|Primavera tranquilla
+209|Spiagge quasi vuote, clima piacevole e prezzi più bassi che in estate.
+210|Entrata e uscita: nei terminal, nei centri commerciali e nei negozi.
+211|Praia
+212|Spiaggia: ognuna ha il suo nome e il suo carattere, e tutte sono pubbliche.
+213|Trilha
+214|Sentiero per camminare, molto comune sull'isola.
+215|Mercadinho
+216|Alimentari o minimarket di quartiere.
+217|Le ostriche: la specialità dei villaggi del sud dell'isola.
+218|Ambulanza: 192. Gli ospedali pubblici gestiscono le urgenze, ma spesso sono affollati; se hai l'assicurazione, vai in uno privato.
+219|Ce ne sono molte, e vendono medicinali semplici senza ricetta.
+220|Sole e mare
+221|Il sole è forte: crema solare, cappello e acqua. Controlla le bandiere e le correnti prima di entrare in mare.
+222|In estate usa il repellente, soprattutto al tramonto.
+223|La guida include solo luoghi che esistono e si possono visitare, tratti da guide di viaggio e mappe aperte.
+224|Spiaggia aperta di sabbia chiara tra le colline, famosa per il surf e il parapendio.
+225|Controlla le bandiere e le correnti prima di entrare.
+226|Spiaggia lunga con onde forti, accanto alle dune più famose dell'isola.
+227|Si abbina alle dune per il sandboard.
+228|Spiaggia accanto al canale che collega la laguna al mare e a un piccolo villaggio di pescatori.
+229|Attraversa il ponte pedonale e cammina lungo il canale.
+230|La spiaggia più lunga dell'isola, con dune e poche costruzioni.
+231|Porta l'acqua: non ci sono quasi chioschi.
+232|Spiaggia lunga e tranquilla di fronte all'isola di Campeche.
+233|È una delle migliori per camminare al tramonto.
+234|Spiaggia piccola e quasi nascosta, con un sentiero di accesso.
+235|Ci si arriva a piedi da Armação.
+236|Spiaggia con barche di pescatori e una chiesa su un lato.
+237|Un buon posto per mangiare pesce nei dintorni.
+238|Spiaggia remota in fondo alla strada, con un faro vicino.
+239|Ci si arriva con un lungo sentiero: usa scarpe comode.
+240|Spiaggia di surfisti con un belvedere sulle rocce.
+241|Guarda il mare prima di entrare: ci sono le onde.
+242|Spiaggia dalle acque calme e con molto movimento in estate.
+243|Tende a riempirsi in alta stagione.
+244|Spiaggia del nord con un lungomare di bar e case di lusso.
+245|È uno dei posti più cari per mangiare.
+246|Lunga spiaggia del nord con molti servizi vicini.
+247|Ci sono autobus diretti per il Centro.
+248|Spiaggia pulita nel nord dell'isola, accanto a un resort.
+249|Ha siti con antiche iscrizioni sulle rocce.
+250|Belvedere e natura
+251|Campo di dune di sabbia bianca dove si fa sandboard e si cammina.
+252|Porta acqua e crema solare: non c'è quasi ombra.
+253|Belvedere sulla baia e sul centro della città.
+254|Meglio in una giornata limpida.
+255|Belvedere con vista sulla laguna circondata da dune e colline.
+256|È un buon punto per il tramonto.
+257|Belvedere sulla spiaggia Brava e sulla costa nord.
+258|Sali con la luce del giorno.
+259|Sentiero di circa due ore nel bosco, lungo la laguna, fino a piccoli villaggi di pescatori.
+260|Si torna in barca fino al ponte della Lagoa.
+261|Sentiero impegnativo di circa due ore con vista sul mare fino a Praia da Galheta.
+262|Porta acqua e parti per tempo.
+263|Laguna d'acqua dolce circondata dal bosco, con sentieri.
+264|È ideale per una giornata tranquilla.
+265|Grande laguna al centro dell'isola, con ristoranti e sport nautici.
+266|È il centro della vita notturna in inverno.
+267|La piazza storica del centro, con un fico centenario citato nell'inno della città.
+268|È il punto di partenza del centro storico.
+269|Il ponte sospeso del 1926, simbolo di Florianópolis.
+270|Di notte è illuminato.
+271|Uno degli edifici più belli del centro.
+272|Si visita nello stesso giro della piazza.
+273|Antico mercato del centro con banchi di cibo, bar e artigianato.
+274|È un buon posto per assaggiare pesce e frutti di mare.
+275|Antica residenza del governatore del XVIII secolo, oggi museo storico.
+276|Abbinalo alla piazza di fronte.
+277|Casa natale del pittore catarinense, trasformata in museo.
+278|Antica dogana del porto, oggi centro culturale e museo.
+279|Si trova accanto al Mercato Pubblico.
+280|Museo universitario con reperti archeologici ed etnologici della regione.
+281|Controlla prima di andare se è aperto quel giorno.
+282|Teatro comunale del XIX secolo, esempio di architettura locale.
+283|Guarda il cartellone per assistere a uno spettacolo.
+284|Fortezza del 1740 di fronte al mare, parte delle difese coloniali dell'isola.
+285|Abbinala a una spiaggia del nord.
+286|Antico villaggio di immigrazione azzorriana con chiesa e museo etnologico.
+287|È il posto migliore per mangiare ostriche sull'isola.
+288|Paese tranquillo sulla costa ovest, con ristoranti sull'acqua.
+289|Cammina lungo la costa fino a Sambaqui.
+290|Antica casa padronale e mulino dell'epoca azzorriana.
+291|Si visita nella stessa uscita del paese.
+292|grande casa antica
+293|Casa del 1780 sul sentiero della Costa da Lagoa, costruita da schiavi.
+294|È sul sentiero: si vede strada facendo.
+295|Natura e fauna
+296|Centro di conservazione delle tartarughe marine con museo e vasche didattiche.
+297|È il museo più visitato del sud del Brasile.
+298|Orto botanico della città con sentieri e aree verdi.
+299|Controlla prima di andare se è aperto.
+300|Parco con passerelle sulla mangrovia e centro visitatori.
+301|Lungo sentiero fino all'estremità sud dell'isola, con faro e spiaggia.
+302|Fallo con tempo e acqua a sufficienza.
+303|Ristorante di pesce e frutti di mare con le pareti piene di biglietti lasciati dai visitatori.
+304|Prova la tainha alla griglia.
+305|Ristorante sulle rive della Lagoa da Conceição con piatti tradizionali.
+306|Prova il grongo alla maniera dello chef.
+307|Piccolo bistrot romantico di fronte alla spiaggia, con solo cinque tavoli e una galleria.
+308|Ristorante sotto il ponte Hercílio Luz con cucina regionale e ampia carta dei vini.
+309|Prenota un tavolo per la cena.
+310|Banco di frutti di mare freschi dentro il Mercato Pubblico.
+311|Vai un sabato mattina, quando c'è più movimento.
+312|Bar di frutti di mare del Mercato Pubblico.
+313|È un classico per un drink con stuzzichini.
+314|Ristorante di frutti di mare sulla strada di Ribeirão da Ilha, la zona delle ostriche.
+315|Ordina le ostriche della zona.
+316|Ristorante di ostriche e frutti di mare della costa sud.
+317|Porta tempo: è un pranzo da tavolata lunga.
+318|Ristorante di frutti di mare di fronte al mare nel sud dell'isola.
+319|Ordina il pesce del giorno.
+320|Ristorante di frutti di mare sul viale della Lagoa.
+321|È una buona sosta dopo una spiaggia dell'est.
+322|Buffet vario di cucina casalinga, in un ambiente semplice e pulito.
+323|È un buon pranzo economico in centro.
+324|Cucina casalinga con servizio attento e ambiente con aria condizionata.
+325|Ideale per un pasto semplice.
+326|Cucina casalinga con un piano superiore ventilato per i giorni caldi.
+327|Cucina brasiliana casalinga alla Lagoa, con servizio veloce.
+328|È una buona opzione per il pranzo.
+329|Locale accogliente con menù vario e ben condito.
+330|Buona opzione per un pranzo casalingo senza fretta.
+331|Ristorante di cucina regionale in centro.
+332|Chiedi dei piatti del giorno.
+333|Costine e cucina brasiliana nel nord dell'isola.
+334|Ordina porzioni da dividere.
+335|Ristorante di cucina d'autore in centro.
+336|Hamburgeria nascosta in una strada senza uscita, con maionese verde fatta in casa.
+337|È difficile da trovare: segui la mappa.
+338|Griglie e churrasco
+339|Churrascheria alla carta con pane all'aglio e insalata inclusi.
+340|Si trova dall'altra parte del ponte.
+341|Churrascheria tradizionale con tagli di carne alla griglia.
+342|Ordina tagli da dividere.
+343|Braceria e griglieria.
+344|Chiedi del taglio del giorno.
+345|Catena di carni alla griglia nel centro commerciale.
+346|È una scelta sicura con i bambini.
+347|Pizze e paste
+348|Calzoni da portare via o da mangiare in un locale pulito e veloce.
+349|Ci sono filiali in altri quartieri.
+350|Pizzeria semplice in centro.
+351|Ordina a fette.
+352|Pizzeria con impasto sottile e vista sul lungomare.
+353|Ordina metà e metà.
+354|Pizzeria a legna alla Lagoa.
+355|Si abbina bene a un giro sul viale.
+356|Pizzeria con forno a Santa Mônica.
+357|È una zona di ristoranti.
+358|Ristorante di pasta conosciuto in città.
+359|Ristorante italiano a Canasvieiras.
+360|Locale di pasta nella zona della Lagoa.
+361|Un buon piano per una cena tranquilla.
+362|Ristorante di sushi in centro.
+363|Ordina combinati da dividere.
+364|Sushi bar con atmosfera lounge.
+365|Prenota nel fine settimana.
+366|Taqueria messicana a Santa Mônica.
+367|Ordina taco da dividere.
+368|Cibo messicano veloce in centro.
+369|Buona opzione di passaggio.
+370|Cibo mediorientale al volo.
+371|Per mangiare in fretta.
+372|Ristorante a tema della catena internazionale.
+373|È un buon programma con i bambini.
+374|Caffè, panifici e dolci
+375|Caffè per colazioni e torte alla Lagoa.
+376|Ideale per una colazione lunga.
+377|Caffè e bistrot con tè e piatti internazionali.
+378|Buon posto per una pausa tranquilla.
+379|Panificio con caffè alla Lagoa.
+380|Portati qualcosa per la spiaggia.
+381|Panificio artigianale.
+382|Prova il pane del giorno.
+383|Caffè coloniale di cucina mineira con tavolo lungo.
+384|Vai con la fame: la tavola è abbondante.
+385|caffè coloniale
+386|Locale di cucina portoghese nel vecchio paese.
+387|Abbinalo al giro del paese.
+388|Gelateria artigianale.
+389|Ordina due gusti.
+390|Gelateria di quartiere.
+391|Buon dolce dopo la spiaggia.
+392|Açaí e crêpe a Campeche.
+393|È un classico dopo la spiaggia.
+394|açaí
+395|Viale di bar e ristoranti, centro della vita notturna in inverno.
+396|Vale la pena passeggiarci anche senza consumare.
+397|Passeggiata sul mare con bar e locali sulla spiaggia.
+398|È la zona più movimentata di festa in estate.
+399|Passeggiata di bar e ristoranti di fronte alla spiaggia.
+400|C'è più movimento in estate.
+401|Bar di frutti di mare al volo.
+402|Ordina stuzzichini e birra.
+403|Bar di birra alla spina in centro.
+404|Serata da bancone.
+405|Boteco di birra e cibo da bar.
+406|Chiedi delle birre alla spina del giorno.
+407|boteco
+408|Bar per dopolavoro e serata in centro.
+409|Programma da dopolavoro.
+410|Bar fatto con container.
+411|Buon posto per una birra all'aperto.
+412|Bar di fronte alla spiaggia della Barra.
+413|Ideale per un drink al tramonto.
+414|Bar con stuzzichini alla Lagoa.
+415|Pub in stile inglese alla Lagoa.
+416|Buon programma di musica e birra.
+417|Pub nel nord dell'isola.
+418|Più movimento in stagione.
+419|Bar di birra artigianale alla spina.
+420|Prova le birre alla spina della casa.
+421|Discoteche e musica dal vivo
+422|Locale su due piani con tre bar e musica dal vivo, per un pubblico over 35.
+423|Si trova sotto il ponte Hercílio Luz.
+424|Discoteca della Lagoa.
+425|Locale per feste nel nord.
+426|Controlla il programma prima di andare.
+427|Beach club sul lungomare di Jurerê Internacional, aperto tutto l'anno.
+428|È un'uscita costosa: controlla il programma.
+429|Grande discoteca di Jurerê Internacional.
+430|Si usa di più in estate.
+431|Lounge di sigari e cocktail dentro un hotel.
+432|Uscita tranquilla e costosa.
+433|Si noleggiano tavole per scivolare sulle dune.
+434|Porta acqua e un cappellino.
+435|Volo in biposto in parapendio con vista sulla Lagoa e sul mare.
+436|Si prenota con una scuola autorizzata.
+437|Battesimo e corsi nelle spiagge dell'isola.
+438|Scegli un centro d'immersione autorizzato.
+439|Lezioni di surf per ogni livello.
+440|Chiedi se tavola e lycra sono inclusi.
+441|Giro in stand up paddle su acque calme.
+442|È adatto ai principianti.
+443|Lezioni e noleggio sulla laguna, con vento quasi tutto l'anno.
+444|Controlla le previsioni.
+445|Giri in barca
+446|Barca di linea di circa 45 minuti tra i paesini e il ponte della Lagoa.
+447|Si paga quando si scende.
+448|Barca per l'isola di Campeche, riserva con sentiero guidato, snorkeling e spiaggia dall'acqua limpida.
+449|I posti giornalieri sono limitati: prenota in anticipo in estate.
+450|Uscita in barca alla riserva marina di Arvoredo, con battesimo di immersione o snorkeling tra pesci e tartarughe.
+451|Operano solo aziende autorizzate: scegline una abilitata.
+452|Giro in barca nella baia Nord con sosta alla fortezza di Anhatomirim e possibilità di vedere i delfini.
+453|Alcuni giri di solito includono il pranzo a bordo: chiedi prima di prenotare.
+454|Spiagge e forti
+455|Fortezza coloniale su un'isola della baia Nord, raggiungibile in barca.
+456|Si abbina ai giri per vedere i delfini.
+457|Fortezza coloniale del 1740 su un'isola della baia Nord, restaurata e aperta alle visite.
+458|Si arriva in goletta dal porto del centro: l'università che la gestisce non organizza il trasferimento.
+459|Antico villaggio di pescatori sulla costa sud, oggi meta per il surf.
+460|Si arriva in auto: è a sud dell'isola.
+461|Spiaggia da surf di sabbia chiara, a circa 5 km da Garopaba.
+462|Ha bar con ambiente giovane.
+463|Penisola con 22 spiagge dall'acqua limpida, ideale per immersioni e snorkeling.
+464|È un'escursione di un'intera giornata lunga.
+465|Città di mare con grattacieli, parco e funivia.
+466|È un'uscita di un'intera giornata.
+467|Città di origine tedesca, famosa per l'Oktoberfest di ottobre.
+468|Grande acquario con pinguini e tunnel degli squali, a un'ora e mezza di strada.
+469|Abbinalo alla funivia della città per una giornata completa.
+470|pinguini
+471|Grande parco divertimenti con montagne russe, spettacoli e zoo, a circa 100 km dall'isola.
+472|Conviene comprare il biglietto in anticipo e dedicarci l'intera giornata.
+473|Ostello con personale gentile e buon wifi nella Lagoa.
+474|È una zona di vita notturna.
+475|Ostello della rete Hostelling International vicino al terminal.
+476|I prezzi cambiano con la stagione.
+477|Ostello di fronte alla spiaggia di Ponta das Canas, con attività locali.
+478|I gestori parlano inglese.
+479|Ostello dall'atmosfera tranquilla.
+480|Ostello per surfisti a Campeche.
+481|È vicino alla spiaggia.
+482|Ostello nella Lagoa.
+483|Buon punto per uscire la sera.
+484|Pousadas e hotel di fascia media
+485|Uno degli hotel più antichi della città, ammodernato.
+486|Si trova sulla terraferma.
+487|Pousada di fronte alla Praia Mole.
+488|È comoda per il surf.
+489|Hotel a 100 metri dalla spiaggia Joaquina, con caffetteria.
+490|Perfetto per i surfisti.
+491|Hotel con appartamenti e colazione coloniale di fronte al mare.
+492|È una zona per famiglie.
+493|Cabine con vista sulla Lagoa, con piscina.
+494|Si trova tra Mole e Joaquina.
+495|Hotel del centro a pochi minuti dal terminal degli autobus.
+496|È comodo per arrivare e partire.
+497|Piccolo hotel in una casa portoghese dell'Ottocento con 11 suite e giardino.
+498|Hotel da 120 camere con piscina e sauna.
+499|Ha vista sulla baia.
+500|Hotel di catena in centro.
+501|Buon punto per visitare il centro storico.
+502|Hotel di categoria con vista sulla baia.
+503|Prenota una camera con vista.
+504|Hotel di catena con servizi completi.
+505|È più un soggiorno di città che di mare.
+506|Resort
+507|Resort all inclusive con spa, ideale per famiglie e di fronte a una spiaggia pulita.
+508|Hotel di lusso con spa, piscina ed eliporto, accanto al Beiramar Shopping.
+509|È l'hotel classico del centro.
+510|Resort a 20 metri dalla spiaggia di Jurerê.
+511|È una zona di feste e di estate.
+512|Complesso ricettivo sulla spiaggia.
+513|Meglio in alta stagione.
+514|Centri commerciali e mercati
+515|Galleria di bancarelle popolari in centro.
+516|Contratta con calma.
+517|Strada pedonale del centro, con negozi e ristoranti.
+518|È ottima per una passeggiata a piedi.
+519|Piccolo centro commerciale nella Lagoa.
+520|Utile per commissioni veloci.
+521|Centro commerciale con circa 200 negozi e cinema moderni.
+522|Ha uno degli schermi più grandi del Brasile.
+523|Il centro commerciale più antico dello stato, con 180 negozi e 7 sale cinematografiche.
+524|Si trova a São José, a circa 10 minuti dal centro.
+525|Centro commerciale di quartiere vicino all'università.
+526|Utile se alloggi nei dintorni.
+527|Centro commerciale con circa 200 negozi vicino alla Beira-Mar Norte.
+528|È il più comodo del centro.
+529|Centro commerciale con 160 negozi e 8 sale cinematografiche.
+530|Si trova sulla strada verso nord.
+531|Centro commerciale del centro.
+532|Buon posto per una pausa.
+533|Mercadinho di quartiere per acqua, snack e le cose di base.
+534|Mercadinho è il nome del negozietto di quartiere.
+535|Mercadinho di quartiere con le cose di tutti i giorni.
+536|Utile se sei in centro.
+537|Mercadinho di quartiere.
+538|Va bene per acqua e bevande.
+539|Minimarket nella Lagoa.
+540|Comodo al ritorno dalla festa.
+541|Armazém (alimentari) di quartiere nella Lagoa.
+542|Armazém significa alimentari.
+543|armazém
+544|Mercadinho di Campeche.
+545|Vicino alle pousada del sud.
+546|Mercadinho di quartiere nel sud.
+547|Utile per le cose di base.
+548|Mercadinho del nord.
+549|Vicino alle spiagge del nord.
+550|Supermercato di una catena regionale.
+551|Va bene per fare scorta.
+552|Supermercato di una catena locale.
+553|Buona opzione per caricarsi di acqua.
+554|Ipermercato di catena.
+555|Buon posto per la spesa grande.
+556|Supermercato di catena vicino a Jurerê.
+557|Utile se alloggi nel nord.
+558|Supermercato di catena del nord.
+559|Buon posto per fare rifornimento.
+560|Supermercato di Campeche.
+561|Supermercato della Lagoa.
+562|Va bene per rifornire la casa in affitto.
+563|Una delle spiagge da surf più conosciute dell'isola.
+564|Noleggia una tavola sulla spiaggia.
+565|Onde forti e buon ambiente da surf.
+566|Controlla il livello prima di entrare.
+567|Onde accanto al canale della laguna.
+568|È un buon posto per i principianti.
+569|Sentieri e sport d'avventura
+570|Sentiero fino a una spiaggia remota nell'est dell'isola.
+571|Lungo cammino fino all'estremità sud dell'isola.
+572|Camminata di circa due ore intorno alla laguna.
+573|Si torna in barca.
+574|Windsurf su acque calme.
+575|Meglio con vento moderato.
+576|Kitesurf sulla laguna.
+577|Immersioni sulla costa nord.
+578|Scegli un centro autorizzato.
+579|Volo libero sopra la laguna.
+580|Si fa con una scuola.
+581|Si scende su una tavola lungo le dune più famose dell'isola; ci sono chioschi che noleggiano la tavola a ore.
+582|Porta crema solare e acqua: sulle dune non c'è ombra.
+583|Parchi e spettacoli
+584|Parco acquatico nel nord dell'isola.
+585|Porta la crema solare.
+586|Teatro culturale del centro.
+587|Cinema moderni con sale ampie.
+588|Uno degli schermi più grandi del paese.
+589|Beach club con musica e spettacoli dal vivo; nei giorni di spettacolo si paga l'ingresso con consumazione minima.
+590|Controlla se la consumazione minima viene detratta per intero prima di pagare.
+591|beach club
+592|Spa del resort.
+593|Shopping e mercati
+594|La città storica
+595|Giorno 1 · mattina
+596|Giorno 1 · mezzogiorno
+597|Giorno 1 · pomeriggio
+598|Giorno 2 · mattina
+599|Giorno 2 · pomeriggio
+600|Giorno 2 · sera
+601|Giorno 3 · mattina
+602|Giorno 3 · pomeriggio
+603|Estate
+604|Mappe
+605|Aeroporto
+606|Traffico
+607|Parcheggio
+608|A piedi e in bici
+609|Piste ciclabili
+610|Attenzione alle distanze
+611|Polizia Militare (emergenze)
+612|Ambulanza (SAMU)
+613|Vigili del fuoco e soccorso in mare
+614|Violenza contro le donne
+615|Zone dove fare attenzione
+616|In mare
+617|Il sole è molto forte: crema solare, cappello e tanta acqua.
+618|Con queste precauzioni, la grande maggioranza delle visite si svolge senza problemi.
+619|Se ti rubano il passaporto, dopo la denuncia vai al tuo consolato: sono sulla mappa in Info > Aiuto.
+620|Fai un'assicurazione di viaggio.
+621|Real (BRL).
+622|Carte e Pix
+623|Sportelli bancomat
+624|Usa i bancomat dentro banche o centri commerciali, di giorno. Se il bancomat ti propone di addebitare nella tua valuta, scegli i reais.
+625|I negozi di strada aprono in orario commerciale; i centri commerciali tutti i giorni fino a sera.
+626|Estate (dic–mar)
+627|Autunno (apr–giu)
+628|Inverno (lug–set)
+629|Primavera (ott–nov)
+630|Per avere dati, la cosa più semplice è una eSIM o una SIM locale.
+631|Si parla portoghese. Parlando spagnolo lentamente ti capiscono abbastanza; qui sotto le parole più utili.
+632|In spiaggia
+633|Es.: LATAM, GOL, Aerolíneas Argentinas…
+634|Spiagge
+635|Importo in reais
+636|Non accettare passaggi da chi ti offre un'auto nella sala arrivi.
+637|Prima di uscire, metti via il telefono: non tenerlo in mano per strada.
+638|Se il tuo telefono supporta l'eSIM, puoi attivarla prima di partire: è la cosa più comoda.
+639|Per comprare una SIM in Brasile ti chiedono il passaporto e a volte un CPF (codice fiscale): nei negozi degli operatori lo risolvono.
+640|Molti bar, hotel e centri commerciali hanno Wi-Fi gratis.
+641|Con la carta puoi pagare quasi tutto, anche contactless.
+642|Porta un po' di contanti per la spiaggia, i chioschi e le bancarelle.
+643|Se il bancomat o il POS ti propone di addebitare nella tua valuta, scegli di pagare in reais.
+644|Localiza
+645|Movida
+646|Unidas
+647|Hertz
+648|Con la patente di un paese del Mercosur puoi guidare da turista; altrimenti porta anche il permesso internazionale di guida.
+649|Ci sono pedaggi sulle strade: molte auto a noleggio hanno il pagamento automatico incluso, chiedi al ritiro.
+650|Non lasciare niente in vista in auto e parcheggia in posti custoditi o nei parcheggi.
+651|Auto con autista. Vedi il prezzo prima di chiamare.
+652|L'altra app di auto con autista molto usata in Brasile, anche con taxi.
+653|Mappe e percorsi con i mezzi, a piedi e in bici.
+654|Per mangiare
+655|L'app di consegna di cibo più usata in Brasile.
+656|Cibo, spesa e farmacia a domicilio.
+657|In Brasile si usa per tutto: prenotazioni, domande e perfino per ordinare.
+658|Per tradurre
+659|Per parlare con chi non parla la tua lingua: traduce quello che dici, testi e cartelli con la fotocamera.
+660|Buongiorno (il pomeriggio, "Boa tarde"; la sera, "Boa noite")
+661|Ciao, a qualsiasi ora
+662|Grazie ("obrigado" se sei un uomo, "obrigada" se sei una donna)
+663|Per favore
+664|Ciao
+665|Per chiedere il conto
+666|Per chiedere se accettano la carta
+667|Per ordinare una birra alla spina
+668|Per chiedere se possono parlarti in spagnolo
+669|📱 Come proteggere il telefono per strada e in spiaggia
+670|Consolati
+671|Il terminal degli autobus a lunga percorrenza. Arriva e riparti in app o in taxi.
+672|Le farmacie aperte, sulla mappa. Molte sono aperte 24 ore.
+673|Trova i consolati sulla mappa.
+674|Chiosco sulla spiaggia
+675|Di spiaggia in spiaggia
+676|2 belvedere
+677|Luoghi in 4 zone diverse
+678|Passaporto o documento valido (basta quello del Mercosur) e una copia sul telefono
+679|Adattatore per prese di tipo N, quello a tre poli tondi
+680|Crema solare, cappello e infradito
+681|Uscire dall'aeroporto in app o in taxi ufficiale
+682|Belvedere
+683|Sentieri
+684|Gite di un giorno
+685|Alta stagione
+686|31 dicembre
+687|Febbraio o marzo
+688|Carnevale
+689|Marzo e aprile
+690|Giugno e luglio
+691|Feste di giugno (festas juninas)
+692|Parole in portoghese che vedrai
+693|Entrada · Saída
+694|Aberto · Fechado
+695|Aperto e chiuso.
+696|Rua · Avenida · Praça
+697|Via, viale e piazza: le vedrai in tutti gli indirizzi.
+698|Farmácia · Drogaria
+699|Farmacia.
+700|Molto consigliata: senza copertura, le cure private costano care.
+701|È piccolo: basta un'ora.
+702|Portate il repellente.
+703|Cucina brasiliana
+704|Prova il piatto del giorno.
+705|veloce
+706|legna
+707|Ordina da condividere.
+708|In estate prenota.
+709|medio oriente
+710|Bar e birrerie
+711|musica dal vivo
+712|Di solito apre nei fine settimana.
+713|Città vicine
+714|Meglio con una notte.
+715|Ostelli
+716|In estate prenota in anticipo.
+717|Hotel di categoria superiore
+718|È lontano dal centro.
+719|alimentari
+720|Surf e mare
+721|Parti presto.
+722|Porta acqua e scarpe comode.
+723|Guarda il cartellone.
+724|spettacolo
+725|Si prenota in anticipo.
+726|1ª Delegacia de Polícia · Centro
+727|Lagoa ed Est ·
+728|Bar sulla spiaggia e vita notturna
+729|Praia de Botafogo 228, Botafogo
