@@ -8,6 +8,7 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 
 ## Últimos cambios
 
+- 22/12 · #415 · Florianópolis, ciudad 44: 184 lugares con las playas de la isla, la Lagoa, las fortalezas, el sur y las escapadas a Balneário Camboriú y Blumenau, 19 fotos, identidad e intro propias y 8 idiomas; faltan lugares con fuente en varios niveles de precio.
 - 22/12 · #422 · Clima del inicio: si está despejado pero se espera lluvia, dice "Se espera lluvia" y muestra el porcentaje, en vez de "Hay lluvia"; en 8 idiomas.
 - 22/12 · #404 · Budapest (+8), Los Ángeles (+5), Florencia (+3), Miami (+2) y Cancún (+2): más lugares para completar los niveles de precio, con fuente.
 - 22/12 · #416 · Globo de inicio más fluido (se proyectan solo los pedazos de continente que se ven, sin desenfoques caros, ruta y ciudades en una capa aparte), la ruta roja llega siempre justo a los puntos, no se traba con toques rápidos ni al cambiar de pestaña, y 3 detalles: brillo del borde más suave, ciudades que laten despacito y un destello que recorre la ruta.
@@ -17,7 +18,6 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 - 11/12 · #409 · Cartagena de Indias, ciudad 42: 207 lugares con las islas del Rosario, Barú, Palenque y Mompox, Transcaribe, 40 fotos, identidad e intro propias y 8 idiomas.
 - 11/12 · #407 · Sídney, ciudad 41: 215 lugares con Bondi, Manly, las Blue Mountains y Hunter Valley, trenes y ferries, 83 fotos, identidad e intro propias y 8 idiomas.
 - 11/12 · #405 · Orlando, ciudad 40: 205 lugares con parques temáticos, Kissimmee, Winter Park y escapadas al centro espacial y las playas, 55 fotos, identidad e intro propias y 8 idiomas.
-- 11/12 · #401 · Cusco, ciudad 39: 223 lugares con el Valle Sagrado y Machu Picchu, tren a Machu Picchu, 54 fotos, identidad e intro propias y 8 idiomas.
 
 ## Decidido
 
@@ -89,6 +89,7 @@ Todas tienen la misma estructura: lugares en 9 categorías, mapa con puntos de a
 | Sídney (`sidney`) | 215 | Agenda fija | `docs/fuentes-sidney.md` | Fotos de 132 lugares; niveles de precio estimados; webs de hoteles, bares y comercios sin abrir una por una; celular real |
 | Cartagena de Indias (`cartagena`) | 207 | Agenda fija | `docs/fuentes-cartagena.md` | Fotos de 167 lugares; niveles de precio estimados; excursiones y clubes de playa con ubicación aproximada; webs de comercios sin abrir una por una; celular real |
 | Marrakech (`marrakech`) | 198 | Agenda fija | `docs/fuentes-marrakech.md` | Fotos de 30 lugares; niveles de precio estimados; excursiones y tours con ubicación aproximada; webs de comercios sin abrir una por una; celular real |
+| Florianópolis (`florianopolis`) | 184 | Agenda fija | `docs/fuentes-florianopolis.md` | Fotos de 19 lugares; niveles de precio estimados y huecos de la regla de 3 por nivel (ver, tours, escapadas, deporte, ocio, compras); 7 lugares sin ubicación en el mapa; celular real |
 
 La cantidad de lugares se contó el 19/11/2026 desde `data/` (lista `places` de cada ciudad). Las agendas automáticas las baja `.github/workflows/publicar-guia.yml` dos veces por día con los scripts de `herramientas/`. Solo Buenos Aires tiene las 6 capas de zonas del mapa.
 
