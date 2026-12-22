@@ -96,5 +96,7 @@ window.GUIA_CIUDADES = [
   { id: "florianopolis", name: "Florianópolis", country: "Brasil", flag: "🇧🇷", letra: "Quicksand:wght@600;700",
     files: ["florianopolis", "florianopolis-coords", "florianopolis-extra", "florianopolis-zones", "florianopolis-lugares", "florianopolis-hoy", "florianopolis-local"] },
   { id: "puntacana", name: "Punta Cana", country: "República Dominicana", flag: "🇩🇴", letra: "Fredoka:wght@600;700",
-    files: ["puntacana", "puntacana-coords", "puntacana-extra", "puntacana-zones", "puntacana-lugares", "puntacana-hoy", "puntacana-local"] }
+    files: ["puntacana", "puntacana-coords", "puntacana-extra", "puntacana-zones", "puntacana-lugares", "puntacana-hoy", "puntacana-local"] },
+  { id: "bariloche", name: "Bariloche", country: "Argentina", flag: "🇦🇷", letra: "Fredoka:wght@600;700",
+    files: ["bariloche", "bariloche-coords", "bariloche-extra", "bariloche-zones", "bariloche-lugares", "bariloche-hoy", "bariloche-local"] }
 ];
