@@ -280,6 +280,8 @@
   const WX = c => c === 0 ? ["☀️", "Despejado"] : c <= 2 ? ["⛅", "Algo nublado"] : c === 3 ? ["☁️", "Nublado"] : c <= 48 ? ["🌫️", "Niebla"] : c <= 67 ? ["🌧️", "Lluvia"] : c <= 77 ? ["❄️", "Nieve"] : c <= 82 ? ["🌦️", "Chaparrones"] : ["⛈️", "Tormenta"];
   const wxFresh = () => wx && Date.now() - wx.t < 3 * 3600e3;
   const isRain = () => wxFresh() && (wx.code >= 51 || wx.rain >= 70);
+  /* Llueve ahora (código del tiempo) o solo se espera en el día (probabilidad alta): cambia el texto, no los planes (tarjeta #422). */
+  const lloviendo = () => wxFresh() && wx.code >= 51;
   const loadWeather = () => {
     if (wx && Date.now() - wx.t < 30 * 60e3) return;
     const c = city.center || LOC.coordCentro || [0, 0];
@@ -294,11 +296,11 @@
   const weatherHtml = () => {
     if (!wxFresh()) return "";
     const w = WX(wx.code);
-    const advice = isRain() ? ((city.itineraries || []).some(i => i.id === "lluvia") ? '<a href="#/itinerario/lluvia">Hay lluvia: mirá el plan bajo techo →</a>' : "Hay lluvia: buscá planes bajo techo.")
+    const advice = isRain() ? ((city.itineraries || []).some(i => i.id === "lluvia") ? '<a href="#/itinerario/lluvia">' + (lloviendo() ? "Hay lluvia: mirá el plan bajo techo →" : "Se espera lluvia: mirá el plan bajo techo →") + "</a>" : (lloviendo() ? "Hay lluvia: buscá planes bajo techo." : "Se espera lluvia: buscá planes bajo techo."))
       : wx.max >= 30 ? "Mucho calor: museos al mediodía, parques al atardecer."
       : wx.max <= 12 ? "Día fresco: llevá abrigo."
       : "Lindo día para caminar la ciudad.";
-    return '<span class="wx-now"><span aria-hidden="true">' + w[0] + "</span> <b>" + wx.temp + "°</b> " + w[1] + " · máx " + wx.max + "° / mín " + wx.min + "°" + (wx.rain >= 40 && !isRain() ? " · lluvia " + wx.rain + " %" : "") + '</span><span class="wx-tip">' + advice + "</span>";
+    return '<span class="wx-now"><span aria-hidden="true">' + w[0] + "</span> <b>" + wx.temp + "°</b> " + w[1] + " · máx " + wx.max + "° / mín " + wx.min + "°" + (wx.rain >= 40 && !lloviendo() ? " · lluvia " + wx.rain + " %" : "") + '</span><span class="wx-tip">' + advice + "</span>";
   };
   const paintWeather = () => { const el = $("#wx"); if (el) { el.innerHTML = weatherHtml(); el.hidden = !el.innerHTML; } };
   const loadFx = () => {
@@ -442,7 +444,7 @@
     const seed = t.getDate() + t.getMonth() * 31;
     if (userLL) items.sort((a, b) => (a.ll ? km(userLL, a.ll) : 1e9) - (b.ll ? km(userLL, b.ll) : 1e9));
     else items.sort((a, b) => b.q - a.q || seeded(a.id, seed) - seeded(b.id, seed));
-    return { title: title + (userLL ? " cerca tuyo" : ""), sub: rain ? "Hay lluvia: priorizamos planes bajo techo." : "", items: items.slice(0, 10) };
+    return { title: title + (userLL ? " cerca tuyo" : ""), sub: rain ? (lloviendo() ? "Hay lluvia: priorizamos planes bajo techo." : "Se espera lluvia: priorizamos planes bajo techo.") : "", items: items.slice(0, 10) };
   };
 
   /* ── Hoy en Buenos Aires (tarjetas #64 y #65): solo lo que pasa hoy. Lo que ya pasó desaparece solo y al otro día aparece lo nuevo. ── */
