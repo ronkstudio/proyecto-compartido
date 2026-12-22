@@ -556,5 +556,11 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Mirá la programación y las puertas de entrada.": "查看节目安排和入场口。",
 "Sala dedicada sobre todo a espectáculos cómicos y de sátira.": "以喜剧和讽刺表演为主的场馆。",
 "Tranvía de Florencia": "佛罗伦萨有轨电车",
-"La Marmora Orto Botanico": "La Marmora Orto Botanico"
+"La Marmora Orto Botanico": "La Marmora Orto Botanico",
+"Spa termal de Monsummano Terme con una gruta natural de vapor, un lago subterráneo tibio y una pileta termal al aire libre.": "蒙苏马诺泰尔梅的温泉水疗中心，有天然蒸汽洞穴、温热的地下湖和露天温泉池。",
+"La entrada a la pileta termal no incluye la gruta: reservá aparte el baño de vapor.": "温泉池门票不含洞穴：蒸汽浴需另外预订。",
+"Un gran centro deportivo en Campi Bisenzio, con piletas, un parque acuático cubierto y otro al aire libre en verano.": "坎皮比森齐奥的大型运动中心，有多个泳池、一座室内水上乐园，夏天还有露天水上乐园。",
+"Mirá en la web qué parque acuático está abierto según la temporada.": "请在官网查看不同季节开放的是哪座水上乐园。",
+"Campo de golf de dieciocho hoyos diseñado por Arnold Palmer, en una antigua finca de los Medici cerca de Prato.": "由阿诺德·帕尔默设计的十八洞高尔夫球场，位于普拉托附近一处昔日美第奇家族的庄园。",
+"Reservá la salida y preguntá si están habilitados los dieciocho hoyos.": "请预约开球时间，并问清十八个洞是否全部开放。"
 });

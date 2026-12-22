@@ -244,5 +244,10 @@ window.CITY_COORDS.losangeles = {
   "whole-foods-market-de-venice": [34.00124, -118.46974],
   "trader-joe-s-de-west-hollywood": [34.09779, -118.36503],
   "trader-joe-s-de-westwood": [34.06212, -118.44395],
-  "vons-de-sunset-en-los-feliz": [34.09707, -118.28799]
+  "vons-de-sunset-en-los-feliz": [34.09707, -118.28799],
+  "tower-bar": [34.09500, -118.37139],
+  "polo-lounge": [34.08144, -118.41369],
+  "pelican-hill-golf-club": [33.59117, -117.85100],
+  "trump-national-golf-club-los-angeles": [33.72902, -118.34390],
+  "medieval-times-buena-park": [33.85136, -117.99710]
 };

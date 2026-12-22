@@ -228,7 +228,11 @@
     ["ocio", "Para chicos", "La Specola", "Oltrarno", "Via Romana", 2, "El museo de historia natural, con animales y modelos de cera.", "Algunas salas pueden impresionar.", ["ciencias naturales","chicos"]],
     ["ocio", "Cultura y eventos", "Autodromo del Mugello", "Fuera de Florencia", "Via Senni 15, Scarperia e San Piero", 4, "Circuito de carreras de autos y motos en las colinas del Mugello.", "Mirá el calendario y andá en auto.", ["motos","carreras"]],
     ["ocio", "Cultura y eventos", "Visarno Arena", "Otros barrios", "Parco delle Cascine", 4, "El predio de los grandes recitales al aire libre en las Cascine.", "Mirá la programación y las puertas de entrada.", ["recitales","aire libre"]],
-    ["ocio", "Teatros y música", "Teatro Puccini", "Otros barrios", "Piazza Puccini", 3, "Sala dedicada sobre todo a espectáculos cómicos y de sátira.", "Las obras son en italiano.", ["humor","teatro"]]
+    ["ocio", "Teatros y música", "Teatro Puccini", "Otros barrios", "Piazza Puccini", 3, "Sala dedicada sobre todo a espectáculos cómicos y de sátira.", "Las obras son en italiano.", ["humor","teatro"]],
+    /* Más opciones por nivel de precio (tarjeta #404, fuentes en docs/fuentes-florencia.md) */
+    ["escapadas", "Naturaleza", "Grotta Giusti", "Fuera de Florencia", "", 4, "Spa termal de Monsummano Terme con una gruta natural de vapor, un lago subterráneo tibio y una pileta termal al aire libre.", "La entrada a la pileta termal no incluye la gruta: reservá aparte el baño de vapor.", ["termas","excursion","reserva"]],
+    ["deporte", "Golf, remo y piletas", "Hidron", "Fuera de Florencia", "Via di Gramignano, Campi Bisenzio", 2, "Un gran centro deportivo en Campi Bisenzio, con piletas, un parque acuático cubierto y otro al aire libre en verano.", "Mirá en la web qué parque acuático está abierto según la temporada.", ["pileta","chicos","verano"]],
+    ["deporte", "Golf, remo y piletas", "Golf Club Le Pavoniere", "Fuera de Florencia", "Via Traversa il Crocifisso, Prato", 4, "Campo de golf de dieciocho hoyos diseñado por Arnold Palmer, en una antigua finca de los Medici cerca de Prato.", "Reservá la salida y preguntá si están habilitados los dieciocho hoyos.", ["golf","medici","campo"]]
   ];
 
   /* Barrios que se ofrecen en el filtro de Explorar. */

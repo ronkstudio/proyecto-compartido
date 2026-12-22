@@ -545,5 +545,9 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El Embarcadero": "El Embarcadero",
 "Turismo (Playa del Carmen)": "Tourist desk (Playa del Carmen)",
 "Policía turística (Playa del Carmen)": "Tourist police (Playa del Carmen)",
-"Tres días de playa, ruinas mayas e isla. Tocá cada parada para ver el detalle.": "Three days of beach, Maya ruins and an island. Tap each stop to see the details."
+"Tres días de playa, ruinas mayas e isla. Tocá cada parada para ver el detalle.": "Three days of beach, Maya ruins and an island. Tap each stop to see the details.",
+"Bar de varios pisos en la zona de fiesta, con DJ, mucho baile y filas de conga entre la gente.": "A multi-level bar in the party zone, with DJs, lots of dancing and conga lines through the crowd.",
+"Andá con ganas de bailar: la conga arranca cuando el bar se llena.": "Go ready to dance: the conga starts once the bar fills up.",
+"Parque de aventura en la selva con tirolesas, vehículos anfibios, balsas por cavernas y nado en un río subterráneo, con buffet incluido.": "An adventure park in the jungle with zip lines, amphibious vehicles, rafts through caves and a swim in an underground river, with a buffet included.",
+"Comprá antes en la web oficial y llevá ropa que se pueda mojar.": "Buy ahead on the official website and bring clothes that can get wet."
 });

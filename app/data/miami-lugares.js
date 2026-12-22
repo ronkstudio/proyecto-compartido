@@ -218,7 +218,10 @@
     ["ocio", "Teatros y casinos", "Casino Hard Rock de Hollywood", "Fuera de Miami", "1 Seminole Way", 4, "El gran casino y hotel con forma de guitarra, al norte de Miami.", "Solo para mayores: llevá documento.", ["casino","shows"]],
     ["ocio", "Teatros y casinos", "Hipódromo Gulfstream Park", "Fuera de Miami", "901 South Federal Highway", 0, "Hipódromo, casino y paseo en Hallandale Beach.", "Confirmá los días de carreras.", ["caballos","gratis"]],
     ["ocio", "Teatros y casinos", "Magic City Casino", "Resto de Miami-Dade", "450 Northwest 37th Avenue", 2, "Casino cerca del aeropuerto.", "Solo para mayores: llevá documento.", ["casino"]],
-    ["ocio", "Teatros y casinos", "Faena Theater", "Mid y North Beach", "3201 Collins Avenue", 4, "Un teatro íntimo con espectáculos en vivo, dentro del hotel Faena.", "Reservá con tiempo y mirá cómo hay que ir vestido.", ["show","música","lujo"]]
+    ["ocio", "Teatros y casinos", "Faena Theater", "Mid y North Beach", "3201 Collins Avenue", 4, "Un teatro íntimo con espectáculos en vivo, dentro del hotel Faena.", "Reservá con tiempo y mirá cómo hay que ir vestido.", ["show","música","lujo"]],
+    /* Más opciones por nivel de precio (tarjeta #404, fuentes en docs/fuentes-miami.md) */
+    ["noche", "Bares", "Champagne Bar de The Surf Club", "Mid y North Beach", "9011 Collins Avenue", 4, "Bar de champán en el antiguo salón de baile del club histórico de los años treinta, dentro del hotel Four Seasons de Surfside, con una de las cartas de champán más grandes de Miami.", "Andá al atardecer y dejate recomendar una copa por el barman.", ["bar","lujo","clásico"]],
+    ["escapadas", "Parques para el día", "Nado con delfines en Theater of the Sea", "Fuera de Miami", "84721 Overseas Highway, Islamorada", 4, "Programas guiados para nadar con delfines o lobos marinos en un parque marino de los Cayos, que también tiene shows y playa en una laguna.", "Reservá el nado con anticipación: incluye la entrada al parque, y quien no nada puede mirar desde el borde.", ["animales","cayos","chicos"]]
   ];
 
   /* Barrios que se ofrecen en el filtro de Explorar. */

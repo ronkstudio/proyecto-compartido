@@ -203,5 +203,7 @@ window.CITY_COORDS.miami = {
   "hipodromo-gulfstream-park": [25.97847, -80.13799],
   "magic-city-casino": [25.77700, -80.26100],
   "charter-privado-de-snorkel-y-buceo-en-key-largo": [25.08791, -80.44125],
-  "faena-theater": [25.80754, -80.12334]
+  "faena-theater": [25.80754, -80.12334],
+  "champagne-bar-de-the-surf-club": [25.8773181, -80.1211661],
+  "nado-con-delfines-en-theater-of-the-sea": [24.9444333, -80.6035875]
 };

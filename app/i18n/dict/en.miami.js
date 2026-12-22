@@ -546,7 +546,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Salidas al arrecife de coral desde Key Largo.": "Trips to the coral reef from Key Largo.",
 "Usá protector solar que no dañe el coral.": "Use sunscreen that doesn't harm coral.",
 "Cancha de golf en Miami Beach.": "Golf course in Miami Beach.",
-"Reservá el turno con anticipación.": "Book your tee time in advance.",
 "Cancha de golf pública en Key Biscayne.": "Public golf course on Key Biscayne.",
 "La cancha del hotel Biltmore, en Coral Gables.": "The golf course of the Biltmore hotel, in Coral Gables.",
 "Canchas de tenis para alquilar en South Beach.": "Tennis courts for rent in South Beach.",
@@ -606,5 +605,9 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un teatro íntimo con espectáculos en vivo, dentro del hotel Faena.": "An intimate theatre with live shows, inside the Faena hotel.",
 "Reservá con tiempo y mirá cómo hay que ir vestido.": "Book ahead and check the dress code.",
 "Bahía de Biscayne": "Biscayne Bay",
-"2555 Ponce de Leon Boulevard, Coral Gables": "2555 Ponce de Leon Boulevard, Coral Gables"
+"2555 Ponce de Leon Boulevard, Coral Gables": "2555 Ponce de Leon Boulevard, Coral Gables",
+"Bar de champán en el antiguo salón de baile del club histórico de los años treinta, dentro del hotel Four Seasons de Surfside, con una de las cartas de champán más grandes de Miami.": "A champagne bar in the former ballroom of the historic 1930s club, inside the Four Seasons hotel in Surfside, with one of the largest champagne lists in Miami.",
+"Andá al atardecer y dejate recomendar una copa por el barman.": "Go at sunset and let the bartender recommend a glass.",
+"Programas guiados para nadar con delfines o lobos marinos en un parque marino de los Cayos, que también tiene shows y playa en una laguna.": "Guided programs to swim with dolphins or sea lions at a marine park in the Keys, which also has shows and a lagoon beach.",
+"Reservá el nado con anticipación: incluye la entrada al parque, y quien no nada puede mirar desde el borde.": "Book the swim in advance: it includes park admission, and anyone not swimming can watch from the edge."
 });

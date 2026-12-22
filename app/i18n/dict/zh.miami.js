@@ -546,7 +546,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Salidas al arrecife de coral desde Key Largo.": "从 Key Largo 出发前往珊瑚礁。",
 "Usá protector solar que no dañe el coral.": "请使用不伤害珊瑚的防晒霜。",
 "Cancha de golf en Miami Beach.": "位于 Miami Beach 的高尔夫球场。",
-"Reservá el turno con anticipación.": "请提前预约开球时间。",
 "Cancha de golf pública en Key Biscayne.": "位于 Key Biscayne 的公共高尔夫球场。",
 "La cancha del hotel Biltmore, en Coral Gables.": "位于 Coral Gables 的 Biltmore 酒店高尔夫球场。",
 "Canchas de tenis para alquilar en South Beach.": "South Beach 可租用的网球场。",
@@ -606,5 +605,9 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un teatro íntimo con espectáculos en vivo, dentro del hotel Faena.": "Faena 酒店内的小型剧场，上演现场演出。",
 "Reservá con tiempo y mirá cómo hay que ir vestido.": "请提前预订，并了解着装要求。",
 "Bahía de Biscayne": "比斯坎湾",
-"2555 Ponce de Leon Boulevard, Coral Gables": "2555 Ponce de Leon Boulevard, Coral Gables"
+"2555 Ponce de Leon Boulevard, Coral Gables": "2555 Ponce de Leon Boulevard, Coral Gables",
+"Bar de champán en el antiguo salón de baile del club histórico de los años treinta, dentro del hotel Four Seasons de Surfside, con una de las cartas de champán más grandes de Miami.": "位于瑟夫赛德四季酒店内、由1930年代历史俱乐部旧舞厅改建的香槟酒吧，香槟酒单是迈阿密最丰富的之一。",
+"Andá al atardecer y dejate recomendar una copa por el barman.": "傍晚时分去，让调酒师为你推荐一杯。",
+"Programas guiados para nadar con delfines o lobos marinos en un parque marino de los Cayos, que también tiene shows y playa en una laguna.": "在佛罗里达群岛的一座海洋公园参加有人带领的项目，与海豚或海狮一起游泳；园内还有表演和潟湖沙滩。",
+"Reservá el nado con anticipación: incluye la entrada al parque, y quien no nada puede mirar desde el borde.": "请提前预订游泳项目：已含公园门票，不下水的同伴可以在池边观看。"
 });

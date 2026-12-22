@@ -167,10 +167,44 @@
       { id: "NA", a: [-100, 45], grow: 0.75 }, { id: "SA", a: [-60, -16], grow: 0.9 }, { id: "EU", a: [20, 52], grow: 1.15 },
       { id: "AF", a: [19, 4], grow: 0.85 }, { id: "AS", a: [92, 44], grow: 0.65 }, { id: "OC", a: [138, -24], grow: 1.15 }
     ].map(c => Object.assign(c, { feature: { type: "Feature", geometry: { type: "MultiPolygon", coordinates: decode(DATA[c.id]) } }, k: 1, kv: 0, glow: 0, hov: 0 }));
+
+    /* Para que gire fluido (tarjeta #416): proyectar los ~20.000 puntos de los continentes en cada cuadro era lo que
+       trababa. Cada isla o pedazo de continente guarda un círculo que lo encierra (centro y radio): los que quedan del
+       otro lado del globo no se dibujan. Y hay copias más simples del contorno para cuando el globo se ve chico o
+       lejos (la diferencia es de menos de un píxel). */
+    const LODS = [0.2, 0.1, 0.05, 0];   // grados de tolerancia; 0 = el contorno completo
+    const simplificar = (pts, tol) => {   // Douglas-Peucker sobre longitud y latitud
+      const n = pts.length;
+      if (!tol || n < 6) return pts;
+      const keep = new Uint8Array(n), st = [[0, n - 1]], t2 = tol * tol;
+      keep[0] = keep[n - 1] = 1;
+      while (st.length) {
+        const [a, b] = st.pop(), ax = pts[a][0], ay = pts[a][1], dx = pts[b][0] - ax, dy = pts[b][1] - ay, L = dx * dx + dy * dy;
+        let md = -1, mi = -1;
+        for (let i = a + 1; i < b; i++) {
+          const px = pts[i][0] - ax, py = pts[i][1] - ay, u = L ? clamp((px * dx + py * dy) / L, 0, 1) : 0, qx = px - u * dx, qy = py - u * dy, d = qx * qx + qy * qy;
+          if (d > md) { md = d; mi = i; }
+        }
+        if (md > t2) { keep[mi] = 1; st.push([a, mi], [mi, b]); }
+      }
+      const out = pts.filter((_, i) => keep[i]);
+      return out.length >= 4 ? out : pts;
+    };
+    for (const c of CONTS) {
+      c.polys = c.feature.geometry.coordinates.map(poly => {
+        const g = { type: "Polygon", coordinates: poly };
+        const cen = d3.geoCentroid(g);
+        let r = 0;
+        for (const q of poly[0]) r = Math.max(r, d3.geoDistance(cen, q));
+        return { g, cen, r: r > 1.4 ? 9 : r + 0.002, lod: LODS.map(tol => poly.map(ring => simplificar(ring, tol))) };
+      });
+    }
+    // ¿El punto g está en el continente c? (primero mira el círculo de cada pedazo, que es barato)
+    const dentro = (c, g) => c.polys.some(p => d3.geoDistance(p.cen, g) <= p.r && d3.geoContains(p.g, g));
     /* Las ciudades de la costa (Río, Lisboa) pueden quedar apenas afuera del contorno simplificado: se busca el
        continente más cercano, hasta unos 2° alrededor, para que el punto suba con su continente y no quede en el mar. */
     const contDe = p => {
-      const en = q => CONTS.find(c => d3.geoContains(c.feature, q));
+      const en = q => CONTS.find(c => dentro(c, q));
       let c = en(p);
       for (let r = 0.25; !c && r <= 2; r += 0.25) for (let g = 0; g < 360 && !c; g += 30) c = en([p[0] + r * Math.cos(g * RAD), p[1] + r * Math.sin(g * RAD)]);
       return c || null;
@@ -217,7 +251,7 @@
     root.setAttribute("lang", idioma());
     root.tabIndex = -1;
     root.innerHTML =
-      '<div class="globo-stage"><canvas class="globo-sky" aria-hidden="true"></canvas><canvas class="globo-map" tabindex="0" role="img"></canvas></div>' +
+      '<div class="globo-stage"><canvas class="globo-sky" aria-hidden="true"></canvas><canvas class="globo-map" tabindex="0" role="img"></canvas><canvas class="globo-fx" aria-hidden="true"></canvas></div>' +
       '<div class="globo-scrim" aria-hidden="true"></div>' +
       '<section class="globo-hero out" hidden><h2 class="globo-title" id="globo-t"></h2><p class="globo-sub"></p></section>' +
       '<section class="globo-panel out" hidden>' +
@@ -230,9 +264,9 @@
       (modo === "cambiar" ? '<button type="button" class="globo-x">✕</button>' : "") +
       '<div class="globo-flash" aria-hidden="true"></div>';
     const $ = s => root.querySelector(s);
-    const stage = $(".globo-stage"), sky = $(".globo-sky"), map = $(".globo-map"), hero = $(".globo-hero"), panel = $(".globo-panel");
+    const stage = $(".globo-stage"), sky = $(".globo-sky"), map = $(".globo-map"), fxc = $(".globo-fx"), hero = $(".globo-hero"), panel = $(".globo-panel");
     const qIn = $("#globo-q"), borrar = $(".globo-borrar"), regBox = $(".globo-reg"), vacio = $(".globo-vacio");
-    const sctx = sky.getContext("2d"), ctx = map.getContext("2d");
+    const sctx = sky.getContext("2d"), ctx = map.getContext("2d"), fx = fxc.getContext("2d");
     const heroTitle = $(".globo-title"), heroSub = $(".globo-sub"), destBox = $(".globo-dest");
     const originSel = $("#globo-origen"), originNote = $(".globo-note"), flash = $(".globo-flash");
     map.setAttribute("aria-label", t("Globo terráqueo. Arrastrá para girarlo."));
@@ -254,13 +288,13 @@
     const UNDER = tok("--under"), OCEAN = tok("--ocean"), INK = tok("--ink"), SPACE = tok("--space");
     const FONT = getComputedStyle(document.body).fontFamily || "system-ui, sans-serif";
 
-    let path = d3.geoPath(proj, ctx);
     let W = 0, H = 0, dpr = 1, base = 1, ty0 = 0, zoom = 1, sphereTop = 0, cover = 1, rawTop = 0;
     const MINZ = 0.45, MAXZ = 9;        // relativos a cover
     let lon = 0, lat = 0, vLon = 0, vLat = 0;
     let glide = null, zoomAnim = null;
-    let focus = null, hover = null, dirty = true, started = false, lowFx = false, drawAvg = 0;
+    let focus = null, hover = null, dirty = true, started = false, lowFx = false;   // lowFx: ya no hace falta apagar nada (sin desenfoques); queda por si se necesita
     let stars = [], intro = null, route = null, pulses = [], skyWarp = 1, raf = 0, vivo = true;
+    let fxDirty = true, fxLast = 0, focoLast = 0, focoPend = false, seMovia = false, mouse = null, relayout = false, vista = "";
     const trip = { origin: null, guessed: false, dest: null, phase: "elegir" };
     const F = () => [W / 2, H * 0.56];  // el punto de la pantalla que cuenta como "centro"
 
@@ -269,10 +303,22 @@
       proj.scale(base * zoom).translate([W / 2, f[1] + (ty0 - f[1]) * zoom]).rotate([-lon, -lat, 0])
         .clipExtent([[-60, -60], [W + 60, H + 60]]);
     }
+    /* El brillo de las ciudades se dibuja una sola vez y después se copia (antes se armaba un degradé por ciudad en cada cuadro). */
+    const halo = document.createElement("canvas");
+    function armarHalo() {
+      const s = Math.round(64 * dpr), h = halo.getContext("2d");
+      halo.width = halo.height = s;
+      const g = h.createRadialGradient(s / 2, s / 2, 0, s / 2, s / 2, s / 2);
+      g.addColorStop(0, "rgba(" + CITY + ",0.85)"); g.addColorStop(0.35, "rgba(" + CITY + ",0.35)"); g.addColorStop(1, "rgba(" + CITY + ",0)");
+      h.fillStyle = g; h.fillRect(0, 0, s, s);
+    }
     function layout() {
-      W = stage.clientWidth; H = stage.clientHeight;
+      const w = stage.clientWidth, h = stage.clientHeight;
+      if (!w || !h) return;   // pantalla sin tamaño (pestaña oculta, ventana minimizada): se espera a la próxima
+      W = w; H = h;
       dpr = Math.min(2, window.devicePixelRatio || 1);
-      for (const c of [sky, map]) { c.width = Math.round(W * dpr); c.height = Math.round(H * dpr); }
+      for (const c of [sky, map, fxc]) { c.width = Math.round(W * dpr); c.height = Math.round(H * dpr); }
+      armarHalo(); vista = ""; fxDirty = true;
       proj.clipExtent(null).scale(1).translate([0, 0]).rotate([0, 0, 0]);
       const b = d3.geoPath(proj).bounds(SPHERE);
       rawTop = b[0][1];
@@ -323,11 +369,11 @@
       if (focus) {
         const ap = F(), L = lift(focus);
         const g = geoAt(ap[0] + (x - ap[0]) / focus.k, ap[1] + (y + L - ap[1]) / focus.k);
-        if (g && d3.geoContains(focus.feature, g)) return focus;
+        if (g && dentro(focus, g)) return focus;
       }
       const g = geoAt(x, y);
       if (!g) return null;
-      for (const c of CONTS) if (c !== focus && d3.geoContains(c.feature, g)) return c;
+      for (const c of CONTS) if (c !== focus && dentro(c, g)) return c;
       return null;
     }
     function updateFocus() {
@@ -357,64 +403,164 @@
       const ap = F();
       return [ap[0] + (p[0] - ap[0]) * c.k, ap[1] + (p[1] - ap[1]) * c.k - lift(c)];
     }
+    /* El dibujo va en dos capas (tarjeta #416): abajo el globo y los continentes, que se redibujan solo cuando la vista
+       cambia; arriba (canvas .globo-fx) la ruta, las ciudades y los pulsos, que son livianos y pueden latir sin
+       volver a proyectar el mapa. Las sombras con desenfoque (shadowBlur) se cambiaron por trazos anchos y suaves:
+       se ven casi igual y cuestan mucho menos en el celular. */
+    const capa = { sphere: null, grat: null, par: [] };
+    const trazo = obj => { const p = new Path2D(); d3.geoPath(proj, p)(obj); return p; };
+    /* Los continentes grandes (Asia, América) casi siempre cruzan el borde del globo y los tiene que recortar d3, que
+       es lento. Su contorno se parte en tramos de 24 puntos con su propio círculo: un tramo que queda entero del otro
+       lado se reemplaza por sus dos puntas (la línea entre ellas sigue del otro lado, así que el recorte da igual). */
+    const TRAMO = 24, tramos = new WeakMap();
+    function tramosDe(ring) {
+      let t = tramos.get(ring);
+      if (t) return t;
+      t = [];
+      for (let a = 0; a < ring.length - 1; a += TRAMO) {
+        const b = Math.min(ring.length - 1, a + TRAMO);
+        let x = 0, y = 0, z = 0;
+        for (let i = a; i <= b; i++) { const cl = Math.cos(ring[i][1] * RAD); x += cl * Math.cos(ring[i][0] * RAD); y += cl * Math.sin(ring[i][0] * RAD); z += Math.sin(ring[i][1] * RAD); }
+        const cen = [Math.atan2(y, x) * DEG, Math.atan2(z, Math.hypot(x, y)) * DEG];
+        let r = 0;
+        for (let i = a; i <= b; i++) r = Math.max(r, d3.geoDistance(cen, ring[i]));
+        t.push({ a, b, cen, r });
+      }
+      tramos.set(ring, t);
+      return t;
+    }
+    function recortar(ring, vc, lim) {
+      if (ring.length < TRAMO * 2) return ring;
+      const out = [];
+      for (const tr of tramosDe(ring)) {
+        if (tr.r < 1.2 && d3.geoDistance(tr.cen, vc) - tr.r > lim + 0.01) out.push(ring[tr.a]);
+        else for (let i = tr.a; i < tr.b; i++) out.push(ring[i]);
+      }
+      out.push(ring[ring.length - 1]);
+      return out;
+    }
+    // Proyecta los continentes una sola vez por vista, salteando los pedazos que están del otro lado del globo
+    function proyectar(enMovimiento) {
+      const s = proj.scale(), tr = proj.translate();
+      const key = [lon, lat, s, tr[0], tr[1], W, H, enMovimiento].join();
+      if (key === vista) return;
+      vista = key;
+      const vc = [lon, lat], lim = CLIP * RAD, pxDeg = s * RAD * 1.2;
+      let li = 0;
+      // mientras se mueve alcanza con un contorno un poco más simple (no se nota); quieto, el más fino
+      const tol = enMovimiento ? 1.8 : 0.8;
+      while (li < LODS.length - 1 && LODS[li] * pxDeg > tol) li++;
+      for (const c of CONTS) {
+        const coords = [], p2d = new Path2D();
+        for (const p of c.polys) {
+          const d = d3.geoDistance(p.cen, vc);
+          if (d - p.r >= lim) continue;                       // del otro lado del globo: no se ve
+          if (d + p.r < lim - 0.02) {                          // entero de este lado: no hace falta recortarlo contra el borde
+            const q0 = proj(p.cen), m = p.r * s * 2 + 40 + 0.15 * (W + H);   // ¿cae afuera de la pantalla? (con margen de sobra, también para el continente agrandado)
+            if (q0[0] < -m || q0[0] > W + m || q0[1] < -m || q0[1] > H + m) continue;
+            for (const ring of p.lod[li]) {                    // (es unas 30 veces más rápido que pasarlo por d3)
+              for (let i = 0; i < ring.length; i++) { const q = proj(ring[i]); if (i) p2d.lineTo(q[0], q[1]); else p2d.moveTo(q[0], q[1]); }
+              p2d.closePath();
+            }
+          } else coords.push(p.lod[li].map(ring => recortar(ring, vc, lim)));   // cruza el borde del globo: lo recorta d3
+        }
+        // los contornos ya tienen puntos de sobra: sin "remuestreo" (precision 0), que era la otra mitad del costo
+        if (coords.length) { proj.precision(0); d3.geoPath(proj, p2d)({ type: "MultiPolygon", coordinates: coords }); }
+        c.p2d = p2d;
+      }
+      proj.precision(2);           // las líneas finas de la grilla no necesitan tanto detalle
+      capa.grat = trazo(GRATICULE);
+      capa.par = PARALLELS.map(p => trazo(p.g));
+      proj.precision(0.8);         // el borde del globo, sí
+      capa.sphere = trazo(SPHERE);
+    }
     function drawGlobe() {
-      ctx.beginPath(); path(SPHERE);
-      if (!lowFx) { ctx.shadowColor = "rgba(" + GLOW + ",0.9)"; ctx.shadowBlur = 55; }
-      ctx.strokeStyle = "rgba(" + GLOW + ",0.5)"; ctx.lineWidth = 10; ctx.stroke();
-      ctx.shadowBlur = 0; ctx.shadowColor = "transparent";
-      ctx.fillStyle = OCEAN; ctx.fill();
+      const sp = capa.sphere;
+      // atmósfera: varios trazos anchos y transparentes en vez de un desenfoque de 55 px
+      // (se superponen: cerca del borde se suman todos y el brillo se apaga de a poco hacia afuera)
+      ctx.strokeStyle = "rgba(" + GLOW + ",0.06)";
+      for (let w = 60; w >= 4; w -= 8) { ctx.lineWidth = w; ctx.stroke(sp); }
+      ctx.strokeStyle = "rgba(" + GLOW + ",0.3)"; ctx.lineWidth = 4; ctx.stroke(sp);
+      ctx.fillStyle = OCEAN; ctx.fill(sp);
       const haze = ctx.createLinearGradient(0, sphereTop, 0, sphereTop + H * 0.35);
       haze.addColorStop(0, "rgba(" + GLOW + ",0.38)"); haze.addColorStop(1, "rgba(" + GLOW + ",0)");
-      ctx.fillStyle = haze; ctx.fill();
+      ctx.fillStyle = haze; ctx.fill(sp);
       const deep = ctx.createLinearGradient(0, H * 0.5, 0, H);
       deep.addColorStop(0, "rgba(2,6,23,0)"); deep.addColorStop(1, "rgba(2,6,23,0.35)");
-      ctx.fillStyle = deep; ctx.fill();
-      ctx.beginPath(); path(GRATICULE);
-      ctx.strokeStyle = "rgba(" + GLOW + ",0.08)"; ctx.lineWidth = 1; ctx.stroke();
-      for (const p of PARALLELS) {
-        ctx.beginPath(); path(p.g); ctx.setLineDash(p.dash);
-        ctx.strokeStyle = "rgba(" + GLOW + "," + p.a + ")"; ctx.stroke();
-      }
+      ctx.fillStyle = deep; ctx.fill(sp);
+      ctx.strokeStyle = "rgba(" + GLOW + ",0.08)"; ctx.lineWidth = 1; ctx.stroke(capa.grat);
+      PARALLELS.forEach((p, i) => {
+        ctx.setLineDash(p.dash);
+        ctx.strokeStyle = "rgba(" + GLOW + "," + p.a + ")"; ctx.stroke(capa.par[i]);
+      });
       ctx.setLineDash([]);
     }
     function drawCont(c) {
-      const g = c.glow;
+      const g = c.glow, p = c.p2d;
       ctx.lineJoin = "round"; ctx.lineCap = "round";
       if (g > 0.01) {
-        ctx.beginPath(); path(c.feature);   // sombra sobre el globo
-        if (!lowFx) { ctx.shadowColor = "rgba(1,4,18,0.9)"; ctx.shadowBlur = 18; }
-        ctx.fillStyle = "rgba(1,4,18," + (0.55 * g) + ")"; ctx.fill("evenodd");
-        ctx.shadowBlur = 0; ctx.shadowColor = "transparent";
+        // sombra sobre el globo
+        ctx.strokeStyle = "rgba(1,4,18," + (0.3 * g) + ")"; ctx.lineWidth = 12; ctx.stroke(p);
+        ctx.fillStyle = "rgba(1,4,18," + (0.55 * g) + ")"; ctx.fill(p, "evenodd");
         const ap = F();                      // el continente levantado y agrandado
         ctx.save();
         ctx.translate(ap[0], ap[1] - lift(c)); ctx.scale(c.k, c.k); ctx.translate(-ap[0], -ap[1]);
-        ctx.beginPath(); path(c.feature);
-        if (!lowFx) { ctx.shadowColor = "rgba(" + GLOW + "," + (0.85 * g) + ")"; ctx.shadowBlur = 34 * g; }
-        ctx.globalAlpha = Math.min(1, g * 1.4); ctx.fillStyle = UNDER; ctx.fill("evenodd");
-        ctx.globalAlpha = 1; ctx.shadowBlur = 0; ctx.shadowColor = "transparent";
-        ctx.fillStyle = "rgba(" + LAND + "," + (0.2 + 0.18 * g) + ")"; ctx.fill("evenodd");
-        ctx.strokeStyle = "rgba(" + GLOW + "," + (0.32 * g) + ")"; ctx.lineWidth = (lowFx ? 7 : 4.5) / c.k; ctx.stroke();
-        ctx.strokeStyle = "rgba(255,255,255," + (0.75 + 0.25 * g) + ")"; ctx.lineWidth = (0.9 + 0.8 * g) / c.k; ctx.stroke();
+        if (!lowFx) { ctx.strokeStyle = "rgba(" + GLOW + "," + (0.12 * g) + ")"; ctx.lineWidth = 16 / c.k; ctx.stroke(p); }
+        ctx.globalAlpha = Math.min(1, g * 1.4); ctx.fillStyle = UNDER; ctx.fill(p, "evenodd");
+        ctx.globalAlpha = 1;
+        ctx.fillStyle = "rgba(" + LAND + "," + (0.2 + 0.18 * g) + ")"; ctx.fill(p, "evenodd");
+        ctx.strokeStyle = "rgba(" + GLOW + "," + (0.32 * g) + ")"; ctx.lineWidth = (lowFx ? 7 : 4.5) / c.k; ctx.stroke(p);
+        ctx.strokeStyle = "rgba(255,255,255," + (0.75 + 0.25 * g) + ")"; ctx.lineWidth = (0.9 + 0.8 * g) / c.k; ctx.stroke(p);
         ctx.restore();
         return;
       }
-      ctx.beginPath(); path(c.feature);
-      ctx.fillStyle = "rgba(" + LAND + "," + (0.17 + 0.08 * c.hov) + ")"; ctx.fill("evenodd");
-      ctx.lineWidth = 0.9; ctx.strokeStyle = "rgba(255,255,255," + (0.72 + 0.15 * c.hov) + ")"; ctx.stroke();
+      ctx.fillStyle = "rgba(" + LAND + "," + (0.17 + 0.08 * c.hov) + ")"; ctx.fill(p, "evenodd");
+      ctx.lineWidth = 0.9; ctx.strokeStyle = "rgba(255,255,255," + (0.72 + 0.15 * c.hov) + ")"; ctx.stroke(p);
     }
-    function drawRoute() {
+    /* La ruta: se calcula punto por punto con la misma cuenta que los puntos rojos (proj + lifted), así los dos
+       extremos caen siempre justo sobre la ciudad de salida y la de llegada, aunque su continente esté levantado. */
+    function routePts() {
+      const o = route.o, d = route.d, N = 96, n = Math.max(2, Math.ceil(N * route.u));
+      const po = proj(o.p), pd = proj(d.p), lo = lifted(o.cont, po), ld = lifted(d.cont, pd);
+      const segs = [];
+      let seg = null;
+      for (let i = 0; i <= n; i++) {
+        const s = route.u * i / n, g = i === 0 ? o.p : s >= 1 ? d.p : route.interp(s);
+        if (!visible(g)) { seg = null; continue; }
+        const q = proj(g);
+        q[0] += (1 - s) * (lo[0] - po[0]) + s * (ld[0] - pd[0]);
+        q[1] += (1 - s) * (lo[1] - po[1]) + s * (ld[1] - pd[1]);
+        if (!seg) segs.push(seg = []);
+        seg.push(q);
+      }
+      return segs;
+    }
+    function drawRoute(now) {
       if (!route || route.u <= 0) return;
-      const coords = Array.from({ length: 65 }, (_, i) => route.interp(route.u * i / 64));
-      ctx.beginPath(); path({ type: "LineString", coordinates: coords });
-      if (!lowFx) { ctx.shadowColor = "rgba(" + CITY + ",0.9)"; ctx.shadowBlur = 12; }
-      ctx.strokeStyle = "rgba(" + CITY + ",0.95)"; ctx.lineWidth = 2.4; ctx.lineCap = "round"; ctx.stroke();
-      ctx.shadowBlur = 0; ctx.shadowColor = "transparent";
-      const head = coords[coords.length - 1];
-      if (route.u < 1 && visible(head)) {
-        const [x, y] = proj(head);
-        const halo = ctx.createRadialGradient(x, y, 0, x, y, 16);
-        halo.addColorStop(0, "rgba(255,255,255,0.95)"); halo.addColorStop(0.3, "rgba(" + CITY + ",0.6)"); halo.addColorStop(1, "rgba(" + CITY + ",0)");
-        ctx.fillStyle = halo; ctx.beginPath(); ctx.arc(x, y, 16, 0, 6.283); ctx.fill();
+      const segs = routePts();
+      if (!segs.length) return;
+      fx.lineCap = "round"; fx.lineJoin = "round";
+      fx.beginPath();
+      for (const sg of segs) sg.forEach((q, i) => i ? fx.lineTo(q[0], q[1]) : fx.moveTo(q[0], q[1]));
+      fx.strokeStyle = "rgba(" + CITY + ",0.22)"; fx.lineWidth = 8; fx.stroke();       // brillo suave alrededor
+      fx.strokeStyle = "rgba(" + CITY + ",0.95)"; fx.lineWidth = 2.4; fx.stroke();
+      fx.strokeStyle = "rgba(255,225,230,0.45)"; fx.lineWidth = 0.8; fx.stroke();       // centro claro, como un haz de luz
+      // un destello que recorre la línea de punta a punta
+      if (!reduced) {
+        const all = [].concat(...segs);
+        if (all.length > 8) {
+          const k = (now % 1300) / 1300, h = Math.floor(k * (all.length - 1)), a = Math.max(0, h - 7);
+          fx.beginPath(); fx.moveTo(all[a][0], all[a][1]);
+          for (let i = a + 1; i <= h; i++) fx.lineTo(all[i][0], all[i][1]);
+          fx.strokeStyle = "rgba(255,255,255," + (0.75 * Math.sin(Math.PI * k)) + ")"; fx.lineWidth = 2.6; fx.stroke();
+        }
+      }
+      const last = segs[segs.length - 1], head = last[last.length - 1];
+      if (route.u < 1 && visible(route.interp(route.u))) {
+        const [x, y] = head;
+        const hg = fx.createRadialGradient(x, y, 0, x, y, 16);
+        hg.addColorStop(0, "rgba(255,255,255,0.95)"); hg.addColorStop(0.3, "rgba(" + CITY + ",0.6)"); hg.addColorStop(1, "rgba(" + CITY + ",0)");
+        fx.fillStyle = hg; fx.beginPath(); fx.arc(x, y, 16, 0, 6.283); fx.fill();
       }
     }
     const easeOut = k => 1 - Math.pow(1 - clamp(k, 0, 1), 3);
@@ -425,82 +571,93 @@
         const [x, y] = lifted(p.cont, proj(p.p));
         if (p.shock) {
           const k = easeOut((now - p.t0) / 900), R = 20 + Math.hypot(W, H) * 0.55 * k;
-          ctx.strokeStyle = "rgba(255,255,255," + (0.7 * (1 - k)) + ")"; ctx.lineWidth = 3 + 10 * (1 - k);
-          ctx.beginPath(); ctx.arc(x, y, R, 0, 6.283); ctx.stroke();
-          ctx.strokeStyle = "rgba(" + CITY + "," + (0.8 * (1 - k)) + ")"; ctx.lineWidth = 2;
-          ctx.beginPath(); ctx.arc(x, y, R * 0.7, 0, 6.283); ctx.stroke();
+          fx.strokeStyle = "rgba(255,255,255," + (0.7 * (1 - k)) + ")"; fx.lineWidth = 3 + 10 * (1 - k);
+          fx.beginPath(); fx.arc(x, y, R, 0, 6.283); fx.stroke();
+          fx.strokeStyle = "rgba(" + CITY + "," + (0.8 * (1 - k)) + ")"; fx.lineWidth = 2;
+          fx.beginPath(); fx.arc(x, y, R * 0.7, 0, 6.283); fx.stroke();
           continue;
         }
         for (const off of [0, 800]) {
           const k = ((now - p.t0 - off) % 1600) / 1600;
           if (now - p.t0 < off || k < 0) continue;
-          ctx.strokeStyle = "rgba(" + CITY + "," + (0.9 * (1 - k)) + ")"; ctx.lineWidth = 2 * (1 - k) + 0.5;
-          ctx.beginPath(); ctx.arc(x, y, 6 + 38 * k, 0, 6.283); ctx.stroke();
+          fx.strokeStyle = "rgba(" + CITY + "," + (0.9 * (1 - k)) + ")"; fx.lineWidth = 2 * (1 - k) + 0.5;
+          fx.beginPath(); fx.arc(x, y, 6 + 38 * k, 0, 6.283); fx.stroke();
         }
       }
     }
-    const addPulse = (c, shock) => { if (c && c.p) pulses.push({ p: c.p, cont: c.cont, t0: performance.now(), shock: !!shock }); };
+    const addPulse = (c, shock) => { if (c && c.p) { pulses.push({ p: c.p, cont: c.cont, t0: performance.now(), shock: !!shock }); fxDirty = true; } };
     const ciudadDe = o => o && o.id && CITIES.find(c => c.id === o.id && c.p);
+    // Texto con un borde oscuro: se lee sobre el mar y sobre los continentes (antes era una sombra con desenfoque)
+    function rotulo(txt, x, y, derecha) {
+      fx.textAlign = derecha ? "right" : "left";
+      fx.strokeText(txt, x, y); fx.fillText(txt, x, y);
+      fx.textAlign = "left";
+    }
+    function estiloRotulo() {
+      fx.font = "700 12px " + FONT; fx.textBaseline = "middle"; fx.lineJoin = "round";
+      tinta();
+    }
+    function tinta() { fx.lineWidth = 3.2; fx.strokeStyle = "rgba(3,10,36,0.82)"; fx.fillStyle = INK; }
     function drawOrigin() {
       const o = trip.origin;
-      if (!o || !visible(o.p) || trip.phase !== "elegir") return;
+      if (!o || !visible(o.p) || trip.phase === "llegó") return;
       const [x, y] = lifted(o.cont, proj(o.p));
-      ctx.font = "700 12px " + FONT; ctx.textBaseline = "middle";
-      if (!ciudadDe(o)) {
-        ctx.fillStyle = "rgba(" + GLOW + ",0.35)"; ctx.beginPath(); ctx.arc(x, y, 9, 0, 6.283); ctx.fill();
-        ctx.fillStyle = "#ffffff"; ctx.beginPath(); ctx.arc(x, y, 3.6, 0, 6.283); ctx.fill();
+      if (!ciudadDe(o)) {   // salida que no es una ciudad de la guía (Córdoba, Mendoza): un punto blanco, también mientras se vuela
+        fx.fillStyle = "rgba(" + GLOW + ",0.35)"; fx.beginPath(); fx.arc(x, y, 9, 0, 6.283); fx.fill();
+        fx.fillStyle = "#ffffff"; fx.beginPath(); fx.arc(x, y, 3.6, 0, 6.283); fx.fill();
       }
-      ctx.shadowColor = SPACE; ctx.shadowBlur = 6; ctx.fillStyle = INK;
+      if (trip.phase !== "elegir") return;
+      estiloRotulo();
       const txt = ciudadDe(o) ? t("Estás acá") : t("Estás acá") + " · " + nombre(o.name);
       // si es una ciudad de la guía, su nombre va a la derecha; si no entra en la pantalla, también va a la izquierda
-      if (ciudadDe(o) || x + 12 + ctx.measureText(txt).width > W - 8) { ctx.textAlign = "right"; ctx.fillText(txt, x - 12, y); ctx.textAlign = "left"; }
-      else ctx.fillText(txt, x + 12, y);
-      ctx.shadowBlur = 0;
+      if (ciudadDe(o) || x + 12 + fx.measureText(txt).width > W - 8) rotulo(txt, x - 12, y, true);
+      else rotulo(txt, x + 12, y);
     }
-    function drawCities() {
+    function drawCities(now) {
       drawOrigin();
-      ctx.font = "700 12px " + FONT; ctx.textBaseline = "middle";
+      estiloRotulo();
+      let i = 0;
       for (const c of CITIES) {
+        i++;
         if (!c.p || !visible(c.p)) continue;
         const [x, y] = lifted(c.cont, proj(c.p));
         if (x < -40 || x > W + 40 || y < -20 || y > H + 20) continue;
         const g = c.cont ? c.cont.glow : 0;
         if (c.live) {
-          const R = 11 + 5 * g;
-          const halo = ctx.createRadialGradient(x, y, 0, x, y, R);
-          halo.addColorStop(0, "rgba(" + CITY + ",0.85)"); halo.addColorStop(0.35, "rgba(" + CITY + ",0.35)"); halo.addColorStop(1, "rgba(" + CITY + ",0)");
-          ctx.fillStyle = halo; ctx.beginPath(); ctx.arc(x, y, R, 0, 6.283); ctx.fill();
-          ctx.fillStyle = "rgb(" + CITY + ")"; ctx.beginPath(); ctx.arc(x, y, 3.4 + 0.6 * g, 0, 6.283); ctx.fill();
-          ctx.fillStyle = "rgba(255,235,238,0.95)"; ctx.beginPath(); ctx.arc(x, y, 1.2, 0, 6.283); ctx.fill();
+          // el brillo late despacito, cada ciudad a su ritmo
+          const b = reduced ? 1 : 0.82 + 0.18 * Math.sin(now / 420 + i * 1.7), R = (11 + 5 * g) * (0.92 + 0.08 * b);
+          fx.globalAlpha = b; fx.drawImage(halo, x - R, y - R, 2 * R, 2 * R); fx.globalAlpha = 1;
+          fx.fillStyle = "rgb(" + CITY + ")"; fx.beginPath(); fx.arc(x, y, 3.4 + 0.6 * g, 0, 6.283); fx.fill();
+          fx.fillStyle = "rgba(255,235,238,0.95)"; fx.beginPath(); fx.arc(x, y, 1.2, 0, 6.283); fx.fill();
         } else {
-          ctx.strokeStyle = INK; ctx.lineWidth = 1.3; ctx.beginPath(); ctx.arc(x, y, 2.8 + 0.5 * g, 0, 6.283); ctx.stroke();
+          fx.strokeStyle = INK; fx.lineWidth = 1.3; fx.beginPath(); fx.arc(x, y, 2.8 + 0.5 * g, 0, 6.283); fx.stroke();
         }
         if (g > 0.05 || trip.dest === c) {
-          ctx.globalAlpha = Math.max(trip.dest === c ? 1 : 0, Math.min(1, g * 1.3)); ctx.shadowColor = SPACE; ctx.shadowBlur = 6;
-          ctx.fillStyle = INK;
+          fx.globalAlpha = Math.max(trip.dest === c ? 1 : 0, Math.min(1, g * 1.3)); tinta();
           const nom = nombre(c.name);   // si no entra a la derecha (Río en un celular), va a la izquierda del punto
-          if (x + 9 + ctx.measureText(nom).width > W - 8) { ctx.textAlign = "right"; ctx.fillText(nom, x - 9, y); ctx.textAlign = "left"; }
-          else ctx.fillText(nom, x + 9, y);
-          ctx.shadowBlur = 0; ctx.globalAlpha = 1;
+          if (x + 9 + fx.measureText(nom).width > W - 8) rotulo(nom, x - 9, y, true);
+          else rotulo(nom, x + 9, y);
+          fx.globalAlpha = 1;
         }
       }
     }
-    function draw() {
-      const t0 = performance.now();
+    function draw(enMovimiento) {
       applyView();
+      proyectar(enMovimiento);
       sphereTop = proj.translate()[1] + rawTop * proj.scale();
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
       ctx.clearRect(0, 0, W, H);
       drawGlobe();
       for (const c of CONTS.slice().sort((a, b) => (a.glow + a.hov * 0.01) - (b.glow + b.hov * 0.01))) drawCont(c);
-      ctx.beginPath(); path(SPHERE);
-      ctx.strokeStyle = "rgba(200,222,255,0.6)"; ctx.lineWidth = 1.2; ctx.stroke();
-      drawRoute();
-      drawCities();
-      drawPulses(performance.now());
-      const ms = performance.now() - t0;
-      drawAvg = drawAvg ? drawAvg * 0.9 + ms * 0.1 : ms;
-      if (!lowFx && drawAvg > 18) lowFx = true;   // en celulares lentos se apagan las sombras
+      ctx.strokeStyle = "rgba(200,222,255,0.6)"; ctx.lineWidth = 1.2; ctx.stroke(capa.sphere);
+    }
+    function drawFx(now) {
+      fxLast = now;
+      fx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      fx.clearRect(0, 0, W, H);
+      drawRoute(now);
+      drawCities(now);
+      drawPulses(now);
     }
     let skyLast = 0;
     function drawSky(now, force) {
@@ -549,7 +706,7 @@
     map.addEventListener("pointerdown", e => {
       if (intro && trip.phase === "elegir") finishIntro();
       if (trip.phase !== "elegir") return;
-      map.setPointerCapture(e.pointerId);
+      try { map.setPointerCapture(e.pointerId); } catch (err) { /* el puntero ya no existe */ }
       tocado = true;
       pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
       glide = null; zoomAnim = null;
@@ -564,9 +721,7 @@
       const p = pointers.get(e.pointerId);
       if (!p) {
         if (e.pointerType === "mouse" && trip.phase === "elegir") {
-          const c = contAt(e.clientX, e.clientY);
-          if (c !== hover) { hover = c; dirty = true; }
-          map.classList.toggle("on-city", !!cityAt(e.clientX, e.clientY));
+          mouse = { x: e.clientX, y: e.clientY };   // se mira en el próximo cuadro, no en cada movimiento del mouse
         }
         return;
       }
@@ -605,6 +760,10 @@
     }
     map.addEventListener("pointerup", endPointer);
     map.addEventListener("pointercancel", endPointer);
+    // Si el navegador suelta el dedo sin avisar (otra app, una notificación), se olvida: si no, el próximo arrastre parecía un pellizco y el globo no giraba
+    map.addEventListener("lostpointercapture", e => { if (pointers.has(e.pointerId)) endPointer(e); });
+    const soltar = () => { pointers.clear(); drag = null; pinch = null; map.classList.remove("dragging"); };
+    window.addEventListener("blur", soltar);
     map.addEventListener("pointerleave", e => { if (e.pointerType === "mouse" && hover) { hover = null; dirty = true; } });
     map.addEventListener("wheel", e => {
       e.preventDefault();
@@ -623,7 +782,7 @@
       else if (e.key === "+" || e.key === "=") { e.preventDefault(); z(1.4); }
       else if (e.key === "-" || e.key === "_") { e.preventDefault(); z(1 / 1.4); }
     });
-    const onResize = () => layout();
+    const onResize = () => { relayout = true; };   // se acomoda una sola vez, en el próximo cuadro
     window.addEventListener("resize", onResize);
     const onKey = e => { if (e.key === "Escape" && modo === "cambiar" && trip.phase === "elegir") { e.preventDefault(); cerrar(); } };
     document.addEventListener("keydown", onKey);
@@ -678,8 +837,9 @@
       trip.dest = d; trip.phase = "volando"; hideHero();
       if (document.activeElement && root.contains(document.activeElement)) root.focus({ preventScroll: true });
       started = false; vLon = vLat = 0; glide = null; zoomAnim = null; pulses = []; drag = null; pinch = null; pointers.clear();
+      focus = null; hover = null; mouse = null; dirty = fxDirty = true;   // el continente levantado baja mientras la cámara va a la salida
       const cerca = dist < 0.03;                                   // menos de unos 200 km: no hace falta volar
-      route = cerca ? null : { interp: d3.geoInterpolate(o.p, d.p), u: 0 };
+      route = cerca ? null : { interp: d3.geoInterpolate(o.p, d.p), u: 0, o, d };
       const c0 = { lon, lat, zoom }, vo = viewOf(o.p), vd = viewOf(d.p);
       const pre = cerca ? 500 : 700, fly = cerca ? 0 : clamp(1500 + dist * DEG * 15, 1800, 4400), pum = 950;
       const dip = 0.5 * Math.min(1, dist / 1.4);
@@ -717,6 +877,15 @@
       if (reduced) return;
       const p = lifted(d.cont, proj(d.p));
       flash.style.setProperty("--x", p[0] + "px"); flash.style.setProperty("--y", p[1] + "px");
+      /* Con animaciones de JS no hace falta forzar al navegador a recalcular toda la página (la guía de atrás es grande)
+         justo en el "pum", que era un tirón (tarjeta #416). Mismo destello y sacudón que las clases de css/globo.css. */
+      if (flash.animate) {
+        flash.animate([{ opacity: 0 }, { opacity: 1, offset: 0.18 }, { opacity: 0 }], { duration: 550, easing: "ease-out" });
+        stage.animate([{ transform: "none" }, { transform: "translate(-4px, 2px)", offset: 0.2 }, { transform: "translate(5px, -3px)", offset: 0.4 },
+          { transform: "translate(-3px, 2px)", offset: 0.6 }, { transform: "translate(2px, -1px)", offset: 0.8 }, { transform: "none" }],
+          { duration: 360, easing: "cubic-bezier(.36, .07, .19, .97)" });
+        return;
+      }
       flash.classList.remove("go"); stage.classList.remove("shake");
       void flash.offsetWidth;
       flash.classList.add("go"); stage.classList.add("shake");
@@ -749,6 +918,8 @@
       if (!vivo) return;
       vivo = false;
       window.removeEventListener("resize", onResize);
+      window.removeEventListener("blur", soltar);
+      document.removeEventListener("visibilitychange", onVis);
       document.removeEventListener("keydown", onKey);
       root.classList.add(entrando ? "entra" : "cierra");
       document.documentElement.classList.remove("globo-abierto");
@@ -848,6 +1019,8 @@
     // Desde dónde salís
     ORIGINS.forEach((o, i) => { const opt = document.createElement("option"); opt.value = i; opt.textContent = nombre(o.name); originSel.appendChild(opt); });
     originSel.addEventListener("change", () => {
+      if (trip.phase !== "elegir") return;
+      if (intro) finishIntro();
       trip.origin = ORIGINS[+originSel.value]; trip.guessed = false;
       const v = viewOf(trip.origin.p);
       glideTo(v.lon, v.lat, 1000);
@@ -859,7 +1032,17 @@
     let last = performance.now();
     function frame(now) {
       if (!root.isConnected) return;
-      const dt = Math.min(0.05, (now - last) / 1000); last = now;
+      // el próximo cuadro se pide primero: si algo falla en este, el globo sigue andando en vez de quedar congelado
+      raf = requestAnimationFrame(frame);
+      try { paso(now); } catch (err) {
+        if (window.console) console.error(err);
+        try { if (intro) finishIntro(); } catch (e2) { intro = null; }
+      }
+    }
+    function paso(now) {
+      const dt = Math.min(0.05, Math.max(0, now - last) / 1000); last = now;
+      if (relayout) { relayout = false; layout(); }
+      if (!W || !H) return;
       let moved = false;
       if (intro) {
         const k = clamp((now - intro.t0) / intro.dur, 0, 1);
@@ -880,8 +1063,23 @@
         setZoom(zoomAnim.z0 + (zoomAnim.z1 - zoomAnim.z0) * ease(k)); moved = true;
         if (k >= 1) zoomAnim = null;
       }
-      if (moved || pulses.length) dirty = true;
-      if (dirty) { applyView(); updateFocus(); }
+      const anim = moved || !!drag || !!pinch;   // se está moviendo (solo o con el dedo)
+      if (moved) dirty = true;
+      else if (seMovia && !anim) dirty = true;   // recién se quedó quieto: un cuadro más con el contorno fino
+      seMovia = anim;
+      // qué continente queda en el centro: no hace falta mirarlo en cada cuadro
+      if (dirty) applyView();
+      if (dirty || focoPend) {
+        if (!moved || now - focoLast > 90) { focoLast = now; focoPend = false; updateFocus(); } else focoPend = true;
+      }
+      if (mouse) {
+        const mx = mouse.x, my = mouse.y; mouse = null;
+        if (trip.phase === "elegir") {
+          const c = contAt(mx, my);
+          if (c !== hover) { hover = c; dirty = true; }
+          map.classList.toggle("on-city", !!cityAt(mx, my));
+        }
+      }
       // resorte: el continente del centro crece (los chicos un poco más que los grandes)
       for (const c of CONTS) {
         const target = c === focus ? 1 + GROW / 100 * c.grow / Math.sqrt(zoom / cover) : 1;
@@ -893,9 +1091,15 @@
         if (Math.abs(gl - c.glow) > 0.0005 || Math.abs(hv - c.hov) > 0.0005 || Math.abs(c.kv) > 0.0005 || Math.abs(target - c.k) > 0.0005) dirty = true;
         c.glow = gl; c.hov = hv;
       }
-      if (dirty) { draw(); drawSky(now, true); dirty = false; } else drawSky(now, false);
-      raf = requestAnimationFrame(frame);
+      const redibujo = dirty;
+      if (dirty) { draw(anim); dirty = false; fxDirty = true; }
+      drawSky(now, moved || (reduced && redibujo));   // sin animaciones, el cielo se dibuja solo cuando cambia algo
+      // la capa de arriba (ruta, ciudades, pulsos) late sola, a unos 30 cuadros por segundo si el globo está quieto
+      if (fxDirty || route || pulses.length || (!reduced && now - fxLast > 33)) { fxDirty = false; drawFx(now); }
     }
+    // Al volver a la pestaña, el reloj sigue de donde estaba (sin saltos)
+    const onVis = () => { if (!document.hidden) { last = performance.now(); dirty = fxDirty = true; if (!W || !H) relayout = true; } };
+    document.addEventListener("visibilitychange", onVis);
 
     // Arranque: primera vez, desde la zona horaria; al cambiar, desde la ciudad en la que estás
     let origin = null, guessed = false;

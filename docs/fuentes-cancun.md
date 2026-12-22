@@ -15,3 +15,7 @@ Leídas el 5 y 6/12/2026.
 - Hospitales, policía, consulados, terminales, muelles de ferry e información turística: OpenStreetMap (Overpass). Embajadas en Ciudad de México: filas ya verificadas (docs/fuentes-cdmx.md).
 - Aerolíneas, chips de celular y alquiler de auto: los de Ciudad de México.
 - Calendario: Carnaval de Cozumel, vino y gastronomía, Festival de Vida y Muerte, cine, anidación de tortugas y rayas águila, según guías de eventos (afar.com, kayak.com, mexiconewsdaily.com, royalresorts.com; vistas en el buscador). Independencia y Guadalupe: como en Ciudad de México. Las fechas se anuncian como aproximadas.
+
+## Más opciones por precio (tarjeta #404, 15/12/2026)
+- Congo Bar: https://www.arrivalguides.com/en/Travelguide/CANCUN/barsandnightlife/congo-bar-97243 , https://evanevans.headout.com/coco-bongo/congo-bar-entry-ticket-with-live-shows-and-dj-e-50794/ (entrada a la venta para fechas próximas, con shows, DJ y conga; opción con barra libre de fin de semana) (bar de varios pisos con DJ, baile y conga; Blvd. Kukulcán km 9.5, Zona Hotelera) ; coordenadas: Nominatim/OSM (Congo Bar, Boulevard Kukulcán, Zona Hotelera)
+- Xplor: https://www.xplor.travel/es , https://www.xcaret.com/en/xplor-park/ (parque de Grupo Xcaret: tirolesas, vehículos anfibios, balsas en cavernas, nado en río subterráneo, buffet; Carretera Chetumal-Puerto Juárez km 282, Playa del Carmen) ; coordenadas: Nominatim (XPLOR Park, theme_park)

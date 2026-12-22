@@ -642,5 +642,14 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Estudios, estrellas y museo del cine. Tocá cada parada para ver el detalle.": "制片厂、星光大道与电影博物馆。点击每一站查看详情。",
 "Del Mar": "Del Mar",
 "Wilshire/La Cienega": "Wilshire/La Cienega",
-"Wilshire/La Brea": "Wilshire/La Brea"
+"Wilshire/La Brea": "Wilshire/La Brea",
+"Bar y restaurante con paredes de nogal y pianista, en el antiguo departamento de Bugsy Siegel dentro del hotel art déco Sunset Tower.": "位于装饰艺术风格的日落塔酒店内、黑帮人物巴格西·西格尔旧居的酒吧兼餐厅，胡桃木墙面，有钢琴演奏。",
+"No se admiten bermudas, gorras ni ojotas, y no se sacan fotos.": "禁止穿短裤、戴棒球帽和穿人字拖，也不能拍照。",
+"El legendario bar y restaurante del Beverly Hills Hotel, con reservados verdes sobre fondo rosado.": "比佛利山庄酒店的传奇酒吧兼餐厅，粉色背景下摆着绿色卡座。",
+"Reservá con tiempo, sobre todo los fines de semana.": "尽早预订，周末尤其如此。",
+"Dos campos de golf diseñados por Tom Fazio con vista al Pacífico, en Newport Coast.": "位于纽波特海岸、由汤姆·法齐奥设计的两座高尔夫球场，可眺望太平洋。",
+"Un campo de golf público sobre los acantilados de Palos Verdes, con vista al Pacífico desde todos los hoyos.": "位于帕洛斯弗迪斯悬崖上的公共高尔夫球场，每个洞都能望见太平洋。",
+"Reservá el turno en la web oficial del club.": "在球会官网预订开球时间。",
+"Cena con espectáculo de caballeros, justas y caballos dentro de un castillo.": "在城堡里一边用餐一边观看骑士、马上比武和马术表演。",
+"Reservá antes: algunas funciones se agotan.": "提前预订，有些场次会售罄。"
 });

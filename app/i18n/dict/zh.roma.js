@@ -796,5 +796,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Hotel de tres estrellas y pocas habitaciones en un antiguo claustro del siglo XVII, a pasos de la plaza de Santa Maria in Trastevere.": "三星级小型酒店，由十七世纪的修道院回廊改建，距特拉斯提弗列圣母广场仅几步。",
 "Sirve si querés tener a mano la vida nocturna de Trastevere. Reservá con tiempo: es chico.": "适合想靠近特拉斯提弗列夜生活的旅客。酒店很小，请提早预订。",
 "Una plaza amplia del rione Regola, a un paso de Campo de' Fiori y más tranquila.": "雷戈拉区的一个开阔广场，紧邻鲜花广场，更为安静。",
-"Pasear no cuesta. Combinala con una vuelta por Campo de' Fiori.": "散步不花钱。可以顺道逛逛鲜花广场。"
+"Pasear no cuesta. Combinala con una vuelta por Campo de' Fiori.": "散步不花钱。可以顺道逛逛鲜花广场。",
+"Roma antigua y centro histórico": "古罗马与历史中心",
+"Vaticano, Plaza de España y Trastevere": "梵蒂冈、西班牙广场和特拉斯提弗列"
 });

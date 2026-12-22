@@ -12,3 +12,10 @@ Consultadas el 10/12/2026.
 ## Lo que falta de precios (#260)
 
 No hay fuente para 3 opciones $$$$ en noche, deportes y entretenimiento: se deja lo que existe.
+
+## Más opciones por precio (tarjeta #404, 15/12/2026)
+- Tower Bar: https://www.sunsettowerhotel.com/restaurants-and-bar/tower-bar , https://en.wikipedia.org/wiki/Sunset_Tower
+- Polo Lounge: https://en.wikipedia.org/wiki/Beverly_Hills_Hotel ; precios de carta: PDF oficiales de dorchestercollection.com (vistos por extracto del buscador)
+- Pelican Hill Golf Club: https://www.pelicanhill.com/golf ; coords Nominatim "Pelican Hill Golf"
+- Trump National Golf Club Los Angeles: https://en.wikipedia.org/wiki/Trump_National_Golf_Club_Los_Angeles , https://www.trumpnationallosangeles.com/ ; coords Nominatim "Trump National Golf Club, Rancho Palos Verdes"
+- Medieval Times Buena Park: https://www.medievaltimes.com/plan-your-trip/buena-park-ca , https://en.wikipedia.org/wiki/Medieval_Times ; coords Nominatim "Medieval Times, 7662 Beach Boulevard, Buena Park"

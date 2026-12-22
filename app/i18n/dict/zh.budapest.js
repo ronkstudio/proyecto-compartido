@@ -645,5 +645,21 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Es de diciembre.": "仅限十二月。",
 "Calles tranquilas y miradores iluminados sobre Pest.": "宁静的街道，灯光观景台俯瞰佩斯。",
 "Subí en bus o a pie.": "乘公交车或步行上山。",
-"Bares en ruinas y noche": "废墟酒吧与夜生活"
+"Bares en ruinas y noche": "废墟酒吧与夜生活",
+"Una caminata de media jornada con guía por mercados, puestos y bodegas para probar comida y vinos húngaros.": "半天的导览步行之旅，穿梭于市场、小摊和酒馆，品尝匈牙利美食与葡萄酒。",
+"Andá con hambre: son muchas paradas de degustación.": "空着肚子去吧：试吃的站点很多。",
+"Una cena a la luz de las velas con música en vivo, a bordo de un barco vidriado que recorre el Danubio.": "在玻璃顶游船上享用烛光晚餐，伴着现场音乐游览多瑙河。",
+"De noche se ven el Parlamento y los puentes iluminados.": "夜里可以看到灯火通明的国会大厦和桥梁。",
+"Vuelos panorámicos en helicóptero sobre el Parlamento, el Castillo y el Danubio.": "乘直升机俯瞰国会大厦、城堡和多瑙河的观光飞行。",
+"Depende del clima: dejá algún día de margen.": "要看天气，最好留出一天的余地。",
+"Un pueblo junto a un brazo del Danubio, con la única iglesia ortodoxa serbia de estilo gótico del país y el palacio barroco de Eugenio de Saboya.": "位于多瑙河支流旁的小镇，有全国唯一一座哥特式塞尔维亚东正教堂，以及萨伏依的欧根亲王的巴洛克宫殿。",
+"Se llega en tren suburbano desde Vágóhíd.": "从Vágóhíd站乘市郊列车可达。",
+"Un pueblo al oeste de la ciudad con las ruinas de una gran iglesia medieval.": "城市西边的小镇，留有一座中世纪大教堂的遗迹。",
+"Se llega en bus desde Széll Kálmán tér.": "从Széll Kálmán广场乘巴士可达。",
+"Un castillo romántico con parque a la inglesa y un pequeño museo dedicado a Beethoven.": "一座浪漫风格的城堡，有英式园林和一座小型贝多芬纪念馆。",
+"En verano hay conciertos de Beethoven al aire libre en el parque.": "夏天公园里会举办露天贝多芬音乐会。",
+"El autódromo donde se corre el Gran Premio de Hungría de Fórmula 1.": "举办一级方程式匈牙利大奖赛的赛车场。",
+"Para el fin de semana de la carrera, comprá la entrada con mucha anticipación.": "比赛周末的门票要尽早购买。",
+"Un campo de golf de 18 hoyos en un valle con lagos y bosques, al oeste de la ciudad.": "位于城西山谷中的18洞高尔夫球场，周围有湖泊和树林。",
+"Se puede jugar sin ser socio, pero conviene reservar el turno.": "非会员也可以打球，但最好预约开球时间。"
 });
