@@ -309,3 +309,4 @@ Hasta el 13/11 estuvo en `ronkstudio/menu-3d-publico/guia-buenos-aires/`. Ese re
 - 11/12 · #397 · Los Ángeles, ciudad 37: 243 lugares con Disney, Santa Bárbara, San Diego y Palm Springs, metro y tren ligero, 115 fotos, identidad e intro propias y 8 idiomas.
 - 11/12 · #399 · Shanghái, ciudad 38: 182 lugares con Suzhou, Hangzhou y los pueblos de agua, 13 líneas de metro, 50 fotos, identidad e intro propias y 8 idiomas.
 - 11/12 · #401 · Cusco, ciudad 39: 223 lugares con el Valle Sagrado y Machu Picchu, tren a Machu Picchu, 54 fotos, identidad e intro propias y 8 idiomas.
+- 11/12 · #405 · Orlando, ciudad 40: 205 lugares con parques temáticos, Kissimmee, Winter Park y escapadas al centro espacial y las playas, 55 fotos, identidad e intro propias y 8 idiomas.
