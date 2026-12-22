@@ -139,5 +139,24 @@ window.CITY_EXTRA.florianopolis = {
     "Terminales": [["Terminal Rita Maria", -27.59717, -48.55803], ["Aeropuerto Hercílio Luz", -27.67006, -48.54499]]
   },
   photos: {
+    "praia-dos-naufragados": "4/4d/NaufragadosBeachFlorianópolis.jpg",
+    "praia-brava": "c/c0/Floripa_12_2014_Brava_1079.JPG",
+    "jurere": "e/e3/Jurerê.jpg",
+    "praia-do-santinho": "1/19/Monumento_na_Praia_do_Santinho.jpg",
+    "mirante-do-morro-da-cruz": "b/bd/Panorama_Florianópolis_2006.jpg",
+    "praca-xv-de-novembro-y-velha-figueira": "e/e2/Praca_XVdeNovembro_Florianopolis.jpg",
+    "ponte-hercilio-luz": "0/02/Ponte_Hercílio_Luz_-_Florianópolis_-_20220911165825.jpg",
+    "catedral-metropolitana-de-florianopolis": "9/95/CatedralFloripa.jpg",
+    "palacio-cruz-e-sousa-museu-historico-de-santa-catarina": "3/37/Palácio_Cruz_e_Sousa_06.jpg",
+    "museu-victor-meirelles": "8/8b/Casa_Natal_de_Victor_Meirelles_-_Florianópolis_-_20230325130232.jpg",
+    "casa-da-alfandega": "0/0c/Alfândega_de_Florianópolis.jpg",
+    "teatro-alvaro-de-carvalho": "3/3e/Teatro_Álvaro_de_Carvalho,_Florianópolis,_Brasil_.JPG",
+    "fortaleza-de-sao-jose-da-ponta-grossa": "c/c4/Fortaleza_Sao_Jose-Florianopolis-Brasil.JPG",
+    "fortaleza-de-santa-cruz-de-anhatomirim": "0/07/Fortaleza_de_Anhatomirim.jpg",
+    "fortaleza-de-santo-antonio-de-ratones": "3/37/1998_fort_s_a_ratones_2.jpg",
+    "balneario-camboriu": "5/59/Balneário_Camboriú_from_Unipraias_Park_2023-04-02.jpg",
+    "blumenau": "8/8a/Foto_aérea_Blumenau.jpg",
+    "floripa-shopping": "7/76/FloripaShopping.jpg",
+    "caminata-a-lagoinha-do-leste": "0/0e/Parque_Natural_Municipal_da_Lagoinha_do_Leste_(03).jpg",
   }
 };
