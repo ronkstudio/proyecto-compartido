@@ -560,5 +560,9 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Resort con parque temático de personajes de la cadena Nickelodeon, en Uvero Alto.": "Resort con parco a tema dei personaggi di Nickelodeon, a Uvero Alto.",
 "Pensado para familias con chicos.": "Pensato per le famiglie con bambini.",
 "Santuario católico y catedral de la diócesis, uno de los más visitados del Caribe, en la ciudad de Higüey.": "Santuario cattolico e cattedrale della diocesi, uno dei più visitati dei Caraibi, nella città di Higüey.",
-"Es un lugar de culto: entrá con ropa que cubra hombros y rodillas.": "È un luogo di culto: indossa abiti che coprano spalle e ginocchia."
+"Es un lugar de culto: entrá con ropa que cubra hombros y rodillas.": "È un luogo di culto: indossa abiti che coprano spalle e ginocchia.",
+"Bares de playa y discotecas": "Bar sulla spiaggia e discoteche",
+"Zona de Friusa, Bávaro": "Zona di Friusa, Bávaro",
+"Verón, cerca del aeropuerto": "Verón, vicino all'aeroporto",
+"Plaza Brisas de Bávaro": "Plaza Brisas de Bávaro"
 });

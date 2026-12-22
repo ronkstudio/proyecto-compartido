@@ -3950,6 +3950,7 @@ window.I18N_FULL = {
 "Todo incluido": "Tout compris",
 "Pedí la pasta del día.": "Demande les pâtes du jour.",
 "todo incluido": "tout compris",
+"Cerca del aeropuerto": "Près de l'aéroport",
 "carne": "viande",
 "reserva": "sur réservation",
 "clásico": "classique",

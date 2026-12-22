@@ -3950,6 +3950,7 @@ window.I18N_FULL = {
 "Todo incluido": "全包",
 "Pedí la pasta del día.": "点当日推荐的意面。",
 "todo incluido": "全包",
+"Cerca del aeropuerto": "机场附近",
 "carne": "肉",
 "reserva": "需预订",
 "clásico": "经典",

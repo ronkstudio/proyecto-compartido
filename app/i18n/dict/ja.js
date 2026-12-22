@@ -3950,6 +3950,7 @@ window.I18N_FULL = {
 "Todo incluido": "オールインクルーシブ",
 "Pedí la pasta del día.": "日替わりのパスタを頼んでみよう。",
 "todo incluido": "オールインクルーシブ",
+"Cerca del aeropuerto": "空港の近く",
 "carne": "肉",
 "reserva": "要予約",
 "clásico": "定番",
