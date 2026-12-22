@@ -200,6 +200,7 @@
     ["ocio", "Parques y espectáculos", "Água Show Park", "Norte", "Norte de la isla", 2, "Parque acuático del norte de la isla.", "Llevá protector.", ["parque","agua","familias"]],
     ["ocio", "Parques y espectáculos", "Teatro Ademir Rosa (Teatro do CIC)", "Centro", "Av. Irineu Bornhausen, 5600", 1, "Teatro cultural del centro.", "Mirá la cartelera.", ["teatro","espectáculo"]],
     ["ocio", "Parques y espectáculos", "Cine en Villa Romana Shopping", "Centro", "Av. Madre Benvenuta, 687", 2, "Cines modernos con salas amplias.", "Pantalla de las más grandes del país.", ["cine"]],
+    ["ocio", "Parques y espectáculos", "Beach clubs con show en Jurerê", "Norte", "Jurerê Internacional", 3, "Clubes de playa con música y shows en vivo; en los días de show se paga entrada con consumición mínima.", "Mirá si la consumición mínima se descuenta completa antes de pagar.", ["beach club","show","noche"]],
     ["ocio", "Parques y espectáculos", "Spa del Costão do Santinho", "Norte", "Praia do Santinho", 4, "Spa del resort.", "Se reserva con anticipación.", ["spa"]]
   ];
 
