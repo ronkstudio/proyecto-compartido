@@ -265,7 +265,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "La cadena colombiana de hamburguesas.": "哥伦比亚汉堡连锁店。",
 "Rápido y conocido, para salir del paso.": "快捷又熟悉，应急不错。",
 "Comida regional sin vueltas.": "朴实无华的地方菜。",
-"Preguntá por el pescado del día.": "问问当日鲜鱼。",
 "La cadena de café colombiano, con varias sucursales.": "哥伦比亚咖啡连锁店，有多家分店。",
 "Probá un café frío cuando aprieta el calor.": "天气炎热时来杯冰咖啡。",
 "Café colombiano de origen, con catas.": "哥伦比亚单一产地咖啡，设品鉴。",

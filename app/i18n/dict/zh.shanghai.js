@@ -318,7 +318,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Sirve para una comida rápida y liviana.": "适合吃一顿快捷清淡的简餐。",
 "Hamburguesas y cortes al estilo occidental.": "西式汉堡和牛排。",
 "Hay varias sucursales por la ciudad.": "市内有多家分店。",
-"Cafés y panaderías": "咖啡馆和面包店",
 "Panadería y café de estilo occidental para desayunar.": "适合吃早餐的西式面包咖啡店。",
 "Rica para empezar el día en la Concesión.": "在法租界开启一天的美味选择。",
 "La cadena local de café al paso, muy popular.": "非常受欢迎的本土快取咖啡连锁。",

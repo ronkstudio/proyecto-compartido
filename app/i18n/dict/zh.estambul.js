@@ -95,7 +95,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Estambul es muy empinada: las calles de Gálata, Balat y Fener suben y bajan todo el tiempo. Llevá calzado cómodo.": "伊斯坦布尔坡很多:加拉塔、Balat 和 Fener 的街道一直在上坡下坡。请穿舒适的鞋。",
 "Sultanahmet, Eminönü y Gálata se recorren a pie en un día. Para cruzar el Cuerno de Oro, usá el puente de Gálata o el tranvía.": "Sultanahmet、Eminönü 和加拉塔一天就能步行逛完。要渡过金角湾,可以走加拉塔大桥或乘有轨电车。",
 "Respetá el semáforo: los autos y las motos no siempre frenan.": "请遵守红绿灯:汽车和摩托车不一定会停。",
-"Emergencias (policía, ambulancia, bomberos)": "紧急情况(警察、救护车、消防)",
 "Una ciudad turística muy visitada": "游客众多的旅游城市",
 "Las zonas turísticas suelen estar llenas de gente y con presencia de la policía turística.": "旅游区通常人很多,也有旅游警察巡逻。",
 "Igual, cuidá el celular y la billetera en los tranvías, los ferris y los bazares llenos de gente.": "即便如此,在有轨电车、渡轮和拥挤的集市里也要看好手机和钱包。",

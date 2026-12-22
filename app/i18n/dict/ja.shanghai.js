@@ -318,7 +318,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Sirve para una comida rápida y liviana.": "手早く軽い食事をしたいときに便利。",
 "Hamburguesas y cortes al estilo occidental.": "欧米風のハンバーガーとステーキ。",
 "Hay varias sucursales por la ciudad.": "市内に複数の店舗があります。",
-"Cafés y panaderías": "カフェとベーカリー",
 "Panadería y café de estilo occidental para desayunar.": "朝食にぴったりの欧米風ベーカリーカフェ。",
 "Rica para empezar el día en la Concesión.": "旧フランス租界で一日を始めるのにおすすめ。",
 "La cadena local de café al paso, muy popular.": "大人気の地元テイクアウトコーヒーチェーン。",

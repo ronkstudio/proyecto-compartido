@@ -318,7 +318,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Sirve para una comida rápida y liviana.": "Gut für eine schnelle, leichte Mahlzeit.",
 "Hamburguesas y cortes al estilo occidental.": "Burger und Steaks nach westlicher Art.",
 "Hay varias sucursales por la ciudad.": "Es gibt mehrere Filialen in der Stadt.",
-"Cafés y panaderías": "Cafés und Bäckereien",
 "Panadería y café de estilo occidental para desayunar.": "Bäckerei und Café im westlichen Stil zum Frühstücken.",
 "Rica para empezar el día en la Concesión.": "Lecker, um den Tag in der Konzession zu beginnen.",
 "La cadena local de café al paso, muy popular.": "Die sehr beliebte lokale Coffee-to-go-Kette.",

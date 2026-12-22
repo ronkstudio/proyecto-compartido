@@ -501,7 +501,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Supermercado chico a pasos de Via Torino.": "Small supermarket steps from Via Torino.",
 "Práctico para agua y comida rápida.": "Handy for water and quick food.",
 "Supermercado de cercanía.": "Local convenience supermarket.",
-"Para compras rápidas.": "For quick shopping.",
 "El formato chico de Esselunga, con comida lista.": "Esselunga's small format, with ready-made food.",
 "Bueno antes de ir a los canales.": "Good before heading to the canals.",
 "Supermercado de la cadena Coop.": "Coop chain supermarket.",

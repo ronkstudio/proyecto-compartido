@@ -379,7 +379,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un restaurante de Harlem que mezcla cocina sureña con influencias del mundo, en el corazón del barrio.": "A Harlem restaurant blending Southern cooking with global influences, in the heart of the neighborhood.",
 "Los fines de semana suele haber música.": "There's often music on weekends.",
 "Un restaurante francés de pescados y mariscos con las máximas estrellas de la Guía Michelin.": "A French seafood restaurant with the Michelin Guide's top stars.",
-"Para una cena especial, con reserva.": "For a special dinner, with a reservation.",
 "Menú de degustación del chef Thomas Keller, frente a Central Park.": "Chef Thomas Keller's tasting menu, overlooking Central Park.",
 "Es de ocasión muy especial: reservá con mucha anticipación.": "It's for a very special occasion: book well in advance.",
 "Cocina de autor con menú de degustación en un salón art déco frente al parque.": "Signature cuisine with a tasting menu in an Art Deco dining room facing the park.",

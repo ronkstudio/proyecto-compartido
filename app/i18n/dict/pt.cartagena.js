@@ -265,7 +265,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "La cadena colombiana de hamburguesas.": "A rede colombiana de hambúrgueres.",
 "Rápido y conocido, para salir del paso.": "Rápido e conhecido, para quebrar um galho.",
 "Comida regional sin vueltas.": "Comida regional sem frescura.",
-"Preguntá por el pescado del día.": "Pergunte pelo peixe do dia.",
 "La cadena de café colombiano, con varias sucursales.": "A rede de café colombiano, com várias unidades.",
 "Probá un café frío cuando aprieta el calor.": "Experimente um café gelado quando o calor apertar.",
 "Café colombiano de origen, con catas.": "Café colombiano de origem, com degustações.",

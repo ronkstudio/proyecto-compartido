@@ -95,7 +95,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Estambul es muy empinada: las calles de Gálata, Balat y Fener suben y bajan todo el tiempo. Llevá calzado cómodo.": "Istanbul est très escarpée : les rues de Galata, Balat et Fener montent et descendent tout le temps. Portez des chaussures confortables.",
 "Sultanahmet, Eminönü y Gálata se recorren a pie en un día. Para cruzar el Cuerno de Oro, usá el puente de Gálata o el tranvía.": "Sultanahmet, Eminönü et Galata se visitent à pied en une journée. Pour traverser la Corne d'Or, prenez le pont de Galata ou le tramway.",
 "Respetá el semáforo: los autos y las motos no siempre frenan.": "Respectez le feu : les voitures et les motos ne s'arrêtent pas toujours.",
-"Emergencias (policía, ambulancia, bomberos)": "Urgences (police, ambulance, pompiers)",
 "Una ciudad turística muy visitada": "Une ville touristique très fréquentée",
 "Las zonas turísticas suelen estar llenas de gente y con presencia de la policía turística.": "Les zones touristiques sont souvent bondées et avec une présence de la police touristique.",
 "Igual, cuidá el celular y la billetera en los tranvías, los ferris y los bazares llenos de gente.": "Malgré cela, faites attention à votre téléphone et à votre portefeuille dans les tramways, les ferries et les bazars bondés.",
