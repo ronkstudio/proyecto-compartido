@@ -75,7 +75,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Llevá solo lo del día y el documento bien guardado.": "その日に必要な物だけを持ち、身分証はしっかり保管を。",
 "En verano tomá mucha agua y usá protector solar.": "夏は水をたっぷり飲み、日焼け止めを使いましょう。",
 "No es obligatoria. En las zonas turísticas se suele dejar algo si te atendieron bien.": "チップは義務ではありません。観光地では、サービスが良ければ少し置くのが一般的です。",
-"Agua embotellada": "ボトル入りの水",
 "Si te traen una botella que no pediste, podés devolverla cerrada.": "頼んでいないボトルが来たら、開けずに返せます。",
 "Comer como ateniense": "アテネっ子の食べ方",
 "Souvlaki y gyros": "Souvlakiとgyros",

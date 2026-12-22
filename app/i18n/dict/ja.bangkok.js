@@ -241,7 +241,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Mapas y ayuda en inglés, en la entrada de Chinatown.": "チャイナタウン入口で地図と英語の案内。",
 "Información turística de Bangkok": "バンコク観光案内",
 "Oficina de información turística de la ciudad.": "市の観光案内所。",
-"Policía Turística": "観光警察",
 "Atiende en inglés y otros idiomas. Desde cualquier teléfono: 1155.": "英語など多言語対応。どの電話からも1155。",
 "Oficina de la Policía Turística (ciudad vieja)": "観光警察事務所（旧市街）",
 "Cerca del Gran Palacio, para denuncias y ayuda a turistas.": "王宮の近く。届け出や旅行者の相談に。",

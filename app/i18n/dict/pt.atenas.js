@@ -75,7 +75,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Llevá solo lo del día y el documento bien guardado.": "Leve só o necessário para o dia e o documento bem guardado.",
 "En verano tomá mucha agua y usá protector solar.": "No verão beba muita água e use protetor solar.",
 "No es obligatoria. En las zonas turísticas se suele dejar algo si te atendieron bien.": "Não é obrigatória. Nas áreas turísticas costuma-se deixar algo se você foi bem atendido.",
-"Agua embotellada": "Água engarrafada",
 "Si te traen una botella que no pediste, podés devolverla cerrada.": "Se trouxerem uma garrafa que você não pediu, pode devolvê-la fechada.",
 "Comer como ateniense": "Comer como um ateniense",
 "Souvlaki y gyros": "Souvlaki e gyros",

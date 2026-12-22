@@ -75,7 +75,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Llevá solo lo del día y el documento bien guardado.": "只带当天所需物品，证件妥善保管。",
 "En verano tomá mucha agua y usá protector solar.": "夏天要多喝水并涂防晒霜。",
 "No es obligatoria. En las zonas turísticas se suele dejar algo si te atendieron bien.": "小费并非强制。在旅游区，若服务好，通常会留一点。",
-"Agua embotellada": "瓶装水",
 "Si te traen una botella que no pediste, podés devolverla cerrada.": "如果送来你没点的瓶装水，可以原封退回。",
 "Comer como ateniense": "像雅典人一样用餐",
 "Souvlaki y gyros": "Souvlaki和gyros",

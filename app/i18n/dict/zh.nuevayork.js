@@ -379,7 +379,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un restaurante de Harlem que mezcla cocina sureña con influencias del mundo, en el corazón del barrio.": "位于哈莱姆区中心的餐厅，融合美国南方菜与世界各地风味。",
 "Los fines de semana suele haber música.": "周末通常有音乐演出。",
 "Un restaurante francés de pescados y mariscos con las máximas estrellas de la Guía Michelin.": "一家法式海鲜餐厅，获得米其林指南最高星级。",
-"Para una cena especial, con reserva.": "适合特别的晚餐，需预订。",
 "Menú de degustación del chef Thomas Keller, frente a Central Park.": "主厨 Thomas Keller 的品鉴菜单，面朝中央公园。",
 "Es de ocasión muy especial: reservá con mucha anticipación.": "适合非常特别的场合：请提前很久预订。",
 "Cocina de autor con menú de degustación en un salón art déco frente al parque.": "在面朝公园的装饰艺术风格餐厅里，享用主厨创意品鉴菜单。",

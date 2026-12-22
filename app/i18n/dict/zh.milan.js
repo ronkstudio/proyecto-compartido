@@ -501,7 +501,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Supermercado chico a pasos de Via Torino.": "距都灵街（Via Torino）几步之遥的小超市。",
 "Práctico para agua y comida rápida.": "买水和快餐很方便。",
 "Supermercado de cercanía.": "社区便利超市。",
-"Para compras rápidas.": "适合快速采购。",
 "El formato chico de Esselunga, con comida lista.": "Esselunga 的小型门店，供应即食餐品。",
 "Bueno antes de ir a los canales.": "去运河区前顺路采购很合适。",
 "Supermercado de la cadena Coop.": "Coop 连锁超市。",

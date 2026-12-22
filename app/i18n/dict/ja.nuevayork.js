@@ -379,7 +379,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un restaurante de Harlem que mezcla cocina sureña con influencias del mundo, en el corazón del barrio.": "ハーレムの中心にあるレストラン。南部料理に世界各地の影響をミックスしています。",
 "Los fines de semana suele haber música.": "週末はたいてい音楽があります。",
 "Un restaurante francés de pescados y mariscos con las máximas estrellas de la Guía Michelin.": "ミシュランガイドで最高の星を獲得したフレンチのシーフードレストランです。",
-"Para una cena especial, con reserva.": "特別なディナーに。予約が必要です。",
 "Menú de degustación del chef Thomas Keller, frente a Central Park.": "シェフ、トーマス・ケラーのテイスティングメニュー。セントラルパークを望みます。",
 "Es de ocasión muy especial: reservá con mucha anticipación.": "とても特別な日向けです。かなり前から予約しましょう。",
 "Cocina de autor con menú de degustación en un salón art déco frente al parque.": "公園に面したアール・デコ様式のダイニングで味わう、創作料理のテイスティングメニューです。",

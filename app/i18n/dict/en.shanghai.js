@@ -318,7 +318,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Sirve para una comida rápida y liviana.": "Good for a quick, light meal.",
 "Hamburguesas y cortes al estilo occidental.": "Western-style burgers and steaks.",
 "Hay varias sucursales por la ciudad.": "There are several branches around the city.",
-"Cafés y panaderías": "Cafés and bakeries",
 "Panadería y café de estilo occidental para desayunar.": "Western-style bakery and café for breakfast.",
 "Rica para empezar el día en la Concesión.": "A tasty way to start the day in the French Concession.",
 "La cadena local de café al paso, muy popular.": "The very popular local grab-and-go coffee chain.",

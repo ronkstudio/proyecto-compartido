@@ -379,7 +379,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un restaurante de Harlem que mezcla cocina sureña con influencias del mundo, en el corazón del barrio.": "Un restaurant de Harlem qui mêle cuisine du Sud et influences du monde, au cœur du quartier.",
 "Los fines de semana suele haber música.": "Le week-end, il y a souvent de la musique.",
 "Un restaurante francés de pescados y mariscos con las máximas estrellas de la Guía Michelin.": "Un restaurant français de poissons et fruits de mer avec le maximum d'étoiles au Guide Michelin.",
-"Para una cena especial, con reserva.": "Pour un dîner spécial, sur réservation.",
 "Menú de degustación del chef Thomas Keller, frente a Central Park.": "Menu dégustation du chef Thomas Keller, face à Central Park.",
 "Es de ocasión muy especial: reservá con mucha anticipación.": "C'est pour une occasion très spéciale : réserve longtemps à l'avance.",
 "Cocina de autor con menú de degustación en un salón art déco frente al parque.": "Cuisine d'auteur avec menu dégustation dans une salle Art déco face au parc.",

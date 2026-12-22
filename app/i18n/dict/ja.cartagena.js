@@ -265,7 +265,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "La cadena colombiana de hamburguesas.": "コロンビアのハンバーガーチェーン。",
 "Rápido y conocido, para salir del paso.": "手早く済ませたいときに便利な定番。",
 "Comida regional sin vueltas.": "飾らない郷土料理。",
-"Preguntá por el pescado del día.": "本日の魚を聞いてみましょう。",
 "La cadena de café colombiano, con varias sucursales.": "複数の店舗があるコロンビアのコーヒーチェーン。",
 "Probá un café frío cuando aprieta el calor.": "暑さが厳しいときは冷たいコーヒーを。",
 "Café colombiano de origen, con catas.": "テイスティングもあるコロンビア産シングルオリジンコーヒー。",

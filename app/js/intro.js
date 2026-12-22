@@ -434,6 +434,16 @@
       s += '<g class="a-pop" style="' + D(.8) + '"><path d="M196 262V228L222 262Z" fill="#fff"/><path d="M190 264H226L218 272H198Z" fill="#f4a77f"/></g>';
       return s;
     },
+    /* Punta Cana (tarjeta #426): el sol, el mar, una palmera inclinada sobre la playa y una estrella de mar. */
+    puntacana: () => {
+      let s = '<circle class="a-amanece" style="' + D(0) + '" cx="92" cy="80" r="32" fill="#ffd9a0" opacity=".95"/>';
+      s += '<g class="a-sube" style="' + D(.15) + '"><path d="M0 238Q100 214 200 232T400 224V300H0Z" fill="#e9d6a8"/></g>';
+      s += '<g class="a-sube" style="' + D(.3) + '" fill="none" stroke-linecap="round"><path d="M270 244Q250 170 292 112" stroke="#8a5a34" stroke-width="9"/></g>';
+      s += '<g class="a-pop" style="' + D(.55) + '" fill="none" stroke="#2f9a63" stroke-width="6" stroke-linecap="round"><path d="M292 112Q250 90 218 112M292 112Q270 70 238 66M292 112Q312 70 346 70M292 112Q336 94 368 122M292 112Q312 126 330 156"/></g>';
+      s += '<g class="a-agua" style="' + D(.4) + '" fill="none" stroke="#7fe3dc" stroke-width="4" stroke-linecap="round"><path d="M-40 262q20-10 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0"/><path d="M-20 290q20-10 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0"/></g>';
+      s += '<g class="a-pop" style="' + D(.8) + '"><path d="M96 262l6 14h15l-12 9 5 15-14-9-14 9 5-15-12-9h15Z" fill="#f08a6a" stroke="#ffe3d6" stroke-width="2"/></g>';
+      return s;
+    },
     /* Cancún (tarjeta #378): el sol, la pirámide de Kukulcán, palmeras, el mar y una tortuga. */
     cancun: () => {
       let s = '<circle class="a-amanece" style="' + D(0) + '" cx="306" cy="74" r="32" fill="#ffd9a0"/>';
@@ -570,10 +580,11 @@
     sanpablo: '<path d="M5 20V10M17 20V10" stroke="#c0392b" stroke-width="2"/><path d="M2 10V5h18v5Z" fill="#efe9e2" stroke="#8c929c" stroke-width=".8"/><path d="M4 8V6.500h14V8Z" fill="#7aa7c7"/>',
     /* Atenas: columnas de mármol */
     atenas: '<path d="M3 4h16v3H3Z" fill="#f3eee2" stroke="#0f5390" stroke-width=".9"/><path d="M5 7h12l-1 2H6Z" fill="#d8cfbd"/><path d="M7 9h8v9H7Z" fill="#f3eee2" stroke="#0f5390" stroke-width=".9"/><path d="M9.500 9v9M12.500 9v9" stroke="#0f5390" stroke-width=".8"/><path d="M5 18h12v2.500H5Z" fill="#d8cfbd"/>',
+    puntacana: '<path d="M11 21Q9 12 12 7" fill="none" stroke="#8a5a34" stroke-width="1.800" stroke-linecap="round"/><path d="M12 7Q8 4 4 6M12 7Q10 2 6 2M12 7Q15 2 19 3M12 7Q17 6 20 10" fill="none" stroke="#2f9a63" stroke-width="1.600" stroke-linecap="round"/><path d="M2 21q3-2 5 0t5 0 5 0 5 0" fill="none" stroke="#5fdcd2" stroke-width="1.400"/>',
     cancun: '<ellipse cx="11" cy="12" rx="7" ry="6" fill="#3f8f5f" stroke="#0b3b2a" stroke-width=".9"/><circle cx="19" cy="11" r="2.600" fill="#6fbf86" stroke="#0b3b2a" stroke-width=".8"/><path d="M6 8L2 5M15 7l3-3M6 16l-4 3M15 17l3 3" stroke="#3f8f5f" stroke-width="2.400" stroke-linecap="round"/><path d="M8 10l3-2 3 2v4l-3 2-3-2Z" fill="none" stroke="#cdeed8" stroke-width=".8"/>'
   };
   /* Cómo se mueven: "cae" (con gravedad, como monedas tiradas), "sube" (como burbujas) o "explota" (para todos lados). */
-  const MOV = { marrakech: "sube", cartagena: "sube", sidney: "sube", orlando: "explota", cusco: "sube", shanghai: "sube", losangeles: "explota", budapest: "sube", cancun: "sube", roma: "cae", rio: "sube", amsterdam: "cae", paris: "explota", madrid: "explota", berlin: "explota", caba: "explota", barcelona: "explota", bogota: "explota", lisboa: "cae", tokio: "cae", pekin: "sube", londres: "sube", bangkok: "explota", nuevayork: "cae", estambul: "cae", dubai: "explota", singapur: "explota", seul: "sube", cdmx: "cae", hongkong: "cae", milan: "sube", kualalumpur: "cae", praga: "sube", viena: "sube", santiago: "cae", lima: "cae", montevideo: "sube", miami: "sube", florencia: "sube", venecia: "sube", atenas: "cae", osaka: "cae", sanpablo: "sube", florianopolis: "sube" };
+  const MOV = { puntacana: "sube", marrakech: "sube", cartagena: "sube", sidney: "sube", orlando: "explota", cusco: "sube", shanghai: "sube", losangeles: "explota", budapest: "sube", cancun: "sube", roma: "cae", rio: "sube", amsterdam: "cae", paris: "explota", madrid: "explota", berlin: "explota", caba: "explota", barcelona: "explota", bogota: "explota", lisboa: "cae", tokio: "cae", pekin: "sube", londres: "sube", bangkok: "explota", nuevayork: "cae", estambul: "cae", dubai: "explota", singapur: "explota", seul: "sube", cdmx: "cae", hongkong: "cae", milan: "sube", kualalumpur: "cae", praga: "sube", viena: "sube", santiago: "cae", lima: "cae", montevideo: "sube", miami: "sube", florencia: "sube", venecia: "sube", atenas: "cae", osaka: "cae", sanpablo: "sube", florianopolis: "sube" };
 
   const nombreCiudad = id => {
     const c = (window.GUIA_CIUDADES || []).find(x => x.id === id);

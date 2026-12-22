@@ -241,7 +241,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Mapas y ayuda en inglés, en la entrada de Chinatown.": "Karten und Hilfe auf Englisch, am Eingang von Chinatown.",
 "Información turística de Bangkok": "Touristeninformation Bangkok",
 "Oficina de información turística de la ciudad.": "Touristeninformation der Stadt.",
-"Policía Turística": "Touristenpolizei",
 "Atiende en inglés y otros idiomas. Desde cualquier teléfono: 1155.": "Hilfe auf Englisch und in anderen Sprachen. Von jedem Telefon: 1155.",
 "Oficina de la Policía Turística (ciudad vieja)": "Büro der Touristenpolizei (Altstadt)",
 "Cerca del Gran Palacio, para denuncias y ayuda a turistas.": "In der Nähe des Großen Palasts, für Anzeigen und Hilfe für Touristen.",

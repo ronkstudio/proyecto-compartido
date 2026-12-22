@@ -501,7 +501,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Supermercado chico a pasos de Via Torino.": "トリノ通りすぐの小さなスーパー。",
 "Práctico para agua y comida rápida.": "水や手軽な食事の購入に便利。",
 "Supermercado de cercanía.": "近所向けの小型スーパー。",
-"Para compras rápidas.": "さっと買い物するのに。",
 "El formato chico de Esselunga, con comida lista.": "Esselungaの小型店で、惣菜もある。",
 "Bueno antes de ir a los canales.": "運河へ行く前に立ち寄るのにいい。",
 "Supermercado de la cadena Coop.": "Coopチェーンのスーパー。",

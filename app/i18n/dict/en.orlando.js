@@ -315,7 +315,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Reservá desde la app de Disney.": "Book through the Disney app.",
 "star wars": "star wars",
 "Música latina, baile y show en International Drive.": "Latin music, dancing and a show on International Drive.",
-"Se llena a la noche.": "It gets packed at night.",
 "Bar de pianos donde el público pide canciones.": "Piano bar where the audience requests songs.",
 "Anotá tu pedido en un papelito.": "Write your request on a slip of paper.",
 "Sala de conciertos con restaurante en Disney Springs.": "Concert hall with a restaurant at Disney Springs.",

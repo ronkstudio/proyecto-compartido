@@ -315,7 +315,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Reservá desde la app de Disney.": "Disneyのアプリから予約。",
 "star wars": "star wars",
 "Música latina, baile y show en International Drive.": "International Driveでラテン音楽、ダンス、ショー。",
-"Se llena a la noche.": "夜は混み合う。",
 "Bar de pianos donde el público pide canciones.": "客が曲をリクエストできるピアノバー。",
 "Anotá tu pedido en un papelito.": "リクエストは紙に書いて渡して。",
 "Sala de conciertos con restaurante en Disney Springs.": "Disney Springsにあるレストラン併設のライブ会場。",
