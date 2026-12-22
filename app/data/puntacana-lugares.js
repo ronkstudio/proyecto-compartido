@@ -182,6 +182,7 @@
     ["ocio", "Parques y casinos", "Casino Bávaro", "Bávaro", "Avenida Barceló, Bávaro", 2, "Casino en la franja comercial de Bávaro.", "Es solo para mayores de edad.", ["casino"]],
     ["ocio", "Parques y casinos", "Black Jack Bar Casino", "Bávaro", "Bávaro", 2, "Casino y bar en la zona comercial de Bávaro.", "Es solo para mayores de edad.", ["casino","bar"]],
     ["ocio", "Parques y casinos", "Nickelodeon Hotels & Resorts Punta Cana", "Uvero Alto y Macao", "Carretera Uvero Alto", 4, "Resort con parque temático de personajes de la cadena Nickelodeon, en Uvero Alto.", "Pensado para familias con chicos.", ["resort","familias","parque"]],
+    ["escapadas", "Santo Domingo y La Romana", "Basílica de Higüey", "Fuera de Punta Cana", "Higüey, La Altagracia", 0, "Santuario católico y catedral de la diócesis, uno de los más visitados del Caribe, en la ciudad de Higüey.", "Es un lugar de culto: entrá con ropa que cubra hombros y rodillas.", ["iglesia","historia","cultura"]],
   ];
 
   city.filterBarrios = ["Bávaro", "Punta Cana y Cap Cana", "Uvero Alto y Macao", "Fuera de Punta Cana"];

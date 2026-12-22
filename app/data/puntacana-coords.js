@@ -173,4 +173,5 @@ window.CITY_COORDS.puntacana = {
   "casino-bavaro": [18.66266, -68.39572],
   "black-jack-bar-casino": [18.66241, -68.39563],
   "nickelodeon-hotels-resorts-punta-cana": [18.80159, -68.57242],
+  "basilica-de-higuey": [18.61552, -68.71688],
 };
