@@ -389,7 +389,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Centro comercial de Maldonado.": "Shopping center in Maldonado.",
 "Para ir de compras y comer algo.": "To go shopping and grab a bite.",
 "Shopping de la zona, con tiendas y cine.": "Local mall with shops and a cinema.",
-"Para días de lluvia.": "For rainy days.",
 "Tiendas de ropa y marcas": "Clothing stores and brands",
 "Tienda de ropa de montaña.": "Mountain clothing store.",
 "Para abrigo y accesorios.": "For warm clothing and accessories.",

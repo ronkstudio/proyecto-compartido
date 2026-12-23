@@ -59,7 +59,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Al centro hay tarifa fija, distinta de día y de noche. Confirmala antes de subir.": "中心部までは定額料金で、昼と夜で異なります。乗車前に確認してください。",
 "Amarillos": "黄色いタクシー",
 "Pedí que usen el reloj. Si te cobran de más, pedí recibo y anotá la patente.": "メーターを使うよう頼みましょう。過剰請求されたら領収書をもらい、ナンバーを控えてください。",
-"Aplicaciones": "アプリ",
 "Funcionan Uber y Bolt.": "UberとBoltが使えます。",
 "Paseo arqueológico": "考古学遊歩道",
 "Hay un recorrido peatonal alrededor de la Acrópolis, de Dionysiou Areopagitou a Thiseio.": "アクロポリスの周りには、Dionysiou AreopagitouからThiseioまでの歩行者ルートがあります。",

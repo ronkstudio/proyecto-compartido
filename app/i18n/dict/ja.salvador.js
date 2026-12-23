@@ -331,7 +331,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Puesto de acarajé, clásico de las baianas.": "アカラジェの屋台で、バイアーナたちの定番です。",
 "Mejor para comer en el momento.": "その場で食べるのがいちばんです。",
 "Restaurante de cocina brasileña local en el centro histórico.": "歴史地区にある、地元のブラジル料理レストラン。",
-"Reservá en fin de semana.": "週末は予約しましょう。",
 "Restaurante y bar de cocina brasileña y mariscos en el centro histórico.": "歴史地区にある、ブラジル料理とシーフードのレストラン兼バー。",
 "Para una comida tranquila entre paseos.": "散策の合間にゆっくり食事をするのに向いています。",
 "Restaurante de cocina regional.": "郷土料理のレストラン。",

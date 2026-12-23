@@ -152,7 +152,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Mirar el tránsito antes de moverte": "出发前查看路况",
 "Clásicos de Los Ángeles": "洛杉矶经典",
 "Ruta del cine": "电影之旅路线",
-"Tacos y comida mexicana": "塔可与墨西哥美食",
 "Arte y arquitectura": "艺术与建筑",
 "Santa Mónica y Venice": "圣莫尼卡与威尼斯海滩",
 "Centro y Griffith": "市中心与格里菲斯",

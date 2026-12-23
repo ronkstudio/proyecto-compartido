@@ -976,7 +976,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Una opción sincera en una zona cara.": "在昂贵地段里的实在选择。",
 "Es chico: conviene reservar.": "店很小：最好预订。",
 "Sentate afuera un domingo para ver bailar tango.": "周日坐在外面看人跳探戈。",
-"Pedí una picada para compartir.": "点一份拼盘分享。",
 "Buen descanso después del Museo Histórico Nacional.": "参观国家历史博物馆后休息一下的好地方。",
 "Probá el sándwich de crudo y queso.": "试试生火腿奶酪三明治。",
 "Bueno y barato para seguir caminando.": "好吃又便宜，吃完继续走。",

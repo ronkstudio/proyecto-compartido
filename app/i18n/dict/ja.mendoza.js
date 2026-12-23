@@ -492,7 +492,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Para comprar antes de salir.": "出かける前に買い物するのに。",
 "Supermercado de una cadena grande, con comida, bebidas y productos de limpieza.": "大手チェーンのスーパーで、食品、飲み物、掃除用品が揃う。",
 "Para comprar en la zona de San Juan.": "サン・フアン通り周辺での買い物に。",
-"Deportes y aventura": "スポーツとアドベンチャー",
 "Descenso en bote por el río Mendoza, a unos 50 kilómetros de la ciudad, con distintos niveles de dificultad.": "メンドーサ川でのラフティングで、市内から約50キロ。難易度はいくつかある。",
 "Preguntá por la época: depende del caudal del río.": "時期は要確認。川の水量によって変わる。",
 "Cabalgatas por la precordillera con guías, organizadas desde el centro.": "前山地帯をガイド付きで巡る乗馬ツアーで、中心街から手配できる。",

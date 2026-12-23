@@ -374,7 +374,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Restaurante junto a un viñedo en Troja, en la Guía Michelin.": "Restaurant an einem Weinberg in Troja, im Guide Michelin.",
 "Combinalo con el zoológico o el jardín botánico.": "Kombinieren Sie es mit dem Zoo oder dem Botanischen Garten.",
 "Cocina moderna en lo alto de un hotel junto al río, en la Guía Michelin.": "Moderne Küche hoch oben in einem Hotel am Fluss, im Guide Michelin.",
-"Pedí mesa con vista.": "Bitten Sie um einen Tisch mit Aussicht.",
 "Cocina tradicional en una loma de Smíchov, en la Guía Michelin.": "Traditionelle Küche auf einem Hügel in Smíchov, im Guide Michelin.",
 "Se llega mejor en colectivo.": "Am besten mit dem Bus zu erreichen.",
 "Un café con paredes y techo de mosaicos, que también está en la Guía Michelin.": "Ein Café mit Mosaikwänden und -decke, ebenfalls im Guide Michelin.",

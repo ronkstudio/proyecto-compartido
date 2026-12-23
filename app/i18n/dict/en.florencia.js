@@ -529,7 +529,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Cine y librería en una sala histórica, con funciones en idioma original.": "Cinema and bookshop in a historic hall, with original-language screenings.",
 "Mirá los días en versión original.": "Check which days are in the original version.",
 "Sala dedicada a documentales y festivales.": "Venue devoted to documentaries and festivals.",
-"Buen precio.": "Good price.",
 "Cine de autor cerca de Sant'Ambrogio.": "Arthouse cinema near Sant'Ambrogio.",
 "Programación variada.": "Varied programme.",
 "Sala cultural con cine y charlas.": "Cultural venue with films and talks.",

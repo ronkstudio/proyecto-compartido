@@ -529,7 +529,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Cine y librería en una sala histórica, con funciones en idioma original.": "歴史ある建物の映画館兼書店で、原語上映があります。",
 "Mirá los días en versión original.": "原語版の上映日を確認しましょう。",
 "Sala dedicada a documentales y festivales.": "ドキュメンタリーと映画祭の専門館。",
-"Buen precio.": "手頃な料金。",
 "Cine de autor cerca de Sant'Ambrogio.": "Sant'Ambrogio近くのアート系映画館。",
 "Programación variada.": "多彩なプログラム。",
 "Sala cultural con cine y charlas.": "映画上映とトークを行う文化ホール。",

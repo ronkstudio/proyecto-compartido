@@ -389,7 +389,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Centro comercial de Maldonado.": "Centro comercial de Maldonado.",
 "Para ir de compras y comer algo.": "Para fazer compras e comer algo.",
 "Shopping de la zona, con tiendas y cine.": "Shopping da zona, com lojas e cinema.",
-"Para días de lluvia.": "Para dias de chuva.",
 "Tiendas de ropa y marcas": "Lojas de roupas e marcas",
 "Tienda de ropa de montaña.": "Loja de roupas de montanha.",
 "Para abrigo y accesorios.": "Para agasalhos e acessórios.",

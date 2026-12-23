@@ -529,7 +529,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Cine y librería en una sala histórica, con funciones en idioma original.": "历史建筑内的影院兼书店，放映原声影片。",
 "Mirá los días en versión original.": "查看原声版放映日。",
 "Sala dedicada a documentales y festivales.": "专注纪录片和影展的放映厅。",
-"Buen precio.": "价格实惠。",
 "Cine de autor cerca de Sant'Ambrogio.": "Sant'Ambrogio附近的艺术影院。",
 "Programación variada.": "节目丰富多样。",
 "Sala cultural con cine y charlas.": "放映电影并举办讲座的文化场所。",

@@ -152,7 +152,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Mirar el tránsito antes de moverte": "Vor der Fahrt den Verkehr prüfen",
 "Clásicos de Los Ángeles": "Klassiker von Los Angeles",
 "Ruta del cine": "Kino-Route",
-"Tacos y comida mexicana": "Tacos und mexikanisches Essen",
 "Arte y arquitectura": "Kunst und Architektur",
 "Santa Mónica y Venice": "Santa Monica und Venice",
 "Centro y Griffith": "Zentrum und Griffith",

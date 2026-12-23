@@ -449,7 +449,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El bar en la terraza del hotel Tivoli, con vista a toda la Avenida da Liberdade.": "蒂沃利酒店顶楼酒吧，俯瞰整条自由大道。",
 "Un bar escondido estilo años veinte, de los mejores de Europa: se entra tocando un timbre.": "隐秘的20年代风格酒吧，欧洲最好的之一：按门铃进入。",
 "Un viejo hotel de citas convertido en bar, con terciopelo rojo, cuadros eróticos y espectáculos.": "由旧情人旅馆改成的酒吧，有红丝绒、情色画作和表演。",
-"Se llena de noche.": "晚上人很多。",
 "Un bar de cócteles chiquito con tragos hechos con ingredientes portugueses.": "小小的鸡尾酒吧，用葡萄牙食材调酒。",
 "Pocas mesas: llegá temprano.": "座位少：早点到。",
 "Un bar art nouveau de los años setenta, con muchos rincones y un patio.": "七十年代的新艺术风格酒吧，有很多角落和一个庭院。",

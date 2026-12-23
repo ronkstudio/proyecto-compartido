@@ -152,7 +152,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Mirar el tránsito antes de moverte": "出発前に交通状況を確認",
 "Clásicos de Los Ángeles": "ロサンゼルスの定番",
 "Ruta del cine": "映画ゆかりのルート",
-"Tacos y comida mexicana": "タコスとメキシコ料理",
 "Arte y arquitectura": "アートと建築",
 "Santa Mónica y Venice": "サンタモニカとベニス",
 "Centro y Griffith": "ダウンタウンとグリフィス",

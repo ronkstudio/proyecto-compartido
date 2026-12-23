@@ -529,7 +529,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Cine y librería en una sala histórica, con funciones en idioma original.": "Cinema e libreria in una sala storica, con proiezioni in lingua originale.",
 "Mirá los días en versión original.": "Controlla i giorni in versione originale.",
 "Sala dedicada a documentales y festivales.": "Sala dedicata a documentari e festival.",
-"Buen precio.": "Buon prezzo.",
 "Cine de autor cerca de Sant'Ambrogio.": "Cinema d'autore vicino a Sant'Ambrogio.",
 "Programación variada.": "Programmazione varia.",
 "Sala cultural con cine y charlas.": "Sala culturale con cinema e incontri.",

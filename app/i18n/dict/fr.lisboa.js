@@ -449,7 +449,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El bar en la terraza del hotel Tivoli, con vista a toda la Avenida da Liberdade.": "Le bar sur le toit de l'hôtel Tivoli, avec vue sur toute l'Avenida da Liberdade.",
 "Un bar escondido estilo años veinte, de los mejores de Europa: se entra tocando un timbre.": "Un bar caché style années 1920, parmi les meilleurs d'Europe : on entre en sonnant.",
 "Un viejo hotel de citas convertido en bar, con terciopelo rojo, cuadros eróticos y espectáculos.": "Un ancien hôtel de passe devenu bar, avec velours rouge, tableaux érotiques et spectacles.",
-"Se llena de noche.": "C'est bondé le soir.",
 "Un bar de cócteles chiquito con tragos hechos con ingredientes portugueses.": "Un tout petit bar à cocktails aux boissons à base d'ingrédients portugais.",
 "Pocas mesas: llegá temprano.": "Peu de tables : arrivez tôt.",
 "Un bar art nouveau de los años setenta, con muchos rincones y un patio.": "Un bar Art nouveau des années soixante-dix, avec plein de recoins et un patio.",

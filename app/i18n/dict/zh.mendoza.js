@@ -492,7 +492,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Para comprar antes de salir.": "出发前可以来采购。",
 "Supermercado de una cadena grande, con comida, bebidas y productos de limpieza.": "大型连锁超市,有食品、饮料和清洁用品。",
 "Para comprar en la zona de San Juan.": "适合在圣胡安街一带采购。",
-"Deportes y aventura": "运动与探险",
 "Descenso en bote por el río Mendoza, a unos 50 kilómetros de la ciudad, con distintos niveles de dificultad.": "在门多萨河漂流,距市区约50公里,有不同难度等级。",
 "Preguntá por la época: depende del caudal del río.": "请咨询适合的季节:这取决于河水的流量。",
 "Cabalgatas por la precordillera con guías, organizadas desde el centro.": "在前山地带骑马,有向导带领,从市中心出发安排。",

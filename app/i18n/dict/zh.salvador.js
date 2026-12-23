@@ -331,7 +331,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Puesto de acarajé, clásico de las baianas.": "阿卡拉杰小摊，巴伊亚女摊主的经典之选。",
 "Mejor para comer en el momento.": "最好现场趁热吃。",
 "Restaurante de cocina brasileña local en el centro histórico.": "位于历史中心的巴西本地菜餐厅。",
-"Reservá en fin de semana.": "周末请提前预订。",
 "Restaurante y bar de cocina brasileña y mariscos en el centro histórico.": "位于历史中心的巴西菜和海鲜餐厅兼酒吧。",
 "Para una comida tranquila entre paseos.": "适合在逛街间隙悠闲用餐。",
 "Restaurante de cocina regional.": "地方特色菜餐厅。",

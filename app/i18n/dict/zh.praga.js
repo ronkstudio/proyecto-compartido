@@ -374,7 +374,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Restaurante junto a un viñedo en Troja, en la Guía Michelin.": "特罗亚葡萄园旁的餐厅，入选米其林指南。",
 "Combinalo con el zoológico o el jardín botánico.": "可与动物园或植物园一起游览。",
 "Cocina moderna en lo alto de un hotel junto al río, en la Guía Michelin.": "河畔酒店顶层的现代料理，入选米其林指南。",
-"Pedí mesa con vista.": "请要一张景观桌。",
 "Cocina tradicional en una loma de Smíchov, en la Guía Michelin.": "斯米霍夫山丘上的传统料理，入选米其林指南。",
 "Se llega mejor en colectivo.": "乘公交车前往较方便。",
 "Un café con paredes y techo de mosaicos, que también está en la Guía Michelin.": "墙壁和天花板铺满马赛克的咖啡馆，也入选米其林指南。",

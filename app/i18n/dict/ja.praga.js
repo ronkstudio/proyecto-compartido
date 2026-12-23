@@ -374,7 +374,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Restaurante junto a un viñedo en Troja, en la Guía Michelin.": "トロヤのブドウ畑のそばにあるレストラン。ミシュランガイド掲載。",
 "Combinalo con el zoológico o el jardín botánico.": "動物園や植物園と組み合わせて。",
 "Cocina moderna en lo alto de un hotel junto al río, en la Guía Michelin.": "川沿いのホテル最上階で味わうモダン料理。ミシュランガイド掲載。",
-"Pedí mesa con vista.": "眺めのよい席を頼みましょう。",
 "Cocina tradicional en una loma de Smíchov, en la Guía Michelin.": "スミーホフの丘の上で味わう伝統料理。ミシュランガイド掲載。",
 "Se llega mejor en colectivo.": "バスで行くのが便利です。",
 "Un café con paredes y techo de mosaicos, que también está en la Guía Michelin.": "壁と天井がモザイクのカフェで、ミシュランガイドにも掲載。",
