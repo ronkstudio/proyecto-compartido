@@ -525,7 +525,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Es un zoco de cosas de uso diario, no de recuerdos.": "这是卖日常用品的 zoco,不是卖纪念品的。",
 "Estadio de fútbol en Hivernage, cerca del centro.": "Hivernage 的足球场,离市中心不远。",
 "Cine tradicional en la medina, a pasos de la plaza.": "medina 里的传统电影院,离广场几步路。",
-"Mirá la cartelera del día.": "查看当天的放映安排。",
 "Ciudad costera a unas horas en micro desde Marrakech.": "从 Marrakech 乘大巴几个小时可到的海滨城市。",
 "Conviene dormir una noche.": "最好住一晚。",
 "Galería de arte contemporáneo de Guéliz, con artistas marroquíes e internacionales.": "Guéliz 的当代艺术画廊,展出摩洛哥和国际艺术家的作品。",

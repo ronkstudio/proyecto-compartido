@@ -356,7 +356,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Comida mexicana rápida en el centro.": "市中心的墨西哥快餐。",
 "Buena opción de paso.": "路过时吃一口很合适。",
 "Comida de Medio Oriente al paso.": "中东风味小吃，边走边吃。",
-"Para comer rápido.": "适合快速吃一顿。",
 "Restaurante temático de la cadena internacional.": "国际连锁的主题餐厅。",
 "Es buen plan con chicos.": "带孩子去不错。",
 "Cafés, panaderías y postres": "咖啡馆、面包店和甜点",

@@ -478,7 +478,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Hotel pequeño en Los Corales, cerca de la playa.": "Los Coralesにある小さなホテル。ビーチの近く。",
 "Para una estadía sin resort.": "リゾートに泊まらない滞在向け。",
 "Hotel sencillo en El Cortecito.": "El Cortecitoにあるシンプルなホテル。",
-"Para una estadía económica.": "低予算で泊まりたい人向け。",
 "Resort todo incluido en Los Corales.": "Los Corales のオールインクルーシブ・リゾート。",
 "Hostel con habitaciones privadas y compartidas, cocina y terraza en el techo.": "個室と相部屋、キッチン、屋上テラスがあるホステル。",
 "Es de los pocos hostels de la zona.": "このエリアでは数少ないホステルのひとつ。",

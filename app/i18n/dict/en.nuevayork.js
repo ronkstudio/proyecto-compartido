@@ -639,7 +639,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Es el tour más caro de la lista: pensalo como un gusto de una sola vez. Reservá en la web de la empresa y desconfiá de quien ofrezca vuelos en la calle.": "It's the priciest tour on the list: think of it as a once-in-a-lifetime treat. Book on the company's website and be wary of anyone selling flights on the street.",
 "La cervecería más conocida de Brooklyn, con visitas guiadas y una sala de degustación en pleno Williamsburg.": "Brooklyn's best-known brewery, with guided tours and a tasting room right in Williamsburg.",
 "Mirá en su web los días de visita antes de ir.": "Check their website for tour days before you go.",
-"Para jugar": "To play",
 "Canchas de tenis de alquiler dentro de Central Park, rodeadas de árboles.": "Tennis courts for rent inside Central Park, surrounded by trees.",
 "Se reserva con anticipación. Llevá tu raqueta si tenés.": "Book in advance. Bring your racket if you have one.",
 "El estadio donde juegan los equipos de fútbol americano de Nueva York y Nueva Jersey, a unos minutos de Manhattan.": "The stadium where the New York and New Jersey American football teams play, a few minutes from Manhattan.",

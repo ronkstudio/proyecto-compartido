@@ -124,7 +124,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "3 playas o cenotes": "3 spiagge o cenote",
 "3 taquerías o puestos": "3 taquerie o bancarelle",
 "Puestos y taquerías": "Bancarelle e taquerie",
-"Explorador de la costa": "Esploratore della costa",
 "Alma caribeña": "Anima caraibica",
 "Ponerte protector solar y tomar agua": "Mettere la crema solare e bere acqua",
 "Mirar las banderas antes de entrar al mar": "Guardare le bandiere prima di entrare in mare",

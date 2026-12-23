@@ -356,7 +356,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Comida mexicana rápida en el centro.": "中心部にあるメキシコ料理のファストフード。",
 "Buena opción de paso.": "通りがかりに寄るのにいい。",
 "Comida de Medio Oriente al paso.": "さっと食べられる中東料理。",
-"Para comer rápido.": "手早く食べたいときに。",
 "Restaurante temático de la cadena internacional.": "国際チェーンのテーマレストラン。",
 "Es buen plan con chicos.": "子連れにおすすめ。",
 "Cafés, panaderías y postres": "カフェ、パン屋、デザート",

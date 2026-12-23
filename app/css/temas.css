@@ -1953,3 +1953,43 @@
   }
 }
 :root[data-ciudad="mendoza"] { font-synthesis: none; }
+
+/* Punta del Este (tarjeta #436): el Atlántico, la arena clara, la mano de la Brava y el atardecer sobre la península. Letra Josefin Sans. */
+:root[data-ciudad="puntadeleste"] {
+  --accent: #0b6e8a;
+  --accent-ink: #ffffff;
+  --bg: #f3f9fb;
+  --brand: #06324a;
+  --hero-bg: linear-gradient(170deg, #052a40 0%, #0a5a7a 50%, #0e6580 78%, #a8502f 100%);
+  --hero-glow: radial-gradient(circle, rgba(255, 214, 190, .4), rgba(255, 214, 190, 0) 66%);
+  --hero-motif: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='24' viewBox='0 0 48 24' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M0 12q6-8 12 0t12 0 12 0 12 0'/%3E%3C/svg%3E");
+  --hero-motif-op: .1;
+  --hero-motif-size: 48px 24px;
+  --hero-shadow: rgba(6, 50, 74, .3);
+  --ink: #12283a;
+  --ink-2: #3a5266;
+  --ink-3: #587084;
+  --line: #d9e8ee;
+  --radius: 16px;
+  --serif: "Josefin Sans", "Trebuchet MS", sans-serif;
+  --shadow: 0 6px 18px rgba(6, 50, 74, .12);
+  --sun: #e8845a;
+  --sun-ink: #3a1608;
+  --surface: #ffffff;
+  --surface-2: #e6f1f5;
+}
+@media (prefers-color-scheme: dark) {
+  :root[data-ciudad="puntadeleste"] {
+    --accent: #6fd0e6;
+    --accent-ink: #052a40;
+    --bg: #08151e;
+    --brand: #040d13;
+    --ink: #e8f3f7;
+    --ink-2: #bdd3dc;
+    --ink-3: #92aab6;
+    --line: #1d3442;
+    --surface: #0f212c;
+    --surface-2: #17303d;
+  }
+}
+:root[data-ciudad="puntadeleste"] { font-synthesis: none; }

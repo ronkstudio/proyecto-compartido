@@ -261,7 +261,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "La historia de los bomberos de Chile.": "智利消防员的历史。",
 "A los chicos les suele encantar.": "孩子们通常很喜欢。",
 "Museo privado de arte, sobre todo latinoamericano.": "私立艺术博物馆，以拉丁美洲艺术为主。",
-"arte latinoamericano": "拉丁美洲艺术",
 "Museo de arte contemporáneo en una plaza escondida de Lastarria.": "位于 Lastarria 一处隐秘小广场的当代艺术博物馆。",
 "Combinalo con un café en la plaza.": "可顺便在广场喝杯咖啡。",
 "El planetario de la ciudad, con funciones sobre el cielo.": "市天文馆，放映星空主题节目。",

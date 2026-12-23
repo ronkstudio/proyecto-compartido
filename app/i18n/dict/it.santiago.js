@@ -261,7 +261,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "La historia de los bomberos de Chile.": "La storia dei pompieri del Cile.",
 "A los chicos les suele encantar.": "Ai bambini di solito piace tantissimo.",
 "Museo privado de arte, sobre todo latinoamericano.": "Museo d'arte privato, soprattutto latinoamericana.",
-"arte latinoamericano": "arte latinoamericana",
 "Museo de arte contemporáneo en una plaza escondida de Lastarria.": "Museo d'arte contemporanea in una piazza nascosta di Lastarria.",
 "Combinalo con un café en la plaza.": "Abbinalo a un caffè in piazza.",
 "El planetario de la ciudad, con funciones sobre el cielo.": "Il planetario della città, con spettacoli sul cielo.",

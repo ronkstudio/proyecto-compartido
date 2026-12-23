@@ -356,7 +356,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Comida mexicana rápida en el centro.": "Comida mexicana rápida no centro.",
 "Buena opción de paso.": "Boa opção para quem está de passagem.",
 "Comida de Medio Oriente al paso.": "Comida do Oriente Médio para comer na hora.",
-"Para comer rápido.": "Para comer rápido.",
 "Restaurante temático de la cadena internacional.": "Restaurante temático da rede internacional.",
 "Es buen plan con chicos.": "É um bom programa com crianças.",
 "Cafés, panaderías y postres": "Cafés, padarias e sobremesas",

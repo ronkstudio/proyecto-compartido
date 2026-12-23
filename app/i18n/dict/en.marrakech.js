@@ -525,7 +525,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Es un zoco de cosas de uso diario, no de recuerdos.": "It's a zoco for everyday items, not souvenirs.",
 "Estadio de fútbol en Hivernage, cerca del centro.": "Football stadium in Hivernage, near the center.",
 "Cine tradicional en la medina, a pasos de la plaza.": "Traditional cinema in the medina, steps from the square.",
-"Mirá la cartelera del día.": "Check the day's listings.",
 "Ciudad costera a unas horas en micro desde Marrakech.": "Coastal city a few hours by bus from Marrakech.",
 "Conviene dormir una noche.": "Better to stay a night.",
 "Galería de arte contemporáneo de Guéliz, con artistas marroquíes e internacionales.": "Contemporary art gallery in Guéliz, with Moroccan and international artists.",

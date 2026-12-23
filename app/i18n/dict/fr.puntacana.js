@@ -478,7 +478,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Hotel pequeño en Los Corales, cerca de la playa.": "Petit hôtel à Los Corales, près de la plage.",
 "Para una estadía sin resort.": "Pour un séjour sans resort.",
 "Hotel sencillo en El Cortecito.": "Hôtel simple à El Cortecito.",
-"Para una estadía económica.": "Pour un séjour économique.",
 "Resort todo incluido en Los Corales.": "Resort tout compris à Los Corales.",
 "Hostel con habitaciones privadas y compartidas, cocina y terraza en el techo.": "Auberge avec chambres privées et dortoirs, cuisine et terrasse sur le toit.",
 "Es de los pocos hostels de la zona.": "C'est l'une des rares auberges de la zone.",

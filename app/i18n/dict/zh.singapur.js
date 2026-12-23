@@ -289,7 +289,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un restaurante de cocina internacional en Clarke Quay y el río.": "克拉码头及河畔一带的一家国际料理餐厅。",
 "Un restaurante de cocina internacional en Orchard Road.": "乌节路的一家国际料理餐厅。",
 "Un restaurante de cocina internacional en Sentosa.": "圣淘沙的一家国际料理餐厅。",
-"Comida rápida": "快餐",
 "Un local de comida rápida en Marina Bay.": "滨海湾的一家快餐店。",
 "Un local de comida rápida en Chinatown.": "牛车水的一家快餐店。",
 "Un local de comida rápida en Little India.": "小印度的一家快餐店。",

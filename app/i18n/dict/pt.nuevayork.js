@@ -639,7 +639,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Es el tour más caro de la lista: pensalo como un gusto de una sola vez. Reservá en la web de la empresa y desconfiá de quien ofrezca vuelos en la calle.": "É o passeio mais caro da lista: pense nele como um luxo de uma vez só. Reserve no site da empresa e desconfie de quem oferecer voos na rua.",
 "La cervecería más conocida de Brooklyn, con visitas guiadas y una sala de degustación en pleno Williamsburg.": "A cervejaria mais conhecida do Brooklyn, com visitas guiadas e uma sala de degustação em pleno Williamsburg.",
 "Mirá en su web los días de visita antes de ir.": "Veja no site os dias de visita antes de ir.",
-"Para jugar": "Para jogar",
 "Canchas de tenis de alquiler dentro de Central Park, rodeadas de árboles.": "Quadras de tênis para alugar dentro do Central Park, cercadas de árvores.",
 "Se reserva con anticipación. Llevá tu raqueta si tenés.": "Reserve com antecedência. Leve sua raquete se tiver.",
 "El estadio donde juegan los equipos de fútbol americano de Nueva York y Nueva Jersey, a unos minutos de Manhattan.": "O estádio onde jogam os times de futebol americano de Nova York e Nova Jersey, a poucos minutos de Manhattan.",
