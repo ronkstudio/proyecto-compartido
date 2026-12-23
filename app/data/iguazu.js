@@ -41,7 +41,38 @@ window.CITY_DATA.iguazu = {
   ],
 
   /* Planes armados. Cada paso nombra un lugar de data/iguazu-lugares.js ("ref" = nombre exacto). Se completan al armar los lugares. */
-  itineraries: [],
+  itineraries: [
+    { id: "1-dia", name: "Iguazú en 1 día", icon: "⚡", desc: "Lo esencial si tenés una sola jornada.", steps: [
+      { when: "Mañana", ref: "Cataratas del Iguazú", note: "Entrá temprano, antes del calor y de las filas." },
+      { when: "Mañana", ref: "Garganta del Diablo", note: "El salto más grande, al final de la pasarela." },
+      { when: "Tarde", ref: "Circuito Inferior", note: "Los saltos vistos desde abajo." },
+      { when: "Atardecer", ref: "Hito Tres Fronteras", note: "Tres países a la vista, con el río de fondo." },
+      { when: "Noche", ref: "Aqva", note: "Pescado de río o carne para cerrar el día." }
+    ] },
+    { id: "3-dias", name: "3 días clásicos", icon: "🗓️", desc: "Los dos lados de las Cataratas y la selva, a buen ritmo.", steps: [
+      { when: "Día 1 · mañana", ref: "Cataratas del Iguazú" },
+      { when: "Día 1 · tarde", ref: "Circuito Superior" },
+      { when: "Día 1 · tarde", ref: "Iguazú Jungle Explorer", note: "Lancha hasta los saltos, con ropa que se moje." },
+      { when: "Día 2 · mañana", ref: "Cataratas do Iguaçu (lado brasileño)", note: "La vista panorámica desde Brasil." },
+      { when: "Día 2 · tarde", ref: "Parque das Aves" },
+      { when: "Día 3 · mañana", ref: "Jardín de los Picaflores" },
+      { when: "Día 3 · tarde", ref: "Hito Tres Fronteras" },
+      { when: "Día 3 · noche", ref: "Feirinha Puerto Iguazú", note: "Mesas, cerveza y picadas en la feria de la avenida Brasil." }
+    ] },
+    { id: "gratis", name: "Iguazú gratis", icon: "💸", desc: "Paseos de la ciudad sin pagar entrada.", steps: [
+      { when: "Mañana", ref: "Plaza San Martín" },
+      { when: "Mañana", ref: "Paseo de la Identidad" },
+      { when: "Tarde", ref: "Señora del Iguazú" },
+      { when: "Tarde", ref: "Anfiteatro Ramón Ayala" },
+      { when: "Atardecer", ref: "Hito Tres Fronteras" }
+    ] },
+    { id: "chicos", name: "Con chicos o con lluvia", icon: "🧒", desc: "Planes cortos con animales, plantas y techo.", steps: [
+      { when: "Mañana", ref: "BIOcentro" },
+      { when: "Mañana", ref: "Jardín de los Picaflores" },
+      { when: "Tarde", ref: "La Aripuca" },
+      { when: "Tarde", ref: "Culturas Park", note: "El espectáculo de luz y sonido es de noche." }
+    ] }
+  ],
 
   /* ───────────── TRANSPORTE ───────────── */
   subte: [
