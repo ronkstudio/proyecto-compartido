@@ -639,7 +639,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Es el tour más caro de la lista: pensalo como un gusto de una sola vez. Reservá en la web de la empresa y desconfiá de quien ofrezca vuelos en la calle.": "这是清单上最贵的项目：就当是一次性的犒赏。请在公司官网预订，小心街头兜售的航班。",
 "La cervecería más conocida de Brooklyn, con visitas guiadas y una sala de degustación en pleno Williamsburg.": "布鲁克林最有名的啤酒厂，位于 Williamsburg 中心，有导览和品酒室。",
 "Mirá en su web los días de visita antes de ir.": "去之前先在官网查看参观日期。",
-"Para jugar": "运动娱乐",
 "Canchas de tenis de alquiler dentro de Central Park, rodeadas de árboles.": "Central Park 内可租用的网球场，四周绿树环绕。",
 "Se reserva con anticipación. Llevá tu raqueta si tenés.": "需提前预订。有球拍的话自己带。",
 "El estadio donde juegan los equipos de fútbol americano de Nueva York y Nueva Jersey, a unos minutos de Manhattan.": "纽约和新泽西美式橄榄球队的主场，距 Manhattan 几分钟。",

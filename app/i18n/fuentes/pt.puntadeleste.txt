@@ -1,0 +1,596 @@
+1|Praias, porto e pores do sol na península do verão
+2|Praias, porto, esculturas, museus e mirantes
+3|Peixes, churrascarias, cafés e mesas à beira-mar
+4|Bares, boates e cassinos
+5|Passeios de barco, lobos-marinhos e circuitos
+6|Isla Gorriti, Punta Ballena, José Ignacio e a costa
+7|Feiras, shoppings, mercearias e supermercados
+8|Surfe, golfe, vela e esportes de praia
+9|Cassinos, cinemas, teatros e parques
+10|Porto e centro
+11|A ponta de terra com o porto, as ruas comerciais, restaurantes, a igreja e passeios à beira da água.
+12|O mais prático para ir a pé.
+13|Água calma
+14|A costa do lado do rio, de águas tranquilas, com a orla, hotéis e a marina.
+15|Boa para ir com crianças.
+16|Mar aberto e esculturas
+17|A costa do lado do oceano, com ondas, surfe, La Mano e as paradas numeradas.
+18|Com vento e ondas: olhe as bandeiras.
+19|La Barra e Manantiales
+20|Boates e praias
+21|Praias, feiras, restaurantes e vida noturna a leste do arroio Maldonado.
+22|Convém se deslocar de carro.
+23|José Ignacio e a costa
+24|O farol, as praias largas e os restaurantes da moda na costa de Rocha.
+25|Punta Ballena e Maldonado
+26|Casapueblo e a cidade
+27|Casapueblo, o mirante e a cidade de Maldonado, com seu terminal e seu centro histórico.
+28|Para ir no dia ou se hospedar mais barato.
+29|Punta del Este em 1 dia
+30|A costa de água calma, para começar com tranquilidade.
+31|Barcos, iates e o movimento do porto.
+32|A escultura mais conhecida, na Playa Brava.
+33|Arte latino-americana contemporânea.
+34|Um jantar na zona do porto.
+35|Para ver o movimento da tarde.
+36|Passeio de barco saindo do porto.
+37|Penhascos e mirantes.
+38|Para ver o pôr do sol.
+39|O povoado e seu farol.
+40|Punta del Este grátis
+41|Praias, mirantes e passeios sem gastar com ingressos.
+42|Com vista para o mar.
+43|Planos para crianças e para dias de mau tempo.
+44|Água calma para as crianças, se o dia ajudar.
+45|Aves e objetos do mar.
+46|Um plano em lugar fechado.
+47|Para um dia de chuva.
+48|Para as crianças correrem.
+49|Aeroporto, terminal de ônibus e Península
+50|Aeroporto Laguna del Sauce, terminal de ônibus, Península
+51|Ônibus da cidade
+52|O transporte local
+53|Não há metrô: a cidade e os balneários se ligam por ônibus locais.
+54|Os trajetos para La Barra e José Ignacio não são muito frequentes: veja o site da empresa antes de ir.
+55|A península a pé
+56|A borda da península se percorre a pé.
+57|Chegar de ônibus
+58|De Montevidéu
+59|Há ônibus com frequência saindo do terminal Tres Cruces; a viagem dura umas duas horas.
+60|Terminal de Punta del Este
+61|Ao comprar a passagem, confira se o ônibus desce em Punta del Este e não no terminal de Maldonado, que fica a alguns quilômetros ao norte.
+62|Passagens online
+63|Compram-se pela internet no site de venda de passagens das empresas.
+64|Laguna del Sauce (PDP)
+65|Fica uns 20 quilômetros a oeste da península. Na alta temporada há voos de Buenos Aires e de outras cidades; fora de temporada são poucos.
+66|Montevidéu (MVD)
+67|Tem mais voos e costuma ser mais barato; de lá se segue de ônibus.
+68|Barco e ônibus
+69|Atravessa-se o Rio da Prata até Colonia ou Montevidéu e segue-se por terra.
+70|De carro
+71|Com a travessia de barco são umas quatro horas desde Colonia; por terra desde Buenos Aires, muito mais e com demoras na fronteira no verão.
+72|Táxis, motos e carro
+73|Costuma-se pedir por telefone e sai caro comparado com o resto do Uruguai.
+74|É o melhor para percorrer La Barra, José Ignacio e Punta Ballena.
+75|Motos
+76|Alugam-se scooters em vários locais.
+77|É uma cidade bastante segura, mas no verão há muita gente: cuide do celular e da carteira na praia.
+78|Não deixe nada à vista no carro.
+79|Mar e correntes
+80|Na Brava há ondas e correntes fortes: tome banho onde houver salva-vidas e olhe as bandeiras.
+81|A Mansa é mais calma, mas mesmo assim convém não se afastar da margem.
+82|As boates ficam longe umas das outras: organize como voltar antes de sair.
+83|Não dirija se bebeu: no Uruguai não se permite nenhum álcool ao volante.
+84|Fora do verão muitos locais fecham e a cidade fica quase vazia: confirme se o lugar abre antes de ir.
+85|É tranquila, mas as ruas desertas à noite pedem cuidado.
+86|Dólares e pesos argentinos
+87|Na temporada muitos comércios aceitam dólares ou pesos argentinos, mas o câmbio costuma ser menos vantajoso.
+88|É a especialidade do porto.
+89|A carne assada é o grande clássico do Uruguai.
+90|Clima e temporada
+91|O verão vai de dezembro a março e é a alta temporada: praia, boates e muita gente.
+92|Fora de temporada
+93|No inverno a cidade fica quase deserta e muitos lugares fecham.
+94|Do lado da Brava o vento sopra forte: leve agasalho mesmo com sol.
+95|Fora de Punta del Este
+96|Passaporte de Punta del Este
+97|Marque os lugares que você conhece e ganhe selos: praias, museus, passeios de barco, peixes, faróis…
+98|Madrugada em Punta del Este
+99|🌃 Bares, boates e cassinos
+100|Longe das paradas: melhor de táxi ou carro
+101|¿O que você procura? Praias, peixes, museus, lobos-marinhos…
+102|Ex.: Península, Playa Brava, Casapueblo…
+103|Ex.: Península, La Barra, José Ignacio…
+104|Até o porto de Punta del Este
+105|Do aeroporto de Punta del Este (PDP)
+106|Terminal de ônibus de Punta del Este
+107|Horários dos ônibus desde Montevidéu
+108|Aeroporto de Punta del Este
+109|Site do aeroporto
+110|Fora de temporada há poucos voos para o aeroporto de Punta del Este: veja também os de Montevidéu.
+111|De Montevidéu se segue de ônibus por umas duas horas.
+112|Ao comprar a passagem de ônibus, confira se desce em Punta del Este e não só em Maldonado.
+113|Os preços sobem em janeiro: veja as tarifas antes de reservar.
+114|Ônibus, aeroporto, carro e apps
+115|Tres Cruces
+116|A península se percorre a pé.
+117|Para La Barra e José Ignacio, convém ter carro ou chamar um táxi.
+118|Confira sempre o site da empresa: os trajetos e as tarifas mudam.
+119|Ônibus, aeroportos e carro
+120|Na península não é preciso carro, mas ele ajuda para ir a La Barra, José Ignacio e Punta Ballena.
+121|⭐ Destaques da semana. Para mais programas, pergunte no escritório de turismo: confirme antes de ir.
+122|Turismo do Uruguai: Punta del Este
+123|Punta del Este tem seu aeroporto (PDP), a cerca de 20 quilômetros a oeste da península, com poucos voos fora da temporada. O aeroporto de Montevidéu (MVD) tem mais voos.
+124|Cada praia de Playa Brava tem um número de parada
+125|🛬 Como chegar do aeroporto ou do terminal à sua hospedagem
+126|🚌 Como se locomover: ônibus, a pé e carro
+127|Argentina · Embaixada em Montevidéu
+128|Fica em Montevidéu, a cerca de duas horas de ônibus. Ajuda seus cidadãos: passaportes e documentos.
+129|Brasil · Embaixada em Montevidéu
+130|Chile · Embaixada em Montevidéu
+131|Colômbia · Embaixada em Montevidéu
+132|Espanha · Embaixada em Montevidéu
+133|Itália · Embaixada em Montevidéu
+134|México · Embaixada em Montevidéu
+135|Peru · Embaixada em Montevidéu
+136|Estados Unidos · Embaixada em Montevidéu
+137|Informações turísticas de Maldonado
+138|Polícia da península
+139|Chefatura de Polícia de Maldonado
+140|Delegacia de La Barra
+141|Polícia de José Ignacio
+142|Sanatorio Cantegril
+143|Sanatorio Mautone
+144|Hospital de Maldonado
+145|CASMU
+146|Terminal de ônibus
+147|Terminal de Maldonado
+148|Aeroporto de Punta del Este (PDP)
+149|Fica a cerca de 20 quilômetros a oeste da península.
+150|Procure as embaixadas no mapa. A maioria fica em Montevidéu.
+151|Rei da praia
+152|3 praias ou esculturas
+153|Praias e esculturas
+154|Lobo do mar
+155|2 passeios de barco
+156|2 restaurantes de peixes
+157|Peixes e culinária do mar
+158|Lugares em 4 bairros diferentes
+159|Veranista honorário
+160|Para a praia
+161|Protetor solar e boné
+162|Uma jaqueta leve para o vento da tarde
+163|Reserve com antecedência se viajar em janeiro
+164|Clássicos da costa
+165|Península e as duas praias
+166|A costa de La Barra a José Ignacio
+167|passeios de barco
+168|Fim de dezembro e começo de janeiro
+169|Temporada mais alta
+170|É o momento com mais gente e de ingressos mais caros nas boates, sobretudo nos fins de semana. Depois de meados de janeiro os preços baixam.
+171|Fevereiro ou março, conforme o ano
+172|São feriados em todo o país. As datas mudam a cada ano: confirme-as antes de viajar.
+173|Março ou abril, conforme o ano
+174|Semana de Turismo
+175|A semana da Páscoa é chamada assim no Uruguai e é uma semana de férias: confirme as datas do ano.
+176|Dia do Trabalhador
+177|25 de agosto
+178|Declaratória da Independência
+179|Feriado nacional, em plena temporada alta.
+180|Escultura gigante de uma mão que sai da areia, a imagem mais conhecida da cidade e da praia ao redor.
+181|É um bom ponto para uma foto; a praia ao lado tem ondas.
+182|O porto esportivo e pesqueiro na ponta da península, com iates, lobos-marinhos que se aproximam e as saídas dos barcos para as ilhas.
+183|Ao entardecer fica cheio de gente que vem ver o movimento.
+184|A costa do lado do rio, de água calma e com a rambla ao lado, boa para caminhar ou passar o dia com crianças.
+185|Conveniente para ir com crianças e nos dias de vento do lado do mar.
+186|A costa do lado do oceano, com ondas e vento, onde ficam La Mano e os pontos de surfe.
+187|Observe as bandeiras e não entre na água se o mar estiver agitado.
+188|Museu com uma coleção de arte latino-americana contemporânea.
+189|Combina com um passeio pela costa de Playa Brava.
+190|Museu de arte em Maldonado, perto da praça principal.
+191|Fica a poucas quadras da praça de Maldonado.
+192|Museu de história e arte em uma casa antiga no centro de Maldonado.
+193|Visita-se a pé, junto com a catedral e o quartel.
+194|Museu do mar em La Barra, com uma coleção de aves marinhas e objetos do mar.
+195|Combina com um passeio por La Barra.
+196|O museu e ateliê de Casapueblo, a construção branca no penhasco de Punta Ballena que também é hotel e restaurante.
+197|É bom ir à tarde para ver o pôr do sol do terraço.
+198|Casa colonial histórica de Maldonado com um museu e um anfiteatro.
+199|Visita-se em pouco tempo junto com o restante do centro histórico.
+200|História e praças
+201|Torre colonial de vigilância no centro de Maldonado, de onde se avistava a região.
+202|É pequena: combina bem com uma caminhada pelo centro antigo.
+203|Edifício colonial que foi quartel e hoje funciona como museu e centro cultural.
+204|Visita-se junto com a catedral e a torre.
+205|Praça e poço coloniais de Maldonado, um canto histórico do centro.
+206|Para uma pausa na caminhada pelo centro antigo.
+207|A praça principal de Maldonado, com árvores e bancos.
+208|É o centro da cidade: dali saem as caminhadas a pé.
+209|Restos de uma bateria de canhões da época colonial, perto da costa.
+210|Para quem gosta da história do lugar.
+211|Mirantes e passeios
+212|Mirante sobre a costa em Punta Ballena, com vista para a baía e o mar.
+213|Para ver o pôr do sol, com jaqueta: costuma ventar.
+214|Grutas na costa de Punta Ballena, ao pé dos penhascos.
+215|Use calçado confortável para descer até a costa.
+216|Mirante na costa de Punta Ballena.
+217|Serve bem como parada no caminho entre a cidade e Casapueblo.
+218|Passeio junto à água na zona de La Aguada.
+219|Para caminhar sem pressa.
+220|Ruínas de um moinho antigo em Maldonado.
+221|Para uma parada curta de história.
+222|Ponto de vista da península, sobre a água.
+223|Para uma foto da paisagem.
+224|Restos de uma bateria de canhões da época colonial.
+225|Para quem gosta de história.
+226|Restaurante na zona do porto da península.
+227|No verão convém reservar.
+228|Restaurante do clube de pesca, junto ao porto.
+229|Para comer perto do movimento do porto.
+230|Restaurante na península.
+231|Reserve se for na temporada alta.
+232|Restaurante na região da península.
+233|Restaurante em La Barra.
+234|É preciso ir de carro ou táxi.
+235|Restaurante em José Ignacio, a poucas quadras da praia.
+236|No povoado é melhor chegar com reserva.
+237|Restaurante de alto nível em José Ignacio.
+238|Para uma refeição especial: reserve com antecedência.
+239|Restaurante no povoado de José Ignacio.
+240|É uma boa parada se você passa o dia pela costa.
+241|Churrascarias e cozinha uruguaia
+242|Churrascaria na região da península.
+243|Para experimentar a carne uruguaia.
+244|Restaurante de praia junto à playa de los Dedos, para comer perto do mar.
+245|Restaurante de praia à beira-mar em La Barra.
+246|Lota na alta temporada: reserve.
+247|Para uma refeição sem pressa.
+248|Bar-restaurante de bairro para comer algo simples.
+249|Para um jantar sem pressa.
+250|Rede uruguaia de chivitos, pizzas e pratos rápidos.
+251|Para comer rápido e barato.
+252|Chivitería: o sanduíche de carne uruguaio por excelência.
+253|Peça um chivito al pan.
+254|Restaurante de cozinha italiana.
+255|Para massas e pizzas.
+256|Restaurante de sushi na península.
+257|Para variar das churrascarias.
+258|Restaurante de comida chinesa na península.
+259|Para um jantar com massas.
+260|Ideal para ir em grupo.
+261|Sorveteria de uma rede rio-platense na avenida principal.
+262|Ideal para um passeio noturno pela Gorlero.
+263|Outra filial da sorveteria rio-platense, perto do porto.
+264|Para tomar um sorvete olhando os barcos.
+265|Café de rede internacional na península.
+266|Para um café com Wi-Fi.
+267|Café na península.
+268|Para café da manhã e lanche da tarde.
+269|Café de café da manhã e medialunas em La Barra.
+270|Um clássico para começar o dia.
+271|Sorveteria na região da península.
+272|Para um sorvete depois da praia.
+273|Café em La Barra.
+274|Para um café entre uma praia e outra.
+275|Fast food e pratos rápidos
+276|Rede de hambúrgueres na avenida principal.
+277|Rede de hambúrgueres.
+278|Loja de empanadas para levar ou comer no local.
+279|Para um almoço rápido na praia.
+280|Loja de chivitos, o sanduíche de carne uruguaio.
+281|Bares, restaurantes de praia e cassinos
+282|Bar na península.
+283|Para um drinque ao pôr do sol.
+284|Bar na região da península.
+285|Para sair à noite com amigos.
+286|Bar de bairro na região da península.
+287|Para um drinque sem gastar muito.
+288|Pub na região da península.
+289|Para tomar algo.
+290|Pizzaria em La Barra, zona de vida noturna.
+291|Fica lotada no verão.
+292|Bar e restaurante na região da península.
+293|Reserve para jantar.
+294|O maior cassino e resort de Punta del Este, com salas de jogo, restaurantes e espetáculos.
+295|Para entrar costuma ser pedido documento; veja os espetáculos do dia.
+296|Cassino na península.
+297|Para tentar a sorte à noite.
+298|Cassino de gestão estatal.
+299|Leve o documento.
+300|Pizzaria com karaokê.
+301|Para uma noite com amigos.
+302|Ilha em frente à península com praias de água tranquila, que se alcança de barco a partir do porto.
+303|Leve protetor solar e água: na ilha há poucos serviços.
+304|A maior colônia de lobos-marinhos do hemisfério sul; os passeios saem do porto.
+305|Reserve com um dia de antecedência e leve agasalho.
+306|Passeios de barco para ver baleias-francas, na temporada correspondente.
+307|Só na temporada de baleias: pergunte antes no porto.
+308|Clube náutico do porto, ponto de saída de embarcações.
+309|Para ver os veleiros.
+310|Mirantes e circuitos
+311|Escritório de turismo para consultar passeios e circuitos da região.
+312|É o primeiro lugar a visitar se você ainda não montou o roteiro.
+313|Feira de artesanato e produtos.
+314|Para levar uma lembrança.
+315|O farol na ponta da península, com vista para o mar e o porto.
+316|Para ver o pôr do sol da beira da península.
+317|O farol do povoado de José Ignacio, símbolo do lugar.
+318|Combine a visita com uma refeição no povoado.
+319|Cais na costa com vista para a água.
+320|Para uma caminhada curta junto à costa.
+321|Mirante na ponta sul da península.
+322|Para ver o mar aberto com vento.
+323|Costa e povoados
+324|Povoado de pescadores com farol, praias largas e restaurantes da moda.
+325|Convém ir de carro e ficar para ver o pôr do sol.
+326|Balneário com praias, feiras e vida noturna a leste do arroio Maldonado.
+327|Atravesse a ponte a pé para tirar fotos.
+328|A ponte ondulada sobre o arroio Maldonado, um clássico da região.
+329|Fica bem de passagem entre Punta del Este e La Barra.
+330|Praia e zona de restaurantes de praia, mais tranquila que La Barra.
+331|Vai bem de dia com carro.
+332|Cabo com falésias, mirantes e Casapueblo.
+333|Convém ir de carro ou de ônibus em direção a Punta Ballena.
+334|Lagoa costeira com uma famosa ponte circular sobre a água.
+335|Para uma escapada de um dia de carro.
+336|Cidade histórica ao lado de Punta del Este, com praça, catedral e museus.
+337|Dá para percorrer a pé em uma manhã.
+338|Balneário clássico a alguns quilômetros a oeste de Punta Ballena.
+339|Chega-se de carro ou de ônibus.
+340|Morro e povoado perto de Piriápolis.
+341|Para uma caminhada curta.
+342|Lagoa perto de Punta Ballena e do aeroporto da região.
+343|Para passar um tempo junto à água.
+344|Praia na zona de Punta Ballena.
+345|Resort com cassino, spa e restaurantes de frente para Playa Mansa.
+346|Reserve com antecedência em janeiro.
+347|Hotel na zona de Playa Mansa.
+348|Peça um quarto com vista, se houver.
+349|Hotel na península.
+350|Veja datas e tarifas com antecedência.
+351|Hotel na zona de Playa Brava.
+352|Para ficar perto do mar aberto.
+353|Fica perto da avenida Gorlero.
+354|Veja se o café da manhã está incluído.
+355|Para uma estadia confortável.
+356|Hotel perto do porto.
+357|Para ficar perto dos passeios de barco.
+358|Hotel simples na península.
+359|Hotel simples na zona.
+360|Hotel simples no centro de Maldonado.
+361|Para dormir perto da praça.
+362|Hotéis de luxo e boutique
+363|Hotel com spa na zona de Playa Mansa.
+364|Para uma estadia de descanso.
+365|Hotel boutique de design de frente para a praia.
+366|Hotel boutique na península.
+367|Para uma estadia especial.
+368|Hotel boutique com vista para o mar.
+369|Resort com spa na costa.
+370|Veja os pacotes na baixa temporada.
+371|Pousada em Punta Ballena.
+372|Para uma escapada tranquila.
+373|Hotel de alto nível em José Ignacio.
+374|Hotel de categoria alta na península.
+375|Hostels e apart-hotéis
+376|Hostel para mochileiros na península.
+377|Pergunte sobre quartos compartilhados.
+378|Hostel perto de Playa Brava.
+379|Para ficar perto do surfe.
+380|Hostel perto da praia.
+381|Para ficar perto do mar.
+382|Hostel na península.
+383|Hostel na zona.
+384|Hostel em Punta del Este.
+385|Apart-hotel na península.
+386|Com cozinha: bom para famílias.
+387|Apart-hotel na zona de Playa Mansa.
+388|Autosserviço de bairro, o almacén uruguaio, para água, bebidas e comida.
+389|Minimercado de bairro para água e mantimentos.
+390|Almacén de bairro com mantimentos e bebidas.
+391|Quiosque da avenida Gorlero para água, doces e bebidas.
+392|Útil para uma compra rápida de passagem.
+393|Superquiosque com doces, bebidas e artigos de ocasião.
+394|Almacén de bairro com bebidas e mantimentos.
+395|Supermercado de uma rede uruguaia conhecida.
+396|Para a compra grande.
+397|Supermercado de uma rede uruguaia conhecida, em Maldonado.
+398|Supermercado de rede uruguaia, formato pequeno.
+399|Para a compra do dia.
+400|Supermercado da rede Devoto, em La Barra.
+401|Para se abastecer na zona.
+402|Supermercado de rede para comprar mais barato.
+403|Supermercado atacadista e varejista.
+404|Mercados e shoppings
+405|Feira de artesanato.
+406|Para levar uma lembrança feita à mão.
+407|Galeria comercial na avenida principal.
+408|Para percorrer as lojas.
+409|Galeria comercial na península.
+410|Centro comercial de Maldonado.
+411|Para fazer compras e comer algo.
+412|Shopping da zona, com lojas e cinema.
+413|Para dias de chuva.
+414|Lojas de roupas e marcas
+415|Loja de roupas de montanha.
+416|Para agasalhos e acessórios.
+417|Loja de roupas esportivas.
+418|Para roupas de praia e de esporte.
+419|Loja de roupas de surfe.
+420|Para roupas de praia.
+421|Loja de roupas de polo e de estilo europeu.
+422|Para um presente de alto nível.
+423|Loja de artigos de couro.
+424|Para levar algo de couro uruguaio.
+425|Golfe, tênis e náutica
+426|Campo de golfe do Cantegril Country Club.
+427|Veja as normas para visitantes.
+428|Clube de golfe em La Barra.
+429|Campo de golfe perto de Punta Ballena.
+430|Complexo de tênis.
+431|Reserve uma quadra.
+432|A costa de mar aberto e ondas, onde se pratica surfe.
+433|Preste atenção às bandeiras e à correnteza.
+434|Porto onde se contratam saídas de pesca.
+435|Pergunte no porto sobre saídas de pesca.
+436|Academias e escalada
+437|Academia de escalada em Maldonado.
+438|Para uma tarde de chuva.
+439|Academia em Punta del Este.
+440|Para manter a rotina.
+441|Academia em Maldonado.
+442|Polidesportivo de Maldonado.
+443|Para jogar uma partida.
+444|Quadras de futebol 5.
+445|Campo de golfe perto de La Barra.
+446|Cassinos e espetáculos
+447|Teatro de Maldonado.
+448|Cinema da zona.
+449|Teatro da casa de cultura de Maldonado.
+450|Anfiteatro da Azotea de Haedo.
+451|Veja os eventos do verão.
+452|Parque de Maldonado para passear com crianças.
+453|Leve algo para beber.
+454|Parque de Maldonado.
+455|Para correr e brincar.
+456|Para passear.
+457|Cinema dentro do shopping.
+458|Estádio de futebol de Maldonado.
+459|Veja se há jogo durante a sua estadia.
+460|Uruguai
+461|Passeios e experiências
+462|Hostels, hotéis e resorts
+463|Vila de pescadores
+464|Tranquilo e de alto padrão.
+465|Dia 1 · manhã
+466|Dia 1 · tarde
+467|Dia 1 · noite
+468|Dia 2 · manhã
+469|Dia 2 · tarde
+470|Dia 3 · manhã
+471|Dia 3 · tarde
+472|Dia 3 · noite
+473|Com crianças ou com chuva
+474|De Buenos Aires
+475|Taxi
+476|Emergências
+477|Ambulância (SAME)
+478|Emergências no litoral
+479|Emergências no mar
+480|Furtos relâmpago
+481|Baixa temporada
+482|Para entrar no Uruguai
+483|Requisitos conforme o seu passaporte
+484|Confira no site oficial do consulado qual documento ou visto você precisa antes de comprar as passagens.
+485|Países vizinhos
+486|Muitos viajantes da região entram com seu documento de identidade: confirme antes.
+487|Peso uruguaio (UYU).
+488|Couvert e gorjeta
+489|Muitos restaurantes cobram couvert; a gorjeta se deixa à parte se o atendimento foi bom.
+490|Comer como um local
+491|Peixes e frutos do mar
+492|Chivito
+493|O sanduíche uruguaio de carne, que também é servido no prato.
+494|Está em quase todas as sobremesas.
+495|As estações ao contrário
+496|Vento
+497|Fala-se espanhol.
+498|Álcool ao volante
+499|Não se pode dirigir com nenhum teor de álcool no sangue.
+500|Tabaco
+501|É proibido fumar em locais públicos fechados.
+502|Ex.: Aerolíneas Argentinas, LATAM, Paranair…
+503|Praias
+504|Peixes
+505|pesos uruguaios
+506|Valor em pesos uruguaios
+507|Do aeroporto de Montevidéu (MVD)
+508|A empresa estatal de telefonia
+509|Outra das operadoras de celular
+510|Outra opção de chip pré-pago
+511|O mais fácil é um eSIM de viagem comprado antes de sair: você fica conectado assim que pousa.
+512|Você também pode comprar um chip pré-pago em lojas das operadoras: leve o documento.
+513|Há wifi em muitos cafés e hotéis.
+514|Paga-se com cartão em quase todo lugar; nas feiras convém ter dinheiro.
+515|Se a maquininha oferecer cobrar na sua moeda, escolha pagar em pesos uruguaios.
+516|Avis Uruguay
+517|Hertz Uruguay
+518|Europcar Uruguay
+519|No Uruguai dirige-se pela direita.
+520|Não deixe coisas à vista dentro do carro estacionado.
+521|Táxis e carros com motorista. Você vê o preço antes de pedir.
+522|Carros com motorista e táxis, com preço fechado antes de pedir.
+523|Trajetos de ônibus, com horários ao vivo.
+524|Trajetos de ônibus e a pé.
+525|Para se comunicar
+526|Bloqueios, passeatas e greves nas notícias do dia.
+527|Tudo bem, combinado
+528|Ei, para chamar a atenção de alguém
+529|Tênis
+530|O ônibus
+531|A calçada
+532|A orla da cidade
+533|Para pedir a conta
+534|☀️ As estações são ao contrário do hemisfério norte
+535|🛂 Entrada: o que você precisa conforme o seu passaporte
+536|Ajuda ao turista
+537|Polícia
+538|Hospitais
+539|Aeroportos e terminais
+540|Consulados
+541|Informação turística
+542|Em uma emergência, ligue para o 911.
+543|Em uma urgência, ligue para 911 ou 105.
+544|Emergências: 911
+545|Para qualquer urgência.
+546|Ambulância: 105
+547|Emergências médicas.
+548|Farmácias perto, no mapa.
+549|Mercearia
+550|Banca
+551|Banheiro
+552|Rato de museu
+553|Museus e arte
+554|Passeios de barco
+555|Do mar para a mesa
+556|Explorador da costa
+557|Passaporte ou documento válido e uma cópia no celular
+558|Conferir no site oficial o que você precisa para entrar de acordo com seu passaporte
+559|Comprar um eSIM de viagem ou ativar o roaming
+560|Baixar esta guia antes de sair
+561|shopping
+562|lobos-marinhos
+563|1º de janeiro
+564|Ano Novo
+565|Feriado nacional: muitos comércios e serviços funcionam de forma diferente.
+566|Carnaval
+567|1º de maio
+568|Feriado nacional.
+569|25 de dezembro
+570|Natal
+571|O 911 atende qualquer urgência e o 105 é o serviço de ambulância.
+572|Medicamentos
+573|Antes de viajar com medicamentos, consulte o site oficial do governo e o da sua embaixada.
+574|Viaje com um seguro que cubra atendimento médico no exterior.
+575|O guia inclui lugares verificados, cada um localizado no mapa.
+576|Usamos níveis ($ a $$$$) em vez de valores porque os preços mudam com frequência. Em muitos lugares o nível é uma estimativa, e isso é indicado.
+577|Veja o cardápio antes de sentar.
+578|Cai bem depois da praia.
+579|Para um almoço rápido.
+580|Reserve na alta temporada.
+581|Para um jantar tranquilo.
+582|Cafés e sorveterias
+583|Para comer rápido.
+584|Passeios de um dia
+585|Convém ir de carro.
+586|Hotéis
+587|Para uma estadia econômica.
+588|Reserve com antecedência.
+589|Pede um quarto com vista.
+590|Reserve com muita antecedência.
+591|Para uma compra rápida.
+592|Quiosque de bairro para água e guloseimas.
+593|Pergunte se precisa reservar.
+594|Veja a programação do dia.
+595|Veja a programação.
+596|Passeios com crianças

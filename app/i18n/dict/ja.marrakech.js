@@ -525,7 +525,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Es un zoco de cosas de uso diario, no de recuerdos.": "日用品を扱うzocoで、お土産向きではありません。",
 "Estadio de fútbol en Hivernage, cerca del centro.": "Hivernageのサッカースタジアムで、中心部に近いです。",
 "Cine tradicional en la medina, a pasos de la plaza.": "medinaにある昔ながらの映画館で、広場のすぐそばです。",
-"Mirá la cartelera del día.": "その日の上映予定を確認しましょう。",
 "Ciudad costera a unas horas en micro desde Marrakech.": "Marrakechからバスで数時間の海辺の街。",
 "Conviene dormir una noche.": "1泊するのがおすすめです。",
 "Galería de arte contemporáneo de Guéliz, con artistas marroquíes e internacionales.": "Guélizの現代アートのギャラリーで、モロッコと海外のアーティストを扱っています。",

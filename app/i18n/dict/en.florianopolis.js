@@ -356,7 +356,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Comida mexicana rápida en el centro.": "Quick Mexican food in the center.",
 "Buena opción de paso.": "Good option on the go.",
 "Comida de Medio Oriente al paso.": "Middle Eastern food on the go.",
-"Para comer rápido.": "For a quick bite.",
 "Restaurante temático de la cadena internacional.": "Themed restaurant of the international chain.",
 "Es buen plan con chicos.": "It is a good plan with kids.",
 "Cafés, panaderías y postres": "Cafés, bakeries, and desserts",

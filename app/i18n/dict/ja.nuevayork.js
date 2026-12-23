@@ -639,7 +639,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Es el tour más caro de la lista: pensalo como un gusto de una sola vez. Reservá en la web de la empresa y desconfiá de quien ofrezca vuelos en la calle.": "リストの中でいちばん高いツアーなので、一度きりのご褒美と考えましょう。運航会社のサイトで予約し、路上での勧誘には注意してください。",
 "La cervecería más conocida de Brooklyn, con visitas guiadas y una sala de degustación en pleno Williamsburg.": "Williamsburgの中心にある、ブルックリンで最も有名なブルワリーで、ガイドツアーと試飲ルームがあります。",
 "Mirá en su web los días de visita antes de ir.": "行く前にウェブサイトで見学日を確認しましょう。",
-"Para jugar": "プレーする",
 "Canchas de tenis de alquiler dentro de Central Park, rodeadas de árboles.": "Central Park内にある、木々に囲まれたレンタルテニスコートです。",
 "Se reserva con anticipación. Llevá tu raqueta si tenés.": "事前予約制です。ラケットがあれば持っていきましょう。",
 "El estadio donde juegan los equipos de fútbol americano de Nueva York y Nueva Jersey, a unos minutos de Manhattan.": "ニューヨークとニュージャージーのアメフトチームが試合をするスタジアムで、Manhattanから数分です。",

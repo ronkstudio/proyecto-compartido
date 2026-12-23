@@ -261,7 +261,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "La historia de los bomberos de Chile.": "チリの消防士の歴史。",
 "A los chicos les suele encantar.": "子どもに大人気。",
 "Museo privado de arte, sobre todo latinoamericano.": "ラテンアメリカ美術を中心とした私立美術館。",
-"arte latinoamericano": "ラテンアメリカ美術",
 "Museo de arte contemporáneo en una plaza escondida de Lastarria.": "ラスタリアの隠れた広場にある現代美術館。",
 "Combinalo con un café en la plaza.": "広場でのコーヒーと合わせて。",
 "El planetario de la ciudad, con funciones sobre el cielo.": "市のプラネタリウム。空をテーマにした上映がある。",

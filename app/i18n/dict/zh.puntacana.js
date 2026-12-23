@@ -478,7 +478,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Hotel pequeño en Los Corales, cerca de la playa.": "位于Los Corales的小型酒店,靠近海滩。",
 "Para una estadía sin resort.": "适合不住度假村的旅行。",
 "Hotel sencillo en El Cortecito.": "位于El Cortecito的简单酒店。",
-"Para una estadía económica.": "适合预算有限的住宿。",
 "Resort todo incluido en Los Corales.": "位于 Los Corales 的全包式度假村。",
 "Hostel con habitaciones privadas y compartidas, cocina y terraza en el techo.": "青年旅舍,有单间和合住房间、厨房和屋顶露台。",
 "Es de los pocos hostels de la zona.": "这是该地区为数不多的青年旅舍之一。",
