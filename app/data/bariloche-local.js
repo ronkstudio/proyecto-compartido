@@ -15,7 +15,7 @@
     pasaporteSub: "Marcá los lugares que conocés y ganá sellos: miradores, lagos, chocolate, cervecerías, trekking, nieve…",
     trasnoche: "Trasnoche en Bariloche",
     interesNoche: "🍺 Cervecerías y boliches",
-    metro: "Colectivos y buses",              // igual al título del bloque de transporte
+    metro: "Colectivos urbanos",              // igual al título del bloque de transporte
     sinEstacion: "Lejos de las paradas: mejor en taxi, remis o auto",
     buscarEj: "¿Qué buscás? Chocolate, cerveza, miradores, esquí…",
     rutaEj: "Ej.: Campanario, Llao Llao, Catedral…",
@@ -67,10 +67,17 @@
     /* Apps útiles: número del App Store y nombre en Google Play, los mismos que usan las otras ciudades. */
     apps: [
       ["🗺️", "Para moverse", [
-        ["Google Maps", "Mapas y recorridos en auto, a pie y en colectivo.", 585027354, "com.google.android.apps.maps"]
+        ["Google Maps", "Mapas y recorridos en auto, a pie y en colectivo.", 585027354, "com.google.android.apps.maps"],
+        ["Moovit", "Qué colectivo tomar, con horarios en vivo.", 498477945, "com.tranzmate"]
       ]],
       ["💬", "Para comunicarse", [
         ["WhatsApp", "La más usada para escribir y llamar.", 310633997, "com.whatsapp"]
+      ]],
+      ["🍔", "Para pedir comida", [
+        ["PedidosYa", "Comida, súper y farmacia a domicilio. La más usada.", 490099807, "com.pedidosya"]
+      ]],
+      ["💳", "Para pagar", [
+        ["Mercado Pago", "Muchos comercios cobran con su QR.", 925436649, "com.mercadopago.wallet"]
       ]],
       ["🗣️", "Para traducir", [
         ["Google Traductor", "Para hablar con quien no habla tu idioma: traduce lo que decís, textos y carteles con la cámara.", 414706506, "com.google.android.apps.translate"]
@@ -90,7 +97,13 @@
     ["Aerolíneas Argentinas", "https://www.aerolineas.com.ar/"],
     ["Flybondi", "https://flybondi.com/"],
     ["JetSMART", "https://jetsmart.com/"],
-    ["LATAM", "https://www.latamairlines.com/"]
+    ["LATAM", "https://www.latamairlines.com/"],
+    ["Copa Airlines", "https://www.copaair.com/"],
+    ["Gol", "https://www.voegol.com.br/"],
+    ["Azul", "https://www.voeazul.com.br/"],
+    ["Sky Airline", "https://www.skyairline.com/"],
+    ["Iberia", "https://www.iberia.com/"],
+    ["American Airlines", "https://www.aa.com/"]
     ],
     vueloAeropuertos: "Los vuelos llegan al Aeropuerto Internacional de Bariloche (BRC), a unos 13 kilómetros del Centro.",
     /* Palabras propias: se habla castellano rioplatense. */
@@ -103,7 +116,10 @@
     ["¿Aceptan tarjeta?", "Para preguntar si aceptan tarjeta"],
     ["Una cerveza artesanal, por favor.", "Para pedir una cerveza de la zona"],
     ["Necesito un médico.", "En una urgencia"],
-    ["¿Cómo se llega al cerro?", "Para pedir indicaciones"]
+    ["¿Cómo se llega al cerro?", "Para pedir indicaciones"],
+    ["Cabaña", "Casa de madera que se alquila por días"],
+    ["Refugio", "Alojamiento de montaña al que se llega caminando"],
+    ["Chocolate caliente", "La bebida clásica para el frío"]
     ],
     /* Aviso de bienvenida: qué hay en Info */
     aviso: ["🛬 Cómo salir del aeropuerto y llegar a tu hotel", "🚌 Cómo moverte: colectivos, buses y auto", "❄️ Frío, sol y lagos",

@@ -76,7 +76,7 @@ window.CITY_EXTRA.bariloche = {
   zones: [
     { name: "Centro", barrios: ["Centro"] },
     { name: "Avenida Bustillo y Circuito Chico", barrios: ["Avenida Bustillo y Circuito Chico"] },
-    { name: "Cerro Catedral y Cerro Otto", barrios: ["Cerro Catedral", "Cerro Otto y alrededores"] },
+    { name: "Cerro Catedral y Cerro Otto", barrios: ["Cerros Catedral y Otto"] },
     { name: "Excursiones fuera de Bariloche", barrios: ["Fuera de Bariloche"] }
   ],
   zonasDosDias: [["Centro y Circuito Chico", [0, 1]], ["Cerros y excursiones", [2, 3]]],

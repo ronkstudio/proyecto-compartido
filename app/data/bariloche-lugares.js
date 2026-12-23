@@ -10,11 +10,11 @@
   const filas = [
     /* ───── Imperdibles ───── */
     ["ver", "Miradores y cerros", "Cerro Campanario", "Avenida Bustillo y Circuito Chico", "Avenida Bustillo, km 17", 2, "Mirador al que se sube en aerosilla o a pie, con vistas de los lagos y las montañas del Circuito Chico.", "Se llega con los colectivos 20 o 21; subí con buen tiempo para ver bien el paisaje.", ["mirador","vista","imperdible"], 1],
-    ["ver", "Miradores y cerros", "Cerro Otto", "Cerro Otto y alrededores", "Cerro Otto", 2, "Cerro con mirador sobre la ciudad y el lago, al que se sube en teleférica.", "Llevá abrigo: arriba suele hacer más frío que en el Centro.", ["mirador","teleferica","vista","imperdible"], 1],
+    ["ver", "Miradores y cerros", "Cerro Otto", "Cerros Catedral y Otto", "Cerro Otto", 2, "Cerro con mirador sobre la ciudad y el lago, al que se sube en teleférica.", "Llevá abrigo: arriba suele hacer más frío que en el Centro.", ["mirador","teleferica","vista","imperdible"], 1],
     ["ver", "Miradores y cerros", "Mirador Cerro Viejo", "Centro", "Cerro Viejo, Centro", 0, "Mirador sobre la ciudad y el lago Nahuel Huapi, cerca del Centro.", "Para ver el atardecer sin gastar.", ["mirador","vista","gratis"]],
     ["ver", "Miradores y cerros", "Mirador Nahuel Huapi", "Centro", "Costa del lago, al oeste del Centro", 0, "Mirador sobre el lago Nahuel Huapi, a pocos minutos del Centro.", "Sirve para una parada corta con buena luz a la tarde.", ["mirador","vista","gratis"]],
     ["ver", "Miradores y cerros", "Mirador Jardín Botánico", "Centro", "Jardín Botánico, Centro", 0, "Mirador junto al Jardín Botánico, con vista a la ciudad.", "Se combina con una caminata corta por la zona.", ["mirador","parque","gratis"]],
-    ["ver", "Miradores y cerros", "Cerro Catedral", "Cerro Catedral", "Base del Cerro Catedral", 3, "El cerro del mayor centro de esquí de Sudamérica, con telesillas y refugios de montaña que también funcionan en verano.", "En verano se sube por los medios de elevación para caminar y mirar el paisaje.", ["montana","esqui","imperdible"], 1],
+    ["ver", "Miradores y cerros", "Cerro Catedral", "Cerros Catedral y Otto", "Base del Cerro Catedral", 3, "El cerro del mayor centro de esquí de Sudamérica, con telesillas y refugios de montaña que también funcionan en verano.", "En verano se sube por los medios de elevación para caminar y mirar el paisaje.", ["montana","esqui","imperdible"], 1],
     ["ver", "Miradores y cerros", "Cerro Tronador y Ventisquero Negro", "Fuera de Bariloche", "Pampa Linda, Parque Nacional Nahuel Huapi", 2, "Volcán apagado con glaciares; se visita el Ventisquero Negro y la cascada del Salto de las Nalcas.", "Es un día completo: se llega en auto o excursión.", ["glaciar","naturaleza","imperdible"], 1],
     ["ver", "Miradores y cerros", "Cerro López", "Avenida Bustillo y Circuito Chico", "Colonia Suiza", 0, "Cerro con sendero hasta el refugio, con vistas del lago Moreno y las montañas.", "El sendero lleva unas horas: salí temprano y llevá agua.", ["trekking","vista","refugio"]],
     ["ver", "Lagos y parques", "Lago Nahuel Huapi y costanera", "Centro", "Costanera, Centro", 0, "Costanera del gran lago de la ciudad, con playas de piedra y vistas a la cordillera.", "Para caminar a la tarde; el viento puede ser fuerte.", ["lago","paseo","imperdible"], 1],
@@ -42,7 +42,7 @@
     ["comer", "Parrillas y cocina patagónica", "El Bodegón", "Centro", "Centro", 2, "Bodegón de comida casera argentina.", "Para una comida abundante.", ["casero","argentino"]],
     ["comer", "Parrillas y cocina patagónica", "Costa 82", "Centro", "Centro, frente al lago", 3, "Restaurante con vista al lago Nahuel Huapi.", "Reservá mesa cerca de la ventana.", ["vista","cena"]],
     ["comer", "Parrillas y cocina patagónica", "Nativo Restaurant", "Centro", "Centro", 3, "Restaurante de cocina de autor con productos patagónicos.", "Para una cena especial.", ["autor","patagonico"]],
-    ["comer", "Parrillas y cocina patagónica", "Cassis Restaurant", "Cerro Catedral", "Ruta al Cerro Catedral", 4, "Restaurante en la zona del Cerro Catedral.", "Reservá con tiempo.", ["cena"]],
+    ["comer", "Parrillas y cocina patagónica", "Cassis Restaurant", "Cerros Catedral y Otto", "Ruta al Cerro Catedral", 4, "Restaurante en la zona del Cerro Catedral.", "Reservá con tiempo.", ["cena"]],
     ["comer", "Parrillas y cocina patagónica", "Almacén de Empanadas Onelli", "Centro", "Clemente Onelli, Centro", 1, "Local de empanadas al paso.", "Sirve para un almuerzo rápido y barato.", ["empanadas","economico"]],
     ["comer", "Parrillas y cocina patagónica", "Lo de Gabriel", "Centro", "Ada María Elflein 49", 1, "Comedor sencillo de comida al paso en el Centro.", "Para una comida rápida.", ["economico","casero"]],
     ["comer", "Parrillas y cocina patagónica", "Rincón Burgués", "Centro", "Centro", 2, "Hamburguesería y cocina informal en el Centro.", "Buena opción para chicos.", ["hamburguesas","familias"]],
@@ -117,7 +117,7 @@
     ["tours", "Navegaciones y circuitos", "Turisur", "Centro", "Mitre 219", 3, "Agencia de excursiones en barco a la isla Victoria, el bosque de arrayanes y Puerto Blest.", "Preguntá por las combinaciones de excursiones.", ["navegacion","agencia"]],
     ["tours", "Navegaciones y circuitos", "Trencito City Tour", "Centro", "Centro", 1, "Recorrido en trencito por la ciudad.", "Sirve para hacerse una idea de la ciudad.", ["city-tour","familias"]],
     ["tours", "Navegaciones y circuitos", "Excursión Circuito Chico", "Avenida Bustillo y Circuito Chico", "Centro", 2, "Excursión guiada por el Circuito Chico con paradas en miradores.", "Se contrata en las agencias del Centro.", ["excursion","circuito"]],
-    ["tours", "Excursiones guiadas", "Parapente en Cerro Otto y Catedral", "Cerro Otto y alrededores", "Avenida de los Pioneros 5000", 3, "Vuelos en tándem desde el Cerro Otto o el Cerro Catedral.", "Depende del viento: reservá con margen de días.", ["parapente","aventura"]],
+    ["tours", "Excursiones guiadas", "Parapente en Cerro Otto y Catedral", "Cerros Catedral y Otto", "Avenida de los Pioneros 5000", 3, "Vuelos en tándem desde el Cerro Otto o el Cerro Catedral.", "Depende del viento: reservá con margen de días.", ["parapente","aventura"]],
     ["tours", "Excursiones guiadas", "Trekking al Cerro Frey", "Fuera de Bariloche", "Villa Catedral", 2, "Salida guiada al refugio Frey, en una caminata de uno a tres días.", "Llevá abrigo, impermeable y calzado de montaña.", ["trekking","montana"]],
     ["tours", "Excursiones guiadas", "Excursión al Cerro Tronador", "Fuera de Bariloche", "Pampa Linda", 2, "Excursión de un día con guía al Tronador y al Ventisquero Negro.", "Salida temprano desde el Centro.", ["glaciar","excursion"]],
     ["tours", "Excursiones guiadas", "Paseo Villa la Angostura", "Fuera de Bariloche", "Centro", 2, "Excursión de un día a Villa la Angostura y al camino costero.", "Sirve para quienes no manejan.", ["excursion","lago"]],
@@ -143,7 +143,7 @@
     ["dormir", "Hostels y guesthouses", "Hostel Hormiga Negra", "Centro", "12 de Octubre 971", 1, "Hostel económico en el Centro.", "Sirve para estadías cortas.", ["hostel","economico"]],
     ["dormir", "Hostels y guesthouses", "Phoenix Hostel", "Centro", "Emilio B. Morales 439", 1, "Hostel en el Centro.", "Cerca de la terminal.", ["hostel","economico"]],
     ["dormir", "Hostels y guesthouses", "Hostel Inn Bariloche", "Centro", "Salta 308", 1, "Hostel en el Centro.", "Cerca de bares y restaurantes.", ["hostel"]],
-    ["dormir", "Hostels y guesthouses", "Camping Hostel Los Coihues", "Cerro Catedral", "Lihuel Calel 156, Villa Los Coihues", 1, "Hostel y camping en una zona tranquila.", "Se llega en colectivo a la ciudad.", ["hostel","camping"]],
+    ["dormir", "Hostels y guesthouses", "Camping Hostel Los Coihues", "Cerros Catedral y Otto", "Lihuel Calel 156, Villa Los Coihues", 1, "Hostel y camping en una zona tranquila.", "Se llega en colectivo a la ciudad.", ["hostel","camping"]],
     ["dormir", "Hostels y guesthouses", "Kospi Boutique Guesthouse", "Centro", "Mitre 1361", 2, "Casa de huéspedes con ambiente hogareño.", "Pedí habitación con baño privado.", ["guesthouse","hogareno"]],
     ["dormir", "Hostels y guesthouses", "Hostería Bello Horizonte", "Centro", "Salta 394", 2, "Hostería sencilla en el Centro.", "Cerca de todo a pie.", ["hosteria"]],
     ["dormir", "Hoteles", "Hotel Tirol Bariloche", "Centro", "Libertad 175", 2, "Hotel de tres estrellas en el corazón de la ciudad, con vistas al lago.", "Está cerca de la calle Mitre.", ["hotel","centro"]],
@@ -160,7 +160,7 @@
     ["dormir", "Hoteles", "Rochester Hotel Bariloche", "Avenida Bustillo y Circuito Chico", "Avenida Bustillo, km 6,7", 3, "Hotel con spa y gimnasio sobre la avenida Bustillo.", "Para descansar fuera del Centro.", ["hotel","spa"]],
     ["dormir", "Hoteles de lujo y resorts", "Hotel Llao Llao", "Avenida Bustillo y Circuito Chico", "Llao Llao", 4, "Hotel clásico de estilo alpino en Llao Llao, con golf, spa y vistas a los lagos.", "Vale la pena visitarlo aunque no te alojes.", ["resort","lujo","imperdible"], 1],
     ["dormir", "Hoteles de lujo y resorts", "Cacique Inacayal Lake y Spa Hotel", "Centro", "Centro, frente al lago", 4, "Hotel con spa frente al lago Nahuel Huapi.", "Pedí vista al lago.", ["hotel","spa","lago"]],
-    ["dormir", "Hoteles de lujo y resorts", "Galileo Boutique Hotel", "Cerro Catedral", "Base del Cerro Catedral", 4, "Hotel boutique al pie del Cerro Catedral.", "Ideal en temporada de esquí.", ["hotel","boutique","montana"]],
+    ["dormir", "Hoteles de lujo y resorts", "Galileo Boutique Hotel", "Cerros Catedral y Otto", "Base del Cerro Catedral", 4, "Hotel boutique al pie del Cerro Catedral.", "Ideal en temporada de esquí.", ["hotel","boutique","montana"]],
     ["dormir", "Hoteles de lujo y resorts", "Nido del Cóndor", "Avenida Bustillo y Circuito Chico", "Avenida Bustillo, km 6,9", 4, "Hotel sobre la avenida Bustillo, con vistas al lago.", "Reservá con tiempo en vacaciones.", ["hotel","lago"]],
     ["dormir", "Cabañas y departamentos", "Costa Azul Apart", "Avenida Bustillo y Circuito Chico", "Avenida Bustillo, km 4,2", 2, "Aparthotel con departamentos con baño privado y cocina.", "Ideal para familias.", ["apart","familias"]],
     ["dormir", "Cabañas y departamentos", "Bungalows La Caleta", "Avenida Bustillo y Circuito Chico", "Avenida Bustillo, km 1,9", 2, "Bungalows sobre la avenida Bustillo.", "Cerca de la costa del lago.", ["bungalows","familias"]],
@@ -201,11 +201,11 @@
     ["compras", "Supermercados", "Finca Berón", "Centro", "Avenida Ángel Gallardo 565", 1, "Verdulería y almacén del Centro.", "Para comprar frutas.", ["verduleria","economico"]],
 
     /* ───── Deportes ───── */
-    ["deporte", "Esquí y montaña", "Catedral Alta Patagonia", "Cerro Catedral", "Cerro Catedral", 4, "El mayor centro de esquí de Sudamérica, con más de 100 km de pistas.", "Alquilá el equipo en la base; reservá con tiempo en vacaciones de invierno.", ["esqui","snowboard","imperdible"], 1],
-    ["deporte", "Esquí y montaña", "Refugio Frey", "Cerro Catedral", "Laguna Toncek", 1, "Refugio de montaña en el cerro Frey.", "Se llega caminando desde Villa Catedral.", ["refugio","trekking"]],
-    ["deporte", "Esquí y montaña", "Escuela de esquí", "Cerro Catedral", "Cerro Catedral", 4, "Clases de esquí y snowboard en la base del cerro.", "Reservá clases con anticipación.", ["esqui","clases"]],
-    ["deporte", "Esquí y montaña", "Alquiler de equipos", "Cerro Catedral", "Villa Catedral", 3, "Locales de alquiler de ropa y equipos de esquí en la base.", "Compará precios entre los locales.", ["esqui","alquiler"]],
-    ["deporte", "Trekking y aire libre", "Cerro Frey", "Cerro Catedral", "Villa Catedral", 0, "Sendero de uno a tres días hasta el refugio y la laguna.", "Es de los mejores trekkings de la zona.", ["trekking","montana"]],
+    ["deporte", "Esquí y montaña", "Catedral Alta Patagonia", "Cerros Catedral y Otto", "Cerro Catedral", 4, "El mayor centro de esquí de Sudamérica, con más de 100 km de pistas.", "Alquilá el equipo en la base; reservá con tiempo en vacaciones de invierno.", ["esqui","snowboard","imperdible"], 1],
+    ["deporte", "Esquí y montaña", "Refugio Frey", "Cerros Catedral y Otto", "Laguna Toncek", 1, "Refugio de montaña en el cerro Frey.", "Se llega caminando desde Villa Catedral.", ["refugio","trekking"]],
+    ["deporte", "Esquí y montaña", "Escuela de esquí", "Cerros Catedral y Otto", "Cerro Catedral", 4, "Clases de esquí y snowboard en la base del cerro.", "Reservá clases con anticipación.", ["esqui","clases"]],
+    ["deporte", "Esquí y montaña", "Alquiler de equipos", "Cerros Catedral y Otto", "Villa Catedral", 3, "Locales de alquiler de ropa y equipos de esquí en la base.", "Compará precios entre los locales.", ["esqui","alquiler"]],
+    ["deporte", "Trekking y aire libre", "Cerro Frey", "Cerros Catedral y Otto", "Villa Catedral", 0, "Sendero de uno a tres días hasta el refugio y la laguna.", "Es de los mejores trekkings de la zona.", ["trekking","montana"]],
     ["deporte", "Trekking y aire libre", "Sendero de los Arrayanes", "Avenida Bustillo y Circuito Chico", "Llao Llao", 0, "Caminata de unos 3 km desde Llao Llao, con vistas al lago Moreno.", "Camino fácil, ideal para familias.", ["trekking","lago"]],
     ["deporte", "Trekking y aire libre", "Bici en el Circuito Chico", "Avenida Bustillo y Circuito Chico", "Avenida Bustillo", 1, "Recorrido en bicicleta por el Circuito Chico, de unos 25 km.", "Alquilá la bici temprano y llevá agua.", ["bicicleta","circuito"]],
     ["deporte", "Trekking y aire libre", "Cerro López (trekking)", "Avenida Bustillo y Circuito Chico", "Colonia Suiza", 0, "Trekking de varias horas hasta el refugio del Cerro López.", "No es tan fácil como el Otto: salí temprano.", ["trekking","refugio"]],
@@ -217,7 +217,7 @@
     ["ocio", "Planes con chicos", "Avión Mirage", "Centro", "Centro Cívico", 0, "Avión de combate Mirage en exhibición.", "Parada corta para los chicos.", ["familias","historia"]]
   ];
 
-  city.filterBarrios = ["Centro", "Avenida Bustillo y Circuito Chico", "Cerro Catedral", "Cerro Otto y alrededores", "Fuera de Bariloche"];
+  city.filterBarrios = ["Centro", "Avenida Bustillo y Circuito Chico", "Cerros Catedral y Otto", "Fuera de Bariloche"];
 
   filas.forEach(f => {
     const p = { cat: f[0], sub: f[1], name: f[2], barrio: f[3], address: f[4], price: f[5], desc: f[6], tip: f[7], tags: f[8] };

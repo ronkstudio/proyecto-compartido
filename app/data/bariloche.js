@@ -34,13 +34,42 @@ window.CITY_DATA.bariloche = {
   barrios: [
     { name: "Centro", vibe: "Chocolaterías y vida a pie", desc: "El Centro Cívico, la costanera del lago, la calle Mitre con sus chocolaterías, restaurantes y cervecerías, y la terminal de buses.", stay: "La zona más cómoda para moverse a pie y la que más oferta de hostels, hoteles y restaurantes tiene." },
     { name: "Avenida Bustillo y Circuito Chico", vibe: "Costa del lago y miradores", desc: "La ruta que bordea el lago Nahuel Huapi hacia Llao Llao, con playas, cervecerías, cabañas, el Cerro Campanario y el Circuito Chico.", stay: "Más tranquila y con vistas al lago: conviene tener auto o usar el colectivo que sale del Centro." },
-    { name: "Cerro Catedral", vibe: "Esquí y montaña", desc: "La base del centro de esquí más grande de Sudamérica, con hoteles, alquiler de equipos y refugios de montaña.", stay: "Ideal en invierno para esquiar; en verano se usa para trekking y bici de montaña." },
-    { name: "Cerro Otto y alrededores", vibe: "Bosque y vistas de la ciudad", desc: "El barrio de montaña sobre la ciudad, con la teleférica del Cerro Otto, refugios y caminos de trekking.", stay: "Alejado del Centro pero con aire de montaña; se llega en colectivo o auto." },
+    { name: "Cerros Catedral y Otto", vibe: "Esquí y montaña", desc: "La base del centro de esquí más grande de Sudamérica, con hoteles, alquiler de equipos y refugios de montaña, y el Cerro Otto, con su teleférica y caminos de trekking sobre la ciudad.", stay: "Ideal en invierno para esquiar; en verano se usa para trekking y bici de montaña." },
     { name: "Fuera de Bariloche", vibe: "Excursiones de un día", desc: "El Bolsón, Villa la Angostura, el Parque Nacional Los Arrayanes y el Camino de los Siete Lagos hacia San Martín de los Andes.", stay: "Son otros lugares: ver Excursiones." }
   ],
 
   /* Planes armados. Cada paso nombra un lugar de data/bariloche-lugares.js ("ref" = nombre exacto). */
-  itineraries: [],
+  itineraries: [
+    { id: "1-dia", name: "Bariloche en 1 día", icon: "⚡", desc: "Lo esencial si tenés solo una jornada.", steps: [
+      { when: "Mañana", ref: "Centro Cívico", note: "El corazón de la ciudad, con la costanera del lago a un paso." },
+      { when: "Mañana", ref: "Museo de la Patagonia", note: "Historia y fauna de la región." },
+      { when: "Tarde", ref: "Circuito Chico", note: "La ruta que bordea el lago hacia Llao Llao." },
+      { when: "Tarde", ref: "Cerro Campanario", note: "Vistas de los lagos desde arriba." },
+      { when: "Atardecer", ref: "Península de Llao Llao", note: "Postal de lagos y montañas." }
+    ] },
+    { id: "3-dias", name: "3 días clásicos", icon: "🗓️", desc: "El recorrido completo para una primera visita.", steps: [
+      { when: "Día 1 · mañana", ref: "Centro Cívico" },
+      { when: "Día 1 · tarde", ref: "Museo del Chocolate", note: "Para conocer el chocolate de la ciudad." },
+      { when: "Día 2 · mañana", ref: "Cerro Campanario" },
+      { when: "Día 2 · tarde", ref: "Península de Llao Llao" },
+      { when: "Día 2 · noche", ref: "Antares", note: "Cerveza artesanal para cerrar el día." },
+      { when: "Día 3 · mañana", ref: "Cerro Catedral" },
+      { when: "Día 3 · tarde", ref: "Cerro Otto" }
+    ] },
+    { id: "gratis", name: "Bariloche gratis", icon: "💸", desc: "Paseos sin pagar entrada.", steps: [
+      { when: "Mañana", ref: "Centro Cívico" },
+      { when: "Mañana", ref: "Lago Nahuel Huapi y costanera" },
+      { when: "Tarde", ref: "Mirador Cerro Viejo" },
+      { when: "Tarde", ref: "Playa Bonita" },
+      { when: "Atardecer", ref: "Capilla San Eduardo" }
+    ] },
+    { id: "chicos", name: "Con chicos o con lluvia", icon: "🧒", desc: "Planes cortos y techados, con algo dulce.", steps: [
+      { when: "Mañana", ref: "Museo del Chocolate" },
+      { when: "Mañana", ref: "Museo de la Patagonia" },
+      { when: "Tarde", ref: "Trencito del Centro" },
+      { when: "Tarde", ref: "Avión Mirage" }
+    ] }
+  ],
 
   /* ───────────── TRANSPORTE ───────────── */
   subte: [
