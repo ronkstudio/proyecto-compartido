@@ -248,7 +248,6 @@ window.CITY_COORDS.singapur = {
   "brick-lane": [1.29646, 103.84997],
   "kpo": [1.30018, 103.84070],
   "jamboree": [1.30684, 103.82895],
-  "pub": [1.25157, 103.83326],
   "lebar-bukit-manis-road": [1.24573, 103.82725],
   "hoo-cheng-ktv-nightclub": [1.31276, 103.86051],
   "merlion-park-de-noche": [1.28683, 103.85453],

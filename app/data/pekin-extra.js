@@ -182,7 +182,6 @@ window.CITY_EXTRA.pekin = {
     "tongrentang": "4/40/Tongrentang_herbal_store.JPG",
     "torres-del-tambor-y-de-la-campana": "7/76/Beijing_drum_tower.JPG",
     "wudaoying-hutong": "0/0d/Hongguan_Qipao_at_Wudaoying_(20221009172811).jpg",
-    "yashow": "c/cd/Sanlitun_Yashow_Clothing_Market_-_panoramio_(1).jpg",
     "antiguo-observatorio": "3/3b/Vm-4359-Beijing-Observatory-Guo-Shouking-statue.jpg",
     "templo-zhihua": "b/b0/北京智化寺智化殿2021_(1).jpg",
     "templo-wuta": "f/f3/Zjs.jpg",

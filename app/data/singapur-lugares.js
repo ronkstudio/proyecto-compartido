@@ -257,7 +257,6 @@
     ["noche", "Pubs", "Brick Lane", "Orchard Road", "70 Stamford Road, Orchard Road", 2, "Un pub en Orchard Road para tomar algo de noche.", "Mirá en su web o sus redes qué días hay música.", ["bar","noche"]],
     ["noche", "Pubs", "KPO", "Orchard Road", "Orchard Promenade, Orchard Road", 2, "Un pub en Orchard Road para tomar algo de noche.", "Mirá en su web o sus redes qué días hay música.", ["bar","noche"]],
     ["noche", "Pubs", "Jamboree", "Orchard Road", "Orchard Road, Orchard Road", 2, "Un pub en Orchard Road para tomar algo de noche.", "Mirá en su web o sus redes qué días hay música.", ["bar","noche"]],
-    ["noche", "Pubs", "PUB", "Sentosa", "Serapong Hill Road, Sentosa", 2, "Un pub en Sentosa para tomar algo de noche.", "Mirá en su web o sus redes qué días hay música.", ["bar","noche"]],
     ["noche", "Pubs", "LeBar (Bukit Manis Road)", "Sentosa", "Bukit Manis Road, Sentosa", 2, "Un pub en Sentosa para tomar algo de noche.", "Mirá en su web o sus redes qué días hay música.", ["bar","noche"]],
     ["noche", "Más planes de noche", "Hoo Cheng KTV Nightclub", "Little India", "Foch Road, Little India", 3, "Un club nocturno en Little India.", "Revisá las normas de vestimenta y edad en su web.", ["club","noche"]],
     ["noche", "Paseos nocturnos gratis", "Merlion Park de noche", "Marina Bay", "Merlion Park, Marina Bay", 0, "Merlion Park está a orillas de Marina Bay. De noche es un paseo con vista a las luces de la bahía que no cuesta nada.", "Andá con tiempo y seguí caminando junto al agua.", ["paseo","noche","bahía","gratis"]],

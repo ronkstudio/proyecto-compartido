@@ -126,7 +126,6 @@
     ["noche", "Paseos de noche", "Plaza de la Ciudad Vieja de noche", "Staré Město y Josefov", "Staroměstské náměstí, Praha 1", 0, "Las torres de Týn iluminadas y la plaza con movimiento.", "Cuidá tus cosas.", ["luces","gratis"]],
     ["noche", "Paseos de noche", "Náplavka de noche", "Nové Město y Vyšehrad", "Rašínovo nábřeží, Praha 2", 0, "La costanera con bares en barcos y gente sentada junto al agua.", "Es más animada con buen tiempo.", ["río","barcos","gratis"]],
     ["noche", "Paseos de noche", "Mirador de Letná al anochecer", "Holešovice y Letná", "Letenské sady, Praha 7", 0, "La fila de puentes iluminados vista desde arriba.", "Subí antes de que baje el sol.", ["vista","puentes","gratis"]],
-    ["noche", "Bares y coctelería", "Shadow Cafe", "Karlín", "Křižíkova 58, Praha 8", 2, "Un bar con terraza en altura cerca del metro Křižíkova.", "Llegá temprano los viernes: se llena.", ["terraza","barrio"]],
     ["noche", "Bares y coctelería", "Buddha-Bar Hotel, bar", "Staré Město y Josefov", "Jakubská 8, Praha 1", 4, "El bar de un hotel de lujo con ambientación oriental y música.", "Vestite prolijo.", ["hotel","cócteles","música"]],
     /* ───────────── TOURS ───────────── */
     ["tours", "Visitas guiadas", "Visita guiada a la Casa Municipal", "Staré Město y Josefov", "Náměstí Republiky 5, Praha 1", 2, "Recorrido guiado por los salones art nouveau de la Casa Municipal.", "Los cupos son pocos: reservá con tiempo.", ["art nouveau","guiada"]],
