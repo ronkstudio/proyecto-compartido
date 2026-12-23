@@ -2033,3 +2033,43 @@
   }
 }
 :root[data-ciudad="salvador"] { font-synthesis: none; }
+
+/* Puerto Iguazú (tarjeta #440): la selva, las Cataratas y la espuma del río. Letra Nunito. */
+:root[data-ciudad="iguazu"] {
+  --accent: #0b6b4c;
+  --accent-ink: #ffffff;
+  --bg: #f1f9f5;
+  --brand: #052e22;
+  --hero-bg: linear-gradient(170deg, #04281f 0%, #0a5a43 42%, #0b6f68 74%, #126a82 100%);
+  --hero-glow: radial-gradient(circle, rgba(200, 255, 235, .4), rgba(200, 255, 235, 0) 66%);
+  --hero-motif: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='48' viewBox='0 0 36 48' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M8 4v14M8 26v8M26 14v16M26 38v6'/%3E%3C/svg%3E");
+  --hero-motif-op: .1;
+  --hero-motif-size: 36px 48px;
+  --hero-shadow: rgba(5, 46, 34, .3);
+  --ink: #12261f;
+  --ink-2: #3d5a4f;
+  --ink-3: #5f7b70;
+  --line: #d3e8de;
+  --radius: 16px;
+  --serif: "Nunito", "Trebuchet MS", sans-serif;
+  --shadow: 0 6px 18px rgba(5, 46, 34, .12);
+  --sun: #e0762a;
+  --sun-ink: #3a1a05;
+  --surface: #ffffff;
+  --surface-2: #e2f2ea;
+}
+@media (prefers-color-scheme: dark) {
+  :root[data-ciudad="iguazu"] {
+    --accent: #6fe0b3;
+    --accent-ink: #04281f;
+    --bg: #08130f;
+    --brand: #040d0a;
+    --ink: #e4f5ee;
+    --ink-2: #b3d1c4;
+    --ink-3: #88a89a;
+    --line: #1f3a30;
+    --surface: #0f201a;
+    --surface-2: #162d25;
+  }
+}
+:root[data-ciudad="iguazu"] { font-synthesis: none; }
