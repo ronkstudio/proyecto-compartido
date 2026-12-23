@@ -171,5 +171,19 @@ window.CITY_COORDS.florianopolis = {
   "submarino-hostel": [-27.59826, -48.46441],
   "hostel-way2go": [-27.60341, -48.46365],
   "el-divino-beach": [-27.44030, -48.50270],
-  "pacha-florianopolis": [-27.44030, -48.50270]
+  "pacha-florianopolis": [-27.44030, -48.50270],
+  "ponta-das-caranhas": [-27.59201, -48.43666],
+  "bistro-isadora-duncan": [-27.58958, -48.43595],
+  "hotel-bruggemann": [-27.59102, -48.57801],
+  "pousada-bangalos-da-mole": [-27.60480, -48.43651],
+  "maratea-mare-hotel": [-27.42012, -48.43286],
+  "teatro-governador-pedro-ivo": [-27.54133, -48.50416],
+  "parque-ecologico-do-corrego-grande": [-27.59658, -48.51020],
+  "partido-del-avai-en-la-ressacada": [-27.66639, -48.53167],
+  "partido-del-figueirense-en-el-orlando-scarpelli": [-27.58555, -48.58647],
+  "paseo-en-escuna-con-scuna-sul": [-27.59452, -48.56227],
+  "tour-gastronomico-por-santo-antonio-de-lisboa": [-27.50787, -48.51809],
+  "guarda-do-embau": [-27.90212, -48.59237],
+  "praia-do-rosa": [-28.12945, -48.64170],
+  "golf-en-el-costao-golf": [-27.46003, -48.39844]
 };
