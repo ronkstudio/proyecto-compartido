@@ -95,6 +95,19 @@ window.CITY_EXTRA.puntadeleste = {
   ],
   /* Fotos: se cargan con meterfotos. */
   photos: {
+    "la-mano": "9/96/La_mano_de_Punta_del_Este.JPG",
+    "puerto-de-punta-del-este": "a/a9/DSC08463.JPG",
+    "playa-brava": "b/b8/PuntadelEste3.jpg",
+    "museo-del-mar": "3/35/Museo_del_Mar_-_Sala_principal.jpg",
+    "museo-taller-de-casapueblo": "6/69/Casapueblo.JPG",
+    "torre-del-vigia": "d/d5/Torre_del_Vigía_-_Maldonado.JPG",
+    "cuartel-de-dragones": "c/ce/Cuartel_de_Dragones_-_Maldonado.JPG",
+    "cachimba-del-rey": "2/28/Cachimba_del_rey_(Maldonado).JPG",
+    "faro-de-punta-del-este": "b/b0/Punta_del_este6.jpg",
+    "faro-de-jose-ignacio": "f/fc/Faro_José_Ignacio.jpg",
+    "piriapolis": "d/d5/Piriápolisgeneral.jpg",
+    "cine-cantegril": "f/f6/Cine_Cantegril_1.JPG",
+    "estadio-domingo-burgeno-miguel": "2/2b/Estadio_Domingo_Burgueño_Miguel_en_enero_de_2017_-_01.jpg",
   },
   stations: {
     "Terminales": [["Aeropuerto Laguna del Sauce", -34.85474, -55.09267], ["Terminal de Punta del Este", -34.95606, -54.93887]]
