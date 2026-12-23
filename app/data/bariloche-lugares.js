@@ -214,7 +214,24 @@
     ["ocio", "Planes con chicos", "Tobogán Gigante", "Centro", "Costanera, Centro", 1, "Tobogán gigante junto a la costanera.", "Para un rato con chicos.", ["familias","juegos"]],
     ["ocio", "Planes con chicos", "Trencito del Centro", "Centro", "Centro", 1, "Trencito turístico por el Centro.", "Para un paseo corto.", ["familias","paseo"]],
     ["ocio", "Planes con chicos", "Museo del Chocolate (plan con chicos)", "Centro", "Avenida Bustillo", 1, "Museo del chocolate.", "Buen plan para días de lluvia.", ["familias","chocolate"]],
-    ["ocio", "Planes con chicos", "Avión Mirage", "Centro", "Centro Cívico", 0, "Avión de combate Mirage en exhibición.", "Parada corta para los chicos.", ["familias","historia"]]
+    ["ocio", "Planes con chicos", "Avión Mirage", "Centro", "Centro Cívico", 0, "Avión de combate Mirage en exhibición.", "Parada corta para los chicos.", ["familias","historia"]],
+    ["ocio", "Planes con chicos", "Pista de Hielo Rapa Nui", "Centro", "Centro", 2, "Pista de patinaje sobre hielo en el Centro, un plan de día de lluvia o de noche.", "Preguntá si prestan patines y si hace falta guantes.", ["familias","hielo","lluvia"]],
+    ["ocio", "Museos y espectáculos", "Museo Paleontológico", "Centro", "Avenida 12 de Octubre", 1, "Museo chico de fósiles de la región, a pocas cuadras del Centro.", "Se recorre rápido: sirve para un rato de lluvia.", ["museo","familias","lluvia"]],
+    ["ocio", "Museos y espectáculos", "Sunstar Cinemas", "Centro", "Centro", 2, "Cine con varias salas en la ciudad.", "Buena opción cuando llueve o nieva.", ["cine","lluvia"]],
+    ["ocio", "Museos y espectáculos", "Trésor Casino", "Centro", "Avenida San Martín", 3, "Casino en pleno Centro, solo para mayores de edad.", "Llevá el documento: piden verificar la edad.", ["casino","noche"]],
+    ["ocio", "Museos y espectáculos", "Galería de Arte Cerro Otto", "Cerros Catedral y Otto", "Cerro Otto", 1, "Galería de arte en el cerro Otto, sobre la ciudad.", "Se combina con la subida al cerro.", ["arte","cerro"]],
+    ["ocio", "Museos y espectáculos", "Casa de Otto Meiling", "Cerros Catedral y Otto", "Cerro Otto", 1, "Casa histórica de montaña en el cerro Otto, hoy espacio para visitar.", "Conviene preguntar antes de subir cómo se llega y si está abierta.", ["historia","cerro"]],
+    ["deporte", "Trekking y aire libre", "Arelauquen Golf Club", "Avenida Bustillo y Circuito Chico", "Ruta a Arelauquen", 4, "Campo de golf con vistas a la montaña, a las afueras de la ciudad.", "Reservá la salida de juego con anticipación.", ["golf","aire-libre"]],
+    ["deporte", "Trekking y aire libre", "Llao Llao Golf Club", "Avenida Bustillo y Circuito Chico", "Llao Llao", 4, "Campo de golf en la península de Llao Llao, entre lagos y bosque.", "Se llega por la avenida Bustillo; reservá antes.", ["golf","aire-libre"]],
+    ["deporte", "Trekking y aire libre", "Patagonia Bike Trips", "Centro", "Doctor John O'Connor", 2, "Alquiler de bicicletas y salidas guiadas para recorrer los lagos.", "Preguntá si te dan casco y mapa del Circuito Chico.", ["bici","aire-libre"]],
+    ["deporte", "Trekking y aire libre", "Palestra Virgen de las Nieves", "Cerros Catedral y Otto", "Camino al cerro Catedral", 0, "Pared de escalada al aire libre cerca de la ciudad.", "Solo con equipo propio o con un guía de escalada.", ["escalada","aire-libre"]],
+    ["deporte", "Trekking y aire libre", "Valle del Challhuaco", "Fuera de Bariloche", "Camino al valle del Challhuaco", 0, "Valle de montaña con senderos hacia el refugio Neumeyer.", "Llevá abrigo y agua: no hay comercios en el camino.", ["trekking","montana"]],
+    ["deporte", "Esquí y montaña", "Refugio Berghof", "Cerros Catedral y Otto", "Cerro Otto", 1, "Refugio de montaña sobre la ciudad, en las laderas del cerro Otto.", "Preguntá cómo llegar y si sirven comida.", ["refugio","montana"]],
+    ["tours", "Excursiones guiadas", "Ardilla Buceo", "Avenida Bustillo y Circuito Chico", "Ruta Provincial 77", 3, "Centro de buceo que organiza salidas en el lago Nahuel Huapi.", "Consultá si hace falta experiencia previa y qué incluye.", ["buceo","lago"]],
+    ["tours", "Excursiones guiadas", "Circuito Chico Adventure", "Avenida Bustillo y Circuito Chico", "Avenida Exequiel Bustillo", 2, "Alquiler de bicicletas y salidas por el Circuito Chico.", "Pedí la bici temprano si viajás en verano.", ["bici","circuito"]],
+    ["escapadas", "Excursiones de un día", "Lago Mascardi", "Fuera de Bariloche", "Ruta hacia Pampa Linda", 2, "Lago de montaña camino al cerro Tronador, con costas tranquilas y bosque.", "Se visita en auto o con una excursión; llevá abrigo.", ["lago","naturaleza"]],
+    ["escapadas", "Excursiones de un día", "Cerro Bayo", "Fuera de Bariloche", "Villa la Angostura", 2, "Cerro de Villa la Angostura con centro de esquí y vistas al lago.", "En verano suele haber paseos; confirmá antes de ir.", ["cerro","vista","esqui"]],
+
   ];
 
   city.filterBarrios = ["Centro", "Avenida Bustillo y Circuito Chico", "Cerros Catedral y Otto", "Fuera de Bariloche"];

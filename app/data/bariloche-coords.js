@@ -189,5 +189,21 @@ window.CITY_COORDS.bariloche = {
   "refugio-frey": [-41.20000, -71.47700],
   "escuela-de-esqui": [-41.16690, -71.46427],
   "alquiler-de-equipos": [-41.13400, -71.30900],
-  "trencito-del-centro": [-41.13395, -71.30699]
+  "trencito-del-centro": [-41.13395, -71.30699],
+  "pista-de-hielo-rapa-nui": [-41.13366, -71.30645],
+  "museo-paleontologico": [-41.13261, -71.29212],
+  "sunstar-cinemas": [-41.13709, -71.29856],
+  "tresor-casino": [-41.13325, -71.31657],
+  "galeria-de-arte-cerro-otto": [-41.14462, -71.37591],
+  "casa-de-otto-meiling": [-41.14422, -71.36385],
+  "arelauquen-golf-club": [-41.16863, -71.38324],
+  "llao-llao-golf-club": [-41.05173, -71.53491],
+  "patagonia-bike-trips": [-41.13546, -71.29969],
+  "palestra-virgen-de-las-nieves": [-41.13360, -71.41340],
+  "valle-del-challhuaco": [-41.19872, -71.32562],
+  "refugio-berghof": [-41.14421, -71.36431],
+  "ardilla-buceo": [-41.07320, -71.50719],
+  "circuito-chico-adventure": [-41.06913, -71.48147],
+  "lago-mascardi": [-41.09847, -71.45555],
+  "cerro-bayo": [-40.74968, -71.60593]
 };
