@@ -4130,6 +4130,7 @@ window.I18N_FULL = {
 "Para la playa": "Pour la plage",
 "paseos en barco": "balades en bateau",
 "Semana de Turismo": "Semaine du Tourisme",
+"La Barra": "La Barra",
 "carne": "viande",
 "reserva": "sur réservation",
 "clásico": "classique",

@@ -449,5 +449,10 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Para pasear.": "适合散步。",
 "Cine dentro del shopping.": "购物中心内的电影院。",
 "Estadio de fútbol de Maldonado.": "Maldonado 的足球场。",
-"Mirá si hay partido durante tu estadía.": "请看看住宿期间是否有比赛。"
+"Mirá si hay partido durante tu estadía.": "请看看住宿期间是否有比赛。",
+"25 de Mayo, Maldonado": "25 de Mayo, Maldonado",
+"25 de Mayo 512, Ciudad Vieja, Montevideo": "25 de Mayo 512, Ciudad Vieja, Montevideo",
+"Playas, miradores y paseos sin gastar en entradas. Tocá cada parada para ver el detalle.": "海滩、观景台和无需门票的漫步。点按每一站查看详情。",
+"Planes para chicos y para los días de mal tiempo. Tocá cada parada para ver el detalle.": "适合孩子和坏天气的安排。点按每一站查看详情。",
+"Aeropuerto Laguna del Sauce": "绍塞湖机场"
 });

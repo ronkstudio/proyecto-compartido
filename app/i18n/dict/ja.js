@@ -4130,6 +4130,7 @@ window.I18N_FULL = {
 "Para la playa": "ビーチ用",
 "paseos en barco": "船のツアー",
 "Semana de Turismo": "観光週間",
+"La Barra": "ラ・バラ",
 "carne": "肉",
 "reserva": "要予約",
 "clásico": "定番",

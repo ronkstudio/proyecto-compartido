@@ -449,5 +449,10 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Para pasear.": "Pour se promener.",
 "Cine dentro del shopping.": "Cinéma dans le centre commercial.",
 "Estadio de fútbol de Maldonado.": "Stade de football de Maldonado.",
-"Mirá si hay partido durante tu estadía.": "Regardez s'il y a un match pendant votre séjour."
+"Mirá si hay partido durante tu estadía.": "Regardez s'il y a un match pendant votre séjour.",
+"25 de Mayo, Maldonado": "25 de Mayo, Maldonado",
+"25 de Mayo 512, Ciudad Vieja, Montevideo": "25 de Mayo 512, Ciudad Vieja, Montevideo",
+"Playas, miradores y paseos sin gastar en entradas. Tocá cada parada para ver el detalle.": "Plages, belvédères et balades sans payer d'entrée. Touche chaque étape pour voir le détail.",
+"Planes para chicos y para los días de mal tiempo. Tocá cada parada para ver el detalle.": "Des idées pour les enfants et pour les jours de mauvais temps. Touche chaque étape pour voir le détail.",
+"Aeropuerto Laguna del Sauce": "Aéroport de Laguna del Sauce"
 });

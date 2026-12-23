@@ -4130,6 +4130,7 @@ window.I18N_FULL = {
 "Para la playa": "去海滩用",
 "paseos en barco": "乘船游览",
 "Semana de Turismo": "旅游周",
+"La Barra": "拉巴拉",
 "carne": "肉",
 "reserva": "需预订",
 "clásico": "经典",
