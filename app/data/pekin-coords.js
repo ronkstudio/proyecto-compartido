@@ -194,7 +194,6 @@ window.CITY_COORDS.pekin = {
   "paseo-nocturno-por-qianmen": [39.89371, 116.39195],
   "paseo-por-el-foso-de-la-ciudad-prohibida": [39.92220, 116.38880],
   "ping-pong-y-baile-en-el-parque": [39.95312, 116.40892],
-  "yashow": [39.93341, 116.44677],
   "xidan-joy-city": [39.90940, 116.36672],
   "libreria-sanlian": [39.92466, 116.40486],
   "libreria-de-idiomas-extranjeros": [39.91353, 116.40463],
@@ -235,7 +234,6 @@ window.CITY_COORDS.pekin = {
   "barrio-italiano-de-tianjin": [39.13502, 117.19385],
   "calle-de-la-cultura-antigua-de-tianjin": [39.14374, 117.18560],
   "cinco-grandes-avenidas-de-tianjin": [39.10950, 117.19670],
-  "mercado-de-flores-de-liangma": [39.95150, 116.46000],
   "oriental-plaza": [39.90845, 116.41100],
   "china-world-mall": [39.90900, 116.45600],
   "wf-central": [39.91121, 116.40357],
@@ -243,5 +241,5 @@ window.CITY_COORDS.pekin = {
   "centro-nacional-de-tenis": [40.01901, 116.37219],
   "museo-de-aviacion-de-china": [40.18424, 116.35966],
   "museo-agricola-de-china": [39.93919, 116.45898],
-  "biblioteca-nacional-de-china": [39.94274, 116.31716],
+  "biblioteca-nacional-de-china": [39.94274, 116.31716]
 };
