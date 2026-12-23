@@ -135,5 +135,16 @@ window.CITY_EXTRA.bariloche = {
     "Terminales": [["Aeropuerto Internacional de Bariloche", -41.15256, -71.15456]]
   },
   photos: {
+    "cerro-otto": "4/4f/Cerro_otto_teleferico.jpg",
+    "cerro-tronador-y-ventisquero-negro": "8/82/Cerro_tronador_desde_lago_mascardi_01b.jpg",
+    "capilla-san-eduardo": "6/62/Capilla_San_Eduardo.jpg",
+    "isla-victoria-y-bosque-de-arrayanes": "f/f9/Isla_Victoria-_retamas.jpg",
+    "centro-civico": "2/25/CENTRO_CIVICO_10.JPG",
+    "museo-de-la-patagonia": "2/29/Museo_de_la_Patagonia_(edited).jpg",
+    "excursion-al-cerro-tronador": "8/82/Cerro_tronador_desde_lago_mascardi_01b.jpg",
+    "camino-de-los-siete-lagos": "a/ae/CAMINO_DE_LOS_SIETE_LAGOS.JPG",
+    "el-bolson": "d/d4/Plaza_pagano_-_El_Bolzon.jpg",
+    "hotel-llao-llao": "4/47/Hotel_Llao_Llao,_Bariloche.jpg",
+    "cerro-bayo": "a/a4/VillaLaAngostura185.JPG",
   }
 };
