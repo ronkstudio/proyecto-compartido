@@ -117,7 +117,6 @@ window.CITY_COORDS.praga = {
   "plaza-de-la-ciudad-vieja-de-noche": [50.08730, 14.42100],
   "naplavka-de-noche": [50.07220, 14.41410],
   "mirador-de-letna-al-anochecer": [50.09510, 14.41590],
-  "shadow-cafe": [50.09291, 14.45481],
   "buddha-bar-hotel-bar": [50.08816, 14.42566],
   "visita-guiada-a-la-casa-municipal": [50.08762, 14.42824],
   "visita-guiada-al-klementinum": [50.08667, 14.41639],
