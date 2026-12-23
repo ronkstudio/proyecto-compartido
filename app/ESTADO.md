@@ -8,6 +8,7 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 
 ## Últimos cambios
 
+- 23/12 · #428 · Bariloche, ciudad 46: 206 lugares con el Centro Cívico, el Circuito Chico, Llao Llao, los cerros Otto y Catedral, los chocolates, Villa La Angostura, El Bolsón y el Tronador, 10 fotos, identidad e intro propias y 8 idiomas.
 - 23/12 · #430 · Punta Cana y Florianópolis completas: Punta Cana pierde 38 lugares de resorts solo para huéspedes, cerrados o sin rastro y suma 20 (tours, deportes y entretenimiento) y 5 planes; Florianópolis suma 9 lugares, 3 planes y 5 ubicaciones.
 - 22/12 · #424 · Revisión de locales en 28 ciudades: salen 10 que cerraron (Bar Luiz, Musicbox, Ruszwurm, entre otros) y se corrigen 49 ubicaciones (29 en San Pablo, que estaban hasta 25 km corridas) y 6 barrios.
 - 22/12 · #426 · Punta Cana, ciudad 45: 175 lugares con las playas de Bávaro, Cap Cana, Macao y Uvero Alto, los resorts, Santo Domingo, las islas y las cuevas, 10 fotos, identidad e intro propias y 8 idiomas.
@@ -17,7 +18,6 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 - 22/12 · #416 · Globo de inicio más fluido (se proyectan solo los pedazos de continente que se ven, sin desenfoques caros, ruta y ciudades en una capa aparte), la ruta roja llega siempre justo a los puntos, no se traba con toques rápidos ni al cambiar de pestaña, y 3 detalles: brillo del borde más suave, ciudades que laten despacito y un destello que recorre la ruta.
 - 20/12 · #39 · Las dos zonas de "Armá tu viaje" de Roma ("Roma antigua y centro histórico" y "Vaticano, Plaza de España y Trastevere") se ven traducidas en los 7 idiomas; tres puntos de turismo de Berlín, con su nombre completo en las listas.
 - 15/12 · #404 · Osaka (+28), San Pablo (+21) y Shanghái (+16): más lugares para completar los niveles de precio, con fuente; la Catedral da Sé de San Pablo vuelve a su lugar en el mapa.
-- 11/12 · #412 · Marrakech, ciudad 43: 198 lugares con la medina, los zocos, la Kutubía, el Atlas, Ouzoud, Agadir y el desierto de Merzouga, 30 fotos, identidad e intro propias y 8 idiomas.
 
 ## Decidido
 
@@ -91,6 +91,7 @@ Todas tienen la misma estructura: lugares en 9 categorías, mapa con puntos de a
 | Marrakech (`marrakech`) | 198 | Agenda fija | `docs/fuentes-marrakech.md` | Fotos de 30 lugares; niveles de precio estimados; excursiones y tours con ubicación aproximada; webs de comercios sin abrir una por una; celular real |
 | Florianópolis (`florianopolis`) | 184 | Agenda fija | `docs/fuentes-florianopolis.md` | Fotos de 19 lugares; niveles de precio estimados y huecos de la regla de 3 por nivel (ver, tours, escapadas, deporte, ocio, compras); 7 lugares sin ubicación en el mapa; celular real |
 | Punta Cana (`puntacana`) | 175 | Agenda fija | `docs/fuentes-puntacana.md` | Fotos de 10 lugares; huecos de la regla de 3 por nivel (tours, deporte, ocio, compras); Isla Saona sin ubicación en el mapa; celular real |
+| Bariloche (`bariloche`) | 206 | Agenda fija | `docs/fuentes-bariloche.md` | Fotos de 10 lugares; coordenadas de pueblos lejanos y algunos bares aproximadas; celular real |
 
 La cantidad de lugares se contó el 19/11/2026 desde `data/` (lista `places` de cada ciudad). Las agendas automáticas las baja `.github/workflows/publicar-guia.yml` dos veces por día con los scripts de `herramientas/`. Solo Buenos Aires tiene las 6 capas de zonas del mapa.
 
