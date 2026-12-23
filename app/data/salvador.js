@@ -39,17 +39,53 @@ window.CITY_DATA.salvador = {
     { name: "Fuera de Salvador", vibe: "Excursiones", desc: "Praia do Forte, Imbassaí, las islas de la bahía y destinos más lejanos del nordeste.", stay: "Son otros destinos: ver Excursiones." }
   ],
 
-  itineraries: [],
+  itineraries: [
+    { id: "1-dia", name: "Salvador en 1 día", icon: "⚡", desc: "Lo esencial del centro histórico y la costa si tenés una sola jornada.", steps: [
+      { when: "Mañana", ref: "Largo do Pelourinho", note: "El corazón del centro histórico." },
+      { when: "Mañana", ref: "Igreja de São Francisco de Assis", note: "Una de las iglesias para ver por dentro." },
+      { when: "Tarde", ref: "Elevador Lacerda", note: "Para bajar a la ciudad baja sin riesgos." },
+      { when: "Tarde", ref: "Mercado Modelo", note: "Artesanías y recuerdos junto al puerto." },
+      { when: "Atardecer", ref: "Farol da Barra", note: "El mejor lugar para ver el atardecer." },
+      { when: "Noche", ref: "Casa do Olodum", note: "Música bahiana para cerrar el día." }
+    ] },
+    { id: "3-dias", name: "3 días clásicos", icon: "🗓️", desc: "El recorrido completo para una primera visita.", steps: [
+      { when: "Día 1 · mañana", ref: "Largo do Pelourinho" },
+      { when: "Día 1 · mañana", ref: "Museu Afro-Brasileiro", note: "Para entender la herencia africana." },
+      { when: "Día 1 · tarde", ref: "Elevador Lacerda" },
+      { when: "Día 1 · tarde", ref: "Mercado Modelo" },
+      { when: "Día 2 · mañana", ref: "Igreja Senhor do Bonfim", note: "La iglesia de las cintas de colores." },
+      { when: "Día 2 · tarde", ref: "Forte de Monte Serrat", note: "Vista a la bahía en la punta de la península." },
+      { when: "Día 2 · noche", ref: "Deck do Rio Vermelho", note: "Para el atardecer y los bares de la zona." },
+      { when: "Día 3 · mañana", ref: "Praia do Flamengo", note: "Playa de la costa norte." },
+      { when: "Día 3 · tarde", ref: "Praia de Itapuã" },
+      { when: "Día 3 · tarde", ref: "Lagoa do Abaeté", note: "Laguna rodeada de dunas." }
+    ] },
+    { id: "gratis", name: "Salvador gratis", icon: "💸", desc: "Plazas, playas y miradores sin gastar en entradas.", steps: [
+      { when: "Mañana", ref: "Largo do Pelourinho" },
+      { when: "Mañana", ref: "Terreiro de Jesus" },
+      { when: "Tarde", ref: "Praça da Sé" },
+      { when: "Tarde", ref: "Dique do Tororó", note: "Con las esculturas de los orixás sobre el agua." },
+      { when: "Atardecer", ref: "Praia do Porto da Barra" },
+      { when: "Atardecer", ref: "Deck do Rio Vermelho" }
+    ] },
+    { id: "chicos-lluvia", name: "Con chicos o con lluvia", icon: "🧒", desc: "Planes para chicos y para los días de mal tiempo.", steps: [
+      { when: "Mañana", ref: "Parque Zoobotânico Getúlio Vargas", note: "Zoológico y jardín botánico." },
+      { when: "Mañana", ref: "Praia de Placaford", note: "Aguas calmas, si el día acompaña." },
+      { when: "Tarde", ref: "Casa do Carnaval da Bahia", note: "Un plan bajo techo." },
+      { when: "Tarde", ref: "Magic Games", note: "Juegos bajo techo." },
+      { when: "Tarde", ref: "Cinemark", note: "Para un día de lluvia." }
+    ] }
+  ],
 
   /* ───────────── TRANSPORTE ───────────── */
   /* Wikivoyage: Salvador (llegar y desplazarse). Leído el 23/12/2026. */
   subte: [
-    { line: "Línea 1", color: "#d1252f", route: "Lapa – Pirajá", useful: "Lapa (terminal de buses), Campo da Pólvora (900 metros al Pelourinho)" },
-    { line: "Línea 2", color: "#1a7f8e", route: "Acesso Norte – Aeroporto", useful: "Rodoviária (terminal de larga distancia), Aeroporto" }
+    { line: "Línea 1", color: "#d1252f", route: "Lapa – Rodoviária", useful: "Lapa (terminal de buses), Campo da Pólvora (900 metros del Pelourinho), Rodoviária (terminal de larga distancia)" },
+    { line: "Línea 2", color: "#1a7f8e", route: "Acesso Norte – Aeroporto", useful: "Acesso Norte (combina con la línea 1), Iguatemi, Aeroporto" }
   ],
   transport: [
     { icon: "🚇", title: "Metro", items: [
-      { t: "Dos líneas", d: "El metro une el centro con barrios del interior, la terminal de buses de larga distancia y el aeropuerto." },
+      { t: "Dos líneas", d: "El metro une el centro con barrios del interior, la terminal de buses de larga distancia y el aeropuerto: del centro al aeropuerto se combinan las dos líneas." },
       { t: "Hacia el Pelourinho", d: "La estación Campo da Pólvora queda a unos 900 metros del centro histórico." },
       { t: "Hacia la Barra", d: "Desde la estación Lapa salen buses muy seguidos hacia la Barra y Ondina." },
       { t: "Tarjeta", d: "Se compra en cualquier estación y sirve también para combinar con los buses de la ciudad." }
@@ -65,7 +101,7 @@ window.CITY_DATA.salvador = {
     ] },
     { icon: "✈️", title: "Aeropuerto y buses", items: [
       { t: "Aeropuerto (SSA)", d: "Está unos 28 kilómetros del centro; hay conexión con el metro y vuelos desde Buenos Aires y otras ciudades de Sudamérica." },
-      { t: "Terminal de larga distancia", d: "Queda en la parte nueva de la ciudad, unos 14 kilómetros del centro, unida con el metro." }
+      { t: "Terminal de larga distancia", d: "Queda en la parte nueva de la ciudad, lejos del centro, junto a la estación Rodoviária del metro." }
     ] },
     { icon: "🚕", title: "Taxis y apps", items: [
       { t: "Taxis", d: "Los comunes pueden negarse a usar el taxímetro de noche: acordá el precio antes." },
