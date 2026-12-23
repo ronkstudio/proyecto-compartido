@@ -603,5 +603,14 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Lago de montaña camino al cerro Tronador, con costas tranquilas y bosque.": "通往特罗纳多尔山途中的山间湖泊，湖岸宁静，周围是森林。",
 "Se visita en auto o con una excursión; llevá abrigo.": "可自驾或参加一日游前往；请带上保暖衣物。",
 "Cerro de Villa la Angostura con centro de esquí y vistas al lago.": "位于安戈斯图拉别墅镇的山，设有滑雪场，可欣赏湖景。",
-"En verano suele haber paseos; confirmá antes de ir.": "夏季通常有游览项目；出发前请先确认。"
+"En verano suele haber paseos; confirmá antes de ir.": "夏季通常有游览项目；出发前请先确认。",
+"Cervecerías y boliches": "啤酒屋和夜店",
+"La Paz 800": "La Paz 800",
+"Zona sur de la ciudad": "城市南部",
+"12 de Octubre 16, costanera": "12 de Octubre 16，湖滨大道",
+"24 de Septiembre, Centro": "24 de Septiembre，市中心",
+"20 de Febrero, Centro": "20 de Febrero，市中心",
+"A unos 13 km del Centro": "距市中心约13公里",
+"Paseos sin pagar entrada. Tocá cada parada para ver el detalle.": "无需门票的游览。点按每一站查看详情。",
+"Planes cortos y techados, con algo dulce. Tocá cada parada para ver el detalle.": "室内的短途安排，还有甜点。点按每一站查看详情。"
 });

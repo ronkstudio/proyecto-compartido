@@ -603,5 +603,14 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Lago de montaña camino al cerro Tronador, con costas tranquilas y bosque.": "トロナドール山へ向かう道沿いの山の湖で、静かな湖岸と森があります。",
 "Se visita en auto o con una excursión; llevá abrigo.": "車またはツアーで訪れます。防寒着を持っていきましょう。",
 "Cerro de Villa la Angostura con centro de esquí y vistas al lago.": "ビジャ・ラ・アンゴストゥーラにある山で、スキー場と湖の眺めがあります。",
-"En verano suele haber paseos; confirmá antes de ir.": "夏は散策ツアーがあることが多いので、行く前に確認しましょう。"
+"En verano suele haber paseos; confirmá antes de ir.": "夏は散策ツアーがあることが多いので、行く前に確認しましょう。",
+"Cervecerías y boliches": "ビアホールとナイトクラブ",
+"La Paz 800": "La Paz 800",
+"Zona sur de la ciudad": "市の南部",
+"12 de Octubre 16, costanera": "12 de Octubre 16、湖畔通り",
+"24 de Septiembre, Centro": "24 de Septiembre、中心部",
+"20 de Febrero, Centro": "20 de Febrero、中心部",
+"A unos 13 km del Centro": "中心部から約13km",
+"Paseos sin pagar entrada. Tocá cada parada para ver el detalle.": "入場料なしで歩けるコース。各スポットをタップすると詳細が見られます。",
+"Planes cortos y techados, con algo dulce. Tocá cada parada para ver el detalle.": "屋根のある短めのプラン、甘いものつき。各スポットをタップすると詳細が見られます。"
 });

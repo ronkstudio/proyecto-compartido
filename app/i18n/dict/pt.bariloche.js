@@ -603,5 +603,14 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Lago de montaña camino al cerro Tronador, con costas tranquilas y bosque.": "Lago de montanha no caminho ao cerro Tronador, com margens tranquilas e bosque.",
 "Se visita en auto o con una excursión; llevá abrigo.": "Visita-se de carro ou em uma excursão; leve agasalho.",
 "Cerro de Villa la Angostura con centro de esquí y vistas al lago.": "Morro em Villa la Angostura com centro de esqui e vista para o lago.",
-"En verano suele haber paseos; confirmá antes de ir.": "No verão costuma haver passeios; confirme antes de ir."
+"En verano suele haber paseos; confirmá antes de ir.": "No verão costuma haver passeios; confirme antes de ir.",
+"Cervecerías y boliches": "Cervejarias e baladas",
+"La Paz 800": "La Paz 800",
+"Zona sur de la ciudad": "Zona sul da cidade",
+"12 de Octubre 16, costanera": "12 de Octubre 16, orla do lago",
+"24 de Septiembre, Centro": "24 de Septiembre, Centro",
+"20 de Febrero, Centro": "20 de Febrero, Centro",
+"A unos 13 km del Centro": "A cerca de 13 km do Centro",
+"Paseos sin pagar entrada. Tocá cada parada para ver el detalle.": "Passeios sem pagar entrada. Toque em cada parada para ver o detalhe.",
+"Planes cortos y techados, con algo dulce. Tocá cada parada para ver el detalle.": "Programas curtos e cobertos, com algo doce. Toque em cada parada para ver o detalhe."
 });
