@@ -106,7 +106,6 @@
     ["tours", "Bodegas de Luján de Cuyo", "Kaiken", "Luján de Cuyo", "Luján de Cuyo", 3, "Bodega de Luján de Cuyo con visita y degustación.", "Reservá antes.", ["bodega"]],
     ["tours", "Bodegas de Luján de Cuyo", "Bodega Séptima", "Luján de Cuyo", "Luján de Cuyo", 3, "Bodega moderna de Luján de Cuyo, con vistas a la cordillera.", "Reservá antes.", ["bodega","vista"]],
     ["tours", "Bodegas de Luján de Cuyo", "Viña Cobos", "Luján de Cuyo", "Luján de Cuyo", 3, "Bodega de Luján de Cuyo de vinos de alta gama.", "Reservá antes.", ["bodega"]],
-    ["tours", "Bodegas de Luján de Cuyo", "Doña Paula", "Luján de Cuyo", "Luján de Cuyo", 3, "Bodega de Luján de Cuyo con visita y degustación.", "Reservá antes.", ["bodega"]],
     ["tours", "Bodegas de Luján de Cuyo", "Nieto Senetiner", "Luján de Cuyo", "Luján de Cuyo", 3, "Bodega de Luján de Cuyo, conocida por el Malbec.", "Reservá con anticipación.", ["bodega","malbec"]],
     ["tours", "Bodegas de Luján de Cuyo", "Cheval des Andes", "Luján de Cuyo", "Luján de Cuyo", 4, "Bodega de vinos de alta gama de Luján de Cuyo, con visitas solo con reserva.", "Reservá con anticipación.", ["bodega","lujo"]],
     ["tours", "Bodegas del Valle de Uco", "Bodega Salentein", "Valle de Uco", "Ruta Provincial 89, km 14, Tunuyán", 3, "Bodega del Valle de Uco con galería de arte, restaurante y vistas a la cordillera.", "Se visita con reserva en una excursión de un día.", ["bodega","arte","vista"], 1],
@@ -137,6 +136,7 @@
     ["escapadas", "Excursiones de un día", "Tupungato", "Valle de Uco", "Tupungato", 1, "Pueblo del Valle de Uco al pie del volcán, rodeado de viñedos y huertas.", "Se combina con una visita a las bodegas de la zona.", ["pueblo","valle"]],
     ["escapadas", "Excursiones de un día", "Tupungato Divino", "Valle de Uco", "Ruta 89 y Los Europeos, Tupungato", 3, "Hotel y restaurante entre viñedos del Valle de Uco, con vistas a la cordillera.", "Reservá si vas a almorzar.", ["vino","vista"]],
     ["escapadas", "Excursiones de un día", "Cerro Arco", "Parque San Martín y Arístides", "Cerro Arco, a las afueras de la ciudad", 0, "Cerro cercano a la ciudad, con un sendero de media jornada y buenas vistas de las sierras y la ciudad.", "Es una caminata de media jornada que se hace por cuenta propia.", ["trekking","cerro","gratis"]],
+    ["escapadas", "Excursiones de un día", "Cascada de San Isidro", "Cordillera", "Potrerillos", 0, "Cascada en la precordillera, cerca de Potrerillos.", "Consultá el estado del camino antes de ir.", ["cascada","naturaleza","gratis"]],
 
     /* ───── Hospedaje ───── */
     ["dormir", "Hostels y guesthouses", "Hostel Lao", "Centro", "Rioja 771", 1, "Hostel bien puntuado, de ambiente tranquilo y sociable.", "Reservá con anticipación en verano.", ["hostel","economico"]],
@@ -200,15 +200,17 @@
     ["compras", "Supermercados", "Super Oriente", "Centro", "San Juan", 1, "Supermercado del centro.", "Para comprar en la zona de San Juan.", ["supermercado"]],
 
     /* ───── Deportes ───── */
-    ["deporte", "Aventura y montaña", "Rafting en Potrerillos", "Cordillera", "Potrerillos", 3, "Descenso en bote por el río Mendoza, a unos 50 kilómetros de la ciudad, con distintos niveles de dificultad.", "Preguntá por la época: depende del caudal del río.", ["rafting","aventura"]],
-    ["deporte", "Aventura y montaña", "Cabalgatas Kahuak", "Centro", "Rivadavia 234", 2, "Cabalgatas por la precordillera con guías, organizadas desde el centro.", "Se puede reservar desde el hotel.", ["caballo","aventura"]],
-    ["deporte", "Aventura y montaña", "Parapente Mendoza", "Cordillera", "Mendoza", 3, "Vuelos en parapente en tándem, según el viento.", "Consultá el viento del día antes de reservar.", ["parapente","aventura"]],
-    ["deporte", "Aventura y montaña", "Aconcagua trekking", "Cordillera", "Parque Provincial Aconcagua", 4, "Expediciones de varios días al Aconcagua, el pico más alto de América, organizadas por agencias habilitadas.", "Pedí agencias con experiencia y buen equipo.", ["montana","aventura"]],
-    ["deporte", "Aventura y montaña", "Telesqui Penitentes", "Cordillera", "Penitentes", 3, "Remontes del centro de esquí Penitentes, que funcionan en invierno.", "Reservá el equipo y el pase con tiempo.", ["esqui","invierno"]],
-    ["deporte", "Esquí y deportes de invierno", "Los Puquios", "Cordillera", "Ruta 7, Alta Montaña", 2, "Centro de esquí chico, pensado para principiantes.", "Ideal para empezar a esquiar.", ["esqui","principiantes"]],
-    ["deporte", "Bicicleta y aire libre", "Estadio Malvinas Argentinas", "Parque San Martín y Arístides", "Parque General San Martín", 2, "Estadio de fútbol del parque, sede de partidos y recitales.", "Mirá la cartelera de partidos y eventos.", ["estadio","futbol"]],
-    ["deporte", "Bicicleta y aire libre", "Estadio Feliciano Gambarte", "Centro", "Centro", 2, "Estadio del club Independiente Rivadavia, de fútbol.", "Mirá el calendario para ir a un partido.", ["estadio","futbol"]],
-    ["deporte", "Bicicleta y aire libre", "Estadio Nicolás Blázquez", "Centro", "Centro", 2, "Estadio del club Gimnasia y Esgrima de Mendoza.", "Mirá el calendario para ir a un partido.", ["estadio","futbol"]],
+    ["deporte", "Deportes y aventura", "Rafting en Potrerillos", "Cordillera", "Potrerillos", 3, "Descenso en bote por el río Mendoza, a unos 50 kilómetros de la ciudad, con distintos niveles de dificultad.", "Preguntá por la época: depende del caudal del río.", ["rafting","aventura"]],
+    ["deporte", "Deportes y aventura", "Cabalgatas Kahuak", "Centro", "Rivadavia 234", 2, "Cabalgatas por la precordillera con guías, organizadas desde el centro.", "Se puede reservar desde el hotel.", ["caballo","aventura"]],
+    ["deporte", "Deportes y aventura", "Aconcagua trekking", "Cordillera", "Parque Provincial Aconcagua", 4, "Expediciones de varios días al Aconcagua, el pico más alto de América, organizadas por agencias habilitadas.", "Pedí agencias con experiencia y buen equipo.", ["montana","aventura"]],
+    ["deporte", "Deportes y aventura", "Telesqui Penitentes", "Cordillera", "Penitentes", 3, "Remontes del centro de esquí Penitentes, que funcionan en invierno.", "Reservá el equipo y el pase con tiempo.", ["esqui","invierno"]],
+    ["deporte", "Deportes y aventura", "Los Puquios", "Cordillera", "Ruta 7, Alta Montaña", 2, "Centro de esquí chico, pensado para principiantes.", "Ideal para empezar a esquiar.", ["esqui","principiantes"]],
+    ["deporte", "Deportes y aventura", "Estadio Malvinas Argentinas", "Parque San Martín y Arístides", "Parque General San Martín", 2, "Estadio de fútbol del parque, sede de partidos y recitales.", "Mirá la cartelera de partidos y eventos.", ["estadio","futbol"]],
+    ["deporte", "Deportes y aventura", "Estadio Feliciano Gambarte", "Centro", "Centro", 2, "Estadio del club Independiente Rivadavia, de fútbol.", "Mirá el calendario para ir a un partido.", ["estadio","futbol"]],
+    ["deporte", "Deportes y aventura", "Estadio Nicolás Blázquez", "Centro", "Centro", 2, "Estadio del club Gimnasia y Esgrima de Mendoza.", "Mirá el calendario para ir a un partido.", ["estadio","futbol"]],
+    ["deporte", "Deportes y aventura", "Refugio San Bernardo", "Cordillera", "Precordillera de Potrerillos", 1, "Refugio de montaña en la precordillera de Potrerillos, para excursiones a pie.", "Consultá el estado del sendero y llevá abrigo y agua.", ["trekking","refugio"]],
+    ["deporte", "Deportes y aventura", "Aconcagua Park", "Cordillera", "Ruta 7, Penitentes", 1, "Camping en la alta montaña, cerca de Penitentes, para pasar la noche antes de una excursión.", "Llevá abrigo: de noche hace mucho frío.", ["camping","montana"]],
+    ["deporte", "Deportes y aventura", "Estadio General San Martín", "Centro", "Las Heras", 2, "Estadio de fútbol de Mendoza, sede de partidos locales.", "Mirá el calendario para ir a un partido.", ["estadio","futbol"]],
 
     /* ───── Entretenimiento ───── */
     ["ocio", "Museos y espectáculos", "Teatro Independencia", "Centro", "Chile y Mitre, Centro", 2, "Teatro histórico del centro, con espectáculos de música, teatro y danza.", "Mirá la cartelera antes de pasar.", ["teatro","historico"]],

@@ -35,22 +35,53 @@ window.CITY_DATA.mendoza = {
     { name: "Centro", vibe: "Plazas y calles con acequias", desc: "La Plaza Independencia y las cuatro plazas que la rodean, la peatonal Sarmiento, el Mercado Central y la mayoría de los hoteles y restaurantes.", stay: "La zona más cómoda para moverse a pie y con más oferta de hoteles y hostels." },
     { name: "Parque San Martín y Arístides", vibe: "Parque, bares y cocina", desc: "El gran parque con su lago y el cerro de la Gloria, y la avenida Arístides Villanueva, la calle de bares y restaurantes de la ciudad.", stay: "Barrio tranquilo y arbolado, con buena vida de noche y a 20 o 30 minutos a pie del centro." },
     { name: "Maipú", vibe: "Bodegas con bicicleta", desc: "La zona de bodegas más cercana al centro, ideal para recorrer en bicicleta, con olivares, bodegas familiares y restaurantes entre viñedos.", stay: "Posadas y bodegas con hospedaje; sin auto conviene el tranvía y los tours." },
-    { name: "Luján de Cuyo", vibe: "Malbec y viñedos", desc: "Cuna del Malbec argentino, con bodegas grandes y pequeñas al pie de la cordillera, y el pueblo de Chacras de Coria.", stay: "Hoteles de campo y lodges; hace falta auto, taxi o tour." },
+    { name: "Luján de Cuyo", vibe: "Malbec y viñedos", desc: "Cuna del Malbec argentino (con Godoy Cruz, el departamento vecino con bodegas históricas), con bodegas grandes y pequeñas al pie de la cordillera, y el pueblo de Chacras de Coria.", stay: "Hoteles de campo y lodges; hace falta auto, taxi o tour." },
     { name: "Valle de Uco", vibe: "Viñedos de altura", desc: "A cerca de una hora y media del centro, con bodegas de autor, restaurantes de campo y vistas a la cordillera.", stay: "Para una noche o más; es una excursión larga." },
     { name: "Cordillera", vibe: "Alta montaña", desc: "Potrerillos, Uspallata, el Puente del Inca y el Parque Provincial Aconcagua, por la ruta que lleva a Chile.", stay: "Excursiones de un día desde la ciudad." }
   ],
 
   /* Planes armados. Cada paso nombra un lugar de data/mendoza-lugares.js ("ref" = nombre exacto). */
-  itineraries: [],
+  itineraries: [
+    { id: "1-dia", name: "Mendoza en 1 día", icon: "⚡", desc: "Lo esencial si tenés solo una jornada.", steps: [
+      { when: "Mañana", ref: "Plaza Independencia", note: "El corazón de la ciudad, con la oficina de turismo al lado." },
+      { when: "Mañana", ref: "Plaza España", note: "Famosa por sus azulejos." },
+      { when: "Mañana", ref: "Museo del Área Fundacional", note: "La historia de la ciudad original." },
+      { when: "Tarde", ref: "Parque General San Martín", note: "El gran parque de la ciudad." },
+      { when: "Tarde", ref: "Cerro de la Gloria", note: "La mejor vista de la ciudad y la cordillera." },
+      { when: "Noche", ref: "Antares", note: "Cerveza artesanal en la calle Arístides." }
+    ] },
+    { id: "3-dias", name: "3 días clásicos", icon: "🗓️", desc: "El recorrido completo para una primera visita.", steps: [
+      { when: "Día 1 · mañana", ref: "Plaza Independencia" },
+      { when: "Día 1 · tarde", ref: "Parque General San Martín" },
+      { when: "Día 1 · noche", ref: "Estancia La Florencia", note: "Una parrilla para la primera cena." },
+      { when: "Día 2 · mañana", ref: "Bodegas López", note: "Una bodega clásica de Maipú." },
+      { when: "Día 2 · tarde", ref: "Familia Di Tommaso" },
+      { when: "Día 3 · mañana", ref: "Bodega Norton", note: "Bodega de Luján de Cuyo." },
+      { when: "Día 3 · tarde", ref: "Catena Zapata" }
+    ] },
+    { id: "gratis", name: "Mendoza gratis", icon: "💸", desc: "Paseos sin pagar entrada.", steps: [
+      { when: "Mañana", ref: "Plaza Independencia" },
+      { when: "Mañana", ref: "Plaza España" },
+      { when: "Mañana", ref: "Plaza Italia" },
+      { when: "Tarde", ref: "Parque General San Martín" },
+      { when: "Tarde", ref: "Cerro de la Gloria" }
+    ] },
+    { id: "chicos", name: "Con chicos o con lluvia", icon: "🧒", desc: "Planes cortos y techados.", steps: [
+      { when: "Mañana", ref: "Museo del Área Fundacional" },
+      { when: "Mañana", ref: "Museo de Ciencias Naturales y Antropológicas 'Juan Cornelio Moyano'" },
+      { when: "Tarde", ref: "Acuario Municipal de Mendoza" },
+      { when: "Tarde", ref: "La Calesita" }
+    ] }
+  ],
 
   /* ───────────── TRANSPORTE ───────────── */
   subte: [
-    { line: "Metrotranvía", color: "#2e8b57", route: "Centro, Mendoza y Gutiérrez (Maipú)", useful: "Centro, Maipú y Gutiérrez" }
+    { line: "Aeropuerto y terminal", color: "#7b2d5e", route: "Aeropuerto, terminal de buses y Centro", useful: "Aeropuerto El Plumerillo, terminal de buses, Plaza Independencia" }
   ],
   transport: [
     /* Revisado el 23/12/2026 con Wikivoyage (Mendoza). */
     { icon: "✈️", title: "Aeropuerto", items: [
-      { t: "El Plumerillo (MDZ)", d: "Recibe vuelos desde Buenos Aires y otras ciudades del país, y algunos vuelos internacionales." },
+      { t: "El Plumerillo (MDZ)", d: "Es un aeropuerto chico, con vuelos a Buenos Aires y a Santiago de Chile." },
       { t: "Al Centro", d: "Hay remises y taxis con tarifa fija en el aeropuerto y colectivos urbanos, que tardan más. Para el colectivo hace falta la tarjeta de transporte, que no se vende en el aeropuerto." }
     ] },
     { icon: "🚋", title: "Transporte urbano", items: [
