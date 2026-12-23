@@ -136,5 +136,9 @@ window.CITY_EXTRA.iguazu = {
     "Terminales": [["Aeropuerto Cataratas del Iguazú", -25.73692, -54.47437], ["Terminal de Ómnibus", -25.59846, -54.57105]]
   },
   photos: {
+    "garganta-del-diablo": "d/db/Iguazu_Décembre_2007_-_Panorama_5.jpg",
+    "isla-san-martin": "8/83/Isla_San_Martin.jpeg",
+    "parque-das-aves": "b/b3/Parque_das_Aves,_Foz_do_Iguacu,_Brazil-12Feb2011.jpg",
+    "ruinas-de-san-ignacio-mini": "f/fb/Ruinas-san-ignacio.jpg",
   }
 };
