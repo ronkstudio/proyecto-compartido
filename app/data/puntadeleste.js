@@ -75,6 +75,7 @@ window.CITY_DATA.puntadeleste = {
   /* ───────────── TRANSPORTE ───────────── */
   /* Wikivoyage: Punta del Este (llegar y desplazarse). Leído el 23/12/2026. */
   subte: [
+    { line: "Aeropuerto y terminal", color: "#1a7f8e", route: "Aeropuerto, terminal de buses y Península", useful: "Aeropuerto Laguna del Sauce, terminal de buses, Península" }
   ],
   transport: [
     { icon: "🚌", title: "Ómnibus de la ciudad", items: [

@@ -72,7 +72,13 @@ window.CITY_EXTRA.puntadeleste = {
   },
   /* Calendario: fechas en docs/fuentes-puntadeleste.md. */
   events: [
-    { m: [12, 1], when: "Fines de diciembre y comienzos de enero", icon: "🎉", name: "Temporada más alta", desc: "Es el momento de más gente y de entradas más caras en los boliches, sobre todo los fines de semana. Después de mediados de enero bajan los precios." }
+    { m: [12, 1], when: "Fines de diciembre y comienzos de enero", icon: "🎉", name: "Temporada más alta", desc: "Es el momento de más gente y de entradas más caras en los boliches, sobre todo los fines de semana. Después de mediados de enero bajan los precios." },
+    { m: [1], when: "1 de enero", icon: "🎆", name: "Año Nuevo", desc: "Feriado nacional: muchos comercios y servicios funcionan distinto." },
+    { m: [2, 3], when: "Febrero o marzo, según el año", icon: "🎭", name: "Carnaval", desc: "Son feriados en todo el país. Las fechas cambian cada año: confirmalas antes de viajar." },
+    { m: [3, 4], when: "Marzo o abril, según el año", icon: "🕊️", name: "Semana de Turismo", desc: "La semana de Pascuas se llama así en Uruguay y es una semana de vacaciones: confirmá las fechas del año." },
+    { m: [5], when: "1 de mayo", icon: "🛠️", name: "Día de los Trabajadores", desc: "Feriado nacional." },
+    { m: [8], when: "25 de agosto", icon: "🇺🇾", name: "Declaratoria de la Independencia", desc: "Feriado nacional." },
+    { m: [12], when: "25 de diciembre", icon: "🎄", name: "Navidad", desc: "Feriado nacional, en plena temporada alta." }
   ],
   practicalMore: [
     { icon: "🏥", title: "Salud y farmacias", items: [
@@ -91,5 +97,6 @@ window.CITY_EXTRA.puntadeleste = {
   photos: {
   },
   stations: {
+    "Terminales": [["Aeropuerto Laguna del Sauce", -34.85474, -55.09267], ["Terminal de Punta del Este", -34.95606, -54.93887]]
   }
 };

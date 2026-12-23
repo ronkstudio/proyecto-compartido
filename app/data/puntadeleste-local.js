@@ -16,7 +16,7 @@
     pasaporteSub: "Marcá los lugares que conocés y ganá sellos: playas, museos, paseos en barco, pescados, faros…",
     trasnoche: "Trasnoche en Punta del Este",
     interesNoche: "🌃 Bares, boliches y casinos",
-    metro: "Ómnibus",
+    metro: "Ómnibus de la ciudad",
     sinEstacion: "Lejos de las paradas: mejor en taxi o auto",
     buscarEj: "¿Qué buscás? Playas, pescado, museos, lobos marinos…",
     rutaEj: "Ej.: Península, Playa Brava, Casapueblo…",
@@ -115,6 +115,7 @@
     ["La rambla", "La costanera de la ciudad"],
     ["La parada", "Cada playa de Playa Brava tiene un número de parada"],
     ["¿Me trae la cuenta, por favor?", "Para pedir la cuenta"],
+    ["¿Cuánto sale?", "Para preguntar el precio"],
     ["Necesito un médico.", "En una urgencia"]
     ],
     aviso: ["🛬 Cómo llegar desde el aeropuerto o la terminal a tu alojamiento", "🚌 Cómo moverte: ómnibus, a pie y auto",
