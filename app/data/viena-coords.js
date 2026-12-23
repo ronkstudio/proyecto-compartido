@@ -74,7 +74,7 @@ window.CITY_COORDS.viena = {
   "cafe-museum": [48.20140, 16.36751],
   "cafe-pruckel": [48.20762, 16.38042],
   "cafe-dommayer": [48.18700, 16.29887],
-  "gerstner": [48.20679, 16.37167],
+  "gerstner": [48.20320, 16.37031],
   "eissalon-am-schwedenplatz": [48.21145, 16.37743],
   "zanoni-zanoni": [48.21003, 16.37416],
   "eis-greissler": [48.21054, 16.37487],

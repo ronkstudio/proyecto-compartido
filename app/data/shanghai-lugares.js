@@ -70,7 +70,7 @@
     ["comer", "Alta cocina", "M on the Bund", "El Bund y Nanjing Road", "El Bund y Nanjing Road", 4, "Un pionero de la cocina occidental con terraza frente al río.", "Pedí mesa en la terraza.", ["vista","occidental","imperdible"], 1],
     ["comer", "Alta cocina", "Mr & Mrs Bund", "El Bund y Nanjing Road", "El Bund y Nanjing Road", 4, "Cocina francesa moderna para compartir, en un edificio del Bund.", "Reservá del lado de las ventanas.", ["francesa","vista"]],
     ["comer", "Cocinas del mundo", "Wagas", "Jing'an", "1515 南京西路", 2, "Cadena local de ensaladas, sándwiches y pastas.", "Sirve para una comida rápida y liviana.", ["liviano","cadena"]],
-    ["comer", "Cocinas del mundo", "Blue Frog", "Jing'an", "东泰路", 3, "Hamburguesas y cortes al estilo occidental.", "Hay varias sucursales por la ciudad.", ["hamburguesas"]],
+    ["comer", "Cocinas del mundo", "Blue Frog", "Lujiazui", "东泰路", 3, "Hamburguesas y cortes al estilo occidental.", "Hay varias sucursales por la ciudad.", ["hamburguesas"]],
     ["comer", "Cafés y panaderías", "Baker & Spice", "Concesión Francesa", "195 安福路", 2, "Panadería y café de estilo occidental para desayunar.", "Rica para empezar el día en la Concesión.", ["desayuno","panadería"]],
     ["comer", "Cafés y panaderías", "Manner Coffee", "Jing'an", "278 南阳路", 1, "La cadena local de café al paso, muy popular.", "Se pide por el celular o en la ventanilla.", ["café","al paso"]],
     ["comer", "Cafés y panaderías", "Seesaw Coffee", "Concesión Francesa", "Concesión Francesa", 2, "Café de especialidad nacido en la ciudad.", "Probá los cafés de origen de Yunnan.", ["café","especialidad"]],

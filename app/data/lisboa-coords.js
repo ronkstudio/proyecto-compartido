@@ -98,7 +98,6 @@ window.CITY_COORDS.lisboa = {
   "pavilhao-chines": [38.71580, -9.14676],
   "procopio": [38.72184, -9.15509],
   "lux-fragil": [38.71499, -9.12062],
-  "musicbox": [38.70717, -9.14343],
   "b-leza": [38.70548, -9.14735],
   "rua-cor-de-rosa": [38.70724, -9.14380],
   "dois-corvos": [38.73806, -9.10552],
@@ -190,5 +189,5 @@ window.CITY_COORDS.lisboa = {
   "claus-porto": [38.71268, -9.14329],
   "oitavos-dunes": [38.70851, -9.46717],
   "penha-longa-golf": [38.75488, -9.39493],
-  "lisbon-sports-club": [38.79684, -9.27644],
+  "lisbon-sports-club": [38.79684, -9.27644]
 };

@@ -42,7 +42,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un día en las montañas": "山中一日",
 "La salida clásica a las Blue Mountains.": "经典的蓝山之旅。",
 "Sídney gratis": "免费玩悉尼",
-"Planes bajo techo.": "室内活动。",
 "Central – Circular Quay – Bondi Junction – North Sydney": "Central – Circular Quay – Bondi Junction – North Sydney",
 "El centro, Kings Cross, Bondi Junction, Newtown y el cruce del puente": "市中心、Kings Cross、Bondi Junction、Newtown和过桥线路",
 "Se paga igual en todo": "所有交通工具付款方式相同",
@@ -644,6 +643,5 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Bondi y playas del este": "邦迪与东部海滩",
 "North Sydney y Mosman": "北悉尼与莫斯曼",
 "Pubs, cócteles y música en vivo": "酒吧、鸡尾酒与现场音乐",
-"La salida clásica a las Blue Mountains. Tocá cada parada para ver el detalle.": "经典的蓝山一日游。点击各站查看详情。",
-"Planes bajo techo. Tocá cada parada para ver el detalle.": "室内行程。点击各站查看详情。"
+"La salida clásica a las Blue Mountains. Tocá cada parada para ver el detalle.": "经典的蓝山一日游。点击各站查看详情。"
 });
