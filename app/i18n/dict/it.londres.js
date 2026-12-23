@@ -535,7 +535,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Cocina vegana elegante en una calle tranquila de Chelsea, ideal después de Harrods o de los museos.": "Cucina vegana elegante in una via tranquilla di Chelsea, ideale dopo Harrods o i musei.",
 "Tiene mesas afuera, en una calle peatonal.": "Ha tavoli all'aperto, in una via pedonale.",
 "Cocina china toda vegana: fideos, empanaditas al vapor y platos picantes con tofu y verduras.": "Cucina cinese tutta vegana: noodles, ravioli al vapore e piatti piccanti con tofu e verdure.",
-"Los platos son grandes: compartí.": "I piatti sono abbondanti: condividi.",
 "Un pub reconstruido después del Gran Incendio de 1666, con salas oscuras de madera donde tomaban Dickens y Mark Twain.": "Un pub ricostruito dopo il Grande Incendio del 1666, con sale buie di legno dove bevevano Dickens e Mark Twain.",
 "Bajá a las bodegas: el pub sigue y sigue hacia abajo.": "Scendi nelle cantine: il pub continua e continua verso il basso.",
 "La última posada con galerías de madera de Londres, del siglo XVII, a pasos del Borough Market.": "L'ultima locanda con ballatoi di legno di Londra, del XVII secolo, a due passi dal Borough Market.",

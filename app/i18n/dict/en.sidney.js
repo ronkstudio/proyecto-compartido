@@ -448,7 +448,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El bar de arriba vale una visita.": "The top-floor bar is worth a visit.",
 "Hotel en el antiguo edificio del Tesoro, junto a los jardines.": "Hotel in the old Treasury building, next to the gardens.",
 "Muy bien ubicado.": "Very well located.",
-"Apart hoteles": "Apartment hotels",
 "Departamentos con cocina junto a Darling Harbour.": "Apartments with kitchens next to Darling Harbour.",
 "Conviene para familias.": "Good for families.",
 "Departamentos en una torre alta del centro.": "Apartments in a tall city centre tower.",

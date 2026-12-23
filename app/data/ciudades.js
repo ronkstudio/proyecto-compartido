@@ -98,5 +98,7 @@ window.GUIA_CIUDADES = [
   { id: "puntacana", name: "Punta Cana", country: "República Dominicana", flag: "🇩🇴", letra: "Fredoka:wght@600;700",
     files: ["puntacana", "puntacana-coords", "puntacana-extra", "puntacana-zones", "puntacana-lugares", "puntacana-hoy", "puntacana-local"] },
   { id: "bariloche", name: "Bariloche", country: "Argentina", flag: "🇦🇷", letra: "Fredoka:wght@600;700",
-    files: ["bariloche", "bariloche-coords", "bariloche-extra", "bariloche-zones", "bariloche-lugares", "bariloche-hoy", "bariloche-local"] }
+    files: ["bariloche", "bariloche-coords", "bariloche-extra", "bariloche-zones", "bariloche-lugares", "bariloche-hoy", "bariloche-local"] },
+  { id: "mendoza", name: "Mendoza", country: "Argentina", flag: "🇦🇷", letra: "Playfair Display:wght@600;700",
+    files: ["mendoza", "mendoza-coords", "mendoza-extra", "mendoza-zones", "mendoza-lugares", "mendoza-hoy", "mendoza-local"] }
 ];

@@ -549,7 +549,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "En enero hay un festival de música clásica que usa teatros, iglesias y plazas.": "1月には劇場や教会、広場を会場にしたクラシック音楽祭がある。",
 "Algunas funciones se agotan pronto.": "すぐに売り切れる公演もある。",
 "Bar de barrio en Getsemaní, de los que sirven en la vereda.": "歩道で飲めるタイプのヘツェマニの地元バー。",
-"Para una cerveza sin gastar mucho.": "手頃にビールを一杯。",
 "Bar sencillo en el corazón de Getsemaní.": "ヘツェマニの中心にある気取らないバー。",
 "Combinalo con la plaza de la Trinidad.": "トリニダー広場とあわせて。",
 "Playa larga junto al pueblo de pescadores, cerca del aeropuerto.": "空港近く、漁村のそばに広がる長いビーチ。",

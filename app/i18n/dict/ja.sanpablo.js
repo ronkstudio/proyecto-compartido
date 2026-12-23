@@ -606,7 +606,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Uno de los mejores y más importantes circuitos del mundo, sede del Gran Premio de Brasil.": "世界で最も優れた重要なサーキットの一つで、ブラジルGPの開催地です。",
 "Fijate en el calendario de carreras.": "レースの日程を確認しましょう。",
 "El único estadio de primera división de la zona, junto a la estación Tietê.": "このエリアで唯一の1部リーグのスタジアムで、チエテ駅のすぐそばです。",
-"Mirá el calendario de partidos.": "試合の日程を見てみましょう。",
 "El club de golf de San Pablo, fundado por inmigrantes británicos, con dieciocho hoyos.": "英国からの移民が創設したサンパウロのゴルフクラブで、18ホールあります。",
 "Se necesita ser socio de un club de golf.": "ゴルフクラブの会員である必要があります。",
 "Un club de aviación general con clases de piloto comercial.": "一般航空のクラブで、商業パイロットのレッスンがあります。",

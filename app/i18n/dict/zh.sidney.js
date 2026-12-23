@@ -448,7 +448,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El bar de arriba vale una visita.": "顶层酒吧值得一去。",
 "Hotel en el antiguo edificio del Tesoro, junto a los jardines.": "由旧财政部大楼改建的酒店，紧邻植物园。",
 "Muy bien ubicado.": "地段很好。",
-"Apart hoteles": "公寓式酒店",
 "Departamentos con cocina junto a Darling Harbour.": "达令港旁带厨房的公寓。",
 "Conviene para familias.": "适合家庭入住。",
 "Departamentos en una torre alta del centro.": "市中心高层大楼里的公寓。",

@@ -180,7 +180,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Estados Unidos · Consulado General en Casablanca": "アメリカ合衆国 · カサブランカ総領事館",
 "Parada del bus 19 al aeropuerto": "空港行き 19 番バスの停留所",
 "Estación de tren de Marrakech": "Marrakech 駅",
-"Terminal de buses de larga distancia": "長距離バスターミナル",
 "Estación CTM": "CTM バスターミナル",
 "Las farmacias abiertas, en el mapa. Hay en todos los barrios.": "営業中の薬局は地図で確認できます。どの地区にもあります。",
 "Emergencias: 19. En la medina hay policía turística.": "緊急時は 19。メディナにはツーリストポリスがいます。",

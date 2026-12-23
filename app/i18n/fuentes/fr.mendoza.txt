@@ -1,0 +1,702 @@
+1|Mendoza
+2|Ville de Mendoza
+3|Vin, places, peupliers et la cordillère des Andes
+4|Places, parcs, musées et points de vue
+5|Grillades, cuisine d'auteur et tables au milieu des vignes
+6|Caves à vin, bars et boîtes de nuit
+7|Bodegas et visites guidées
+8|Visites de bodegas, dégustations et circuits guidés
+9|Valle de Uco, Uspallata, Potrerillos et la haute montagne
+10|Hôtels, auberges de jeunesse et auberges au milieu des vignes
+11|Vins, huile d'olive, artisanat, kiosques et supermarchés
+12|Rafting, trekking, vélo entre les bodegas et ski
+13|Parcs, théâtres et activités avec des enfants
+14|Places et rues avec canaux d'irrigation
+15|La Plaza Independencia et les quatre places qui l'entourent, la rue piétonne Sarmiento, le Mercado Central et la plupart des hôtels et restaurants.
+16|La zone la plus pratique pour se déplacer à pied, avec le plus grand choix d'hôtels et d'auberges de jeunesse.
+17|Parc, bars et cuisine
+18|Le grand parc avec son lac et le Cerro de la Gloria, et l'avenue Arístides Villanueva, la rue des bars et des restaurants de la ville.
+19|Quartier calme et arboré, avec une bonne vie nocturne, à 20 ou 30 minutes à pied du centre.
+20|Les bodegas à vélo
+21|La zone de bodegas la plus proche du centre, idéale à vélo, avec des oliveraies, des bodegas familiales et des restaurants au milieu des vignes.
+22|Auberges et bodegas avec hébergement ; sans voiture, le tramway et les visites guidées sont le plus pratique.
+23|Malbec et vignobles
+24|Berceau du Malbec argentin (avec Godoy Cruz, le département voisin aux bodegas historiques), avec des bodegas grandes et petites au pied de la cordillère, et le village de Chacras de Coria.
+25|Hôtels de campagne et lodges ; il faut une voiture, un taxi ou une visite guidée.
+26|Vignobles d'altitude
+27|À environ une heure et demie du centre, avec des bodegas d'auteur, des restaurants de campagne et des vues sur la cordillère.
+28|Pour une nuit ou plus ; c'est une longue excursion.
+29|Cordillère
+30|Haute montagne
+31|Potrerillos, Uspallata, le Puente del Inca et le parc provincial Aconcagua, sur la route qui mène au Chili.
+32|Excursions d'une journée depuis la ville.
+33|Mendoza en 1 jour
+34|Le cœur de la ville, avec l'office de tourisme juste à côté.
+35|Célèbre pour ses azulejos.
+36|L'histoire de la ville d'origine.
+37|Le grand parc de la ville.
+38|La meilleure vue sur la ville et la cordillère.
+39|Bière artisanale dans la rue Arístides.
+40|Une grillade pour le premier dîner.
+41|Une bodega classique de Maipú.
+42|Bodega à Luján de Cuyo.
+43|Mendoza gratuite
+44|Plans courts et à l'abri.
+45|Aéroport El Plumerillo, gare routière, Plaza Independencia
+46|El Plumerillo (MDZ)
+47|C'est un petit aéroport, avec des vols vers Buenos Aires et Santiago du Chili.
+48|À l'aéroport, il y a des remises et des taxis à tarif fixe, et des bus urbains, plus lents. Pour le bus, il faut la carte de transport, qui ne se vend pas à l'aéroport.
+49|Transports urbains
+50|Mendotran
+51|C'est le réseau de bus de la ville. On paie avec une carte rechargeable (Red Bus) et non en espèces.
+52|Metrotranvía
+53|Un tramway électrique relie le centre à Maipú, jusqu'à Gutiérrez. Il utilise la même carte que les bus.
+54|Uber et taxis
+55|Mendoza est l'une des rares villes du pays où Uber fonctionne, et c'est souvent plus pratique qu'un taxi.
+56|Il y a des pistes cyclables dans toute la ville et un système de vélos en libre-service (biciTRAN). Beaucoup d'auberges de jeunesse aident à louer des vélos.
+57|La gare routière est à environ 2 kilomètres à l'est du centre. De jour, on peut y aller à pied, mais la nuit mieux vaut prendre un taxi ou une remise.
+58|Destinations
+59|Des bus partent pour Buenos Aires, Bariloche, Córdoba et d'autres villes, et pour Santiago du Chili par un très beau col de montagne.
+60|Passage vers le Chili
+61|Le col de la cordillère ferme à cause de la neige certains jours d'hiver, et rouvre rapidement : vérifiez son état avant de partir.
+62|Voiture et excursions
+63|En voiture, vous rejoignez à votre rythme les bodegas de Luján de Cuyo, la Valle de Uco et la haute montagne. Si vous comptez déguster des vins, mieux vaut que quelqu'un d'autre conduise.
+64|Les bodegas sans voiture
+65|Pour Maipú, on loue un vélo ou on prend le tramway ; pour les autres zones, il y a des visites guidées avec transfert et des remises.
+66|Attention en marchant
+67|Les rues ont des canaux d'irrigation sur les côtés : faites-y attention en descendant d'une voiture ou en marchant la nuit.
+68|Près de la gare routière et des places, il y a des vols à l'arraché de téléphones et de sacs à dos. Ne laissez rien en vue, pas même dans la voiture.
+69|Si vous arrivez en bus la nuit ou au petit matin, surveillez vos bagages : ne les posez pas par terre sans les regarder.
+70|Certaines personnes font semblant d'avoir été volées pour demander de l'argent pour un billet. Méfiez-vous de ce genre de demandes.
+71|Rues et circulation
+72|Les voitures ne s'arrêtent pas toujours aux coins de rue et ne respectent pas toujours les piétons. Regardez des deux côtés avant de traverser.
+73|Les canaux sur les côtés de la rue sont profonds : marchez avec prudence la nuit.
+74|La nuit, évitez de marcher seul dans les zones à l'est de la gare routière et dans les quartiers éloignés du centre.
+75|Chaleur, soleil et altitude
+76|L'été est très chaud et sec : buvez de l'eau, utilisez de la crème solaire et un chapeau, et évitez la sieste au soleil.
+77|En haute montagne, l'altitude peut provoquer des maux de tête et de la fatigue : allez doucement et buvez de l'eau.
+78|Avec la dégustation de vins, la chaleur et le soleil se font plus sentir : mangez quelque chose et buvez de l'eau entre les verres.
+79|Le centre et les zones touristiques sont tranquilles de jour comme de nuit avec les précautions habituelles.
+80|Si vous faites des activités en montagne, passez par des agences agréées et consultez la météo.
+81|Souscrivez une assurance santé voyage, surtout pour le rafting, le trekking ou le ski.
+82|Elles sont acceptées dans la plupart des commerces. Ayez un peu d'espèces pour les kiosques, les marchés et les petits endroits.
+83|Il y a des distributeurs dans le centre ; dans les bodegas et en montagne, il n'y en a presque pas, donc retirez des espèces avant de partir.
+84|Horaires et sieste
+85|Sieste
+86|De nombreux commerces ferment à midi et rouvrent l'après-midi. Les banques ne sont généralement ouvertes que le matin.
+87|On dîne très tard : les cuisines ouvrent le soir et les restaurants se remplissent après dix heures. Le week-end, encore plus tard.
+88|Presque toutes demandent une réservation pour la visite et la dégustation : réservez à l'avance, surtout pendant les vendanges.
+89|Forte chaleur sèche, de jour comme de nuit. C'est la haute saison touristique, avec la Fête de la Vendange à la fin de l'été.
+90|C'est la saison des vendanges, et les vignes se parent de rouge et de jaune : l'une des plus belles périodes pour venir.
+91|Froid en ville et neige en montagne : c'est la saison de ski. Parfois le vent Zonda souffle, chaud et sec.
+92|Les journées sont douces et il y a moins de monde dans les bodegas.
+93|L'eau du robinet de la ville est potable.
+94|Il y a un office de tourisme du côté ouest de la Plaza Independencia, avec des cartes et des brochures.
+95|La ville se trouve à environ 750 mètres d'altitude, mais en haute montagne on dépasse les 3 000 : prenez votre temps.
+96|Vin
+97|Mendoza est la région viticole la plus importante d'Argentine, célèbre pour son Malbec. Les bodegas proposent des visites et des dégustations ; demandez des recommandations à votre hôtel.
+98|Asado et grillades, empanadas, agneau, huile d'olive et fruits secs de la région.
+99|Hors de la ville
+100|Passeport de Mendoza
+101|Marquez les lieux que vous connaissez et gagnez des tampons : places, musées, bodegas, caves à vin, grillades, montagne...
+102|Nuit blanche à Mendoza
+103|🍷 Caves à vin et boîtes de nuit
+104|Loin des arrêts : mieux vaut prendre un taxi, une remise ou la voiture
+105|Que cherchez-vous ? Bodegas, grillades, places, montagne...
+106|Ex. : Plaza Independencia, Parque San Martín, Maipú...
+107|Ex. : Centro, Luján de Cuyo, Valle de Uco...
+108|Jusqu'à la Plaza Independencia
+109|Depuis l'aéroport de Mendoza (MDZ)
+110|Aéroport de Mendoza
+111|De l'aéroport au Centre, il y a des remises et des taxis à tarif fixe, ainsi que des bus urbains.
+112|Pour le bus, il faut la carte de transport, qui ne se vend pas à l'aéroport.
+113|Uber fonctionne en ville et c'est souvent plus pratique qu'un taxi.
+114|Si vous arrivez en été, emportez de l'eau : la chaleur est forte et sèche.
+115|Dans les bodegas éloignées et en montagne, il y a peu de réseau : téléchargez les cartes avant de partir.
+116|Retirez des espèces dans le Centre avant de partir vers les bodegas ou la montagne : il y a peu de distributeurs là-bas.
+117|Bus urbains, tramway, taxis, bus longue distance et voiture
+118|Bus urbains, tramway, bus longue distance, taxis et voiture
+119|Le bus et le tramway se paient avec une carte rechargeable : on ne paie pas en espèces.
+120|Pour Maipú, vous pouvez prendre le tramway et louer un vélo pour les bodegas.
+121|Uber fonctionne en ville et c'est souvent plus pratique qu'un taxi.
+122|Bus urbains, tramway, bus interurbains, taxis et voiture
+123|En voiture, vous parcourez à votre rythme les bodegas de Luján de Cuyo, la Valle de Uco et la haute montagne.
+124|Si vous allez déguster des vins, laissez conduire quelqu'un qui ne boit pas.
+125|Vérifiez l'état de la route et du col vers le Chili avant de partir vers la cordillère.
+126|Grèves, coupures de route et état du col vers le Chili dans l'actualité du jour.
+127|Aéroport de Mendoza : informations pour les voyageurs
+128|Les vols arrivent à l'aéroport international El Plumerillo (MDZ), à environ 11 kilomètres du Centre.
+129|Pour commander le vin typique de la région
+130|La cave de production de vin que l'on visite
+131|Goûter plusieurs vins lors d'une visite
+132|Le canal d'irrigation sur le côté de la rue
+133|🚌 Comment se déplacer : bus urbains, tramway, bus longue distance et voiture
+134|☀️ Chaleur, soleil et altitude
+135|🕘 Horaires et sieste
+136|Information Touristique
+137|Centre d'information touristique
+138|Informations pour les voyageurs, près de la gare routière.
+139|Unité de police d'assistance aux touristes
+140|Pour signaler un vol ou demander de l'aide en tant que touriste.
+141|Commissariat 1
+142|Commissariat du Centre, pour porter plainte.
+143|Commissariat 3
+144|Commissariat près du Centre.
+145|Police fédérale argentine · Délégation de Mendoza
+146|Délégation de la Police fédérale, dans le Centre.
+147|Hospital Luis C. Lagomaggiore
+148|Hôpital public de la ville.
+149|Hôpital avec service d'urgences. Renseigne-toi sur ton assurance voyage avant d'être pris en charge.
+150|Clínica de Cuyo
+151|Clinique privée près du Centre.
+152|Hospital Pediátrico Alexander Fleming
+153|Hôpital pour enfants, dans le Centre.
+154|Hospital Pediátrico Doctor Humberto Notti
+155|Hôpital public pour enfants.
+156|Chili · Consulat
+157|Italie · Consulat
+158|Uruguay · Consulat
+159|Bolivie · Consulat
+160|Aeropuerto Internacional El Plumerillo (MDZ)
+161|L'aéroport de la ville : de là partent des remises, des taxis et des bus vers le Centre.
+162|Terminal de Ómnibus de Mendoza
+163|Gare routière des bus longue distance, à environ 2 km du Centre.
+164|Balade de places
+165|3 places ou parcs
+166|Explorateur de bodegas
+167|3 bodegas
+168|Verre de Malbec
+169|2 lieux de vin
+170|2 grillades ou cuisine mendocine
+171|Grillades et cuisine mendocine
+172|Amateur de glaces
+173|Une excursion en montagne
+174|Mendocino honoraire
+175|Assurance voyage avec couverture médicale, surtout si tu fais du rafting, de la randonnée ou du ski
+176|Réserver les bodegas à l'avance : presque toutes demandent une réservation
+177|Des vêtements légers pour la chaleur, une veste chaude pour la montagne et pour les soirées
+178|De la crème solaire, un chapeau et une bouteille d'eau
+179|Se procurer la carte de transport pour le bus et le tramway
+180|Retirer des espèces dans le Centre avant de partir pour les bodegas ou la montagne
+181|Consulter la météo et l'état du col vers le Chili avant de voyager dans la cordillère
+182|Si tu vas déguster des vins, décider qui conduit
+183|Les classiques de Mendoza
+184|Cavistes et verres de vin
+185|Soirée à Mendoza
+186|Bodegas de Maipú et Luján de Cuyo
+187|Vallée d'Uco et cordillère
+188|Centre et parc
+189|Bodegas et excursions
+190|C'est la haute saison, avec une chaleur forte et sèche. Il vaut mieux réserver les bodegas et l'hébergement à l'avance.
+191|Fin février ou début mars
+192|Fiesta Nacional de la Vendimia
+193|La plus grande fête de la province, avec défilé, spectacles et l'élection de la reine. Les dates sont confirmées chaque année.
+194|Vendanges
+195|C'est la période de la récolte du raisin : les bodegas sont en pleine activité et les vignobles changent de couleur.
+196|Saison de ski
+197|Les stations de ski de haute montagne ouvrent quand il y a assez de neige : les dates changent chaque année. Les vacances de juillet sont la période la plus chère.
+198|Jour férié national, avec la ville et les bodegas pleines de visiteurs.
+199|Jour férié national, en pleine saison de ski.
+200|Petit commerce où l'on achète de l'eau, des friandises, des cigarettes et des recharges de la carte de transport.
+201|L'établissement où l'on fait le vin, qui accueille aussi des visiteurs et propose des dégustations.
+202|Finca
+203|La parcelle de vignes ou de terres agricoles.
+204|Le canal d'irrigation qui longe les rues de la ville.
+205|Zonda
+206|Vent chaud et sec qui descend de la cordillère, surtout en hiver.
+207|Appelle le 911 ou le 107 pour une ambulance. La ville compte des hôpitaux publics et plusieurs cliniques privées.
+208|Chaleur et altitude
+209|En été la chaleur est forte et en montagne l'altitude fatigue : bois de l'eau et va doucement.
+210|Le soleil brûle, même en montagne avec de la neige : mets de la crème solaire et des lunettes.
+211|Très recommandé, surtout pour les activités d'aventure : sans couverture, les soins privés coûtent cher.
+212|La place principale de la ville, entourée de rues bordées d'arbres, avec un marché d'artisanat le week-end et l'office de tourisme sur un côté.
+213|C'est le meilleur point de départ pour parcourir le Centre à pied.
+214|L'une des quatre places qui entourent l'Independencia, décorée de carreaux de faïence et de fresques qui racontent l'histoire de l'Espagne et de la région.
+215|Pour photographier les carreaux ; l'après-midi il y a de l'ombre.
+216|Place tranquille à quelques rues de l'Independencia, avec une fontaine et des bancs à l'ombre.
+217|Pour se reposer de la chaleur entre deux visites.
+218|Place avec le monument au général San Martín, qui a traversé les Andes depuis Mendoza.
+219|Elle est à quelques rues de l'Independencia : ajoute-la à ta balade.
+220|Place à l'endroit où fut fondée la ville d'origine, avec des vestiges de l'ancien cabildo.
+221|Se combine avec le Museo del Área Fundacional, juste à côté.
+222|Immense parc avec lac, roseraies, clubs d'aviron et le Cerro de la Gloria ; c'est la promenade préférée des Mendocinos.
+223|On peut louer un vélo pour le parcourir ; apporte de l'eau et de la crème solaire.
+224|Les grilles de l'entrée principale du parc, au bout de l'avenida Emilio Civit.
+225|Il sert de point de rendez-vous avant de se promener dans le parc.
+226|Fontaine monumentale dans le parc, avec des sculptures qui représentent les continents.
+227|Elle est sur le chemin du lac du parc.
+228|Colline couronnée par un monument à l'Armée des Andes, avec une vue dégagée sur la ville et la cordillère.
+229|Monte par beau temps et emporte de l'eau : la montée est longue.
+230|Musée de site sur la fondation de Mendoza, avec des vestiges de l'ancienne ville détruite par le tremblement de terre de 1861.
+231|Il se trouve sur la place Pedro del Castillo ; on la visite en une heure.
+232|Musée d'histoire régionale dans une grande maison ancienne du Centre, avec des objets de l'époque coloniale et de l'indépendance.
+233|Pour une courte visite si la journée est très chaude.
+234|Musée d'art moderne dans un sous-sol de la Plaza Independencia, avec des expositions d'artistes de Mendoza et d'Argentine.
+235|Elle est à deux pas de la place : idéale pour un moment à l'ombre.
+236|Musée du parc avec des fossiles, des minéraux et des pièces des peuples autochtones de la région.
+237|Il se combine bien avec une balade dans le parc.
+238|Mémorial sur le drapeau de l'Armée des Andes, que San Martín prépara à Mendoza avant de traverser la cordillère.
+239|Pour comprendre pourquoi la ville est si liée à San Martín.
+240|Musée consacré à la vie et à la campagne libératrice de San Martín.
+241|Elle se visite vite ; elle sert d'introduction à l'histoire locale.
+242|Collection de tableaux sur San Martín et l'épopée libératrice.
+243|Elle se combine avec le musée San Martín.
+244|Centre d'art contemporain avec des expositions qui changent au fil de l'année.
+245|Consulte la programmation des expositions avant d'y aller.
+246|Musée consacré à l'œuvre du peintre mendocin Carlos Alonso.
+247|C'est une courte visite, près des bars de l'Arístides.
+248|Pont naturel de roche au-dessus du río Las Cuevas, aux couleurs jaunes et orangées dues aux minéraux des eaux thermales.
+249|On la visite lors d'une excursion d'une journée sur la route du Chili ; apporte une veste.
+250|Monument au sommet du col vers le Chili, à la frontière entre les deux pays, avec de larges vues sur la cordillère.
+251|La route de montagne peut fermer à cause de la neige : renseigne-toi avant d'y aller.
+252|Belvédère sur la face sud de l'Aconcagua, le plus haut sommet des Amériques.
+253|Elle permet de voir la montagne sans l'escalader ; apporte une veste.
+254|Lac artificiel entre les montagnes, avec des belvédères et des sports nautiques, à environ 50 kilomètres de la ville.
+255|C'est un arrêt facile sur la route de la haute montagne.
+256|Restaurant classique et familial du Centre, de cuisine traditionnelle et de bonnes viandes.
+257|Pour déjeuner ou dîner sans se presser ; réserve le week-end.
+258|Parrilla dans la rue piétonne, avec des viandes cuites à la braise et du vin de Mendoza.
+259|Commande une portion à partager si vous êtes deux.
+260|Parrilla de la rue piétonne avec des viandes et des morceaux cuits à la braise.
+261|Pour un dîner avec du vin de la région.
+262|Restaurant de viandes et de plats de la cuisine argentine sur l'avenida Las Heras.
+263|Pour un dîner sans chichis.
+264|Parrilla de quartier avec des morceaux cuits à la braise et un menu varié.
+265|Le week-end elle est pleine : arrive tôt pour l'horaire local.
+266|Parrilla sur l'avenida Belgrano, avec des viandes et des accompagnements.
+267|Précise la cuisson de la viande : elle est souvent servie bien cuite si tu ne dis rien.
+268|Restaurant de cuisine régionale avec des viandes, des empanadas et des vins locaux.
+269|Goûte les empanadas mendocines.
+270|cuisine régionale
+271|Restaurant de milanesas en différentes versions dans la rue des bars et des restaurants.
+272|Restaurant simple du Centre avec une cuisine maison et un menu du jour.
+273|Pour un déjeuner rapide et économique.
+274|Restaurant de cuisine maison et de plats rapides (minutas).
+275|Pour déjeuner sans trop dépenser.
+276|Parrilla de quartier avec des viandes et des plats au four.
+277|C'est une option sans touristes, à quelques rues du Centre.
+278|Restaurant de viandes avec vue sur la ville et la cordillère, fréquenté par les habitants et les touristes.
+279|Mieux vaut réserver pour dîner avec vue.
+280|Restaurant élégant de la calle Arístides, avec une carte de viandes et de salades.
+281|Réservez pour dîner ; la cuisine ouvre tard.
+282|Restaurant du cuisinier Francis Mallmann dans une cave historique, avec des viandes et des produits locaux.
+283|Réservez à l'avance ; c'est l'un des restaurants les plus recherchés de la ville.
+284|Restaurant d'une cave boutique à Maipú, avec une cuisine d'auteur au milieu des vignes.
+285|On réserve à l'avance ; c'est pour un long repas.
+286|Restaurant italien d'un hôtel de luxe du centre.
+287|C'est un dîner pour une occasion spéciale.
+288|Restaurant et caviste de la rue piétonne, avec une cuisine d'auteur et une sélection de vins.
+289|Demandez un verre du vin qu'on vous recommande.
+290|Restaurant et bar à vins avec une carte de plats et de verres de la région.
+291|Pour un dîner avec dégustation de vins.
+292|Restaurant de cuisine italienne de quartier, avec des pâtes maison.
+293|Les pâtes se partagent bien.
+294|Trattoria avec pâtes et pizzas sur l'avenida Juan B. Justo.
+295|Pour un dîner décontracté.
+296|Trattoria de cuisine italienne, à quelques rues de la gare routière.
+297|C'est loin du centre : mieux vaut prendre un taxi.
+298|Restaurant de sushi sur l'avenida Belgrano.
+299|Pour changer après plusieurs jours de viande.
+300|Restaurant de cuisine chinoise de quartier.
+301|Pour un dîner économique.
+302|Bistrot de cuisine méditerranéenne et plats de saison.
+303|Restaurant de pâtes et de cuisine italienne près du centre.
+304|Restaurant et épicerie de la rue piétonne, avec des plats à partager.
+305|Pour grignoter des tapas dans la rue piétonne.
+306|Café de la rue piétonne pour le petit-déjeuner ou le goûter.
+307|Pour une pause loin de la chaleur.
+308|Café du centre, l'un des classiques pour prendre un verre en milieu d'après-midi.
+309|L'après-midi, c'est un bon endroit pour attendre que la chaleur baisse.
+310|Glacier traditionnel de Mendoza, avec plusieurs succursales.
+311|Goûtez les parfums aux fruits de la région.
+312|Glacier traditionnel de la ville.
+313|Les glaces se dégustent sur une place.
+314|Café et glacier du centre.
+315|Glacier de la calle España.
+316|Pour emporter une glace jusqu'à la place.
+317|Café-bar de quartier avec des plats simples et des boissons.
+318|Pour un café ou une bière.
+319|Brasserie artisanale de la calle Arístides, avec plusieurs bières maison.
+320|Demandez un échantillon pour en goûter plusieurs.
+321|Bar de la calle Arístides avec musique et cocktails.
+322|Pub du centre, avec des bières et de la musique.
+323|Pour prendre un verre avant le dîner.
+324|Bar du centre avec cocktails et musique.
+325|Pour une sortie décontractée.
+326|Bar de style espagnol, avec des tapas et des cocktails.
+327|Pour commencer la soirée avec quelque chose à grignoter.
+328|Café-bar à l'ambiance détendue.
+329|Pour prendre un verre sans se presser.
+330|Petit bar bon marché à l'ambiance jeune.
+331|Bar à tacos et cocktails sur l'avenida Mitre.
+332|Pour manger un morceau rapidement le soir.
+333|Bar de la calle Arístides à l'ambiance jeune.
+334|Pour commencer la soirée avec des cocktails.
+335|Cavistes et bars à vin
+336|Caviste avec des verres et des planches pour goûter les vins de la région.
+337|Demandez un verre de Malbec de la région.
+338|Caviste avec des vins au verre et une planche de charcuterie.
+339|Pour découvrir plusieurs vins avant d'acheter.
+340|Caviste du centre avec une sélection de vins locaux.
+341|Demandez conseil pour en choisir un à emporter.
+342|Coin du centre dédié au tango, à côté de la place de la zone fondatrice.
+343|Pour une courte halte pendant la balade.
+344|Boîtes de nuit et casinos
+345|Boîte de nuit du centre avec musique et danse jusqu'au petit matin.
+346|On sort tard : ça commence à se remplir après une heure du matin.
+347|Boîte de nuit du centre avec de la musique électronique.
+348|Il faut apporter une pièce d'identité.
+349|Discothèque du centre à l'ambiance jeune.
+350|Apportez une pièce d'identité et réfléchissez à comment rentrer.
+351|Casino provincial avec machines et tables de jeu.
+352|Entrez avec une pièce d'identité et fixez-vous une limite de dépense.
+353|Casino d'un hôtel de luxe du centre, avec tables, machines et spectacles.
+354|Casino de l'hôtel Park Hyatt, avec tables et machines.
+355|C'est un casino d'hôtel : une tenue un peu plus soignée est de mise.
+356|Caves de Maipú
+357|Cave traditionnelle de Maipú, l'une des plus anciennes de la zone, avec visite guidée et dégustation.
+358|Presque toutes les visites demandent une réservation préalable.
+359|Cave familiale de Maipú, l'une des plus anciennes de la province, avec visite et dégustation.
+360|On y va à vélo depuis les caves voisines.
+361|Cave moderne de Maipú qui produit aussi des vins mousseux.
+362|Cave de Maipú avec visite et dégustation de vins bio.
+363|Demandez qu'on vous explique comment ils travaillent la vigne.
+364|Cave de Maipú avec visite guidée.
+365|Peut se combiner avec les autres caves de la zone.
+366|Musée de voitures anciennes de collection, à Maipú.
+367|C'est une halte différente sur le circuit des caves.
+368|Caves de Luján de Cuyo
+369|Cave de tradition avec visite guidée au milieu des vignes de Luján de Cuyo.
+370|Cave historique de Luján de Cuyo, avec visite des chais.
+371|Demandez la visite avec dégustation de plusieurs vins.
+372|Cave de Luján de Cuyo avec visite et dégustation.
+373|Petite cave de Luján de Cuyo, avec visite personnalisée.
+374|Réservez à l'avance : elle reçoit de petits groupes.
+375|Cave célèbre de Luján de Cuyo, l'une des plus connues d'Argentine, avec un bâtiment en forme de pyramide.
+376|On visite sur réservation et c'est souvent l'une des plus chères.
+377|Cave de Luján de Cuyo avec visite guidée et dégustation.
+378|Cave de Luján de Cuyo, avec peu de visites par jour.
+379|Cave de Luján de Cuyo avec déjeuner accords mets et vins au milieu des vignes.
+380|Réservez le déjeuner à l'avance.
+381|Cave moderne de Luján de Cuyo, avec vue sur la cordillère.
+382|Cave de Luján de Cuyo de vins haut de gamme.
+383|Cave de Luján de Cuyo, connue pour son Malbec.
+384|Cave de vins haut de gamme de Luján de Cuyo, avec visites sur réservation uniquement.
+385|Caves de la Vallée d'Uco
+386|Cave de la Vallée d'Uco avec galerie d'art, restaurant et vue sur la cordillère.
+387|On la visite sur réservation lors d'une excursion d'une journée.
+388|Cave de la Vallée d'Uco, avec des vignes d'altitude et vue sur la cordillère.
+389|Cave de la Vallée d'Uco avec visite et dégustation.
+390|On y va en excursion organisée ou en voiture.
+391|Cave et domaine de la Vallée d'Uco, avec restaurant.
+392|Cave familiale de la Vallée d'Uco, avec visite et dégustation.
+393|Cave de la Vallée d'Uco, d'une maison de vins italienne.
+394|Cave de la Vallée d'Uco, issue d'un projet familial.
+395|Visites et dégustations
+396|Agence qui organise des tournées de caves avec un guide spécialisé.
+397|Location de vélos pour parcourir les caves de Maipú par vous-même.
+398|Apportez de l'eau et de la crème solaire ; le circuit est plat.
+399|Petite cave avec visite, dégustation et parcours de son élaboration.
+400|Musée du vin au centre, pour découvrir l'histoire de la viticulture de la province.
+401|Pour commencer avant de visiter les caves.
+402|Caviste avec dégustations de vins de Mendoza.
+403|Pour découvrir plusieurs vins sans quitter la ville.
+404|Agence d'activités de montagne à Potrerillos, avec rafting, trekking et balades à cheval.
+405|Demandez quelle activité convient selon la saison.
+406|Complexe de sources thermales à une heure de la ville, avec des bassins en plein air entre les montagnes.
+407|Apportez une serviette et des tongs ; le week-end, c'est bondé.
+408|Belvédère sur le barrage de Potrerillos et le lac, à environ 50 kilomètres de la ville.
+409|C'est une halte facile sur la route de montagne.
+410|Village de montagne au bord du lac, base des activités d'aventure de la zone.
+411|On y va en voiture, en excursion organisée ou en bus longue distance.
+412|Belvédère et sentier dans la gorge, sur la route de Cacheuta.
+413|On la visite lors de la même excursion que les thermes.
+414|Colline de la précordillère près de Cacheuta, avec des sentiers de montagne.
+415|Renseignez-vous sur l'état du sentier avant de partir et apportez de l'eau.
+416|Col de montagne vers le Chili, par une route sinueuse aux paysages de cordillère.
+417|Le col peut fermer à cause de la neige : renseignez-vous avant.
+418|Parc où se trouve l'Aconcagua, avec de courts sentiers jusqu'à la lagune de Horcones.
+419|Pour certains sentiers, il faut obtenir un permis à l'entrée.
+420|Station de ski de haute montagne, l'une des plus proches de la ville.
+421|En été, on peut faire des balades en remontées mécaniques et du trekking.
+422|Village de la vallée d'Uco au pied du volcan, entouré de vignobles et de vergers.
+423|À combiner avec une visite des bodegas de la région.
+424|Hôtel et restaurant au milieu des vignobles de la vallée d'Uco, avec vue sur la cordillère.
+425|Réservez si vous venez déjeuner.
+426|Colline proche de la ville, avec un sentier d'une demi-journée et de belles vues sur les sierras et la ville.
+427|C'est une randonnée d'une demi-journée que l'on fait par ses propres moyens.
+428|Cascade dans la précordillère, près de Potrerillos.
+429|Renseignez-vous sur l'état de la route avant d'y aller.
+430|Auberge de jeunesse bien notée, à l'ambiance tranquille et conviviale.
+431|En été, réservez à l'avance.
+432|Auberge avec réduction pour les membres de Hostelling International.
+433|Pour les voyageurs qui voyagent seuls.
+434|Auberge de jeunesse à huit pâtés de maisons de la Plaza Independencia.
+435|Pour économiser et aller au centre à pied.
+436|Auberge de jeunesse située en face de la place principale.
+437|Pour être en plein centre.
+438|Auberge de jeunesse du centre à l'ambiance sociale.
+439|Pour rencontrer du monde.
+440|Auberge de jeunesse à l'ambiance détendue dans le centre.
+441|Pour économiser.
+442|Auberge de jeunesse du centre.
+443|Auberge de jeunesse du réseau international, confortable et bien équipée.
+444|Hôtel économique du centre, aux petites chambres.
+445|Pour une courte nuit.
+446|Hôtel du centre, aux chambres simples.
+447|Pour un court séjour.
+448|Hôtel du centre-ville.
+449|Pour être près des places.
+450|Hôtel du centre, de catégorie moyenne.
+451|Hôtel de chaîne dans le centre, de catégorie moyenne supérieure.
+452|Hôtel classique du centre, de catégorie moyenne supérieure.
+453|Hôtel de chaîne moderne près de la place principale.
+454|Hôtel de charme dans l'un des quartiers les plus élégants de la ville.
+455|Pour un séjour plus calme.
+456|Hôtels de luxe et lodges
+457|Hôtel de luxe dans le centre, avec spa et restaurants.
+458|Réservez à l'avance ; c'est l'un des plus demandés.
+459|Hôtel de luxe dans le centre, avec casino et piscine.
+460|Lodge de luxe au milieu des vignobles de Luján de Cuyo, avec peu de chambres.
+461|Réservez très longtemps à l'avance.
+462|Hôtel de charme d'une bodega de Maipú, avec restaurant.
+463|Appart'hôtels et appartements
+464|Appart'hôtel design dans le centre.
+465|Pour des séjours de plusieurs jours.
+466|Appart'hôtel dans le centre.
+467|Appart'hôtel du centre.
+468|Suites dans le centre.
+469|Marchés et balades shopping
+470|Marché couvert du centre, avec des stands de fruits secs, d'olives, de charcuterie et de produits régionaux.
+471|Pour acheter des fruits secs et des olives de la région.
+472|Marché populaire avec des vêtements, des articles en cuir et des objets d'occasion.
+473|Il vaut la peine de marchander poliment.
+474|Rue commerçante du centre, avec des boutiques de vêtements et de chaussures.
+475|À parcourir en fin d'après-midi.
+476|Rue commerçante du centre avec des boutiques de vêtements et de cadeaux.
+477|À parcourir à pied.
+478|Galerie commerciale à côté de la place principale.
+479|Pour acheter un cadeau près de la place.
+480|Vins et produits régionaux
+481|Marché de produits régionaux : douceurs, olives, conserves et huile d'olive.
+482|Pour rapporter des cadeaux de la région.
+483|Caviste avec des vins de la province et d'autres régions.
+484|Demandez des conseils pour offrir en cadeau.
+485|Caviste avec des vins de petites bodegas.
+486|Pour acheter des vins que l'on ne trouve pas partout.
+487|Caviste du centre avec des vins de la province.
+488|Pour rapporter une bouteille de la région.
+489|Boutique de vins de la vallée d'Uco, pour goûter et acheter des vins de petites bodegas.
+490|Boutique de produits naturels et de fruits secs.
+491|Pour emporter des fruits secs en voyage.
+492|fruits secs
+493|Chocolaterie du centre avec des bonbons au chocolat et des cadeaux.
+494|Pour rapporter un cadeau gourmand.
+495|Kiosque de quartier pour l'eau, les friandises et les boissons.
+496|Kiosque de quartier pour l'eau et les friandises.
+497|Kiosque avec des friandises, des cigarettes et des boissons.
+498|Kiosque de quartier dans le centre.
+499|Épicerie de quartier, pour acheter des provisions et des boissons.
+500|Épicerie et libre-service de quartier.
+501|Pour acheter quelque chose pour l'hôtel.
+502|Libre-service du centre, pour l'eau et de quoi manger rapidement.
+503|Libre-service d'une chaîne, pour des courses rapides.
+504|Pour acheter de l'eau et à manger.
+505|Supermarché du centre, d'une chaîne locale.
+506|Pour faire des courses avant une excursion.
+507|Supermarché sur la rue Arístides, près des bars et des auberges de jeunesse.
+508|Pour acheter l'essentiel.
+509|Supermarché du centre.
+510|Supermarché sur l'avenue Colón.
+511|Pour faire des courses avant de partir.
+512|Supermarché d'une grande chaîne, avec de la nourriture, des boissons et des produits d'entretien.
+513|Pour faire des courses dans le quartier de San Juan.
+514|Sports et aventure
+515|Descente en raft sur le río Mendoza, à environ 50 kilomètres de la ville, avec différents niveaux de difficulté.
+516|Renseignez-vous sur la saison : cela dépend du débit de la rivière.
+517|Balades à cheval dans la précordillère avec des guides, organisées depuis le centre.
+518|On peut réserver depuis l'hôtel.
+519|Expéditions de plusieurs jours à l'Aconcagua, le plus haut sommet d'Amérique, organisées par des agences agréées.
+520|Choisissez des agences expérimentées et bien équipées.
+521|Remontées mécaniques de la station de ski de Penitentes, en service l'hiver.
+522|Réservez l'équipement et le forfait à l'avance.
+523|Petite station de ski, conçue pour les débutants.
+524|Idéal pour débuter en ski.
+525|Stade de football du parc, accueillant des matchs et des concerts.
+526|Consultez le programme des matchs et des événements.
+527|Stade du club de football Independiente Rivadavia.
+528|Consultez le calendrier pour assister à un match.
+529|Stade du club Gimnasia y Esgrima de Mendoza.
+530|Refuge de montagne dans la précordillère de Potrerillos, pour des excursions à pied.
+531|Renseignez-vous sur l'état du sentier et emportez des vêtements chauds et de l'eau.
+532|Camping en haute montagne, près de Penitentes, pour passer la nuit avant une excursion.
+533|Emportez des vêtements chauds : il fait très froid la nuit.
+534|Stade de football de Mendoza, accueillant les matchs locaux.
+535|Théâtre historique du centre, avec des spectacles de musique, de théâtre et de danse.
+536|Consultez la programmation avant de passer.
+537|Théâtre du centre avec des spectacles et des concerts.
+538|Théâtre avec des pièces et des spectacles.
+539|Centre culturel avec des activités gratuites.
+540|Consultez l'agenda des activités.
+541|Cinéma à plusieurs salles dans le centre.
+542|Pour un plan les jours de pluie.
+543|Salle couverte pour de grands concerts et spectacles.
+544|Consultez la programmation des spectacles.
+545|Musée de motos anciennes, pour les passionnés de mécanique.
+546|Visite courte.
+547|Musée du chemin de fer avec des trains et des objets d'époque.
+548|Aquarium municipal avec des poissons d'eau douce et d'eau de mer.
+549|Une courte sortie pour les enfants.
+550|Manège dans le parc, pour les plus petits.
+551|À ajouter à une balade dans le parc.
+552|Place avec des jeux pour les enfants.
+553|Pour que les enfants jouent un moment.
+554|Parc avec des jeux et des espaces verts.
+555|Pour passer un après-midi en famille.
+556|Balades sans payer d'entrée. Touchez chaque étape pour voir le détail.
+557|Plans courts et à l'abri. Touchez chaque étape pour voir le détail.
+558|Parque San Martín et Arístides ·
+559|Luján de Cuyo ·
+560|Vallée d'Uco ·
+561|Caves à vin et boîtes de nuit
+562|Gare routière
+563|Bandera de los Andes 2603
+564|Juan y Mateo Clark 404
+565|À environ 11 km du centre-ville
+566|Acceso Este et Costanera, Guaymallén
+567|C'est le réseau de bus de la ville. On paie avec une carte rechargeable, pas en espèces.
+568|On dîne très tard : les cuisines ouvrent le soir et les restaurants se remplissent tard dans la nuit. Le week-end, encore plus tard.
+569|Il se remplit tard, au petit matin.
+570|On sort tard : il commence à se remplir tard dans la nuit.
+571|Renseignez-vous sur la saison et l'état des remontées avant d'y aller.
+572|Remontées mécaniques de la station de ski de Penitentes.
+573|Renseignez-vous sur la saison avant d'y aller.
+574|Stade de football de Mendoza.
+575|Consulte le calendrier des matchs.
+576|Visites, musées et dégustations
+577|Information au terminal
+578|Shopping et marchés
+579|Jour 1 · matin
+580|Jour 1 · après-midi
+581|Jour 1 · soir
+582|Jour 2 · matin
+583|Jour 2 · après-midi
+584|Jour 3 · matin
+585|Jour 3 · après-midi
+586|Balades sans payer l'entrée.
+587|Avec des enfants ou sous la pluie
+588|Aéroport, gare routière et Centre
+589|Aéroport
+590|Vers le Centre
+591|Vélo
+592|Bus longue distance
+593|Gare routière
+594|Location de voiture
+595|Urgences (police, ambulance, pompiers)
+596|Urgences médicales (ambulance)
+597|Police
+598|Vols à l'arraché
+599|Peso argentin (ARS). Les prix changent très souvent : vérifiez le taux de change et les moyens de paiement du moment avant de voyager.
+600|Distributeurs
+601|Au restaurant, on laisse généralement environ dix pour cent si le service était bon.
+602|Bodegas
+603|Été
+604|Automne
+605|Hiver
+606|Printemps
+607|220 V avec des prises à deux broches rondes ou à trois broches en V ; apportez un adaptateur si vous venez d'un autre pays.
+608|Il y a du wifi dans les hôtels et les bars. Pour avoir des données partout, le plus simple est une puce locale ou une eSIM.
+609|Information touristique
+610|Altitude
+611|C'est une coutume locale et il se partage : si on vous en offre, vous buvez et vous rendez le maté à celui qui sert.
+612|Ex. : Aerolíneas Argentinas, Flybondi, JetSMART...
+613|pesos argentins
+614|Site officiel de l'aéroport
+615|Si votre téléphone accepte l'eSIM, vous pouvez l'activer avant de partir : c'est le plus pratique.
+616|La monnaie est le peso argentin. Vérifiez le taux de change et les moyens de paiement du moment avant de voyager.
+617|Les kiosques et les petits commerces préfèrent souvent les espèces.
+618|Préparez-vous à vous déplacer
+619|Hertz
+620|Avis
+621|Europcar
+622|Prends des photos de la voiture avant de partir : si elle a des bosses, fais-les noter dans le contrat.
+623|Cartes et itinéraires en voiture, à pied et en bus.
+624|Quel bus prendre, avec les horaires en direct.
+625|Pour communiquer
+626|Pour payer
+627|Pour traduire
+628|Pour parler avec ceux qui ne parlent pas votre langue : traduit ce que vous dites, les textes et les panneaux avec l'appareil photo.
+629|⭐ À ne pas manquer cette semaine. Pour d'autres idées, renseignez-vous à l'office de tourisme ou auprès de votre voyagiste : confirmez avant d'y aller.
+630|Pour demander le prix avant d'acheter
+631|La petite boutique où l'on achète de l'eau et des friandises
+632|Le bus urbain
+633|Pour demander l'addition
+634|Pour demander si on accepte la carte
+635|Pour demander son chemin
+636|🛬 Comment sortir de l'aéroport et rejoindre ton hôtel
+637|Hôpitaux et cliniques
+638|Consulats
+639|Aéroport et terminaux
+640|Bureau d'information pour les voyageurs, dans le Centre.
+641|Démarches et aide consulaire.
+642|Pérou · Consulat général
+643|Allemagne · Consulat honoraire
+644|Consulat honoraire : aide consulaire limitée.
+645|Colombie · Ambassade à Buenos Aires
+646|Elle se trouve à Buenos Aires : on y va en avion. Aide à ses ressortissants : passeports et documents.
+647|Mexique · Ambassade à Buenos Aires
+648|États-Unis · Ambassade à Buenos Aires
+649|Les pharmacies ouvertes, sur la carte.
+650|Places et parcs
+651|Musées et ville
+652|2 glaciers
+653|Explorateur de zones
+654|Lieux dans 3 zones différentes
+655|Pièce d'identité ou passeport en cours de validité, et une copie sur le téléphone
+656|Grillades
+657|Excursions d'une journée
+658|Décembre à février
+659|Saison d'été
+660|Mars et avril
+661|Juin à septembre
+662|Mars ou avril
+663|Semaine sainte
+664|1er janvier
+665|Nouvel An
+666|Jour férié national : de nombreux commerces et services fonctionnent différemment.
+667|25 mai
+668|Jour férié national.
+669|9 juillet
+670|Fête de l'Indépendance
+671|25 décembre
+672|Noël
+673|Mots argentins que vous allez voir
+674|Autoservicio
+675|Épicerie ou supérette de quartier, ouverte tard.
+676|Le bus urbain.
+677|Peso argentin (ARS)
+678|La monnaie du pays : vérifiez le taux de change du moment avant de changer.
+679|Soleil
+680|Le guide ne comprend que des lieux qui existent et se visitent, tirés de guides de voyage et de cartes ouvertes.
+681|Les plats sont copieux : partagez.
+682|Réservez pour le week-end.
+683|Pour un dîner tranquille.
+684|Cafés et glaciers
+685|Pour une glace après une balade.
+686|Bars et brasseries artisanales
+687|Pour une bière sans trop dépenser.
+688|Visite sur réservation.
+689|Réserve à l'avance.
+690|Réservez avant d'y aller.
+691|Réservez à l'avance.
+692|En été, réservez à l'avance.
+693|Auberges de jeunesse et maisons d'hôtes
+694|Hôtels
+695|Réservez en été.
+696|Pour une course rapide.
+697|Pour l'eau et les friandises.
+698|Pour les grosses courses.
+699|Musées et spectacles
+700|Consultez la programmation.
+701|Pour y aller avec des enfants.
+702|Activités avec des enfants

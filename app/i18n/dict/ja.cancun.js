@@ -164,7 +164,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Una torre con mirador giratorio para ver la laguna y el mar.": "ラグーンと海を眺められる回転展望台のあるタワー。",
 "Esculturas bajo el mar que se visitan buceando, con snorkel o en bote.": "ダイビング、シュノーケリング、ボートで訪れる海中彫刻。",
 "Se contrata con un centro de buceo habilitado.": "認可されたダイビングセンターで申し込みます。",
-"Plazas y parques": "広場と公園",
 "La plaza del centro, con puestos de comida, juegos y gente local.": "屋台や遊具があり、地元の人が集まる中心街の広場。",
 "El ambiente es mejor al atardecer y los fines de semana.": "夕暮れ時と週末が一番にぎわいます。",
 "Un parque de selva dentro de la ciudad, con senderos y coatíes.": "市内にあるジャングルの公園で、遊歩道があり、ハナグマがいます。",

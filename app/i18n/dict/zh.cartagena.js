@@ -549,7 +549,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "En enero hay un festival de música clásica que usa teatros, iglesias y plazas.": "一月有古典音乐节，在剧院、教堂和广场举行。",
 "Algunas funciones se agotan pronto.": "部分场次很快售罄。",
 "Bar de barrio en Getsemaní, de los que sirven en la vereda.": "Getsemaní 的街坊酒吧，在人行道上供应酒水。",
-"Para una cerveza sin gastar mucho.": "花不多的钱喝杯啤酒。",
 "Bar sencillo en el corazón de Getsemaní.": "Getsemaní 中心的朴素酒吧。",
 "Combinalo con la plaza de la Trinidad.": "可与 Trinidad 广场一起游览。",
 "Playa larga junto al pueblo de pescadores, cerca del aeropuerto.": "渔村旁的长沙滩，靠近机场。",

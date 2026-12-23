@@ -1914,3 +1914,42 @@
   }
 }
 :root[data-ciudad="bariloche"] { font-synthesis: none; }
+
+/* Mendoza (tarjeta #433): el borravino del Malbec, la tierra rojiza de los viñedos y la cordillera nevada al atardecer. */
+:root[data-ciudad="mendoza"] {
+  --accent: #7b2d5e;
+  --accent-ink: #ffffff;
+  --bg: #faf5f7;
+  --brand: #3a0f2a;
+  --hero-bg: linear-gradient(170deg, #260a1d 0%, #561641 48%, #82284f 78%, #9a4535 100%);
+  --hero-glow: radial-gradient(circle, rgba(255, 220, 200, .34), rgba(255, 220, 200, 0) 66%);
+  --hero-motif: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 40 40' fill='none' stroke='%23fff' stroke-width='2'%3E%3Ccircle cx='12' cy='12' r='5'/%3E%3Ccircle cx='24' cy='12' r='5'/%3E%3Ccircle cx='18' cy='22' r='5'/%3E%3Cpath d='M18 27v8M18 35q6 0 9-5'/%3E%3C/svg%3E");
+  --hero-motif-op: .08;
+  --hero-motif-size: 40px 40px;
+  --hero-shadow: rgba(58, 15, 42, .3);
+  --ink: #2a1520;
+  --ink-2: #4e3441;
+  --ink-3: #6e5460;
+  --line: #ead9e1;
+  --radius: 14px;
+  --shadow: 0 6px 18px rgba(58, 15, 42, .12);
+  --sun: #d98a6c;
+  --sun-ink: #3a160c;
+  --surface: #ffffff;
+  --surface-2: #f4e8ee;
+}
+@media (prefers-color-scheme: dark) {
+  :root[data-ciudad="mendoza"] {
+    --accent: #e7a1c6;
+    --accent-ink: #2e0f21;
+    --bg: #160b11;
+    --brand: #0c0509;
+    --ink: #f5e9ef;
+    --ink-2: #d6c0cb;
+    --ink-3: #ab929f;
+    --line: #36212c;
+    --surface: #21121a;
+    --surface-2: #301c27;
+  }
+}
+:root[data-ciudad="mendoza"] { font-synthesis: none; }

@@ -352,7 +352,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Café en Punta Cana Village.": "Café à Punta Cana Village.",
 "Para el desayuno o una merienda.": "Pour le petit-déjeuner ou le goûter.",
 "Heladería en Punta Cana Village.": "Glacier à Punta Cana Village.",
-"Para un helado después de caminar.": "Pour une glace après une balade.",
 "Panadería y pastelería en Cap Cana.": "Boulangerie-pâtisserie à Cap Cana.",
 "Para llevar pan o dulces.": "Pour emporter du pain ou des douceurs.",
 "Pastelería de tortas en Punta Cana Village.": "Pâtisserie de gâteaux à Punta Cana Village.",

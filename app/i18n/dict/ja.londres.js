@@ -535,7 +535,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Cocina vegana elegante en una calle tranquila de Chelsea, ideal después de Harrods o de los museos.": "チェルシーの静かな通りにある上品なヴィーガン料理。ハロッズや博物館のあとにぴったり。",
 "Tiene mesas afuera, en una calle peatonal.": "歩行者通りに屋外席がある。",
 "Cocina china toda vegana: fideos, empanaditas al vapor y platos picantes con tofu y verduras.": "すべてヴィーガンの中華料理。麺、蒸し餃子、豆腐と野菜の辛い料理。",
-"Los platos son grandes: compartí.": "量が多いのでシェアしよう。",
 "Un pub reconstruido después del Gran Incendio de 1666, con salas oscuras de madera donde tomaban Dickens y Mark Twain.": "1666年のロンドン大火後に再建されたパブ。ディケンズやマーク・トウェインが飲んだ、薄暗い木の部屋が続く。",
 "Bajá a las bodegas: el pub sigue y sigue hacia abajo.": "地下のセラーへ降りてみよう。どこまでも下へ続いている。",
 "La última posada con galerías de madera de Londres, del siglo XVII, a pasos del Borough Market.": "ロンドンに残る最後の回廊付きの宿屋（17世紀）。バラ・マーケットのすぐ近く。",

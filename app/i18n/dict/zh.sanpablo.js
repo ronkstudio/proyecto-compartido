@@ -606,7 +606,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Uno de los mejores y más importantes circuitos del mundo, sede del Gran Premio de Brasil.": "世界上最好、最重要的赛道之一,是巴西大奖赛的举办地。",
 "Fijate en el calendario de carreras.": "请查看比赛日程。",
 "El único estadio de primera división de la zona, junto a la estación Tietê.": "这一带唯一的甲级联赛球场,紧邻铁特地铁站。",
-"Mirá el calendario de partidos.": "请查看比赛日程。",
 "El club de golf de San Pablo, fundado por inmigrantes británicos, con dieciocho hoyos.": "圣保罗的高尔夫俱乐部,由英国移民创办,有十八个洞。",
 "Se necesita ser socio de un club de golf.": "需要是高尔夫俱乐部的会员。",
 "Un club de aviación general con clases de piloto comercial.": "一家通用航空俱乐部,提供商业飞行员课程。",

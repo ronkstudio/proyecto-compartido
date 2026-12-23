@@ -260,7 +260,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Queda en Homestead: conviene ir en auto.": "位于 Homestead：建议开车前往。",
 "Un claustro medieval traído desde Sacramenia, en Segovia, y vuelto a armar en Miami.": "从塞哥维亚的 Sacramenia 运来、在迈阿密重新组装的中世纪回廊。",
 "Confirmá antes de ir: a veces cierra por eventos.": "出发前请确认：有时会因举办活动而关闭。",
-"españa": "西班牙",
 "El faro de 1825 en la punta sur de Key Biscayne.": "位于 Key Biscayne 南端、建于 1825 年的灯塔。",
 "Está dentro del parque estatal Bill Baggs.": "位于 Bill Baggs 州立公园内。",
 "Una casa de 1891 a orillas de la bahía, que muestra la vieja Florida.": "海湾边一座建于 1891 年的房子，展现昔日的佛罗里达。",

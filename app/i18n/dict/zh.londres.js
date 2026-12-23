@@ -535,7 +535,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Cocina vegana elegante en una calle tranquila de Chelsea, ideal después de Harrods o de los museos.": "切尔西一条安静街道上的精致素食，逛完哈罗德百货或博物馆后来正好。",
 "Tiene mesas afuera, en una calle peatonal.": "步行街上有户外座位。",
 "Cocina china toda vegana: fideos, empanaditas al vapor y platos picantes con tofu y verduras.": "全素中餐：面条、蒸饺，以及用豆腐和蔬菜做的辣菜。",
-"Los platos son grandes: compartí.": "分量很大：一起分着吃。",
 "Un pub reconstruido después del Gran Incendio de 1666, con salas oscuras de madera donde tomaban Dickens y Mark Twain.": "1666年伦敦大火后重建的酒吧，昏暗的木质厅室里，狄更斯和马克·吐温都曾在此饮酒。",
 "Bajá a las bodegas: el pub sigue y sigue hacia abajo.": "下到地窖去看看：酒吧一层一层往下延伸。",
 "La última posada con galerías de madera de Londres, del siglo XVII, a pasos del Borough Market.": "伦敦最后一家带木质回廊的17世纪驿站旅馆，离博罗市场仅几步之遥。",

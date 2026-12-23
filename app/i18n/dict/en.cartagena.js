@@ -549,7 +549,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "En enero hay un festival de música clásica que usa teatros, iglesias y plazas.": "In January there's a classical music festival that uses theaters, churches and squares.",
 "Algunas funciones se agotan pronto.": "Some performances sell out quickly.",
 "Bar de barrio en Getsemaní, de los que sirven en la vereda.": "Neighborhood bar in Getsemaní, the kind that serves on the sidewalk.",
-"Para una cerveza sin gastar mucho.": "For a beer without spending much.",
 "Bar sencillo en el corazón de Getsemaní.": "Simple bar in the heart of Getsemaní.",
 "Combinalo con la plaza de la Trinidad.": "Combine it with Plaza de la Trinidad.",
 "Playa larga junto al pueblo de pescadores, cerca del aeropuerto.": "Long beach next to the fishing village, near the airport.",

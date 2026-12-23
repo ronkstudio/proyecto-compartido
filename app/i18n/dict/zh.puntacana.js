@@ -352,7 +352,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Café en Punta Cana Village.": "咖啡馆，位于 Punta Cana Village。",
 "Para el desayuno o una merienda.": "适合吃早餐或下午茶点。",
 "Heladería en Punta Cana Village.": "冰淇淋店，位于 Punta Cana Village。",
-"Para un helado después de caminar.": "散步之后来个冰淇淋。",
 "Panadería y pastelería en Cap Cana.": "面包糕点店，位于 Cap Cana。",
 "Para llevar pan o dulces.": "可以买面包或甜点带走。",
 "Pastelería de tortas en Punta Cana Village.": "蛋糕店，位于 Punta Cana Village。",
