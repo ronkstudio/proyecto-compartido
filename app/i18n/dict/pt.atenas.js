@@ -59,7 +59,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Al centro hay tarifa fija, distinta de día y de noche. Confirmala antes de subir.": "Para o centro há tarifa fixa, diferente de dia e de noite. Confirme antes de entrar.",
 "Amarillos": "Táxis amarelos",
 "Pedí que usen el reloj. Si te cobran de más, pedí recibo y anotá la patente.": "Peça que usem o taxímetro. Se cobrarem a mais, peça recibo e anote a placa.",
-"Aplicaciones": "Aplicativos",
 "Funcionan Uber y Bolt.": "Uber e Bolt funcionam.",
 "Paseo arqueológico": "Passeio arqueológico",
 "Hay un recorrido peatonal alrededor de la Acrópolis, de Dionysiou Areopagitou a Thiseio.": "Há um percurso de pedestres em volta da Acrópole, de Dionysiou Areopagitou a Thiseio.",

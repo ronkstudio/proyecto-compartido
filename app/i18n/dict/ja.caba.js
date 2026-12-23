@@ -976,7 +976,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Una opción sincera en una zona cara.": "物価の高いエリアで良心的な選択肢。",
 "Es chico: conviene reservar.": "小さい店なので予約がおすすめ。",
 "Sentate afuera un domingo para ver bailar tango.": "日曜は外の席でタンゴのダンスを眺めて。",
-"Pedí una picada para compartir.": "盛り合わせを頼んでシェアしましょう。",
 "Buen descanso después del Museo Histórico Nacional.": "国立歴史博物館のあとのひと休みに。",
 "Probá el sándwich de crudo y queso.": "生ハムとチーズのサンドイッチをぜひ。",
 "Bueno y barato para seguir caminando.": "安くておいしい、街歩きの燃料に。",

@@ -260,7 +260,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Para un día completo: se combina con La Romana y Bayahibe.": "Pour une journée entière : combine-le avec La Romana et Bayahibe.",
 "Parques y acuarios": "Parcs et aquariums",
 "Caminata por el fondo del mar con casco de buceo, sin necesitar certificación.": "Marche sur le fond de la mer avec un casque de plongée, sans avoir besoin de certification.",
-"Reservá con anticipación en temporada alta.": "Réserve à l'avance en haute saison.",
 "Plataforma flotante en el mar donde se nada con delfines entrenados.": "Plateforme flottante en mer où l'on nage avec des dauphins dressés.",
 "Pregunta antes el tiempo exacto de la actividad y qué incluye.": "Demande à l'avance la durée exacte de l'activité et ce qu'elle comprend.",
 "Parque de aventura y naturaleza en la zona de Cap Cana.": "Parc d'aventure et de nature dans la zone de Cap Cana.",

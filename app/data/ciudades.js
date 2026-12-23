@@ -104,5 +104,7 @@ window.GUIA_CIUDADES = [
   { id: "puntadeleste", name: "Punta del Este", country: "Uruguay", flag: "🇺🇾", letra: "Josefin+Sans:wght@600;700",
     files: ["puntadeleste", "puntadeleste-coords", "puntadeleste-extra", "puntadeleste-zones", "puntadeleste-lugares", "puntadeleste-hoy", "puntadeleste-local"] },
   { id: "salvador", name: "Salvador de Bahía", country: "Brasil", flag: "🇧🇷", letra: "Rubik:wght@600;700",
-    files: ["salvador", "salvador-coords", "salvador-extra", "salvador-zones", "salvador-lugares", "salvador-hoy", "salvador-local"] }
+    files: ["salvador", "salvador-coords", "salvador-extra", "salvador-zones", "salvador-lugares", "salvador-hoy", "salvador-local"] },
+  { id: "iguazu", name: "Puerto Iguazú", country: "Argentina", flag: "🇦🇷", letra: "Nunito:wght@700;800",
+    files: ["iguazu", "iguazu-coords", "iguazu-extra", "iguazu-zones", "iguazu-lugares", "iguazu-hoy", "iguazu-local"] }
 ];

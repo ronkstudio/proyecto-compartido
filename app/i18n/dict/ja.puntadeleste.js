@@ -389,7 +389,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Centro comercial de Maldonado.": "Maldonado のショッピングセンター。",
 "Para ir de compras y comer algo.": "買い物をして軽く食事もできます。",
 "Shopping de la zona, con tiendas y cine.": "このエリアのショッピングモールで、店舗と映画館があります。",
-"Para días de lluvia.": "雨の日に。",
 "Tiendas de ropa y marcas": "衣料品店とブランド",
 "Tienda de ropa de montaña.": "アウトドア・登山ウェアの店。",
 "Para abrigo y accesorios.": "防寒着や小物が買えます。",

@@ -331,7 +331,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Puesto de acarajé, clásico de las baianas.": "Acarajé-Stand, ein Klassiker der Baianas.",
 "Mejor para comer en el momento.": "Am besten gleich vor Ort essen.",
 "Restaurante de cocina brasileña local en el centro histórico.": "Restaurant mit lokaler brasilianischer Küche im historischen Zentrum.",
-"Reservá en fin de semana.": "Reserviere am Wochenende.",
 "Restaurante y bar de cocina brasileña y mariscos en el centro histórico.": "Restaurant und Bar mit brasilianischer Küche und Meeresfrüchten im historischen Zentrum.",
 "Para una comida tranquila entre paseos.": "Für eine ruhige Mahlzeit zwischen den Spaziergängen.",
 "Restaurante de cocina regional.": "Restaurant mit regionaler Küche.",

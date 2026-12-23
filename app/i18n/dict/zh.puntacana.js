@@ -260,7 +260,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Para un día completo: se combina con La Romana y Bayahibe.": "适合安排一整天:可以和La Romana、Bayahibe一起游览。",
 "Parques y acuarios": "主题公园与水族馆",
 "Caminata por el fondo del mar con casco de buceo, sin necesitar certificación.": "戴着潜水头盔在海底漫步,不需要潜水证。",
-"Reservá con anticipación en temporada alta.": "旺季请提前预订。",
 "Plataforma flotante en el mar donde se nada con delfines entrenados.": "海上的浮动平台,可以与受过训练的海豚一起游泳。",
 "Pregunta antes el tiempo exacto de la actividad y qué incluye.": "请事先问清活动的具体时长和包含的内容。",
 "Parque de aventura y naturaleza en la zona de Cap Cana.": "位于Cap Cana地区的探险与自然公园。",

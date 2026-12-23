@@ -976,7 +976,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Una opción sincera en una zona cara.": "Uma opção honesta em uma região cara.",
 "Es chico: conviene reservar.": "É pequeno: convém reservar.",
 "Sentate afuera un domingo para ver bailar tango.": "Sente-se do lado de fora em um domingo para ver dançar tango.",
-"Pedí una picada para compartir.": "Peça uma tábua para compartilhar.",
 "Buen descanso después del Museo Histórico Nacional.": "Bom descanso depois do Museu Histórico Nacional.",
 "Probá el sándwich de crudo y queso.": "Prove o sanduíche de presunto cru e queijo.",
 "Bueno y barato para seguir caminando.": "Bom e barato para seguir caminhando.",

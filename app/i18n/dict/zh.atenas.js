@@ -59,7 +59,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Al centro hay tarifa fija, distinta de día y de noche. Confirmala antes de subir.": "到市中心为固定车费，昼夜价格不同。上车前请确认。",
 "Amarillos": "黄色出租车",
 "Pedí que usen el reloj. Si te cobran de más, pedí recibo y anotá la patente.": "请司机打表。如被多收费，请索要收据并记下车牌号。",
-"Aplicaciones": "手机应用",
 "Funcionan Uber y Bolt.": "可以使用Uber和Bolt。",
 "Paseo arqueológico": "考古步道",
 "Hay un recorrido peatonal alrededor de la Acrópolis, de Dionysiou Areopagitou a Thiseio.": "卫城周围有一条步行路线，从Dionysiou Areopagitou街到Thiseio。",

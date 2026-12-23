@@ -492,7 +492,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Para comprar antes de salir.": "Para comprar antes de sair.",
 "Supermercado de una cadena grande, con comida, bebidas y productos de limpieza.": "Supermercado de uma grande rede, com comida, bebidas e produtos de limpeza.",
 "Para comprar en la zona de San Juan.": "Para comprar na região de San Juan.",
-"Deportes y aventura": "Esportes e aventura",
 "Descenso en bote por el río Mendoza, a unos 50 kilómetros de la ciudad, con distintos niveles de dificultad.": "Descida de bote pelo rio Mendoza, a cerca de 50 quilômetros da cidade, com diferentes níveis de dificuldade.",
 "Preguntá por la época: depende del caudal del río.": "Pergunte sobre a época: depende da vazão do rio.",
 "Cabalgatas por la precordillera con guías, organizadas desde el centro.": "Cavalgadas pela pré-cordilheira com guias, organizadas a partir do centro.",

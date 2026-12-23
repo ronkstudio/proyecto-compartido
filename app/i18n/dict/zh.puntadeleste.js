@@ -389,7 +389,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Centro comercial de Maldonado.": "Maldonado 的商业中心。",
 "Para ir de compras y comer algo.": "可以购物，也可以吃点东西。",
 "Shopping de la zona, con tiendas y cine.": "这一带的购物中心，有商店和电影院。",
-"Para días de lluvia.": "适合下雨天。",
 "Tiendas de ropa y marcas": "服装店与品牌",
 "Tienda de ropa de montaña.": "山地户外服装店。",
 "Para abrigo y accesorios.": "可买保暖衣物和配饰。",

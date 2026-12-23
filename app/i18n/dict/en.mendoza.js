@@ -492,7 +492,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Para comprar antes de salir.": "To shop before heading out.",
 "Supermercado de una cadena grande, con comida, bebidas y productos de limpieza.": "Supermarket from a large chain, with food, drinks and cleaning products.",
 "Para comprar en la zona de San Juan.": "To shop in the San Juan area.",
-"Deportes y aventura": "Sports and adventure",
 "Descenso en bote por el río Mendoza, a unos 50 kilómetros de la ciudad, con distintos niveles de dificultad.": "Rafting on the Mendoza River, about 50 kilometers from the city, with different difficulty levels.",
 "Preguntá por la época: depende del caudal del río.": "Ask about the season: it depends on the river's flow.",
 "Cabalgatas por la precordillera con guías, organizadas desde el centro.": "Horseback rides in the foothills of the Andes with guides, organized from downtown.",

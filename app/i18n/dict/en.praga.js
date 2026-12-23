@@ -374,7 +374,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Restaurante junto a un viñedo en Troja, en la Guía Michelin.": "Restaurant beside a vineyard in Troja, in the Michelin Guide.",
 "Combinalo con el zoológico o el jardín botánico.": "Combine it with the zoo or the botanical garden.",
 "Cocina moderna en lo alto de un hotel junto al río, en la Guía Michelin.": "Modern cuisine atop a riverside hotel, in the Michelin Guide.",
-"Pedí mesa con vista.": "Ask for a table with a view.",
 "Cocina tradicional en una loma de Smíchov, en la Guía Michelin.": "Traditional cooking on a hill in Smíchov, in the Michelin Guide.",
 "Se llega mejor en colectivo.": "It's easiest to get there by bus.",
 "Un café con paredes y techo de mosaicos, que también está en la Guía Michelin.": "A café with mosaic walls and ceiling, also in the Michelin Guide.",

@@ -260,7 +260,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Para un día completo: se combina con La Romana y Bayahibe.": "丸一日かけて、La RomanaやBayahibeと組み合わせて楽しめます。",
 "Parques y acuarios": "パークと水族館",
 "Caminata por el fondo del mar con casco de buceo, sin necesitar certificación.": "ダイビングヘルメットをかぶって海底を歩きます。ライセンスは不要です。",
-"Reservá con anticipación en temporada alta.": "ハイシーズンは早めに予約しましょう。",
 "Plataforma flotante en el mar donde se nada con delfines entrenados.": "海に浮かぶプラットフォームで、訓練されたイルカと泳げます。",
 "Pregunta antes el tiempo exacto de la actividad y qué incluye.": "事前にアクティビティの正確な所要時間と含まれる内容を確認しましょう。",
 "Parque de aventura y naturaleza en la zona de Cap Cana.": "Cap Cana地区にある、冒険と自然を楽しめるパーク。",
