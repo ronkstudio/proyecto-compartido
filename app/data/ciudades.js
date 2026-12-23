@@ -103,6 +103,6 @@ window.GUIA_CIUDADES = [
     files: ["mendoza", "mendoza-coords", "mendoza-extra", "mendoza-zones", "mendoza-lugares", "mendoza-hoy", "mendoza-local"] },
   { id: "puntadeleste", name: "Punta del Este", country: "Uruguay", flag: "🇺🇾", letra: "Josefin+Sans:wght@600;700",
     files: ["puntadeleste", "puntadeleste-coords", "puntadeleste-extra", "puntadeleste-zones", "puntadeleste-lugares", "puntadeleste-hoy", "puntadeleste-local"] },
-  { id: "salvador", name: "Salvador de Bahía", country: "Brasil", flag: "🇧🇷", letra: "Baloo+2:wght@600;700",
+  { id: "salvador", name: "Salvador de Bahía", country: "Brasil", flag: "🇧🇷", letra: "Rubik:wght@600;700",
     files: ["salvador", "salvador-coords", "salvador-extra", "salvador-zones", "salvador-lugares", "salvador-hoy", "salvador-local"] }
 ];
