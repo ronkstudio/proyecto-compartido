@@ -38,7 +38,39 @@ window.CITY_DATA.puntadeleste = {
     { name: "Punta Ballena y Maldonado", vibe: "Casapueblo y ciudad", desc: "Casapueblo, el mirador y la ciudad de Maldonado, con su terminal y su centro histórico.", stay: "Para ir en el día o alojarse más barato." }
   ],
 
-  itineraries: [],
+  itineraries: [
+    { id: "1-dia", name: "Punta del Este en 1 día", icon: "⚡", desc: "Lo esencial si tenés solo una jornada.", steps: [
+      { when: "Mañana", ref: "Playa Mansa", note: "La costa de agua calma, para empezar tranquilo." },
+      { when: "Mañana", ref: "Puerto de Punta del Este", note: "Barcos, yates y el movimiento del puerto." },
+      { when: "Tarde", ref: "La Mano", note: "La escultura más conocida, sobre Playa Brava." },
+      { when: "Tarde", ref: "Museo Ralli Punta del Este", note: "Arte latinoamericano contemporáneo." },
+      { when: "Noche", ref: "La Fonda del Pesca", note: "Una cena en la zona del puerto." }
+    ] },
+    { id: "3-dias", name: "3 días clásicos", icon: "🗓️", desc: "El recorrido completo para una primera visita.", steps: [
+      { when: "Día 1 · mañana", ref: "Playa Mansa" },
+      { when: "Día 1 · tarde", ref: "La Mano" },
+      { when: "Día 1 · noche", ref: "Puerto de Punta del Este", note: "Para ver el movimiento de la tarde." },
+      { when: "Día 2 · mañana", ref: "Isla Gorriti", note: "Salida en barco desde el puerto." },
+      { when: "Día 2 · tarde", ref: "Museo Ralli Punta del Este" },
+      { when: "Día 3 · mañana", ref: "Punta Ballena", note: "Acantilados y miradores." },
+      { when: "Día 3 · tarde", ref: "Museo – Taller de Casapueblo", note: "Para ver el atardecer." },
+      { when: "Día 3 · noche", ref: "José Ignacio", note: "El pueblo y su faro." }
+    ] },
+    { id: "gratis", name: "Punta del Este gratis", icon: "💸", desc: "Playas, miradores y paseos sin gastar en entradas.", steps: [
+      { when: "Mañana", ref: "Playa Mansa" },
+      { when: "Mañana", ref: "Puerto de Punta del Este" },
+      { when: "Tarde", ref: "La Mano" },
+      { when: "Tarde", ref: "Faro de Punta del Este", note: "Con vista al mar." },
+      { when: "Tarde", ref: "Mirador Punta Ballena", note: "Para ver el atardecer." }
+    ] },
+    { id: "chicos-lluvia", name: "Con chicos o con lluvia", icon: "🧒", desc: "Planes para chicos y para los días de mal tiempo.", steps: [
+      { when: "Mañana", ref: "Playa Mansa", note: "Agua calma para los chicos, si el día acompaña." },
+      { when: "Mañana", ref: "Museo del Mar", note: "Aves y objetos del mar." },
+      { when: "Tarde", ref: "Museo Ralli Punta del Este", note: "Un plan bajo techo." },
+      { when: "Tarde", ref: "Cine Punta Shopping", note: "Para un día de lluvia." },
+      { when: "Tarde", ref: "Parque Cnel. Mancebo", note: "Para que los chicos corran." }
+    ] }
+  ],
 
   /* ───────────── TRANSPORTE ───────────── */
   /* Wikivoyage: Punta del Este (llegar y desplazarse). Leído el 23/12/2026. */
