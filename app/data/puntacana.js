@@ -39,7 +39,38 @@ window.CITY_DATA.puntacana = {
   ],
 
   /* Planes armados. Cada paso nombra un lugar de data/puntacana-lugares.js ("ref" = nombre exacto). */
-  itineraries: [],
+  itineraries: [
+    { id: "1-dia", name: "Punta Cana en 1 día", icon: "⚡", desc: "Lo esencial si tenés una sola jornada.", steps: [
+      { when: "Mañana", ref: "Reserva Ecológica Ojos Indígenas" },
+      { when: "Mediodía", ref: "Playa Blanca (Punta Cana)" },
+      { when: "Tarde", ref: "Playa El Cortecito" },
+      { when: "Noche", ref: "Coco Bongo Punta Cana" }
+    ] },
+    { id: "3-dias", name: "3 días clásicos", icon: "🗓️", desc: "Tres días de playa, isla y pueblos de la costa.", steps: [
+      { when: "Día 1 · mañana", ref: "Reserva Ecológica Ojos Indígenas" },
+      { when: "Día 1 · tarde", ref: "Playa Cabeza de Toro" },
+      { when: "Día 1 · noche", ref: "Coco Bongo Punta Cana" },
+      { when: "Día 2", ref: "Isla Saona" },
+      { when: "Día 3 · mañana", ref: "Altos de Chavón" },
+      { when: "Día 3 · tarde", ref: "Playa Macao" }
+    ] },
+    { id: "gratis", name: "Punta Cana gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
+      { when: "Mañana", ref: "Playa Macao" },
+      { when: "Mediodía", ref: "Playa El Cortecito" },
+      { when: "Tarde", ref: "Marina Cap Cana" },
+      { when: "Atardecer", ref: "Playa Blanca (Punta Cana)" }
+    ] },
+    { id: "chicos", name: "Con chicos", icon: "🧒", desc: "Un día pensado para chicos.", steps: [
+      { when: "Mañana", ref: "Scape Park" },
+      { when: "Mediodía", ref: "Playa Cabeza de Toro" },
+      { when: "Tarde", ref: "Dolphin Island Park Bávaro" }
+    ] },
+    { id: "lluvia", name: "Día de lluvia", icon: "🌧️", desc: "Planes bajo techo.", steps: [
+      { when: "Mañana", ref: "Cueva de las Maravillas" },
+      { when: "Tarde", ref: "Caribbean Cinemas Bávaro" },
+      { when: "Noche", ref: "Casino Bávaro" }
+    ] }
+  ],
 
   /* ───────────── TRANSPORTE ───────────── */
   subte: [

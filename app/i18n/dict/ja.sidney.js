@@ -43,7 +43,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un día en las montañas": "山で過ごす1日",
 "La salida clásica a las Blue Mountains.": "定番のブルーマウンテンズ日帰り旅。",
 "Sídney gratis": "無料で楽しむシドニー",
-"Planes bajo techo.": "屋内で楽しむ。",
 "Central – Circular Quay – Bondi Junction – North Sydney": "Central – Circular Quay – Bondi Junction – North Sydney",
 "El centro, Kings Cross, Bondi Junction, Newtown y el cruce del puente": "中心部、Kings Cross、Bondi Junction、Newtown、橋を渡るルート",
 "Se paga igual en todo": "どれも同じ方法で支払い",
@@ -646,6 +645,5 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Bondi y playas del este": "ボンダイと東部のビーチ",
 "North Sydney y Mosman": "ノースシドニーとモスマン",
 "Pubs, cócteles y música en vivo": "パブ、カクテル、ライブ音楽",
-"La salida clásica a las Blue Mountains. Tocá cada parada para ver el detalle.": "定番のブルーマウンテンズ日帰り旅行。各スポットをタップすると詳細が表示されます。",
-"Planes bajo techo. Tocá cada parada para ver el detalle.": "屋内で楽しむプラン。各スポットをタップすると詳細が表示されます。"
+"La salida clásica a las Blue Mountains. Tocá cada parada para ver el detalle.": "定番のブルーマウンテンズ日帰り旅行。各スポットをタップすると詳細が表示されます。"
 });

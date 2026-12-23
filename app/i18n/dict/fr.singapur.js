@@ -289,6 +289,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un restaurante de cocina internacional en Clarke Quay y el río.": "Un restaurant de cuisine internationale à Clarke Quay et au bord de la rivière.",
 "Un restaurante de cocina internacional en Orchard Road.": "Un restaurant de cuisine internationale sur Orchard Road.",
 "Un restaurante de cocina internacional en Sentosa.": "Un restaurant de cuisine internationale à Sentosa.",
+"Comida rápida": "Restauration rapide",
 "Un local de comida rápida en Marina Bay.": "Un fast-food à Marina Bay.",
 "Un local de comida rápida en Chinatown.": "Un fast-food à Chinatown.",
 "Un local de comida rápida en Little India.": "Un fast-food à Little India.",
