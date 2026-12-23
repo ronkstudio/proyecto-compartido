@@ -3,7 +3,7 @@
    Se suman acá cuando haya una fuente leída (día fijo, lugar de la guía). */
 (() => {
   "use strict";
-  const X = window.CITY_EXTRA && window.CITY_EXTRA.bariloche;
+  const X = window.CITY_EXTRA && window.CITY_EXTRA.mendoza;
   if (!X) return;
   X.agenda = [];
   X.destacados = [];
