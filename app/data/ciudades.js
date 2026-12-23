@@ -101,6 +101,6 @@ window.GUIA_CIUDADES = [
     files: ["bariloche", "bariloche-coords", "bariloche-extra", "bariloche-zones", "bariloche-lugares", "bariloche-hoy", "bariloche-local"] },
   { id: "mendoza", name: "Mendoza", country: "Argentina", flag: "🇦🇷", letra: "Playfair Display:wght@600;700",
     files: ["mendoza", "mendoza-coords", "mendoza-extra", "mendoza-zones", "mendoza-lugares", "mendoza-hoy", "mendoza-local"] },
-  { id: "puntadeleste", name: "Punta del Este", country: "Uruguay", flag: "🇺🇾", letra: "Josefin Sans:wght@600;700",
+  { id: "puntadeleste", name: "Punta del Este", country: "Uruguay", flag: "🇺🇾", letra: "Josefin+Sans:wght@600;700",
     files: ["puntadeleste", "puntadeleste-coords", "puntadeleste-extra", "puntadeleste-zones", "puntadeleste-lugares", "puntadeleste-hoy", "puntadeleste-local"] }
 ];
