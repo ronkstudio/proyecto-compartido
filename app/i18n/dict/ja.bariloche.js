@@ -573,6 +573,5 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "24 de Septiembre, Centro": "24 de Septiembre、中心部",
 "20 de Febrero, Centro": "20 de Febrero、中心部",
 "A unos 13 km del Centro": "中心部から約13km",
-"Paseos sin pagar entrada. Tocá cada parada para ver el detalle.": "入場料なしで歩けるコース。各スポットをタップすると詳細が見られます。",
 "Planes cortos y techados, con algo dulce. Tocá cada parada para ver el detalle.": "屋根のある短めのプラン、甘いものつき。各スポットをタップすると詳細が見られます。"
 });

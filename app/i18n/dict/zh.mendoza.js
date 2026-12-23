@@ -537,5 +537,14 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Plaza con juegos para los chicos.": "设有儿童游乐设施的广场。",
 "Para que los chicos jueguen un rato.": "让孩子们玩一会儿。",
 "Parque con juegos y espacios verdes.": "有游乐设施和绿地的公园。",
-"Para pasar una tarde en familia.": "适合全家一起度过一个下午。"
+"Para pasar una tarde en familia.": "适合全家一起度过一个下午。",
+"Planes cortos y techados. Tocá cada parada para ver el detalle.": "短时间的室内行程。点按每一站查看详情。",
+"Parque San Martín y Arístides ·": "圣马丁公园与阿里斯蒂德斯街 ·",
+"Luján de Cuyo ·": "Luján de Cuyo ·",
+"Valle de Uco ·": "乌科山谷 ·",
+"Vinotecas y boliches": "葡萄酒专卖店和夜店",
+"Bandera de los Andes 2603": "Bandera de los Andes 2603",
+"Juan y Mateo Clark 404": "Juan y Mateo Clark 404",
+"A unos 11 km del Centro": "距市中心约11公里",
+"Acceso Este y Costanera, Guaymallén": "Acceso Este 与 Costanera，Guaymallén"
 });

@@ -537,5 +537,14 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Plaza con juegos para los chicos.": "Place avec des jeux pour les enfants.",
 "Para que los chicos jueguen un rato.": "Pour que les enfants jouent un moment.",
 "Parque con juegos y espacios verdes.": "Parc avec des jeux et des espaces verts.",
-"Para pasar una tarde en familia.": "Pour passer un après-midi en famille."
+"Para pasar una tarde en familia.": "Pour passer un après-midi en famille.",
+"Planes cortos y techados. Tocá cada parada para ver el detalle.": "Plans courts et à l'abri. Touchez chaque étape pour voir le détail.",
+"Parque San Martín y Arístides ·": "Parque San Martín et Arístides ·",
+"Luján de Cuyo ·": "Luján de Cuyo ·",
+"Valle de Uco ·": "Vallée d'Uco ·",
+"Vinotecas y boliches": "Caves à vin et boîtes de nuit",
+"Bandera de los Andes 2603": "Bandera de los Andes 2603",
+"Juan y Mateo Clark 404": "Juan y Mateo Clark 404",
+"A unos 11 km del Centro": "À environ 11 km du centre-ville",
+"Acceso Este y Costanera, Guaymallén": "Acceso Este et Costanera, Guaymallén"
 });

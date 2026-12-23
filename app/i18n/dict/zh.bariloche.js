@@ -573,6 +573,5 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "24 de Septiembre, Centro": "24 de Septiembre，市中心",
 "20 de Febrero, Centro": "20 de Febrero，市中心",
 "A unos 13 km del Centro": "距市中心约13公里",
-"Paseos sin pagar entrada. Tocá cada parada para ver el detalle.": "无需门票的游览。点按每一站查看详情。",
 "Planes cortos y techados, con algo dulce. Tocá cada parada para ver el detalle.": "室内的短途安排，还有甜点。点按每一站查看详情。"
 });

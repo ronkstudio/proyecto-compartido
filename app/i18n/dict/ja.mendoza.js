@@ -537,5 +537,14 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Plaza con juegos para los chicos.": "子ども向けの遊具がある広場。",
 "Para que los chicos jueguen un rato.": "子どもたちがしばらく遊ぶのに。",
 "Parque con juegos y espacios verdes.": "遊具と緑のスペースがある公園。",
-"Para pasar una tarde en familia.": "家族で午後を過ごすのに。"
+"Para pasar una tarde en familia.": "家族で午後を過ごすのに。",
+"Planes cortos y techados. Tocá cada parada para ver el detalle.": "短時間で屋内のプラン。各スポットをタップすると詳細が見られます",
+"Parque San Martín y Arístides ·": "サン・マルティン公園とアリスティデス通り ·",
+"Luján de Cuyo ·": "Luján de Cuyo ·",
+"Valle de Uco ·": "ウコ渓谷 ·",
+"Vinotecas y boliches": "ワインショップとクラブ",
+"Bandera de los Andes 2603": "Bandera de los Andes 2603",
+"Juan y Mateo Clark 404": "Juan y Mateo Clark 404",
+"A unos 11 km del Centro": "中心部から約11km",
+"Acceso Este y Costanera, Guaymallén": "Acceso Este と Costanera、Guaymallén"
 });

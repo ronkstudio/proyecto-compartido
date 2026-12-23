@@ -573,6 +573,5 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "24 de Septiembre, Centro": "24 de Septiembre, Zentrum",
 "20 de Febrero, Centro": "20 de Febrero, Zentrum",
 "A unos 13 km del Centro": "Rund 13 km vom Zentrum entfernt",
-"Paseos sin pagar entrada. Tocá cada parada para ver el detalle.": "Spaziergänge ohne Eintritt. Tippe auf jede Station, um die Details zu sehen.",
 "Planes cortos y techados, con algo dulce. Tocá cada parada para ver el detalle.": "Kurze Pläne unter Dach, mit etwas Süßem. Tippe auf jede Station, um die Details zu sehen."
 });
