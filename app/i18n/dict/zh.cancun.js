@@ -164,7 +164,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Una torre con mirador giratorio para ver la laguna y el mar.": "设有旋转观景台的高塔，可眺望潟湖和大海。",
 "Esculturas bajo el mar que se visitan buceando, con snorkel o en bote.": "海底雕塑群，可通过潜水、浮潜或乘船参观。",
 "Se contrata con un centro de buceo habilitado.": "需通过有资质的潜水中心预订。",
-"Plazas y parques": "广场与公园",
 "La plaza del centro, con puestos de comida, juegos y gente local.": "市中心广场，有小吃摊、游乐设施和当地居民。",
 "El ambiente es mejor al atardecer y los fines de semana.": "傍晚和周末气氛最好。",
 "Un parque de selva dentro de la ciudad, con senderos y coatíes.": "城市里的丛林公园，有步道和长鼻浣熊。",

@@ -1115,7 +1115,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Suele haber espera a la noche.": "夜はたいてい待ち時間あり。",
 "Está a pasos del Cementerio de la Recoleta.": "レコレータ墓地からすぐ。",
 "Se puede tomar el helado sentado en el salón.": "店内に座ってアイスを食べられます。",
-"Pedí que te dejen probar antes de elegir.": "選ぶ前に味見させてもらいましょう。",
 "Reservá y avisá si no comés algo. Andá y volvé en taxi o app.": "予約して、食べられないものを伝えて。行き帰りはタクシーかアプリで。",
 "Buen café para cortar la visita. Solo de día.": "見学の合間においしいコーヒーを。昼間のみ。",
 "Abre al mediodía. Llegá y volvé en taxi o app.": "お昼から営業。行き帰りはタクシーかアプリで。",

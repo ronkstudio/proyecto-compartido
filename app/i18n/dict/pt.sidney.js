@@ -448,7 +448,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El bar de arriba vale una visita.": "O bar do último andar vale a visita.",
 "Hotel en el antiguo edificio del Tesoro, junto a los jardines.": "Hotel no antigo prédio do Tesouro, junto aos jardins.",
 "Muy bien ubicado.": "Muito bem localizado.",
-"Apart hoteles": "Apart-hotéis",
 "Departamentos con cocina junto a Darling Harbour.": "Apartamentos com cozinha junto a Darling Harbour.",
 "Conviene para familias.": "Ideal para famílias.",
 "Departamentos en una torre alta del centro.": "Apartamentos em uma torre alta do centro.",

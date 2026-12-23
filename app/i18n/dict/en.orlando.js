@@ -161,7 +161,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "De febrero a abril": "February to April",
 "Mardi Gras en Universal": "Mardi Gras at Universal",
 "Desfile y recitales inspirados en el carnaval de Nueva Orleans, dentro del parque.": "Parade and concerts inspired by New Orleans Carnival, inside the park.",
-"Fines de febrero": "Late February",
 "Rodeo Silver Spurs": "Silver Spurs Rodeo",
 "El rodeo tradicional de Kissimmee.": "Kissimmee's traditional rodeo.",
 "Festival de arte de Winter Park": "Winter Park art festival",

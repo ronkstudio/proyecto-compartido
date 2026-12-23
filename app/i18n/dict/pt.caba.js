@@ -1115,7 +1115,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Suele haber espera a la noche.": "Costuma haver espera à noite.",
 "Está a pasos del Cementerio de la Recoleta.": "Fica a passos do Cemitério da Recoleta.",
 "Se puede tomar el helado sentado en el salón.": "Dá para tomar o sorvete sentado no salão.",
-"Pedí que te dejen probar antes de elegir.": "Peça para provar antes de escolher.",
 "Reservá y avisá si no comés algo. Andá y volvé en taxi o app.": "Reserve e avise se você não come algo. Vá e volte de táxi ou app.",
 "Buen café para cortar la visita. Solo de día.": "Bom café para fazer uma pausa na visita. Só de dia.",
 "Abre al mediodía. Llegá y volvé en taxi o app.": "Abre ao meio-dia. Chegue e volte de táxi ou app.",

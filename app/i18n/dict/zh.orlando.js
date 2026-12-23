@@ -161,7 +161,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "De febrero a abril": "2月至4月",
 "Mardi Gras en Universal": "Universal的狂欢节（Mardi Gras）",
 "Desfile y recitales inspirados en el carnaval de Nueva Orleans, dentro del parque.": "园内举行以新奥尔良狂欢节为灵感的游行和演唱会。",
-"Fines de febrero": "2月下旬",
 "Rodeo Silver Spurs": "Silver Spurs牛仔竞技赛",
 "El rodeo tradicional de Kissimmee.": "Kissimmee的传统牛仔竞技赛。",
 "Festival de arte de Winter Park": "Winter Park艺术节",

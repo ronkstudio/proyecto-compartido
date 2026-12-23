@@ -102,7 +102,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Para pedir y pagar taxis oficiales.": "Per chiamare e pagare i taxi ufficiali.",
 "it.ud.microtek.AppTaxi": "it.ud.microtek.AppTaxi",
 "Para viajar fuera de Florencia": "Per viaggiare fuori Firenze",
-"Para recorrer": "Per esplorare",
 "La app oficial de turismo de la ciudad: lugares, recorridos y eventos.": "L'app turistica ufficiale della città: luoghi, itinerari ed eventi.",
 "Autolinee Toscane: colectivos": "Autolinee Toscane: autobus",
 "Noticias del servicio de tranvías. En italiano e inglés.": "Notizie sul servizio tranviario. In italiano e inglese.",

@@ -164,7 +164,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Una torre con mirador giratorio para ver la laguna y el mar.": "Une tour avec un belvédère tournant pour voir la lagune et la mer.",
 "Esculturas bajo el mar que se visitan buceando, con snorkel o en bote.": "Des sculptures sous la mer que l'on visite en plongée, en snorkeling ou en bateau.",
 "Se contrata con un centro de buceo habilitado.": "Cela se réserve auprès d'un centre de plongée agréé.",
-"Plazas y parques": "Places et parcs",
 "La plaza del centro, con puestos de comida, juegos y gente local.": "La place du centre, avec stands de nourriture, jeux et habitants.",
 "El ambiente es mejor al atardecer y los fines de semana.": "L'ambiance est meilleure au coucher du soleil et le week-end.",
 "Un parque de selva dentro de la ciudad, con senderos y coatíes.": "Un parc de jungle en pleine ville, avec des sentiers et des coatis.",

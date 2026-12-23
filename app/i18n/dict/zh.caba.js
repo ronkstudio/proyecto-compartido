@@ -1115,7 +1115,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Suele haber espera a la noche.": "晚上通常要等位。",
 "Está a pasos del Cementerio de la Recoleta.": "离雷科莱塔墓园几步路。",
 "Se puede tomar el helado sentado en el salón.": "可以坐在店里吃冰淇淋。",
-"Pedí que te dejen probar antes de elegir.": "选之前可以先试吃。",
 "Reservá y avisá si no comés algo. Andá y volvé en taxi o app.": "请预订，并说明你不吃什么。往返乘出租车或打车。",
 "Buen café para cortar la visita. Solo de día.": "参观途中喝杯好咖啡休息一下。仅限白天。",
 "Abre al mediodía. Llegá y volvé en taxi o app.": "中午开门。乘出租车或打车往返。",

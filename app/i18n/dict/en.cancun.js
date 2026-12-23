@@ -164,7 +164,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Una torre con mirador giratorio para ver la laguna y el mar.": "A tower with a revolving observation deck to see the lagoon and the sea.",
 "Esculturas bajo el mar que se visitan buceando, con snorkel o en bote.": "Underwater sculptures you can visit by diving, snorkeling or boat.",
 "Se contrata con un centro de buceo habilitado.": "Book through an authorized dive center.",
-"Plazas y parques": "Squares and parks",
 "La plaza del centro, con puestos de comida, juegos y gente local.": "The downtown square, with food stalls, games and locals.",
 "El ambiente es mejor al atardecer y los fines de semana.": "The atmosphere is best at sunset and on weekends.",
 "Un parque de selva dentro de la ciudad, con senderos y coatíes.": "A jungle park inside the city, with trails and coatis.",

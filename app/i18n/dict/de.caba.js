@@ -1115,7 +1115,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Suele haber espera a la noche.": "Abends muss man meist warten.",
 "Está a pasos del Cementerio de la Recoleta.": "Wenige Schritte vom Friedhof Recoleta.",
 "Se puede tomar el helado sentado en el salón.": "Du kannst dein Eis drinnen im Sitzen essen.",
-"Pedí que te dejen probar antes de elegir.": "Lass dich vor der Wahl probieren.",
 "Reservá y avisá si no comés algo. Andá y volvé en taxi o app.": "Reservieren und sagen, was du nicht isst. Hin und zurück mit Taxi oder App.",
 "Buen café para cortar la visita. Solo de día.": "Ein guter Kaffee als Pause beim Besuch. Nur tagsüber.",
 "Abre al mediodía. Llegá y volvé en taxi o app.": "Öffnet mittags. Mit Taxi oder App an- und abreisen.",

@@ -180,7 +180,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Estados Unidos · Consulado General en Casablanca": "美国 · 驻卡萨布兰卡总领事馆",
 "Parada del bus 19 al aeropuerto": "前往机场的 19 路公交站",
 "Estación de tren de Marrakech": "Marrakech 火车站",
-"Terminal de buses de larga distancia": "长途汽车站",
 "Estación CTM": "CTM 车站",
 "Las farmacias abiertas, en el mapa. Hay en todos los barrios.": "营业的药店都在地图上。每个街区都有。",
 "Emergencias: 19. En la medina hay policía turística.": "紧急电话：19。medina 里有旅游警察。",

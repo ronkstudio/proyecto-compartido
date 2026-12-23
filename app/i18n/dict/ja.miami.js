@@ -260,7 +260,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Queda en Homestead: conviene ir en auto.": "Homestead にあるので、車で行くのが便利です。",
 "Un claustro medieval traído desde Sacramenia, en Segovia, y vuelto a armar en Miami.": "セゴビアの Sacramenia から運ばれ、マイアミで組み直された中世の回廊。",
 "Confirmá antes de ir: a veces cierra por eventos.": "行く前に確認しましょう。イベントで閉まることがあります。",
-"españa": "スペイン",
 "El faro de 1825 en la punta sur de Key Biscayne.": "Key Biscayne の南端に立つ1825年の灯台。",
 "Está dentro del parque estatal Bill Baggs.": "Bill Baggs 州立公園内にあります。",
 "Una casa de 1891 a orillas de la bahía, que muestra la vieja Florida.": "湾のほとりに立つ1891年の家で、古き良きフロリダの姿を伝えます。",

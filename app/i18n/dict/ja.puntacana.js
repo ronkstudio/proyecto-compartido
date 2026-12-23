@@ -352,7 +352,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Café en Punta Cana Village.": "Punta Cana Village にあるカフェ。",
 "Para el desayuno o una merienda.": "朝食や午後のおやつに。",
 "Heladería en Punta Cana Village.": "Punta Cana Village にあるアイスクリーム店。",
-"Para un helado después de caminar.": "散歩のあとのアイスにぴったり。",
 "Panadería y pastelería en Cap Cana.": "Cap Cana にあるパン屋兼ケーキ店。",
 "Para llevar pan o dulces.": "パンやお菓子のテイクアウトに。",
 "Pastelería de tortas en Punta Cana Village.": "Punta Cana Village にあるケーキ店。",

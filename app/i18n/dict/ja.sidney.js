@@ -448,7 +448,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El bar de arriba vale una visita.": "最上階のバーは訪れる価値があります。",
 "Hotel en el antiguo edificio del Tesoro, junto a los jardines.": "庭園の隣、旧財務省の建物を利用したホテル。",
 "Muy bien ubicado.": "立地がとても良いです。",
-"Apart hoteles": "アパートメントホテル",
 "Departamentos con cocina junto a Darling Harbour.": "ダーリングハーバーそばのキッチン付きアパートメント。",
 "Conviene para familias.": "家族連れに便利です。",
 "Departamentos en una torre alta del centro.": "中心街の高層タワーにあるアパートメント。",

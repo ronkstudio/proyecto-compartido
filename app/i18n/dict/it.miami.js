@@ -260,7 +260,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Queda en Homestead: conviene ir en auto.": "Si trova a Homestead: conviene andarci in auto.",
 "Un claustro medieval traído desde Sacramenia, en Segovia, y vuelto a armar en Miami.": "Un chiostro medievale portato da Sacramenia, in provincia di Segovia, e rimontato a Miami.",
 "Confirmá antes de ir: a veces cierra por eventos.": "Verifica prima di andare: a volte chiude per eventi.",
-"españa": "spagna",
 "El faro de 1825 en la punta sur de Key Biscayne.": "Il faro del 1825 sulla punta sud di Key Biscayne.",
 "Está dentro del parque estatal Bill Baggs.": "Si trova all'interno del parco statale Bill Baggs.",
 "Una casa de 1891 a orillas de la bahía, que muestra la vieja Florida.": "Una casa del 1891 in riva alla baia, che mostra la vecchia Florida.",

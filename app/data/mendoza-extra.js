@@ -136,5 +136,18 @@ window.CITY_EXTRA.mendoza = {
     "Terminales": [["Aeropuerto El Plumerillo", -32.83113, -68.79466], ["Terminal de Ómnibus de Mendoza", -32.89492, -68.83039]]
   },
   photos: {
+    "estadio-feliciano-gambarte": "1/1a/Vista_General_2025.jpg",
+    "estadio-general-san-martin": "9/9d/Estadio_General_San_Martín.jpg",
+    "estadio-malvinas-argentinas": "d/d1/Argentina_vs._Uruguay_-_Mendoza_2016.jpg",
+    "monumento-del-cristo-redentor": "b/bd/Cristo_Redentor_de_los_Andes.jpg",
+    "museo-de-ciencias-naturales-y-antropologicas-juan-cornelio-moyano": "6/6b/Museo_de_Ciencias_Naturales_y_Antropológicas_Juan_Cornelio_Moyano.jpg",
+    "museo-del-area-fundacional": "5/5a/Plaza_Pedro_del_Castillo,_Mendoza_02.jpg",
+    "museo-municipal-de-arte-moderno-de-mendoza-mmamm": "4/44/Museo_Municipal_De_Arte_Moderno.jpg",
+    "parque-general-san-martin": "e/e9/Mendoza_-_Park_gate.jpg",
+    "plaza-espana": "2/22/Plaza_españa_mendoza.jpg",
+    "plaza-independencia": "6/60/Vista_aérea_de_la_Plaza_Independencia_(Mendoza)_2015.jpg",
+    "plaza-pedro-del-castillo": "7/71/Mendoza_-_Plaza_Pedro_del_Castillo.JPG",
+    "puente-del-inca": "e/e8/Puente-del-inca.jpg",
+    "teatro-independencia": "9/9d/Teatro_Independencia_Capital_Mendoza.JPG",
   },
 };

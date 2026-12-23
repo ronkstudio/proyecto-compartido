@@ -1115,7 +1115,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Suele haber espera a la noche.": "There's usually a wait in the evening.",
 "Está a pasos del Cementerio de la Recoleta.": "Steps from the Recoleta Cemetery.",
 "Se puede tomar el helado sentado en el salón.": "You can eat your ice cream sitting inside.",
-"Pedí que te dejen probar antes de elegir.": "Ask to taste before you choose.",
 "Reservá y avisá si no comés algo. Andá y volvé en taxi o app.": "Book and say if there's something you don't eat. Go and return by taxi or app.",
 "Buen café para cortar la visita. Solo de día.": "A good coffee to break up the visit. Daytime only.",
 "Abre al mediodía. Llegá y volvé en taxi o app.": "Opens at lunchtime. Arrive and leave by taxi or app.",
