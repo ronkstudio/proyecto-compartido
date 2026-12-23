@@ -480,7 +480,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un hostel con mucha onda en lo alto de Lapa, con fiestas y terraza.": "ラパの高台にあるおしゃれなホステル。パーティーとテラス。",
 "Ideal para la noche de Lapa.": "ラパの夜遊びに最適。",
 "Un hostel tranquilo en una casa de Ipanema, cerca de la playa.": "ビーチ近く、イパネマの一軒家の静かなホステル。",
-"Buen lugar para conocer gente.": "人と知り合うのにいい場所。",
 "Un hostel y hotel con cowork y terraza junto a la Escalera Selarón.": "セラロンの階段そばの、コワーキングとテラスのあるホステル兼ホテル。",
 "Pedí habitación del lado del patio.": "中庭側の部屋をリクエストして。",
 "La feria de artesanías de los domingos, con ropa, arte, cuero y comida bahiana.": "日曜の工芸市。服、アート、革製品、バイーア料理。",

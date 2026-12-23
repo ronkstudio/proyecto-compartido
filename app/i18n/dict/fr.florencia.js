@@ -397,7 +397,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Colinas de viñedos y bodegas entre Florencia y Siena.": "Collines de vignobles et de domaines entre Florence et Sienne.",
 "Si vas a tomar vino, no manejes: andá con excursión.": "Si vous comptez boire du vin, ne conduisez pas : partez en excursion.",
 "Pueblo del Chianti con una plaza porticada y vinerías.": "Bourg du Chianti avec une place à arcades et des bars à vin.",
-"Se llega en colectivo.": "On y va en bus.",
 "Monasterio cartujo sobre una colina en las afueras.": "Chartreuse perchée sur une colline en périphérie.",
 "Las visitas son guiadas: consultá antes.": "Les visites sont guidées : renseignez-vous avant.",
 "Parque en las colinas con la estatua gigante del Apenino.": "Parc dans les collines avec la statue géante de l'Apennin.",

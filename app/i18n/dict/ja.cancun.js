@@ -460,7 +460,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Suele convenir más que las tiendas de los hoteles.": "ホテルの売店よりたいてい割安です。",
 "Supermercado cerca de Plaza Kukulcán.": "Plaza Kukulcán 近くのスーパー。",
 "Hipermercado en la ciudad.": "市内の大型スーパー。",
-"Para compras grandes.": "まとめ買いに向いています。",
 "Supermercado grande de cadena mexicana cerca del centro.": "ダウンタウン近くにあるメキシコ系チェーンの大型スーパー。",
 "Tiene sector de comida preparada.": "惣菜コーナーがあります。",
 "Supermercado de barrio junto al Mercado 28.": "Mercado 28 の隣にある地域のスーパー。",

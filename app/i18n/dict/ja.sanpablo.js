@@ -373,7 +373,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Es una opción para quienes no quieren decidir una cocina.": "料理のジャンルを決めたくない人におすすめです。",
 "Carlota, Rua Sergipe 753, São Paulo": "Carlota, Rua Sergipe 753, São Paulo",
 "Un bistró francés acogedor con platos clásicos como steak tartare y mejillones con papas fritas.": "ステーキタルタルやムール貝のフライドポテト添えなど、定番料理がそろう居心地のいいフレンチビストロです。",
-"Sirve para una cena tranquila.": "落ち着いたディナーに向いています。",
 "Un bistró francés con afiches antiguos, con strudel de cereza y cordero asado.": "古いポスターが飾られたフレンチビストロで、チェリーのシュトゥルーデルやローストラムがあります。",
 "Está en el Arouche, una zona con vida de noche.": "ナイトライフのあるアルーシェ地区にあります。",
 "El templo de la carne del chef Marcos Bassi, una de las parrillas más famosas de la ciudad.": "シェフのマルコス・バッシによる肉の殿堂で、市内で最も有名なグリル店の一つです。",

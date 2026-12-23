@@ -455,7 +455,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Cadena peruana de tiendas de conveniencia.": "Catena peruviana di minimarket.",
 "Vas a ver varias en la ciudad.": "Ne vedrai diverse in città.",
 "Minimarket cerca de la avenida El Sol.": "Minimarket vicino all'avenida El Sol.",
-"Para una compra rápida.": "Per una spesa veloce.",
 "Supermercado de la cadena cusqueña en el centro.": "Supermercato di una catena di Cusco in centro.",
 "Buenos precios para agua y snacks.": "Buoni prezzi per acqua e snack.",
 "Sucursal céntrica de una de las grandes cadenas del Perú.": "Filiale centrale di una delle grandi catene del Perù.",

@@ -373,7 +373,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Es una opción para quienes no quieren decidir una cocina.": "适合不想选定某种菜系的人。",
 "Carlota, Rua Sergipe 753, São Paulo": "Carlota, Rua Sergipe 753, São Paulo",
 "Un bistró francés acogedor con platos clásicos como steak tartare y mejillones con papas fritas.": "这是一家温馨的法式小酒馆,有鞑靼牛排和炸薯条配青口等经典菜。",
-"Sirve para una cena tranquila.": "适合安静地吃一顿晚餐。",
 "Un bistró francés con afiches antiguos, con strudel de cereza y cordero asado.": "这是一家挂着老海报的法式小酒馆,有樱桃酥卷和烤羊肉。",
 "Está en el Arouche, una zona con vida de noche.": "它在阿鲁谢(Arouche)区,那里有夜生活。",
 "El templo de la carne del chef Marcos Bassi, una de las parrillas más famosas de la ciudad.": "这是主厨马科斯·巴西(Marcos Bassi)的肉食殿堂,是城里最有名的烤肉店之一。",

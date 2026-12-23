@@ -480,7 +480,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un hostel con mucha onda en lo alto de Lapa, con fiestas y terraza.": "Um hostel muito descolado no alto da Lapa, com festas e terraço.",
 "Ideal para la noche de Lapa.": "Ideal para a noite da Lapa.",
 "Un hostel tranquilo en una casa de Ipanema, cerca de la playa.": "Um hostel tranquilo numa casa de Ipanema, perto da praia.",
-"Buen lugar para conocer gente.": "Bom lugar para conhecer gente.",
 "Un hostel y hotel con cowork y terraza junto a la Escalera Selarón.": "Um hostel e hotel com cowork e terraço junto à Escadaria Selarón.",
 "Pedí habitación del lado del patio.": "Peça quarto do lado do pátio.",
 "La feria de artesanías de los domingos, con ropa, arte, cuero y comida bahiana.": "A feira de artesanato de domingo, com roupas, arte, couro e comida baiana.",

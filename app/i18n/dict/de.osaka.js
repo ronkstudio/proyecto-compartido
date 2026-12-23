@@ -144,7 +144,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Estación de Osaka-Umeda": "Bahnhof Osaka-Umeda",
 "Osaka Info": "Osaka Info",
 "La web oficial de turismo de Osaka.": "Die offizielle Tourismus-Website von Osaka.",
-"Con vista": "Mit Aussicht",
 "Miradores y torres": "Aussichtspunkte und Türme",
 "Rey del takoyaki": "Takoyaki-König",
 "3 lugares de takoyaki u okonomiyaki": "3 Lokale für Takoyaki oder Okonomiyaki",

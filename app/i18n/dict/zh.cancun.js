@@ -460,7 +460,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Suele convenir más que las tiendas de los hoteles.": "通常比酒店商店划算。",
 "Supermercado cerca de Plaza Kukulcán.": "Plaza Kukulcán 附近的超市。",
 "Hipermercado en la ciudad.": "市区的大型超市。",
-"Para compras grandes.": "适合大宗采购。",
 "Supermercado grande de cadena mexicana cerca del centro.": "市中心附近的墨西哥连锁大型超市。",
 "Tiene sector de comida preparada.": "设有熟食区。",
 "Supermercado de barrio junto al Mercado 28.": "Mercado 28 旁的社区超市。",

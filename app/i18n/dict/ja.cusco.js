@@ -455,7 +455,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Cadena peruana de tiendas de conveniencia.": "ペルーのコンビニチェーン。",
 "Vas a ver varias en la ciudad.": "市内で何軒も見かけます。",
 "Minimarket cerca de la avenida El Sol.": "エル・ソル通り近くのミニマーケット。",
-"Para una compra rápida.": "さっと買い物したいときに。",
 "Supermercado de la cadena cusqueña en el centro.": "中心部にあるクスコ地元チェーンのスーパー。",
 "Buenos precios para agua y snacks.": "水やスナックがお手頃です。",
 "Sucursal céntrica de una de las grandes cadenas del Perú.": "ペルー大手チェーンの中心部の店舗。",

@@ -455,7 +455,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Cadena peruana de tiendas de conveniencia.": "秘鲁的连锁便利店。",
 "Vas a ver varias en la ciudad.": "城里能看到好几家。",
 "Minimarket cerca de la avenida El Sol.": "El Sol大道附近的小超市。",
-"Para una compra rápida.": "适合快速采购。",
 "Supermercado de la cadena cusqueña en el centro.": "库斯科本地连锁超市，位于市中心。",
 "Buenos precios para agua y snacks.": "饮用水和零食价格实惠。",
 "Sucursal céntrica de una de las grandes cadenas del Perú.": "秘鲁大型连锁超市之一的市中心分店。",
