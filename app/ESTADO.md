@@ -8,7 +8,7 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 
 ## Últimos cambios
 
-- 23/12 · #433 · Mendoza, ciudad 47: 192 lugares con las plazas, el Parque San Martín, el Cerro de la Gloria, las bodegas de Maipú, Luján de Cuyo y el Valle de Uco, Cacheuta, Potrerillos y la alta montaña hasta el Puente del Inca, 13 fotos, identidad e intro propias y 8 idiomas.
+- 23/12 · #433 · Mendoza, ciudad 47: 192 lugares con las plazas, el Parque San Martín, el Cerro de la Gloria, las bodegas de Maipú, Luján de Cuyo y el Valle de Uco, Cacheuta, Potrerillos y la alta montaña hasta el Puente del Inca, 12 fotos, identidad e intro propias y 8 idiomas.
 - 23/12 · #424 · Revisión de locales en las 14 ciudades que faltaban: salen 7 (cerrados como Yashow en Pekín o Nomade en Dubái, uno dentro del aeropuerto y datos erróneos) y se corrigen 11 ubicaciones (Shanghái, Berlín, Cancún, Dubái).
 - 23/12 · #428 · Bariloche, ciudad 46: 206 lugares con el Centro Cívico, el Circuito Chico, Llao Llao, los cerros Otto y Catedral, los chocolates, Villa La Angostura, El Bolsón y el Tronador, 10 fotos, identidad e intro propias y 8 idiomas.
 - 23/12 · #430 · Punta Cana y Florianópolis completas: Punta Cana pierde 38 lugares de resorts solo para huéspedes, cerrados o sin rastro y suma 20 (tours, deportes y entretenimiento) y 5 planes; Florianópolis suma 9 lugares, 3 planes y 5 ubicaciones.
