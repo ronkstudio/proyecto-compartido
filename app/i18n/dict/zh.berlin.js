@@ -195,7 +195,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El festival internacional de cine de Berlín, con funciones abiertas al público en toda la ciudad.": "柏林国际电影节，全城都有对公众开放的放映。",
 "Fines de abril o mayo": "4月底或5月",
 "Un fin de semana en que las galerías de arte abren sus muestras nuevas, con entrada libre.": "这个周末各艺术画廊推出新展，免费入场。",
-"Día del Trabajador": "劳动节",
 "Feriado con fiestas en la calle y manifestaciones, sobre todo en Kreuzberg. Hay cortes de tránsito.": "公共假日，有街头派对和游行，主要在克罗伊茨贝格。会有交通管制。",
 "Carnaval de las Culturas": "文化嘉年华",
 "Cuatro días de desfile, música y comida de todo el mundo en Kreuzberg, el fin de semana de Pentecostés.": "在克罗伊茨贝格举行四天的巡游、音乐和世界美食，时间是圣灵降临节周末。",

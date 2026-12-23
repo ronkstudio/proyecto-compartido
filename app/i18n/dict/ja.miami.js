@@ -272,7 +272,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Parque de Key Biscayne con una playa larga y de agua tranquila, muy elegida por las familias.": "Key Biscayne の公園で、長いビーチと穏やかな海があり、家族連れに大人気です。",
 "El estacionamiento se paga.": "駐車場は有料です。",
 "Playas de agua turquesa y senderos en el sur de Key Biscayne.": "Key Biscayne 南部にある、ターコイズ色の海のビーチと遊歩道。",
-"Llevá agua y protector solar.": "水と日焼け止めを持って行きましょう。",
 "Parque costero con una pileta natural de agua de mar, paseos y lugar para hacer picnic.": "天然の海水プール、散歩道、ピクニックスペースがある海辺の公園。",
 "Es un buen plan tranquilo con chicos.": "子ども連れでのんびり過ごすのに向いています。",
 "Un parque estatal grande sobre la bahía, en el norte del condado.": "郡の北部、湾に面した広い州立公園。",

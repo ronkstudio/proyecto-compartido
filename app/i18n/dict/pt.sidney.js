@@ -501,7 +501,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Buen lugar para armar una vianda.": "Bom lugar para montar uma marmita.",
 "Súper chico cerca de la playa.": "Mercadinho perto da praia.",
 "Armá el picnic acá.": "Monte o piquenique aqui.",
-"Supermercado de barrio.": "Supermercado de bairro.",
 "Más barato que los quioscos.": "Mais barato que as lojas de conveniência.",
 "Súper cooperativo del centro de Manly.": "Supermercado cooperativo no centro de Manly.",
 "Suma productos locales y a granel.": "Também tem produtos locais e a granel.",

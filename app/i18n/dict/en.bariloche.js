@@ -334,7 +334,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Cervecería artesanal con buena variedad de estilos y comida.": "Craft brewery with a good variety of styles and food.",
 "Suele tener promoción de dos por uno a la tarde.": "It usually has a two-for-one promotion in the afternoon.",
 "Cervecería con platos abundantes, hamburguesas y carnes.": "Brewery with hearty dishes, burgers and meats.",
-"Para una cena informal con cerveza.": "For a casual dinner with beer.",
 "Cervecería muy popular, con comida y buena variedad de cervezas.": "Very popular brewery, with food and a good variety of beers.",
 "Reservá si querés cenar.": "Book if you want to have dinner.",
 "Cervecería en el Centro, con cervezas de la casa.": "Brewery in the Centro, with house beers.",

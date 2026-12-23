@@ -300,7 +300,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Las fiestas de San Cayetano, San Lorenzo y La Paloma en Lavapiés y La Latina, con farolillos, música y chotis.": "ラバピエスとラ・ラティーナのサン・カジェタノ、サン・ロレンソ、ラ・パロマの祭り。提灯、音楽、チョティスの踊り。",
 "Fiesta de la Trashumancia": "羊の移牧祭",
 "Un rebaño de ovejas cruza el centro de Madrid por una antigua cañada, una tradición única.": "羊の群れが古い家畜道に沿ってマドリード中心部を横断する、ユニークな伝統行事。",
-"12 de octubre": "10月12日",
 "Fiesta Nacional de España": "スペイン建国記念日",
 "Desfile militar por el Paseo de la Castellana.": "カステジャーナ通りで軍事パレード。",
 "La Almudena": "アルムデナの聖母祭",

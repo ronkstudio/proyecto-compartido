@@ -501,7 +501,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Buen lugar para armar una vianda.": "お弁当をそろえるのに便利です。",
 "Súper chico cerca de la playa.": "ビーチ近くの小さなスーパー。",
 "Armá el picnic acá.": "ここでピクニックの準備を。",
-"Supermercado de barrio.": "地元のスーパー。",
 "Más barato que los quioscos.": "コンビニより安いです。",
 "Súper cooperativo del centro de Manly.": "Manly 中心部の協同組合スーパー。",
 "Suma productos locales y a granel.": "地元産品や量り売りもあります。",

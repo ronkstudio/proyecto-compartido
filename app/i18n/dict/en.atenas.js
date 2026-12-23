@@ -327,7 +327,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Sirve para cambiar un poco de la cocina griega.": "Good for a change from Greek food.",
 "Restaurante italiano en la calle Skoufa, en Kolonaki.": "Italian restaurant on Skoufa Street, in Kolonaki.",
 "Combinalo con un paseo de compras.": "Combine it with a shopping stroll.",
-"Restaurante de cocina mexicana.": "Mexican restaurant.",
 "Para compartir entre varios.": "For sharing among several people.",
 "Restaurante italiano elegante en Patriarchou Ioakeim.": "Elegant Italian restaurant on Patriarchou Ioakeim.",
 "Reservá y vestite un poco.": "Book ahead and dress up a bit.",

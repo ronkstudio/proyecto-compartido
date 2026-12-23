@@ -300,7 +300,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Las fiestas de San Cayetano, San Lorenzo y La Paloma en Lavapiés y La Latina, con farolillos, música y chotis.": "在拉瓦皮耶斯和拉丁区举行的圣卡耶塔诺、圣洛伦索和鸽子圣母节，有灯笼、音乐和传统舞蹈。",
 "Fiesta de la Trashumancia": "牧羊迁徙节",
 "Un rebaño de ovejas cruza el centro de Madrid por una antigua cañada, una tradición única.": "一群羊沿着古老的牧道穿过马德里市中心，独一无二的传统。",
-"12 de octubre": "10月12日",
 "Fiesta Nacional de España": "西班牙国庆节",
 "Desfile militar por el Paseo de la Castellana.": "卡斯特利亚纳大道上的阅兵。",
 "La Almudena": "阿尔穆德纳圣母节",

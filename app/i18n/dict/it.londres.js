@@ -345,7 +345,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El carnaval caribeño más grande de Europa: desfile, música en la calle y comida jamaiquina.": "Il più grande carnevale caraibico d'Europa: parata, musica in strada e cibo giamaicano.",
 "Open House London": "Open House London",
 "Unos días en que se pueden visitar gratis cientos de edificios que normalmente están cerrados.": "Alcuni giorni in cui si possono visitare gratis centinaia di edifici normalmente chiusi.",
-"5 de noviembre": "5 novembre",
 "Noche de Guy Fawkes": "Notte di Guy Fawkes",
 "Fuegos artificiales y fogatas en los parques para recordar el complot de la pólvora de 1605.": "Fuochi d'artificio e falò nei parchi per ricordare la Congiura delle polveri del 1605.",
 "Navidad en Londres": "Natale a Londra",

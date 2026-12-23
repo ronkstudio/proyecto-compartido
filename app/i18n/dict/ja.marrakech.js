@@ -541,7 +541,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Complejo deportivo con canchas de pádel y de fútbol, gimnasio y estudio de pilates.": "パデルとサッカーのコート、ジム、ピラティススタジオがあるスポーツ施設。",
 "Reservá la cancha con anticipación por sus redes.": "コートはSNSで事前に予約しましょう。",
 "Gimnasio y club deportivo con clases y actividades.": "ジムとスポーツクラブで、レッスンやアクティビティがあります。",
-"Preguntá por pases por día.": "1日券があるか聞いてみましょう。",
 "Gimnasio con salas de entrenamiento y clases en Hivernage.": "Hivernageにあるジムで、トレーニングルームとレッスンがあります。",
 "Preguntá por pases por día si estás de paso.": "通りがかりなら、1日券があるか聞いてみましょう。",
 "Spa y hammam dentro de la medina, con masajes y tratamientos.": "medina内のスパとhammamで、マッサージやトリートメントがあります。",

@@ -168,7 +168,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Pasa por el Coliseo, San Pedro y el centro; ese domingo hay muchos cortes de tránsito.": "途经斗兽场、圣彼得和市中心；那个周日很多道路封闭。",
 "Pascua en el Vaticano": "梵蒂冈的复活节",
 "El Vía Crucis del Viernes Santo en el Coliseo y la misa de Pascua en la plaza de San Pedro. Hay muchísima gente.": "耶稣受难日在斗兽场举行的苦路仪式和圣彼得广场的复活节弥撒。人非常多。",
-"21 de abril": "4月21日",
 "Cumpleaños de Roma": "罗马生日",
 "El Natale di Roma: desfiles de gente vestida de romano antiguo en el Circo Máximo y museos con actividades.": "罗马诞辰日：在马克西穆斯竞技场有身着古罗马服装的游行，博物馆也有活动。",
 "Abierto de Italia de tenis": "意大利网球公开赛",

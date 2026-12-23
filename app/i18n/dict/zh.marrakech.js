@@ -541,7 +541,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Complejo deportivo con canchas de pádel y de fútbol, gimnasio y estudio de pilates.": "综合体育场馆,有板式网球场和足球场、健身房和普拉提工作室。",
 "Reservá la cancha con anticipación por sus redes.": "请通过他们的社交媒体提前预订场地。",
 "Gimnasio y club deportivo con clases y actividades.": "健身房兼体育俱乐部,有课程和各种活动。",
-"Preguntá por pases por día.": "可以问问有没有日票。",
 "Gimnasio con salas de entrenamiento y clases en Hivernage.": "Hivernage 的健身房,有训练室和课程。",
 "Preguntá por pases por día si estás de paso.": "如果只是路过,可以问问有没有日票。",
 "Spa y hammam dentro de la medina, con masajes y tratamientos.": "medina 内的水疗和 hammam,提供按摩和护理。",

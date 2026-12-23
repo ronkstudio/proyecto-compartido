@@ -501,7 +501,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Buen lugar para armar una vianda.": "适合备一份外带便餐。",
 "Súper chico cerca de la playa.": "海滩附近的小超市。",
 "Armá el picnic acá.": "在这里备齐野餐食物。",
-"Supermercado de barrio.": "社区超市。",
 "Más barato que los quioscos.": "比便利店便宜。",
 "Súper cooperativo del centro de Manly.": "Manly 中心区的合作社超市。",
 "Suma productos locales y a granel.": "还有本地产品和散装商品。",

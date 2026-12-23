@@ -1,0 +1,801 @@
+1|Salvador de Bahia
+2|Centre historique, musique afro-brésilienne et plages du Nordeste
+3|Pelourinho, églises, forts, points de vue et plages
+4|Acarajé, moqueca, marchés et tables face à la mer
+5|Bars avec musique, rodas de samba et boîtes de nuit
+6|Balades dans le centre historique, en bateau et en musique
+7|Praia do Forte, les îles de la baie et la côte
+8|Pousadas dans le centre historique, auberges de jeunesse et hôtels en bord de mer
+9|Marchés, artisanat, centres commerciaux, épiceries et supermarchés
+10|Surf, capoeira, plongée et sports de plage
+11|Spectacles, théâtres, cinémas et fêtes
+12|Pelourinho et le centre historique
+13|Églises et musique
+14|La ville haute coloniale, patrimoine mondial de l'humanité, avec des églises, des musées, des restaurants, des bars et des maisons de capoeira et de percussion.
+15|Le plus pratique pour se déplacer à pied, mais très touristique.
+16|Commerce et ville basse
+17|Port et marché
+18|La partie basse, au bord de la baie, avec le Mercado Modelo, le port et l'Elevador Lacerda qui la relie à la partie haute.
+19|Pour y passer la journée, pas pour y dormir.
+20|Barra et Ondina
+21|Pointe de la péninsule
+22|L'extrémité de la péninsule, avec le Farol da Barra, des plages, des hôtels et le zoo d'Ondina.
+23|La meilleure base alternative au centre historique.
+24|Rio Vermelho et Amaralina
+25|Bars et vie nocturne
+26|Quartiers branchés sur la côte atlantique, avec des bars, des restaurants et de la musique live.
+27|Pour ceux qui cherchent une soirée plus locale.
+28|Pituba, Stella Maris et Itapuã
+29|Larges plages
+30|La côte plus au nord, avec de grandes plages, des kiosques de plage et des promenades en bord de mer.
+31|Tranquille, avec une voiture ou en taxi.
+32|Bonfim et Itapagipe
+33|Église et couchers de soleil
+34|La péninsule côté baie, avec l'église de Nosso Senhor do Bonfim et le quartier de Ribeira.
+35|En dehors de Salvador
+36|Praia do Forte, Imbassaí, les îles de la baie et des destinations plus lointaines du Nordeste.
+37|Ce sont d'autres destinations : voir Excursions.
+38|Salvador en 1 jour
+39|L'essentiel du centre historique et de la côte si vous n'avez qu'une journée.
+40|Le cœur du centre historique.
+41|L'une des églises à visiter à l'intérieur.
+42|Pour descendre en ville basse sans risque.
+43|Artisanat et souvenirs près du port.
+44|Le meilleur endroit pour voir le coucher du soleil.
+45|De la musique bahianaise pour terminer la journée.
+46|Pour comprendre l'héritage africain.
+47|L'église des rubans colorés.
+48|Vue sur la baie à la pointe de la péninsule.
+49|Pour le coucher du soleil et les bars du quartier.
+50|Plage de la côte nord.
+51|Lagune entourée de dunes.
+52|Salvador gratuit
+53|Places, plages et points de vue sans dépenser en entrées.
+54|Avec les sculptures des orixás sur l'eau.
+55|Zoo et jardin botanique.
+56|Eaux calmes, si le temps s'y prête.
+57|Jeux en intérieur.
+58|Lapa – Rodoviária
+59|Lapa (gare routière), Campo da Pólvora (à 900 mètres du Pelourinho), Rodoviária (gare routière longue distance)
+60|Acesso Norte – Aeroporto
+61|Acesso Norte (correspondance avec la ligne 1), Iguatemi, Aeroporto
+62|Le métro relie le centre aux quartiers de l'intérieur, à la gare routière longue distance et à l'aéroport : du centre à l'aéroport, on combine les deux lignes.
+63|Vers le Pelourinho
+64|La station Campo da Pólvora se trouve à environ 900 mètres du centre historique.
+65|Vers la Barra
+66|De la station Lapa partent très fréquemment des bus vers la Barra et Ondina.
+67|Il s'achète dans n'importe quelle station et sert aussi pour la correspondance avec les bus de la ville.
+68|Bus de la ville
+69|Comment ils sont
+70|Il y a énormément de lignes et elles prêtent à confusion : il vaut mieux connaître le nom du quartier ou du centre commercial où l'on va.
+71|Bus exécutifs
+72|Les bus climatisés coûtent plus cher et sont plus confortables ; dans les bus ordinaires, on monte par la porte arrière.
+73|Le service s'arrête à minuit et reprend à l'aube ; seules quelques lignes circulent toute la nuit.
+74|Entre la ville haute et la ville basse
+75|Il relie le Pelourinho au Comércio en une minute : c'est le moyen sûr de descendre et de monter.
+76|La côte
+77|Ne descendez pas à pied par les rues en pente vers le port, même de jour.
+78|Aéroport et bus
+79|Aéroport (SSA)
+80|Il se trouve à environ 28 kilomètres du centre ; il y a une liaison avec le métro et des vols depuis Buenos Aires et d'autres villes d'Amérique du Sud.
+81|Gare routière longue distance
+82|Elle se trouve dans la partie neuve de la ville, loin du centre, à côté de la station de métro Rodoviária.
+83|Les taxis ordinaires peuvent refuser d'utiliser le compteur la nuit : convenez du prix à l'avance.
+84|Taxis exécutifs
+85|Blancs et bleus, sans compteur et avec un tarif sur un tableau : plus chers mais plus prévisibles.
+86|La circulation est agressive et il n'y a presque pas de pistes cyclables, sauf celle de la côte atlantique.
+87|Police civile
+88|Vols et agressions
+89|Salvador a la réputation d'avoir des vols dans la rue : sortez avec le strict minimum et sans bijoux ni appareils photo visibles.
+90|Les sites les plus touristiques, comme le Pelourinho et le Mercado Modelo, ont généralement une présence policière.
+91|Méfiez-vous de ceux qui vous abordent aimablement pour vous proposer quelque chose.
+92|Utilisez toujours l'Elevador Lacerda : les rues en pente vers le port sont dangereuses même de jour.
+93|La zone du port n'est pas faite pour la marche à pied la nuit.
+94|Déplacez-vous en taxi ou en voiture avec application et restez dans des endroits fréquentés.
+95|N'allez pas à la plage la nuit.
+96|Ne partagez pas un taxi avec des inconnus qui s'approchent.
+97|Les plages de Flamengo et de Stella Maris sont généralement parmi les plus calmes de jour.
+98|Avant d'entrer dans l'eau, consultez le bulletin de qualité des eaux de baignade de l'organisme environnemental de l'État.
+99|Ne traversez que lorsque les voitures se sont déjà arrêtées : le feu vert piéton ne suffit pas.
+100|Si vous louez une voiture, ne restez pas longtemps à l'intérieur, moteur éteint, dans la rue.
+101|Pour entrer au Brésil
+102|Real brésilien (BRL).
+103|On paie presque tout par carte ; dans les stands de rue, mieux vaut avoir un peu d'espèces.
+104|Service
+105|Beaucoup de restaurants ajoutent le service à l'addition : vérifiez avant de laisser plus.
+106|Acarajé
+107|La boule de haricots frite avec des crevettes, le classique des baianas dans la rue.
+108|Moqueca
+109|Le ragoût de poisson ou de fruits de mer au lait de coco et au dendê.
+110|Abará et vatapá
+111|D'autres plats de la cuisine bahianaise, aux racines afro-brésiliennes.
+112|Tapioca
+113|On la mange au petit-déjeuner et dans les stands de la côte.
+114|De décembre à mars, il fait chaud et c'est la saison des plages et des fêtes.
+115|Il pleut davantage entre avril et juillet, avec de fortes averses.
+116|C'est l'une des plus grandes fêtes du pays : réservez très longtemps à l'avance.
+117|On parle portugais ; avec l'espagnol, on se fait assez bien comprendre.
+118|Certaines plages ne sont pas propices à la baignade certains jours : consultez le bulletin.
+119|Demandez le prix avant d'acheter dans les stands de rue : on demande souvent plus aux touristes.
+120|Passeport de Salvador
+121|Marquez les lieux que vous connaissez et gagnez des tampons : églises, forts, plages, musées, acarajé, explorateur de quartiers…
+122|La nuit à Salvador
+123|🥁 Bars avec musique et boîtes de nuit
+124|Métro et bus
+125|Loin du métro : mieux vaut un taxi ou une appli
+126|Que cherchez-vous ? Églises, plages, acarajé, musées…
+127|Ex. : Pelourinho, Farol da Barra, Mercado Modelo…
+128|Ex. : Pelourinho, Barra, Rio Vermelho…
+129|Jusqu'au Pelourinho
+130|Depuis l'aéroport de Salvador (SSA)
+131|Métro de Salvador
+132|Lignes et stations
+133|Aéroport de Salvador
+134|L'aéroport est à environ 28 kilomètres du centre. Le métro est une bonne option : un bus gratuit mène du terminal à la station.
+135|Le métro arrive au centre : on combine les lignes 1 et 2 à Acesso Norte.
+136|Pour la Barra ou Ondina, descendez à la station Lapa et continuez en bus.
+137|Les taxis exécutifs (blancs et bleus) ont un tarif sur un tableau ; les taxis ordinaires peuvent ne pas utiliser le compteur : convenez du prix avant de monter.
+138|Emportez un peu d'espèces pour les stands de rue et les bancas, mais pas beaucoup : ici, il faut faire attention à son argent.
+139|Métro, bus, taxis et applis
+140|Comment se déplacer entre les quartiers
+141|Pour rentrer la nuit
+142|Utilisez toujours l'Elevador Lacerda pour monter et descendre entre la ville haute et la ville basse.
+143|Les bus s'arrêtent à minuit : pour rentrer la nuit, mieux vaut un taxi ou une appli.
+144|Consultez toujours le site officiel du métro et de la mobilité de la ville : les tarifs et les trajets changent.
+145|Métro, bus, taxis et voiture
+146|Dans le centre historique, nul besoin de voiture. Elle est utile pour aller aux plages du nord ou à Praia do Forte, mais la circulation est agressive et les piétons traversent d'un coup.
+147|Ne laissez rien en vue dans la voiture et ne restez pas longtemps à l'intérieur, moteur éteint, dans la rue.
+148|Utilisez Waze ou Google Maps, mais la nuit évitez les rues que vous ne connaissez pas.
+149|Itinéraires de bus et de métro, avec horaires en direct.
+150|Bahia : que faire (site de tourisme)
+151|Salvador a un aéroport principal : le Deputado Luís Eduardo Magalhães (SSA), à environ 28 kilomètres du centre. Vérifiez sur votre billet que c'est bien votre destination.
+152|Pour commander la bouchée typique de Bahia
+153|🛗 Comment monter et descendre entre la ville haute et la ville basse
+154|🌊 Comment se baigner en sécurité : quelles plages vérifier
+155|Informations touristiques sur l'Elevador Lacerda
+156|Informations touristiques sur la Barra
+157|Commissariat de protection des touristes
+158|Commissariat spécialisé pour les touristes, dans le centre historique. En cas d'urgence, appelez le 190.
+159|Police militaire de la Barra
+160|Police militaire de Rio Vermelho
+161|C'est là que se fait la demande de prolongation du séjour au Brésil.
+162|Hospital Português
+163|Hôpital privé près de la Barra. Présentez votre assurance voyage avant d'être pris en charge.
+164|Hospital 2 de Julho
+165|Hôpital près de la Barra. En cas d'urgence, appelez le 192.
+166|Hospital Aliança
+167|Hôpital privé sur la côte.
+168|Hospital Geral do Estado
+169|Hospital da Bahia
+170|Hôpital privé dans le quartier de Pituba.
+171|Espagne · Consulat général à Salvador
+172|Passeports, démarches et aide si on vous vole vos papiers. Adresse selon l'emplacement sur la carte.
+173|Italie · Consulat à Salvador
+174|Uruguay · Consulat à Salvador
+175|Chili · Consulat honoraire à Salvador
+176|Consulat honoraire : pour les démarches et une aide importante, contactez l'ambassade du Chili à Brasília. Adresse selon l'emplacement sur la carte.
+177|États-Unis · Agence consulaire à Salvador
+178|Agence consulaire : pour les passeports et les démarches importantes, contactez le consulat des États-Unis le plus proche. Adresse selon l'emplacement sur la carte.
+179|Aéroport de Salvador (SSA)
+180|Il se trouve à environ 28 kilomètres du centre ; il y a le métro et des taxis.
+181|Station Lapa
+182|Gare routière et métro ; d'ici partent les bus pour la Barra.
+183|Terminal des ferries pour Itaparica
+184|Terminal Turístico Náutico
+185|Police : 190
+186|Pour toute urgence nécessitant la police.
+187|Ambulance : 192
+188|Ambassade ou consulat d'Argentine
+189|Cherchez le bureau le plus proche sur la carte ; l'ambassade se trouve à Brasília.
+190|Ambassade ou consulat de Colombie
+191|Ambassade ou consulat du Mexique
+192|Ambassade ou consulat du Pérou
+193|Épicerie (mercadinho)
+194|Kiosque (banca)
+195|Gardien de la baie
+196|2 forts ou phares
+197|Forts et phares
+198|Dégustateur d'acarajé
+199|2 adresses de cuisine bahianaise
+200|Cuisine bahianaise
+201|Explorateur de la ville
+202|Soteropolitain honoraire
+203|Pour la chaleur et la plage
+204|Crème solaire, casquette et vêtements légers
+205|Une veste légère pour la pluie, qui tombe fort entre avril et juillet
+206|Des chaussures confortables pour les rues pavées du centre historique
+207|Les classiques de Salvador
+208|Centre historique et ville basse
+209|Barra, Rio Vermelho et les plages
+210|acarajé
+211|Cuisine bahianaise
+212|candomblé
+213|C'est la saison de la chaleur et de la plage : plus de monde et des prix plus élevés, surtout en janvier et février.
+214|Le carnaval de Salvador dure une semaine et c'est l'un des plus grands du monde, avec des défilés dans le centre historique, à Campo Grande et entre la Barra et Ondina. Les dates changent chaque année : réservez très longtemps à l'avance.
+215|Vendredi saint
+216|C'est un jour férié dans beaucoup d'endroits : vérifiez le fonctionnement des commerces et des transports.
+217|Tiradentes
+218|2 juillet
+219|Indépendance de Bahia
+220|Jour férié de l'État de Bahia, avec des défilés et des fêtes dans la ville.
+221|Indépendance du Brésil
+222|Notre-Dame d'Aparecida
+223|2 et 15 novembre
+224|Jour des morts et Proclamation de la République
+225|Deux jours fériés nationaux.
+226|20 novembre
+227|Journée de la conscience noire
+228|Journée en hommage à Zumbi dos Palmares, avec des activités culturelles.
+229|Jour férié national, en pleine saison estivale.
+230|Le 190 est la police et le 192 est le service d'ambulance.
+231|Avant de vous baigner, consultez le bulletin de qualité des eaux de baignade de l'organisme environnemental de l'État : certaines plages ne sont pas propres à la baignade.
+232|Centre historique et culture afro
+233|Place principale du centre historique, entourée de maisons coloniales colorées et scène de musique et de capoeira.
+234|Parcourez-le à pied ; rangez votre téléphone et n'emportez pas d'objets de valeur.
+235|Ascenseur qui relie la ville haute à la ville basse, avec vue sur la baie.
+236|C'est le moyen sûr de descendre au Mercado Modelo et à la zone du port.
+237|Place avec des églises sur les côtés et beaucoup d'animation d'artistes et de vendeurs.
+238|Bon point de départ pour parcourir le centre historique.
+239|Place ouverte au bord de la ville haute, près de l'ascenseur et du centre historique.
+240|Il sert de point de rencontre pour retrouver les bus.
+241|Église baroque du centre historique, à côté du couvent.
+242|Admirez les détails des azulejos et des autels.
+243|Église du centre historique liée à la dévotion afro-brésilienne.
+244|Combinez-la avec un tour du Largo do Pelourinho.
+245|Église de l'ordre des Carmes, dans le quartier historique.
+246|Renseignez-vous sur la visite du couvent et de l'église.
+247|Ancienne église du centre historique de Salvador.
+248|On la voit vite en parcourant le quartier.
+249|Église historique de la ville haute, près de la place principale.
+250|On la combine généralement avec le musée voisin.
+251|Basilique de la ville basse, face au port, avec une longue histoire dans la ville.
+252|Descendez toujours par l'Elevador Lacerda, pas par les pentes.
+253|Église très visitée de la péninsule d'Itapagipe, célèbre pour les rubans colorés que l'on voit dans le quartier.
+254|C'est un lieu de dévotion : entrez avec respect.
+255|Église et monastère à la pointe de la péninsule d'Itapagipe.
+256|On peut le combiner avec le fort de Monte Serrat.
+257|Le phare et le fort de la pointe de la péninsule, symbole du quartier et belvédère pour le coucher du soleil.
+258|C'est le meilleur endroit de la ville pour voir le coucher du soleil.
+259|Fort rond au-dessus de l'eau, en face du Mercado Modelo.
+260|On le voit très bien depuis le rivage.
+261|Fort colonial à la pointe d'Itapagipe, avec vue sur la baie.
+262|Combinez-le avec la visite de Bonfim.
+263|Petit fort en face de la plage de Porto da Barra.
+264|Il se trouve à quelques pas de la plage la plus centrale.
+265|Fort du centre-ville, sur la côte.
+266|Vérifiez que le musée du fort est ouvert avant d'y aller.
+267|Musée sur l'héritage africain au Brésil, au Terreiro de Jesus.
+268|C'est l'un des endroits les plus intéressants pour comprendre la ville.
+269|Musée d'art religieux, dans le centre historique.
+270|Prenez un moment pour les pièces coloniales.
+271|Musée sur l'histoire et les coutumes de la ville.
+272|Il se trouve sur la place principale du centre.
+273|Musée du carnaval de Salvador, avec de l'histoire et de la musique.
+274|Il aide à comprendre la fête même si vous n'y allez pas en février.
+275|Musée d'art avec des pièces de l'histoire de la province.
+276|Combinez-le avec des balades dans le quartier.
+277|Musée d'art moderne en bord de mer, avec un ensemble historique.
+278|Au bord de l'eau, avec vue sur la baie.
+279|Musée de la mer et de la navigation, dans le Forte de Santo Antônio.
+280|Combinez-le avec le Farol da Barra.
+281|Musée des arts décoratifs dans une maison historique.
+282|C'est un musée tranquille, idéal pour un jour de pluie.
+283|Maison dédiée à l'écrivain Jorge Amado, dans le centre historique.
+284|Pour ceux qui ont lu ses romans.
+285|Musée de la cuisine bahianaise, dans le centre historique.
+286|C'est idéal avant de goûter l'acarajé et la moqueca.
+287|Mémorial dédié à une religieuse très aimée de la ville.
+288|Il se trouve dans le quartier de Bonfim.
+289|Centre culturel qui rappelle les liens entre Bahia et l'Afrique.
+290|Ne manquez pas l'exposition permanente.
+291|Musée de cartes postales et de photographies anciennes de la ville.
+292|Il est petit et se visite vite.
+293|Terreiro de candomblé, très ancien lieu de culte de la ville.
+294|C'est un lieu sacré : demandez la permission et suivez les règles de ceux qui en ont la charge.
+295|Terreiro de candomblé historique de la ville.
+296|C'est un lieu de culte actif : visitez-le avec un guide local et avec respect.
+297|Terreiro de candomblé très connu à Salvador.
+298|Avant d'y aller, confirmez auprès de ceux qui s'en occupent s'il reçoit des visiteurs.
+299|Parc avec zoo et jardin botanique à Ondina.
+300|Grand parc pour marcher et courir.
+301|C'est une bonne idée pour ceux qui cherchent un peu de verdure.
+302|Promenade publique de la ville haute, avec vue sur la baie.
+303|C'est une courte promenade, à faire de jour.
+304|Réserve de dunes et de végétation près de la côte nord.
+305|Lagune aux eaux sombres entourée de dunes blanches, près de la plage d'Itapuã.
+306|C'est un lieu de légende : les lavandières le fréquentent encore.
+307|Lagune du centre avec des sculptures des orixás sur l'eau.
+308|Idéal pour une promenade au coucher du soleil.
+309|Belvédère avec une statue du Christ, dans le quartier de la Barra.
+310|Montez doucement : le soleil tape fort.
+311|Belvédère sur la mer à Rio Vermelho.
+312|Très bien pour le coucher du soleil.
+313|La plage la plus centrale et la plus fréquentée, là où la ville est née.
+314|Elle est bondée le week-end : surveillez vos affaires.
+315|Plage bien équipée et mer ouverte, très prisée des touristes.
+316|Il y a de fortes vagues : baignez-vous là où il y a d'autres baigneurs.
+317|Plage de la côte nord avec des kiosques et des vagues pour le surf.
+318|C'est l'une des plus tranquilles en journée, selon les voyageurs.
+319|Plage de la côte nord avec une ambiance locale et une mer plus calme.
+320|Essayez les stands de la plage.
+321|Grande plage de la côte nord, à la mer plus calme.
+322|Très fréquentée par les familles de la ville.
+323|Plage aux eaux calmes, plus sûre pour y aller avec des enfants.
+324|Consultez le bulletin de qualité des eaux de baignade avant de vous baigner.
+325|Plage urbaine à côté du phare, plus agréable pour se promener que pour se baigner.
+326|Regardez le coucher du soleil depuis le sable.
+327|Plage à côté du parc zoobotanique.
+328|C'est plus agréable pour se promener que pour se baigner.
+329|Plage d'Amaralina, avec du surf et une vraie vie de quartier.
+330|Plage de la baie, face à la péninsule d'Itapagipe.
+331|Se combine bien avec une visite à Bonfim.
+332|Plage urbaine avec une promenade en bord de mer.
+333|Agréable pour une promenade au coucher du soleil.
+334|Plage à la mer calme, fréquentée par les habitants.
+335|Il y a des kiosques pour prendre un verre.
+336|Stand d'acarajé, la spécialité de rue de la ville.
+337|Demandez-le avec les accompagnements proposés.
+338|Stand d'acarajé.
+339|Pour goûter la cuisine de rue typique de Bahia.
+340|Stand d'acarajé, un classique des baianas.
+341|Mieux vaut le manger sur place.
+342|Restaurant de cuisine brésilienne locale dans le centre historique.
+343|Réservez le week-end.
+344|Restaurant et bar de cuisine brésilienne et de fruits de mer dans le centre historique.
+345|Pour un repas tranquille entre deux balades.
+346|Restaurant de cuisine régionale.
+347|Pour goûter la moqueca et des plats bahianais.
+348|Restaurant de cuisine régionale dans le centre historique.
+349|Restaurant de cuisine régionale, avec des saveurs de l'intérieur des terres et de la mer.
+350|Pour changer de l'acarajé.
+351|Restaurant de cuisine régionale dans le centre.
+352|Bien pour le déjeuner.
+353|Restaurant de cuisine brésilienne dans le quartier du centre historique.
+354|Pour un dîner ou un déjeuner sans se presser.
+355|brésilienne
+356|Bar et restaurant de cuisine régionale dans le centre.
+357|Bien pour un déjeuner avec une boisson.
+358|Restaurant de cuisine régionale face à une place du centre historique.
+359|Il est plein à l'heure des repas.
+360|Restaurant de cuisine régionale dans le quartier de Barra.
+361|Pour le déjeuner près de la plage.
+362|Restaurant de fruits de mer, avec le crabe comme spécialité.
+363|Restaurant de fruits de mer et de viandes.
+364|Vérifiez s'il faut réserver.
+365|Restaurant de fruits de mer et de cuisine japonaise.
+366|Un plan plus élégant pour la soirée.
+367|Trattoria italienne dans le quartier de Barra.
+368|Bien pour un dîner avec du vin.
+369|Pour changer de la carte locale.
+370|Restaurant de cuisine arabe.
+371|Pour des repas rapides et à partager.
+372|Restaurant de cuisine portugaise.
+373|Restaurant de cuisine française.
+374|Grill de viandes.
+375|Pour les amateurs de viande.
+376|Venez avec un bon appétit.
+377|Chaîne de hamburgers.
+378|Pour manger vite et sans mauvaise surprise.
+379|Grill d'une chaîne internationale.
+380|Pour un dîner de viande à l'américaine.
+381|Restaurant de cuisine internationale.
+382|Pour changer de la cuisine locale.
+383|Restaurant de cuisine naturelle.
+384|Pour un repas plus léger.
+385|Pour des déjeuners légers.
+386|Pour un déjeuner léger.
+387|Cafés, douceurs et restauration rapide
+388|Café avec sandwichs et plats simples dans le centre.
+389|Pour un café entre deux musées.
+390|Café de pain au fromage, un classique brésilien.
+391|Pour un petit-déjeuner ou un goûter.
+392|Café de spécialité.
+393|Pour un café tranquille.
+394|Café à l'ambiance française.
+395|Pour un goûter tranquille.
+396|Pâtisserie et café.
+397|Bien pour une douceur.
+398|Boutique d'açaí, très ambiance plage.
+399|Pour se rafraîchir après la plage.
+400|Boutique d'açaí avec du tapioca.
+401|Pour un goûter bon marché.
+402|Chaîne de glaciers.
+403|Pour une glace par un après-midi chaud.
+404|Chaîne de sandwichs, avec plusieurs adresses.
+405|Pour quelque chose de rapide et bon marché.
+406|Chaîne brésilienne de restauration rapide.
+407|Chaîne de restauration rapide.
+408|Pour une petite pause rapide.
+409|Bars avec de la musique
+410|Bar du centre historique avec une ambiance musicale.
+411|L'ambiance monte la nuit : rentrez en taxi.
+412|Bar avec cuisine brésilienne.
+413|C'est un quartier de bars : choisissez-en un où il y a du monde.
+414|Bar à bières avec grillades.
+415|Bien pour y aller en groupe.
+416|Restaurant de hamburgers et pub.
+417|Restaurant de hamburgers avec des bières.
+418|Maison du groupe musical Olodum, avec des spectacles.
+419|Demandez ce qu'il y a au programme du jour ; la musique est le cœur du quartier.
+420|percussion
+421|École de percussion du groupe Olodum, un symbole du quartier.
+422|Une bonne façon d'écouter de la musique bahianaise en direct.
+423|Boîte de nuit du bord de mer.
+424|Boîte de nuit.
+425|Rentrez en taxi ou en voiture de VTC.
+426|Bar et boîte de nuit.
+427|Pour sortir le soir avec de la musique électronique.
+428|Bar lounge.
+429|Pour boire un verre le soir.
+430|Établissement de nuit.
+431|Mieux vaut y aller accompagné.
+432|Bar avec vue sur la baie pour voir le coucher du soleil.
+433|Club de nuit.
+434|Vérifiez les dates et réservez à l'avance.
+435|Bar à l'ambiance décontractée.
+436|Bar de style moderne.
+437|Visite guidée à pied du Pelourinho et de ses environs, pour comprendre les églises et l'histoire.
+438|Choisissez des guides accrédités et sortez de jour.
+439|Bus touristique ouvert qui passe par les principaux points d'intérêt.
+440|bus-touristique
+441|Visite organisée d'un lieu de culte afro-brésilien, avec un guide et dans le respect.
+442|Demandez la visite auprès d'agences ou de la fédération et suivez les règles.
+443|Lieu où l'on pratique la capoeira, avec des cours et des rodas.
+444|Demandez s'il y a des cours pour les visiteurs.
+445|Centre culturel à vocation afro, dans le centre historique.
+446|Renseignez-vous sur les ateliers ou les expositions.
+447|Centre d'artisanat dans le centre historique.
+448|Pour rapporter des souvenirs fabriqués dans la ville.
+449|Mer et baie
+450|Terminal d'où partent des promenades en bateau sur la baie.
+451|Renseignez-vous sur les départs du jour.
+452|Terminal de ferrys vers l'île d'Itaparica, une excursion d'une journée.
+453|Terminal du port où arrivent les bateaux de croisière.
+454|Le quartier du port n'est pas recommandé pour se promener la nuit.
+455|Site de plongée sur une épave de la baie.
+456|Cela se fait avec une agence agréée.
+457|Site de plongée sur une épave de la côte.
+458|Demandez une agence agréée.
+459|Épave fréquentée par les plongeurs.
+460|Uniquement avec un centre de plongée.
+461|Point d'information touristique dans le centre.
+462|Demandez quelles visites sont proposées ce jour-là.
+463|informations
+464|Côte nord et plus loin
+465|Village de plage au nord de Salvador, célèbre pour le projet Tamar de protection des tortues marines.
+466|On y va en bus ou en voiture ; partez tôt.
+467|Centre de protection des tortues marines à Praia do Forte.
+468|Village paisible entre la mer et une rivière qui longe la côte.
+469|Il se combine bien avec Praia do Forte.
+470|Plage presque déserte à environ 90 kilomètres de la ville, avec un petit ruisseau.
+471|C'est un long trajet : prévoyez-y toute la journée.
+472|Île de la baie à laquelle on accède en ferry.
+473|Choisissez le ferry du matin.
+474|Île de la baie.
+475|On y va en promenade en bateau.
+476|Île très calme et jolie au sud de Salvador.
+477|C'est une excursion de plusieurs jours.
+478|Île très fréquentée, avec des restaurants, des auberges de jeunesse et quatre plages à l'eau claire.
+479|Il vaut mieux y dormir.
+480|Ville vers le nord, sur la route de la côte du Nordeste.
+481|Idéal pour un long trajet le long de la côte.
+482|Pousada dans le centre historique.
+483|Pousada du centre historique.
+484|Auberge de jeunesse du centre historique.
+485|Pour les routards.
+486|Auberge de jeunesse dans le centre historique.
+487|Près de tout.
+488|Hôtel dans un couvent historique du centre-ville.
+489|C'est l'un des endroits les plus spéciaux pour dormir en ville.
+490|Hôtel de charme dans le centre historique.
+491|Petit hôtel dans un quartier historique.
+492|Demandez comment y aller.
+493|Hôtel dans une maison coloniale du centre.
+494|Pour dormir dans le quartier historique.
+495|Hôtel classique du centre.
+496|Pour un voyage avec un budget élevé.
+497|Hôtel de luxe au centre-ville.
+498|Pour une escapade tout confort.
+499|Auberge de jeunesse dans le quartier de la Barra.
+500|Auberge de jeunesse dans le quartier de la Barra.
+501|Pousada dans le quartier de la Barra.
+502|Près de la plage.
+503|Pousada dans le quartier de la Barra.
+504|Pour être près du phare.
+505|Hôtel d'une chaîne dans le quartier d'Ondina.
+506|Hôtel dans le quartier d'Ondina.
+507|Près de la plage d'Ondina.
+508|Rio Vermelho et Pituba
+509|Hôtel économique d'une chaîne.
+510|Option pratique.
+511|Hôtel d'une chaîne internationale.
+512|Hôtel d'une chaîne à Rio Vermelho.
+513|Pour un quartier de bars.
+514|Hôtel haut de gamme face à la mer.
+515|Auberge de jeunesse à Rio Vermelho.
+516|Auberge à Rio Vermelho.
+517|Hôtel en bord de plage à Pituba.
+518|Hôtel d'une chaîne à Pituba.
+519|Pour être près des centres commerciaux.
+520|Hôtel économique d'une chaîne.
+521|Une option pratique.
+522|Marché d'artisanat et de souvenirs à côté du port, près de l'Elevador Lacerda.
+523|Marchandez toujours : presque personne ne s'en tient au premier prix.
+524|Marché populaire avec des produits locaux, des herbes et de la nourriture.
+525|C'est un lieu très local ; venez avec peu d'affaires et restez prudent.
+526|Marché de quartier avec des fruits et des légumes.
+527|Plutôt pour voir l'ambiance locale.
+528|Marché de la zone nord.
+529|Pour voir comment les gens du coin font leurs courses.
+530|Marché du quartier de Rio Vermelho.
+531|Pour goûter la cuisine locale.
+532|Centre commercial dans le quartier de la Barra.
+533|Pour se réfugier de la chaleur.
+534|Centre commercial et bureaux.
+535|Galerie commerciale de la Barra.
+536|Pour des achats en passant.
+537|Galerie commerciale du quartier de Pituba.
+538|Pour faire des achats près de la plage.
+539|Kiosque à magazines et friandises (une « banca ») près du fort.
+540|C'est la petite boutique de passage typique de la ville.
+541|Kiosque à magazines et friandises (« banca ») dans le centre.
+542|On y trouve l'essentiel : eau, friandises, journaux.
+543|Kiosque à journaux et friandises dans le quartier Canela.
+544|Kiosque à magazines et friandises à la Barra.
+545|Pour acheter quelque chose en passant.
+546|Petite épicerie de quartier (« mercadinho ») pour le quotidien.
+547|Pour acheter de l'eau et de quoi grignoter.
+548|Petite épicerie de quartier (« mercadinho ») dans le quartier de la Barra.
+549|Petite épicerie de quartier (« mercadinho ») près du centre.
+550|Pour acheter de l'eau.
+551|Supérette d'une station-service.
+552|Pour trouver quelque chose à toute heure.
+553|Supermarché de la chaîne Hiperideal, dans le quartier de la Barra.
+554|Pour remplir le frigo si vous restez plusieurs jours.
+555|Supermarché d'une chaîne.
+556|Près du quartier de la Barra.
+557|Pour tout acheter au même endroit.
+558|Supermarché du quartier de la Barra.
+559|Pour les courses de tous les jours.
+560|Pour l'essentiel.
+561|Supermarché de la chaîne Hiperideal, près de Rio Vermelho.
+562|Pour faire des courses près des bars.
+563|Supermarché d'une chaîne à Rio Vermelho.
+564|Près du quartier des bars.
+565|Galeries d'art
+566|Galerie d'art locale dans le centre historique, citée par les voyageurs.
+567|Pour rapporter de l'art créé en ville.
+568|Galerie d'art et de photographie.
+569|Pour voir des images de la ville.
+570|Galerie d'art.
+571|Pour l'art contemporain.
+572|Galerie et maison d'art.
+573|Pour rapporter quelque chose de différent.
+574|Galerie d'art réputée de la ville.
+575|Plage et eau
+576|Vagues pour le surf sur la côte nord, en pleine mer.
+577|Il y a des écoles et de la location de planches.
+578|Plage aux vagues fortes pour les surfeurs.
+579|Demandez conseil aux habitants sur les courants.
+580|Zone de surf sur la côte atlantique.
+581|Observez la mer avant d'entrer.
+582|Le club nautique de la ville.
+583|Renseignez-vous sur les sorties en voilier.
+584|Club de voile traditionnel.
+585|Renseignez-vous sur les balades en saveiro.
+586|Marina de yachts.
+587|Pour voir des bateaux et se renseigner sur les sorties.
+588|Salles de sport et arts martiaux
+589|Salle de sport.
+590|École de natation.
+591|Idéal pour s'entraîner.
+592|Salle de sport dans le centre.
+593|Pour s'entraîner pendant le voyage.
+594|Centre sportif avec piscine.
+595|Pour nager ou s'entraîner.
+596|Académie d'arts martiaux.
+597|Danse et capoeira
+598|École de ballet.
+599|Pour assister à des cours ouverts.
+600|Lieu où l'on pratique la capoeira.
+601|Demandez s'il y a des rodas ouvertes.
+602|École de danse.
+603|Pour prendre un cours.
+604|École d'arts du cirque.
+605|Pour voir des ateliers.
+606|Salle de sport d'une chaîne.
+607|Renseignez-vous sur le pass journalier.
+608|Le principal théâtre de la ville, avec musique, danse et théâtre.
+609|Théâtre historique de la ville.
+610|Pour voir des pièces locales.
+611|Théâtre dans le centre historique.
+612|Pour des spectacles de quartier.
+613|Théâtre du quartier de la Barra.
+614|Pour une soirée au théâtre.
+615|Théâtre de Pituba.
+616|Pour voir des spectacles.
+617|Le théâtre de la ville.
+618|Consultez la programmation.
+619|Cinéma historique de la ville.
+620|Pour le cinéma d'auteur.
+621|Cinéma d'une chaîne.
+622|Cinéma dans le centre commercial de la Barra.
+623|Salle de cinéma du Musée d'art moderne.
+624|Cinéma d'auteur au bord de la mer.
+625|Art et culture
+626|Espace consacré à la musique de Bahia.
+627|Pour découvrir les rythmes de la ville.
+628|Centre culturel avec des expositions.
+629|Consultez l'agenda du mois.
+630|Petit centre culturel.
+631|Pour écouter de la poésie.
+632|Espace d'art dédié à l'artiste Carybé.
+633|Pour voir de l'art local.
+634|Centre culturel dédié à un musicien bahianais.
+635|Pour voir une exposition.
+636|Centre d'art et d'afoxé, un groupe de percussions de carnaval.
+637|Pour ressentir la culture bahianaise.
+638|afoxé
+639|Centre lié à l'afoxé Filhos de Gandhy, l'un des groupes les plus connus du carnaval.
+640|Pour découvrir l'histoire du groupe.
+641|Parc d'attractions couvert.
+642|Bon plan pour les enfants et les jours de pluie.
+643|Parc avec un rocher d'importance religieuse.
+644|C'est un lieu de culte : allez-y avec respect.
+645|Visites et expériences
+646|À visiter dans la journée.
+647|Jour 1 · matin
+648|Jour 1 · après-midi
+649|Jour 2 · matin
+650|Jour 2 · après-midi
+651|Jour 2 · soir
+652|Jour 3 · matin
+653|Jour 3 · après-midi
+654|Avec des enfants ou sous la pluie
+655|Idées pour les enfants et pour les jours de mauvais temps.
+656|Un plan à l'intérieur.
+657|Pour un jour de pluie.
+658|Métro
+659|Deux lignes
+660|Carte
+661|Voiture et vélo
+662|Police
+663|Ambulance (SAMU)
+664|Plages
+665|Circulation
+666|Conditions selon votre passeport
+667|Vérifiez sur le site officiel du consulat quel document ou visa il vous faut avant d'acheter vos billets.
+668|Pays voisins
+669|Beaucoup de voyageurs de la région entrent avec leur carte d'identité : vérifiez avant.
+670|Cartes et espèces
+671|Manger comme les locaux
+672|Climat et saison
+673|Été
+674|Pluies
+675|Carnaval
+676|Ex. : LATAM, GOL, Aerolíneas Argentinas…
+677|Montant en reais
+678|Site de l'aéroport
+679|Avant de sortir, rangez votre téléphone : ne le tenez pas à la main dans la rue.
+680|Si votre téléphone accepte l'eSIM, vous pouvez l'activer avant de partir : c'est le plus pratique.
+681|Pour acheter une carte SIM au Brésil, on vous demande votre passeport, et parfois un CPF (numéro fiscal) : les boutiques des opérateurs s'en occupent.
+682|Beaucoup de bars, d'hôtels et de centres commerciaux ont le Wi-Fi gratuit.
+683|On peut presque tout payer par carte, y compris sans contact.
+684|Si le distributeur ou le terminal propose de vous débiter dans votre devise, choisissez de payer en reais.
+685|Localiza
+686|Movida
+687|Unidas
+688|Hertz
+689|Avec un permis d'un pays du Mercosur, vous pouvez conduire en tant que touriste ; sinon, prenez aussi le permis international.
+690|Voitures avec chauffeur. Vous voyez le prix avant de commander.
+691|L'autre appli de VTC très utilisée au Brésil, avec des taxis aussi.
+692|Cartes et itinéraires en transports, à pied et à vélo.
+693|Pour manger
+694|L'appli de livraison de repas la plus utilisée au Brésil.
+695|Repas, courses et pharmacie livrés à domicile.
+696|Au Brésil, on l'utilise pour tout : réservations, questions et même commandes.
+697|Pour traduire
+698|Pour parler avec ceux qui ne parlent pas votre langue : traduit ce que vous dites, les textes et les panneaux avec l'appareil photo.
+699|Grèves (greve), blocages de routes et manifestations dans l'actualité du jour.
+700|⭐ À la une cette semaine. Pour d'autres idées, demandez à l'office de tourisme : confirmez avant d'y aller.
+701|Bonjour (l'après-midi, « Boa tarde » ; le soir, « Boa noite »)
+702|Bonjour, à tout moment
+703|Merci (« obrigado » pour un homme, « obrigada » pour une femme)
+704|S'il vous plaît
+705|Salut
+706|Pour demander l'addition
+707|Pour demander si on accepte la carte
+708|Pour demander si l'on peut vous répondre en espagnol
+709|📱 Comment protéger votre téléphone dans la rue et à la plage
+710|Aide aux touristes
+711|Hôpitaux
+712|Aéroport et terminaux
+713|Consulats
+714|Police fédérale
+715|Hôpital public avec service des urgences.
+716|Gare routière longue distance
+717|Urgences médicales.
+718|Les pharmacies ouvertes, sur la carte.
+719|Boulangerie
+720|Pèlerin
+721|3 églises
+722|Églises
+723|Roi de la plage
+724|3 plages
+725|Rat de musée
+726|Lieux dans 4 quartiers différents
+727|Passeport ou pièce d'identité en cours de validité et une copie sur le téléphone
+728|Vérifier sur le site officiel ce qu'il vous faut pour entrer selon votre passeport
+729|Acheter une eSIM de voyage ou activer l'itinérance
+730|Télécharger ce guide avant de partir
+731|centre commercial
+732|épicerie
+733|De décembre à mars
+734|1er janvier
+735|Nouvel An
+736|Jour férié national : de nombreux commerces et services fonctionnent différemment.
+737|Février ou mars, selon l'année
+738|Mars ou avril, selon l'année
+739|21 avril
+740|Jour férié national.
+741|1er mai
+742|Fête du Travail
+743|7 septembre
+744|12 octobre
+745|25 décembre
+746|Noël
+747|Urgences
+748|Voyagez avec une assurance qui couvre les soins médicaux à l'étranger.
+749|Le guide comprend des lieux vérifiés, chacun situé sur la carte.
+750|Nous utilisons des niveaux ($ à $$$$) plutôt que des montants, car les prix changent souvent. Dans beaucoup d'endroits, le niveau est une estimation, et c'est indiqué.
+751|Parcs et belvédères
+752|Emportez de l'eau et de la crème solaire.
+753|Portez des chaussures confortables.
+754|Le week-end, c'est bondé.
+755|Demandez le plat du jour.
+756|Réservez si vous venez en groupe.
+757|Idéal pour y aller en groupe.
+758|Pour des pâtes et des pizzas.
+759|Restaurant de cuisine italienne.
+760|Restaurant de cuisine mexicaine.
+761|Pour un dîner tranquille.
+762|Pour un dîner décontracté.
+763|açaí
+764|rapide
+765|Pour un repas pas cher.
+766|brésilienne
+767|Pour une soirée décontractée.
+768|Pour un dîner décontracté avec de la bière.
+769|Apporte une pièce d'identité.
+770|Idéal pour un verre au coucher du soleil.
+771|Pour commencer la soirée.
+772|Pour boire un verre au calme.
+773|bar à cocktails
+774|guide
+775|Idéal pour se repérer le premier jour.
+776|artisanat
+777|baie
+778|Partez tôt.
+779|Très sympa avec des enfants.
+780|Îles
+781|Réservez à l'avance en haute saison.
+782|Renseignez-vous sur le petit-déjeuner.
+783|Réservez à l'avance.
+784|Pour rencontrer du monde.
+785|Demandez une chambre avec vue.
+786|Pour un séjour confortable.
+787|Réservez à l'avance en haute saison.
+788|Pour petit budget.
+789|Marchés
+790|Pour les courses rapides.
+791|galerie
+792|Pour l'eau et les snacks.
+793|Per qualcosa di veloce.
+794|Supermarché de quartier.
+795|Pour les collectionneurs.
+796|Renseignez-vous sur les pass journaliers.
+797|natation
+798|Renseignez-vous sur les cours d'essai.
+799|Théâtres
+800|Cinémas
+801|Pour un plan les jours de pluie.

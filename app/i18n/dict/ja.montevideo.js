@@ -393,7 +393,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Preguntá por una privada.": "個室があるか尋ねましょう。",
 "Hoteles económicos y medianos": "格安・中級ホテル",
 "Hotel sencillo del Centro.": "Centro地区の簡素なホテル。",
-"Preguntá por el desayuno.": "朝食について尋ねましょう。",
 "Hotel de cadena frente a la rambla.": "rambla（川沿いの遊歩道）に面したチェーンホテル。",
 "Pedí habitación al río.": "川側の部屋を頼みましょう。",
 "Hotel antiguo y céntrico.": "中心部にある古いホテル。",

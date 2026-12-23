@@ -334,7 +334,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Cervecería artesanal con buena variedad de estilos y comida.": "Craft-Brauerei mit großer Auswahl an Bierstilen und Essen.",
 "Suele tener promoción de dos por uno a la tarde.": "Nachmittags gibt es meist eine Zwei-für-eins-Aktion.",
 "Cervecería con platos abundantes, hamburguesas y carnes.": "Brauerei mit reichhaltigen Gerichten, Burgern und Fleisch.",
-"Para una cena informal con cerveza.": "Für ein zwangloses Abendessen mit Bier.",
 "Cervecería muy popular, con comida y buena variedad de cervezas.": "Sehr beliebte Brauerei mit Essen und großer Bierauswahl.",
 "Reservá si querés cenar.": "Reserviert, wenn ihr zu Abend essen wollt.",
 "Cervecería en el Centro, con cervezas de la casa.": "Brauerei im Centro mit hauseigenen Bieren.",

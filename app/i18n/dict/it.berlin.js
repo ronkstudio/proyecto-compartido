@@ -195,7 +195,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El festival internacional de cine de Berlín, con funciones abiertas al público en toda la ciudad.": "Il festival internazionale del cinema di Berlino, con proiezioni aperte al pubblico in tutta la città.",
 "Fines de abril o mayo": "Fine aprile o maggio",
 "Un fin de semana en que las galerías de arte abren sus muestras nuevas, con entrada libre.": "Un fine settimana in cui le gallerie d'arte aprono le nuove mostre, a ingresso libero.",
-"Día del Trabajador": "Festa dei lavoratori",
 "Feriado con fiestas en la calle y manifestaciones, sobre todo en Kreuzberg. Hay cortes de tránsito.": "Giorno festivo con feste in strada e manifestazioni, soprattutto a Kreuzberg. Ci sono chiusure al traffico.",
 "Carnaval de las Culturas": "Carnevale delle Culture",
 "Cuatro días de desfile, música y comida de todo el mundo en Kreuzberg, el fin de semana de Pentecostés.": "Quattro giorni di sfilata, musica e cibo da tutto il mondo a Kreuzberg, nel fine settimana di Pentecoste.",

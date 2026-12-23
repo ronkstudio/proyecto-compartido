@@ -334,7 +334,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Cervecería artesanal con buena variedad de estilos y comida.": "スタイル豊富なクラフトビールと料理が楽しめるブルワリー。",
 "Suele tener promoción de dos por uno a la tarde.": "午後は2杯で1杯分の料金になるプロモーションがよくあります。",
 "Cervecería con platos abundantes, hamburguesas y carnes.": "ボリュームのある料理、ハンバーガー、肉料理があるブルワリー。",
-"Para una cena informal con cerveza.": "ビールを飲みながらカジュアルに夕食をとるのに。",
 "Cervecería muy popular, con comida y buena variedad de cervezas.": "とても人気のブルワリーで、料理とさまざまなビールがあります。",
 "Reservá si querés cenar.": "夕食をとるなら予約しましょう。",
 "Cervecería en el Centro, con cervezas de la casa.": "自家製ビールがある中心部のブルワリー。",

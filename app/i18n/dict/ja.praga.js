@@ -506,7 +506,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Recorridos privados para grupos por Praga y alrededores.": "プラハと近郊を巡るグループ向けプライベートツアー。",
 "Preguntá en qué idioma es la guía.": "ガイドの言語を確認しましょう。",
 "Recorrido guiado que combina micro, barco y caminata.": "バス、船、徒歩を組み合わせたガイドツアー。",
-"Sirve para ubicarte el primer día.": "初日に街の位置関係をつかむのに便利。",
 "Visita guiada y degustación en la cervecería de Smíchov.": "スミーホフの醸造所のガイド見学と試飲。",
 "Confirmá el idioma de la visita.": "ツアーの言語を確認してください。",
 "La capilla decorada con huesos humanos, a una hora de tren.": "人骨で装飾された礼拝堂。列車で1時間です。",

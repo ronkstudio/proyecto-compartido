@@ -272,7 +272,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Parque de Key Biscayne con una playa larga y de agua tranquila, muy elegida por las familias.": "Key Biscayne 的公园，有长长的海滩和平静的海水，很受家庭游客青睐。",
 "El estacionamiento se paga.": "停车需付费。",
 "Playas de agua turquesa y senderos en el sur de Key Biscayne.": "Key Biscayne 南端的碧绿海水沙滩和步道。",
-"Llevá agua y protector solar.": "请带上水和防晒霜。",
 "Parque costero con una pileta natural de agua de mar, paseos y lugar para hacer picnic.": "滨海公园，有天然海水泳池、步道和野餐区。",
 "Es un buen plan tranquilo con chicos.": "很适合带孩子轻松游玩。",
 "Un parque estatal grande sobre la bahía, en el norte del condado.": "位于该县北部、临海湾的大型州立公园。",

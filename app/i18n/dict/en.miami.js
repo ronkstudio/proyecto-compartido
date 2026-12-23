@@ -272,7 +272,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Parque de Key Biscayne con una playa larga y de agua tranquila, muy elegida por las familias.": "A park on Key Biscayne with a long beach and calm water, a favorite with families.",
 "El estacionamiento se paga.": "Parking is paid.",
 "Playas de agua turquesa y senderos en el sur de Key Biscayne.": "Turquoise-water beaches and trails at the southern end of Key Biscayne.",
-"Llevá agua y protector solar.": "Bring water and sunscreen.",
 "Parque costero con una pileta natural de agua de mar, paseos y lugar para hacer picnic.": "A coastal park with a natural saltwater pool, walks and picnic areas.",
 "Es un buen plan tranquilo con chicos.": "It's a nice, relaxed outing with kids.",
 "Un parque estatal grande sobre la bahía, en el norte del condado.": "A large state park on the bay, in the north of the county.",

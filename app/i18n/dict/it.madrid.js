@@ -300,7 +300,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Las fiestas de San Cayetano, San Lorenzo y La Paloma en Lavapiés y La Latina, con farolillos, música y chotis.": "Le feste di San Cayetano, San Lorenzo e La Paloma a Lavapiés e La Latina, con lanterne, musica e chotis.",
 "Fiesta de la Trashumancia": "Festa della Transumanza",
 "Un rebaño de ovejas cruza el centro de Madrid por una antigua cañada, una tradición única.": "Un gregge di pecore attraversa il centro di Madrid lungo un antico tratturo, una tradizione unica.",
-"12 de octubre": "12 ottobre",
 "Fiesta Nacional de España": "Festa nazionale spagnola",
 "Desfile militar por el Paseo de la Castellana.": "Parata militare lungo il Paseo de la Castellana.",
 "La Almudena": "La Almudena",

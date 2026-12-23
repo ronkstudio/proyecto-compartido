@@ -327,7 +327,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Sirve para cambiar un poco de la cocina griega.": "Parfait pour changer un peu de la cuisine grecque.",
 "Restaurante italiano en la calle Skoufa, en Kolonaki.": "Restaurant italien rue Skoufa, à Kolonaki.",
 "Combinalo con un paseo de compras.": "Associez-le à une balade shopping.",
-"Restaurante de cocina mexicana.": "Restaurant de cuisine mexicaine.",
 "Para compartir entre varios.": "À partager à plusieurs.",
 "Restaurante italiano elegante en Patriarchou Ioakeim.": "Restaurant italien élégant rue Patriarchou Ioakeim.",
 "Reservá y vestite un poco.": "Réservez et soignez un peu votre tenue.",
