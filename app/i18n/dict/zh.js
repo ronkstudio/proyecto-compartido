@@ -3946,6 +3946,7 @@ window.I18N_FULL = {
 "Sirve para una cena tranquila.": "适合安静地吃一顿晚餐。",
 "Llevá lo justo y cuidá el celular.": "只带必需品,小心手机。",
 "ciclovía": "自行车道",
+"Mirá el calendario de partidos.": "请查看比赛日程。",
 "aviación": "航空",
 "Sur": "南部",
 "Norte": "北部",

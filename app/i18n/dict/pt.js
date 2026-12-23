@@ -3953,6 +3953,7 @@ window.I18N_FULL = {
 "Sirve para una cena tranquila.": "Serve para um jantar tranquilo.",
 "Llevá lo justo y cuidá el celular.": "Leve só o necessário e cuide do celular.",
 "ciclovía": "ciclovia",
+"Mirá el calendario de partidos.": "Veja o calendário de jogos.",
 "aviación": "aviação",
 "Sur": "Sul",
 "Norte": "Norte",

@@ -3,7 +3,7 @@
    price: 0 = gratis, 1 = $, 2 = $$, 3 = $$$, 4 = $$$$, null = no aplica.
 
    De dónde salen los datos (detalle y fechas en docs/fuentes-mendoza.md):
-   Wikivoyage (Mendoza), OpenStreetMap, webs oficiales de cada lugar y del
+   Wikivoyage (Mendoza), OpenStreetMap, webs de los lugares (no todas consultadas) y del
    ente de turismo. Sin precios ni horarios exactos: cambian seguido. */
 window.CITY_DATA = window.CITY_DATA || {};
 window.CITY_DATA.mendoza = {
@@ -85,7 +85,7 @@ window.CITY_DATA.mendoza = {
       { t: "Al Centro", d: "Hay remises y taxis con tarifa fija en el aeropuerto y colectivos urbanos, que tardan más. Para el colectivo hace falta la tarjeta de transporte, que no se vende en el aeropuerto." }
     ] },
     { icon: "🚋", title: "Transporte urbano", items: [
-      { t: "Mendotran", d: "Es el sistema de colectivos de la ciudad. Se paga con una tarjeta recargable (Red Bus) y no con efectivo." },
+      { t: "Mendotran", d: "Es el sistema de colectivos de la ciudad. Se paga con una tarjeta recargable y no con efectivo." },
       { t: "Metrotranvía", d: "Un tranvía eléctrico une el centro con Maipú, hasta Gutiérrez. Usa la misma tarjeta que los colectivos." },
       { t: "Uber y taxis", d: "Mendoza es una de las pocas ciudades del país donde Uber funciona, y suele ser más cómodo que el taxi." },
       { t: "Bicicleta", d: "Hay ciclovías por toda la ciudad y un sistema de bicis públicas (biciTRAN). Muchos hostels ayudan a alquilar bicis." }
@@ -142,7 +142,7 @@ window.CITY_DATA.mendoza = {
     ] },
     { icon: "🕘", title: "Horarios y siesta", items: [
       { t: "Siesta", d: "Muchos comercios cierran a mediodía y vuelven a abrir a la tarde. Los bancos suelen atender solo a la mañana." },
-      { t: "Comidas", d: "Se cena muy tarde: las cocinas abren de noche y los restaurantes se llenan después de las diez. Los fines de semana, más tarde todavía." },
+      { t: "Comidas", d: "Se cena muy tarde: las cocinas abren de noche y los restaurantes se llenan bien entrada la noche. Los fines de semana, más tarde todavía." },
       { t: "Bodegas", d: "Casi todas necesitan reserva para visitar y degustar: reservá con tiempo, sobre todo en vendimia." }
     ] },
     { icon: "🌤️", title: "Clima y cuándo venir", items: [

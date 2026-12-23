@@ -546,5 +546,15 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Bandera de los Andes 2603": "Bandera de los Andes 2603",
 "Juan y Mateo Clark 404": "Juan y Mateo Clark 404",
 "A unos 11 km del Centro": "À environ 11 km du centre-ville",
-"Acceso Este y Costanera, Guaymallén": "Acceso Este et Costanera, Guaymallén"
+"Acceso Este y Costanera, Guaymallén": "Acceso Este et Costanera, Guaymallén",
+"Es el sistema de colectivos de la ciudad. Se paga con una tarjeta recargable y no con efectivo.": "C'est le réseau de bus de la ville. On paie avec une carte rechargeable, pas en espèces.",
+"Se cena muy tarde: las cocinas abren de noche y los restaurantes se llenan bien entrada la noche. Los fines de semana, más tarde todavía.": "On dîne très tard : les cuisines ouvrent le soir et les restaurants se remplissent tard dans la nuit. Le week-end, encore plus tard.",
+"Se llena tarde, ya de madrugada.": "Il se remplit tard, au petit matin.",
+"Se sale tarde: empieza a llenarse bien entrada la noche.": "On sort tard : il commence à se remplir tard dans la nuit.",
+"Consultá la temporada y el estado de los remontes antes de ir.": "Renseignez-vous sur la saison et l'état des remontées avant d'y aller.",
+"Remontes del centro de esquí Penitentes.": "Remontées mécaniques de la station de ski de Penitentes.",
+"Consultá la temporada antes de ir.": "Renseignez-vous sur la saison avant d'y aller.",
+"Estadio de fútbol de Mendoza.": "Stade de football de Mendoza.",
+"Tours, museos y degustaciones": "Visites, musées et dégustations",
+"Información en la terminal": "Information au terminal"
 });

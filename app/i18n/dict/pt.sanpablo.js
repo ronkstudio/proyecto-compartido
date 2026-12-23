@@ -606,7 +606,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Uno de los mejores y más importantes circuitos del mundo, sede del Gran Premio de Brasil.": "Um dos melhores e mais importantes autódromos do mundo, sede do Grande Prêmio do Brasil.",
 "Fijate en el calendario de carreras.": "Confira o calendário de corridas.",
 "El único estadio de primera división de la zona, junto a la estación Tietê.": "O único estádio de primeira divisão da região, junto à estação Tietê.",
-"Mirá el calendario de partidos.": "Veja o calendário de jogos.",
 "El club de golf de San Pablo, fundado por inmigrantes británicos, con dieciocho hoyos.": "O clube de golfe de São Paulo, fundado por imigrantes britânicos, com dezoito buracos.",
 "Se necesita ser socio de un club de golf.": "É preciso ser sócio de um clube de golfe.",
 "Un club de aviación general con clases de piloto comercial.": "Um clube de aviação geral com aulas de piloto comercial.",

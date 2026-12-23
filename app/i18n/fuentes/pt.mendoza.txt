@@ -553,139 +553,150 @@
 553|Para as crianças brincarem um pouco.
 554|Parque com brinquedos e espaços verdes.
 555|Para passar uma tarde em família.
-556|Compras e mercados
-557|Dia 1 · manhã
-558|Dia 1 · tarde
-559|Dia 1 · noite
-560|Dia 2 · manhã
-561|Dia 2 · tarde
-562|Dia 3 · manhã
-563|Dia 3 · tarde
-564|Passeios sem pagar entrada.
-565|Com crianças ou com chuva
-566|Aeroporto, rodoviária e Centro
-567|Aeroporto
-568|Para o Centro
-569|Bicicleta
-570|Ônibus de longa distância
-571|Rodoviária
-572|Aluguel de carro
-573|Emergências (polícia, ambulância, bombeiros)
-574|Emergências médicas (ambulância)
-575|Polícia
-576|Furtos relâmpago
-577|Peso argentino (ARS). Os preços mudam com muita frequência: confira a cotação e as formas de pagamento do momento antes de viajar.
-578|Caixas eletrônicos
-579|Em restaurantes costuma-se deixar cerca de dez por cento se o serviço foi bom.
-580|Bodegas
-581|Verão
-582|Outono
-583|Inverno
-584|Primavera
-585|220 V com tomadas de dois pinos redondos ou três pinos em V; leve um adaptador se vier de outro país.
-586|Há wifi em hotéis e bares. Para ter dados em todo lugar, o mais simples é um chip local ou um eSIM.
-587|Informação turística
-588|Altitude
-589|É um costume local e se compartilha: se oferecerem, você toma e devolve o mate a quem serve.
-590|Ex.: Aerolíneas Argentinas, Flybondi, JetSMART...
-591|pesos argentinos
-592|Site oficial do aeroporto
-593|Se o seu celular aceita eSIM, você pode ativá-lo antes de viajar: é o mais cômodo.
-594|A moeda é o peso argentino. Confira a cotação e as formas de pagamento do momento antes de viajar.
-595|Quiosques e lugares pequenos costumam preferir dinheiro em espécie.
-596|Prepare-se para se locomover
-597|Hertz
-598|Avis
-599|Europcar
-600|Tire fotos do carro antes de sair: se tiver alguma batida, peça que fique anotada no contrato.
-601|Mapas e trajetos de carro, a pé e de ônibus.
-602|Que ônibus pegar, com horários ao vivo.
-603|Para se comunicar
-604|Para pagar
-605|Para traduzir
-606|Para falar com quem não fala o seu idioma: traduz o que você diz, textos e placas com a câmera.
-607|⭐ Destaques da semana. Para mais programas, pergunte no escritório de turismo ou com sua operadora de turismo: confirme antes de ir.
-608|Para perguntar o preço antes de comprar
-609|A lojinha onde você compra água e guloseimas
-610|O ônibus urbano
-611|Para pedir a conta
-612|Para perguntar se aceitam cartão
-613|Para pedir indicações
-614|🛬 Como sair do aeroporto e chegar ao seu hotel
-615|Hospitais e clínicas
-616|Consulados
-617|Aeroporto e terminais
-618|Escritório de informações para viajantes, no Centro.
-619|Trâmites e ajuda consular.
-620|Peru · Consulado-Geral
-621|Alemanha · Consulado Honorário
-622|Consulado honorário: ajuda consular limitada.
-623|Colômbia · Embaixada em Buenos Aires
-624|Fica em Buenos Aires: chega-se de avião. Ajuda aos seus cidadãos: passaportes e documentos.
-625|México · Embaixada em Buenos Aires
-626|Estados Unidos · Embaixada em Buenos Aires
-627|As farmácias abertas, no mapa.
-628|Praças e parques
-629|Museus e cidade
-630|2 gelaterias
-631|Explorador de regiões
-632|Lugares em 3 regiões diferentes
-633|Documento ou passaporte válido, e uma cópia no celular
-634|Parrillas
-635|Passeios de um dia
-636|Dezembro a fevereiro
-637|Temporada de verão
-638|Março e abril
-639|Junho a setembro
-640|Março ou abril
-641|Semana Santa
-642|1º de janeiro
-643|Ano Novo
-644|Feriado nacional: muitos comércios e serviços funcionam de forma diferente.
-645|25 de maio
-646|Feriado nacional.
-647|9 de julho
-648|Dia da Independência
-649|25 de dezembro
-650|Natal
-651|Palavras argentinas que você vai ver
-652|Autoservicio
-653|Mercearia ou minimercado de bairro, aberto até tarde.
-654|O ônibus urbano.
-655|Peso argentino (ARS)
-656|A moeda do país: veja a cotação do momento antes de trocar.
-657|Sol
-658|O guia inclui apenas lugares que existem e podem ser visitados, tirados de guias de viagem e de mapas abertos.
-659|Os pratos são grandes: divida.
-660|Reserve para o fim de semana.
-661|Para um jantar tranquilo.
-662|Cafés e sorveterias
-663|Para um sorvete depois de caminhar.
-664|Bares e cervejarias
-665|Para uma cerveja sem gastar muito.
-666|Visita com reserva.
-667|Reserve antes.
-668|Reserve antes de ir.
-669|Reserve com antecedência.
-670|No verão, reserve com antecedência.
-671|Hostels e casas de hóspedes
-672|Hotéis
-673|Reserve no verão.
-674|Para uma compra rápida.
-675|Para água e doces.
-676|Para compras grandes.
-677|Museus e espetáculos
-678|Veja a programação.
-679|Para ir com crianças.
-680|Passeios com crianças
-681|Passeios sem pagar entrada. Toque em cada parada para ver o detalhe.
-682|Programas curtos e cobertos. Toque em cada parada para ver o detalhe.
-683|Parque San Martín e Arístides ·
-684|Luján de Cuyo ·
-685|Vale de Uco ·
-686|Vinotecas e baladas
-687|Terminal rodoviário
-688|Bandera de los Andes 2603
-689|Juan y Mateo Clark 404
-690|A cerca de 11 km do Centro
-691|Acceso Este e Costanera, Guaymallén
+556|Passeios sem pagar entrada. Toque em cada parada para ver o detalhe.
+557|Programas curtos e cobertos. Toque em cada parada para ver o detalhe.
+558|Parque San Martín e Arístides ·
+559|Luján de Cuyo ·
+560|Vale de Uco ·
+561|Vinotecas e baladas
+562|Terminal rodoviário
+563|Bandera de los Andes 2603
+564|Juan y Mateo Clark 404
+565|A cerca de 11 km do Centro
+566|Acceso Este e Costanera, Guaymallén
+567|É o sistema de ônibus da cidade. Paga-se com um cartão recarregável, e não com dinheiro.
+568|Janta-se muito tarde: as cozinhas abrem à noite e os restaurantes lotam já bem avançada a noite. Nos fins de semana, ainda mais tarde.
+569|Enche tarde, já de madrugada.
+570|Sai-se tarde: começa a encher já bem avançada a noite.
+571|Consulte a temporada e o estado dos teleféricos antes de ir.
+572|Teleféricos do centro de esqui Penitentes.
+573|Consulte a temporada antes de ir.
+574|Estádio de futebol de Mendoza.
+575|Veja o calendário de jogos.
+576|Passeios, museus e degustações
+577|Informação no terminal
+578|Compras e mercados
+579|Dia 1 · manhã
+580|Dia 1 · tarde
+581|Dia 1 · noite
+582|Dia 2 · manhã
+583|Dia 2 · tarde
+584|Dia 3 · manhã
+585|Dia 3 · tarde
+586|Passeios sem pagar entrada.
+587|Com crianças ou com chuva
+588|Aeroporto, rodoviária e Centro
+589|Aeroporto
+590|Para o Centro
+591|Bicicleta
+592|Ônibus de longa distância
+593|Rodoviária
+594|Aluguel de carro
+595|Emergências (polícia, ambulância, bombeiros)
+596|Emergências médicas (ambulância)
+597|Polícia
+598|Furtos relâmpago
+599|Peso argentino (ARS). Os preços mudam com muita frequência: confira a cotação e as formas de pagamento do momento antes de viajar.
+600|Caixas eletrônicos
+601|Em restaurantes costuma-se deixar cerca de dez por cento se o serviço foi bom.
+602|Bodegas
+603|Verão
+604|Outono
+605|Inverno
+606|Primavera
+607|220 V com tomadas de dois pinos redondos ou três pinos em V; leve um adaptador se vier de outro país.
+608|Há wifi em hotéis e bares. Para ter dados em todo lugar, o mais simples é um chip local ou um eSIM.
+609|Informação turística
+610|Altitude
+611|É um costume local e se compartilha: se oferecerem, você toma e devolve o mate a quem serve.
+612|Ex.: Aerolíneas Argentinas, Flybondi, JetSMART...
+613|pesos argentinos
+614|Site oficial do aeroporto
+615|Se o seu celular aceita eSIM, você pode ativá-lo antes de viajar: é o mais cômodo.
+616|A moeda é o peso argentino. Confira a cotação e as formas de pagamento do momento antes de viajar.
+617|Quiosques e lugares pequenos costumam preferir dinheiro em espécie.
+618|Prepare-se para se locomover
+619|Hertz
+620|Avis
+621|Europcar
+622|Tire fotos do carro antes de sair: se tiver alguma batida, peça que fique anotada no contrato.
+623|Mapas e trajetos de carro, a pé e de ônibus.
+624|Que ônibus pegar, com horários ao vivo.
+625|Para se comunicar
+626|Para pagar
+627|Para traduzir
+628|Para falar com quem não fala o seu idioma: traduz o que você diz, textos e placas com a câmera.
+629|⭐ Destaques da semana. Para mais programas, pergunte no escritório de turismo ou com sua operadora de turismo: confirme antes de ir.
+630|Para perguntar o preço antes de comprar
+631|A lojinha onde você compra água e guloseimas
+632|O ônibus urbano
+633|Para pedir a conta
+634|Para perguntar se aceitam cartão
+635|Para pedir indicações
+636|🛬 Como sair do aeroporto e chegar ao seu hotel
+637|Hospitais e clínicas
+638|Consulados
+639|Aeroporto e terminais
+640|Escritório de informações para viajantes, no Centro.
+641|Trâmites e ajuda consular.
+642|Peru · Consulado-Geral
+643|Alemanha · Consulado Honorário
+644|Consulado honorário: ajuda consular limitada.
+645|Colômbia · Embaixada em Buenos Aires
+646|Fica em Buenos Aires: chega-se de avião. Ajuda aos seus cidadãos: passaportes e documentos.
+647|México · Embaixada em Buenos Aires
+648|Estados Unidos · Embaixada em Buenos Aires
+649|As farmácias abertas, no mapa.
+650|Praças e parques
+651|Museus e cidade
+652|2 gelaterias
+653|Explorador de regiões
+654|Lugares em 3 regiões diferentes
+655|Documento ou passaporte válido, e uma cópia no celular
+656|Parrillas
+657|Passeios de um dia
+658|Dezembro a fevereiro
+659|Temporada de verão
+660|Março e abril
+661|Junho a setembro
+662|Março ou abril
+663|Semana Santa
+664|1º de janeiro
+665|Ano Novo
+666|Feriado nacional: muitos comércios e serviços funcionam de forma diferente.
+667|25 de maio
+668|Feriado nacional.
+669|9 de julho
+670|Dia da Independência
+671|25 de dezembro
+672|Natal
+673|Palavras argentinas que você vai ver
+674|Autoservicio
+675|Mercearia ou minimercado de bairro, aberto até tarde.
+676|O ônibus urbano.
+677|Peso argentino (ARS)
+678|A moeda do país: veja a cotação do momento antes de trocar.
+679|Sol
+680|O guia inclui apenas lugares que existem e podem ser visitados, tirados de guias de viagem e de mapas abertos.
+681|Os pratos são grandes: divida.
+682|Reserve para o fim de semana.
+683|Para um jantar tranquilo.
+684|Cafés e sorveterias
+685|Para um sorvete depois de caminhar.
+686|Bares e cervejarias
+687|Para uma cerveja sem gastar muito.
+688|Visita com reserva.
+689|Reserve antes.
+690|Reserve antes de ir.
+691|Reserve com antecedência.
+692|No verão, reserve com antecedência.
+693|Hostels e casas de hóspedes
+694|Hotéis
+695|Reserve no verão.
+696|Para uma compra rápida.
+697|Para água e doces.
+698|Para compras grandes.
+699|Museus e espetáculos
+700|Veja a programação.
+701|Para ir com crianças.
+702|Passeios com crianças

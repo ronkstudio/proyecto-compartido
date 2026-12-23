@@ -3946,6 +3946,7 @@ window.I18N_FULL = {
 "Sirve para una cena tranquila.": "It works for a quiet dinner.",
 "Llevá lo justo y cuidá el celular.": "Carry only what you need and watch your phone.",
 "ciclovía": "bike lane",
+"Mirá el calendario de partidos.": "Look at the match calendar.",
 "aviación": "aviation",
 "Sur": "South",
 "Norte": "North",

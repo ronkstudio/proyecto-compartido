@@ -18,7 +18,7 @@ window.CITY_ZONES.mendoza = {
   help: [
     { id: "i-centro", type: "info", name: "Información Turística", address: "Centro", ll: [-32.89066, -68.83925],
       note: "Oficina de información para viajeros, en el Centro." },
-    { id: "i-terminal", type: "info", name: "Centro de Información Turística", address: "Terminal de Ómnibus", ll: [-32.89428, -68.82997],
+    { id: "i-terminal", type: "info", name: "Información en la terminal", address: "Terminal de Ómnibus", ll: [-32.89428, -68.82997],
       note: "Información para viajeros, cerca de la terminal de buses." },
     { id: "p-turista", type: "policia", name: "Unidad Policial de Asistencia al Turista", address: "Centro", ll: [-32.89025, -68.83914],
       note: "Para denunciar un robo o pedir ayuda siendo turista." },

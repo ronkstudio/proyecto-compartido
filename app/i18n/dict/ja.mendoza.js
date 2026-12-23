@@ -546,5 +546,15 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Bandera de los Andes 2603": "Bandera de los Andes 2603",
 "Juan y Mateo Clark 404": "Juan y Mateo Clark 404",
 "A unos 11 km del Centro": "中心部から約11km",
-"Acceso Este y Costanera, Guaymallén": "Acceso Este と Costanera、Guaymallén"
+"Acceso Este y Costanera, Guaymallén": "Acceso Este と Costanera、Guaymallén",
+"Es el sistema de colectivos de la ciudad. Se paga con una tarjeta recargable y no con efectivo.": "市内バスのシステムです。支払いは現金ではなく、チャージ式のカードで行います。",
+"Se cena muy tarde: las cocinas abren de noche y los restaurantes se llenan bien entrada la noche. Los fines de semana, más tarde todavía.": "夕食はとても遅く、厨房は夜に開き、レストランは夜が更けてから混み合います。週末はさらに遅くなります。",
+"Se llena tarde, ya de madrugada.": "夜遅く、明け方近くになってから混み合います。",
+"Se sale tarde: empieza a llenarse bien entrada la noche.": "外出は遅めで、夜が更けてから混み始めます。",
+"Consultá la temporada y el estado de los remontes antes de ir.": "行く前に、シーズンとリフトの運行状況を確認してください。",
+"Remontes del centro de esquí Penitentes.": "ペニテンテス・スキー場のリフト。",
+"Consultá la temporada antes de ir.": "行く前にシーズンを確認してください。",
+"Estadio de fútbol de Mendoza.": "メンドーサのサッカースタジアム。",
+"Tours, museos y degustaciones": "ツアー、博物館、テイスティング",
+"Información en la terminal": "ターミナルの案内所"
 });

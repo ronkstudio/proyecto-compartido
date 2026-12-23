@@ -546,5 +546,15 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Bandera de los Andes 2603": "Bandera de los Andes 2603",
 "Juan y Mateo Clark 404": "Juan y Mateo Clark 404",
 "A unos 11 km del Centro": "距市中心约11公里",
-"Acceso Este y Costanera, Guaymallén": "Acceso Este 与 Costanera，Guaymallén"
+"Acceso Este y Costanera, Guaymallén": "Acceso Este 与 Costanera，Guaymallén",
+"Es el sistema de colectivos de la ciudad. Se paga con una tarjeta recargable y no con efectivo.": "这是市内的公交系统。需要用可充值的卡支付，不能付现金。",
+"Se cena muy tarde: las cocinas abren de noche y los restaurantes se llenan bien entrada la noche. Los fines de semana, más tarde todavía.": "晚餐吃得很晚：厨房晚上才开，餐厅到深夜才坐满。周末更晚。",
+"Se llena tarde, ya de madrugada.": "到很晚、凌晨时才坐满。",
+"Se sale tarde: empieza a llenarse bien entrada la noche.": "出门很晚：到深夜才开始热闹起来。",
+"Consultá la temporada y el estado de los remontes antes de ir.": "出发前请确认营业季节和缆车的运行情况。",
+"Remontes del centro de esquí Penitentes.": "佩尼滕特斯滑雪场的缆车。",
+"Consultá la temporada antes de ir.": "出发前请确认营业季节。",
+"Estadio de fútbol de Mendoza.": "门多萨的足球场。",
+"Tours, museos y degustaciones": "游览、博物馆与品鉴",
+"Información en la terminal": "车站咨询处"
 });

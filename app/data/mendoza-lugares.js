@@ -1,4 +1,4 @@
-/* Lugares de Mendoza (tarjeta #433): datos de Wikivoyage, OpenStreetMap y webs oficiales (ver docs/fuentes-mendoza.md).
+/* Lugares de Mendoza (tarjeta #433): datos de Wikivoyage y OpenStreetMap (ver docs/fuentes-mendoza.md).
    Cada fila: [categoría, tipo, nombre, barrio, dirección, precio, descripción, consejo, etiquetas, destacado (1 = imperdible, opcional)]
    precio: 0 = gratis, 1 = $, 2 = $$, 3 = $$$, 4 = $$$$, null = no aplica.
    Sin precios ni horarios exactos. */
@@ -45,7 +45,6 @@
     ["comer", "Parrillas y cocina mendocina", "Don Mario", "Centro", "25 de Mayo 1324", 1, "Restaurante de comida casera y minutas.", "Para almorzar sin gastar mucho.", ["casero","economico"]],
     ["comer", "Parrillas y cocina mendocina", "Torito", "Centro", "Avenida Juan Bautista Justo 234", 2, "Parrilla de barrio con carnes y platos al horno.", "Es una opción sin turistas, a unas cuadras del centro.", ["parrilla","carnes"]],
     ["comer", "Parrillas y cocina mendocina", "Estancia La Pasión", "Parque San Martín y Arístides", "Parque San Martín y Arístides", 3, "Restaurante de carnes con vista a la ciudad y a la cordillera, frecuentado por locales y turistas.", "Conviene reservar para cenar con vista.", ["parrilla","vista"]],
-    ["comer", "Parrillas y cocina mendocina", "Sofia resto-bar", "Parque San Martín y Arístides", "Arístides Villanueva 650", 4, "Restaurante elegante de la calle Arístides, con carta de carnes y ensaladas.", "Reservá para cenar; la cocina abre tarde.", ["carnes","elegante"]],
     ["comer", "Parrillas y cocina mendocina", "1884 Restaurante Francis Mallmann", "Luján de Cuyo", "Belgrano 1188, Godoy Cruz", 4, "Restaurante del cocinero Francis Mallmann dentro de una bodega histórica, de carnes y productos locales.", "Reservá con tiempo; es uno de los restaurantes más buscados de la ciudad.", ["autor","carnes","vino"], 1],
     ["comer", "Parrillas y cocina mendocina", "Club Tapiz Restó", "Maipú", "Ruta 60, Russell, Maipú", 4, "Restaurante de una bodega boutique en Maipú, de cocina de autor entre viñedos.", "Se reserva de antemano; es para una comida larga.", ["autor","vino","bodega"]],
     ["comer", "Cocinas del mundo", "Francesco Barbera Ristorante", "Parque San Martín y Arístides", "Chile 1124", 4, "Restaurante italiano de un hotel de lujo del centro.", "Es una cena para una ocasión especial.", ["italiana","elegante"]],
@@ -63,13 +62,12 @@
     ["comer", "Cafés y heladerías", "Justiciero", "Centro", "Avenida General San Martín 276", 1, "Café del centro, de los clásicos para tomar algo a media tarde.", "A la tarde es un buen lugar para esperar que baje el calor.", ["cafe","clasico"]],
     ["comer", "Cafés y heladerías", "Soppelsa", "Centro", "Avenida Las Heras 199", 1, "Heladería tradicional de Mendoza, con varias sucursales.", "Probá los sabores con frutas de la región.", ["helado","clasico"]],
     ["comer", "Cafés y heladerías", "Lomoro", "Centro", "Adolfo Calle 1088", 1, "Heladería tradicional de la ciudad.", "Los helados se disfrutan en una plaza.", ["helado"]],
-    ["comer", "Cafés y heladerías", "Mailhó", "Centro", "Centro", 1, "Café y heladería del centro.", "Para un helado después de caminar.", ["helado","cafe"]],
     ["comer", "Cafés y heladerías", "Griddo", "Centro", "España 1551", 1, "Heladería de la calle España.", "Para llevarse un helado a la plaza.", ["helado"]],
     ["comer", "Cafés y heladerías", "Café San Juan", "Centro", "San Juan 453", 1, "Café y bar de barrio con minutas y bebidas.", "Para un café o una cerveza.", ["cafe","bar"]],
 
     /* ───── Noche ───── */
     ["noche", "Bares y cervecerías", "Antares", "Parque San Martín y Arístides", "Arístides Villanueva 153", 2, "Cervecería artesanal de la calle Arístides, con varias cervezas de la casa.", "Pedí un tester para probar varias.", ["cerveza","bar"]],
-    ["noche", "Bares y cervecerías", "Johnny B Good", "Parque San Martín y Arístides", "Arístides Villanueva", 2, "Bar de la calle Arístides con música y tragos.", "Se llena después de la medianoche.", ["bar","musica"]],
+    ["noche", "Bares y cervecerías", "Johnny B Good", "Parque San Martín y Arístides", "Arístides Villanueva", 2, "Bar de la calle Arístides con música y tragos.", "Se llena tarde, ya de madrugada.", ["bar","musica"]],
     ["noche", "Bares y cervecerías", "Liverpool Pub", "Centro", "Centro", 2, "Pub del centro, con cervezas y música.", "Para tomar algo antes de cenar.", ["pub","cerveza"]],
     ["noche", "Bares y cervecerías", "Pedro Navajas", "Centro", "Centro", 2, "Bar del centro con tragos y música.", "Para una salida informal.", ["bar","tragos"]],
     ["noche", "Bares y cervecerías", "Oh Madrid Bar", "Centro", "Remedios de Escalada", 2, "Bar de estilo español, con tapas y tragos.", "Para arrancar la noche con algo de picar.", ["bar","tapas"]],
@@ -81,7 +79,7 @@
     ["noche", "Vinotecas y bares de vino", "Vinoteca de Copas", "Centro", "Centro", 2, "Vinoteca con vinos por copa y tabla de fiambres.", "Para conocer varios vinos antes de comprar.", ["vino","vinoteca"]],
     ["noche", "Vinotecas y bares de vino", "Vinoteca Viognier", "Centro", "Amigorena 94", 2, "Vinoteca del centro con selección de vinos locales.", "Pedí consejo para elegir uno para llevar.", ["vino","vinoteca"]],
     ["noche", "Vinotecas y bares de vino", "Esquina del Tango", "Centro", "Centro", 1, "Esquina del centro dedicada al tango, junto a la plaza del área fundacional.", "Para una parada corta de paseo.", ["tango","musica"]],
-    ["noche", "Boliches y casinos", "Cuore Pub Bailable", "Centro", "Centro", 3, "Boliche del centro con música y baile hasta la madrugada.", "Se sale tarde: empieza a llenarse después de la una.", ["boliche","baile"]],
+    ["noche", "Boliches y casinos", "Cuore Pub Bailable", "Centro", "Centro", 3, "Boliche del centro con música y baile hasta la madrugada.", "Se sale tarde: empieza a llenarse bien entrada la noche.", ["boliche","baile"]],
     ["noche", "Boliches y casinos", "N8 Estudio", "Centro", "Centro", 3, "Boliche del centro con música electrónica.", "Hay que llevar documento.", ["boliche","baile"]],
     ["noche", "Boliches y casinos", "Discoteca Seven", "Centro", "Centro", 3, "Discoteca del centro, de ambiente joven.", "Llevá documento y pensá en cómo volver.", ["boliche","baile"]],
     ["noche", "Boliches y casinos", "Casino de Mendoza", "Centro", "Centro", 3, "Casino provincial con máquinas y mesas de juego.", "Entrá con documento y poné un límite de gasto.", ["casino","juego"]],
@@ -94,7 +92,7 @@
     ["tours", "Bodegas de Maipú", "Alandes", "Maipú", "Maipú", 3, "Bodega moderna de Maipú que también elabora espumantes.", "Se visita con reserva.", ["bodega","espumante"]],
     ["tours", "Bodegas de Maipú", "Bodega Cecchin", "Maipú", "Maipú", 2, "Bodega de Maipú con visita y degustación de vinos orgánicos.", "Pedí que te expliquen cómo trabajan con la viña.", ["bodega","organico"]],
     ["tours", "Bodegas de Maipú", "Vistandes", "Maipú", "Maipú", 2, "Bodega de Maipú con visita guiada.", "Combinable con las otras bodegas de la zona.", ["bodega"]],
-    ["tours", "Bodegas de Maipú", "Museo del Automovil", "Maipú", "Ozamis 1040, Maipú", 1, "Museo con autos antiguos de colección, en Maipú.", "Es una parada distinta en el circuito de bodegas.", ["museo","autos"]],
+    ["tours", "Tours, museos y degustaciones", "Museo del Automovil", "Maipú", "Ozamis 1040, Maipú", 1, "Museo con autos antiguos de colección, en Maipú.", "Es una parada distinta en el circuito de bodegas.", ["museo","autos"]],
     ["tours", "Bodegas de Luján de Cuyo", "Bodega Norton", "Luján de Cuyo", "Ruta 15, Luján de Cuyo", 3, "Bodega con tradición y visita guiada entre viñedos de Luján de Cuyo.", "Casi todas las visitas piden reserva previa.", ["bodega","malbec"]],
     ["tours", "Bodegas de Luján de Cuyo", "Bodega Luigi Bosca", "Luján de Cuyo", "San Martín 2044, Luján de Cuyo", 3, "Bodega histórica de Luján de Cuyo, con visita a las cavas.", "Pedí la visita con degustación de varios vinos.", ["bodega","historica"]],
     ["tours", "Bodegas de Luján de Cuyo", "Bodega Lagarde", "Luján de Cuyo", "San Martín 1745, Luján de Cuyo", 3, "Bodega de Luján de Cuyo con visita y degustación.", "Reservá antes.", ["bodega"]],
@@ -117,12 +115,9 @@
     ["tours", "Bodegas del Valle de Uco", "Masi Tupungato", "Valle de Uco", "Tupungato", 3, "Bodega del Valle de Uco, de una casa italiana de vinos.", "Reservá antes.", ["bodega"]],
     ["tours", "Bodegas del Valle de Uco", "Zorzal Wines", "Valle de Uco", "Valle de Uco", 3, "Bodega del Valle de Uco, de un proyecto familiar.", "Reservá antes.", ["bodega","familiar"]],
     ["tours", "Bodegas del Valle de Uco", "Bodega Valle de Encuentro", "Valle de Uco", "Valle de Uco", 2, "Bodega del Valle de Uco con visita y degustación.", "Reservá antes.", ["bodega"]],
-    ["tours", "Tours y degustaciones", "Malbec Symphony Wine Tours", "Centro", "Rivadavia 256", 3, "Agencia que organiza recorridos por bodegas con guía especializado.", "Reservá con tiempo en verano.", ["tour","vino"]],
-    ["tours", "Tours y degustaciones", "Maipu Bikes", "Maipú", "Urquiza 2439, Coquimbito, Maipú", 2, "Alquiler de bicicletas para recorrer las bodegas de Maipú por tu cuenta.", "Llevá agua y protector; el circuito es plano.", ["bici","bodegas"]],
-    ["tours", "Tours y degustaciones", "Bodega Argentia", "Luján de Cuyo", "Boedo 271, Carrodilla", 2, "Bodega chica con visita, degustación y recorrido por su elaboración.", "Reservá antes de ir.", ["bodega","degustacion"]],
-    ["tours", "Tours y degustaciones", "Museo del Vino de la Ciudad", "Centro", "Centro", 1, "Museo del vino en el centro, para conocer la historia de la vitivinicultura de la provincia.", "Para empezar antes de visitar las bodegas.", ["museo","vino"]],
-    ["tours", "Tours y degustaciones", "Vineria Porras", "Centro", "Paso de los Andes", 2, "Vinoteca con degustaciones de vinos mendocinos.", "Para conocer varios vinos sin salir de la ciudad.", ["vino","degustacion"]],
-    ["tours", "Tours y degustaciones", "Potrerillos Explorer", "Cordillera", "Potrerillos", 3, "Agencia de actividades en la montaña de Potrerillos, con rafting, trekking y cabalgatas.", "Preguntá qué actividad conviene según la época.", ["tour","aventura"]],
+    ["tours", "Tours, museos y degustaciones", "Maipu Bikes", "Maipú", "Urquiza 2439, Coquimbito, Maipú", 2, "Alquiler de bicicletas para recorrer las bodegas de Maipú por tu cuenta.", "Llevá agua y protector; el circuito es plano.", ["bici","bodegas"]],
+    ["tours", "Tours, museos y degustaciones", "Museo del Vino de la Ciudad", "Centro", "Centro", 1, "Museo del vino en el centro, para conocer la historia de la vitivinicultura de la provincia.", "Para empezar antes de visitar las bodegas.", ["museo","vino"]],
+    ["tours", "Tours, museos y degustaciones", "Vineria Porras", "Centro", "Paso de los Andes", 2, "Vinoteca con degustaciones de vinos mendocinos.", "Para conocer varios vinos sin salir de la ciudad.", ["vino","degustacion"]],
 
     /* ───── Excursiones ───── */
     ["escapadas", "Excursiones de un día", "Termas de Cacheuta", "Cordillera", "Cacheuta", 3, "Complejo de aguas termales a una hora de la ciudad, con piletas al aire libre entre las montañas.", "Llevá toalla y ojotas; los fines de semana se llena.", ["termas","relax"], 1],
@@ -132,11 +127,10 @@
     ["escapadas", "Excursiones de un día", "Cerro Cacheuta", "Cordillera", "Cacheuta", 0, "Cerro de la precordillera junto a Cacheuta, con senderos de montaña.", "Consultá el estado del sendero antes de salir y llevá agua.", ["trekking","cerro","gratis"]],
     ["escapadas", "Excursiones de un día", "Paso de Uspallata", "Cordillera", "Ruta 7, Alta Montaña", 0, "Paso de montaña hacia Chile, por una ruta con curvas y paisajes de la cordillera.", "El paso puede cerrar por nieve: consultá antes.", ["cordillera","ruta","gratis"]],
     ["escapadas", "Excursiones de un día", "Parque Provincial Aconcagua", "Cordillera", "Ruta 7, Horcones", 2, "Parque donde se encuentra el Aconcagua, con senderos cortos hasta la laguna de Horcones.", "Para algunos senderos hay que sacar permiso en la entrada.", ["parque","montana"]],
-    ["escapadas", "Excursiones de un día", "Penitentes", "Cordillera", "Ruta 7, Alta Montaña", 3, "Centro de esquí de la alta montaña, uno de los más cercanos a la ciudad.", "En verano se pueden hacer paseos en los remontes y trekking.", ["esqui","montana"]],
+    ["escapadas", "Excursiones de un día", "Penitentes", "Cordillera", "Ruta 7, Alta Montaña", 3, "Centro de esquí de la alta montaña, uno de los más cercanos a la ciudad.", "Consultá la temporada y el estado de los remontes antes de ir.", ["esqui","montana"]],
     ["escapadas", "Excursiones de un día", "Tupungato", "Valle de Uco", "Tupungato", 1, "Pueblo del Valle de Uco al pie del volcán, rodeado de viñedos y huertas.", "Se combina con una visita a las bodegas de la zona.", ["pueblo","valle"]],
     ["escapadas", "Excursiones de un día", "Tupungato Divino", "Valle de Uco", "Ruta 89 y Los Europeos, Tupungato", 3, "Hotel y restaurante entre viñedos del Valle de Uco, con vistas a la cordillera.", "Reservá si vas a almorzar.", ["vino","vista"]],
     ["escapadas", "Excursiones de un día", "Cerro Arco", "Parque San Martín y Arístides", "Cerro Arco, a las afueras de la ciudad", 0, "Cerro cercano a la ciudad, con un sendero de media jornada y buenas vistas de las sierras y la ciudad.", "Es una caminata de media jornada que se hace por cuenta propia.", ["trekking","cerro","gratis"]],
-    ["escapadas", "Excursiones de un día", "Cascada de San Isidro", "Cordillera", "Potrerillos", 0, "Cascada en la precordillera, cerca de Potrerillos.", "Consultá el estado del camino antes de ir.", ["cascada","naturaleza","gratis"]],
 
     /* ───── Hospedaje ───── */
     ["dormir", "Hostels y guesthouses", "Hostel Lao", "Centro", "Rioja 771", 1, "Hostel bien puntuado, de ambiente tranquilo y sociable.", "Reservá con anticipación en verano.", ["hostel","economico"]],
@@ -179,7 +173,6 @@
     ["compras", "Vinos y productos regionales", "Delicias de Campo", "Centro", "Centro", 2, "Mercado de productos regionales: dulces, aceitunas, conservas y aceite de oliva.", "Para llevar regalos de la zona.", ["regional","regalos"]],
     ["compras", "Vinos y productos regionales", "Vinoteca Olascoaga", "Centro", "Coronel Olascoaga 875", 2, "Vinoteca con vinos de la provincia y de otras regiones.", "Pedí recomendaciones para llevar de regalo.", ["vino","vinoteca"]],
     ["compras", "Vinos y productos regionales", "Alpataco Vinos", "Centro", "Centro", 2, "Vinoteca con vinos de pequeñas bodegas.", "Para comprar vinos que no se consiguen en todos lados.", ["vino","vinoteca"]],
-    ["compras", "Vinos y productos regionales", "Wine Up", "Centro", "Centro", 2, "Vinoteca del centro con vinos de la provincia.", "Para llevarse una botella de la zona.", ["vino","vinoteca"]],
     ["compras", "Vinos y productos regionales", "Tasting VDU Wine Shop", "Valle de Uco", "Valle de Uco", 3, "Tienda de vinos del Valle de Uco, para probar y comprar vinos de pequeñas bodegas.", "Pedí que te dejen probar antes de elegir.", ["vino","vinoteca"]],
     ["compras", "Vinos y productos regionales", "Dietética Aromata", "Centro", "San Lorenzo 160", 2, "Tienda de productos naturales y frutos secos.", "Para llevar frutos secos de viaje.", ["natural","frutos secos"]],
     ["compras", "Vinos y productos regionales", "Chocolezza", "Centro", "Avenida Las Heras 435", 2, "Chocolatería del centro con bombones y regalos.", "Para llevar un regalo dulce.", ["chocolate","regalos"]],
@@ -196,21 +189,20 @@
     ["compras", "Supermercados", "Super Condorito", "Parque San Martín y Arístides", "Arístides Villanueva 644", 1, "Supermercado sobre la calle Arístides, cerca de los bares y hostels.", "Para comprar lo básico.", ["supermercado"]],
     ["compras", "Supermercados", "Super Murciana", "Centro", "Buenos Aires 334", 1, "Supermercado del centro.", "Para compras grandes.", ["supermercado"]],
     ["compras", "Supermercados", "Supermercado Familia", "Centro", "Avenida Colón 653", 1, "Supermercado sobre la avenida Colón.", "Para comprar antes de salir.", ["supermercado"]],
-    ["compras", "Supermercados", "Vea", "Centro", "Centro", 1, "Supermercado de una cadena grande, con comida, bebidas y productos de limpieza.", "Para compras grandes.", ["supermercado"]],
     ["compras", "Supermercados", "Super Oriente", "Centro", "San Juan", 1, "Supermercado del centro.", "Para comprar en la zona de San Juan.", ["supermercado"]],
 
     /* ───── Deportes ───── */
     ["deporte", "Deportes y aventura", "Rafting en Potrerillos", "Cordillera", "Potrerillos", 3, "Descenso en bote por el río Mendoza, a unos 50 kilómetros de la ciudad, con distintos niveles de dificultad.", "Preguntá por la época: depende del caudal del río.", ["rafting","aventura"]],
     ["deporte", "Deportes y aventura", "Cabalgatas Kahuak", "Centro", "Rivadavia 234", 2, "Cabalgatas por la precordillera con guías, organizadas desde el centro.", "Se puede reservar desde el hotel.", ["caballo","aventura"]],
     ["deporte", "Deportes y aventura", "Aconcagua trekking", "Cordillera", "Parque Provincial Aconcagua", 4, "Expediciones de varios días al Aconcagua, el pico más alto de América, organizadas por agencias habilitadas.", "Pedí agencias con experiencia y buen equipo.", ["montana","aventura"]],
-    ["deporte", "Deportes y aventura", "Telesqui Penitentes", "Cordillera", "Penitentes", 3, "Remontes del centro de esquí Penitentes, que funcionan en invierno.", "Reservá el equipo y el pase con tiempo.", ["esqui","invierno"]],
+    ["deporte", "Deportes y aventura", "Telesqui Penitentes", "Cordillera", "Penitentes", 3, "Remontes del centro de esquí Penitentes.", "Consultá la temporada antes de ir.", ["esqui","invierno"]],
     ["deporte", "Deportes y aventura", "Los Puquios", "Cordillera", "Ruta 7, Alta Montaña", 2, "Centro de esquí chico, pensado para principiantes.", "Ideal para empezar a esquiar.", ["esqui","principiantes"]],
     ["deporte", "Deportes y aventura", "Estadio Malvinas Argentinas", "Parque San Martín y Arístides", "Parque General San Martín", 2, "Estadio de fútbol del parque, sede de partidos y recitales.", "Mirá la cartelera de partidos y eventos.", ["estadio","futbol"]],
-    ["deporte", "Deportes y aventura", "Estadio Feliciano Gambarte", "Centro", "Centro", 2, "Estadio del club Independiente Rivadavia, de fútbol.", "Mirá el calendario para ir a un partido.", ["estadio","futbol"]],
-    ["deporte", "Deportes y aventura", "Estadio Nicolás Blázquez", "Centro", "Centro", 2, "Estadio del club Gimnasia y Esgrima de Mendoza.", "Mirá el calendario para ir a un partido.", ["estadio","futbol"]],
+    ["deporte", "Deportes y aventura", "Estadio Feliciano Gambarte", "Centro", "Centro", 2, "Estadio de fútbol de Mendoza.", "Mirá el calendario de partidos.", ["estadio","futbol"]],
+    ["deporte", "Deportes y aventura", "Estadio Nicolás Blázquez", "Centro", "Centro", 2, "Estadio de fútbol de Mendoza.", "Mirá el calendario de partidos.", ["estadio","futbol"]],
     ["deporte", "Deportes y aventura", "Refugio San Bernardo", "Cordillera", "Precordillera de Potrerillos", 1, "Refugio de montaña en la precordillera de Potrerillos, para excursiones a pie.", "Consultá el estado del sendero y llevá abrigo y agua.", ["trekking","refugio"]],
     ["deporte", "Deportes y aventura", "Aconcagua Park", "Cordillera", "Ruta 7, Penitentes", 1, "Camping en la alta montaña, cerca de Penitentes, para pasar la noche antes de una excursión.", "Llevá abrigo: de noche hace mucho frío.", ["camping","montana"]],
-    ["deporte", "Deportes y aventura", "Estadio General San Martín", "Centro", "Las Heras", 2, "Estadio de fútbol de Mendoza, sede de partidos locales.", "Mirá el calendario para ir a un partido.", ["estadio","futbol"]],
+    ["deporte", "Deportes y aventura", "Estadio General San Martín", "Centro", "Las Heras", 2, "Estadio de fútbol de Mendoza, sede de partidos locales.", "Mirá el calendario de partidos.", ["estadio","futbol"]],
 
     /* ───── Entretenimiento ───── */
     ["ocio", "Museos y espectáculos", "Teatro Independencia", "Centro", "Chile y Mitre, Centro", 2, "Teatro histórico del centro, con espectáculos de música, teatro y danza.", "Mirá la cartelera antes de pasar.", ["teatro","historico"]],

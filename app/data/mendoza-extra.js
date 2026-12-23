@@ -141,7 +141,6 @@ window.CITY_EXTRA.mendoza = {
     "estadio-malvinas-argentinas": "d/d1/Argentina_vs._Uruguay_-_Mendoza_2016.jpg",
     "monumento-del-cristo-redentor": "b/bd/Cristo_Redentor_de_los_Andes.jpg",
     "museo-de-ciencias-naturales-y-antropologicas-juan-cornelio-moyano": "6/6b/Museo_de_Ciencias_Naturales_y_Antropológicas_Juan_Cornelio_Moyano.jpg",
-    "museo-del-area-fundacional": "5/5a/Plaza_Pedro_del_Castillo,_Mendoza_02.jpg",
     "museo-municipal-de-arte-moderno-de-mendoza-mmamm": "4/44/Museo_Municipal_De_Arte_Moderno.jpg",
     "parque-general-san-martin": "e/e9/Mendoza_-_Park_gate.jpg",
     "plaza-espana": "2/22/Plaza_españa_mendoza.jpg",

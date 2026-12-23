@@ -3946,6 +3946,7 @@ window.I18N_FULL = {
 "Sirve para una cena tranquila.": "落ち着いたディナーに向いています。",
 "Llevá lo justo y cuidá el celular.": "必要最低限のものだけ持ち、スマホに気をつけましょう。",
 "ciclovía": "自転車道",
+"Mirá el calendario de partidos.": "試合の日程を見てみましょう。",
 "aviación": "航空",
 "Sur": "南部",
 "Norte": "北部",
