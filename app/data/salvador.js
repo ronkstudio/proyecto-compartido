@@ -115,7 +115,7 @@ window.CITY_DATA.salvador = {
     { n: "190", t: "Policía" },
     { n: "192", t: "Ambulancia (SAMU)" },
     { n: "193", t: "Bomberos" },
-    { n: "197", t: "Policía Civil (denuncias)" }
+    { n: "197", t: "Policía Civil" }
   ],
   safety: [
     { icon: "👜", title: "Robos y asaltos", tone: "warn", items: [

@@ -147,7 +147,6 @@
     ["escapadas", "Islas", "Ilha dos Frades", "Fuera de Salvador", "Baía de Todos os Santos", 3, "Isla de la bahía.", "Se llega con paseos en barco.", ["isla","playa"]],
     ["escapadas", "Islas", "Ilha de Boipeba", "Fuera de Salvador", "Sur de Bahía", 3, "Isla muy tranquila y linda al sur de Salvador.", "Es una excursión de varios días.", ["isla","playa"]],
     ["escapadas", "Islas", "Morro de São Paulo", "Fuera de Salvador", "Sur de Bahía", 3, "Isla muy visitada, con restaurantes, hostels y cuatro playas de agua clara.", "Conviene dormir allá.", ["isla","playa"], 1],
-    ["escapadas", "Costa norte y más lejos", "Chapada Diamantina", "Fuera de Salvador", "Interior de Bahía", 3, "Parque nacional con cascadas y sierras en el interior de Bahía.", "Es un viaje de varios días.", ["naturaleza","parque"]],
     ["escapadas", "Costa norte y más lejos", "Aracaju", "Fuera de Salvador", "Sergipe", 3, "Ciudad hacia el norte, en la ruta de la costa del nordeste.", "Ideal para una ruta larga por la costa.", ["ciudad","ruta"]],
     /* ───── Hospedaje ───── */
     ["dormir", "Centro histórico", "Pousada Colonial", "Pelourinho y Centro Histórico", "Pelourinho", 2, "Posada en el centro histórico.", "Reservá con tiempo en temporada alta.", ["posada","centro"]],

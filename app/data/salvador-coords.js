@@ -134,7 +134,6 @@ window.CITY_COORDS.salvador = {
   "ilha-dos-frades": [-12.80000, -38.63000],
   "ilha-de-boipeba": [-13.61500, -38.91400],
   "morro-de-sao-paulo": [-13.37940, -38.91580],
-  "chapada-diamantina": [-12.56280, -41.38920],
   "aracaju": [-10.90910, -37.06770],
   "pousada-colonial": [-12.97078, -38.51083],
   "pousada-villa-carmo": [-12.96785, -38.50736],
