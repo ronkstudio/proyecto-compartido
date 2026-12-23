@@ -35,7 +35,8 @@ window.CITY_DATA.salvador = {
     { name: "Barra y Ondina", vibe: "Punta de la península", desc: "El extremo de la península, con el Farol da Barra, playas, hoteles y el zoológico en Ondina.", stay: "La mejor base alternativa al centro histórico." },
     { name: "Rio Vermelho y Amaralina", vibe: "Bares y vida nocturna", desc: "Barrios de moda sobre la costa atlántica, con bares, restaurantes y música en vivo.", stay: "Para quienes buscan noche más local." },
     { name: "Pituba, Stella Maris e Itapuã", vibe: "Playas anchas", desc: "La costa más al norte, con playas amplias, quioscos de playa y paseos junto al mar.", stay: "Tranquilo, con auto o taxis." },
-    { name: "Bonfim e Itapagipe", vibe: "Iglesia y atardeceres", desc: "La península del lado de la bahía, con la iglesia de Nosso Senhor do Bonfim y el barrio de Ribeira.", stay: "Para visitar en el día." }
+    { name: "Bonfim e Itapagipe", vibe: "Iglesia y atardeceres", desc: "La península del lado de la bahía, con la iglesia de Nosso Senhor do Bonfim y el barrio de Ribeira.", stay: "Para visitar en el día." },
+    { name: "Fuera de Salvador", vibe: "Excursiones", desc: "Praia do Forte, Imbassaí, las islas de la bahía y destinos más lejanos del nordeste.", stay: "Son otros destinos: ver Excursiones." }
   ],
 
   itineraries: [],
