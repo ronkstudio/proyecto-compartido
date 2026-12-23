@@ -8,6 +8,7 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 
 ## Últimos cambios
 
+- 23/12 · #440 · Puerto Iguazú, ciudad 50: 185 lugares con las Cataratas argentinas, la Garganta del Diablo, la isla San Martín, el lado brasileño, Parque das Aves, Itaipú, las Tres Fronteras, San Ignacio Miní y Posadas, identidad e intro propias y 8 idiomas
 - 23/12 · #438 · Salvador de Bahía, ciudad 49: 224 lugares con el Pelourinho, el Elevador Lacerda, las iglesias, los fuertes, el Farol da Barra, las playas de la costa norte, la cocina bahiana y las excursiones a Praia do Forte e Itaparica, metro y consulados, 51 fotos, identidad e intro propias y 8 idiomas
 - 23/12 · #436 · Punta del Este, ciudad 48: 163 lugares con la península, las playas Mansa y Brava, La Mano, el puerto y la isla de Lobos, La Barra, José Ignacio y Punta Ballena, 13 fotos, identidad e intro propias y 8 idiomas; faltan niveles de precio por completar.
 - 23/12 · #433 · Mendoza, ciudad 47: 192 lugares con las plazas, el Parque San Martín, el Cerro de la Gloria, las bodegas de Maipú, Luján de Cuyo y el Valle de Uco, Cacheuta, Potrerillos y la alta montaña hasta el Puente del Inca, 12 fotos, identidad e intro propias y 8 idiomas.
@@ -17,7 +18,6 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 - 22/12 · #424 · Revisión de locales en 28 ciudades: salen 10 que cerraron (Bar Luiz, Musicbox, Ruszwurm, entre otros) y se corrigen 49 ubicaciones (29 en San Pablo, que estaban hasta 25 km corridas) y 6 barrios.
 - 22/12 · #426 · Punta Cana, ciudad 45: 175 lugares con las playas de Bávaro, Cap Cana, Macao y Uvero Alto, los resorts, Santo Domingo, las islas y las cuevas, 10 fotos, identidad e intro propias y 8 idiomas.
 - 22/12 · #415 · Florianópolis, ciudad 44: 184 lugares con las playas de la isla, la Lagoa, las fortalezas, el sur y las escapadas a Balneário Camboriú y Blumenau, 19 fotos, identidad e intro propias y 8 idiomas; faltan lugares con fuente en varios niveles de precio.
-- 22/12 · #422 · Clima del inicio: si está despejado pero se espera lluvia, dice "Se espera lluvia" y muestra el porcentaje, en vez de "Hay lluvia"; en 8 idiomas.
 
 ## Decidido
 
@@ -95,6 +95,7 @@ Todas tienen la misma estructura: lugares en 9 categorías, mapa con puntos de a
 | Mendoza (`mendoza`) | 192 | Agenda fija | `docs/fuentes-mendoza.md` | Solo 12 fotos; ubicaciones de bodegas del Valle de Uco y de algunos locales aproximadas; huecos de precio (compras, deportes, excursiones); celular real |
 | Punta del Este (`puntadeleste`) | 163 | Agenda fija | `docs/fuentes-puntadeleste.md` | Solo 13 fotos; faltan lugares en varios niveles de precio (#260); ubicaciones de José Ignacio y Punta Ballena aproximadas |
 | Salvador de Bahía (`salvador`) | 224 | Agenda fija | `docs/fuentes-salvador.md` | Solo 51 fotos; faltan lugares en varios niveles de precio (#260); ubicaciones de Praia do Forte, las islas y Aracaju aproximadas |
+| Puerto Iguazú (`iguazu`) | 185 | Agenda fija | `docs/fuentes-iguazu.md` | Solo 4 fotos; faltan lugares en varios niveles de precio (#260); ubicaciones del lado brasileño y de Posadas aproximadas |
 
 La cantidad de lugares se contó el 19/11/2026 desde `data/` (lista `places` de cada ciudad). Las agendas automáticas las baja `.github/workflows/publicar-guia.yml` dos veces por día con los scripts de `herramientas/`. Solo Buenos Aires tiene las 6 capas de zonas del mapa.
 
