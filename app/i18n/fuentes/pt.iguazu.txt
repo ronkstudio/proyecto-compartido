@@ -561,130 +561,135 @@
 561|Cinema de Foz do Iguaçu.
 562|Serve de programa para uma tarde de chuva.
 563|🍺 Bares e cervejarias
-564|Compras e mercados
-565|O essencial se você tem só um dia.
-566|Dia 1 · manhã
-567|Dia 1 · tarde
-568|Dia 2 · manhã
-569|Dia 2 · tarde
-570|Dia 3 · manhã
-571|Dia 3 · tarde
-572|Dia 3 · noite
-573|Com crianças ou com chuva
-574|Aeroporto
-575|Para o Centro
-576|Ônibus de longa distância
-577|Rodoviária
-578|Carro e táxis
-579|Aluguel de carro
-580|Aplicativos
-581|Emergências (polícia, ambulância, bombeiros)
-582|Emergências médicas (ambulância)
-583|Polícia
-584|Furtos relâmpago
-585|Com essas precauções, a maioria das visitas transcorre sem problemas.
-586|Caixas eletrônicos e câmbio
-587|Em restaurantes costuma-se deixar cerca de dez por cento se o serviço foi bom.
-588|Horários e temporadas
-589|O jantar é tarde, a partir do anoitecer, e o almoço se estende até a metade da tarde.
-590|Alta temporada
-591|Parque Nacional
-592|Verão
-593|Outono e primavera
-594|Inverno
-595|220 V com tomadas de dois pinos redondos ou três pinos em V; leve um adaptador se vier de outro país.
-596|Informação turística
-597|Ingressos
-598|Longe dos pontos de ônibus: melhor de táxi, remis ou carro
-599|Ex.: Aerolíneas Argentinas, Flybondi, JetSMART...
-600|pesos argentinos
-601|Até o Centro
-602|Site oficial do aeroporto
-603|Se o seu celular aceita eSIM, você pode ativá-lo antes de viajar: é o mais cômodo.
-604|A moeda é o peso argentino. Confira a cotação e as formas de pagamento do momento antes de viajar.
-605|Prepare-se para se locomover
-606|Hertz
-607|Avis
-608|Europcar
-609|Tire fotos do carro antes de sair: se tiver alguma batida, peça que fique anotada no contrato.
-610|Mapas e trajetos de carro, a pé e de ônibus.
-611|Que ônibus pegar, com horários ao vivo.
-612|Para se comunicar
-613|Para pagar
-614|Para traduzir
-615|Para falar com quem não fala o seu idioma: traduz o que você diz, textos e placas com a câmera.
-616|Para perguntar o preço antes de comprar
-617|A lojinha onde você compra água e guloseimas
-618|O ônibus urbano
-619|Para pedir a conta
-620|Para perguntar se aceitam cartão
-621|Para pedir indicações
-622|🛬 Como sair do aeroporto e chegar ao seu hotel
-623|Hospitais e clínicas
-624|Consulados
-625|Aeroporto e terminais
-626|Escritório de informações para viajantes, no Centro.
-627|Polícia Federal
-628|Prefeitura Naval Argentina
-629|Fica em Buenos Aires: chega-se de avião. Passaportes, documentos e ajuda aos seus cidadãos.
-630|Colômbia · Embaixada em Buenos Aires
-631|Fica em Buenos Aires: chega-se de avião. Ajuda aos seus cidadãos: passaportes e documentos.
-632|Itália · Consulado-Geral em Buenos Aires
-633|México · Embaixada em Buenos Aires
-634|Peru · Consulado-Geral em Buenos Aires
-635|Uruguai · Embaixada em Buenos Aires
-636|Estados Unidos · Embaixada em Buenos Aires
-637|Terminal rodoviário
-638|As farmácias abertas, no mapa.
-639|Procure consulados e embaixadas no mapa. A maioria fica em Buenos Aires.
-640|Explorador de regiões
-641|Lugares em 3 regiões diferentes
-642|Documento ou passaporte válido, e uma cópia no celular
-643|Passeios de um dia
-644|Dezembro a fevereiro
-645|Temporada de verão
-646|Março ou abril
-647|Semana Santa
-648|1º de janeiro
-649|Ano Novo
-650|Feriado nacional: muitos comércios e serviços funcionam de forma diferente.
-651|25 de maio
-652|Feriado nacional.
-653|9 de julho
-654|Dia da Independência
-655|25 de dezembro
-656|Natal
-657|Palavras que você vai ver
-658|Peso argentino (ARS)
-659|A moeda do país: veja a cotação do momento antes de trocar.
-660|Muito recomendável: sem cobertura, o atendimento particular sai caro.
-661|O guia inclui apenas lugares que existem e podem ser visitados, tirados de guias de viagem e de mapas abertos.
-662|Pergunte pelo corte do dia.
-663|Reserve nos fins de semana.
-664|Serve para um jantar tranquilo.
-665|Para um almoço rápido.
-666|Reserva-se com antecedência.
-667|Serve para um almoço rápido.
-668|Experimente as cervejas da casa.
-669|Peça uma mesa com vista.
-670|Bares e cervejarias
-671|Enche à noite.
-672|Música e dança
-673|Reserve com antecedência na alta temporada.
-674|Reserve com antecedência na alta temporada.
-675|Leve repelente.
-676|Reserve com antecedência.
-677|Hostel no Centro.
-678|Bom lugar para conhecer gente.
-679|Serve para um dia de chuva.
-680|Supermercado no Centro.
-681|Supermercado de bairro.
-682|Bom preço.
-683|Leve dinheiro vivo.
-684|Esportes e aventura
-685|Leve água e repelente.
-686|Pergunte sobre passes diários.
-687|Parques e museus
-688|Bom programa com crianças.
-689|Ideal no verão.
-690|Para dias de chuva.
+564|Aeroporto, rodoviária e Parque
+565|A uns 20 km do Centro
+566|Os dois lados das Cataratas e a selva, em bom ritmo. Toque em cada parada para ver os detalhes.
+567|Passeios pela cidade sem pagar ingresso. Toque em cada parada para ver os detalhes.
+568|Programas curtos com animais, plantas e cobertura. Toque em cada parada para ver os detalhes.
+569|Compras e mercados
+570|O essencial se você tem só um dia.
+571|Dia 1 · manhã
+572|Dia 1 · tarde
+573|Dia 2 · manhã
+574|Dia 2 · tarde
+575|Dia 3 · manhã
+576|Dia 3 · tarde
+577|Dia 3 · noite
+578|Com crianças ou com chuva
+579|Aeroporto
+580|Para o Centro
+581|Ônibus de longa distância
+582|Rodoviária
+583|Carro e táxis
+584|Aluguel de carro
+585|Aplicativos
+586|Emergências (polícia, ambulância, bombeiros)
+587|Emergências médicas (ambulância)
+588|Polícia
+589|Furtos relâmpago
+590|Com essas precauções, a maioria das visitas transcorre sem problemas.
+591|Caixas eletrônicos e câmbio
+592|Em restaurantes costuma-se deixar cerca de dez por cento se o serviço foi bom.
+593|Horários e temporadas
+594|O jantar é tarde, a partir do anoitecer, e o almoço se estende até a metade da tarde.
+595|Alta temporada
+596|Parque Nacional
+597|Verão
+598|Outono e primavera
+599|Inverno
+600|220 V com tomadas de dois pinos redondos ou três pinos em V; leve um adaptador se vier de outro país.
+601|Informação turística
+602|Ingressos
+603|Longe dos pontos de ônibus: melhor de táxi, remis ou carro
+604|Ex.: Aerolíneas Argentinas, Flybondi, JetSMART...
+605|pesos argentinos
+606|Até o Centro
+607|Site oficial do aeroporto
+608|Se o seu celular aceita eSIM, você pode ativá-lo antes de viajar: é o mais cômodo.
+609|A moeda é o peso argentino. Confira a cotação e as formas de pagamento do momento antes de viajar.
+610|Prepare-se para se locomover
+611|Hertz
+612|Avis
+613|Europcar
+614|Tire fotos do carro antes de sair: se tiver alguma batida, peça que fique anotada no contrato.
+615|Mapas e trajetos de carro, a pé e de ônibus.
+616|Que ônibus pegar, com horários ao vivo.
+617|Para se comunicar
+618|Para pagar
+619|Para traduzir
+620|Para falar com quem não fala o seu idioma: traduz o que você diz, textos e placas com a câmera.
+621|Para perguntar o preço antes de comprar
+622|A lojinha onde você compra água e guloseimas
+623|O ônibus urbano
+624|Para pedir a conta
+625|Para perguntar se aceitam cartão
+626|Para pedir indicações
+627|🛬 Como sair do aeroporto e chegar ao seu hotel
+628|Hospitais e clínicas
+629|Consulados
+630|Aeroporto e terminais
+631|Escritório de informações para viajantes, no Centro.
+632|Polícia Federal
+633|Prefeitura Naval Argentina
+634|Fica em Buenos Aires: chega-se de avião. Passaportes, documentos e ajuda aos seus cidadãos.
+635|Colômbia · Embaixada em Buenos Aires
+636|Fica em Buenos Aires: chega-se de avião. Ajuda aos seus cidadãos: passaportes e documentos.
+637|Itália · Consulado-Geral em Buenos Aires
+638|México · Embaixada em Buenos Aires
+639|Peru · Consulado-Geral em Buenos Aires
+640|Uruguai · Embaixada em Buenos Aires
+641|Estados Unidos · Embaixada em Buenos Aires
+642|Terminal rodoviário
+643|As farmácias abertas, no mapa.
+644|Procure consulados e embaixadas no mapa. A maioria fica em Buenos Aires.
+645|Explorador de regiões
+646|Lugares em 3 regiões diferentes
+647|Documento ou passaporte válido, e uma cópia no celular
+648|Passeios de um dia
+649|Dezembro a fevereiro
+650|Temporada de verão
+651|Março ou abril
+652|Semana Santa
+653|1º de janeiro
+654|Ano Novo
+655|Feriado nacional: muitos comércios e serviços funcionam de forma diferente.
+656|25 de maio
+657|Feriado nacional.
+658|9 de julho
+659|Dia da Independência
+660|25 de dezembro
+661|Natal
+662|Palavras que você vai ver
+663|Peso argentino (ARS)
+664|A moeda do país: veja a cotação do momento antes de trocar.
+665|Muito recomendável: sem cobertura, o atendimento particular sai caro.
+666|O guia inclui apenas lugares que existem e podem ser visitados, tirados de guias de viagem e de mapas abertos.
+667|Pergunte pelo corte do dia.
+668|Reserve nos fins de semana.
+669|Serve para um jantar tranquilo.
+670|Para um almoço rápido.
+671|Reserva-se com antecedência.
+672|Serve para um almoço rápido.
+673|Experimente as cervejas da casa.
+674|Peça uma mesa com vista.
+675|Bares e cervejarias
+676|Enche à noite.
+677|Música e dança
+678|Reserve com antecedência na alta temporada.
+679|Reserve com antecedência na alta temporada.
+680|Leve repelente.
+681|Reserve com antecedência.
+682|Hostel no Centro.
+683|Bom lugar para conhecer gente.
+684|Serve para um dia de chuva.
+685|Supermercado no Centro.
+686|Supermercado de bairro.
+687|Bom preço.
+688|Leve dinheiro vivo.
+689|Esportes e aventura
+690|Leve água e repelente.
+691|Pergunte sobre passes diários.
+692|Parques e museus
+693|Bom programa com crianças.
+694|Ideal no verão.
+695|Para dias de chuva.

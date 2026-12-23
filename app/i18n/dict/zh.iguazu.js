@@ -557,5 +557,10 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Plan con chicos.": "适合孩子的安排。",
 "Cine de Foz do Iguaçu.": "伊瓜苏福斯的电影院。",
 "Sirve de plan para una tarde de lluvia.": "适合下雨的下午去。",
-"🍺 Bares y cervecerías": "🍺 酒吧与啤酒屋"
+"🍺 Bares y cervecerías": "🍺 酒吧与啤酒屋",
+"Aeropuerto, terminal y Parque": "机场、客运站和公园",
+"A unos 20 km del Centro": "距市中心约20公里",
+"Los dos lados de las Cataratas y la selva, a buen ritmo. Tocá cada parada para ver el detalle.": "瀑布两岸和丛林,节奏紧凑。点击每一站查看详情。",
+"Paseos de la ciudad sin pagar entrada. Tocá cada parada para ver el detalle.": "无需门票的城市游览。点击每一站查看详情。",
+"Planes cortos con animales, plantas y techo. Tocá cada parada para ver el detalle.": "有动物、植物和遮蔽的短途安排。点击每一站查看详情。"
 });

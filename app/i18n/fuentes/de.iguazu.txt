@@ -561,130 +561,135 @@
 561|Kino in Foz do Iguaçu.
 562|Ein guter Plan für einen verregneten Nachmittag.
 563|🍺 Bars und Brauereien
-564|Einkaufen und Märkte
-565|Das Wichtigste, wenn du nur einen Tag hast.
-566|Tag 1 · Vormittag
-567|Tag 1 · Nachmittag
-568|Tag 2 · Vormittag
-569|Tag 2 · Nachmittag
-570|Tag 3 · Vormittag
-571|Tag 3 · Nachmittag
-572|Tag 3 · Abend
-573|Mit Kindern oder bei Regen
-574|Flughafen
-575|Ins Zentrum
-576|Fernbusse
-577|Busbahnhof
-578|Auto und Taxis
-579|Mietwagen
-580|Apps
-581|Notfälle (Polizei, Krankenwagen, Feuerwehr)
-582|Medizinische Notfälle (Krankenwagen)
-583|Polizei
-584|Entreißdiebstähle
-585|Mit diesen Vorsichtsmaßnahmen verlaufen die meisten Besuche ohne Probleme.
-586|Geldautomaten und Geldwechsel
-587|In Restaurants gibt man üblicherweise etwa zehn Prozent Trinkgeld, wenn der Service gut war.
-588|Zeiten und Saisons
-589|Das Abendessen ist spät, ab Einbruch der Dunkelheit, und das Mittagessen zieht sich bis zum Nachmittag.
-590|Hochsaison
-591|Nationalpark
-592|Sommer
-593|Herbst und Frühling
-594|Winter
-595|220 V mit Steckdosen für zwei runde Stifte oder drei Stifte in V-Form; bring einen Adapter mit, wenn du aus einem anderen Land kommst.
-596|Touristeninformation
-597|Eintrittskarten
-598|Weit von den Haltestellen entfernt: besser mit Taxi, Remis oder Auto
-599|Z. B.: Aerolíneas Argentinas, Flybondi, JetSMART...
-600|Argentinische Pesos
-601|Bis ins Zentrum
-602|Offizielle Website des Flughafens
-603|Wenn dein Handy eSIM unterstützt, kannst du sie vor der Reise aktivieren: am bequemsten.
-604|Die Währung ist der Argentinische Peso. Prüfe vor der Reise den aktuellen Wechselkurs und die Zahlungsmöglichkeiten.
-605|Bereite dich auf die Fortbewegung vor
-606|Hertz
-607|Avis
-608|Europcar
-609|Mach vor der Abfahrt Fotos vom Auto: Wenn es Dellen hat, lass sie im Vertrag vermerken.
-610|Karten und Routen mit dem Auto, zu Fuß und mit dem Bus.
-611|Welchen Bus nehmen, mit Live-Fahrzeiten.
-612|Zum Kommunizieren
-613|Zum Bezahlen
-614|Zum Übersetzen
-615|Um mit Menschen zu sprechen, die deine Sprache nicht sprechen: übersetzt, was du sagst, Texte und Schilder mit der Kamera.
-616|Um vor dem Kauf nach dem Preis zu fragen
-617|Der kleine Laden, in dem man Wasser und Süßigkeiten kauft
-618|Der Stadtbus
-619|Um die Rechnung zu bitten
-620|Um zu fragen, ob Karten angenommen werden
-621|Um nach dem Weg zu fragen
-622|🛬 So kommst du vom Flughafen zu deinem Hotel
-623|Krankenhäuser und Kliniken
-624|Konsulate
-625|Flughafen und Busbahnhöfe
-626|Informationsbüro für Reisende im Zentrum.
-627|Bundespolizei
-628|Argentinische Seepräfektur
-629|Es liegt in Buenos Aires, man kommt mit dem Flugzeug hin. Pässe, Dokumente und Hilfe für die eigenen Staatsbürger.
-630|Kolumbien · Botschaft in Buenos Aires
-631|Sie liegt in Buenos Aires, man kommt mit dem Flugzeug hin. Hilfe für die eigenen Staatsbürger: Pässe und Dokumente.
-632|Italien · Generalkonsulat in Buenos Aires
-633|Mexiko · Botschaft in Buenos Aires
-634|Peru · Generalkonsulat in Buenos Aires
-635|Uruguay · Botschaft in Buenos Aires
-636|Vereinigte Staaten · Botschaft in Buenos Aires
-637|Busbahnhof
-638|Geöffnete Apotheken auf der Karte.
-639|Such auf der Karte nach Konsulaten und Botschaften. Die meisten sind in Buenos Aires.
-640|Gebietsentdecker
-641|Orte in 3 verschiedenen Gegenden
-642|Gültiger Ausweis oder Reisepass und eine Kopie auf dem Handy
-643|Tagesausflüge
-644|Dezember bis Februar
-645|Sommersaison
-646|März oder April
-647|Karwoche
-648|1. Januar
-649|Neujahr
-650|Landesweiter Feiertag: Viele Geschäfte und Dienste haben abweichende Öffnungszeiten.
-651|25. Mai
-652|Landesweiter Feiertag.
-653|9. Juli
-654|Unabhängigkeitstag
-655|25. Dezember
-656|Weihnachten
-657|Wörter, die du sehen wirst
-658|Argentinischer Peso (ARS)
-659|Die Landeswährung: Prüfe den aktuellen Wechselkurs, bevor du tauschst.
-660|Sehr empfehlenswert: Ohne Versicherung ist private Behandlung teuer.
-661|Der Führer enthält nur Orte, die es wirklich gibt und die man besuchen kann, entnommen aus Reiseführern und offenen Karten.
-662|Fragen Sie nach dem Fleischstück des Tages.
-663|Reserviere am Wochenende.
-664|Passt für ein ruhiges Abendessen.
-665|Für ein schnelles Mittagessen.
-666|Muss im Voraus gebucht werden.
-667|Praktisch für ein schnelles Mittagessen.
-668|Probier die Hausbiere.
-669|Bitten Sie um einen Tisch mit Aussicht.
-670|Bars und Brauereien
-671|Nachts wird es voll.
-672|Musik und Tanz
-673|In der Hochsaison frühzeitig buchen.
-674|Buch in der Hochsaison früh.
-675|Nimm Insektenschutz mit.
-676|Rechtzeitig reservieren.
-677|Hostel im Centro.
-678|Guter Ort, um Leute kennenzulernen.
-679|Gut für einen Regentag.
-680|Supermarkt im Centro.
-681|Supermarkt im Viertel.
-682|Guter Preis.
-683|Bringen Sie Bargeld mit.
-684|Sport und Abenteuer
-685|Nimm Wasser und Mückenschutz mit.
-686|Frag nach Tageskarten.
-687|Parks und Museen
-688|Gut mit Kindern.
-689|Ideal im Sommer.
-690|Für Regentage.
+564|Flughafen, Busbahnhof und Park
+565|Etwa 20 km vom Zentrum entfernt
+566|Beide Seiten der Wasserfälle und der Dschungel, in zügigem Tempo. Tippe auf jeden Halt, um Details zu sehen.
+567|Stadtspaziergänge ohne Eintritt. Tippe auf jeden Halt, um Details zu sehen.
+568|Kurze Pläne mit Tieren, Pflanzen und Dach über dem Kopf. Tippe auf jeden Halt, um Details zu sehen.
+569|Einkaufen und Märkte
+570|Das Wichtigste, wenn du nur einen Tag hast.
+571|Tag 1 · Vormittag
+572|Tag 1 · Nachmittag
+573|Tag 2 · Vormittag
+574|Tag 2 · Nachmittag
+575|Tag 3 · Vormittag
+576|Tag 3 · Nachmittag
+577|Tag 3 · Abend
+578|Mit Kindern oder bei Regen
+579|Flughafen
+580|Ins Zentrum
+581|Fernbusse
+582|Busbahnhof
+583|Auto und Taxis
+584|Mietwagen
+585|Apps
+586|Notfälle (Polizei, Krankenwagen, Feuerwehr)
+587|Medizinische Notfälle (Krankenwagen)
+588|Polizei
+589|Entreißdiebstähle
+590|Mit diesen Vorsichtsmaßnahmen verlaufen die meisten Besuche ohne Probleme.
+591|Geldautomaten und Geldwechsel
+592|In Restaurants gibt man üblicherweise etwa zehn Prozent Trinkgeld, wenn der Service gut war.
+593|Zeiten und Saisons
+594|Das Abendessen ist spät, ab Einbruch der Dunkelheit, und das Mittagessen zieht sich bis zum Nachmittag.
+595|Hochsaison
+596|Nationalpark
+597|Sommer
+598|Herbst und Frühling
+599|Winter
+600|220 V mit Steckdosen für zwei runde Stifte oder drei Stifte in V-Form; bring einen Adapter mit, wenn du aus einem anderen Land kommst.
+601|Touristeninformation
+602|Eintrittskarten
+603|Weit von den Haltestellen entfernt: besser mit Taxi, Remis oder Auto
+604|Z. B.: Aerolíneas Argentinas, Flybondi, JetSMART...
+605|Argentinische Pesos
+606|Bis ins Zentrum
+607|Offizielle Website des Flughafens
+608|Wenn dein Handy eSIM unterstützt, kannst du sie vor der Reise aktivieren: am bequemsten.
+609|Die Währung ist der Argentinische Peso. Prüfe vor der Reise den aktuellen Wechselkurs und die Zahlungsmöglichkeiten.
+610|Bereite dich auf die Fortbewegung vor
+611|Hertz
+612|Avis
+613|Europcar
+614|Mach vor der Abfahrt Fotos vom Auto: Wenn es Dellen hat, lass sie im Vertrag vermerken.
+615|Karten und Routen mit dem Auto, zu Fuß und mit dem Bus.
+616|Welchen Bus nehmen, mit Live-Fahrzeiten.
+617|Zum Kommunizieren
+618|Zum Bezahlen
+619|Zum Übersetzen
+620|Um mit Menschen zu sprechen, die deine Sprache nicht sprechen: übersetzt, was du sagst, Texte und Schilder mit der Kamera.
+621|Um vor dem Kauf nach dem Preis zu fragen
+622|Der kleine Laden, in dem man Wasser und Süßigkeiten kauft
+623|Der Stadtbus
+624|Um die Rechnung zu bitten
+625|Um zu fragen, ob Karten angenommen werden
+626|Um nach dem Weg zu fragen
+627|🛬 So kommst du vom Flughafen zu deinem Hotel
+628|Krankenhäuser und Kliniken
+629|Konsulate
+630|Flughafen und Busbahnhöfe
+631|Informationsbüro für Reisende im Zentrum.
+632|Bundespolizei
+633|Argentinische Seepräfektur
+634|Es liegt in Buenos Aires, man kommt mit dem Flugzeug hin. Pässe, Dokumente und Hilfe für die eigenen Staatsbürger.
+635|Kolumbien · Botschaft in Buenos Aires
+636|Sie liegt in Buenos Aires, man kommt mit dem Flugzeug hin. Hilfe für die eigenen Staatsbürger: Pässe und Dokumente.
+637|Italien · Generalkonsulat in Buenos Aires
+638|Mexiko · Botschaft in Buenos Aires
+639|Peru · Generalkonsulat in Buenos Aires
+640|Uruguay · Botschaft in Buenos Aires
+641|Vereinigte Staaten · Botschaft in Buenos Aires
+642|Busbahnhof
+643|Geöffnete Apotheken auf der Karte.
+644|Such auf der Karte nach Konsulaten und Botschaften. Die meisten sind in Buenos Aires.
+645|Gebietsentdecker
+646|Orte in 3 verschiedenen Gegenden
+647|Gültiger Ausweis oder Reisepass und eine Kopie auf dem Handy
+648|Tagesausflüge
+649|Dezember bis Februar
+650|Sommersaison
+651|März oder April
+652|Karwoche
+653|1. Januar
+654|Neujahr
+655|Landesweiter Feiertag: Viele Geschäfte und Dienste haben abweichende Öffnungszeiten.
+656|25. Mai
+657|Landesweiter Feiertag.
+658|9. Juli
+659|Unabhängigkeitstag
+660|25. Dezember
+661|Weihnachten
+662|Wörter, die du sehen wirst
+663|Argentinischer Peso (ARS)
+664|Die Landeswährung: Prüfe den aktuellen Wechselkurs, bevor du tauschst.
+665|Sehr empfehlenswert: Ohne Versicherung ist private Behandlung teuer.
+666|Der Führer enthält nur Orte, die es wirklich gibt und die man besuchen kann, entnommen aus Reiseführern und offenen Karten.
+667|Fragen Sie nach dem Fleischstück des Tages.
+668|Reserviere am Wochenende.
+669|Passt für ein ruhiges Abendessen.
+670|Für ein schnelles Mittagessen.
+671|Muss im Voraus gebucht werden.
+672|Praktisch für ein schnelles Mittagessen.
+673|Probier die Hausbiere.
+674|Bitten Sie um einen Tisch mit Aussicht.
+675|Bars und Brauereien
+676|Nachts wird es voll.
+677|Musik und Tanz
+678|In der Hochsaison frühzeitig buchen.
+679|Buch in der Hochsaison früh.
+680|Nimm Insektenschutz mit.
+681|Rechtzeitig reservieren.
+682|Hostel im Centro.
+683|Guter Ort, um Leute kennenzulernen.
+684|Gut für einen Regentag.
+685|Supermarkt im Centro.
+686|Supermarkt im Viertel.
+687|Guter Preis.
+688|Bringen Sie Bargeld mit.
+689|Sport und Abenteuer
+690|Nimm Wasser und Mückenschutz mit.
+691|Frag nach Tageskarten.
+692|Parks und Museen
+693|Gut mit Kindern.
+694|Ideal im Sommer.
+695|Für Regentage.

@@ -557,5 +557,10 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Plan con chicos.": "子ども向けのプランです。",
 "Cine de Foz do Iguaçu.": "フォス・ド・イグアスの映画館です。",
 "Sirve de plan para una tarde de lluvia.": "雨の日の午後の過ごし方にぴったりです。",
-"🍺 Bares y cervecerías": "🍺 バーとビアパブ"
+"🍺 Bares y cervecerías": "🍺 バーとビアパブ",
+"Aeropuerto, terminal y Parque": "空港、バスターミナル、公園",
+"A unos 20 km del Centro": "中心部から約20km",
+"Los dos lados de las Cataratas y la selva, a buen ritmo. Tocá cada parada para ver el detalle.": "滝の両側とジャングルを、ほどよいペースで。各スポットをタップして詳細を見てください。",
+"Paseos de la ciudad sin pagar entrada. Tocá cada parada para ver el detalle.": "入場料なしの街歩き。各スポットをタップして詳細を見てください。",
+"Planes cortos con animales, plantas y techo. Tocá cada parada para ver el detalle.": "動物や植物があり、屋根もある短いプラン。各スポットをタップして詳細を見てください。"
 });

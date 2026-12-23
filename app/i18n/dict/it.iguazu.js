@@ -557,5 +557,10 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Plan con chicos.": "Un programma per i bambini.",
 "Cine de Foz do Iguaçu.": "Cinema di Foz do Iguaçu.",
 "Sirve de plan para una tarde de lluvia.": "Un buon programma per un pomeriggio di pioggia.",
-"🍺 Bares y cervecerías": "🍺 Bar e birrerie"
+"🍺 Bares y cervecerías": "🍺 Bar e birrerie",
+"Aeropuerto, terminal y Parque": "Aeroporto, terminal e Parco",
+"A unos 20 km del Centro": "A circa 20 km dal Centro",
+"Los dos lados de las Cataratas y la selva, a buen ritmo. Tocá cada parada para ver el detalle.": "Entrambi i lati delle Cascate e la giungla, a buon ritmo. Tocca ogni tappa per vedere i dettagli.",
+"Paseos de la ciudad sin pagar entrada. Tocá cada parada para ver el detalle.": "Giri in città senza pagare l'ingresso. Tocca ogni tappa per vedere i dettagli.",
+"Planes cortos con animales, plantas y techo. Tocá cada parada para ver el detalle.": "Programmi brevi con animali, piante e riparo. Tocca ogni tappa per vedere i dettagli."
 });
