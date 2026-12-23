@@ -168,7 +168,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Pasa por el Coliseo, San Pedro y el centro; ese domingo hay muchos cortes de tránsito.": "コロッセオ、サン・ピエトロ、中心部を通ります。当日の日曜は通行止めが多くなります。",
 "Pascua en el Vaticano": "ヴァチカンの復活祭",
 "El Vía Crucis del Viernes Santo en el Coliseo y la misa de Pascua en la plaza de San Pedro. Hay muchísima gente.": "聖金曜日のコロッセオでの十字架の道行きと、サン・ピエトロ広場での復活祭ミサ。大変な人出です。",
-"21 de abril": "4月21日",
 "Cumpleaños de Roma": "ローマの誕生日",
 "El Natale di Roma: desfiles de gente vestida de romano antiguo en el Circo Máximo y museos con actividades.": "ナターレ・ディ・ローマ。チルコ・マッシモで古代ローマ人の衣装を着た人々のパレードがあり、美術館でも催しがあります。",
 "Abierto de Italia de tenis": "イタリア国際テニス",

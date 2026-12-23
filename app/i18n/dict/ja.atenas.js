@@ -327,7 +327,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Sirve para cambiar un poco de la cocina griega.": "ギリシャ料理から少し気分を変えたいときに。",
 "Restaurante italiano en la calle Skoufa, en Kolonaki.": "コロナキ地区スクファ通りのイタリアンレストラン。",
 "Combinalo con un paseo de compras.": "ショッピング散策と組み合わせて。",
-"Restaurante de cocina mexicana.": "メキシコ料理レストラン。",
 "Para compartir entre varios.": "何人かでシェアするのに。",
 "Restaurante italiano elegante en Patriarchou Ioakeim.": "Patriarchou Ioakeim通りの上品なイタリアンレストラン。",
 "Reservá y vestite un poco.": "予約して、少しおしゃれをして行こう。",

@@ -527,7 +527,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un bar chiquito con miles de discos de jazz, blues y soul, que el dueño pone en vinilo.": "A tiny bar with thousands of jazz, blues and soul records that the owner plays on vinyl.",
 "Pedí un tema; lo busca entre sus discos.": "Request a song; he'll look for it among his records.",
 "Recitales íntimos con cena, frente a un ventanal con la ciudad de fondo.": "Intimate concerts with dinner, in front of a huge window with the city as backdrop.",
-"Bar con vista": "Bar with a view",
 "Un bar en el piso 52 con terraza y vista a la Tokyo Tower.": "A bar on the 52nd floor with a terrace and views of Tokyo Tower.",
 "Terraza y restaurante en lo alto de un centro comercial, sobre Shibuya.": "A terrace and restaurant on top of a shopping centre, above Shibuya.",
 "El bar del piso 24 del Peninsula, con vista al Palacio Imperial y Hibiya.": "The Peninsula's 24th-floor bar, overlooking the Imperial Palace and Hibiya.",

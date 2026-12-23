@@ -208,7 +208,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Comisaría 9 (East Village)": "9. Polizeirevier (East Village)",
 "Comisaría 20 (Upper West Side)": "20. Polizeirevier (Upper West Side)",
 "NYC Health + Hospitals/Bellevue": "NYC Health + Hospitals/Bellevue",
-"Hospital público con guardia.": "Öffentliches Krankenhaus mit Notaufnahme.",
 "NYU Langone Health - Tisch Hospital": "NYU Langone Health - Tisch Hospital",
 "NewYork-Presbyterian Lower Manhattan Hospital": "NewYork-Presbyterian Lower Manhattan Hospital",
 "Mount Sinai West": "Mount Sinai West",

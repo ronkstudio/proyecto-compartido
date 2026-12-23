@@ -527,7 +527,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un bar chiquito con miles de discos de jazz, blues y soul, que el dueño pone en vinilo.": "小酒吧里有上千张爵士、蓝调和灵魂乐唱片，老板用黑胶播放。",
 "Pedí un tema; lo busca entre sus discos.": "点一首歌，他会从唱片里找出来。",
 "Recitales íntimos con cena, frente a un ventanal con la ciudad de fondo.": "落地窗外是城市夜景，边用餐边欣赏小型演出。",
-"Bar con vista": "景观酒吧",
 "Un bar en el piso 52 con terraza y vista a la Tokyo Tower.": "位于52楼、带露台的酒吧，可眺望东京塔。",
 "Terraza y restaurante en lo alto de un centro comercial, sobre Shibuya.": "涩谷购物中心楼顶的露台和餐厅。",
 "El bar del piso 24 del Peninsula, con vista al Palacio Imperial y Hibiya.": "半岛酒店24楼的酒吧，可俯瞰皇居和日比谷。",

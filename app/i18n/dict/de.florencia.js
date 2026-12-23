@@ -143,7 +143,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Festival de ópera, conciertos y ballet.": "Festival für Oper, Konzerte und Ballett.",
 "Calcio storico": "Calcio storico",
 "Partidos del antiguo fútbol florentino en trajes de época, en Santa Croce.": "Spiele des alten Florentiner Fußballs in historischen Kostümen, in Santa Croce.",
-"7 de septiembre": "7. September",
 "Rificolona": "Rificolona",
 "Los chicos salen con faroles de colores por las calles.": "Die Kinder ziehen mit bunten Laternen durch die Straßen.",
 "Último domingo de noviembre": "Letzter Sonntag im November",

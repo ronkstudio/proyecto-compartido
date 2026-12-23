@@ -506,7 +506,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Recorridos privados para grupos por Praga y alrededores.": "Visites privées pour groupes à Prague et dans les environs.",
 "Preguntá en qué idioma es la guía.": "Demandez la langue de la visite.",
 "Recorrido guiado que combina micro, barco y caminata.": "Visite guidée combinant autocar, bateau et marche.",
-"Sirve para ubicarte el primer día.": "Idéal pour se repérer le premier jour.",
 "Visita guiada y degustación en la cervecería de Smíchov.": "Visite guidée et dégustation à la brasserie de Smíchov.",
 "Confirmá el idioma de la visita.": "Vérifiez la langue de la visite.",
 "La capilla decorada con huesos humanos, a una hora de tren.": "La chapelle décorée d'ossements humains, à une heure de train.",

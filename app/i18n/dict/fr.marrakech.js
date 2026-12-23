@@ -541,7 +541,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Complejo deportivo con canchas de pádel y de fútbol, gimnasio y estudio de pilates.": "Complexe sportif avec des terrains de padel et de football, une salle de sport et un studio de pilates.",
 "Reservá la cancha con anticipación por sus redes.": "Réservez le terrain à l'avance via leurs réseaux sociaux.",
 "Gimnasio y club deportivo con clases y actividades.": "Salle de sport et club sportif avec des cours et des activités.",
-"Preguntá por pases por día.": "Renseignez-vous sur les pass journaliers.",
 "Gimnasio con salas de entrenamiento y clases en Hivernage.": "Salle de sport avec salles d'entraînement et cours à Hivernage.",
 "Preguntá por pases por día si estás de paso.": "Renseignez-vous sur les pass journaliers si vous êtes de passage.",
 "Spa y hammam dentro de la medina, con masajes y tratamientos.": "Spa et hammam dans la medina, avec massages et soins.",

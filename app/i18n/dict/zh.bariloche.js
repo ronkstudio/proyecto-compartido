@@ -334,7 +334,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Cervecería artesanal con buena variedad de estilos y comida.": "手工精酿啤酒馆，啤酒种类丰富，也供应餐食。",
 "Suele tener promoción de dos por uno a la tarde.": "下午通常有买一送一的优惠。",
 "Cervecería con platos abundantes, hamburguesas y carnes.": "供应分量十足的菜肴、汉堡和肉类的啤酒馆。",
-"Para una cena informal con cerveza.": "适合配啤酒的休闲晚餐。",
 "Cervecería muy popular, con comida y buena variedad de cervezas.": "非常受欢迎的啤酒馆，有餐食，啤酒种类丰富。",
 "Reservá si querés cenar.": "如果想在这里吃晚餐，请先预订。",
 "Cervecería en el Centro, con cervezas de la casa.": "市中心的啤酒馆，有自家酿造的啤酒。",

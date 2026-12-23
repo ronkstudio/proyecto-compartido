@@ -393,7 +393,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Preguntá por una privada.": "可询问独立房间。",
 "Hoteles económicos y medianos": "经济型和中档酒店",
 "Hotel sencillo del Centro.": "Centro区的简朴酒店。",
-"Preguntá por el desayuno.": "可询问早餐情况。",
 "Hotel de cadena frente a la rambla.": "面向rambla滨河大道的连锁酒店。",
 "Pedí habitación al río.": "可要求临河房间。",
 "Hotel antiguo y céntrico.": "位于市中心的老酒店。",

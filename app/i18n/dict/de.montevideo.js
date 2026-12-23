@@ -393,7 +393,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Preguntá por una privada.": "Frag nach einem Privatzimmer.",
 "Hoteles económicos y medianos": "Günstige Hotels und Mittelklassehotels",
 "Hotel sencillo del Centro.": "Einfaches Hotel im Centro.",
-"Preguntá por el desayuno.": "Frag nach dem Frühstück.",
 "Hotel de cadena frente a la rambla.": "Kettenhotel gegenüber der Rambla.",
 "Pedí habitación al río.": "Bitte um ein Zimmer zum Fluss.",
 "Hotel antiguo y céntrico.": "Altes, zentral gelegenes Hotel.",

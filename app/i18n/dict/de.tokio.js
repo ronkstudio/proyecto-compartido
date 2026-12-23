@@ -527,7 +527,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un bar chiquito con miles de discos de jazz, blues y soul, que el dueño pone en vinilo.": "Eine kleine Bar mit Tausenden Jazz-, Blues- und Soulplatten, die der Wirt auf Vinyl auflegt.",
 "Pedí un tema; lo busca entre sus discos.": "Wünsch dir einen Song; er sucht ihn in seinen Platten.",
 "Recitales íntimos con cena, frente a un ventanal con la ciudad de fondo.": "Intime Konzerte mit Dinner vor einer großen Fensterfront mit der Stadt im Hintergrund.",
-"Bar con vista": "Bar mit Aussicht",
 "Un bar en el piso 52 con terraza y vista a la Tokyo Tower.": "Eine Bar im 52. Stock mit Terrasse und Blick auf den Tokyo Tower.",
 "Terraza y restaurante en lo alto de un centro comercial, sobre Shibuya.": "Terrasse und Restaurant auf einem Einkaufszentrum über Shibuya.",
 "El bar del piso 24 del Peninsula, con vista al Palacio Imperial y Hibiya.": "Die Bar im 24. Stock des Peninsula mit Blick auf den Kaiserpalast und Hibiya.",

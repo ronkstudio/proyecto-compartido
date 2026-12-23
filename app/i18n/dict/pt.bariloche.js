@@ -334,7 +334,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Cervecería artesanal con buena variedad de estilos y comida.": "Cervejaria artesanal com boa variedade de estilos e comida.",
 "Suele tener promoción de dos por uno a la tarde.": "Costuma ter promoção de dois por um à tarde.",
 "Cervecería con platos abundantes, hamburguesas y carnes.": "Cervejaria com pratos fartos, hambúrgueres e carnes.",
-"Para una cena informal con cerveza.": "Para um jantar informal com cerveja.",
 "Cervecería muy popular, con comida y buena variedad de cervezas.": "Cervejaria muito popular, com comida e boa variedade de cervejas.",
 "Reservá si querés cenar.": "Reserve se quiser jantar.",
 "Cervecería en el Centro, con cervezas de la casa.": "Cervejaria no Centro, com cervejas da casa.",

@@ -345,7 +345,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El carnaval caribeño más grande de Europa: desfile, música en la calle y comida jamaiquina.": "欧洲最大的加勒比狂欢节：游行、街头音乐和牙买加美食。",
 "Open House London": "Open House London",
 "Unos días en que se pueden visitar gratis cientos de edificios que normalmente están cerrados.": "在几天时间里，可以免费参观数百座平时不开放的建筑。",
-"5 de noviembre": "11月5日",
 "Noche de Guy Fawkes": "盖伊·福克斯之夜",
 "Fuegos artificiales y fogatas en los parques para recordar el complot de la pólvora de 1605.": "公园里有烟花和篝火，纪念1605年的火药阴谋。",
 "Navidad en Londres": "伦敦的圣诞节",

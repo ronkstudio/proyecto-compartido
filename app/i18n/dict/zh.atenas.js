@@ -327,7 +327,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Sirve para cambiar un poco de la cocina griega.": "想换换希腊菜口味时的好选择。",
 "Restaurante italiano en la calle Skoufa, en Kolonaki.": "位于Kolonaki区Skoufa街的意大利餐厅。",
 "Combinalo con un paseo de compras.": "可以和逛街购物搭配安排。",
-"Restaurante de cocina mexicana.": "墨西哥菜餐厅。",
 "Para compartir entre varios.": "适合多人分享。",
 "Restaurante italiano elegante en Patriarchou Ioakeim.": "位于Patriarchou Ioakeim街的高雅意大利餐厅。",
 "Reservá y vestite un poco.": "请预订，并穿得稍微正式些。",

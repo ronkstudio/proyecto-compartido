@@ -506,7 +506,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Recorridos privados para grupos por Praga y alrededores.": "布拉格及周边的私人团队游。",
 "Preguntá en qué idioma es la guía.": "请询问讲解语言。",
 "Recorrido guiado que combina micro, barco y caminata.": "巴士、游船与步行结合的导览游。",
-"Sirve para ubicarte el primer día.": "适合第一天熟悉城市。",
 "Visita guiada y degustación en la cervecería de Smíchov.": "斯米霍夫啤酒厂导览与品酒。",
 "Confirmá el idioma de la visita.": "请确认导览语言。",
 "La capilla decorada con huesos humanos, a una hora de tren.": "用人骨装饰的礼拜堂，乘火车约一小时。",

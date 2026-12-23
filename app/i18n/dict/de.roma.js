@@ -168,7 +168,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Pasa por el Coliseo, San Pedro y el centro; ese domingo hay muchos cortes de tránsito.": "Er führt am Kolosseum, am Petersdom und durchs Zentrum; an diesem Sonntag sind viele Straßen gesperrt.",
 "Pascua en el Vaticano": "Ostern im Vatikan",
 "El Vía Crucis del Viernes Santo en el Coliseo y la misa de Pascua en la plaza de San Pedro. Hay muchísima gente.": "Der Kreuzweg am Karfreitag am Kolosseum und die Ostermesse auf dem Petersplatz. Es ist extrem voll.",
-"21 de abril": "21. April",
 "Cumpleaños de Roma": "Roms Geburtstag",
 "El Natale di Roma: desfiles de gente vestida de romano antiguo en el Circo Máximo y museos con actividades.": "Der Natale di Roma: Umzüge mit Menschen in altrömischen Gewändern im Circus Maximus und Museen mit Programm.",
 "Abierto de Italia de tenis": "Italian Open (Tennis)",

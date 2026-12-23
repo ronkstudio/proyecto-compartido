@@ -143,7 +143,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Festival de ópera, conciertos y ballet.": "オペラ、コンサート、バレエのフェスティバル。",
 "Calcio storico": "Calcio storico",
 "Partidos del antiguo fútbol florentino en trajes de época, en Santa Croce.": "時代衣装で行う古式フィレンツェサッカーの試合が、Santa Croceで開かれます。",
-"7 de septiembre": "九月7日",
 "Rificolona": "Rificolona",
 "Los chicos salen con faroles de colores por las calles.": "子どもたちが色とりどりの提灯を持って通りを歩きます。",
 "Último domingo de noviembre": "十一月の最終日曜日",

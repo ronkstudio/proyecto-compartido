@@ -327,7 +327,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Sirve para cambiar un poco de la cocina griega.": "Gut, um mal etwas Abwechslung von der griechischen Küche zu haben.",
 "Restaurante italiano en la calle Skoufa, en Kolonaki.": "Italienisches Restaurant in der Skoufa-Straße in Kolonaki.",
 "Combinalo con un paseo de compras.": "Kombiniere es mit einem Einkaufsbummel.",
-"Restaurante de cocina mexicana.": "Mexikanisches Restaurant.",
 "Para compartir entre varios.": "Zum Teilen in größerer Runde.",
 "Restaurante italiano elegante en Patriarchou Ioakeim.": "Elegantes italienisches Restaurant in der Patriarchou Ioakeim.",
 "Reservá y vestite un poco.": "Reserviere und zieh dich etwas schicker an.",
