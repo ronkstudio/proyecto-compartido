@@ -8,6 +8,7 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 
 ## Últimos cambios
 
+- 23/12 · #433 · Mendoza, ciudad 47: 200 lugares con las plazas, el Parque San Martín, el Cerro de la Gloria, las bodegas de Maipú, Luján de Cuyo y el Valle de Uco, Cacheuta, Potrerillos y la alta montaña hasta el Puente del Inca, 13 fotos, identidad e intro propias y 8 idiomas.
 - 23/12 · #424 · Revisión de locales en las 14 ciudades que faltaban: salen 7 (cerrados como Yashow en Pekín o Nomade en Dubái, uno dentro del aeropuerto y datos erróneos) y se corrigen 11 ubicaciones (Shanghái, Berlín, Cancún, Dubái).
 - 23/12 · #428 · Bariloche, ciudad 46: 206 lugares con el Centro Cívico, el Circuito Chico, Llao Llao, los cerros Otto y Catedral, los chocolates, Villa La Angostura, El Bolsón y el Tronador, 10 fotos, identidad e intro propias y 8 idiomas.
 - 23/12 · #430 · Punta Cana y Florianópolis completas: Punta Cana pierde 38 lugares de resorts solo para huéspedes, cerrados o sin rastro y suma 20 (tours, deportes y entretenimiento) y 5 planes; Florianópolis suma 9 lugares, 3 planes y 5 ubicaciones.
@@ -17,7 +18,6 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 - 22/12 · #422 · Clima del inicio: si está despejado pero se espera lluvia, dice "Se espera lluvia" y muestra el porcentaje, en vez de "Hay lluvia"; en 8 idiomas.
 - 22/12 · #404 · Budapest (+8), Los Ángeles (+5), Florencia (+3), Miami (+2) y Cancún (+2): más lugares para completar los niveles de precio, con fuente.
 - 22/12 · #416 · Globo de inicio más fluido (se proyectan solo los pedazos de continente que se ven, sin desenfoques caros, ruta y ciudades en una capa aparte), la ruta roja llega siempre justo a los puntos, no se traba con toques rápidos ni al cambiar de pestaña, y 3 detalles: brillo del borde más suave, ciudades que laten despacito y un destello que recorre la ruta.
-- 20/12 · #39 · Las dos zonas de "Armá tu viaje" de Roma ("Roma antigua y centro histórico" y "Vaticano, Plaza de España y Trastevere") se ven traducidas en los 7 idiomas; tres puntos de turismo de Berlín, con su nombre completo en las listas.
 
 ## Decidido
 
@@ -92,6 +92,7 @@ Todas tienen la misma estructura: lugares en 9 categorías, mapa con puntos de a
 | Florianópolis (`florianopolis`) | 184 | Agenda fija | `docs/fuentes-florianopolis.md` | Fotos de 19 lugares; niveles de precio estimados y huecos de la regla de 3 por nivel (ver, tours, escapadas, deporte, ocio, compras); 7 lugares sin ubicación en el mapa; celular real |
 | Punta Cana (`puntacana`) | 175 | Agenda fija | `docs/fuentes-puntacana.md` | Fotos de 10 lugares; huecos de la regla de 3 por nivel (tours, deporte, ocio, compras); Isla Saona sin ubicación en el mapa; celular real |
 | Bariloche (`bariloche`) | 206 | Agenda fija | `docs/fuentes-bariloche.md` | Fotos de 10 lugares; coordenadas de pueblos lejanos y algunos bares aproximadas; celular real |
+| Mendoza (`mendoza`) | 200 | Agenda fija | `docs/fuentes-mendoza.md` | Solo 13 fotos; ubicaciones de bodegas del Valle de Uco y de algunos locales aproximadas; huecos de precio (compras, deportes, excursiones); celular real |
 
 La cantidad de lugares se contó el 19/11/2026 desde `data/` (lista `places` de cada ciudad). Las agendas automáticas las baja `.github/workflows/publicar-guia.yml` dos veces por día con los scripts de `herramientas/`. Solo Buenos Aires tiene las 6 capas de zonas del mapa.
 
