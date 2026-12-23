@@ -137,7 +137,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Comisaría 53": "Commissariat 53",
 "Kreuzberg norte": "Kreuzberg nord",
 "Cerca de Checkpoint Charlie.": "Près de Checkpoint Charlie.",
-"Comisaría 28": "Commissariat 28",
 "La más cercana a la estación central.": "Le plus proche de la gare centrale.",
 "Comisaría 25": "Commissariat 25",
 "La más cercana a Kurfürstendamm y Zoologischer Garten.": "Le plus proche du Kurfürstendamm et de Zoologischer Garten.",

@@ -460,7 +460,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Suele convenir más que las tiendas de los hoteles.": "Meist günstiger als die Hotelshops.",
 "Supermercado cerca de Plaza Kukulcán.": "Supermarkt nahe der Plaza Kukulcán.",
 "Hipermercado en la ciudad.": "Großmarkt in der Stadt.",
-"Para compras grandes.": "Für Großeinkäufe.",
 "Supermercado grande de cadena mexicana cerca del centro.": "Großer Supermarkt einer mexikanischen Kette nahe dem Zentrum.",
 "Tiene sector de comida preparada.": "Er hat eine Abteilung für Fertiggerichte.",
 "Supermercado de barrio junto al Mercado 28.": "Viertelsupermarkt neben dem Mercado 28.",

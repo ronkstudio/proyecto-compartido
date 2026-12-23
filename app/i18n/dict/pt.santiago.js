@@ -291,7 +291,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Restaurante de pescados con decoración marinera.": "Restaurante de peixes com decoração marinheira.",
 "Entretenido para ir con chicos.": "Divertido para ir com crianças.",
 "Cocina regional chilena en una casa de barrio.": "Cozinha regional chilena em uma casa de bairro.",
-"Preguntá por el plato del día.": "Pergunte pelo prato do dia.",
 "Casa dedicada a las ostras y los mariscos.": "Casa dedicada às ostras e aos frutos do mar.",
 "Preguntá qué llegó fresco.": "Pergunte o que chegou fresco.",
 "Un clásico de Providencia para pescados y mariscos.": "Um clássico de Providencia para peixes e frutos do mar.",

@@ -397,7 +397,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Colinas de viñedos y bodegas entre Florencia y Siena.": "佛罗伦萨与锡耶纳之间遍布葡萄园和酒庄的丘陵。",
 "Si vas a tomar vino, no manejes: andá con excursión.": "如果要喝酒就别开车，请参加团体游。",
 "Pueblo del Chianti con una plaza porticada y vinerías.": "Chianti地区的小镇，有带拱廊的广场和酒馆。",
-"Se llega en colectivo.": "可乘巴士到达。",
 "Monasterio cartujo sobre una colina en las afueras.": "郊外山丘上的加尔都西会修道院。",
 "Las visitas son guiadas: consultá antes.": "须随导览参观，请事先查询。",
 "Parque en las colinas con la estatua gigante del Apenino.": "山丘上的公园，有巨大的亚平宁巨像。",

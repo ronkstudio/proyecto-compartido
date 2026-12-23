@@ -291,7 +291,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Restaurante de pescados con decoración marinera.": "航海风装饰的鱼鲜餐厅。",
 "Entretenido para ir con chicos.": "带孩子去很有趣。",
 "Cocina regional chilena en una casa de barrio.": "在街区民宅里品尝智利地方菜。",
-"Preguntá por el plato del día.": "问问今日特色菜。",
 "Casa dedicada a las ostras y los mariscos.": "专营生蚝与海鲜的店。",
 "Preguntá qué llegó fresco.": "问问今天有什么新鲜到货。",
 "Un clásico de Providencia para pescados y mariscos.": "Providencia 吃鱼和海鲜的经典老店。",

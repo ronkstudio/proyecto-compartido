@@ -373,7 +373,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Es una opción para quienes no quieren decidir una cocina.": "Es ist eine Option für alle, die sich nicht auf eine Küche festlegen wollen.",
 "Carlota, Rua Sergipe 753, São Paulo": "Carlota, Rua Sergipe 753, São Paulo",
 "Un bistró francés acogedor con platos clásicos como steak tartare y mejillones con papas fritas.": "Ein gemütliches französisches Bistro mit Klassikern wie Steak Tartare und Muscheln mit Pommes.",
-"Sirve para una cena tranquila.": "Passt für ein ruhiges Abendessen.",
 "Un bistró francés con afiches antiguos, con strudel de cereza y cordero asado.": "Ein französisches Bistro mit alten Plakaten, mit Kirschstrudel und Lammbraten.",
 "Está en el Arouche, una zona con vida de noche.": "Es liegt in Arouche, einer Gegend mit Nachtleben.",
 "El templo de la carne del chef Marcos Bassi, una de las parrillas más famosas de la ciudad.": "Der Fleischtempel von Chefkoch Marcos Bassi, eines der berühmtesten Grillrestaurants der Stadt.",

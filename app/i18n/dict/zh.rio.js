@@ -480,7 +480,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un hostel con mucha onda en lo alto de Lapa, con fiestas y terraza.": "拉帕高处一家很有格调的青旅，有派对和露台。",
 "Ideal para la noche de Lapa.": "去拉帕夜游很方便。",
 "Un hostel tranquilo en una casa de Ipanema, cerca de la playa.": "伊帕内玛一栋房子里的安静青旅，靠近海滩。",
-"Buen lugar para conocer gente.": "结识朋友的好地方。",
 "Un hostel y hotel con cowork y terraza junto a la Escalera Selarón.": "塞勒隆阶梯旁的青旅兼酒店，有共享办公和露台。",
 "Pedí habitación del lado del patio.": "要靠院子那一侧的房间。",
 "La feria de artesanías de los domingos, con ropa, arte, cuero y comida bahiana.": "周日手工艺集市，有服装、艺术品、皮具和巴伊亚美食。",

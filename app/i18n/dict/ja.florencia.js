@@ -397,7 +397,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Colinas de viñedos y bodegas entre Florencia y Siena.": "フィレンツェとシエナの間に広がる、ブドウ畑とワイナリーの丘。",
 "Si vas a tomar vino, no manejes: andá con excursión.": "ワインを飲むなら運転せず、ツアーを利用しましょう。",
 "Pueblo del Chianti con una plaza porticada y vinerías.": "回廊のある広場とワインバーがあるキャンティの町。",
-"Se llega en colectivo.": "バスで行けます。",
 "Monasterio cartujo sobre una colina en las afueras.": "郊外の丘に建つカルトジオ会の修道院。",
 "Las visitas son guiadas: consultá antes.": "見学はガイド付きなので、事前に確認を。",
 "Parque en las colinas con la estatua gigante del Apenino.": "巨大な「アペニンの巨像」がある丘の公園。",

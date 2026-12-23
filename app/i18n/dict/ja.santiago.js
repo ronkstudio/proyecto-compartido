@@ -291,7 +291,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Restaurante de pescados con decoración marinera.": "船乗り風の内装の魚料理店。",
 "Entretenido para ir con chicos.": "子ども連れで楽しめる。",
 "Cocina regional chilena en una casa de barrio.": "住宅街の一軒家で味わうチリの郷土料理。",
-"Preguntá por el plato del día.": "日替わり料理を聞いてみて。",
 "Casa dedicada a las ostras y los mariscos.": "牡蠣と魚介の専門店。",
 "Preguntá qué llegó fresco.": "新鮮な入荷は何か聞いてみて。",
 "Un clásico de Providencia para pescados y mariscos.": "プロビデンシアの魚介料理の定番。",

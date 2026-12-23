@@ -178,7 +178,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Desfile militar en Via dei Fori Imperiali y la escuadrilla de aviones pintando el cielo de verde, blanco y rojo.": "Desfile militar na Via dei Fori Imperiali e a esquadrilha de aviões pintando o céu de verde, branco e vermelho.",
 "29 de junio": "29 de junho",
 "El feriado de los santos patronos de Roma, con misa en San Pedro y fuegos artificiales en el Castillo Sant'Angelo.": "O feriado dos santos padroeiros de Roma, com missa em São Pedro e fogos de artifício no Castelo Sant'Angelo.",
-"Junio a septiembre": "Junho a setembro",
 "Verano romano": "Verão romano",
 "Cine al aire libre, conciertos, ópera en las Termas de Caracalla y puestos a orillas del Tíber (Lungo il Tevere).": "Cinema ao ar livre, concertos, ópera nas Termas de Caracalla e barracas às margens do Tibre (Lungo il Tevere).",
 "Festa de' Noantri": "Festa de' Noantri",

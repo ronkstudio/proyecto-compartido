@@ -291,7 +291,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Restaurante de pescados con decoración marinera.": "A fish restaurant with nautical décor.",
 "Entretenido para ir con chicos.": "Fun to visit with kids.",
 "Cocina regional chilena en una casa de barrio.": "Regional Chilean cooking in a neighbourhood house.",
-"Preguntá por el plato del día.": "Ask about the dish of the day.",
 "Casa dedicada a las ostras y los mariscos.": "A place devoted to oysters and seafood.",
 "Preguntá qué llegó fresco.": "Ask what has come in fresh.",
 "Un clásico de Providencia para pescados y mariscos.": "A Providencia classic for fish and seafood.",
