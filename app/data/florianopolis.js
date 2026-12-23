@@ -58,6 +58,25 @@ window.CITY_DATA.florianopolis = {
       { when: "Día 2 · noche", ref: "Lagoa da Conceição" },
       { when: "Día 3 · mañana", ref: "Praia do Campeche" },
       { when: "Día 3 · tarde", ref: "Ribeirão da Ilha", note: "Ostras frescas en el pueblo de pescadores." }
+    ] },
+    { id: "gratis", name: "Floripa gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
+      { when: "Mañana", ref: "Praça XV de Novembro y Velha Figueira" },
+      { when: "Mañana", ref: "Catedral Metropolitana de Florianópolis" },
+      { when: "Mediodía", ref: "Mercado Público de Florianópolis" },
+      { when: "Tarde", ref: "Mirante da Lagoa da Conceição" },
+      { when: "Atardecer", ref: "Praia da Joaquina" }
+    ] },
+    { id: "chicos", name: "Con chicos", icon: "🧒", desc: "Un día pensado para chicos.", steps: [
+      { when: "Mañana", ref: "Projeto Tamar Florianópolis" },
+      { when: "Mediodía", ref: "Praia de Canasvieiras" },
+      { when: "Tarde", ref: "Água Show Park" }
+    ] },
+    { id: "lluvia", name: "Día de lluvia", icon: "🌧️", desc: "Todo bajo techo.", steps: [
+      { when: "Mañana", ref: "Palacio Cruz e Sousa (Museu Histórico de Santa Catarina)" },
+      { when: "Mañana", ref: "Casa da Alfândega" },
+      { when: "Mediodía", ref: "Mercado Público de Florianópolis" },
+      { when: "Tarde", ref: "Museu Victor Meirelles" },
+      { when: "Noche", ref: "Cine en Villa Romana Shopping" }
     ] }
   ],
 

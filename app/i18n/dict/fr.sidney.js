@@ -43,7 +43,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un día en las montañas": "Une journée à la montagne",
 "La salida clásica a las Blue Mountains.": "L'excursion classique aux Blue Mountains.",
 "Sídney gratis": "Sydney gratuit",
-"Planes bajo techo.": "Activités à l'abri.",
 "Central – Circular Quay – Bondi Junction – North Sydney": "Central – Circular Quay – Bondi Junction – North Sydney",
 "El centro, Kings Cross, Bondi Junction, Newtown y el cruce del puente": "Le centre, Kings Cross, Bondi Junction, Newtown et la traversée du pont",
 "Se paga igual en todo": "On paie de la même façon partout",
@@ -646,6 +645,5 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Bondi y playas del este": "Bondi et plages de l’est",
 "North Sydney y Mosman": "North Sydney et Mosman",
 "Pubs, cócteles y música en vivo": "Pubs, cocktails et musique live",
-"La salida clásica a las Blue Mountains. Tocá cada parada para ver el detalle.": "L’excursion classique aux Blue Mountains. Touchez chaque étape pour les détails.",
-"Planes bajo techo. Tocá cada parada para ver el detalle.": "Des idées à l’abri. Touchez chaque étape pour les détails."
+"La salida clásica a las Blue Mountains. Tocá cada parada para ver el detalle.": "L’excursion classique aux Blue Mountains. Touchez chaque étape pour les détails."
 });

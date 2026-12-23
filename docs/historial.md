@@ -311,3 +311,4 @@ Hasta el 13/11 estuvo en `ronkstudio/menu-3d-publico/guia-buenos-aires/`. Ese re
 - 11/12 · #401 · Cusco, ciudad 39: 223 lugares con el Valle Sagrado y Machu Picchu, tren a Machu Picchu, 54 fotos, identidad e intro propias y 8 idiomas.
 - 11/12 · #405 · Orlando, ciudad 40: 205 lugares con parques temáticos, Kissimmee, Winter Park y escapadas al centro espacial y las playas, 55 fotos, identidad e intro propias y 8 idiomas.
 - 11/12 · #407 · Sídney, ciudad 41: 215 lugares con Bondi, Manly, las Blue Mountains y Hunter Valley, trenes y ferries, 83 fotos, identidad e intro propias y 8 idiomas.
+- 11/12 · #409 · Cartagena de Indias, ciudad 42: 207 lugares con las islas del Rosario, Barú, Palenque y Mompox, Transcaribe, 40 fotos, identidad e intro propias y 8 idiomas.

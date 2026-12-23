@@ -289,6 +289,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un restaurante de cocina internacional en Clarke Quay y el río.": "クラーク・キーと川沿いエリアの多国籍料理レストラン。価格帯は店の種類とエリアからの推定です。",
 "Un restaurante de cocina internacional en Orchard Road.": "オーチャード・ロードの多国籍料理レストラン。価格帯は店の種類とエリアからの推定です。",
 "Un restaurante de cocina internacional en Sentosa.": "セントーサ島の多国籍料理レストラン。価格帯は店の種類とエリアからの推定です。",
+"Comida rápida": "ファストフード",
 "Un local de comida rápida en Marina Bay.": "マリーナ・ベイのファストフード店。価格帯は店の種類とエリアからの推定です。",
 "Un local de comida rápida en Chinatown.": "チャイナタウンのファストフード店。価格帯は店の種類とエリアからの推定です。",
 "Un local de comida rápida en Little India.": "リトル・インディアのファストフード店。価格帯は店の種類とエリアからの推定です。",
