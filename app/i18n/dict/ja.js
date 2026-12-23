@@ -4180,6 +4180,7 @@ window.I18N_FULL = {
 "Ideal para ir en grupo.": "グループで行くのにぴったりです。",
 "Para una estadía cómoda.": "快適な滞在のために。",
 "La Barra": "ラ・バラ",
+"Planes para chicos y para los días de mal tiempo. Tocá cada parada para ver el detalle.": "子ども連れや悪天候の日のためのプラン。各スポットをタップすると詳細が見られます。",
 "Salvador de Bahía": "サルバドール・ダ・バイーア",
 "Ejecutivos": "エグゼクティブバス",
 "Policía Civil": "民警察",

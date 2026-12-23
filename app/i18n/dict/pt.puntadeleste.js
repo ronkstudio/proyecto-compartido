@@ -439,6 +439,5 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "25 de Mayo, Maldonado": "25 de Mayo, Maldonado",
 "25 de Mayo 512, Ciudad Vieja, Montevideo": "25 de Mayo 512, Ciudad Vieja, Montevideo",
 "Playas, miradores y paseos sin gastar en entradas. Tocá cada parada para ver el detalle.": "Praias, mirantes e passeios sem gastar com ingressos. Toque em cada parada para ver o detalhe.",
-"Planes para chicos y para los días de mal tiempo. Tocá cada parada para ver el detalle.": "Programas para crianças e para dias de mau tempo. Toque em cada parada para ver o detalhe.",
 "Aeropuerto Laguna del Sauce": "Aeroporto Laguna del Sauce"
 });

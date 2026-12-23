@@ -627,5 +627,9 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Parque de diversiones bajo techo.": "屋内の遊園地です。",
 "Buen plan para chicos y días de lluvia.": "子どもや雨の日にぴったりです。",
 "Parque con una roca de significado religioso.": "宗教的な意味をもつ岩がある公園です。",
-"Es un sitio de culto: andá con respeto.": "信仰の場所です。敬意をもって訪れてください。"
+"Es un sitio de culto: andá con respeto.": "信仰の場所です。敬意をもって訪れてください。",
+"Bares con música y boliches": "音楽バーとクラブ",
+"Lo esencial del centro histórico y la costa si tenés una sola jornada. Tocá cada parada para ver el detalle.": "1日しかない場合の、歴史地区と海岸の見どころ。各スポットをタップして詳細を見る。",
+"Plazas, playas y miradores sin gastar en entradas. Tocá cada parada para ver el detalle.": "入場料なしで楽しめる広場、ビーチ、展望台。各スポットをタップして詳細を見る。",
+"pan-de-queso": "チーズパン"
 });

@@ -627,5 +627,9 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Parque de diversiones bajo techo.": "室内游乐园。",
 "Buen plan para chicos y días de lluvia.": "适合带孩子，也适合下雨天。",
 "Parque con una roca de significado religioso.": "公园里有一块具有宗教意义的岩石。",
-"Es un sitio de culto: andá con respeto.": "这是一处礼拜场所，请怀着敬意前往。"
+"Es un sitio de culto: andá con respeto.": "这是一处礼拜场所，请怀着敬意前往。",
+"Bares con música y boliches": "音乐酒吧和夜店",
+"Lo esencial del centro histórico y la costa si tenés una sola jornada. Tocá cada parada para ver el detalle.": "如果只有一天时间,历史中心和海岸的精华景点。点击每个站点查看详情。",
+"Plazas, playas y miradores sin gastar en entradas. Tocá cada parada para ver el detalle.": "无需门票的广场、海滩和观景台。点击每个站点查看详情。",
+"pan-de-queso": "奶酪面包"
 });

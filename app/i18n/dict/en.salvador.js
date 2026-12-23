@@ -627,5 +627,9 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Parque de diversiones bajo techo.": "Indoor amusement park.",
 "Buen plan para chicos y días de lluvia.": "Good plan for kids and rainy days.",
 "Parque con una roca de significado religioso.": "Park with a rock of religious significance.",
-"Es un sitio de culto: andá con respeto.": "It is a place of worship: go with respect."
+"Es un sitio de culto: andá con respeto.": "It is a place of worship: go with respect.",
+"Bares con música y boliches": "Bars with live music and nightclubs",
+"Lo esencial del centro histórico y la costa si tenés una sola jornada. Tocá cada parada para ver el detalle.": "The essentials of the historic center and the coast if you have only one day. Tap each stop to see the details.",
+"Plazas, playas y miradores sin gastar en entradas. Tocá cada parada para ver el detalle.": "Squares, beaches and viewpoints without paying for admission. Tap each stop to see the details.",
+"pan-de-queso": "cheese-bread"
 });

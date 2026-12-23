@@ -4180,6 +4180,7 @@ window.I18N_FULL = {
 "Ideal para ir en grupo.": "非常适合结伴前往。",
 "Para una estadía cómoda.": "适合舒适的住宿。",
 "La Barra": "拉巴拉",
+"Planes para chicos y para los días de mal tiempo. Tocá cada parada para ver el detalle.": "适合孩子和坏天气的安排。点按每一站查看详情。",
 "Salvador de Bahía": "巴伊亚的萨尔瓦多",
 "Ejecutivos": "豪华巴士",
 "Policía Civil": "民事警察",

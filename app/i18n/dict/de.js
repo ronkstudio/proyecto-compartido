@@ -4180,6 +4180,7 @@ window.I18N_FULL = {
 "Ideal para ir en grupo.": "Ideal für eine Gruppe.",
 "Para una estadía cómoda.": "Für einen komfortablen Aufenthalt.",
 "La Barra": "La Barra",
+"Planes para chicos y para los días de mal tiempo. Tocá cada parada para ver el detalle.": "Pläne für Kinder und für Tage mit schlechtem Wetter. Tippe auf jeden Halt, um die Details zu sehen.",
 "Salvador de Bahía": "Salvador da Bahia",
 "Ejecutivos": "Executive-Busse",
 "Policía Civil": "Zivilpolizei",
