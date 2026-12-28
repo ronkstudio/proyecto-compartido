@@ -62,6 +62,13 @@ window.CITY_DATA.dubai = {
       { when: "Día 3 · tarde", ref: "Dubai Marina" },
       { when: "Día 3 · noche", ref: "Paseo de Dubai Marina" }
     ] },
+    { id: "lluvia", name: "Día de lluvia", icon: "🌧️", desc: "Todo bajo techo.", steps: [
+      { when: "Mañana", ref: "Museo del Futuro" },
+      { when: "Mediodía", ref: "Dubai Mall" },
+      { when: "Tarde", ref: "Acuario de Dubái" },
+      { when: "Tarde", ref: "Burj Khalifa" },
+      { when: "Noche", ref: "Souk Al Bahar" }
+    ] },
     { id: "gratis", name: "Dubái gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Barrio histórico de Al Fahidi" },
       { when: "Mediodía", ref: "Zoco de las Especias" },

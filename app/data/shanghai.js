@@ -75,6 +75,13 @@ window.CITY_DATA.shanghai = {
       { when: "Atardecer", ref: "Xintiandi" },
       { when: "Noche", ref: "Speak Low" }
     ] },
+    { id: "lluvia", name: "Día de lluvia", icon: "🌧️", desc: "Todo bajo techo.", steps: [
+      { when: "Mañana", ref: "Museo de Shanghái" },
+      { when: "Mediodía", ref: "Nanxiang Steamed Bun Restaurant" },
+      { when: "Tarde", ref: "Museo de Arte de China" },
+      { when: "Tarde", ref: "Torre de Shanghái" },
+      { when: "Noche", ref: "Show de acrobacia del Shanghai Centre" }
+    ] },
     { id: "gratis", name: "Shanghái gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Parque del Pueblo" },
       { when: "Mañana", ref: "Museo de Shanghái", note: "Con reserva y pasaporte." },

@@ -73,6 +73,13 @@ window.CITY_DATA.estambul = {
       { when: "Tarde", ref: "Parque de Moda" },
       { when: "Atardecer", ref: "Torre de la Doncella" }
     ] },
+    { id: "lluvia", name: "Día de lluvia", icon: "🌧️", desc: "Todo bajo techo.", steps: [
+      { when: "Mañana", ref: "Cisterna Basílica" },
+      { when: "Mañana", ref: "Santa Sofía" },
+      { when: "Mediodía", ref: "Gran Bazar" },
+      { when: "Tarde", ref: "Bazar de las Especias" },
+      { when: "Noche", ref: "Centro Cultural Hodjapasha" }
+    ] },
     { id: "gratis", name: "Estambul gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Mezquita Azul" },
       { when: "Mediodía", ref: "Hipódromo de Constantinopla" },

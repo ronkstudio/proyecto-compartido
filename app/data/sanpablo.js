@@ -53,6 +53,13 @@ window.CITY_DATA.sanpablo = {
       { when: "Día 3 · mañana", ref: "Parque Ibirapuera" },
       { when: "Día 3 · tarde", ref: "Beco do Batman" }
     ] },
+    { id: "lluvia", name: "Día de lluvia", icon: "🌧️", desc: "Todo bajo techo.", steps: [
+      { when: "Mañana", ref: "MASP" },
+      { when: "Mañana", ref: "Museu do Futebol (Pacaembu)" },
+      { when: "Mediodía", ref: "Mercado Municipal (Mercadão)" },
+      { when: "Tarde", ref: "Pinacoteca do Estado" },
+      { when: "Noche", ref: "Sala São Paulo" }
+    ] },
     { id: "gratis", name: "San Pablo gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Parque Ibirapuera" },
       { when: "Mediodía", ref: "Avenida Paulista" },

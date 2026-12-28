@@ -56,6 +56,13 @@ window.CITY_DATA.cdmx = {
       { when: "Día 3 · tarde", ref: "Castillo de Chapultepec" },
       { when: "Día 3 · noche", ref: "Plaza Garibaldi" }
     ] },
+    { id: "lluvia", name: "Día de lluvia", icon: "🌧️", desc: "Todo bajo techo.", steps: [
+      { when: "Mañana", ref: "Museo Nacional de Antropología" },
+      { when: "Mediodía", ref: "Mercado de Medellín" },
+      { when: "Tarde", ref: "Palacio de Bellas Artes" },
+      { when: "Tarde", ref: "Antiguo Colegio de San Ildefonso" },
+      { when: "Noche", ref: "Arena México" }
+    ] },
     { id: "gratis", name: "Ciudad de México gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Catedral Metropolitana" },
       { when: "Mediodía", ref: "Alameda Central" },

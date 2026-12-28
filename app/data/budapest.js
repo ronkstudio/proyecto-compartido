@@ -59,6 +59,13 @@ window.CITY_DATA.budapest = {
       { when: "Día 3 · tarde", ref: "Baños Széchenyi" },
       { when: "Día 3 · noche", ref: "Ópera Estatal de Hungría" }
     ] },
+    { id: "lluvia", name: "Día de lluvia", icon: "🌧️", desc: "Todo bajo techo.", steps: [
+      { when: "Mañana", ref: "Visita al Parlamento" },
+      { when: "Mediodía", ref: "Mercado Central" },
+      { when: "Tarde", ref: "Museo Nacional de Hungría" },
+      { when: "Tarde", ref: "Baños Széchenyi" },
+      { when: "Noche", ref: "Café New York" }
+    ] },
     { id: "gratis", name: "Budapest gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Castillo de Buda" },
       { when: "Mediodía", ref: "Isla Margarita" },

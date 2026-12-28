@@ -8,6 +8,7 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 
 ## Últimos cambios
 
+- 28/12 · #48 · Plan "Día de lluvia" en las 33 ciudades que no lo tenían (de Pekín a Puerto Iguazú): 4 a 6 lugares bajo techo de cada ciudad; es el que Inicio recomienda cuando llueve.
 - 23/12 · #440 · Puerto Iguazú, ciudad 50: 185 lugares con las Cataratas argentinas, la Garganta del Diablo, la isla San Martín, el lado brasileño, Parque das Aves, Itaipú, las Tres Fronteras, San Ignacio Miní y Posadas, identidad e intro propias y 8 idiomas
 - 23/12 · #438 · Salvador de Bahía, ciudad 49: 224 lugares con el Pelourinho, el Elevador Lacerda, las iglesias, los fuertes, el Farol da Barra, las playas de la costa norte, la cocina bahiana y las excursiones a Praia do Forte e Itaparica, metro y consulados, 51 fotos, identidad e intro propias y 8 idiomas
 - 23/12 · #436 · Punta del Este, ciudad 48: 163 lugares con la península, las playas Mansa y Brava, La Mano, el puerto y la isla de Lobos, La Barra, José Ignacio y Punta Ballena, 13 fotos, identidad e intro propias y 8 idiomas; faltan niveles de precio por completar.
@@ -17,7 +18,6 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 - 23/12 · #430 · Punta Cana y Florianópolis completas: Punta Cana pierde 38 lugares de resorts solo para huéspedes, cerrados o sin rastro y suma 20 (tours, deportes y entretenimiento) y 5 planes; Florianópolis suma 9 lugares, 3 planes y 5 ubicaciones.
 - 22/12 · #424 · Revisión de locales en 28 ciudades: salen 10 que cerraron (Bar Luiz, Musicbox, Ruszwurm, entre otros) y se corrigen 49 ubicaciones (29 en San Pablo, que estaban hasta 25 km corridas) y 6 barrios.
 - 22/12 · #426 · Punta Cana, ciudad 45: 175 lugares con las playas de Bávaro, Cap Cana, Macao y Uvero Alto, los resorts, Santo Domingo, las islas y las cuevas, 10 fotos, identidad e intro propias y 8 idiomas.
-- 22/12 · #415 · Florianópolis, ciudad 44: 184 lugares con las playas de la isla, la Lagoa, las fortalezas, el sur y las escapadas a Balneário Camboriú y Blumenau, 19 fotos, identidad e intro propias y 8 idiomas; faltan lugares con fuente en varios niveles de precio.
 
 ## Decidido
 
@@ -123,7 +123,7 @@ La cantidad de lugares se contó el 19/11/2026 desde `data/` (lista `places` de 
 - **Fotos:** 1.822 de los 2.727 lugares tienen foto (23/11, tarjeta #244). Faltan sobre todo en restaurantes (498), bares (179) y hoteles (112), que casi nunca tienen fotos libres, y en 29 tours que no son un lugar fijo (clases de cocina, visitas a pedido). Sus fotos propias tienen derechos de autor: haría falta pedirles permiso a los locales. Mientras tanto, los que no tienen foto muestran una escena dibujada de su tipo de lugar sobre el dibujo de la ciudad (tarjetas #226 y #235). Las fotos de menos de 960 px van con "!" adelante (la app usa la original).
 - **Que los lugares sigan abiertos:** OpenStreetMap confirma que el local existe, no que abra hoy. La ficha tiene el botón a Google Maps con horarios. Desde el 9/12 la revisión automática (tarjeta #382) recorre 2 ciudades por vez, 3 veces por semana, y saca lo que cerró con fuente; qué se revisó y cuándo, en `docs/revisiones/`.
 - **Sin horarios reales ni puntajes de reseñas:** harían falta servicios pagos.
-- **Mínimo de locales por tipo en cada zona turística** (tarjeta #45) y **más variedad de planes** (tarjeta #48).
+- **Mínimo de locales por tipo en cada zona turística** (tarjeta #45) y **más variedad de planes** (tarjeta #48; desde el 28/12 todas las ciudades tienen el plan de día de lluvia).
 
 ## Publicar
 

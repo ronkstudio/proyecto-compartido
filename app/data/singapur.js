@@ -60,6 +60,12 @@ window.CITY_DATA.singapur = {
       { when: "Día 3 · tarde", ref: "Merlion Park" },
       { when: "Día 3 · noche", ref: "Clarke Quay" }
     ] },
+    { id: "lluvia", name: "Día de lluvia", icon: "🌧️", desc: "Todo bajo techo.", steps: [
+      { when: "Mañana", ref: "Museo Nacional de Singapur" },
+      { when: "Mediodía", ref: "Lau Pa Sat" },
+      { when: "Tarde", ref: "Galería Nacional de Singapur" },
+      { when: "Tarde", ref: "Museo ArtScience" }
+    ] },
     { id: "gratis", name: "Singapur gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Jardín Botánico de Singapur" },
       { when: "Mediodía", ref: "Chinatown" },

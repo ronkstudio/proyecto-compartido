@@ -57,6 +57,12 @@ window.CITY_DATA.lima = {
       { when: "Día 3 · mañana", ref: "Pachacámac" },
       { when: "Día 3 · tarde", ref: "Puente de los Suspiros" }
     ] },
+    { id: "lluvia", name: "Día de lluvia", icon: "🌧️", desc: "Todo bajo techo.", steps: [
+      { when: "Mañana", ref: "Museo Larco" },
+      { when: "Mediodía", ref: "Café del Museo Larco" },
+      { when: "Tarde", ref: "Museo de Arte de Lima" },
+      { when: "Noche", ref: "Larcomar" }
+    ] },
     { id: "gratis", name: "Lima gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Plaza Mayor de Lima" },
       { when: "Mediodía", ref: "Plaza San Martín" },

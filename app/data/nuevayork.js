@@ -80,6 +80,13 @@ window.CITY_DATA.nuevayork = {
       { when: "Noche", ref: "Williamsburg" },
       { when: "Después", ref: "Brooklyn Bowl" }
     ] },
+    { id: "lluvia", name: "Día de lluvia", icon: "🌧️", desc: "Todo bajo techo.", steps: [
+      { when: "Mañana", ref: "Museo Americano de Historia Natural" },
+      { when: "Mediodía", ref: "Levain Bakery" },
+      { when: "Tarde", ref: "Museo Metropolitano de Arte (The Met)" },
+      { when: "Tarde", ref: "Museo Guggenheim" },
+      { when: "Noche", ref: "Gershwin Theatre (Broadway)" }
+    ] },
     { id: "gratis", name: "Nueva York gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Ferry a Staten Island", note: "Pasa frente a la Estatua de la Libertad." },
       { when: "Mediodía", ref: "Memorial del 11 de septiembre" },

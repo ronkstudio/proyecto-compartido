@@ -59,6 +59,12 @@ window.CITY_DATA.mendoza = {
       { when: "Día 3 · mañana", ref: "Bodega Norton", note: "Bodega de Luján de Cuyo." },
       { when: "Día 3 · tarde", ref: "Catena Zapata" }
     ] },
+    { id: "lluvia", name: "Día de lluvia", icon: "🌧️", desc: "Todo bajo techo.", steps: [
+      { when: "Mañana", ref: "Museo del Área Fundacional" },
+      { when: "Mediodía", ref: "Mercado Central" },
+      { when: "Tarde", ref: "Bodegas López" },
+      { when: "Noche", ref: "Teatro Independencia" }
+    ] },
     { id: "gratis", name: "Mendoza gratis", icon: "💸", desc: "Paseos sin pagar entrada.", steps: [
       { when: "Mañana", ref: "Plaza Independencia" },
       { when: "Mañana", ref: "Plaza España" },

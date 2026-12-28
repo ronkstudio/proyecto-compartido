@@ -57,6 +57,13 @@ window.CITY_DATA.kualalumpur = {
       { when: "Día 3 · tarde", ref: "Perdana Botanical Gardens" },
       { when: "Día 3 · noche", ref: "Changkat Bukit Bintang" }
     ] },
+    { id: "lluvia", name: "Día de lluvia", icon: "🌧️", desc: "Todo bajo techo.", steps: [
+      { when: "Mañana", ref: "Islamic Arts Museum Malaysia" },
+      { when: "Mediodía", ref: "Central Market Food Court" },
+      { when: "Tarde", ref: "Kuala Lumpur City Gallery" },
+      { when: "Tarde", ref: "Suria KLCC" },
+      { when: "Noche", ref: "Aquaria KLCC" }
+    ] },
     { id: "gratis", name: "Kuala Lumpur gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Batu Caves" },
       { when: "Mediodía", ref: "Masjid Negara" },
