@@ -6,8 +6,8 @@
    HOSPITALES: hospitales con urgencias en OpenStreetMap del 19/11/2026 (amenity=hospital, emergency=yes).
    CONSULADOS: direcciones de la web oficial de cada país (19/11/2026); la ubicación sale de OpenStreetMap (office=diplomatic) o de la
    dirección. Colombia, México, Perú y Estados Unidos se sumaron el 20/11/2026 (tarjeta #223), de las webs oficiales de cada país; la ubicación,
-   de OpenStreetMap. Uruguay no está: su directorio oficial estaba en mantenimiento y la lista del cuerpo diplomático de Portugal no se
-   pudo abrir; se busca con "Encontrar mi consulado".
+   de OpenStreetMap. Uruguay: la embajada (con sección consular) está en Rua Marquês de Fronteira 111; su
+   punto sale de OpenStreetMap ("Embaixada do Uruguai", 28/12/2026, tarjeta #452). Su directorio oficial no se pudo leer.
 
    LÍMITES DE BARRIOS Y CAPAS: todavía no están (son opcionales). */
 window.CITY_ZONES = window.CITY_ZONES || {};
@@ -72,7 +72,7 @@ window.CITY_ZONES.lisboa = {
       note: "Trámites y ayuda consular." },
     { id: "cons-us", type: "consul", name: "Estados Unidos · Embajada", address: "Avenida das Forças Armadas 133C, Sete Rios", ll: [38.74365, -9.16237],
       note: "Atención a ciudadanos con turno." },
-    { id: "cons-uy", type: "consul", name: "Uruguay · Embajada (sección consular)", address: "Rua Marquês de Fronteira 111, 4.º", ll: [38.72800, -9.16100], aprox: true,
+    { id: "cons-uy", type: "consul", name: "Uruguay · Embajada (sección consular)", address: "Rua Marquês de Fronteira 111, 4.º", ll: [38.72972, -9.15798],
       note: "Trámites y ayuda consular." },
     { id: "t-lis", type: "transporte", name: "Aeropuerto Humberto Delgado (LIS)", address: "Alameda das Comunidades Portuguesas", ll: [38.77420, -9.13410], far: true,
       note: "El aeropuerto de la ciudad; la terminal 1 tiene metro." },
