@@ -112,6 +112,9 @@ window.CITY_EXTRA.praga = {
   ],
 
   photos: {
+    "musica-callejera-en-el-puente-de-carlos": "3/3d/Musicians_on_Charles_Bridge.JPG",
+    "sinagoga-pinkas": "0/06/Praha_Pinkasova_synagoga_1.jpg",
+    "museo-del-cubismo-checo": "a/a5/Prag_Prague_Kubismus_(Cafe+Museum)_(2005).JPG",
     "antiguo-palacio-real": "6/6e/Улицы_Праги._Фото_Виктора_Белоусова._-_panoramio_(3).jpg",
     "sinagoga-espanola": "4/4f/Sinagoga_Española,_Praga,_República_Checa,_2022-07-02,_DD_29.jpg",
     "field": "a/a4/Praha_Stare_Mesto_Kozi_21_Field_b.jpg",
