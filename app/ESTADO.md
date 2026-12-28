@@ -8,6 +8,7 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 
 ## Últimos cambios
 
+- 28/12 · #448 · Mapa: 16 lugares de San Pablo que no tenían punto ahora lo tienen (locales, escapadas y el Allianz Parque). En esta lista se borra lo que ya estaba hecho: Isla Saona tiene punto y las 6 ciudades que figuraban sin estaciones de metro ya las tienen.
 - 28/12 · #445 · París: "Al paso" suma Urfa Dürüm (comida kurda, Faubourg Saint-Denis) y Le Petit Vendôme (sándwiches, cerca de la Plaza Vendôme), con fuente; vuelve a tener 5 lugares, no todos en el Marais.
 - 28/12 · #48 · Plan "Salir de noche" en las 50 ciudades: atardecer, cena, un bar y música o un paseo de noche, con lugares cercanos que ya están en la guía. Las paradas "Noche" de todos los planes pasan a "De noche" (en inglés y otros idiomas salían como "Nightlife").
 - 28/12 · #402 · Revisión de Berlín y París: 80 lugares revisados, 11 cambiados, 1 sacado (el Marché des Enfants Rouges, por el incendio de octubre). Byblos ahora es Chez Nassib; L'Arpège, 100 % vegetal; ubicaciones corregidas; salen los destacados vencidos.
@@ -17,7 +18,6 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 - 23/12 · #436 · Punta del Este, ciudad 48: 163 lugares con la península, las playas Mansa y Brava, La Mano, el puerto y la isla de Lobos, La Barra, José Ignacio y Punta Ballena, 13 fotos, identidad e intro propias y 8 idiomas; faltan niveles de precio por completar.
 - 23/12 · #433 · Mendoza, ciudad 47: 192 lugares con las plazas, el Parque San Martín, el Cerro de la Gloria, las bodegas de Maipú, Luján de Cuyo y el Valle de Uco, Cacheuta, Potrerillos y la alta montaña hasta el Puente del Inca, 12 fotos, identidad e intro propias y 8 idiomas.
 - 23/12 · #424 · Revisión de locales en las 14 ciudades que faltaban: salen 7 (cerrados como Yashow en Pekín o Nomade en Dubái, uno dentro del aeropuerto y datos erróneos) y se corrigen 11 ubicaciones (Shanghái, Berlín, Cancún, Dubái).
-- 23/12 · #428 · Bariloche, ciudad 46: 206 lugares con el Centro Cívico, el Circuito Chico, Llao Llao, los cerros Otto y Catedral, los chocolates, Villa La Angostura, El Bolsón y el Tronador, 10 fotos, identidad e intro propias y 8 idiomas.
 
 ## Decidido
 
@@ -61,12 +61,12 @@ Todas tienen la misma estructura: lugares en 9 categorías, mapa con puntos de a
 | Londres | 208 | Agenda fija (mercados de Columbia Road y Maltby Street) | `docs/fuentes-londres.md` | Confirmar a mano en tfl.gov.uk lo de pagar el transporte (la web bloquea a los robots); fotos de 10 restaurantes y bares (no hay libres); capas de zonas |
 | Bangkok | 205 | Agenda fija (mercado de Chatuchak, Amphawa y muay thai en Rajadamnern) | `docs/fuentes-bangkok.md` | Fotos de 113 lugares (sobre todo restaurantes, bares, hoteles y tours); confirmar a mano cómo se paga el BTS, la tarjeta TDAC y las estadías sin visa de Argentina, Brasil, Chile y Perú; capas de zonas y límites de barrios |
 | Nueva York | 237 | Agenda fija (Smorgasburg, TKTS, jazz de los lunes en el Village Vanguard, pistas de patinaje de invierno) | `docs/fuentes-nuevayork.md` | Fotos de 83 lugares (sobre todo tiendas, bodegas, supermercados y tours); confirmar las ubicaciones de Grand Central, Penn Station, Port Authority y Whitehall en el mapa de ayuda; consulados de Chile, Colombia y Uruguay (van como búsqueda) |
-| Dubái | 433 | Agenda fija (Burj Khalifa, Fuente de Dubái, zocos y paseos por el Creek) | `docs/fuentes-dubai.md` | Fotos de 70 de 433 lugares; estaciones del metro y tranvía (X.stations); visa sin lista de países (no se pudo leer la tabla oficial); consulados (van como búsqueda); celular real, "cerca mío" con permiso real, compartir e impresión real |
-| Estambul | 315 | Agenda fija (ferrys del Bósforo, Kadıköy, Gran Bazar) | `docs/fuentes-estambul.md` | Fotos de 96 de 315 lugares; estaciones de metro y tranvía (X.stations); consulados (van como búsqueda); celular real, "cerca mío" con permiso real, compartir e impresión real |
-| Singapur | 455 | Agenda fija | `docs/fuentes-singapur.md` | Fotos de 366 lugares; estaciones de metro (X.stations); niveles de precio de comida, noche y hoteles puestos por tipo de local, sin confirmar; celular real |
-| Seúl | 204 | Sin agenda cargada | `docs/fuentes-seul.md` | Pocos lugares en imperdibles $$$ y tours $$$ y $$$$; fotos de 144 lugares; estaciones de metro; embajadas de Francia y Alemania; celular real |
-| Ciudad de México (`cdmx`) | 236 | Agenda fija | `docs/fuentes-cdmx.md` | Fotos de 134 lugares; estaciones de metro; menos de 3 tours en $$, $$$ y $$$$; precios de varios locales estimados; celular real |
-| Hong Kong (`hongkong`) | 221 | Agenda fija | `docs/fuentes-hongkong.md` | Fotos de 97 lugares; estaciones de metro; precios estimados (varios bares y deportes salen solo del mapa); celular real |
+| Dubái | 433 | Agenda fija (Burj Khalifa, Fuente de Dubái, zocos y paseos por el Creek) | `docs/fuentes-dubai.md` | Fotos de 70 de 433 lugares; visa sin lista de países (no se pudo leer la tabla oficial); consulados (van como búsqueda); celular real, "cerca mío" con permiso real, compartir e impresión real |
+| Estambul | 315 | Agenda fija (ferrys del Bósforo, Kadıköy, Gran Bazar) | `docs/fuentes-estambul.md` | Fotos de 96 de 315 lugares; consulados (van como búsqueda); celular real, "cerca mío" con permiso real, compartir e impresión real |
+| Singapur | 455 | Agenda fija | `docs/fuentes-singapur.md` | Fotos de 366 lugares; niveles de precio de comida, noche y hoteles puestos por tipo de local, sin confirmar; celular real |
+| Seúl | 204 | Sin agenda cargada | `docs/fuentes-seul.md` | Pocos lugares en imperdibles $$$ y tours $$$ y $$$$; fotos de 144 lugares; embajadas de Francia y Alemania; celular real |
+| Ciudad de México (`cdmx`) | 236 | Agenda fija | `docs/fuentes-cdmx.md` | Fotos de 134 lugares; menos de 3 tours en $$, $$$ y $$$$; precios de varios locales estimados; celular real |
+| Hong Kong (`hongkong`) | 221 | Agenda fija | `docs/fuentes-hongkong.md` | Fotos de 97 lugares; precios estimados (varios bares y deportes salen solo del mapa); celular real |
 | Lima (`lima`) | 202 | Agenda fija | `docs/fuentes-lima.md` | Fotos de 74 lugares; niveles de precio estimados; consulados sin confirmar en sus webs; celular real |
 | Montevideo (`montevideo`) | 226 | Agenda fija | `docs/fuentes-montevideo.md` | Fotos de 147 lugares; niveles de precio estimados; consulados sin confirmar en sus webs; estaciones (no hay metro); celular real |
 | Miami (`miami`) | 202 | Agenda fija | `docs/fuentes-miami.md` | Fotos de 145 lugares; niveles de precio estimados y tres sin completar (noche, entretenimiento y excursiones $$$$); consulados sin confirmar en sus webs; celular real |
@@ -89,8 +89,8 @@ Todas tienen la misma estructura: lugares en 9 categorías, mapa con puntos de a
 | Sídney (`sidney`) | 215 | Agenda fija | `docs/fuentes-sidney.md` | Fotos de 132 lugares; niveles de precio estimados; webs de hoteles, bares y comercios sin abrir una por una; celular real |
 | Cartagena de Indias (`cartagena`) | 207 | Agenda fija | `docs/fuentes-cartagena.md` | Fotos de 167 lugares; niveles de precio estimados; excursiones y clubes de playa con ubicación aproximada; webs de comercios sin abrir una por una; celular real |
 | Marrakech (`marrakech`) | 198 | Agenda fija | `docs/fuentes-marrakech.md` | Fotos de 30 lugares; niveles de precio estimados; excursiones y tours con ubicación aproximada; webs de comercios sin abrir una por una; celular real |
-| Florianópolis (`florianopolis`) | 184 | Agenda fija | `docs/fuentes-florianopolis.md` | Fotos de 19 lugares; niveles de precio estimados y huecos de la regla de 3 por nivel (ver, tours, escapadas, deporte, ocio, compras); 7 lugares sin ubicación en el mapa; celular real |
-| Punta Cana (`puntacana`) | 175 | Agenda fija | `docs/fuentes-puntacana.md` | Fotos de 10 lugares; huecos de la regla de 3 por nivel (tours, deporte, ocio, compras); Isla Saona sin ubicación en el mapa; celular real |
+| Florianópolis (`florianopolis`) | 184 | Agenda fija | `docs/fuentes-florianopolis.md` | Fotos de 19 lugares; niveles de precio estimados y huecos de la regla de 3 por nivel (ver, tours, escapadas, deporte, ocio, compras); 8 paseos y clases sin punto en el mapa (salen de varios lugares); celular real |
+| Punta Cana (`puntacana`) | 175 | Agenda fija | `docs/fuentes-puntacana.md` | Fotos de 10 lugares; huecos de la regla de 3 por nivel (tours, deporte, ocio, compras); celular real |
 | Bariloche (`bariloche`) | 206 | Agenda fija | `docs/fuentes-bariloche.md` | Fotos de 10 lugares; coordenadas de pueblos lejanos y algunos bares aproximadas; celular real |
 | Mendoza (`mendoza`) | 192 | Agenda fija | `docs/fuentes-mendoza.md` | Solo 12 fotos; ubicaciones de bodegas del Valle de Uco y de algunos locales aproximadas; huecos de precio (compras, deportes, excursiones); celular real |
 | Punta del Este (`puntadeleste`) | 163 | Agenda fija | `docs/fuentes-puntadeleste.md` | Solo 13 fotos; faltan lugares en varios niveles de precio (#260); ubicaciones de José Ignacio y Punta Ballena aproximadas |
