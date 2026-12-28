@@ -476,3 +476,20 @@ Se buscaron los 40 lugares de la lista en OpenStreetMap (Overpass, alrededor de 
   - En notas de visitBerlin o berlin.de: Albatross Bakery (visitBerlin, septiembre de 2026), Chutnify (visitBerlin, septiembre de 2026, que sigue diciendo que la mayoría de los platos no lleva gluten), Azzam (visitBerlin, diciembre de 2026), Zola (visitBerlin, agosto de 2025, y Top10 Berlin, diciembre de 2026) y Lon Men's Noodle House (berlin.de, junio de 2026).
   - Fräulein Frost: Top10 Berlin, actualizada el 4/12/2026, la da en Friedelstraße 38 (OpenStreetMap dice 39; su web no se pudo abrir por el certificado).
 - Para otra tarjeta: Horváth se presenta como restaurante vegetariano (su web y la Guía Michelin); la dieta no se cargó porque no era parte de esta revisión.
+
+## Revisión del 28/12/2026 (tarjeta #456)
+
+Se revisaron 40 lugares; la mayoría de las webs oficiales no abrieron desde esta sesión (error 503 o dominio fuera de la red), así que 29 quedaron "sin confirmar" (ver `docs/revisiones/berlin.tsv`). Ninguno se sacó. No se revisó la Info entera.
+
+- **Cookies Cream** (Vegetariano, Mitte): web oficial activa, con pausa navideña publicada. [fuente](https://cookiescream.com/)
+- **Oshione** (Sin TACC, Kreuzberg): web oficial activa en Katzbachstr. 25; dice que sus productos son sin gluten y aptos para celíacos. [fuente](https://oshione.de/)
+- **Defne** (Cocinas del mundo, Kreuzberg): web oficial activa, Planufer 92C. [fuente](https://www.defne-restaurant.de/)
+- **Barcomi's** (Café, Kreuzberg): web oficial activa en la Bergmannstraße. [fuente](https://www.barcomis.de/)
+- **Buck and Breck** (Bar, Mitte): web oficial activa. [fuente](https://www.buckandbreck.com/)
+- **Green Door** (Bar, Schöneberg): web oficial activa, Winterfeldtstr. 50. [fuente](https://www.greendoor.de/)
+- **Becketts Kopf** (Bar, Prenzlauer Berg): web oficial activa, Pappelallee 64; cierre de fiestas publicado. [fuente](https://www.becketts-kopf.de/)
+- **Victoria Bar** (Bar, Tiergarten): web oficial activa. [fuente](http://victoriabar.de/)
+- **Möbel Olfe** (Bar, Kreuzberg): web oficial activa. [fuente](https://www.moebel-olfe.de/)
+- **Prater Garten** (Cervecería y Biergarten, Prenzlauer Berg): web oficial activa; el biergarten está en pausa de invierno. [fuente](https://www.pratergarten.de/)
+- **Café am Neuen See** (Cervecería y Biergarten, Tiergarten): web oficial activa. [fuente](https://www.cafeamneuensee.de/)
+- Mercado de Navidad del Gendarmenmarkt (agenda de `berlin-hoy.js`, hasta el 31/12/2026): sigue vigente; vence solo.

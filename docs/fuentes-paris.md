@@ -45,3 +45,12 @@ Se miraron 40 lugares de comer y noche: 31 siguen, 5 cambian, 1 sale y 3 quedan 
 ## Sacados
 
 - **Marché des Enfants Rouges** (Al paso, Le Marais): sacado el 28/12/2026, un incendio la noche del 11 al 12/10/2026 destruyó los 17 puestos y el dueño habla de años para reabrir; paris.fr dice que solo quedan en la vereda algunos puestos de frutas y verduras, flores y quesos. [fuente](https://www.lebonbon.fr/paris/news/marche-enfants-rouges-rouvrira-pas-plusieurs-annees/) y [paris.fr](https://www.paris.fr/lieux/marche-couvert-des-enfants-rouges-5461)
+
+## Revisión del 28/12/2026 (tarjeta #456)
+
+Se miraron 40 lugares de noche, tours, ocio y comer al paso: 28 siguen y 12 quedan sin confirmar. Detalle y enlaces en `docs/revisiones/paris.tsv`. OpenStreetMap (Overpass) respondió para 39 (La Cigale y Max Linder fallaron en el lote; sus webs oficiales mostraron actividad); ninguno de los 40 figura cerrado.
+
+- **Table (Bruno Verjus)**: no figura en la guía, así que no hay nada que sacar. Gault&Millau (fr.gaultmillau.com/fr/news/bruno-verjus-annonce-la-fermeture-de-table, 8/9/2026) y Le Bonbon (lebonbon.fr/paris/news/table-restaurant-parisien-doublement-etoile-ferme-definitivement/, 19/9/2026), leídas el 28/12/2026, anuncian el cierre de Table para el 22/12/2026; ninguna cuenta que el último servicio haya ocurrido.
+- Webs oficiales leídas el 28/12/2026 (con programación o fechas de 2026/2027): Sunset-Sunside, Le Baiser Salé, New Morning, Moulin Rouge, Crazy Horse, Paradis Latin, Au Lapin Agile, La Machine du Moulin Rouge, Badaboum, L'Olympia, La Cigale, Bataclan, Philharmonie, Batobus, Vedettes du Pont Neuf, Canauxrama, Le Grand Rex, Max Linder, Studio 28, Comédie-Française, Musée des Égouts (musee-egouts.paris.fr), 4 Roues sous 1 Parapluie. Bateaux Mouches, Fat Tire, Tootbus y Paris Greeters (greeters.paris) tienen la web activa pero sin fechas del día: se dieron por abiertos con menos certeza.
+- Sin confirmar: Rex Club (web sin fechas actuales), Djoon (la web no muestra contenido), Bateaux Parisiens y Big Bus (bloquean a los robots), Ducasse sur Seine (web sin fechas), Le Champo (su dominio no abre), las 4 calles y plazas de Bastille y República, y las dos entradas genéricas de visitas guiadas.
+- Los destacados de Luces y Mercado de Navidad (`paris-hoy.js`) vencen el 4/1/2027, todavía vigentes: se retoman en la próxima revisión.

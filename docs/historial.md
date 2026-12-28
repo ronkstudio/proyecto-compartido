@@ -328,3 +328,5 @@ Hasta el 13/11 estuvo en `ronkstudio/menu-3d-publico/guia-buenos-aires/`. Ese re
 - 23/12 · #436 · Punta del Este, ciudad 48: 163 lugares con la península, las playas Mansa y Brava, La Mano, el puerto y la isla de Lobos, La Barra, José Ignacio y Punta Ballena, 13 fotos, identidad e intro propias y 8 idiomas; faltan niveles de precio por completar.
 - 23/12 · #438 · Salvador de Bahía, ciudad 49: 224 lugares con el Pelourinho, el Elevador Lacerda, las iglesias, los fuertes, el Farol da Barra, las playas de la costa norte, la cocina bahiana y las excursiones a Praia do Forte e Itaparica, metro y consulados, 51 fotos, identidad e intro propias y 8 idiomas
 - 23/12 · #440 · Puerto Iguazú, ciudad 50: 185 lugares con las Cataratas argentinas, la Garganta del Diablo, la isla San Martín, el lado brasileño, Parque das Aves, Itaipú, las Tres Fronteras, San Ignacio Miní y Posadas, identidad e intro propias y 8 idiomas
+
+- 28/12 · #48 · Plan "Día de lluvia" en las 33 ciudades que no lo tenían (de Pekín a Puerto Iguazú): 4 a 6 lugares bajo techo de cada ciudad; es el que Inicio recomienda cuando llueve.
