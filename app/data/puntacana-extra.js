@@ -25,7 +25,7 @@ window.CITY_EXTRA.puntacana = {
     3: ["playa-cabeza-de-toro", "playa-el-cortecito", "playa-macao", "marinarium", "isla-saona", "captain-cook-restaurant",
       "coco-bongo-punta-cana", "imagine-punta-cana", "reserva-ecologica-ojos-indigenas", "zona-colonial-de-santo-domingo",
       "altos-de-chavon", "corales-golf-course"],
-    1: ["outback-steakhouse", "hard-rock-cafe-punta-cana", "pizza-hut-punta-cana-village", "starbucks-punta-cana-village"]
+    1: ["pizza-hut-punta-cana-village", "starbucks-punta-cana-village"]
   },
   awards: {
   },
