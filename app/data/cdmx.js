@@ -69,6 +69,12 @@ window.CITY_DATA.cdmx = {
       { when: "De noche", ref: "Cantina La Ópera" },
       { when: "Trasnoche", ref: "Plaza Garibaldi" }
     ] },
+    { id: "dia-gastronomico", name: "Día gastronómico", icon: "🍽️", desc: "Un día para comer lo más típico.", steps: [
+      { when: "Mañana", ref: "Churrería El Moro" },
+      { when: "Mediodía", ref: "Contramar" },
+      { when: "Tarde", ref: "Mercado Roma" },
+      { when: "De noche", ref: "Taqueria El Greco" }
+    ] },
     { id: "gratis", name: "Ciudad de México gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Catedral Metropolitana" },
       { when: "Mediodía", ref: "Alameda Central" },

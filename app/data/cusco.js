@@ -73,6 +73,12 @@ window.CITY_DATA.cusco = {
       { when: "De noche", ref: "Limbus Restobar" },
       { when: "Trasnoche", ref: "Ukukus" }
     ] },
+    { id: "dia-gastronomico", name: "Día gastronómico", icon: "🍽️", desc: "Un día para comer lo más típico.", steps: [
+      { when: "Mañana", ref: "ChocoMuseo" },
+      { when: "Mediodía", ref: "Puestos del mercado de San Pedro" },
+      { when: "Tarde", ref: "Café Ayllu" },
+      { when: "De noche", ref: "Pachapapa" }
+    ] },
     { id: "gratis", name: "Cusco gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Plaza de Armas del Cusco" },
       { when: "Mediodía", ref: "Mercado de San Pedro" },

@@ -78,6 +78,12 @@ window.CITY_DATA.orlando = {
       { when: "De noche", ref: "Jock Lindsey's Hangar Bar" },
       { when: "Trasnoche", ref: "House of Blues" }
     ] },
+    { id: "dia-gastronomico", name: "Día gastronómico", icon: "🍽️", desc: "Un día para comer lo más típico.", steps: [
+      { when: "Mañana", ref: "Lineage Coffee Roasting" },
+      { when: "Mediodía", ref: "Hawkers Asian Street Food" },
+      { when: "Tarde", ref: "Kelly's Homemade Ice Cream" },
+      { when: "De noche", ref: "The Ravenous Pig" }
+    ] },
     { id: "gratis", name: "Orlando gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Park Avenue de Winter Park" },
       { when: "Mediodía", ref: "Kraft Azalea Garden" },

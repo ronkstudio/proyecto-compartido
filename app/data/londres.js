@@ -94,6 +94,12 @@ window.CITY_DATA.londres = {
       { when: "De noche", ref: "Lamb and Flag" },
       { when: "Trasnoche", ref: "Ronnie Scott's" }
     ] },
+    { id: "dia-gastronomico", name: "Día gastronómico", icon: "🍽️", desc: "Un día para comer lo más típico.", steps: [
+      { when: "Mañana", ref: "Monmouth Coffee" },
+      { when: "Mediodía", ref: "Borough Market" },
+      { when: "Tarde", ref: "Fortnum & Mason" },
+      { when: "De noche", ref: "Dishoom Covent Garden" }
+    ] },
     { id: "gratis", name: "Londres gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Palacio de Buckingham", note: "El cambio de guardia es gratis." },
       { when: "Mañana", ref: "St James's Park" },

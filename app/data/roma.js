@@ -96,6 +96,12 @@ window.CITY_DATA.roma = {
       { when: "De noche", ref: "Freni e Frizioni" },
       { when: "Trasnoche", ref: "Big Mama" }
     ] },
+    { id: "dia-gastronomico", name: "Día gastronómico", icon: "🍽️", desc: "Un día para comer lo más típico.", steps: [
+      { when: "Mañana", ref: "Sant'Eustachio Il Caffè" },
+      { when: "Mediodía", ref: "Armando al Pantheon" },
+      { when: "Tarde", ref: "Giolitti" },
+      { when: "De noche", ref: "Da Enzo al 29" }
+    ] },
     { id: "gratis", name: "Roma gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Plaza de San Pedro" },
       { when: "Mañana", ref: "Basílica de San Pedro", note: "Entrar es gratis; la cúpula se paga." },

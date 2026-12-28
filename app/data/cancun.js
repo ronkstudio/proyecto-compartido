@@ -65,6 +65,11 @@ window.CITY_DATA.cancun = {
       { when: "De noche", ref: "Señor Frog's" },
       { when: "Trasnoche", ref: "Coco Bongo" }
     ] },
+    { id: "dia-gastronomico", name: "Día gastronómico", icon: "🍽️", desc: "Un día para comer lo más típico.", steps: [
+      { when: "Mañana", ref: "Café Trova El Pabilo" },
+      { when: "Mediodía", ref: "La Habichuela" },
+      { when: "De noche", ref: "Puestos del Parque de las Palapas" }
+    ] },
     { id: "gratis", name: "Cancún gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Playa Delfines" },
       { when: "Mediodía", ref: "Mercado 28" },

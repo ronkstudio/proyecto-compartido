@@ -71,6 +71,12 @@ window.CITY_DATA.milan = {
       { when: "De noche", ref: "Mag Cafè" },
       { when: "Trasnoche", ref: "La Darsena de noche" }
     ] },
+    { id: "dia-gastronomico", name: "Día gastronómico", icon: "🍽️", desc: "Un día para comer lo más típico.", steps: [
+      { when: "Mañana", ref: "Pasticceria Marchesi" },
+      { when: "Mediodía", ref: "Spontini" },
+      { when: "Tarde", ref: "Gelateria Solferino" },
+      { when: "De noche", ref: "Antica Trattoria della Pesa" }
+    ] },
     { id: "gratis", name: "Milán gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "San Maurizio al Monastero Maggiore" },
       { when: "Mediodía", ref: "Galleria Vittorio Emanuele II" },

@@ -73,6 +73,12 @@ window.CITY_DATA.cartagena = {
       { when: "De noche", ref: "Plaza de la Trinidad" },
       { when: "Trasnoche", ref: "Café Havana" }
     ] },
+    { id: "dia-gastronomico", name: "Día gastronómico", icon: "🍽️", desc: "Un día para comer lo más típico.", steps: [
+      { when: "Mañana", ref: "Época" },
+      { when: "Mediodía", ref: "La Cevichería" },
+      { when: "Tarde", ref: "Gelateria Paradiso" },
+      { when: "De noche", ref: "Celele" }
+    ] },
     { id: "gratis", name: "Cartagena gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Parque del Centenario" },
       { when: "Mañana", ref: "Murales de Getsemaní por tu cuenta" },

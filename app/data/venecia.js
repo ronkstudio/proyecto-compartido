@@ -72,6 +72,12 @@ window.CITY_DATA.venecia = {
       { when: "De noche", ref: "Venice Jazz Club" },
       { when: "Trasnoche", ref: "Campo Santa Margherita de noche" }
     ] },
+    { id: "dia-gastronomico", name: "Día gastronómico", icon: "🍽️", desc: "Un día para comer lo más típico.", steps: [
+      { when: "Mañana", ref: "Caffè Florian" },
+      { when: "Mediodía", ref: "Cantina Do Spade" },
+      { when: "Tarde", ref: "Gelateria Ca' d'Oro" },
+      { when: "De noche", ref: "Trattoria Antiche Carampane" }
+    ] },
     { id: "gratis", name: "Venecia gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Piazza San Marco" },
       { when: "Mediodía", ref: "Mercado de Rialto" },

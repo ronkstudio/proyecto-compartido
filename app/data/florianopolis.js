@@ -65,6 +65,11 @@ window.CITY_DATA.florianopolis = {
       { when: "De noche", ref: "Avenida das Rendeiras" },
       { when: "Trasnoche", ref: "Santa Club Lagoa" }
     ] },
+    { id: "dia-gastronomico", name: "Día gastronómico", icon: "🍽️", desc: "Un día para comer lo más típico.", steps: [
+      { when: "Mañana", ref: "Chez Cris Café e Bistrô" },
+      { when: "Mediodía", ref: "Box 32" },
+      { when: "De noche", ref: "Ostradamus" }
+    ] },
     { id: "gratis", name: "Floripa gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Praça XV de Novembro y Velha Figueira" },
       { when: "Mañana", ref: "Catedral Metropolitana de Florianópolis" },

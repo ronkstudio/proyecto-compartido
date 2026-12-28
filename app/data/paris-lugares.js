@@ -401,6 +401,12 @@
       { when: "De noche", ref: "Rue de Lappe" },
       { when: "Trasnoche", ref: "Badaboum" }
     ] },
+    { id: "dia-gastronomico", name: "Día gastronómico", icon: "🍽️", desc: "Un día para comer lo más típico.", steps: [
+      { when: "Mañana", ref: "Café de Flore" },
+      { when: "Mediodía", ref: "Le Procope" },
+      { when: "Tarde", ref: "Berthillon" },
+      { when: "De noche", ref: "Le Comptoir du Relais" }
+    ] },
     { id: "gratis", name: "París gratis", icon: "💸", desc: "Un gran día sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Catedral de Notre-Dame" },
       { when: "Mañana", ref: "Museo Carnavalet", note: "La colección permanente es gratis." },

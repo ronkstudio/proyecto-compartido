@@ -80,6 +80,12 @@ window.CITY_DATA.losangeles = {
       { when: "De noche", ref: "Frolic Room" },
       { when: "Trasnoche", ref: "Hollywood Palladium" }
     ] },
+    { id: "dia-gastronomico", name: "Día gastronómico", icon: "🍽️", desc: "Un día para comer lo más típico.", steps: [
+      { when: "Mañana", ref: "Grand Central Market" },
+      { when: "Mediodía", ref: "Langer's Delicatessen" },
+      { when: "Tarde", ref: "Original Farmers Market" },
+      { when: "De noche", ref: "Musso & Frank Grill" }
+    ] },
     { id: "gratis", name: "Los Ángeles gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Getty Center" },
       { when: "Mediodía", ref: "The Broad" },

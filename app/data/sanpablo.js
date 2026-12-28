@@ -66,6 +66,11 @@ window.CITY_DATA.sanpablo = {
       { when: "De noche", ref: "Guilhotina Bar" },
       { when: "Trasnoche", ref: "Vila Madalena de noche" }
     ] },
+    { id: "dia-gastronomico", name: "Día gastronómico", icon: "🍽️", desc: "Un día para comer lo más típico.", steps: [
+      { when: "Mañana", ref: "Padaria Bella Paulista" },
+      { when: "Mediodía", ref: "Mercado Municipal (Mercadão)" },
+      { when: "De noche", ref: "Famiglia Mancini" }
+    ] },
     { id: "gratis", name: "San Pablo gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Parque Ibirapuera" },
       { when: "Mediodía", ref: "Avenida Paulista" },

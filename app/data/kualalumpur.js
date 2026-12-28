@@ -70,6 +70,11 @@ window.CITY_DATA.kualalumpur = {
       { when: "De noche", ref: "Changkat Bukit Bintang" },
       { when: "Trasnoche", ref: "Vertigo Banyan Tree" }
     ] },
+    { id: "dia-gastronomico", name: "Día gastronómico", icon: "🍽️", desc: "Un día para comer lo más típico.", steps: [
+      { when: "Mañana", ref: "Yut Kee" },
+      { when: "Mediodía", ref: "Nasi Lemak Tanglin" },
+      { when: "De noche", ref: "Jalan Alor" }
+    ] },
     { id: "gratis", name: "Kuala Lumpur gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Batu Caves" },
       { when: "Mediodía", ref: "Masjid Negara" },

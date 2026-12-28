@@ -97,6 +97,12 @@ window.CITY_DATA.madrid = {
       { when: "De noche", ref: "Cardamomo" },
       { when: "Trasnoche", ref: "Salmon Guru" }
     ] },
+    { id: "dia-gastronomico", name: "Día gastronómico", icon: "🍽️", desc: "Un día para comer lo más típico.", steps: [
+      { when: "Mañana", ref: "La Mallorquina" },
+      { when: "Mediodía", ref: "Mercado de San Miguel" },
+      { when: "Tarde", ref: "Chocolatería San Ginés" },
+      { when: "De noche", ref: "Sobrino de Botín" }
+    ] },
     { id: "gratis", name: "Madrid gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Puerta del Sol" },
       { when: "Mañana", ref: "Plaza Mayor" },

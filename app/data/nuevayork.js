@@ -93,6 +93,12 @@ window.CITY_DATA.nuevayork = {
       { when: "De noche", ref: "Employees Only" },
       { when: "Trasnoche", ref: "Village Vanguard" }
     ] },
+    { id: "dia-gastronomico", name: "Día gastronómico", icon: "🍽️", desc: "Un día para comer lo más típico.", steps: [
+      { when: "Mañana", ref: "Russ & Daughters" },
+      { when: "Mediodía", ref: "Katz's Delicatessen" },
+      { when: "Tarde", ref: "Veniero's Pasticceria" },
+      { when: "De noche", ref: "Lombardi's" }
+    ] },
     { id: "gratis", name: "Nueva York gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Ferry a Staten Island", note: "Pasa frente a la Estatua de la Libertad." },
       { when: "Mediodía", ref: "Memorial del 11 de septiembre" },

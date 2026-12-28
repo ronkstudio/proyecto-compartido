@@ -72,6 +72,12 @@ window.CITY_DATA.viena = {
       { when: "De noche", ref: "Loos American Bar" },
       { when: "Trasnoche", ref: "Porgy & Bess" }
     ] },
+    { id: "dia-gastronomico", name: "Día gastronómico", icon: "🍽️", desc: "Un día para comer lo más típico.", steps: [
+      { when: "Mañana", ref: "Café Sacher Wien" },
+      { when: "Mediodía", ref: "Figlmüller" },
+      { when: "Tarde", ref: "Demel" },
+      { when: "De noche", ref: "Plachutta Wollzeile" }
+    ] },
     { id: "gratis", name: "Viena gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Casa Hundertwasser" },
       { when: "Mediodía", ref: "Stadtpark" },

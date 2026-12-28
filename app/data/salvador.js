@@ -71,6 +71,11 @@ window.CITY_DATA.salvador = {
       { when: "De noche", ref: "Yemanjá" },
       { when: "Trasnoche", ref: "Groove Bar" }
     ] },
+    { id: "dia-gastronomico", name: "Día gastronómico", icon: "🍽️", desc: "Un día para comer lo más típico.", steps: [
+      { when: "Mañana", ref: "Cafélier" },
+      { when: "Mediodía", ref: "Restaurante Tropicália" },
+      { when: "De noche", ref: "Yemanjá" }
+    ] },
     { id: "gratis", name: "Salvador gratis", icon: "💸", desc: "Plazas, playas y miradores sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Largo do Pelourinho" },
       { when: "Mañana", ref: "Terreiro de Jesus" },

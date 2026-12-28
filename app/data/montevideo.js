@@ -69,6 +69,12 @@ window.CITY_DATA.montevideo = {
       { when: "De noche", ref: "Baar Fun Fun" },
       { when: "Trasnoche", ref: "Shannon Irish Pub" }
     ] },
+    { id: "dia-gastronomico", name: "Día gastronómico", icon: "🍽️", desc: "Un día para comer lo más típico.", steps: [
+      { when: "Mañana", ref: "Café Brasilero" },
+      { when: "Mediodía", ref: "Mercado del Puerto" },
+      { when: "Tarde", ref: "Oro del Rhin" },
+      { when: "De noche", ref: "La Pasiva" }
+    ] },
     { id: "gratis", name: "Montevideo gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Plaza Independencia" },
       { when: "Mediodía", ref: "Puerta de la Ciudadela" },

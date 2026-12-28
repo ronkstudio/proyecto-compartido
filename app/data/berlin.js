@@ -91,6 +91,12 @@ window.CITY_DATA.berlin = {
       { when: "De noche", ref: "Würgeengel" },
       { when: "Trasnoche", ref: "SO36" }
     ] },
+    { id: "dia-gastronomico", name: "Día gastronómico", icon: "🍽️", desc: "Un día para comer lo más típico.", steps: [
+      { when: "Mañana", ref: "The Barn" },
+      { when: "Mediodía", ref: "Curry 61" },
+      { when: "Tarde", ref: "Cuore di Vetro" },
+      { when: "De noche", ref: "Zur letzten Instanz" }
+    ] },
     { id: "gratis", name: "Berlín gratis", icon: "💸", desc: "Un gran día sin pagar entradas.", steps: [
       { when: "Mañana", ref: "Memorial del Muro de Berlín" },
       { when: "Mañana", ref: "Reichstag y su cúpula", note: "Gratis, con inscripción previa." },

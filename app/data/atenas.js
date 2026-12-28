@@ -71,6 +71,12 @@ window.CITY_DATA.atenas = {
       { when: "De noche", ref: "Attic Urban Rooftop" },
       { when: "Trasnoche", ref: "Calles de Psiri" }
     ] },
+    { id: "dia-gastronomico", name: "Día gastronómico", icon: "🍽️", desc: "Un día para comer lo más típico.", steps: [
+      { when: "Mañana", ref: "Yiasemi" },
+      { when: "Mediodía", ref: "Diporto" },
+      { when: "Tarde", ref: "Kokkion" },
+      { when: "De noche", ref: "Platanos" }
+    ] },
     { id: "gratis", name: "Atenas gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Parlamento y cambio de guardia" },
       { when: "Mediodía", ref: "Jardín Nacional" },

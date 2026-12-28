@@ -70,6 +70,12 @@ window.CITY_DATA.hongkong = {
       { when: "De noche", ref: "Lan Kwai Fong" },
       { when: "Trasnoche", ref: "Peel Fresco" }
     ] },
+    { id: "dia-gastronomico", name: "Día gastronómico", icon: "🍽️", desc: "Un día para comer lo más típico.", steps: [
+      { when: "Mañana", ref: "Lan Fong Yuen" },
+      { when: "Mediodía", ref: "Luk Yu Tea House" },
+      { when: "Tarde", ref: "Mak's Noodle" },
+      { when: "De noche", ref: "Yung Kee" }
+    ] },
     { id: "gratis", name: "Hong Kong gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Hong Kong Park" },
       { when: "Mediodía", ref: "Man Mo Temple" },

@@ -86,6 +86,11 @@ window.CITY_DATA.estambul = {
       { when: "De noche", ref: "Calle Jurnal (Asmalımescit)" },
       { when: "Trasnoche", ref: "Calle Nevizade" }
     ] },
+    { id: "dia-gastronomico", name: "Día gastronómico", icon: "🍽️", desc: "Un día para comer lo más típico.", steps: [
+      { when: "Mañana", ref: "Mandabatmaz" },
+      { when: "Mediodía", ref: "Hacı Abdullah" },
+      { when: "De noche", ref: "Neolokal" }
+    ] },
     { id: "gratis", name: "Estambul gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Mezquita Azul" },
       { when: "Mediodía", ref: "Hipódromo de Constantinopla" },

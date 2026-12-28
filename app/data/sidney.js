@@ -71,6 +71,11 @@ window.CITY_DATA.sidney = {
       { when: "De noche", ref: "Cafe Sydney" },
       { when: "Trasnoche", ref: "The Baxter Inn" }
     ] },
+    { id: "dia-gastronomico", name: "Día gastronómico", icon: "🍽️", desc: "Un día para comer lo más típico.", steps: [
+      { when: "Mañana", ref: "Reuben Hills" },
+      { when: "Mediodía", ref: "Sydney Fish Market" },
+      { when: "De noche", ref: "Mr. Wong" }
+    ] },
     { id: "gratis", name: "Sídney gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Art Gallery of New South Wales" },
       { when: "Mediodía", ref: "Mrs Macquarie's Chair" },

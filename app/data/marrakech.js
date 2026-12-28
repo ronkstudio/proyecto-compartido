@@ -73,6 +73,11 @@ window.CITY_DATA.marrakech = {
       { when: "De noche", ref: "Le Salama" },
       { when: "Trasnoche", ref: "Comptoir Darna" }
     ] },
+    { id: "dia-gastronomico", name: "Día gastronómico", icon: "🍽️", desc: "Un día para comer lo más típico.", steps: [
+      { when: "Mañana", ref: "Café des Épices" },
+      { when: "Mediodía", ref: "Nomad" },
+      { when: "De noche", ref: "Puestos de Yamaa el Fna" }
+    ] },
     { id: "gratis", name: "Marrakech gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Zocos de la medina" },
       { when: "Mañana", ref: "Mezquita Kutubía" },

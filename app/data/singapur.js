@@ -72,6 +72,11 @@ window.CITY_DATA.singapur = {
       { when: "De noche", ref: "Gardens by the Bay" },
       { when: "Trasnoche", ref: "CÉ LA VI" }
     ] },
+    { id: "dia-gastronomico", name: "Día gastronómico", icon: "🍽️", desc: "Un día para comer lo más típico.", steps: [
+      { when: "Mañana", ref: "Amoy Street Food Centre" },
+      { when: "Mediodía", ref: "Maxwell Food Centre" },
+      { when: "De noche", ref: "Lau Pa Sat" }
+    ] },
     { id: "gratis", name: "Singapur gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Jardín Botánico de Singapur" },
       { when: "Mediodía", ref: "Chinatown" },

@@ -94,6 +94,12 @@ window.CITY_DATA.amsterdam = {
       { when: "De noche", ref: "Café 't Smalle" },
       { when: "Trasnoche", ref: "Paradiso" }
     ] },
+    { id: "dia-gastronomico", name: "Día gastronómico", icon: "🍽️", desc: "Un día para comer lo más típico.", steps: [
+      { when: "Mañana", ref: "Scandinavian Embassy" },
+      { when: "Mediodía", ref: "Mercado Albert Cuyp (para comer)" },
+      { when: "Tarde", ref: "Lanskroon" },
+      { when: "De noche", ref: "Moeders" }
+    ] },
     { id: "gratis", name: "Ámsterdam gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Begijnhof" },
       { when: "Mañana", ref: "Los canales (Grachtengordel)" },

@@ -85,6 +85,12 @@ window.CITY_DATA.lisboa = {
       { when: "De noche", ref: "Pavilhão Chinês" },
       { when: "Trasnoche", ref: "Tasca do Chico" }
     ] },
+    { id: "dia-gastronomico", name: "Día gastronómico", icon: "🍽️", desc: "Un día para comer lo más típico.", steps: [
+      { when: "Mañana", ref: "Confeitaria Nacional" },
+      { when: "Mediodía", ref: "Time Out Market" },
+      { when: "Tarde", ref: "Manteigaria" },
+      { when: "De noche", ref: "Taberna da Rua das Flores" }
+    ] },
     { id: "gratis", name: "Lisboa gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Praça do Comércio" },
       { when: "Mañana", ref: "Alfama" },

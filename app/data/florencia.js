@@ -69,6 +69,12 @@ window.CITY_DATA.florencia = {
       { when: "De noche", ref: "Piazza Santo Spirito de noche" },
       { when: "Trasnoche", ref: "La Cité" }
     ] },
+    { id: "dia-gastronomico", name: "Día gastronómico", icon: "🍽️", desc: "Un día para comer lo más típico.", steps: [
+      { when: "Mañana", ref: "Rivoire" },
+      { when: "Mediodía", ref: "Mercato Centrale" },
+      { when: "Tarde", ref: "Gelateria Perché No" },
+      { when: "De noche", ref: "Vini e Vecchi Sapori" }
+    ] },
     { id: "gratis", name: "Florencia gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Piazza del Duomo" },
       { when: "Mediodía", ref: "Piazza della Signoria" },

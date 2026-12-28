@@ -97,6 +97,12 @@ window.CITY_DATA.barcelona = {
       { when: "De noche", ref: "Palau Dalmases" },
       { when: "Trasnoche", ref: "Paradiso" }
     ] },
+    { id: "dia-gastronomico", name: "Día gastronómico", icon: "🍽️", desc: "Un día para comer lo más típico.", steps: [
+      { when: "Mañana", ref: "Granja M. Viader" },
+      { when: "Mediodía", ref: "Mercado de La Boqueria" },
+      { when: "Tarde", ref: "Granja La Pallaresa" },
+      { when: "De noche", ref: "El Xampanyet" }
+    ] },
     { id: "gratis", name: "Barcelona gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Pont del Bisbe" },
       { when: "Mañana", ref: "Plaça de Sant Felip Neri" },
