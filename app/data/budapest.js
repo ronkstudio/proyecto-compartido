@@ -47,7 +47,7 @@ window.CITY_DATA.budapest = {
       { when: "Mediodía", ref: "Frici Papa" },
       { when: "Tarde", ref: "Bastión de los Pescadores" },
       { when: "Atardecer", ref: "Puente de las Cadenas" },
-      { when: "Noche", ref: "Szimpla Kert" }
+      { when: "De noche", ref: "Szimpla Kert" }
     ] },
     { id: "3-dias", name: "3 días clásicos", icon: "🗓️", desc: "El recorrido completo para una primera visita.", steps: [
       { when: "Día 1 · mañana", ref: "Basílica de San Esteban" },
@@ -64,18 +64,24 @@ window.CITY_DATA.budapest = {
       { when: "Mediodía", ref: "Mercado Central" },
       { when: "Tarde", ref: "Museo Nacional de Hungría" },
       { when: "Tarde", ref: "Baños Széchenyi" },
-      { when: "Noche", ref: "Café New York" }
+      { when: "De noche", ref: "Café New York" }
+    ] },
+    { id: "salir-de-noche", name: "Salir de noche", icon: "🌙", desc: "Atardecer, cena y salida.", steps: [
+      { when: "Atardecer", ref: "Bastión de los Pescadores" },
+      { when: "De noche", ref: "Gettó Gulyás" },
+      { when: "De noche", ref: "Szimpla Kert" },
+      { when: "Trasnoche", ref: "Instant-Fogas" }
     ] },
     { id: "gratis", name: "Budapest gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Castillo de Buda" },
       { when: "Mediodía", ref: "Isla Margarita" },
       { when: "Tarde", ref: "Plaza de los Héroes" },
-      { when: "Noche", ref: "Paseo nocturno por el Danubio de Pest" }
+      { when: "De noche", ref: "Paseo nocturno por el Danubio de Pest" }
     ] },
     { id: "chicos", name: "Con chicos", icon: "🧒", desc: "Un día pensado para chicos.", steps: [
       { when: "Mañana", ref: "Zoológico de Budapest" },
       { when: "Tarde", ref: "Gran plaza de juegos de Városliget" },
-      { when: "Noche", ref: "Circo de la Capital" }
+      { when: "De noche", ref: "Circo de la Capital" }
     ] }
   ],
 

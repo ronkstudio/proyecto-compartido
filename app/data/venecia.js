@@ -46,7 +46,7 @@ window.CITY_DATA.venecia = {
       { when: "Mediodía", ref: "Palazzo Ducale" },
       { when: "Tarde", ref: "Ponte di Rialto" },
       { when: "Atardecer", ref: "Vaporetto línea 1 por el Gran Canal" },
-      { when: "Noche", ref: "Fondamenta della Misericordia" }
+      { when: "De noche", ref: "Fondamenta della Misericordia" }
     ] },
     { id: "3-dias", name: "3 días clásicos", icon: "🗓️", desc: "El recorrido completo para una primera visita.", steps: [
       { when: "Día 1 · mañana", ref: "Basilica di San Marco" },
@@ -64,7 +64,13 @@ window.CITY_DATA.venecia = {
       { when: "Mediodía", ref: "Mercado de Rialto" },
       { when: "Tarde", ref: "Gallerie dell'Accademia" },
       { when: "Tarde", ref: "Collezione Peggy Guggenheim" },
-      { when: "Noche", ref: "Teatro La Fenice" }
+      { when: "De noche", ref: "Teatro La Fenice" }
+    ] },
+    { id: "salir-de-noche", name: "Salir de noche", icon: "🌙", desc: "Atardecer, cena y salida.", steps: [
+      { when: "Atardecer", ref: "Fondamenta delle Zattere" },
+      { when: "De noche", ref: "La Bitta" },
+      { when: "De noche", ref: "Venice Jazz Club" },
+      { when: "Trasnoche", ref: "Campo Santa Margherita de noche" }
     ] },
     { id: "gratis", name: "Venecia gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Piazza San Marco" },
@@ -75,7 +81,7 @@ window.CITY_DATA.venecia = {
     { id: "chicos", name: "Con chicos", icon: "🧒", desc: "Un día pensado para chicos.", steps: [
       { when: "Mañana", ref: "Museo di Storia Naturale" },
       { when: "Tarde", ref: "Museo Storico Navale" },
-      { when: "Noche", ref: "Campo San Polo" }
+      { when: "De noche", ref: "Campo San Polo" }
     ] }
   ],
 

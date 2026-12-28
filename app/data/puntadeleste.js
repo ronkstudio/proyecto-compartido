@@ -44,7 +44,7 @@ window.CITY_DATA.puntadeleste = {
       { when: "Mañana", ref: "Puerto de Punta del Este", note: "Barcos, yates y el movimiento del puerto." },
       { when: "Tarde", ref: "La Mano", note: "La escultura más conocida, sobre Playa Brava." },
       { when: "Tarde", ref: "Museo Ralli Punta del Este", note: "Arte latinoamericano contemporáneo." },
-      { when: "Noche", ref: "La Fonda del Pesca", note: "Una cena en la zona del puerto." }
+      { when: "De noche", ref: "La Fonda del Pesca", note: "Una cena en la zona del puerto." }
     ] },
     { id: "3-dias", name: "3 días clásicos", icon: "🗓️", desc: "El recorrido completo para una primera visita.", steps: [
       { when: "Día 1 · mañana", ref: "Playa Mansa" },
@@ -60,7 +60,13 @@ window.CITY_DATA.puntadeleste = {
       { when: "Mañana", ref: "Museo – Taller de Casapueblo" },
       { when: "Mediodía", ref: "Punta Shopping" },
       { when: "Tarde", ref: "Museo Ralli Punta del Este" },
-      { when: "Noche", ref: "Enjoy Punta del Este Resort & Casino" }
+      { when: "De noche", ref: "Enjoy Punta del Este Resort & Casino" }
+    ] },
+    { id: "salir-de-noche", name: "Salir de noche", icon: "🌙", desc: "Atardecer, cena y salida.", steps: [
+      { when: "Atardecer", ref: "Puerto de Punta del Este" },
+      { when: "De noche", ref: "Lo de Tere" },
+      { when: "De noche", ref: "Capi Bar" },
+      { when: "Trasnoche", ref: "Enjoy Punta del Este Resort & Casino" }
     ] },
     { id: "gratis", name: "Punta del Este gratis", icon: "💸", desc: "Playas, miradores y paseos sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Playa Mansa" },

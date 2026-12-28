@@ -60,7 +60,7 @@ window.CITY_DATA.londres = {
       { when: "Tarde", ref: "Paseo del South Bank", note: "Cruzá el río y caminá por la costanera hasta la Tate Modern." },
       { when: "Tarde", ref: "Borough Market" },
       { when: "Atardecer", ref: "Tower Bridge" },
-      { when: "Noche", ref: "Musicales del West End" }
+      { when: "De noche", ref: "Musicales del West End" }
     ] },
     { id: "3-dias", name: "3 días clásicos", icon: "🗓️", desc: "El recorrido completo para una primera visita.", steps: [
       { when: "Día 1 · mañana", ref: "Palacio de Buckingham" },
@@ -86,7 +86,13 @@ window.CITY_DATA.londres = {
       { when: "Mediodía", ref: "Dishoom Covent Garden" },
       { when: "Tarde", ref: "National Gallery" },
       { when: "Tarde", ref: "Fortnum & Mason", note: "Un té de la tarde para secarse." },
-      { when: "Noche", ref: "Ronnie Scott's" }
+      { when: "De noche", ref: "Ronnie Scott's" }
+    ] },
+    { id: "salir-de-noche", name: "Salir de noche", icon: "🌙", desc: "Atardecer, cena y salida.", steps: [
+      { when: "Atardecer", ref: "Trafalgar Square" },
+      { when: "De noche", ref: "Rules" },
+      { when: "De noche", ref: "Lamb and Flag" },
+      { when: "Trasnoche", ref: "Ronnie Scott's" }
     ] },
     { id: "gratis", name: "Londres gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Palacio de Buckingham", note: "El cambio de guardia es gratis." },

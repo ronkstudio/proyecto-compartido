@@ -56,7 +56,7 @@ window.CITY_DATA.rio = {
       { when: "Mediodía", ref: "Escadaria Selarón" },
       { when: "Mediodía", ref: "Confeitaria Colombo", note: "Un café en la confitería de 1894." },
       { when: "Tarde", ref: "Pan de Azúcar", note: "Subí para el atardecer." },
-      { when: "Noche", ref: "Praia de Copacabana", note: "Una caipirinha en un quiosco de la playa." }
+      { when: "De noche", ref: "Praia de Copacabana", note: "Una caipirinha en un quiosco de la playa." }
     ] },
     { id: "3-dias", name: "3 días clásicos", icon: "🗓️", desc: "El recorrido completo para una primera visita.", steps: [
       { when: "Día 1 · mañana", ref: "Cristo Redentor" },
@@ -80,7 +80,13 @@ window.CITY_DATA.rio = {
       { when: "Mediodía", ref: "AquaRio" },
       { when: "Tarde", ref: "Real Gabinete Português de Leitura" },
       { when: "Tarde", ref: "Confeitaria Colombo" },
-      { when: "Noche", ref: "Rio Scenarium", note: "Samba y choro bajo techo." }
+      { when: "De noche", ref: "Rio Scenarium", note: "Samba y choro bajo techo." }
+    ] },
+    { id: "salir-de-noche", name: "Salir de noche", icon: "🌙", desc: "Atardecer, cena y salida.", steps: [
+      { when: "Atardecer", ref: "Santa Teresa" },
+      { when: "De noche", ref: "Bar do Mineiro" },
+      { when: "De noche", ref: "Carioca da Gema" },
+      { when: "Trasnoche", ref: "Rio Scenarium" }
     ] },
     { id: "gratis", name: "Río gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Praia de Ipanema" },
@@ -88,7 +94,7 @@ window.CITY_DATA.rio = {
       { when: "Tarde", ref: "Escadaria Selarón" },
       { when: "Tarde", ref: "Arcos da Lapa" },
       { when: "Atardecer", ref: "Mirante Dona Marta", note: "Mejor con guía o en grupo." },
-      { when: "Noche", ref: "Pedra do Sal" }
+      { when: "De noche", ref: "Pedra do Sal" }
     ] },
     { id: "chicos", name: "Con chicos", icon: "🧒", desc: "Un día pensado para chicos.", steps: [
       { when: "Mañana", ref: "AquaRio" },

@@ -364,7 +364,7 @@
       { when: "Tarde", ref: "Jardín de las Tullerías" },
       { when: "Tarde", ref: "Avenida de los Campos Elíseos", note: "Desde la Concordia hasta el Arco." },
       { when: "Atardecer", ref: "Arco del Triunfo", note: "Subí a la terraza." },
-      { when: "Noche", ref: "Torre Eiffel", note: "Mirá el brillo de la hora en punto." }
+      { when: "De noche", ref: "Torre Eiffel", note: "Mirá el brillo de la hora en punto." }
     ] },
     { id: "3-dias", name: "3 días clásicos", icon: "🗓️", desc: "El recorrido completo para una primera visita.", steps: [
       { when: "Día 1 · Mañana", ref: "Catedral de Notre-Dame" },
@@ -391,7 +391,13 @@
       { when: "Tarde", ref: "Passage des Panoramas" },
       { when: "Tarde", ref: "Ópera Garnier" },
       { when: "Merienda", ref: "Angelina", note: "Chocolate caliente." },
-      { when: "Noche", ref: "Caveau de la Huchette" }
+      { when: "De noche", ref: "Caveau de la Huchette" }
+    ] },
+    { id: "salir-de-noche", name: "Salir de noche", icon: "🌙", desc: "Atardecer, cena y salida.", steps: [
+      { when: "Atardecer", ref: "Place des Vosges" },
+      { when: "De noche", ref: "Bofinger" },
+      { when: "De noche", ref: "Rue de Lappe" },
+      { when: "Trasnoche", ref: "Badaboum" }
     ] },
     { id: "gratis", name: "París gratis", icon: "💸", desc: "Un gran día sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Catedral de Notre-Dame" },
@@ -400,7 +406,7 @@
       { when: "Tarde", ref: "Petit Palais" },
       { when: "Tarde", ref: "Puente Alejandro III" },
       { when: "Atardecer", ref: "Terraza de las Galerías Lafayette" },
-      { when: "Noche", ref: "Parque de Belleville", note: "Vista de la Torre Eiffel iluminada." }
+      { when: "De noche", ref: "Parque de Belleville", note: "Vista de la Torre Eiffel iluminada." }
     ] },
     { id: "chicos", name: "Con chicos", icon: "🧒", desc: "Planes que funcionan en familia.", steps: [
       { when: "Mañana", ref: "Jardín de Luxemburgo", note: "Barquitos en la fuente." },

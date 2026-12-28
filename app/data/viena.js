@@ -47,7 +47,7 @@ window.CITY_DATA.viena = {
       { when: "Mediodía", ref: "Café Central" },
       { when: "Tarde", ref: "Apartamentos imperiales del Hofburg" },
       { when: "Atardecer", ref: "Noria gigante del Prater" },
-      { when: "Noche", ref: "Ópera Estatal de Viena" }
+      { when: "De noche", ref: "Ópera Estatal de Viena" }
     ] },
     { id: "3-dias", name: "3 días clásicos", icon: "🗓️", desc: "El recorrido completo para una primera visita.", steps: [
       { when: "Día 1 · mañana", ref: "Catedral de San Esteban" },
@@ -64,18 +64,24 @@ window.CITY_DATA.viena = {
       { when: "Mediodía", ref: "Café Central" },
       { when: "Tarde", ref: "Apartamentos imperiales del Hofburg" },
       { when: "Tarde", ref: "Albertina" },
-      { when: "Noche", ref: "Ópera Estatal de Viena" }
+      { when: "De noche", ref: "Ópera Estatal de Viena" }
+    ] },
+    { id: "salir-de-noche", name: "Salir de noche", icon: "🌙", desc: "Atardecer, cena y salida.", steps: [
+      { when: "Atardecer", ref: "Catedral de San Esteban" },
+      { when: "De noche", ref: "Figlmüller" },
+      { when: "De noche", ref: "Loos American Bar" },
+      { when: "Trasnoche", ref: "Porgy & Bess" }
     ] },
     { id: "gratis", name: "Viena gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Casa Hundertwasser" },
       { when: "Mediodía", ref: "Stadtpark" },
       { when: "Tarde", ref: "Kahlenberg" },
-      { when: "Noche", ref: "Donaukanal de noche" }
+      { when: "De noche", ref: "Donaukanal de noche" }
     ] },
     { id: "chicos", name: "Con chicos", icon: "🧒", desc: "Un día pensado para chicos.", steps: [
       { when: "Mañana", ref: "Zoológico de Schönbrunn" },
       { when: "Tarde", ref: "Museo de Historia Natural" },
-      { when: "Noche", ref: "Wurstelprater" }
+      { when: "De noche", ref: "Wurstelprater" }
     ] }
   ],
 

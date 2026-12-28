@@ -50,7 +50,7 @@ window.CITY_DATA.estambul = {
       { when: "Tarde", ref: "Gran Bazar" },
       { when: "Tarde", ref: "Bazar de las Especias" },
       { when: "Atardecer", ref: "Torre de Gálata" },
-      { when: "Noche", ref: "Avenida İstiklal" }
+      { when: "De noche", ref: "Avenida İstiklal" }
     ] },
     { id: "3-dias", name: "3 días clásicos", icon: "🗓️", desc: "El recorrido completo para una primera visita.", steps: [
       { when: "Día 1 · mañana", ref: "Santa Sofía" },
@@ -78,7 +78,13 @@ window.CITY_DATA.estambul = {
       { when: "Mañana", ref: "Santa Sofía" },
       { when: "Mediodía", ref: "Gran Bazar" },
       { when: "Tarde", ref: "Bazar de las Especias" },
-      { when: "Noche", ref: "Centro Cultural Hodjapasha" }
+      { when: "De noche", ref: "Centro Cultural Hodjapasha" }
+    ] },
+    { id: "salir-de-noche", name: "Salir de noche", icon: "🌙", desc: "Atardecer, cena y salida.", steps: [
+      { when: "Atardecer", ref: "Torre de Gálata" },
+      { when: "De noche", ref: "Neolokal" },
+      { when: "De noche", ref: "Calle Jurnal (Asmalımescit)" },
+      { when: "Trasnoche", ref: "Calle Nevizade" }
     ] },
     { id: "gratis", name: "Estambul gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Mezquita Azul" },

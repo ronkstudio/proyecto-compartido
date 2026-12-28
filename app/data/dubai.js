@@ -47,7 +47,7 @@ window.CITY_DATA.dubai = {
       { when: "Mediodía", ref: "Zoco de las Especias" },
       { when: "Tarde", ref: "Zoco del Oro" },
       { when: "Atardecer", ref: "Burj Khalifa" },
-      { when: "Noche", ref: "Fuente de Dubái" }
+      { when: "De noche", ref: "Fuente de Dubái" }
     ] },
     { id: "3-dias", name: "3 días clásicos", icon: "🗓️", desc: "El recorrido completo para una primera visita.", steps: [
       { when: "Día 1 · mañana", ref: "Barrio histórico de Al Fahidi" },
@@ -67,18 +67,24 @@ window.CITY_DATA.dubai = {
       { when: "Mediodía", ref: "Dubai Mall" },
       { when: "Tarde", ref: "Acuario de Dubái" },
       { when: "Tarde", ref: "Burj Khalifa" },
-      { when: "Noche", ref: "Souk Al Bahar" }
+      { when: "De noche", ref: "Souk Al Bahar" }
+    ] },
+    { id: "salir-de-noche", name: "Salir de noche", icon: "🌙", desc: "Atardecer, cena y salida.", steps: [
+      { when: "Atardecer", ref: "Burj Khalifa" },
+      { when: "De noche", ref: "Abd El Wahab Restaurant" },
+      { when: "De noche", ref: "Fuente de Dubái" },
+      { when: "Trasnoche", ref: "Level 43 Sky Lounge Bar & Resto" }
     ] },
     { id: "gratis", name: "Dubái gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Barrio histórico de Al Fahidi" },
       { when: "Mediodía", ref: "Zoco de las Especias" },
       { when: "Tarde", ref: "Playa de Jumeirah" },
-      { when: "Noche", ref: "Fuente de Dubái" }
+      { when: "De noche", ref: "Fuente de Dubái" }
     ] },
     { id: "chicos", name: "Con chicos", icon: "🧒", desc: "Un día pensado para chicos.", steps: [
       { when: "Mañana", ref: "Acuario de Dubái" },
       { when: "Tarde", ref: "Playa de Jumeirah" },
-      { when: "Noche", ref: "Fuente de Dubái" }
+      { when: "De noche", ref: "Fuente de Dubái" }
     ] }
   ],
 

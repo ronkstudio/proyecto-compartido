@@ -53,7 +53,7 @@ window.CITY_DATA.nuevayork = {
       { when: "Mediodía", ref: "Rockefeller Center" },
       { when: "Tarde", ref: "Grand Central Terminal" },
       { when: "Atardecer", ref: "Top of the Rock", note: "Reservá el horario del atardecer." },
-      { when: "Noche", ref: "Times Square" }
+      { when: "De noche", ref: "Times Square" }
     ] },
     { id: "3-dias", name: "3 días clásicos", icon: "🗓️", desc: "El recorrido completo para una primera visita.", steps: [
       { when: "Día 1 · mañana", ref: "Estatua de la Libertad", note: "Salí temprano: el ferry pasa también por Ellis Island." },
@@ -77,7 +77,7 @@ window.CITY_DATA.nuevayork = {
       { when: "Mediodía", ref: "Juliana's Pizza" },
       { when: "Tarde", ref: "Prospect Park" },
       { when: "Tarde", ref: "Museo de Brooklyn" },
-      { when: "Noche", ref: "Williamsburg" },
+      { when: "De noche", ref: "Williamsburg" },
       { when: "Después", ref: "Brooklyn Bowl" }
     ] },
     { id: "lluvia", name: "Día de lluvia", icon: "🌧️", desc: "Todo bajo techo.", steps: [
@@ -85,7 +85,13 @@ window.CITY_DATA.nuevayork = {
       { when: "Mediodía", ref: "Levain Bakery" },
       { when: "Tarde", ref: "Museo Metropolitano de Arte (The Met)" },
       { when: "Tarde", ref: "Museo Guggenheim" },
-      { when: "Noche", ref: "Gershwin Theatre (Broadway)" }
+      { when: "De noche", ref: "Gershwin Theatre (Broadway)" }
+    ] },
+    { id: "salir-de-noche", name: "Salir de noche", icon: "🌙", desc: "Atardecer, cena y salida.", steps: [
+      { when: "Atardecer", ref: "Washington Square Park" },
+      { when: "De noche", ref: "Via Carota" },
+      { when: "De noche", ref: "Employees Only" },
+      { when: "Trasnoche", ref: "Village Vanguard" }
     ] },
     { id: "gratis", name: "Nueva York gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Ferry a Staten Island", note: "Pasa frente a la Estatua de la Libertad." },
@@ -93,14 +99,14 @@ window.CITY_DATA.nuevayork = {
       { when: "Tarde", ref: "The High Line" },
       { when: "Tarde", ref: "Biblioteca Pública de Nueva York" },
       { when: "Atardecer", ref: "Brooklyn Heights Promenade" },
-      { when: "Noche", ref: "Times Square" }
+      { when: "De noche", ref: "Times Square" }
     ] },
     { id: "chicos", name: "Con chicos", icon: "🧒", desc: "Un día pensado para chicos.", steps: [
       { when: "Mañana", ref: "Museo Americano de Historia Natural", note: "Los dinosaurios y la ballena azul." },
       { when: "Mediodía", ref: "Zoo de Central Park" },
       { when: "Tarde", ref: "Carrusel de Central Park" },
       { when: "Tarde", ref: "Museo Intrepid" },
-      { when: "Noche", ref: "Little Island" }
+      { when: "De noche", ref: "Little Island" }
     ] }
   ],
 

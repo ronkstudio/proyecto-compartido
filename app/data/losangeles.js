@@ -48,7 +48,7 @@ window.CITY_DATA.losangeles = {
       { when: "Tarde", ref: "Walt Disney Concert Hall" },
       { when: "Tarde", ref: "Paseo de la Fama" },
       { when: "Atardecer", ref: "Santa Monica Pier" },
-      { when: "Noche", ref: "Perch" }
+      { when: "De noche", ref: "Perch" }
     ] },
     { id: "3-dias", name: "3 días clásicos", icon: "🗓️", desc: "El recorrido completo para una primera visita.", steps: [
       { when: "Día 1 · mañana", ref: "Paseo de la Fama" },
@@ -66,13 +66,19 @@ window.CITY_DATA.losangeles = {
       { when: "Mañana", ref: "Warner Bros. Studio Tour", note: "Reservá antes el horario de entrada." },
       { when: "Mediodía", ref: "Bob's Big Boy" },
       { when: "Tarde", ref: "Academy Museum of Motion Pictures" },
-      { when: "Noche", ref: "TCL Chinese Theatre" }
+      { when: "De noche", ref: "TCL Chinese Theatre" }
     ] },
     { id: "lluvia", name: "Día de lluvia", icon: "🌧️", desc: "Todo bajo techo.", steps: [
       { when: "Mañana", ref: "Petersen Automotive Museum" },
       { when: "Mediodía", ref: "Grand Central Market" },
       { when: "Tarde", ref: "The Broad" },
-      { when: "Noche", ref: "Walt Disney Concert Hall en concierto" }
+      { when: "De noche", ref: "Walt Disney Concert Hall en concierto" }
+    ] },
+    { id: "salir-de-noche", name: "Salir de noche", icon: "🌙", desc: "Atardecer, cena y salida.", steps: [
+      { when: "Atardecer", ref: "Griffith Observatory" },
+      { when: "De noche", ref: "Musso & Frank Grill" },
+      { when: "De noche", ref: "Frolic Room" },
+      { when: "Trasnoche", ref: "Hollywood Palladium" }
     ] },
     { id: "gratis", name: "Los Ángeles gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Getty Center" },
