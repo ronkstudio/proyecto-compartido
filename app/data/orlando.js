@@ -66,6 +66,12 @@ window.CITY_DATA.orlando = {
       { when: "Tarde", ref: "Harry P. Leu Gardens" },
       { when: "Atardecer", ref: "Lake Eola Park" }
     ] },
+    { id: "lluvia", name: "Día de lluvia", icon: "🌧️", desc: "Todo bajo techo.", steps: [
+      { when: "Mañana", ref: "Orlando Science Center" },
+      { when: "Mediodía", ref: "East End Market" },
+      { when: "Tarde", ref: "SEA LIFE Orlando Aquarium" },
+      { when: "Noche", ref: "Disney Springs" }
+    ] },
     { id: "gratis", name: "Orlando gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Park Avenue de Winter Park" },
       { when: "Mediodía", ref: "Kraft Azalea Garden" },

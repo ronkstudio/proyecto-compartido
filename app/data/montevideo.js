@@ -56,6 +56,13 @@ window.CITY_DATA.montevideo = {
       { when: "Día 3 · mañana", ref: "Parque Rodó" },
       { when: "Día 3 · tarde", ref: "Faro de Punta Carretas" }
     ] },
+    { id: "lluvia", name: "Día de lluvia", icon: "🌧️", desc: "Todo bajo techo.", steps: [
+      { when: "Mañana", ref: "Museo Torres García" },
+      { when: "Mañana", ref: "Museo del Carnaval" },
+      { when: "Mediodía", ref: "Mercado del Puerto" },
+      { when: "Tarde", ref: "Visita guiada al Teatro Solís" },
+      { when: "Noche", ref: "Montevideo Shopping" }
+    ] },
     { id: "gratis", name: "Montevideo gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Plaza Independencia" },
       { when: "Mediodía", ref: "Puerta de la Ciudadela" },

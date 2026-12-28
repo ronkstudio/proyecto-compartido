@@ -79,6 +79,14 @@ window.CITY_DATA.bangkok = {
       { when: "Noche", ref: "T&K Seafood" },
       { when: "Después", ref: "Tep Bar" }
     ] },
+    { id: "lluvia", name: "Día de lluvia", icon: "🌧️", desc: "Todo bajo techo.", steps: [
+      { when: "Mañana", ref: "Museo Nacional de Bangkok" },
+      { when: "Mañana", ref: "Museum Siam" },
+      { when: "Mediodía", ref: "Mercado de Sam Yan" },
+      { when: "Tarde", ref: "Centro de Arte y Cultura de Bangkok" },
+      { when: "Tarde", ref: "Siam Paragon" },
+      { when: "Noche", ref: "Health Land Sathorn" }
+    ] },
     { id: "gratis", name: "Bangkok gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Wat Ratchanatdaram" },
       { when: "Mañana", ref: "Mercado de Flores Pak Khlong Talat" },

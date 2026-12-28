@@ -56,6 +56,13 @@ window.CITY_DATA.florencia = {
       { when: "Día 3 · tarde", ref: "Giardino di Boboli" },
       { when: "Día 3 · noche", ref: "Piazza Santo Spirito" }
     ] },
+    { id: "lluvia", name: "Día de lluvia", icon: "🌧️", desc: "Todo bajo techo.", steps: [
+      { when: "Mañana", ref: "Galleria degli Uffizi" },
+      { when: "Mañana", ref: "Palazzo Vecchio" },
+      { when: "Mediodía", ref: "Mercato Centrale" },
+      { when: "Tarde", ref: "Galleria dell'Accademia" },
+      { when: "Noche", ref: "Teatro della Pergola" }
+    ] },
     { id: "gratis", name: "Florencia gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Piazza del Duomo" },
       { when: "Mediodía", ref: "Piazza della Signoria" },

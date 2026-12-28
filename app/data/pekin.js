@@ -79,6 +79,13 @@ window.CITY_DATA.pekin = {
       { when: "Atardecer", ref: "Shichahai y Houhai" },
       { when: "Noche", ref: "Great Leap Brewing" }
     ] },
+    { id: "lluvia", name: "Día de lluvia", icon: "🌧️", desc: "Todo bajo techo.", steps: [
+      { when: "Mañana", ref: "Museo Nacional de China" },
+      { when: "Mediodía", ref: "Daoxiangcun" },
+      { when: "Tarde", ref: "Museo Nacional de Arte de China" },
+      { when: "Tarde", ref: "Librería Sanlian" },
+      { when: "Noche", ref: "Centro de Artes de Tianqiao" }
+    ] },
     { id: "gratis", name: "Pekín gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas (casi todo con reserva y pasaporte).", steps: [
       { when: "Amanecer", ref: "Izamiento de la bandera en Tiananmen" },
       { when: "Mañana", ref: "Museo Nacional de China" },

@@ -57,6 +57,13 @@ window.CITY_DATA.osaka = {
       { when: "Día 3 · mañana", ref: "Parque de Nara" },
       { when: "Día 3 · tarde", ref: "Templo Todai-ji" }
     ] },
+    { id: "lluvia", name: "Día de lluvia", icon: "🌧️", desc: "Todo bajo techo.", steps: [
+      { when: "Mañana", ref: "Kaiyukan, el acuario de Osaka" },
+      { when: "Mediodía", ref: "Mercado Kuromon" },
+      { when: "Tarde", ref: "Museo de Historia de Osaka" },
+      { when: "Tarde", ref: "Edificio Umeda Sky" },
+      { when: "Noche", ref: "Teatro Dotonbori Zaza" }
+    ] },
     { id: "gratis", name: "Osaka gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Mercado Kuromon" },
       { when: "Mediodía", ref: "Calle Shinsaibashi-suji" },

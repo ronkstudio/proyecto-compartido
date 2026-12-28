@@ -58,6 +58,14 @@ window.CITY_DATA.venecia = {
       { when: "Día 3 · tarde", ref: "Museo del Vetro" },
       { when: "Día 3 · noche", ref: "Campo Santa Margherita de noche" }
     ] },
+    { id: "lluvia", name: "Día de lluvia", icon: "🌧️", desc: "Todo bajo techo.", steps: [
+      { when: "Mañana", ref: "Basilica di San Marco" },
+      { when: "Mañana", ref: "Palazzo Ducale" },
+      { when: "Mediodía", ref: "Mercado de Rialto" },
+      { when: "Tarde", ref: "Gallerie dell'Accademia" },
+      { when: "Tarde", ref: "Collezione Peggy Guggenheim" },
+      { when: "Noche", ref: "Teatro La Fenice" }
+    ] },
     { id: "gratis", name: "Venecia gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Piazza San Marco" },
       { when: "Mediodía", ref: "Mercado de Rialto" },

@@ -59,6 +59,12 @@ window.CITY_DATA.iguazu = {
       { when: "Día 3 · tarde", ref: "Hito Tres Fronteras" },
       { when: "Día 3 · noche", ref: "Feirinha Puerto Iguazú", note: "Mesas, cerveza y picadas en la feria de la avenida Brasil." }
     ] },
+    { id: "lluvia", name: "Día de lluvia", icon: "🌧️", desc: "Todo bajo techo.", steps: [
+      { when: "Mañana", ref: "Museo Imágenes de la selva" },
+      { when: "Mediodía", ref: "Feria Franca" },
+      { when: "Tarde", ref: "Casa Museo El Ángel de la Selva" },
+      { when: "Noche", ref: "Casino Iguazú" }
+    ] },
     { id: "gratis", name: "Iguazú gratis", icon: "💸", desc: "Paseos de la ciudad sin pagar entrada.", steps: [
       { when: "Mañana", ref: "Plaza San Martín" },
       { when: "Mañana", ref: "Paseo de la Identidad" },

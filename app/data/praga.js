@@ -59,6 +59,13 @@ window.CITY_DATA.praga = {
       { when: "Día 3 · tarde", ref: "Museo Nacional" },
       { when: "Día 3 · noche", ref: "U Fleků" }
     ] },
+    { id: "lluvia", name: "Día de lluvia", icon: "🌧️", desc: "Todo bajo techo.", steps: [
+      { when: "Mañana", ref: "Museo Nacional" },
+      { when: "Mediodía", ref: "Café Louvre" },
+      { when: "Tarde", ref: "Museo Mucha" },
+      { when: "Tarde", ref: "Casa Municipal" },
+      { when: "Noche", ref: "Ópera en el Teatro Nacional" }
+    ] },
     { id: "gratis", name: "Praga gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Puente de Carlos" },
       { when: "Mediodía", ref: "Jardín Wallenstein" },

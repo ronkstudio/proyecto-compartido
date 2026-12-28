@@ -68,6 +68,13 @@ window.CITY_DATA.miami = {
       { when: "Tarde", ref: "Jardín Botánico Fairchild" },
       { when: "Atardecer", ref: "Matheson Hammock Park" }
     ] },
+    { id: "lluvia", name: "Día de lluvia", icon: "🌧️", desc: "Todo bajo techo.", steps: [
+      { when: "Mañana", ref: "Pérez Art Museum Miami" },
+      { when: "Mañana", ref: "Museo de Ciencia Frost" },
+      { when: "Mediodía", ref: "Versailles" },
+      { when: "Tarde", ref: "Bayside Marketplace" },
+      { when: "Noche", ref: "Adrienne Arsht Center" }
+    ] },
     { id: "gratis", name: "Miami gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Recorrido art déco por tu cuenta" },
       { when: "Mediodía", ref: "Memorial del Holocausto" },

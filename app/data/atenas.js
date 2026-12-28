@@ -58,6 +58,13 @@ window.CITY_DATA.atenas = {
       { when: "Día 3 · mañana", ref: "Parlamento y cambio de guardia" },
       { when: "Día 3 · tarde", ref: "Cabo Sunión y templo de Poseidón" }
     ] },
+    { id: "lluvia", name: "Día de lluvia", icon: "🌧️", desc: "Todo bajo techo.", steps: [
+      { when: "Mañana", ref: "Museo de la Acrópolis" },
+      { when: "Mediodía", ref: "Mercado Central Varvakios" },
+      { when: "Tarde", ref: "Museo Arqueológico Nacional" },
+      { when: "Tarde", ref: "Museo Benaki de Cultura Griega" },
+      { when: "Noche", ref: "Megaron, sala de conciertos" }
+    ] },
     { id: "gratis", name: "Atenas gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Parlamento y cambio de guardia" },
       { when: "Mediodía", ref: "Jardín Nacional" },
