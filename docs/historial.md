@@ -319,3 +319,4 @@ Hasta el 13/11 estuvo en `ronkstudio/menu-3d-publico/guia-buenos-aires/`. Ese re
 - 22/12 · #404 · Budapest (+8), Los Ángeles (+5), Florencia (+3), Miami (+2) y Cancún (+2): más lugares para completar los niveles de precio, con fuente.
 - 22/12 · #422 · Clima del inicio: si está despejado pero se espera lluvia, dice "Se espera lluvia" y muestra el porcentaje, en vez de "Hay lluvia"; en 8 idiomas.
 - 22/12 · #415 · Florianópolis, ciudad 44: 184 lugares con las playas de la isla, la Lagoa, las fortalezas, el sur y las escapadas a Balneário Camboriú y Blumenau, 19 fotos, identidad e intro propias y 8 idiomas; faltan lugares con fuente en varios niveles de precio.
+- 22/12 · #426 · Punta Cana, ciudad 45: 175 lugares con las playas de Bávaro, Cap Cana, Macao y Uvero Alto, los resorts, Santo Domingo, las islas y las cuevas, 10 fotos, identidad e intro propias y 8 idiomas.

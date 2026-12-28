@@ -857,5 +857,8 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un teatro inaugurado en 1913, con tres salas para ópera, conciertos y danza.": "Um teatro inaugurado em 1913, com três salas para ópera, concertos e dança.",
 "Sacá la entrada en su web: el valor cambia mucho según la ubicación.": "Compre o ingresso no site: o valor muda muito conforme o lugar.",
 "Un teatro nacional dedicado a la ópera, conocido también como sala Favart.": "Um teatro nacional dedicado à ópera, também conhecido como sala Favart.",
-"Mirá la programación en su web con anticipación.": "Veja a programação no site com antecedência."
+"Mirá la programación en su web con anticipación.": "Veja a programação no site com antecedência.",
+"El restaurante de Alain Passard, que desde 2025 cocina solo con vegetales: verduras, frutas, hierbas y flores de sus propias huertas.": "O restaurante de Alain Passard, que desde 2025 cozinha só com vegetais: legumes, frutas, ervas e flores das próprias hortas.",
+"Una de las grandes mesas de París. Además de vegetales, usa miel de sus propias colmenas.": "Uma das grandes mesas de Paris. Além de vegetais, usa mel das próprias colmeias.",
+"Los sábados y domingos, de mediados de septiembre a fin de abril, venden ostras en la puerta.": "Aos sábados e domingos, de meados de setembro ao fim de abril, vendem ostras na porta."
 });

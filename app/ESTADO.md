@@ -8,6 +8,7 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 
 ## Últimos cambios
 
+- 28/12 · #402 · Revisión de Berlín y París: 80 lugares revisados, 11 cambiados, 1 sacado (el Marché des Enfants Rouges, por el incendio de octubre). Byblos ahora es Chez Nassib; L'Arpège, 100 % vegetal; ubicaciones corregidas; salen los destacados vencidos.
 - 28/12 · #48 · Plan "Día de lluvia" en las 33 ciudades que no lo tenían (de Pekín a Puerto Iguazú): 4 a 6 lugares bajo techo de cada ciudad; es el que Inicio recomienda cuando llueve.
 - 23/12 · #440 · Puerto Iguazú, ciudad 50: 185 lugares con las Cataratas argentinas, la Garganta del Diablo, la isla San Martín, el lado brasileño, Parque das Aves, Itaipú, las Tres Fronteras, San Ignacio Miní y Posadas, identidad e intro propias y 8 idiomas
 - 23/12 · #438 · Salvador de Bahía, ciudad 49: 224 lugares con el Pelourinho, el Elevador Lacerda, las iglesias, los fuertes, el Farol da Barra, las playas de la costa norte, la cocina bahiana y las excursiones a Praia do Forte e Itaparica, metro y consulados, 51 fotos, identidad e intro propias y 8 idiomas
@@ -17,7 +18,6 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 - 23/12 · #428 · Bariloche, ciudad 46: 206 lugares con el Centro Cívico, el Circuito Chico, Llao Llao, los cerros Otto y Catedral, los chocolates, Villa La Angostura, El Bolsón y el Tronador, 10 fotos, identidad e intro propias y 8 idiomas.
 - 23/12 · #430 · Punta Cana y Florianópolis completas: Punta Cana pierde 38 lugares de resorts solo para huéspedes, cerrados o sin rastro y suma 20 (tours, deportes y entretenimiento) y 5 planes; Florianópolis suma 9 lugares, 3 planes y 5 ubicaciones.
 - 22/12 · #424 · Revisión de locales en 28 ciudades: salen 10 que cerraron (Bar Luiz, Musicbox, Ruszwurm, entre otros) y se corrigen 49 ubicaciones (29 en San Pablo, que estaban hasta 25 km corridas) y 6 barrios.
-- 22/12 · #426 · Punta Cana, ciudad 45: 175 lugares con las playas de Bávaro, Cap Cana, Macao y Uvero Alto, los resorts, Santo Domingo, las islas y las cuevas, 10 fotos, identidad e intro propias y 8 idiomas.
 
 ## Decidido
 
@@ -48,7 +48,7 @@ Todas tienen la misma estructura: lugares en 9 categorías, mapa con puntos de a
 |---|---|---|---|---|
 | Buenos Aires (`caba`) | 608 | Agenda oficial automática + agenda fija | `docs/fuentes-de-informacion.md` | Fotos de restaurantes, bares y hoteles; unas 45 ubicaciones aproximadas; el consulado general de Uruguay (va la embajada); no entró en la revisión de que sigan abiertos (#179) |
 | Berlín | 421 | Agenda oficial automática + agenda fija | `docs/fuentes-berlin.md` | Capas de zonas y límites de barrios en el mapa; fotos; confirmar Brotquelle para volver a ponerle sin TACC |
-| París | 274 | Agenda oficial automática + agenda fija | — | Capas de zonas; fotos; el pago con tarjeta en el metro sale de la prensa |
+| París | 273 | Agenda oficial automática + agenda fija | `docs/fuentes-paris.md` | Capas de zonas; fotos; el pago con tarjeta en el metro sale de la prensa; "Al paso" quedó con 3 lugares (se quemó el Marché des Enfants Rouges); 3 locales sin confirmar en la revisión del 28/12 |
 | Roma | 266 | Agenda fija (no hay agenda oficial legible) | `docs/fuentes-roma.md` | Capas de zonas; fotos de comida y noche |
 | Madrid | 237 | Agenda oficial automática + agenda fija | `docs/fuentes-madrid.md` | Fotos; pocos sin TACC con fuente; revisar las horas gratis de los museos cada temporada |
 | Barcelona | 245 | Agenda oficial automática + agenda fija | `docs/fuentes-barcelona.md` | Fotos; revisar las horas gratis de los museos cada temporada |

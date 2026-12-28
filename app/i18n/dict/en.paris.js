@@ -857,5 +857,8 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un teatro inaugurado en 1913, con tres salas para ópera, conciertos y danza.": "A theatre opened in 1913, with three halls for opera, concerts and dance.",
 "Sacá la entrada en su web: el valor cambia mucho según la ubicación.": "Buy your ticket on its website: the price varies a lot by seat.",
 "Un teatro nacional dedicado a la ópera, conocido también como sala Favart.": "A national theatre devoted to opera, also known as the Salle Favart.",
-"Mirá la programación en su web con anticipación.": "Check the programme on its website in advance."
+"Mirá la programación en su web con anticipación.": "Check the programme on its website in advance.",
+"El restaurante de Alain Passard, que desde 2025 cocina solo con vegetales: verduras, frutas, hierbas y flores de sus propias huertas.": "Alain Passard's restaurant, which since 2025 has cooked only with plants: vegetables, fruit, herbs and flowers from his own gardens.",
+"Una de las grandes mesas de París. Además de vegetales, usa miel de sus propias colmenas.": "One of the great tables of Paris. Besides plants, it uses honey from its own beehives.",
+"Los sábados y domingos, de mediados de septiembre a fin de abril, venden ostras en la puerta.": "On Saturdays and Sundays, from mid-September to the end of April, they sell oysters at the door."
 });
