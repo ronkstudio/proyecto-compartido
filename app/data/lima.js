@@ -45,7 +45,7 @@ window.CITY_DATA.lima = {
       { when: "Mediodía", ref: "Convento de San Francisco" },
       { when: "Tarde", ref: "Huaca Pucllana" },
       { when: "Atardecer", ref: "Malecón de Miraflores" },
-      { when: "Noche", ref: "Puente de los Suspiros" }
+      { when: "De noche", ref: "Puente de los Suspiros" }
     ] },
     { id: "3-dias", name: "3 días clásicos", icon: "🗓️", desc: "El recorrido completo para una primera visita.", steps: [
       { when: "Día 1 · mañana", ref: "Plaza Mayor de Lima" },
@@ -56,6 +56,18 @@ window.CITY_DATA.lima = {
       { when: "Día 2 · atardecer", ref: "Parque del Amor" },
       { when: "Día 3 · mañana", ref: "Pachacámac" },
       { when: "Día 3 · tarde", ref: "Puente de los Suspiros" }
+    ] },
+    { id: "lluvia", name: "Día de lluvia", icon: "🌧️", desc: "Todo bajo techo.", steps: [
+      { when: "Mañana", ref: "Museo Larco" },
+      { when: "Mediodía", ref: "Café del Museo Larco" },
+      { when: "Tarde", ref: "Museo de Arte de Lima" },
+      { when: "De noche", ref: "Larcomar" }
+    ] },
+    { id: "salir-de-noche", name: "Salir de noche", icon: "🌙", desc: "Atardecer, cena y salida.", steps: [
+      { when: "Atardecer", ref: "Puente de los Suspiros" },
+      { when: "De noche", ref: "Isolina" },
+      { when: "De noche", ref: "Ayahuasca Bar" },
+      { when: "Trasnoche", ref: "La Noche de Barranco" }
     ] },
     { id: "gratis", name: "Lima gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Plaza Mayor de Lima" },

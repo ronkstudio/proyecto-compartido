@@ -54,7 +54,7 @@ window.CITY_DATA.bangkok = {
       { when: "Mediodía", ref: "Err", note: "Para almorzar cerca de Wat Pho." },
       { when: "Tarde", ref: "Wat Arun", note: "Cruzá en el barquito." },
       { when: "Atardecer", ref: "Barco turístico del Chao Phraya" },
-      { when: "Noche", ref: "Calle Yaowarat", note: "A cenar en los puestos de Chinatown." }
+      { when: "De noche", ref: "Calle Yaowarat", note: "A cenar en los puestos de Chinatown." }
     ] },
     { id: "3-dias", name: "3 días clásicos", icon: "🗓️", desc: "El recorrido completo para una primera visita.", steps: [
       { when: "Día 1 · mañana", ref: "Gran Palacio y Wat Phra Kaew" },
@@ -76,8 +76,22 @@ window.CITY_DATA.bangkok = {
       { when: "Mediodía", ref: "Talat Noi" },
       { when: "Tarde", ref: "Charoen Krung" },
       { when: "Atardecer", ref: "Wat Mangkon Kamalawat" },
-      { when: "Noche", ref: "T&K Seafood" },
+      { when: "De noche", ref: "T&K Seafood" },
       { when: "Después", ref: "Tep Bar" }
+    ] },
+    { id: "lluvia", name: "Día de lluvia", icon: "🌧️", desc: "Todo bajo techo.", steps: [
+      { when: "Mañana", ref: "Museo Nacional de Bangkok" },
+      { when: "Mañana", ref: "Museum Siam" },
+      { when: "Mediodía", ref: "Mercado de Sam Yan" },
+      { when: "Tarde", ref: "Centro de Arte y Cultura de Bangkok" },
+      { when: "Tarde", ref: "Siam Paragon" },
+      { when: "De noche", ref: "Health Land Sathorn" }
+    ] },
+    { id: "salir-de-noche", name: "Salir de noche", icon: "🌙", desc: "Atardecer, cena y salida.", steps: [
+      { when: "Atardecer", ref: "Talat Noi" },
+      { when: "De noche", ref: "Jok Prince" },
+      { when: "De noche", ref: "Sky Bar" },
+      { when: "Trasnoche", ref: "Bamboo Bar" }
     ] },
     { id: "gratis", name: "Bangkok gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Wat Ratchanatdaram" },
@@ -85,14 +99,14 @@ window.CITY_DATA.bangkok = {
       { when: "Mediodía", ref: "Mercado de Amuletos" },
       { when: "Tarde", ref: "Centro de Arte y Cultura de Bangkok" },
       { when: "Atardecer", ref: "Parque Lumphini" },
-      { when: "Noche", ref: "Calle Yaowarat" }
+      { when: "De noche", ref: "Calle Yaowarat" }
     ] },
     { id: "chicos", name: "Con chicos", icon: "🧒", desc: "Un día pensado para chicos.", steps: [
       { when: "Mañana", ref: "Museum Siam" },
       { when: "Mediodía", ref: "SEA LIFE Bangkok Ocean World" },
       { when: "Tarde", ref: "Granja de serpientes de la Cruz Roja" },
       { when: "Atardecer", ref: "Parque Lumphini", note: "Para ver los lagartos." },
-      { when: "Noche", ref: "Asiatique", note: "La vuelta al mundo junto al río." }
+      { when: "De noche", ref: "Asiatique", note: "La vuelta al mundo junto al río." }
     ] }
   ],
 

@@ -45,7 +45,7 @@ window.CITY_DATA.seul = {
       { when: "Mediodía", ref: "Pueblo hanok de Bukchon" },
       { when: "Tarde", ref: "Insadong" },
       { when: "Atardecer", ref: "Torre N de Seúl" },
-      { when: "Noche", ref: "Myeongdong" }
+      { when: "De noche", ref: "Myeongdong" }
     ] },
     { id: "3-dias", name: "3 días clásicos", icon: "🗓️", desc: "El recorrido completo para una primera visita.", steps: [
       { when: "Día 1 · mañana", ref: "Palacio Gyeongbokgung" },
@@ -59,16 +59,29 @@ window.CITY_DATA.seul = {
       { when: "Día 3 · tarde", ref: "Templo Bongeunsa" },
       { when: "Día 3 · noche", ref: "Hongdae" }
     ] },
+    { id: "lluvia", name: "Día de lluvia", icon: "🌧️", desc: "Todo bajo techo.", steps: [
+      { when: "Mañana", ref: "Museo Nacional de Corea" },
+      { when: "Mediodía", ref: "Puestos de comida del mercado Gwangjang" },
+      { when: "Tarde", ref: "Museo de Historia de Seúl" },
+      { when: "Tarde", ref: "Starfield COEX Mall" },
+      { when: "De noche", ref: "Lotte World Mall" }
+    ] },
+    { id: "salir-de-noche", name: "Salir de noche", icon: "🌙", desc: "Atardecer, cena y salida.", steps: [
+      { when: "Atardecer", ref: "Ikseon-dong" },
+      { when: "De noche", ref: "Puestos de comida del mercado Gwangjang" },
+      { when: "De noche", ref: "Cheonggyecheon de noche" },
+      { when: "Trasnoche", ref: "Wooh Ahh Craft Beer Bar" }
+    ] },
     { id: "gratis", name: "Seúl gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Templo Jogyesa" },
       { when: "Mediodía", ref: "Insadong" },
       { when: "Tarde", ref: "Arroyo Cheonggyecheon" },
-      { when: "Noche", ref: "Myeongdong" }
+      { when: "De noche", ref: "Myeongdong" }
     ] },
     { id: "chicos", name: "Con chicos", icon: "🧒", desc: "Un día pensado para chicos.", steps: [
       { when: "Mañana", ref: "Seoul Forest" },
       { when: "Tarde", ref: "Lotte World" },
-      { when: "Noche", ref: "Acuario de COEX" }
+      { when: "De noche", ref: "Acuario de COEX" }
     ] }
   ],
 

@@ -56,6 +56,19 @@ window.CITY_DATA.bariloche = {
       { when: "Día 3 · mañana", ref: "Cerro Catedral" },
       { when: "Día 3 · tarde", ref: "Cerro Otto" }
     ] },
+    { id: "lluvia", name: "Día de lluvia", icon: "🌧️", desc: "Todo bajo techo.", steps: [
+      { when: "Mañana", ref: "Museo de la Patagonia" },
+      { when: "Mañana", ref: "Museo del Chocolate" },
+      { when: "Mediodía", ref: "Cervecería Bachmann" },
+      { when: "Tarde", ref: "Rapa Nui" },
+      { when: "De noche", ref: "Trésor Casino" }
+    ] },
+    { id: "salir-de-noche", name: "Salir de noche", icon: "🌙", desc: "Atardecer, cena y salida.", steps: [
+      { when: "Atardecer", ref: "Lago Nahuel Huapi y costanera" },
+      { when: "De noche", ref: "El Boliche de Alberto" },
+      { when: "De noche", ref: "Antares" },
+      { when: "Trasnoche", ref: "Grisu" }
+    ] },
     { id: "gratis", name: "Bariloche gratis", icon: "💸", desc: "Paseos sin pagar entrada.", steps: [
       { when: "Mañana", ref: "Centro Cívico" },
       { when: "Mañana", ref: "Lago Nahuel Huapi y costanera" },

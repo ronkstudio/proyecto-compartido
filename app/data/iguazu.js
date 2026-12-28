@@ -47,7 +47,7 @@ window.CITY_DATA.iguazu = {
       { when: "Mañana", ref: "Garganta del Diablo", note: "El salto más grande, al final de la pasarela." },
       { when: "Tarde", ref: "Circuito Inferior", note: "Los saltos vistos desde abajo." },
       { when: "Atardecer", ref: "Hito Tres Fronteras", note: "Tres países a la vista, con el río de fondo." },
-      { when: "Noche", ref: "Aqva", note: "Pescado de río o carne para cerrar el día." }
+      { when: "De noche", ref: "Aqva", note: "Pescado de río o carne para cerrar el día." }
     ] },
     { id: "3-dias", name: "3 días clásicos", icon: "🗓️", desc: "Los dos lados de las Cataratas y la selva, a buen ritmo.", steps: [
       { when: "Día 1 · mañana", ref: "Cataratas del Iguazú" },
@@ -58,6 +58,18 @@ window.CITY_DATA.iguazu = {
       { when: "Día 3 · mañana", ref: "Jardín de los Picaflores" },
       { when: "Día 3 · tarde", ref: "Hito Tres Fronteras" },
       { when: "Día 3 · noche", ref: "Feirinha Puerto Iguazú", note: "Mesas, cerveza y picadas en la feria de la avenida Brasil." }
+    ] },
+    { id: "lluvia", name: "Día de lluvia", icon: "🌧️", desc: "Todo bajo techo.", steps: [
+      { when: "Mañana", ref: "Museo Imágenes de la selva" },
+      { when: "Mediodía", ref: "Feria Franca" },
+      { when: "Tarde", ref: "Casa Museo El Ángel de la Selva" },
+      { when: "De noche", ref: "Casino Iguazú" }
+    ] },
+    { id: "salir-de-noche", name: "Salir de noche", icon: "🌙", desc: "Atardecer, cena y salida.", steps: [
+      { when: "Atardecer", ref: "Hito Tres Fronteras" },
+      { when: "De noche", ref: "La Rueda" },
+      { when: "De noche", ref: "Feirinha Puerto Iguazú" },
+      { when: "Trasnoche", ref: "Lecker Bar" }
     ] },
     { id: "gratis", name: "Iguazú gratis", icon: "💸", desc: "Paseos de la ciudad sin pagar entrada.", steps: [
       { when: "Mañana", ref: "Plaza San Martín" },

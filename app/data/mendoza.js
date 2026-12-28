@@ -48,7 +48,7 @@ window.CITY_DATA.mendoza = {
       { when: "Mañana", ref: "Museo del Área Fundacional", note: "La historia de la ciudad original." },
       { when: "Tarde", ref: "Parque General San Martín", note: "El gran parque de la ciudad." },
       { when: "Tarde", ref: "Cerro de la Gloria", note: "La mejor vista de la ciudad y la cordillera." },
-      { when: "Noche", ref: "Antares", note: "Cerveza artesanal en la calle Arístides." }
+      { when: "De noche", ref: "Antares", note: "Cerveza artesanal en la calle Arístides." }
     ] },
     { id: "3-dias", name: "3 días clásicos", icon: "🗓️", desc: "El recorrido completo para una primera visita.", steps: [
       { when: "Día 1 · mañana", ref: "Plaza Independencia" },
@@ -58,6 +58,18 @@ window.CITY_DATA.mendoza = {
       { when: "Día 2 · tarde", ref: "Familia Di Tommaso" },
       { when: "Día 3 · mañana", ref: "Bodega Norton", note: "Bodega de Luján de Cuyo." },
       { when: "Día 3 · tarde", ref: "Catena Zapata" }
+    ] },
+    { id: "lluvia", name: "Día de lluvia", icon: "🌧️", desc: "Todo bajo techo.", steps: [
+      { when: "Mañana", ref: "Museo del Área Fundacional" },
+      { when: "Mediodía", ref: "Mercado Central" },
+      { when: "Tarde", ref: "Bodegas López" },
+      { when: "De noche", ref: "Teatro Independencia" }
+    ] },
+    { id: "salir-de-noche", name: "Salir de noche", icon: "🌙", desc: "Atardecer, cena y salida.", steps: [
+      { when: "Atardecer", ref: "Cerro de la Gloria" },
+      { when: "De noche", ref: "Cordillera Parrilla" },
+      { when: "De noche", ref: "Antares" },
+      { when: "Trasnoche", ref: "Johnny B Good" }
     ] },
     { id: "gratis", name: "Mendoza gratis", icon: "💸", desc: "Paseos sin pagar entrada.", steps: [
       { when: "Mañana", ref: "Plaza Independencia" },

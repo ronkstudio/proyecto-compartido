@@ -857,5 +857,12 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un teatro inaugurado en 1913, con tres salas para ópera, conciertos y danza.": "1913年に開場した劇場で、オペラ、コンサート、舞踊のための3つのホールがあります。",
 "Sacá la entrada en su web: el valor cambia mucho según la ubicación.": "チケットは公式サイトで。料金は席によって大きく変わります。",
 "Un teatro nacional dedicado a la ópera, conocido también como sala Favart.": "オペラ専門の国立劇場で、サル・ファヴァールとも呼ばれます。",
-"Mirá la programación en su web con anticipación.": "プログラムは早めに公式サイトで確認しましょう。"
+"Mirá la programación en su web con anticipación.": "プログラムは早めに公式サイトで確認しましょう。",
+"El restaurante de Alain Passard, que desde 2025 cocina solo con vegetales: verduras, frutas, hierbas y flores de sus propias huertas.": "アラン・パッサールのレストラン。2025年からは自家菜園の野菜、果物、ハーブ、花など、植物だけで料理しています。",
+"Una de las grandes mesas de París. Además de vegetales, usa miel de sus propias colmenas.": "パリを代表する名店のひとつ。植物のほか、自家養蜂のはちみつも使っています。",
+"Los sábados y domingos, de mediados de septiembre a fin de abril, venden ostras en la puerta.": "9月中旬から4月末までの土曜と日曜は、店先で牡蠣を売っています。",
+"Un local chiquito de comida kurda: estiran el pan a mano, lo cocinan a la vista y lo enrollan con carne a la parrilla, verduras y hierbas.": "小さなクルド料理の店。生地を手で伸ばして目の前で焼き、グリルした肉と野菜、ハーブを巻いてくれます。",
+"Al mediodía suele haber fila. Probá también el lahmacun, una masa finita con carne picada.": "お昼どきはたいてい行列ができます。ひき肉をのせた薄い生地のラフマジュンもおすすめ。",
+"Un bistró de barrio a pasos de la Plaza Vendôme, famoso por sus sándwiches de jamón al hueso y productos del Aveyron, para llevar o comer en la barra.": "ヴァンドーム広場のすぐ近くにある下町のビストロ。骨付きハムのサンドイッチとアヴェロン地方の食材で有名で、持ち帰りもカウンターでも。",
+"Los sándwiches se piden en el mostrador, sin reserva. Cierra los domingos.": "サンドイッチはカウンターで注文、予約は不要。日曜定休。"
 });

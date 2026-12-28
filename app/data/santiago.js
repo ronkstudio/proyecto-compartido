@@ -46,7 +46,7 @@ window.CITY_DATA.santiago = {
       { when: "Mediodía", ref: "Mercado Central" },
       { when: "Tarde", ref: "Cerro Santa Lucía" },
       { when: "Atardecer", ref: "Funicular de Santiago" },
-      { when: "Noche", ref: "Barrio Bellavista" }
+      { when: "De noche", ref: "Barrio Bellavista" }
     ] },
     { id: "3-dias", name: "3 días clásicos", icon: "🗓️", desc: "El recorrido completo para una primera visita.", steps: [
       { when: "Día 1 · mañana", ref: "Palacio de La Moneda" },
@@ -57,6 +57,19 @@ window.CITY_DATA.santiago = {
       { when: "Día 2 · atardecer", ref: "Gran Torre Santiago" },
       { when: "Día 3 · mañana", ref: "Valparaíso" },
       { when: "Día 3 · tarde", ref: "Viña del Mar" }
+    ] },
+    { id: "lluvia", name: "Día de lluvia", icon: "🌧️", desc: "Todo bajo techo.", steps: [
+      { when: "Mañana", ref: "Museo Chileno de Arte Precolombino" },
+      { when: "Mediodía", ref: "Mercado Central" },
+      { when: "Tarde", ref: "Museo de la Memoria y los Derechos Humanos" },
+      { when: "Tarde", ref: "Costanera Center" },
+      { when: "De noche", ref: "Teatro Municipal de Santiago" }
+    ] },
+    { id: "salir-de-noche", name: "Salir de noche", icon: "🌙", desc: "Atardecer, cena y salida.", steps: [
+      { when: "Atardecer", ref: "Cerro Santa Lucía" },
+      { when: "De noche", ref: "Galindo" },
+      { when: "De noche", ref: "Azotea Matilde" },
+      { when: "Trasnoche", ref: "Maestra Vida" }
     ] },
     { id: "gratis", name: "Santiago gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Museo de la Memoria y los Derechos Humanos" },

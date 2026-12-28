@@ -44,7 +44,7 @@ window.CITY_DATA.cdmx = {
       { when: "Mediodía", ref: "Templo Mayor" },
       { when: "Tarde", ref: "Palacio de Bellas Artes" },
       { when: "Atardecer", ref: "Torre Latinoamericana" },
-      { when: "Noche", ref: "Plaza Garibaldi" }
+      { when: "De noche", ref: "Plaza Garibaldi" }
     ] },
     { id: "3-dias", name: "3 días clásicos", icon: "🗓️", desc: "El recorrido completo para una primera visita.", steps: [
       { when: "Día 1 · mañana", ref: "Zócalo" },
@@ -56,11 +56,24 @@ window.CITY_DATA.cdmx = {
       { when: "Día 3 · tarde", ref: "Castillo de Chapultepec" },
       { when: "Día 3 · noche", ref: "Plaza Garibaldi" }
     ] },
+    { id: "lluvia", name: "Día de lluvia", icon: "🌧️", desc: "Todo bajo techo.", steps: [
+      { when: "Mañana", ref: "Museo Nacional de Antropología" },
+      { when: "Mediodía", ref: "Mercado de Medellín" },
+      { when: "Tarde", ref: "Palacio de Bellas Artes" },
+      { when: "Tarde", ref: "Antiguo Colegio de San Ildefonso" },
+      { when: "De noche", ref: "Arena México" }
+    ] },
+    { id: "salir-de-noche", name: "Salir de noche", icon: "🌙", desc: "Atardecer, cena y salida.", steps: [
+      { when: "Atardecer", ref: "Palacio de Bellas Artes" },
+      { when: "De noche", ref: "Café de Tacuba" },
+      { when: "De noche", ref: "Cantina La Ópera" },
+      { when: "Trasnoche", ref: "Plaza Garibaldi" }
+    ] },
     { id: "gratis", name: "Ciudad de México gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Catedral Metropolitana" },
       { when: "Mediodía", ref: "Alameda Central" },
       { when: "Tarde", ref: "Museo Soumaya Plaza Carso" },
-      { when: "Noche", ref: "La Condesa" }
+      { when: "De noche", ref: "La Condesa" }
     ] },
     { id: "chicos", name: "Con chicos", icon: "🧒", desc: "Un día pensado para chicos.", steps: [
       { when: "Mañana", ref: "Zoológico de Chapultepec" },

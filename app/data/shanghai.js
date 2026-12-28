@@ -53,7 +53,7 @@ window.CITY_DATA.shanghai = {
       { when: "Mediodía", ref: "Nanxiang Steamed Bun Restaurant" },
       { when: "Tarde", ref: "Calle Nanjing" },
       { when: "Atardecer", ref: "El Bund (Waitan)" },
-      { when: "Noche", ref: "Crucero por el río Huangpu" }
+      { when: "De noche", ref: "Crucero por el río Huangpu" }
     ] },
     { id: "3-dias", name: "3 días clásicos", icon: "🗓️", desc: "El recorrido completo para una primera visita.", steps: [
       { when: "Día 1 · mañana", ref: "Jardín Yu (Yuyuan)" },
@@ -73,7 +73,20 @@ window.CITY_DATA.shanghai = {
       { when: "Mediodía", ref: "Di Shui Dong" },
       { when: "Tarde", ref: "Edificio Wukang", note: "La foto desde la esquina." },
       { when: "Atardecer", ref: "Xintiandi" },
-      { when: "Noche", ref: "Speak Low" }
+      { when: "De noche", ref: "Speak Low" }
+    ] },
+    { id: "lluvia", name: "Día de lluvia", icon: "🌧️", desc: "Todo bajo techo.", steps: [
+      { when: "Mañana", ref: "Museo de Shanghái" },
+      { when: "Mediodía", ref: "Nanxiang Steamed Bun Restaurant" },
+      { when: "Tarde", ref: "Museo de Arte de China" },
+      { when: "Tarde", ref: "Torre de Shanghái" },
+      { when: "De noche", ref: "Show de acrobacia del Shanghai Centre" }
+    ] },
+    { id: "salir-de-noche", name: "Salir de noche", icon: "🌙", desc: "Atardecer, cena y salida.", steps: [
+      { when: "Atardecer", ref: "Parque Fuxing" },
+      { when: "De noche", ref: "Da Dong" },
+      { when: "De noche", ref: "Speak Low" },
+      { when: "Trasnoche", ref: "JZ Club" }
     ] },
     { id: "gratis", name: "Shanghái gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Parque del Pueblo" },
@@ -81,13 +94,13 @@ window.CITY_DATA.shanghai = {
       { when: "Mediodía", ref: "Calle Nanjing" },
       { when: "Tarde", ref: "Distrito de arte M50" },
       { when: "Atardecer", ref: "Pasarela circular de Lujiazui" },
-      { when: "Noche", ref: "Luces del Bund de noche" }
+      { when: "De noche", ref: "Luces del Bund de noche" }
     ] },
     { id: "chicos", name: "Con chicos", icon: "🧒", desc: "Un día pensado para chicos.", steps: [
       { when: "Mañana", ref: "Museo de Historia Natural de Shanghái" },
       { when: "Mediodía", ref: "Acuario Oceánico de Shanghái" },
       { when: "Tarde", ref: "Museo de Ciencia y Tecnología de Shanghái" },
-      { when: "Noche", ref: "Circo Mundo de Shanghái", note: "Acrobacias." }
+      { when: "De noche", ref: "Circo Mundo de Shanghái", note: "Acrobacias." }
     ] }
   ],
 

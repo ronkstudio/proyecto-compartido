@@ -47,7 +47,7 @@ window.CITY_DATA.orlando = {
       { when: "Mañana", ref: "Universal Studios Florida" },
       { when: "Mediodía", ref: "Universal CityWalk" },
       { when: "Tarde", ref: "Universal Islands of Adventure" },
-      { when: "Noche", ref: "Disney Springs" }
+      { when: "De noche", ref: "Disney Springs" }
     ] },
     { id: "3-dias", name: "3 días clásicos", icon: "🗓️", desc: "El recorrido completo para una primera visita.", steps: [
       { when: "Día 1 · todo el día", ref: "Magic Kingdom" },
@@ -66,18 +66,30 @@ window.CITY_DATA.orlando = {
       { when: "Tarde", ref: "Harry P. Leu Gardens" },
       { when: "Atardecer", ref: "Lake Eola Park" }
     ] },
+    { id: "lluvia", name: "Día de lluvia", icon: "🌧️", desc: "Todo bajo techo.", steps: [
+      { when: "Mañana", ref: "Orlando Science Center" },
+      { when: "Mediodía", ref: "East End Market" },
+      { when: "Tarde", ref: "SEA LIFE Orlando Aquarium" },
+      { when: "De noche", ref: "Disney Springs" }
+    ] },
+    { id: "salir-de-noche", name: "Salir de noche", icon: "🌙", desc: "Atardecer, cena y salida.", steps: [
+      { when: "Atardecer", ref: "Disney Springs" },
+      { when: "De noche", ref: "Chef Art Smith's Homecomin'" },
+      { when: "De noche", ref: "Jock Lindsey's Hangar Bar" },
+      { when: "Trasnoche", ref: "House of Blues" }
+    ] },
     { id: "gratis", name: "Orlando gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Park Avenue de Winter Park" },
       { when: "Mediodía", ref: "Kraft Azalea Garden" },
       { when: "Tarde", ref: "Lake Eola Park" },
       { when: "Atardecer", ref: "Hoteles de Disney en monorriel" },
-      { when: "Noche", ref: "Disney's BoardWalk" }
+      { when: "De noche", ref: "Disney's BoardWalk" }
     ] },
     { id: "chicos", name: "Con chicos", icon: "🧒", desc: "Un día pensado para chicos.", steps: [
       { when: "Mañana", ref: "Gatorland" },
       { when: "Mediodía", ref: "Kelly's Homemade Ice Cream" },
       { when: "Tarde", ref: "Orlando Science Center" },
-      { when: "Noche", ref: "Medieval Times" }
+      { when: "De noche", ref: "Medieval Times" }
     ] }
   ],
 

@@ -49,7 +49,7 @@ window.CITY_DATA.cusco = {
       { when: "Mediodía", ref: "Plaza de Armas del Cusco" },
       { when: "Tarde", ref: "Sacsayhuamán" },
       { when: "Atardecer", ref: "Cristo Blanco" },
-      { when: "Noche", ref: "Calle Hatun Rumiyoc y la piedra de los doce ángulos" }
+      { when: "De noche", ref: "Calle Hatun Rumiyoc y la piedra de los doce ángulos" }
     ] },
     { id: "3-dias", name: "3 días clásicos", icon: "🗓️", desc: "El recorrido completo para una primera visita.", steps: [
       { when: "Día 1 · mañana", ref: "Plaza de Armas del Cusco" },
@@ -59,6 +59,19 @@ window.CITY_DATA.cusco = {
       { when: "Día 2 · tarde", ref: "Ruinas de Ollantaytambo" },
       { when: "Día 3 · mañana", ref: "Machu Picchu" },
       { when: "Día 3 · tarde", ref: "Machu Picchu Pueblo (Aguas Calientes)" }
+    ] },
+    { id: "lluvia", name: "Día de lluvia", icon: "🌧️", desc: "Todo bajo techo.", steps: [
+      { when: "Mañana", ref: "Qoricancha y Santo Domingo" },
+      { when: "Mediodía", ref: "Puestos del mercado de San Pedro" },
+      { when: "Tarde", ref: "Museo de Arte Precolombino" },
+      { when: "Tarde", ref: "Catedral del Cusco" },
+      { when: "De noche", ref: "Centro Qosqo de Arte Nativo" }
+    ] },
+    { id: "salir-de-noche", name: "Salir de noche", icon: "🌙", desc: "Atardecer, cena y salida.", steps: [
+      { when: "Atardecer", ref: "Mirador de San Blas" },
+      { when: "De noche", ref: "Pachapapa" },
+      { when: "De noche", ref: "Limbus Restobar" },
+      { when: "Trasnoche", ref: "Ukukus" }
     ] },
     { id: "gratis", name: "Cusco gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Plaza de Armas del Cusco" },

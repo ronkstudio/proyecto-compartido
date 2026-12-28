@@ -857,5 +857,12 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un teatro inaugurado en 1913, con tres salas para ópera, conciertos y danza.": "Un théâtre inauguré en 1913, avec trois salles pour l'opéra, les concerts et la danse.",
 "Sacá la entrada en su web: el valor cambia mucho según la ubicación.": "Prenez votre billet sur son site : le tarif varie beaucoup selon la place.",
 "Un teatro nacional dedicado a la ópera, conocido también como sala Favart.": "Un théâtre national consacré à l'opéra, aussi appelé salle Favart.",
-"Mirá la programación en su web con anticipación.": "Consultez la programmation sur son site à l'avance."
+"Mirá la programación en su web con anticipación.": "Consultez la programmation sur son site à l'avance.",
+"El restaurante de Alain Passard, que desde 2025 cocina solo con vegetales: verduras, frutas, hierbas y flores de sus propias huertas.": "Le restaurant d'Alain Passard, qui depuis 2025 ne cuisine que le végétal : légumes, fruits, herbes et fleurs de ses propres potagers.",
+"Una de las grandes mesas de París. Además de vegetales, usa miel de sus propias colmenas.": "L'une des grandes tables de Paris. En plus du végétal, il utilise le miel de ses propres ruches.",
+"Los sábados y domingos, de mediados de septiembre a fin de abril, venden ostras en la puerta.": "Les samedis et dimanches, de mi-septembre à fin avril, on vend des huîtres devant la porte.",
+"Un local chiquito de comida kurda: estiran el pan a mano, lo cocinan a la vista y lo enrollan con carne a la parrilla, verduras y hierbas.": "Une toute petite adresse kurde : le pain est étiré à la main, cuit sous vos yeux et roulé avec de la viande grillée, des légumes et des herbes.",
+"Al mediodía suele haber fila. Probá también el lahmacun, una masa finita con carne picada.": "Il y a souvent la queue à midi. Goûtez aussi le lahmacun, une pâte très fine à la viande hachée.",
+"Un bistró de barrio a pasos de la Plaza Vendôme, famoso por sus sándwiches de jamón al hueso y productos del Aveyron, para llevar o comer en la barra.": "Un bistrot de quartier à deux pas de la place Vendôme, réputé pour ses sandwichs au jambon sur l'os et ses produits de l'Aveyron, à emporter ou à manger au comptoir.",
+"Los sándwiches se piden en el mostrador, sin reserva. Cierra los domingos.": "Les sandwichs se commandent au comptoir, sans réservation. Fermé le dimanche."
 });

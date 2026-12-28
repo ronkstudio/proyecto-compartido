@@ -42,7 +42,7 @@ window.CITY_DATA.sanpablo = {
       { when: "Mañana", ref: "MASP" },
       { when: "Mediodía", ref: "Mercado Municipal (Mercadão)" },
       { when: "Tarde", ref: "Parque Ibirapuera" },
-      { when: "Noche", ref: "Beco do Batman" }
+      { when: "De noche", ref: "Beco do Batman" }
     ] },
     { id: "3-dias", name: "3 días clásicos", icon: "🗓️", desc: "El recorrido completo para una primera visita.", steps: [
       { when: "Día 1 · mañana", ref: "MASP" },
@@ -52,6 +52,19 @@ window.CITY_DATA.sanpablo = {
       { when: "Día 2 · tarde", ref: "Theatro Municipal" },
       { when: "Día 3 · mañana", ref: "Parque Ibirapuera" },
       { when: "Día 3 · tarde", ref: "Beco do Batman" }
+    ] },
+    { id: "lluvia", name: "Día de lluvia", icon: "🌧️", desc: "Todo bajo techo.", steps: [
+      { when: "Mañana", ref: "MASP" },
+      { when: "Mañana", ref: "Museu do Futebol (Pacaembu)" },
+      { when: "Mediodía", ref: "Mercado Municipal (Mercadão)" },
+      { when: "Tarde", ref: "Pinacoteca do Estado" },
+      { when: "De noche", ref: "Sala São Paulo" }
+    ] },
+    { id: "salir-de-noche", name: "Salir de noche", icon: "🌙", desc: "Atardecer, cena y salida.", steps: [
+      { when: "Atardecer", ref: "Beco do Batman" },
+      { when: "De noche", ref: "Tan Tan" },
+      { when: "De noche", ref: "Guilhotina Bar" },
+      { when: "Trasnoche", ref: "Vila Madalena de noche" }
     ] },
     { id: "gratis", name: "San Pablo gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Parque Ibirapuera" },
