@@ -860,5 +860,9 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Mirá la programación en su web con anticipación.": "请提前在官网查看节目单。",
 "El restaurante de Alain Passard, que desde 2025 cocina solo con vegetales: verduras, frutas, hierbas y flores de sus propias huertas.": "阿兰·帕萨尔的餐厅，自2025年起只用植物食材烹饪：自家菜园的蔬菜、水果、香草和花朵。",
 "Una de las grandes mesas de París. Además de vegetales, usa miel de sus propias colmenas.": "巴黎顶级餐厅之一。除了植物食材，也使用自家蜂箱的蜂蜜。",
-"Los sábados y domingos, de mediados de septiembre a fin de abril, venden ostras en la puerta.": "9月中旬至4月底的周六和周日，门口卖生蚝。"
+"Los sábados y domingos, de mediados de septiembre a fin de abril, venden ostras en la puerta.": "9月中旬至4月底的周六和周日，门口卖生蚝。",
+"Un local chiquito de comida kurda: estiran el pan a mano, lo cocinan a la vista y lo enrollan con carne a la parrilla, verduras y hierbas.": "一家小小的库尔德小馆：现场手工擀饼、当面烤制，再卷上烤肉、蔬菜和香草。",
+"Al mediodía suele haber fila. Probá también el lahmacun, una masa finita con carne picada.": "中午通常要排队。也可以尝尝 lahmacun，一种铺着肉末的薄饼。",
+"Un bistró de barrio a pasos de la Plaza Vendôme, famoso por sus sándwiches de jamón al hueso y productos del Aveyron, para llevar o comer en la barra.": "旺多姆广场旁的街坊小酒馆，以带骨火腿三明治和阿韦龙特产闻名，可外带或在吧台吃。",
+"Los sándwiches se piden en el mostrador, sin reserva. Cierra los domingos.": "三明治在柜台点，不用预订。周日休息。"
 });

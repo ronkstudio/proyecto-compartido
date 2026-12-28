@@ -860,5 +860,9 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Mirá la programación en su web con anticipación.": "Veja a programação no site com antecedência.",
 "El restaurante de Alain Passard, que desde 2025 cocina solo con vegetales: verduras, frutas, hierbas y flores de sus propias huertas.": "O restaurante de Alain Passard, que desde 2025 cozinha só com vegetais: legumes, frutas, ervas e flores das próprias hortas.",
 "Una de las grandes mesas de París. Además de vegetales, usa miel de sus propias colmenas.": "Uma das grandes mesas de Paris. Além de vegetais, usa mel das próprias colmeias.",
-"Los sábados y domingos, de mediados de septiembre a fin de abril, venden ostras en la puerta.": "Aos sábados e domingos, de meados de setembro ao fim de abril, vendem ostras na porta."
+"Los sábados y domingos, de mediados de septiembre a fin de abril, venden ostras en la puerta.": "Aos sábados e domingos, de meados de setembro ao fim de abril, vendem ostras na porta.",
+"Un local chiquito de comida kurda: estiran el pan a mano, lo cocinan a la vista y lo enrollan con carne a la parrilla, verduras y hierbas.": "Um lugar pequenininho de comida curda: abrem o pão à mão, assam na sua frente e enrolam com carne grelhada, legumes e ervas.",
+"Al mediodía suele haber fila. Probá también el lahmacun, una masa finita con carne picada.": "No almoço costuma ter fila. Experimente também o lahmacun, uma massa fininha com carne moída.",
+"Un bistró de barrio a pasos de la Plaza Vendôme, famoso por sus sándwiches de jamón al hueso y productos del Aveyron, para llevar o comer en la barra.": "Um bistrô de bairro a poucos passos da Place Vendôme, famoso pelos sanduíches de presunto no osso e produtos do Aveyron, para levar ou comer no balcão.",
+"Los sándwiches se piden en el mostrador, sin reserva. Cierra los domingos.": "Os sanduíches são pedidos no balcão, sem reserva. Fecha aos domingos."
 });

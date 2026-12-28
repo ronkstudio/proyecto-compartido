@@ -110,6 +110,8 @@ window.CITY_COORDS.paris = {
   "l-as-du-fallafel": [48.85742, 2.35907],
   "miznon": [48.85715, 2.35895],
   "chez-alain-miam-miam": [48.86229, 2.36200],
+  "urfa-durum": [48.87238, 2.35427],
+  "le-petit-vendome": [48.86879, 2.32971],
   "chez-omar": [48.86333, 2.36139],
   "pho-tai": [48.82213, 2.36139],
   "pink-mamma": [48.88191, 2.33448],
