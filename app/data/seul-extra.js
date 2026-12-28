@@ -113,6 +113,7 @@ window.CITY_EXTRA.seul = {
 
   /* Fotos: se cargan con meterfotos. */
   photos: {
+    "isla-nami": "e/e0/Winter_Sonata_Nami_Island.jpg",
     "itaewon": "b/b6/Itaewon_bar_and_restaurant_street,_March_18,_2016.jpg",
     "parque-del-rio-han-en-yeouido": "!1/10/Yeouido_Han_River_Park_2.jpg",
     "pista-de-hielo-de-lotte-world": "7/7e/Lotte_World_ice_rink.jpg",

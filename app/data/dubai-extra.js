@@ -120,6 +120,7 @@ window.CITY_EXTRA.dubai = {
 
   /* Fotos de Wikimedia Commons con licencia libre (Wikidata P18). */
   photos: {
+    "dubai-mall": "8/85/13_Dubai_Mall_night_view_exterior.jpg",
     "paseo-de-dubai-marina": "e/e5/UAE_Dubai_Marina_img1_asv2018-01.jpg",
     "bus-acuatico-por-dubai-marina": "e/e5/UAE_Dubai_Marina_img1_asv2018-01.jpg",
     "jebel-hafeet": "!5/55/Jabal_hafeet_shahin.jpg",

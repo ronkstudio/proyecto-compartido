@@ -133,6 +133,7 @@ window.CITY_EXTRA.shanghai = {
 
   /* Fotos: de Wikimedia Commons con licencia libre (ver docs/fuentes-shanghai.md). */
   photos: {
+    "j-hotel-shanghai-tower": "1/12/Shanghai_Tower_view_2016_3.jpg",
     "luces-del-bund-de-noche": "e/e4/A_night_at_the_Bund_in_Shanghai.jpg",
     "el-bund-waitan": "e/e0/Promenade_du_Bund.jpg",
     "xintiandi": "!1/16/Xintiandi6.jpg",
