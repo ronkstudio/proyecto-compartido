@@ -45,7 +45,7 @@ window.CITY_DATA.kualalumpur = {
       { when: "Mediodía", ref: "Central Market" },
       { when: "Tarde", ref: "Dataran Merdeka" },
       { when: "Atardecer", ref: "Petronas Towers" },
-      { when: "Noche", ref: "Jalan Alor" }
+      { when: "De noche", ref: "Jalan Alor" }
     ] },
     { id: "3-dias", name: "3 días clásicos", icon: "🗓️", desc: "El recorrido completo para una primera visita.", steps: [
       { when: "Día 1 · mañana", ref: "Petronas Towers" },
@@ -62,18 +62,24 @@ window.CITY_DATA.kualalumpur = {
       { when: "Mediodía", ref: "Central Market Food Court" },
       { when: "Tarde", ref: "Kuala Lumpur City Gallery" },
       { when: "Tarde", ref: "Suria KLCC" },
-      { when: "Noche", ref: "Aquaria KLCC" }
+      { when: "De noche", ref: "Aquaria KLCC" }
+    ] },
+    { id: "salir-de-noche", name: "Salir de noche", icon: "🌙", desc: "Atardecer, cena y salida.", steps: [
+      { when: "Atardecer", ref: "Petronas Towers" },
+      { when: "De noche", ref: "Jalan Alor" },
+      { when: "De noche", ref: "Changkat Bukit Bintang" },
+      { when: "Trasnoche", ref: "Vertigo Banyan Tree" }
     ] },
     { id: "gratis", name: "Kuala Lumpur gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Batu Caves" },
       { when: "Mediodía", ref: "Masjid Negara" },
       { when: "Tarde", ref: "Thean Hou Temple" },
-      { when: "Noche", ref: "Symphony Lake Light and Water Show" }
+      { when: "De noche", ref: "Symphony Lake Light and Water Show" }
     ] },
     { id: "chicos", name: "Con chicos", icon: "🧒", desc: "Un día pensado para chicos.", steps: [
       { when: "Mañana", ref: "Kuala Lumpur Bird Park" },
       { when: "Tarde", ref: "Aquaria KLCC" },
-      { when: "Noche", ref: "KLCC Park" }
+      { when: "De noche", ref: "KLCC Park" }
     ] }
   ],
 

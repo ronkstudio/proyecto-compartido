@@ -46,7 +46,7 @@ window.CITY_DATA.cartagena = {
       { when: "Tarde", ref: "Santuario de San Pedro Claver" },
       { when: "Tarde", ref: "Plaza de Bolívar" },
       { when: "Atardecer", ref: "Café del Mar", note: "El sol cae sobre el mar." },
-      { when: "Noche", ref: "Plaza de la Trinidad" }
+      { when: "De noche", ref: "Plaza de la Trinidad" }
     ] },
     { id: "3-dias", name: "3 días clásicos", icon: "🗓️", desc: "El recorrido completo para una primera visita.", steps: [
       { when: "Día 1 · mañana", ref: "Torre del Reloj" },
@@ -65,14 +65,20 @@ window.CITY_DATA.cartagena = {
       { when: "Mediodía", ref: "La Mulata" },
       { when: "Tarde", ref: "Museo Naval del Caribe" },
       { when: "Tarde", ref: "La Serrezuela" },
-      { when: "Noche", ref: "Teatro Adolfo Mejía" }
+      { when: "De noche", ref: "Teatro Adolfo Mejía" }
+    ] },
+    { id: "salir-de-noche", name: "Salir de noche", icon: "🌙", desc: "Atardecer, cena y salida.", steps: [
+      { when: "Atardecer", ref: "Café del Mar" },
+      { when: "De noche", ref: "Donde Olano" },
+      { when: "De noche", ref: "Plaza de la Trinidad" },
+      { when: "Trasnoche", ref: "Café Havana" }
     ] },
     { id: "gratis", name: "Cartagena gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Parque del Centenario" },
       { when: "Mañana", ref: "Murales de Getsemaní por tu cuenta" },
       { when: "Tarde", ref: "Museo del Oro Zenú" },
       { when: "Atardecer", ref: "Murallas de Cartagena" },
-      { when: "Noche", ref: "Plaza de la Trinidad de noche" }
+      { when: "De noche", ref: "Plaza de la Trinidad de noche" }
     ] },
     { id: "chicos", name: "Con chicos", icon: "🧒", desc: "Un día pensado para chicos.", steps: [
       { when: "Mañana", ref: "Aviario Nacional de Colombia" },

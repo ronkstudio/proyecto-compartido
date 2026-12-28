@@ -63,7 +63,7 @@ window.CITY_DATA.barcelona = {
       { when: "Tarde", ref: "Catedral de Barcelona" },
       { when: "Tarde", ref: "Basílica de Santa Maria del Mar" },
       { when: "Atardecer", ref: "Playa de la Barceloneta" },
-      { when: "Noche", ref: "El Xampanyet", note: "Tapas y cava en el Born." }
+      { when: "De noche", ref: "El Xampanyet", note: "Tapas y cava en el Born." }
     ] },
     { id: "3-dias", name: "3 días clásicos", icon: "🗓️", desc: "El recorrido completo para una primera visita.", steps: [
       { when: "Día 1 · mañana", ref: "Plaça de Catalunya" },
@@ -89,7 +89,13 @@ window.CITY_DATA.barcelona = {
       { when: "Mediodía", ref: "Mercado de Santa Caterina", note: "Almuerzo bajo techo." },
       { when: "Tarde", ref: "Museo Picasso" },
       { when: "Tarde", ref: "Granja M. Viader", note: "Un chocolate caliente." },
-      { when: "Noche", ref: "Palau de la Música Catalana", note: "Un concierto." }
+      { when: "De noche", ref: "Palau de la Música Catalana", note: "Un concierto." }
+    ] },
+    { id: "salir-de-noche", name: "Salir de noche", icon: "🌙", desc: "Atardecer, cena y salida.", steps: [
+      { when: "Atardecer", ref: "Passeig del Born" },
+      { when: "De noche", ref: "Cal Pep" },
+      { when: "De noche", ref: "Palau Dalmases" },
+      { when: "Trasnoche", ref: "Paradiso" }
     ] },
     { id: "gratis", name: "Barcelona gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Pont del Bisbe" },
@@ -99,7 +105,7 @@ window.CITY_DATA.barcelona = {
       { when: "Tarde", ref: "Parc de la Ciutadella" },
       { when: "Tarde", ref: "Playa de la Barceloneta" },
       { when: "Atardecer", ref: "Bunkers del Carmel", note: "La mejor vista, gratis." },
-      { when: "Noche", ref: "Montjuïc: Font Màgica", note: "Solo algunos días: revisá antes." }
+      { when: "De noche", ref: "Montjuïc: Font Màgica", note: "Solo algunos días: revisá antes." }
     ] },
     { id: "chicos", name: "Con chicos", icon: "🧒", desc: "Un día pensado para chicos.", steps: [
       { when: "Mañana", ref: "Aquarium Barcelona" },

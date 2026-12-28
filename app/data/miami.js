@@ -46,7 +46,7 @@ window.CITY_DATA.miami = {
       { when: "Mediodía", ref: "Versailles" },
       { when: "Tarde", ref: "Calle Ocho" },
       { when: "Tarde", ref: "Wynwood y sus murales" },
-      { when: "Noche", ref: "Ocean Drive de noche" }
+      { when: "De noche", ref: "Ocean Drive de noche" }
     ] },
     { id: "3-dias", name: "3 días clásicos", icon: "🗓️", desc: "El recorrido completo para una primera visita.", steps: [
       { when: "Día 1 · mañana", ref: "Distrito Art Déco" },
@@ -73,7 +73,13 @@ window.CITY_DATA.miami = {
       { when: "Mañana", ref: "Museo de Ciencia Frost" },
       { when: "Mediodía", ref: "Versailles" },
       { when: "Tarde", ref: "Bayside Marketplace" },
-      { when: "Noche", ref: "Adrienne Arsht Center" }
+      { when: "De noche", ref: "Adrienne Arsht Center" }
+    ] },
+    { id: "salir-de-noche", name: "Salir de noche", icon: "🌙", desc: "Atardecer, cena y salida.", steps: [
+      { when: "Atardecer", ref: "Calle Ocho" },
+      { when: "De noche", ref: "El Cuban Diner" },
+      { when: "De noche", ref: "Ball & Chain" },
+      { when: "Trasnoche", ref: "Café La Trova" }
     ] },
     { id: "gratis", name: "Miami gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Recorrido art déco por tu cuenta" },
@@ -81,7 +87,7 @@ window.CITY_DATA.miami = {
       { when: "Tarde", ref: "Parque del Dominó" },
       { when: "Tarde", ref: "Wynwood y sus murales" },
       { when: "Atardecer", ref: "South Pointe Park" },
-      { when: "Noche", ref: "Lincoln Road de noche" }
+      { when: "De noche", ref: "Lincoln Road de noche" }
     ] },
     { id: "chicos", name: "Con chicos", icon: "🧒", desc: "Un día pensado para chicos.", steps: [
       { when: "Mañana", ref: "Museo de Ciencia Frost" },

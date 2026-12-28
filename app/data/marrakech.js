@@ -45,7 +45,7 @@ window.CITY_DATA.marrakech = {
       { when: "Tarde", ref: "Palacio de la Bahía" },
       { when: "Tarde", ref: "Zocos de la medina" },
       { when: "Atardecer", ref: "Mezquita Kutubía" },
-      { when: "Noche", ref: "Plaza Yamaa el Fna" }
+      { when: "De noche", ref: "Plaza Yamaa el Fna" }
     ] },
     { id: "3-dias", name: "3 días clásicos", icon: "🗓️", desc: "El recorrido completo para una primera visita.", steps: [
       { when: "Día 1 · mañana", ref: "Mezquita Kutubía" },
@@ -65,7 +65,13 @@ window.CITY_DATA.marrakech = {
       { when: "Mediodía", ref: "Café des Épices" },
       { when: "Tarde", ref: "Museo de Marrakech" },
       { when: "Tarde", ref: "Maison de la Photographie" },
-      { when: "Noche", ref: "Hammam Nilo" }
+      { when: "De noche", ref: "Hammam Nilo" }
+    ] },
+    { id: "salir-de-noche", name: "Salir de noche", icon: "🌙", desc: "Atardecer, cena y salida.", steps: [
+      { when: "Atardecer", ref: "Plaza Yamaa el Fna" },
+      { when: "De noche", ref: "Puestos de Yamaa el Fna" },
+      { when: "De noche", ref: "Le Salama" },
+      { when: "Trasnoche", ref: "Comptoir Darna" }
     ] },
     { id: "gratis", name: "Marrakech gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Zocos de la medina" },

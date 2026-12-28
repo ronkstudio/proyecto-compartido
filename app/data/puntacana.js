@@ -44,7 +44,7 @@ window.CITY_DATA.puntacana = {
       { when: "Mañana", ref: "Reserva Ecológica Ojos Indígenas" },
       { when: "Mediodía", ref: "Playa Blanca (Punta Cana)" },
       { when: "Tarde", ref: "Playa El Cortecito" },
-      { when: "Noche", ref: "Coco Bongo Punta Cana" }
+      { when: "De noche", ref: "Coco Bongo Punta Cana" }
     ] },
     { id: "3-dias", name: "3 días clásicos", icon: "🗓️", desc: "Tres días de playa, isla y pueblos de la costa.", steps: [
       { when: "Día 1 · mañana", ref: "Reserva Ecológica Ojos Indígenas" },
@@ -53,6 +53,12 @@ window.CITY_DATA.puntacana = {
       { when: "Día 2", ref: "Isla Saona" },
       { when: "Día 3 · mañana", ref: "Altos de Chavón" },
       { when: "Día 3 · tarde", ref: "Playa Macao" }
+    ] },
+    { id: "salir-de-noche", name: "Salir de noche", icon: "🌙", desc: "Atardecer, cena y salida.", steps: [
+      { when: "Atardecer", ref: "Playa El Cortecito" },
+      { when: "De noche", ref: "Jellyfish Restaurant" },
+      { when: "De noche", ref: "Soles Beach Club" },
+      { when: "Trasnoche", ref: "Coco Bongo Punta Cana" }
     ] },
     { id: "gratis", name: "Punta Cana gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Playa Macao" },
@@ -68,7 +74,7 @@ window.CITY_DATA.puntacana = {
     { id: "lluvia", name: "Día de lluvia", icon: "🌧️", desc: "Planes bajo techo.", steps: [
       { when: "Mañana", ref: "Cueva de las Maravillas" },
       { when: "Tarde", ref: "Caribbean Cinemas Bávaro" },
-      { when: "Noche", ref: "Casino Bávaro" }
+      { when: "De noche", ref: "Casino Bávaro" }
     ] }
   ],
 

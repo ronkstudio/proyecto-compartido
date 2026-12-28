@@ -56,8 +56,8 @@ window.CITY_DATA.tokio = {
       { when: "Tarde", ref: "Meiji Jingu" },
       { when: "Tarde", ref: "Takeshita Street" },
       { when: "Atardecer", ref: "Shibuya Sky", note: "Comprá la entrada antes." },
-      { when: "Noche", ref: "Shibuya Crossing" },
-      { when: "Noche", ref: "Omoide Yokocho", note: "Yakitori bajo las vías." }
+      { when: "De noche", ref: "Shibuya Crossing" },
+      { when: "De noche", ref: "Omoide Yokocho", note: "Yakitori bajo las vías." }
     ] },
     { id: "3-dias", name: "3 días clásicos", icon: "🗓️", desc: "El recorrido completo para una primera visita.", steps: [
       { when: "Día 1 · mañana", ref: "Senso-ji" },
@@ -80,7 +80,13 @@ window.CITY_DATA.tokio = {
       { when: "Mediodía", ref: "Tokyo Ramen Street" },
       { when: "Tarde", ref: "teamLab Borderless" },
       { when: "Tarde", ref: "Isetan Shinjuku", note: "El subsuelo de comida." },
-      { when: "Noche", ref: "Thermae-Yu", note: "Un baño termal para cerrar el día." }
+      { when: "De noche", ref: "Thermae-Yu", note: "Un baño termal para cerrar el día." }
+    ] },
+    { id: "salir-de-noche", name: "Salir de noche", icon: "🌙", desc: "Atardecer, cena y salida.", steps: [
+      { when: "Atardecer", ref: "Tokyo Metropolitan Government Building" },
+      { when: "De noche", ref: "Omoide Yokocho" },
+      { when: "De noche", ref: "Shinjuku Pit Inn" },
+      { when: "Trasnoche", ref: "Golden Gai" }
     ] },
     { id: "gratis", name: "Tokio gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Palacio Imperial", note: "Los Jardines del Este." },
@@ -95,7 +101,7 @@ window.CITY_DATA.tokio = {
       { when: "Mediodía", ref: "Unicorn Gundam" },
       { when: "Tarde", ref: "teamLab Planets" },
       { when: "Tarde", ref: "Pokémon Center Mega Tokyo" },
-      { when: "Noche", ref: "Sunshine Aquarium" }
+      { when: "De noche", ref: "Sunshine Aquarium" }
     ] }
   ],
 

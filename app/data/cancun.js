@@ -42,7 +42,7 @@ window.CITY_DATA.cancun = {
       { when: "Mediodía", ref: "Playa Delfines" },
       { when: "Tarde", ref: "Museo Maya de Cancún y San Miguelito" },
       { when: "Atardecer", ref: "Lorenzillo's" },
-      { when: "Noche", ref: "Coco Bongo" }
+      { when: "De noche", ref: "Coco Bongo" }
     ] },
     { id: "3-dias", name: "3 días clásicos", icon: "🗓️", desc: "Tres días de playa, ruinas mayas e isla.", steps: [
       { when: "Día 1 · mañana", ref: "Playa Delfines" },
@@ -57,13 +57,19 @@ window.CITY_DATA.cancun = {
       { when: "Mañana", ref: "Museo Maya de Cancún y San Miguelito" },
       { when: "Mediodía", ref: "La Isla Shopping Village" },
       { when: "Tarde", ref: "Acuario interactivo de Cancún" },
-      { when: "Noche", ref: "Coco Bongo" }
+      { when: "De noche", ref: "Coco Bongo" }
+    ] },
+    { id: "salir-de-noche", name: "Salir de noche", icon: "🌙", desc: "Atardecer, cena y salida.", steps: [
+      { when: "Atardecer", ref: "Faro de Punta Cancún" },
+      { when: "De noche", ref: "Lorenzillo's" },
+      { when: "De noche", ref: "Señor Frog's" },
+      { when: "Trasnoche", ref: "Coco Bongo" }
     ] },
     { id: "gratis", name: "Cancún gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Playa Delfines" },
       { when: "Mediodía", ref: "Mercado 28" },
       { when: "Tarde", ref: "Faro de Punta Cancún" },
-      { when: "Noche", ref: "Parque de las Palapas" }
+      { when: "De noche", ref: "Parque de las Palapas" }
     ] },
     { id: "chicos", name: "Con chicos", icon: "🧒", desc: "Un día pensado para chicos.", steps: [
       { when: "Mañana", ref: "Acuario interactivo de Cancún" },

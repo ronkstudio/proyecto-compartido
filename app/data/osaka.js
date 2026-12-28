@@ -45,7 +45,7 @@ window.CITY_DATA.osaka = {
       { when: "Mediodía", ref: "Mercado Kuromon" },
       { when: "Tarde", ref: "Calle Shinsaibashi-suji" },
       { when: "Atardecer", ref: "Edificio Umeda Sky" },
-      { when: "Noche", ref: "Dotonbori" }
+      { when: "De noche", ref: "Dotonbori" }
     ] },
     { id: "3-dias", name: "3 días clásicos", icon: "🗓️", desc: "El recorrido completo para una primera visita.", steps: [
       { when: "Día 1 · mañana", ref: "Castillo de Osaka" },
@@ -62,7 +62,13 @@ window.CITY_DATA.osaka = {
       { when: "Mediodía", ref: "Mercado Kuromon" },
       { when: "Tarde", ref: "Museo de Historia de Osaka" },
       { when: "Tarde", ref: "Edificio Umeda Sky" },
-      { when: "Noche", ref: "Teatro Dotonbori Zaza" }
+      { when: "De noche", ref: "Teatro Dotonbori Zaza" }
+    ] },
+    { id: "salir-de-noche", name: "Salir de noche", icon: "🌙", desc: "Atardecer, cena y salida.", steps: [
+      { when: "Atardecer", ref: "Dotonbori" },
+      { when: "De noche", ref: "Okonomiyaki Ajinoya" },
+      { when: "De noche", ref: "Hozenji Yokocho" },
+      { when: "Trasnoche", ref: "Uranamba Torame Yokocho" }
     ] },
     { id: "gratis", name: "Osaka gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Mercado Kuromon" },
@@ -73,7 +79,7 @@ window.CITY_DATA.osaka = {
     { id: "chicos", name: "Con chicos", icon: "🧒", desc: "Un día pensado para chicos.", steps: [
       { when: "Mañana", ref: "Kaiyukan, el acuario de Osaka" },
       { when: "Tarde", ref: "Noria de Tempozan" },
-      { when: "Noche", ref: "Dotonbori" }
+      { when: "De noche", ref: "Dotonbori" }
     ] }
   ],
 

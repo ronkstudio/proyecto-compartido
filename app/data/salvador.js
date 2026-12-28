@@ -46,7 +46,7 @@ window.CITY_DATA.salvador = {
       { when: "Tarde", ref: "Elevador Lacerda", note: "Para bajar a la ciudad baja sin riesgos." },
       { when: "Tarde", ref: "Mercado Modelo", note: "Artesanías y recuerdos junto al puerto." },
       { when: "Atardecer", ref: "Farol da Barra", note: "El mejor lugar para ver el atardecer." },
-      { when: "Noche", ref: "Casa do Olodum", note: "Música bahiana para cerrar el día." }
+      { when: "De noche", ref: "Casa do Olodum", note: "Música bahiana para cerrar el día." }
     ] },
     { id: "3-dias", name: "3 días clásicos", icon: "🗓️", desc: "El recorrido completo para una primera visita.", steps: [
       { when: "Día 1 · mañana", ref: "Largo do Pelourinho" },
@@ -64,7 +64,12 @@ window.CITY_DATA.salvador = {
       { when: "Mañana", ref: "Museu Afro-Brasileiro" },
       { when: "Mañana", ref: "Casa do Carnaval da Bahia" },
       { when: "Mediodía", ref: "Mercado Modelo" },
-      { when: "Noche", ref: "Teatro Castro Alves" }
+      { when: "De noche", ref: "Teatro Castro Alves" }
+    ] },
+    { id: "salir-de-noche", name: "Salir de noche", icon: "🌙", desc: "Atardecer, cena y salida.", steps: [
+      { when: "Atardecer", ref: "Farol da Barra" },
+      { when: "De noche", ref: "Yemanjá" },
+      { when: "Trasnoche", ref: "Groove Bar" }
     ] },
     { id: "gratis", name: "Salvador gratis", icon: "💸", desc: "Plazas, playas y miradores sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Largo do Pelourinho" },
