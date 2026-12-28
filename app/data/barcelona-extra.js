@@ -174,6 +174,14 @@ window.CITY_EXTRA.barcelona = {
   /* Fotos (tarjeta #195): foto principal de cada lugar en Wikidata, de Wikimedia Commons con licencia libre,
      aceptada solo si el elemento de Wikidata está a menos de 1,5 km del lugar (15 km las excursiones). Revisadas el 18/11/2026; se sacaron 8 que mostraban otra cosa o no estaban claras. */
   photos: {
+    "parlament-de-catalunya-visita-guiada": "3/31/WLM14ES_-_Parlament_de_Catalunya,_Parc_de_la_Ciutadella,_Barcelona_-1690_-_MARIA_ROSA_FERRE.jpg",
+    "placa-de-la-vila-de-gracia": "3/3d/Barcelona_Gràcia_093_(8277950946).jpg",
+    "rambla-del-raval": "c/c2/543_Rambla_del_Raval_(Barcelona),_des_del_c._Hospital.jpg",
+    "passeig-del-born": "c/cb/Barcelona_Part_Deux_-_69_(3466084959).jpg",
+    "vic": "4/4b/Vic_panoràmica.jpg",
+    "rupit": "d/d0/Vista_Rupit.jpg",
+    "tossa-de-mar-vila-vella": "0/0b/Recinte_emmurallat_i_Castell_de_Tossa_(Tossa_de_Mar)_-_3.jpg",
+    "mercat-dominical-de-sant-antoni": "8/80/524_Mercat_del_llibre_dominical_de_Sant_Antoni_(Barcelona).jpg",
     "granja-la-pallaresa": "7/7d/Carrer_Petritxol_-_Granja_La_Pallaresa.JPG",
     "harlem-jazz-club": "5/5b/325_Harlem_Jazz_Club,_c._Comtessa_de_Sobradiel_8_(Barcelona),_portals_decorats.jpg",
     "opium-barcelona": "a/ac/Discoteca_Opium_Barcelona.jpg",

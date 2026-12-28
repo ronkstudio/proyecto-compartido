@@ -148,6 +148,9 @@ window.CITY_EXTRA.bogota = {
 
   /* Fotos: de Wikimedia Commons con licencia libre (ver docs/fuentes-bogota.md). */
   photos: {
+    "tunja": "d/dc/Tunja_centro_historico7.jpg",
+    "raquira": "0/09/Plaza_principal_e_iglesia_de_Ráquira_(Boyacá).jpg",
+    "puente-de-boyaca": "3/35/Puente_Boyaca_Nov_09_2005.jpg",
     "artesanias-de-colombia": "c/c9/Casa_Artesanías_de_Colombia.JPG",
     "tour-de-grafiti": "0/06/Bogotá_barrio_Las_Aguas_-_Grafiti.jpg",
     "free-tour-por-la-candelaria": "3/31/Bogotá,_La_Candelaria,_2023-06_CN-01.jpg",

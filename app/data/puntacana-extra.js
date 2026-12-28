@@ -25,7 +25,7 @@ window.CITY_EXTRA.puntacana = {
     3: ["playa-cabeza-de-toro", "playa-el-cortecito", "playa-macao", "marinarium", "isla-saona", "captain-cook-restaurant",
       "coco-bongo-punta-cana", "imagine-punta-cana", "reserva-ecologica-ojos-indigenas", "zona-colonial-de-santo-domingo",
       "altos-de-chavon", "corales-golf-course"],
-    1: ["outback-steakhouse", "hard-rock-cafe-punta-cana", "pizza-hut-punta-cana-village", "starbucks-punta-cana-village"]
+    1: ["pizza-hut-punta-cana-village", "starbucks-punta-cana-village"]
   },
   awards: {
   },
@@ -140,6 +140,14 @@ window.CITY_EXTRA.puntacana = {
     "Terminales": [["Aeropuerto Internacional de Punta Cana", 18.5706, -68.3665]]
   },
   photos: {
+    "playa-el-cortecito": "c/ca/Bavaro_Beach_045.jpg",
+    "isla-catalina": "e/e9/Dominicana-Isla_Catalina2.jpg",
+    "bayahibe": "7/79/Atardecer_bayahibe.jpg",
+    "zona-colonial-de-santo-domingo": "3/35/Aerial_view_Ciudad_Colonial_Santo_Domingo_09_2019_0067.jpg",
+    "anfiteatro-de-altos-de-chavon": "e/ec/Dominicana-Altos_de_Chavon.jpg",
+    "isla-saona": "e/eb/Saona-playa.JPG",
+    "boca-de-yuma": "f/fa/Boca_de_Yuma_-_Harbour.JPG",
+    "playa-cabeza-de-toro": "6/69/PLAYA_CABEZA_DE_TORO-PUNTA_CANA._-_panoramio.jpg",
     "playa-arena-gorda": "2/2a/Playa_arena_gorda_La_Sabana_Vargas_2.JPG",
     "playa-macao": "7/7c/Playa_Macao_Dominican_Republic.jpg",
     "basilica-de-nuestra-senora-de-la-altagracia-higuey": "e/e3/BasílicaHigüey.jpg",
