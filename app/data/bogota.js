@@ -83,6 +83,12 @@ window.CITY_DATA.bogota = {
       { when: "De noche", ref: "Black Bear" },
       { when: "Trasnoche", ref: "Galería Café Libro" }
     ] },
+    { id: "dia-gastronomico", name: "Día gastronómico", icon: "🍽️", desc: "Un día para comer lo más típico.", steps: [
+      { when: "Mañana", ref: "La Puerta Falsa" },
+      { when: "Mediodía", ref: "Plaza de Mercado La Perseverancia" },
+      { when: "Tarde", ref: "Pastelería Florida" },
+      { when: "De noche", ref: "Andrés D.C." }
+    ] },
     { id: "gratis", name: "Bogotá gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Ciclovía", note: "Domingos y festivos." },
       { when: "Mediodía", ref: "Museo Botero", note: "Siempre gratis." },

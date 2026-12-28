@@ -72,6 +72,12 @@ window.CITY_DATA.praga = {
       { when: "De noche", ref: "U Zlatého tygra" },
       { when: "Trasnoche", ref: "AghaRTA Jazz Centrum" }
     ] },
+    { id: "dia-gastronomico", name: "Día gastronómico", icon: "🍽️", desc: "Un día para comer lo más típico.", steps: [
+      { when: "Mañana", ref: "Café Slavia" },
+      { when: "Mediodía", ref: "Lokál Dlouhá" },
+      { when: "Tarde", ref: "Cukrárna Myšák" },
+      { when: "De noche", ref: "La Degustation Bohême Bourgeoise" }
+    ] },
     { id: "gratis", name: "Praga gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Puente de Carlos" },
       { when: "Mediodía", ref: "Jardín Wallenstein" },

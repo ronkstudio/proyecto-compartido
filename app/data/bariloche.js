@@ -69,6 +69,12 @@ window.CITY_DATA.bariloche = {
       { when: "De noche", ref: "Antares" },
       { when: "Trasnoche", ref: "Grisu" }
     ] },
+    { id: "dia-gastronomico", name: "Día gastronómico", icon: "🍽️", desc: "Un día para comer lo más típico.", steps: [
+      { when: "Mañana", ref: "Rapa Nui" },
+      { when: "Mediodía", ref: "El Bodegón" },
+      { when: "Tarde", ref: "Mamuschka" },
+      { when: "De noche", ref: "El Boliche de Alberto" }
+    ] },
     { id: "gratis", name: "Bariloche gratis", icon: "💸", desc: "Paseos sin pagar entrada.", steps: [
       { when: "Mañana", ref: "Centro Cívico" },
       { when: "Mañana", ref: "Lago Nahuel Huapi y costanera" },

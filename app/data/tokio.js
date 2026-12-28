@@ -88,6 +88,12 @@ window.CITY_DATA.tokio = {
       { when: "De noche", ref: "Shinjuku Pit Inn" },
       { when: "Trasnoche", ref: "Golden Gai" }
     ] },
+    { id: "dia-gastronomico", name: "Día gastronómico", icon: "🍽️", desc: "Un día para comer lo más típico.", steps: [
+      { when: "Mañana", ref: "Café de l'Ambre" },
+      { when: "Mediodía", ref: "Tsukiji Outer Market" },
+      { when: "Tarde", ref: "Ginza Kimuraya" },
+      { when: "De noche", ref: "Kyubey" }
+    ] },
     { id: "gratis", name: "Tokio gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Palacio Imperial", note: "Los Jardines del Este." },
       { when: "Mañana", ref: "Senso-ji" },

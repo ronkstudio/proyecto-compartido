@@ -71,6 +71,12 @@ window.CITY_DATA.santiago = {
       { when: "De noche", ref: "Azotea Matilde" },
       { when: "Trasnoche", ref: "Maestra Vida" }
     ] },
+    { id: "dia-gastronomico", name: "Día gastronómico", icon: "🍽️", desc: "Un día para comer lo más típico.", steps: [
+      { when: "Mañana", ref: "Café Colonia" },
+      { when: "Mediodía", ref: "Mercado Central" },
+      { when: "Tarde", ref: "Emporio La Rosa" },
+      { when: "De noche", ref: "Galindo" }
+    ] },
     { id: "gratis", name: "Santiago gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Museo de la Memoria y los Derechos Humanos" },
       { when: "Mediodía", ref: "Museo Nacional de Bellas Artes" },

@@ -88,6 +88,11 @@ window.CITY_DATA.shanghai = {
       { when: "De noche", ref: "Speak Low" },
       { when: "Trasnoche", ref: "JZ Club" }
     ] },
+    { id: "dia-gastronomico", name: "Día gastronómico", icon: "🍽️", desc: "Un día para comer lo más típico.", steps: [
+      { when: "Mañana", ref: "Yang's Dumplings" },
+      { when: "Mediodía", ref: "Nanxiang Steamed Bun Restaurant" },
+      { when: "De noche", ref: "Lao Zheng Xing" }
+    ] },
     { id: "gratis", name: "Shanghái gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Parque del Pueblo" },
       { when: "Mañana", ref: "Museo de Shanghái", note: "Con reserva y pasaporte." },

@@ -81,6 +81,12 @@ window.CITY_DATA.miami = {
       { when: "De noche", ref: "Ball & Chain" },
       { when: "Trasnoche", ref: "Café La Trova" }
     ] },
+    { id: "dia-gastronomico", name: "Día gastronómico", icon: "🍽️", desc: "Un día para comer lo más típico.", steps: [
+      { when: "Mañana", ref: "Versailles" },
+      { when: "Mediodía", ref: "Sanguich de Miami" },
+      { when: "Tarde", ref: "Azucar Ice Cream" },
+      { when: "De noche", ref: "La Camaronera" }
+    ] },
     { id: "gratis", name: "Miami gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Recorrido art déco por tu cuenta" },
       { when: "Mediodía", ref: "Memorial del Holocausto" },

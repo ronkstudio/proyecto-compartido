@@ -8,6 +8,7 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 
 ## Últimos cambios
 
+- 28/12 · #48 · Plan "Día gastronómico" en 48 ciudades: café o desayuno, mercado o almuerzo clásico, algo dulce y cena típica, con lugares de la guía. No va en Dubái ni en Punta Cana, donde la lista de comida es floja.
 - 28/12 · #418 · Fotos: 697 más en 31 ciudades, elegidas una por una en Wikimedia Commons (de 4.512 a 5.209 lugares con foto). En la tabla de abajo, "Faltan fotos de N lugares" dice cuántos siguen sin foto. La búsqueda sigue en las ciudades que faltan.
 - 28/12 · #448 · Mapa: 16 lugares de San Pablo que no tenían punto ahora lo tienen (locales, escapadas y el Allianz Parque). En esta lista se borra lo que ya estaba hecho: Isla Saona tiene punto y las 6 ciudades que figuraban sin estaciones de metro ya las tienen.
 - 28/12 · #445 · París: "Al paso" suma Urfa Dürüm (comida kurda, Faubourg Saint-Denis) y Le Petit Vendôme (sándwiches, cerca de la Plaza Vendôme), con fuente; vuelve a tener 5 lugares, no todos en el Marais.
@@ -17,7 +18,6 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 - 23/12 · #440 · Puerto Iguazú, ciudad 50: 185 lugares con las Cataratas argentinas, la Garganta del Diablo, la isla San Martín, el lado brasileño, Parque das Aves, Itaipú, las Tres Fronteras, San Ignacio Miní y Posadas, identidad e intro propias y 8 idiomas
 - 23/12 · #438 · Salvador de Bahía, ciudad 49: 224 lugares con el Pelourinho, el Elevador Lacerda, las iglesias, los fuertes, el Farol da Barra, las playas de la costa norte, la cocina bahiana y las excursiones a Praia do Forte e Itaparica, metro y consulados, 51 fotos, identidad e intro propias y 8 idiomas
 - 23/12 · #436 · Punta del Este, ciudad 48: 163 lugares con la península, las playas Mansa y Brava, La Mano, el puerto y la isla de Lobos, La Barra, José Ignacio y Punta Ballena, 13 fotos, identidad e intro propias y 8 idiomas; faltan niveles de precio por completar.
-- 23/12 · #433 · Mendoza, ciudad 47: 192 lugares con las plazas, el Parque San Martín, el Cerro de la Gloria, las bodegas de Maipú, Luján de Cuyo y el Valle de Uco, Cacheuta, Potrerillos y la alta montaña hasta el Puente del Inca, 12 fotos, identidad e intro propias y 8 idiomas.
 
 ## Decidido
 
@@ -123,7 +123,7 @@ La cantidad de lugares se contó el 19/11/2026 desde `data/` (lista `places` de 
 - **Fotos:** 1.822 de los 2.727 lugares tienen foto (23/11, tarjeta #244). Faltan sobre todo en restaurantes (498), bares (179) y hoteles (112), que casi nunca tienen fotos libres, y en 29 tours que no son un lugar fijo (clases de cocina, visitas a pedido). Sus fotos propias tienen derechos de autor: haría falta pedirles permiso a los locales. Mientras tanto, los que no tienen foto muestran una escena dibujada de su tipo de lugar sobre el dibujo de la ciudad (tarjetas #226 y #235). Las fotos de menos de 960 px van con "!" adelante (la app usa la original).
 - **Que los lugares sigan abiertos:** OpenStreetMap confirma que el local existe, no que abra hoy. La ficha tiene el botón a Google Maps con horarios. Desde el 9/12 la revisión automática (tarjeta #382) recorre 2 ciudades por vez, 3 veces por semana, y saca lo que cerró con fuente; qué se revisó y cuándo, en `docs/revisiones/`.
 - **Sin horarios reales ni puntajes de reseñas:** harían falta servicios pagos.
-- **Mínimo de locales por tipo en cada zona turística** (tarjeta #45) y **más variedad de planes** (tarjeta #48; desde el 28/12 todas las ciudades tienen los planes de día de lluvia y de salir de noche).
+- **Mínimo de locales por tipo en cada zona turística** (tarjeta #45) y **más variedad de planes** (tarjeta #48; desde el 28/12 todas las ciudades tienen los planes de día de lluvia y de salir de noche, y 48 tienen el día gastronómico).
 
 ## Publicar
 

@@ -71,6 +71,12 @@ window.CITY_DATA.iguazu = {
       { when: "De noche", ref: "Feirinha Puerto Iguazú" },
       { when: "Trasnoche", ref: "Lecker Bar" }
     ] },
+    { id: "dia-gastronomico", name: "Día gastronómico", icon: "🍽️", desc: "Un día para comer lo más típico.", steps: [
+      { when: "Mañana", ref: "Lo de Ceci" },
+      { when: "Mediodía", ref: "La Rueda" },
+      { when: "Tarde", ref: "Cremolatti" },
+      { when: "De noche", ref: "Aqva" }
+    ] },
     { id: "gratis", name: "Iguazú gratis", icon: "💸", desc: "Paseos de la ciudad sin pagar entrada.", steps: [
       { when: "Mañana", ref: "Plaza San Martín" },
       { when: "Mañana", ref: "Paseo de la Identidad" },

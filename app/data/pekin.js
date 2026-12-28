@@ -92,6 +92,11 @@ window.CITY_DATA.pekin = {
       { when: "De noche", ref: "Drum & Bell Bar" },
       { when: "Trasnoche", ref: "East Shore Live Jazz" }
     ] },
+    { id: "dia-gastronomico", name: "Día gastronómico", icon: "🍽️", desc: "Un día para comer lo más típico.", steps: [
+      { when: "Mañana", ref: "Daoxiangcun" },
+      { when: "Mediodía", ref: "Calle de la comida de Wangfujing" },
+      { when: "De noche", ref: "Siji Minfu" }
+    ] },
     { id: "gratis", name: "Pekín gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas (casi todo con reserva y pasaporte).", steps: [
       { when: "Amanecer", ref: "Izamiento de la bandera en Tiananmen" },
       { when: "Mañana", ref: "Museo Nacional de China" },

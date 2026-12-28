@@ -70,6 +70,12 @@ window.CITY_DATA.osaka = {
       { when: "De noche", ref: "Hozenji Yokocho" },
       { when: "Trasnoche", ref: "Uranamba Torame Yokocho" }
     ] },
+    { id: "dia-gastronomico", name: "Día gastronómico", icon: "🍽️", desc: "Un día para comer lo más típico.", steps: [
+      { when: "Mañana", ref: "Mercado Kuromon" },
+      { when: "Mediodía", ref: "Kushikatsu Kushiyoshi" },
+      { when: "Tarde", ref: "Takoyaki Wanaka Namba" },
+      { when: "De noche", ref: "Kani Doraku" }
+    ] },
     { id: "gratis", name: "Osaka gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Mercado Kuromon" },
       { when: "Mediodía", ref: "Calle Shinsaibashi-suji" },

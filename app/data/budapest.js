@@ -72,6 +72,12 @@ window.CITY_DATA.budapest = {
       { when: "De noche", ref: "Szimpla Kert" },
       { when: "Trasnoche", ref: "Instant-Fogas" }
     ] },
+    { id: "dia-gastronomico", name: "Día gastronómico", icon: "🍽️", desc: "Un día para comer lo más típico.", steps: [
+      { when: "Mañana", ref: "Café New York" },
+      { when: "Mediodía", ref: "Mercado Central" },
+      { when: "Tarde", ref: "Gerbeaud" },
+      { when: "De noche", ref: "Borkonyha" }
+    ] },
     { id: "gratis", name: "Budapest gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Castillo de Buda" },
       { when: "Mediodía", ref: "Isla Margarita" },

@@ -104,7 +104,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Cada uno paga con su propia tarjeta o celular. Y usá siempre la misma: si cambiás entre el celular y la tarjeta, los viajes no se suman para el tope.": "一人ひとりが自分のカードかスマホで払う。そして必ず同じものを使うこと。スマホとカードを切り替えると上限の計算に合算されない。",
 "Cuidado con el choque de tarjetas": "カードの読み取りの衝突に注意",
 "Sacá de la billetera la tarjeta que vas a usar antes de apoyarla: si el lector detecta dos, puede cobrarle a la que no querías.": "かざす前に使うカードを財布から出しておこう。読み取り機が2枚を検知すると、意図しないカードで支払われることがある。",
-"Oyster": "Oyster",
 "La tarjeta recargable de Londres, para quien no tiene una tarjeta sin contacto. Se compra en las máquinas de las estaciones y se le carga saldo.": "タッチ決済のカードがない人向けの、ロンドンのチャージ式カード。駅の券売機で買ってチャージする。",
 "Los menores de 11 años viajan gratis en el metro y los colectivos si van con un adulto que paga.": "11歳未満は、運賃を払う大人と一緒なら地下鉄とバスが無料。",
 "25 de noviembre de 2026. Si algo no coincide, valen los carteles del transporte y la web oficial, tfl.gov.uk.": "2026年11月25日。内容が異なる場合は、交通機関の案内表示と公式サイト tfl.gov.uk が優先。",

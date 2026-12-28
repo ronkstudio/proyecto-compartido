@@ -69,6 +69,11 @@ window.CITY_DATA.lima = {
       { when: "De noche", ref: "Ayahuasca Bar" },
       { when: "Trasnoche", ref: "La Noche de Barranco" }
     ] },
+    { id: "dia-gastronomico", name: "Día gastronómico", icon: "🍽️", desc: "Un día para comer lo más típico.", steps: [
+      { when: "Mañana", ref: "Sangucheria El Chinito" },
+      { when: "Mediodía", ref: "Punto Azul" },
+      { when: "De noche", ref: "Isolina" }
+    ] },
     { id: "gratis", name: "Lima gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Plaza Mayor de Lima" },
       { when: "Mediodía", ref: "Plaza San Martín" },

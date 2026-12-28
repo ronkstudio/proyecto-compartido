@@ -72,6 +72,12 @@ window.CITY_DATA.seul = {
       { when: "De noche", ref: "Cheonggyecheon de noche" },
       { when: "Trasnoche", ref: "Wooh Ahh Craft Beer Bar" }
     ] },
+    { id: "dia-gastronomico", name: "Día gastronómico", icon: "🍽️", desc: "Un día para comer lo más típico.", steps: [
+      { when: "Mañana", ref: "Terarosa" },
+      { when: "Mediodía", ref: "Tosokchon Samgyetang" },
+      { when: "Tarde", ref: "Puestos de comida del mercado Gwangjang" },
+      { when: "De noche", ref: "Myeongdong Korean BBQ Mongvely" }
+    ] },
     { id: "gratis", name: "Seúl gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Templo Jogyesa" },
       { when: "Mediodía", ref: "Insadong" },

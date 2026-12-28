@@ -809,6 +809,12 @@ window.CITY_DATA.caba = {
       { when: "De noche", ref: "Tres Monos" },
       { when: "Trasnoche", ref: "Salón Canning" }
     ] },
+    { id: "dia-gastronomico", name: "Día gastronómico", icon: "🍽️", desc: "Un día para comer lo más típico.", steps: [
+      { when: "Mañana", ref: "Café Tortoni" },
+      { when: "Mediodía", ref: "Parrilla Peña" },
+      { when: "Tarde", ref: "Cadore" },
+      { when: "De noche", ref: "Pizzería Güerrin" }
+    ] },
     { id: "gratis", name: "Buenos Aires gratis", icon: "💸", desc: "Un gran día sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Plaza de Mayo y Casa Rosada" },
       { when: "Mañana", ref: "Palacio Libertad (ex CCK)" },

@@ -88,6 +88,12 @@ window.CITY_DATA.rio = {
       { when: "De noche", ref: "Carioca da Gema" },
       { when: "Trasnoche", ref: "Rio Scenarium" }
     ] },
+    { id: "dia-gastronomico", name: "Día gastronómico", icon: "🍽️", desc: "Un día para comer lo más típico.", steps: [
+      { when: "Mañana", ref: "Confeitaria Colombo" },
+      { when: "Mediodía", ref: "Mangue Seco Cachaçaria" },
+      { when: "Tarde", ref: "Casa Cavé" },
+      { when: "De noche", ref: "Bar do Mineiro" }
+    ] },
     { id: "gratis", name: "Río gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Praia de Ipanema" },
       { when: "Mediodía", ref: "Arpoador" },

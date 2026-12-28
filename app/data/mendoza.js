@@ -71,6 +71,12 @@ window.CITY_DATA.mendoza = {
       { when: "De noche", ref: "Antares" },
       { when: "Trasnoche", ref: "Johnny B Good" }
     ] },
+    { id: "dia-gastronomico", name: "Día gastronómico", icon: "🍽️", desc: "Un día para comer lo más típico.", steps: [
+      { when: "Mañana", ref: "Café Jack" },
+      { when: "Mediodía", ref: "Francesco Barbera Ristorante" },
+      { when: "Tarde", ref: "Soppelsa" },
+      { when: "De noche", ref: "La Barca" }
+    ] },
     { id: "gratis", name: "Mendoza gratis", icon: "💸", desc: "Paseos sin pagar entrada.", steps: [
       { when: "Mañana", ref: "Plaza Independencia" },
       { when: "Mañana", ref: "Plaza España" },

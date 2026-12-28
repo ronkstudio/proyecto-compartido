@@ -93,6 +93,11 @@ window.CITY_DATA.bangkok = {
       { when: "De noche", ref: "Sky Bar" },
       { when: "Trasnoche", ref: "Bamboo Bar" }
     ] },
+    { id: "dia-gastronomico", name: "Día gastronómico", icon: "🍽️", desc: "Un día para comer lo más típico.", steps: [
+      { when: "Mediodía", ref: "Krua Apsorn" },
+      { when: "Tarde", ref: "Kor Panich" },
+      { when: "De noche", ref: "Thipsamai" }
+    ] },
     { id: "gratis", name: "Bangkok gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Wat Ratchanatdaram" },
       { when: "Mañana", ref: "Mercado de Flores Pak Khlong Talat" },

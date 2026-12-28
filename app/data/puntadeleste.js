@@ -68,6 +68,11 @@ window.CITY_DATA.puntadeleste = {
       { when: "De noche", ref: "Capi Bar" },
       { when: "Trasnoche", ref: "Enjoy Punta del Este Resort & Casino" }
     ] },
+    { id: "dia-gastronomico", name: "Día gastronómico", icon: "🍽️", desc: "Un día para comer lo más típico.", steps: [
+      { when: "Mediodía", ref: "La Pasiva" },
+      { when: "Tarde", ref: "Freddo Puerto" },
+      { when: "De noche", ref: "El Tonel" }
+    ] },
     { id: "gratis", name: "Punta del Este gratis", icon: "💸", desc: "Playas, miradores y paseos sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Playa Mansa" },
       { when: "Mañana", ref: "Puerto de Punta del Este" },
