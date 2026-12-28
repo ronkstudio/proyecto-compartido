@@ -23,7 +23,7 @@
     { dias: [5], franja: "noche", lugar: "bourse-de-commerce", que: "Abre hasta la noche: nocturna de los viernes", fuente: NOCT },
     { dias: [6], franja: "noche", lugar: "atelier-des-lumieres", que: "Abre hasta la noche: nocturna de los sábados", fuente: NOCT },
     /* Música. */
-    { dias: [1], franja: "noche", lugar: "le-baiser-sale", que: "La jam de los lunes: primero un concierto y después escenario abierto", fuente: "75.agendaculturel.fr y paris.fr/evenements (La Jam du Lundi de François Constantin, fechas de septiembre a diciembre de 2026)" },
+    { dias: [1], franja: "noche", lugar: "le-baiser-sale", que: "La jam de los lunes: primero un concierto y después escenario abierto", fuente: "lebaisersale.com/fr/agenda (#LaJamDuLundi de François Constantin, con fechas en diciembre de 2026 y enero de 2027), leída el 28/12/2026" },
     /* Una vez por mes. */
     { dias: [5], n: 1, meses: [1, 2, 3, 4, 5, 6, 9, 10, 11, 12], franja: "noche", lugar: "museo-del-louvre", que: "Nocturna gratis del primer viernes del mes", fuente: "sortiraparis.com/arts-culture/exposition/articles/181320 y louvre.fr (gratis el primer viernes a la noche, salvo julio y agosto)" },
     { dias: [0], n: 1, franja: "dia", lugar: "museo-de-orsay", que: "Gratis el primer domingo del mes, con reserva previa", fuente: "paris-friendly.fr/musee-d-orsay-gratuit.html y sortiraparis.com (2026)" },
@@ -32,7 +32,7 @@
     { dias: [4], n: 1, franja: "noche", lugar: "museo-de-cluny", que: "Nocturna del primer jueves del mes", fuente: NOCT }
   ];
   X.destacados = [
-    { desde: "2026-11-22", hasta: "2027-01-03", franja: "noche", t: "Luces de Navidad en los Campos Elíseos", lugar: "Avenida de los Campos Elíseos", barrio: "Champs-Élysées", url: "https://www.paris.fr/pages/les-champs-elysees-a-l-heure-des-illuminations-25395", fuente: "paris.fr; fecha de encendido según Le Bonbon y Paris Select Book, revisado 14/11/2026" },
-    { desde: "2026-11-22", hasta: "2027-01-04", franja: "dia", t: "Vuelve el mercado de Navidad de los Campos Elíseos", lugar: "Avenida de los Campos Elíseos", barrio: "Champs-Élysées", url: "https://www.paris.fr/pages/installation-d-un-marche-de-noel-sur-l-avenue-des-champs-elysees-8e-35808", fuente: "paris.fr (actualizada el 13/07/2026), revisado 14/11/2026" }
+    { desde: "2026-11-22", hasta: "2027-01-04", franja: "noche", t: "Luces de Navidad en los Campos Elíseos", lugar: "Avenida de los Campos Elíseos", barrio: "Champs-Élysées", url: "https://www.paris.fr/pages/les-champs-elysees-a-l-heure-des-illuminations-25395", fuente: "paris.fr (actualizada el 23/11/2026: se encendieron el 22/11 y siguen hasta el 4/1), leída el 28/12/2026" },
+    { desde: "2026-11-22", hasta: "2027-01-04", franja: "dia", t: "Vuelve el mercado de Navidad de los Campos Elíseos", lugar: "Avenida de los Campos Elíseos", barrio: "Champs-Élysées", url: "https://www.paris.fr/pages/installation-d-un-marche-de-noel-sur-l-avenue-des-champs-elysees-8e-35808", fuente: "paris.fr (actualizada el 13/07/2026: del 22/11/2026 al 4/1/2027; lo repite la página de las luces del 23/11/2026), leída el 28/12/2026" }
   ];
 })();

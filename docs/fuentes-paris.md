@@ -17,3 +17,23 @@ Se sumaron 15 lugares. La ciudad ya pasaba de 200 (tope orientativo).
 - Se miraron 40 lugares de comer. Ninguno quedó confirmado ni sacado: en esa sesión no se pudo abrir ninguna web oficial (red restringida) y los servidores de OpenStreetMap (Overpass) no respondieron. Quedan "sin confirmar" y vuelven a la lista; detalle en `docs/revisiones/paris.tsv`.
 - Poilâne: leída el 9/12/2026 la nota de Sortir à Paris, que cuenta que la empresa entró en redressement judiciaire en enero de 2026 y que la tienda de rue du Cherche-Midi seguía abierta en febrero. Sin confirmar el estado actual.
 - Destacados de Luces y Mercado de Navidad (`paris-hoy.js`): vencen el 3 y 4/1/2027, todavía vigentes; se retoman en la próxima revisión.
+
+## Revisión del 28/12/2026 (tarjeta #382)
+
+Se miraron 40 lugares de comer y noche: 31 siguen, 5 cambian, 1 sale y 3 quedan sin confirmar. Detalle y enlaces en `docs/revisiones/paris.tsv`. OpenStreetMap (Overpass) respondió para los 40. paris.fr no abre desde WebFetch en esta sesión, pero sí con curl desde la terminal; parisjetaime.com y parisinfo.com bloquean a los robots (403) y no se usaron.
+
+- **Luces de Navidad de los Campos Elíseos** (destacado de `paris-hoy.js`): paris.fr/pages/les-champs-elysees-a-l-heure-des-illuminations-25395 (actualizada el 23/11/2026, leída el 28/12/2026) dice que se encendieron el 22/11 y siguen "hasta el 4 de enero". El destacado decía 3/1: pasa a 4/1.
+- **Mercado de Navidad de los Campos Elíseos** (destacado): del 22/11/2026 al 4/1/2027 según paris.fr (página del 13/7/2026 y la de las luces del 23/11/2026, leídas el 28/12/2026). Sin cambios.
+- **La jam de los lunes del Baiser Salé** (agenda de `paris-hoy.js`): la fuente anterior cubría hasta diciembre de 2026. La agenda de lebaisersale.com (leída el 28/12/2026) la tiene el lunes 28/12/2026 y el lunes 4/1/2027: sigue. Se cambió la fuente de la fila.
+- **L'Arpège**: alain-passard.com (leída el 28/12/2026) avisa que desde el 21/7/2025 la cocina es exclusivamente vegetal, con verduras, frutas, hierbas y flores de sus huertas y miel de sus colmenas; la Guía Michelin 2026 lo pone como "cuisine végétalienne", tres estrellas. Se cambian descripción y consejo, y pasa a `dietFull` como vegetariano (no vegano, por la miel).
+- **Le Baron Rouge**: lebaronrouge.net (leída el 28/12/2026) dice que las ostras son los sábados y domingos de mediados de septiembre a fin de abril. El consejo decía "los domingos a la mañana": se corrige.
+- **Ubicaciones corregidas** con OpenStreetMap y Nominatim (la dirección de la guía estaba bien, el punto no): Copains (60 rue Tiquetonne, estaba a unos 130 m; el local figura en el mapa de copains-paris.com/nos-adresses), Judy (18 rue de Fleurus, a unos 130 m; judy-paris.com) y Rosa Bonheur (2 allée de la Cascade, a unos 215 m dentro del parque; rosabonheur.fr).
+- **Le Syndicat**: en OpenStreetMap tiene a la vez `amenity=bar` y `disused:amenity=bar`, pero su web (domainesyndicat.com, leída el 28/12/2026) sigue con reservas y Zenchef acepta reservas para enero de 2027. Sigue en la guía.
+- **Candelaria**: su dominio viejo (candelariaparis.com) ahora es otro sitio. La web nueva es candelaria-paris.com y Quixotic Projects (quixotic-projects.com, leída el 28/12/2026) la lista como abierta desde 2011, sin año de cierre (a los bares cerrados les pone el año).
+- **Sin confirmar**: Little Breizh (su dominio ya es otro sitio; la reseña de Time Out es de 2019), L'As du Fallafel (su web es una tienda en línea que ya no funciona) y Chez Omar (la reseña de Time Out es de 2011). OpenStreetMap los muestra abiertos, pero no se encontró una fuente reciente.
+- **Chez Alain Miam Miam** (26 rue Charlot): su puesto dentro del Marché des Enfants Rouges se quemó, pero el local de la rue Charlot es aparte. Time Out (1/7/2026) nombra su mostrador de la rue Charlot al contar que abrió otro local, "Sandwich", en la rue Pastourelle, y Le Bonbon (13/10/2026) dice que el incendio no tocó los comercios de alrededor.
+- Info: el renglón "Última revisión" es del 13/11/2026 (45 días), así que no tocaba revisarla.
+
+## Sacados
+
+- **Marché des Enfants Rouges** (Al paso, Le Marais): sacado el 28/12/2026, un incendio la noche del 11 al 12/10/2026 destruyó los 17 puestos y el dueño habla de años para reabrir; paris.fr dice que solo quedan en la vereda algunos puestos de frutas y verduras, flores y quesos. [fuente](https://www.lebonbon.fr/paris/news/marche-enfants-rouges-rouvrira-pas-plusieurs-annees/) y [paris.fr](https://www.paris.fr/lieux/marche-couvert-des-enfants-rouges-5461)

@@ -857,5 +857,8 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un teatro inaugurado en 1913, con tres salas para ópera, conciertos y danza.": "1913年启用的剧院，设有三个厅，上演歌剧、音乐会和舞蹈。",
 "Sacá la entrada en su web: el valor cambia mucho según la ubicación.": "请在官网购票：票价因座位差别很大。",
 "Un teatro nacional dedicado a la ópera, conocido también como sala Favart.": "专门上演歌剧的国家剧院，又称法瓦尔厅。",
-"Mirá la programación en su web con anticipación.": "请提前在官网查看节目单。"
+"Mirá la programación en su web con anticipación.": "请提前在官网查看节目单。",
+"El restaurante de Alain Passard, que desde 2025 cocina solo con vegetales: verduras, frutas, hierbas y flores de sus propias huertas.": "阿兰·帕萨尔的餐厅，自2025年起只用植物食材烹饪：自家菜园的蔬菜、水果、香草和花朵。",
+"Una de las grandes mesas de París. Además de vegetales, usa miel de sus propias colmenas.": "巴黎顶级餐厅之一。除了植物食材，也使用自家蜂箱的蜂蜜。",
+"Los sábados y domingos, de mediados de septiembre a fin de abril, venden ostras en la puerta.": "9月中旬至4月底的周六和周日，门口卖生蚝。"
 });

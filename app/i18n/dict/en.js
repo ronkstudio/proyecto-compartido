@@ -1343,6 +1343,8 @@ window.I18N_FULL = {
 "puerto": "port",
 "termas": "thermal baths",
 "Para traducir": "To translate",
+"Mitte": "Mitte",
+"Alexanderplatz": "Alexanderplatz",
 "París": "Paris",
 "Tranquilo y bien conectado": "Quiet and well connected",
 "Guardá el boleto": "Keep your ticket",

@@ -1343,6 +1343,8 @@ window.I18N_FULL = {
 "puerto": "港",
 "termas": "温泉",
 "Para traducir": "翻訳",
+"Mitte": "Mitte",
+"Alexanderplatz": "Alexanderplatz",
 "París": "パリ",
 "Tranquilo y bien conectado": "落ち着いていて交通便利",
 "Guardá el boleto": "切符は持っておく",

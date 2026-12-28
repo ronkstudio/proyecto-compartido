@@ -52,7 +52,7 @@ window.CITY_EXTRA.berlin = {
     "bandol-sur-mer": ["Guía Michelin 2026 · 1 estrella"], "bricole": ["Guía Michelin 2026 · 1 estrella"],
     "hallmann-klee": ["Guía Michelin 2026 · 1 estrella"], "irma-la-douce": ["Guía Michelin 2026 · 1 estrella"],
     "barra": ["Guía Michelin 2026 · Bib Gourmand"], "remi": ["Guía Michelin 2026 · Bib Gourmand"],
-    "byblos": ["Guía Michelin 2026 · Bib Gourmand"], "salhino": ["Guía Michelin 2026 · Bib Gourmand"],
+    "chez-nassib": ["Guía Michelin 2026 · Bib Gourmand"], "salhino": ["Guía Michelin 2026 · Bib Gourmand"],
     "nu-baumerin": ["Guía Michelin 2026 · Bib Gourmand"], "november-brasserie": ["Guía Michelin 2026 · Bib Gourmand"],
     "cookies-cream": ["Guía Michelin 2026 · 1 estrella"], "bonvivant-cocktail-bistro": ["Guía Michelin 2026 · 1 estrella"],
     "lucky-leek": ["Guía Michelin 2026 · Bib Gourmand"], "wax-on": ["Europe's 50 Best Bars 2026 · puesto 17 (mejor bar de Alemania)"],
