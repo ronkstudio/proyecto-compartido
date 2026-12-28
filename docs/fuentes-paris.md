@@ -34,6 +34,14 @@ Se miraron 40 lugares de comer y noche: 31 siguen, 5 cambian, 1 sale y 3 quedan 
 - **Chez Alain Miam Miam** (26 rue Charlot): su puesto dentro del Marché des Enfants Rouges se quemó, pero el local de la rue Charlot es aparte. Time Out (1/7/2026) nombra su mostrador de la rue Charlot al contar que abrió otro local, "Sandwich", en la rue Pastourelle, y Le Bonbon (13/10/2026) dice que el incendio no tocó los comercios de alrededor.
 - Info: el renglón "Última revisión" es del 13/11/2026 (45 días), así que no tocaba revisarla.
 
+## Lugares sumados el 28/12/2026 (tarjeta #445)
+
+"Al paso" había quedado con 3 lugares, todos en el Marais, después de sacar el Marché des Enfants Rouges. Se suman 2 en otros barrios:
+
+- **Urfa Dürüm** (58 rue du Faubourg Saint-Denis, 75010): Time Out París, "Le guide ultime de Strasbourg-Saint-Denis" (timeout.fr, publicada el 25/9/2026, leída el 28/12/2026), lo pone entre los mejores restaurantes del barrio ("cache depuis plus de 30 ans une ambassade boisée de la cuisine kurde"); su ficha da el 58. Le Bonbon, "Les meilleurs kebabs de Paris" (lebonbon.fr, actualizada el 1/12/2026), lo elige el mejor kebab de París y da la misma dirección. En OpenStreetMap figura como "Urfa Dürüm" en ese punto. Le Bonbon muestra otra dirección en el 10 de la misma calle, que no se suma porque ningún texto la confirma.
+- **Le Petit Vendôme** (8 rue des Capucines, 75002): su web oficial (lepetitvendome.fr, leída el 28/12/2026) lo presenta como bistró de barrio con "véritables sandwichs à prendre au comptoir ou à emporter", jamón al hueso y productos del Aveyron, y dice que cierra los domingos. Está en OpenStreetMap con esa dirección.
+- Se miró también **Au P'tit Grec** (crêpes, 68 rue Mouffetard), pero solo una fuente reciente lo nombra (Bonjour Paris, 12/9/2025) y queda afuera hasta tener otra.
+
 ## Sacados
 
 - **Marché des Enfants Rouges** (Al paso, Le Marais): sacado el 28/12/2026, un incendio la noche del 11 al 12/10/2026 destruyó los 17 puestos y el dueño habla de años para reabrir; paris.fr dice que solo quedan en la vereda algunos puestos de frutas y verduras, flores y quesos. [fuente](https://www.lebonbon.fr/paris/news/marche-enfants-rouges-rouvrira-pas-plusieurs-annees/) y [paris.fr](https://www.paris.fr/lieux/marche-couvert-des-enfants-rouges-5461)

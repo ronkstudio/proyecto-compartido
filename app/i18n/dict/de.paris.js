@@ -860,5 +860,9 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Mirá la programación en su web con anticipación.": "Sieh dir das Programm vorab auf der Website an.",
 "El restaurante de Alain Passard, que desde 2025 cocina solo con vegetales: verduras, frutas, hierbas y flores de sus propias huertas.": "Das Restaurant von Alain Passard, das seit 2025 nur noch pflanzlich kocht: Gemüse, Obst, Kräuter und Blüten aus den eigenen Gärten.",
 "Una de las grandes mesas de París. Además de vegetales, usa miel de sus propias colmenas.": "Eine der großen Adressen von Paris. Neben Pflanzlichem verwendet es Honig aus eigenen Bienenstöcken.",
-"Los sábados y domingos, de mediados de septiembre a fin de abril, venden ostras en la puerta.": "Samstags und sonntags gibt es von Mitte September bis Ende April Austern vor der Tür."
+"Los sábados y domingos, de mediados de septiembre a fin de abril, venden ostras en la puerta.": "Samstags und sonntags gibt es von Mitte September bis Ende April Austern vor der Tür.",
+"Un local chiquito de comida kurda: estiran el pan a mano, lo cocinan a la vista y lo enrollan con carne a la parrilla, verduras y hierbas.": "Ein winziges kurdisches Lokal: Das Brot wird von Hand ausgezogen, vor deinen Augen gebacken und mit gegrilltem Fleisch, Gemüse und Kräutern gerollt.",
+"Al mediodía suele haber fila. Probá también el lahmacun, una masa finita con carne picada.": "Mittags gibt es meist eine Schlange. Probier auch Lahmacun, einen dünnen Fladen mit Hackfleisch.",
+"Un bistró de barrio a pasos de la Plaza Vendôme, famoso por sus sándwiches de jamón al hueso y productos del Aveyron, para llevar o comer en la barra.": "Ein Nachbarschaftsbistro wenige Schritte von der Place Vendôme, bekannt für seine Sandwiches mit Schinken vom Knochen und Produkten aus dem Aveyron, zum Mitnehmen oder an der Theke.",
+"Los sándwiches se piden en el mostrador, sin reserva. Cierra los domingos.": "Sandwiches bestellt man an der Theke, ohne Reservierung. Sonntags geschlossen."
 });

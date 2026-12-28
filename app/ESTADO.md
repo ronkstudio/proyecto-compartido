@@ -8,6 +8,7 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 
 ## Últimos cambios
 
+- 28/12 · #445 · París: "Al paso" suma Urfa Dürüm (comida kurda, Faubourg Saint-Denis) y Le Petit Vendôme (sándwiches, cerca de la Plaza Vendôme), con fuente; vuelve a tener 5 lugares, no todos en el Marais.
 - 28/12 · #48 · Plan "Salir de noche" en las 50 ciudades: atardecer, cena, un bar y música o un paseo de noche, con lugares cercanos que ya están en la guía. Las paradas "Noche" de todos los planes pasan a "De noche" (en inglés y otros idiomas salían como "Nightlife").
 - 28/12 · #402 · Revisión de Berlín y París: 80 lugares revisados, 11 cambiados, 1 sacado (el Marché des Enfants Rouges, por el incendio de octubre). Byblos ahora es Chez Nassib; L'Arpège, 100 % vegetal; ubicaciones corregidas; salen los destacados vencidos.
 - 28/12 · #48 · Plan "Día de lluvia" en las 33 ciudades que no lo tenían (de Pekín a Puerto Iguazú): 4 a 6 lugares bajo techo de cada ciudad; es el que Inicio recomienda cuando llueve.
@@ -17,7 +18,6 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 - 23/12 · #433 · Mendoza, ciudad 47: 192 lugares con las plazas, el Parque San Martín, el Cerro de la Gloria, las bodegas de Maipú, Luján de Cuyo y el Valle de Uco, Cacheuta, Potrerillos y la alta montaña hasta el Puente del Inca, 12 fotos, identidad e intro propias y 8 idiomas.
 - 23/12 · #424 · Revisión de locales en las 14 ciudades que faltaban: salen 7 (cerrados como Yashow en Pekín o Nomade en Dubái, uno dentro del aeropuerto y datos erróneos) y se corrigen 11 ubicaciones (Shanghái, Berlín, Cancún, Dubái).
 - 23/12 · #428 · Bariloche, ciudad 46: 206 lugares con el Centro Cívico, el Circuito Chico, Llao Llao, los cerros Otto y Catedral, los chocolates, Villa La Angostura, El Bolsón y el Tronador, 10 fotos, identidad e intro propias y 8 idiomas.
-- 23/12 · #430 · Punta Cana y Florianópolis completas: Punta Cana pierde 38 lugares de resorts solo para huéspedes, cerrados o sin rastro y suma 20 (tours, deportes y entretenimiento) y 5 planes; Florianópolis suma 9 lugares, 3 planes y 5 ubicaciones.
 
 ## Decidido
 
@@ -48,7 +48,7 @@ Todas tienen la misma estructura: lugares en 9 categorías, mapa con puntos de a
 |---|---|---|---|---|
 | Buenos Aires (`caba`) | 608 | Agenda oficial automática + agenda fija | `docs/fuentes-de-informacion.md` | Fotos de restaurantes, bares y hoteles; unas 45 ubicaciones aproximadas; el consulado general de Uruguay (va la embajada); no entró en la revisión de que sigan abiertos (#179) |
 | Berlín | 421 | Agenda oficial automática + agenda fija | `docs/fuentes-berlin.md` | Capas de zonas y límites de barrios en el mapa; fotos; confirmar Brotquelle para volver a ponerle sin TACC |
-| París | 273 | Agenda oficial automática + agenda fija | `docs/fuentes-paris.md` | Capas de zonas; fotos; el pago con tarjeta en el metro sale de la prensa; "Al paso" quedó con 3 lugares (se quemó el Marché des Enfants Rouges); 3 locales sin confirmar en la revisión del 28/12 |
+| París | 275 | Agenda oficial automática + agenda fija | `docs/fuentes-paris.md` | Capas de zonas; fotos; el pago con tarjeta en el metro sale de la prensa; 3 locales sin confirmar en la revisión del 28/12 |
 | Roma | 266 | Agenda fija (no hay agenda oficial legible) | `docs/fuentes-roma.md` | Capas de zonas; fotos de comida y noche |
 | Madrid | 237 | Agenda oficial automática + agenda fija | `docs/fuentes-madrid.md` | Fotos; pocos sin TACC con fuente; revisar las horas gratis de los museos cada temporada |
 | Barcelona | 245 | Agenda oficial automática + agenda fija | `docs/fuentes-barcelona.md` | Fotos; revisar las horas gratis de los museos cada temporada |
