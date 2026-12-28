@@ -56,6 +56,12 @@ window.CITY_DATA.puntadeleste = {
       { when: "Día 3 · tarde", ref: "Museo – Taller de Casapueblo", note: "Para ver el atardecer." },
       { when: "Día 3 · noche", ref: "José Ignacio", note: "El pueblo y su faro." }
     ] },
+    { id: "lluvia", name: "Día de lluvia", icon: "🌧️", desc: "Todo bajo techo.", steps: [
+      { when: "Mañana", ref: "Museo – Taller de Casapueblo" },
+      { when: "Mediodía", ref: "Punta Shopping" },
+      { when: "Tarde", ref: "Museo Ralli Punta del Este" },
+      { when: "Noche", ref: "Enjoy Punta del Este Resort & Casino" }
+    ] },
     { id: "gratis", name: "Punta del Este gratis", icon: "💸", desc: "Playas, miradores y paseos sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Playa Mansa" },
       { when: "Mañana", ref: "Puerto de Punta del Este" },

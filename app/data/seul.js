@@ -59,6 +59,13 @@ window.CITY_DATA.seul = {
       { when: "Día 3 · tarde", ref: "Templo Bongeunsa" },
       { when: "Día 3 · noche", ref: "Hongdae" }
     ] },
+    { id: "lluvia", name: "Día de lluvia", icon: "🌧️", desc: "Todo bajo techo.", steps: [
+      { when: "Mañana", ref: "Museo Nacional de Corea" },
+      { when: "Mediodía", ref: "Puestos de comida del mercado Gwangjang" },
+      { when: "Tarde", ref: "Museo de Historia de Seúl" },
+      { when: "Tarde", ref: "Starfield COEX Mall" },
+      { when: "Noche", ref: "Lotte World Mall" }
+    ] },
     { id: "gratis", name: "Seúl gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Templo Jogyesa" },
       { when: "Mediodía", ref: "Insadong" },

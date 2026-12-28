@@ -53,6 +53,12 @@ window.CITY_DATA.cancun = {
       { when: "Día 3 · tarde", ref: "Hacienda Mundaca" },
       { when: "Día 3 · noche", ref: "La Habichuela" }
     ] },
+    { id: "lluvia", name: "Día de lluvia", icon: "🌧️", desc: "Todo bajo techo.", steps: [
+      { when: "Mañana", ref: "Museo Maya de Cancún y San Miguelito" },
+      { when: "Mediodía", ref: "La Isla Shopping Village" },
+      { when: "Tarde", ref: "Acuario interactivo de Cancún" },
+      { when: "Noche", ref: "Coco Bongo" }
+    ] },
     { id: "gratis", name: "Cancún gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Playa Delfines" },
       { when: "Mediodía", ref: "Mercado 28" },

@@ -58,6 +58,13 @@ window.CITY_DATA.santiago = {
       { when: "Día 3 · mañana", ref: "Valparaíso" },
       { when: "Día 3 · tarde", ref: "Viña del Mar" }
     ] },
+    { id: "lluvia", name: "Día de lluvia", icon: "🌧️", desc: "Todo bajo techo.", steps: [
+      { when: "Mañana", ref: "Museo Chileno de Arte Precolombino" },
+      { when: "Mediodía", ref: "Mercado Central" },
+      { when: "Tarde", ref: "Museo de la Memoria y los Derechos Humanos" },
+      { when: "Tarde", ref: "Costanera Center" },
+      { when: "Noche", ref: "Teatro Municipal de Santiago" }
+    ] },
     { id: "gratis", name: "Santiago gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Museo de la Memoria y los Derechos Humanos" },
       { when: "Mediodía", ref: "Museo Nacional de Bellas Artes" },

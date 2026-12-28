@@ -58,6 +58,13 @@ window.CITY_DATA.milan = {
       { when: "Día 3 · tarde", ref: "Castello Sforzesco" },
       { when: "Día 3 · noche", ref: "Zona de Corso Como" }
     ] },
+    { id: "lluvia", name: "Día de lluvia", icon: "🌧️", desc: "Todo bajo techo.", steps: [
+      { when: "Mañana", ref: "Cenacolo Vinciano" },
+      { when: "Mediodía", ref: "Galleria Vittorio Emanuele II" },
+      { when: "Tarde", ref: "Museo del Novecento" },
+      { when: "Tarde", ref: "Pinacoteca di Brera" },
+      { when: "Noche", ref: "Teatro alla Scala" }
+    ] },
     { id: "gratis", name: "Milán gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "San Maurizio al Monastero Maggiore" },
       { when: "Mediodía", ref: "Galleria Vittorio Emanuele II" },

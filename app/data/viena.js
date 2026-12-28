@@ -59,6 +59,13 @@ window.CITY_DATA.viena = {
       { when: "Día 3 · tarde", ref: "Naschmarkt" },
       { when: "Día 3 · noche", ref: "Mayer am Pfarrplatz" }
     ] },
+    { id: "lluvia", name: "Día de lluvia", icon: "🌧️", desc: "Todo bajo techo.", steps: [
+      { when: "Mañana", ref: "Museo de Historia del Arte" },
+      { when: "Mediodía", ref: "Café Central" },
+      { when: "Tarde", ref: "Apartamentos imperiales del Hofburg" },
+      { when: "Tarde", ref: "Albertina" },
+      { when: "Noche", ref: "Ópera Estatal de Viena" }
+    ] },
     { id: "gratis", name: "Viena gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Casa Hundertwasser" },
       { when: "Mediodía", ref: "Stadtpark" },

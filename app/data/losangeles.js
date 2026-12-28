@@ -68,6 +68,12 @@ window.CITY_DATA.losangeles = {
       { when: "Tarde", ref: "Academy Museum of Motion Pictures" },
       { when: "Noche", ref: "TCL Chinese Theatre" }
     ] },
+    { id: "lluvia", name: "Día de lluvia", icon: "🌧️", desc: "Todo bajo techo.", steps: [
+      { when: "Mañana", ref: "Petersen Automotive Museum" },
+      { when: "Mediodía", ref: "Grand Central Market" },
+      { when: "Tarde", ref: "The Broad" },
+      { when: "Noche", ref: "Walt Disney Concert Hall en concierto" }
+    ] },
     { id: "gratis", name: "Los Ángeles gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Getty Center" },
       { when: "Mediodía", ref: "The Broad" },

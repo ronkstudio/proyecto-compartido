@@ -57,6 +57,13 @@ window.CITY_DATA.hongkong = {
       { when: "Día 3 · tarde", ref: "Chi Lin Nunnery" },
       { when: "Día 3 · noche", ref: "Temple Street Night Market" }
     ] },
+    { id: "lluvia", name: "Día de lluvia", icon: "🌧️", desc: "Todo bajo techo.", steps: [
+      { when: "Mañana", ref: "Hong Kong Museum of History" },
+      { when: "Mediodía", ref: "Australia Dairy Company" },
+      { when: "Tarde", ref: "Hong Kong Palace Museum" },
+      { when: "Tarde", ref: "M+" },
+      { when: "Noche", ref: "Hong Kong Cultural Centre" }
+    ] },
     { id: "gratis", name: "Hong Kong gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Hong Kong Park" },
       { when: "Mediodía", ref: "Man Mo Temple" },

@@ -60,6 +60,12 @@ window.CITY_DATA.salvador = {
       { when: "Día 3 · tarde", ref: "Praia de Itapuã" },
       { when: "Día 3 · tarde", ref: "Lagoa do Abaeté", note: "Laguna rodeada de dunas." }
     ] },
+    { id: "lluvia", name: "Día de lluvia", icon: "🌧️", desc: "Todo bajo techo.", steps: [
+      { when: "Mañana", ref: "Museu Afro-Brasileiro" },
+      { when: "Mañana", ref: "Casa do Carnaval da Bahia" },
+      { when: "Mediodía", ref: "Mercado Modelo" },
+      { when: "Noche", ref: "Teatro Castro Alves" }
+    ] },
     { id: "gratis", name: "Salvador gratis", icon: "💸", desc: "Plazas, playas y miradores sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Largo do Pelourinho" },
       { when: "Mañana", ref: "Terreiro de Jesus" },
