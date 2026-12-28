@@ -160,6 +160,20 @@ window.CITY_EXTRA.paris = {
      Solo se aceptó si el elemento de Wikidata tiene su ubicación a menos de 1,5 km del lugar; se revisaron una por una
      y se sacó la que no era del lugar. Los lugares sin foto muestran la tarjeta con su nombre. */
   photos: {
+    "canal-de-l-ourcq": "b/b5/Canal_de_l'Ourcq_July_2026_02.jpg",
+    "rue-de-lappe": "5/58/Rue_de_Lappe_vue.jpg",
+    "place-de-la-republique": "d/d2/Paris_-_2017-12-01_-_Place_de_la_République_-_5517.jpg",
+    "castillo-de-ecouen": "3/31/Écouen_(95),_château_d'Écouen,_façade_est_2.jpg",
+    "hermes-faubourg-saint-honore": "2/25/Rue_du_Faubourg-Saint-Honoré,_Paris_May_2006.jpg",
+    "louis-vuitton-champs-elysees": "f/f5/Louis_Vuitton_Maison_Champs_Élysées,_25_October_2014_-_panoramio.jpg",
+    "aquaboulevard": "c/c8/Aquaboulevard_int01.JPG",
+    "theatre-des-champs-elysees": "a/ab/Le_théâtre_des_Champs-Élysées_à_Paris,_2022.jpg",
+    "opera-comique": "e/ee/Théâtre_National_Opéra_Comique_-_Paris_II_(FR75)_-_2021-06-14_-_1.jpg",
+    "torre-jean-sans-peur": "8/8f/Tour_Jean_Sans_Peur.jpg",
+    "rue-oberkampf": "6/66/Rue_Oberkampf_-_Paris_XI_(FR75)_-_2026-04-11_-_1.jpg",
+    "ducasse-sur-seine": "7/78/Ducasse_sur_Seine_floating_restaurant_docked_on_the_Seine_River_in_Paris..jpg",
+    "chanel-avenue-montaigne": "b/b3/Chanel_store_on_Avenue_Montaigne,_Paris_2006.jpg",
+    "rue-de-la-roquette": "1/13/Rue_de_la_Roquette.JPG",
     "batobus": "d/d3/Batobus_on_the_Seine.jpg",
     "canauxrama": "6/6b/Canauxrama,_Canal_Saint-Martin,_Paris_July_2014.jpg",
     "museo-de-las-cloacas": "f/f6/Galerie_Musée_des_égouts_de_Paris.jpg",
