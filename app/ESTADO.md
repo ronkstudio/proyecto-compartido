@@ -8,6 +8,7 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 
 ## Últimos cambios
 
+- 28/12 · #456 · Revisión de París y Berlín: 80 lugares revisados, 0 cambiados, 0 sacados (39 siguen abiertos, 41 quedan sin confirmar porque su web no abrió). Solo se tocaron los registros y las fuentes.
 - 28/12 · #418 · Fotos, última tanda: 19 más en Berlín y París (ya revisadas). La cuarta pasada termina con 1.203 fotos nuevas en 46 ciudades; los lugares con foto pasan de 4.512 a 5.715.
 - 28/12 · #418 · Fotos, segunda tanda: 487 más en 18 ciudades (Viena, San Pablo, Osaka, Venecia, Atenas y otras), elegidas una por una en Wikimedia Commons; los lugares con foto llegan a 5.696. Se actualizan los números de "Faltan fotos".
 - 28/12 · #452 · Lisboa: la embajada de Uruguay (Rua Marquês de Fronteira 111) ya no está marcada como aproximada; su punto sale de OpenStreetMap y estaba corrido unos 300 m.
@@ -17,7 +18,6 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 - 28/12 · #445 · París: "Al paso" suma Urfa Dürüm (comida kurda, Faubourg Saint-Denis) y Le Petit Vendôme (sándwiches, cerca de la Plaza Vendôme), con fuente; vuelve a tener 5 lugares, no todos en el Marais.
 - 28/12 · #48 · Plan "Salir de noche" en las 50 ciudades: atardecer, cena, un bar y música o un paseo de noche, con lugares cercanos que ya están en la guía. Las paradas "Noche" de todos los planes pasan a "De noche" (en inglés y otros idiomas salían como "Nightlife").
 - 28/12 · #402 · Revisión de Berlín y París: 80 lugares revisados, 11 cambiados, 1 sacado (el Marché des Enfants Rouges, por el incendio de octubre). Byblos ahora es Chez Nassib; L'Arpège, 100 % vegetal; ubicaciones corregidas; salen los destacados vencidos.
-- 28/12 · #48 · Plan "Día de lluvia" en las 33 ciudades que no lo tenían (de Pekín a Puerto Iguazú): 4 a 6 lugares bajo techo de cada ciudad; es el que Inicio recomienda cuando llueve.
 
 ## Decidido
 
