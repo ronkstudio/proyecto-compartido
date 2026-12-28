@@ -113,6 +113,15 @@ window.CITY_EXTRA.budapest = {
   ],
 
   photos: {
+    "iglesia-en-la-roca": "8/85/Budapest,_Gellért-hegy,_Sziklatemplom.jpg",
+    "crucero-por-el-danubio": "7/72/Parliament_Building_and_Cruise_Boat_along_Danube_River_at_Sunset_-_From_Buda_Side_-_Budapest_-_Hungary.jpg",
+    "tren-de-los-ninos": "7/73/20190503_Mk45-2005_Gyermekvasút_Budapest_1327_2242_DxO.jpg",
+    "palacio-festetics-en-keszthely": "d/d6/Festetics-kastély,_Angolpark_(Keszthely)_02.jpg",
+    "excursion-en-barco-a-szentendre": "!5/51/The_Danube,_Szentendre,_Hungary.JPG",
+    "cine-puskin": "!1/1f/Budapest_Puskin-mozi_Kossuth-utca_0843.jpg",
+    "palacio-de-los-milagros": "5/53/Budapest_Millenáris_Csodák_palotája.jpg",
+    "mercado-navideno-de-vorosmarty": "5/52/Budapest,_Vörösmarty_tér_(2009_karácsonyi_vásár)_-_panoramio.jpg",
+    "jardin-karolyi": "9/98/Budapest,_Károlyi_Garden_(a).jpg",
     "galeria-nacional-hungara": "5/53/Budapest,_Royal_Palace_Complex,_Hungarian_National_Gallery_\"B\"_Wing_from_the_Hunyadi_Courtyard_and_the_Horse_Wrangler_Statue.jpg",
     "casa-del-terror": "b/b3/House_of_Terror_-_2026.09.26.jpg",
     "groupama-arena": "4/48/Groupama_Arena_01.jpg",

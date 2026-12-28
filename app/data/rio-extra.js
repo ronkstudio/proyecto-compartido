@@ -149,6 +149,14 @@ window.CITY_EXTRA.rio = {
 
   /* Fotos: de Wikimedia Commons con licencia libre (ver docs/fuentes-rio.md). */
   photos: {
+    "catedral-de-sao-pedro-de-alcantara": "d/d6/20240721_160010_Catedral_de_São_Pedro_de_Alcântara_localiza-se_em_Petrópolis_-RJ.jpg",
+    "sendero-de-parque-lage-al-corcovado": "4/4d/Arquitetura_do_Parque_Lage_-_2016.jpg",
+    "sendero-al-morro-da-urca": "3/33/Morro_da_Urca_-_Pan_de_Azucar_Rio_de_Janeiro_Brasil_-_panoramio_(98).jpg",
+    "bonde-de-santa-teresa": "0/0b/Rio_Santa_Teresa_'105'_+_'04'_+_'12'_depot_0809.jpg",
+    "barrashopping": "0/0e/BarraShopping.jpg",
+    "astoria-palace-hotel": "4/4b/Hotel_Astoria_Palace_2.jpg",
+    "palacio-de-cristal": "7/7d/Palácio_de_Cristal_(Petrópolis).jpg",
+    "escuela-de-musica-de-la-ufrj": "!a/ab/Ufrjmusica.jpeg",
     "cervantes": "5/5a/Cervantes_Especial_Filet_Mignon_Frois_Pate_and_Pineapple_sandwich_Copacabana_Rio_De_Janeiro.jpg",
     "carioca-da-gema": "8/8f/2013-08-16-Carioca_da_Gema-037.jpg",
     "bar-lagoa": "a/a3/Moqueca_de_Namorado_no_Bar_Lagoa_(5045128405).jpg",

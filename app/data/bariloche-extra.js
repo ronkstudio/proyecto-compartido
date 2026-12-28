@@ -135,6 +135,7 @@ window.CITY_EXTRA.bariloche = {
     "Terminales": [["Aeropuerto Internacional de Bariloche", -41.15256, -71.15456]]
   },
   photos: {
+    "villa-la-angostura": "5/5b/Lago_Correntoso,_Villa_La_Angostura.jpg",
     "paseo-villa-la-angostura": "!9/9b/Villa_La_Angostura_-_Centro.jpg",
     "dina-huapi": "f/fa/Dina_Huapi_24.jpg",
     "refugio-frey": "6/6e/Refugio_Frey_-_panoramio_-_Estany3.jpg",

@@ -139,6 +139,7 @@ window.CITY_EXTRA.florianopolis = {
     "Terminales": [["Terminal Rita Maria", -27.59717, -48.55803], ["Aeropuerto Hercílio Luz", -27.67006, -48.54499]]
   },
   photos: {
+    "praia-dos-ingleses": "0/0f/Praia_dos_Ingleses_-_Florianópolis,_Santa_Catarina,_Brazil_-_22_Jan._2010.jpg",
     "praia-mole": "b/b4/Praia_Mole_-_Florianopolis_-_Brasil.JPG",
     "praia-do-matadeiro": "8/83/Praia_do_Matadeiro_Florianopolis-SC_By_Mauro_Soares_-_panoramio.jpg",
     "praia-da-armacao": "!b/bd/Praia_da_Armação_do_Pântano_do_Sul.jpg",

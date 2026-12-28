@@ -149,6 +149,12 @@ window.CITY_EXTRA.tokio = {
 
   /* Fotos: de Wikimedia Commons con licencia libre (ver docs/fuentes-tokio.md). */
   photos: {
+    "cerulean-tower-tokyu-hotel": "!5/58/CeruleanTower-Shibuya-03.jpg",
+    "center-gai": "f/f7/渋谷センター街_2026年6月1日の渋谷_202606011451_IMG_7759.jpg",
+    "visita-al-banco-de-japon": "6/68/Bank_of_Japan_20190223.jpg",
+    "fuji-q-highland": "0/0b/Fuji-Q_Highland_2017_(34125594771).jpg",
+    "korakuen-hall": "!5/5f/Korakuen_Hall_2007.jpg",
+    "keyakizaka-street": "8/8b/Keyakizaka_illuminations_2023_year_end.jpg",
     "fuunji": "7/74/Chicken_Gyokai_Tsukemen_@_Fuunji_@_Shinjuku_(11324269423).jpg",
     "kyubey": "7/73/Sushi_ginza_kyubey_2014.jpg",
     "tsukishima-monja-street": "e/e3/Tsukishima_Monja_Street_(Nakadori_Street),_Tokyo;_January_2017_(01).jpg",
