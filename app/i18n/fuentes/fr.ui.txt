@@ -1013,3 +1013,26 @@
 1013|Ces votes concernent un autre voyage
 1014|Mon voyage est trié par votes
 1015|Effacer les votes de vos amis ?
+1016|Escapades près de chez vous
+1017|Jusqu'à 300 km, par distance
+1018|Des lieux pour un aller-retour dans la journée ou un week-end, à 300 km maximum.
+1019|D'où partez-vous ?
+1020|Utiliser ma position
+1021|Votre position n'est utilisée que sur ce téléphone : elle n'est ni enregistrée ni envoyée.
+1022|Villes du guide à proximité
+1023|Demi-journée
+1024|Journée complète
+1025|Week-end
+1026|Jusqu'à environ 80 km
+1027|De 80 à 150 km
+1028|De 150 à 300 km
+1029|en voiture ou en car
+1030|Voir la fiche
+1031|Voir le guide
+1032|Les durées sont approximatives : elles dépendent de la route, de la circulation et d'une éventuelle traversée en bateau.
+1033|Aucune escapade du guide à moins de 300 km
+1034|La ville du guide la plus proche est :
+1035|Aucune escapade du guide dans ce rayon, mais il y a ces villes.
+1036|Recherche d'escapades
+1037|Impossible de charger les escapades
+1038|Punta del Este

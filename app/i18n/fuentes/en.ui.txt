@@ -1013,3 +1013,26 @@
 1013|Those votes are for another trip
 1014|My trip is now sorted by votes
 1015|Delete your friends' votes?
+1016|Getaways near you
+1017|Up to 300 km, by distance
+1018|Places for a day trip or a weekend away, no more than 300 km away.
+1019|Where are you leaving from?
+1020|Use my location
+1021|Your location is only used on this phone: it is not saved or sent anywhere.
+1022|Nearby cities in the guide
+1023|Half day
+1024|Full day
+1025|Weekend
+1026|Up to about 80 km
+1027|80 to 150 km
+1028|150 to 300 km
+1029|by car or bus
+1030|See details
+1031|See the guide
+1032|Times are approximate: they depend on the road, traffic and whether you need to take a boat.
+1033|There are no getaways in the guide within 300 km
+1034|The closest city in the guide is:
+1035|There are no getaways in the guide within that range, but there are these cities.
+1036|Looking for getaways
+1037|We couldn't load the getaways
+1038|Punta del Este

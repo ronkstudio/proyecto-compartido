@@ -1013,3 +1013,26 @@
 1013|Quei voti sono di un altro viaggio
 1014|Il mio viaggio è ordinato per voti
 1015|Cancellare i voti dei tuoi amici?
+1016|Gite vicino a te
+1017|Fino a 300 km, per distanza
+1018|Posti per andare e tornare in giornata o passare un fine settimana, a non più di 300 km.
+1019|Da dove parti?
+1020|Usa la mia posizione
+1021|La tua posizione viene usata solo su questo telefono: non viene salvata né inviata.
+1022|Città della guida vicine
+1023|Mezza giornata
+1024|Giornata intera
+1025|Fine settimana
+1026|Fino a circa 80 km
+1027|Da 80 a 150 km
+1028|Da 150 a 300 km
+1029|in auto o in pullman
+1030|Vedi la scheda
+1031|Vedi la guida
+1032|I tempi sono indicativi: dipendono dalla strada, dal traffico e dall'eventuale traversata in barca.
+1033|Non ci sono gite della guida entro 300 km
+1034|La città della guida più vicina è:
+1035|Non ci sono gite della guida in questo raggio, ma ci sono queste città.
+1036|Cerco gite
+1037|Non siamo riusciti a caricare le gite
+1038|Punta del Este

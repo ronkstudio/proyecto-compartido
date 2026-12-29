@@ -456,8 +456,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Hay que subir en auto, bus o caminando.": "Hinauf geht es mit Auto, Bus oder zu Fuß.",
 "Un gran palacio barroco con biblioteca, junto al lago Balaton.": "Ein großes Barockschloss mit Bibliothek am Plattensee.",
 "Es un viaje largo: mejor salir temprano.": "Lange Anfahrt: besser früh starten.",
-"Festetics": "Festetics",
-"Balaton": "Plattensee",
 "La fortaleza famosa por resistir a los otomanos.": "Die Festung, berühmt für ihren Widerstand gegen die Osmanen.",
 "Combinalo con las bodegas.": "Mit den Weinkellern kombinieren.",
 "El gran lago de Hungría, con costanera y veleros.": "Ungarns großer See mit Uferpromenade und Segelbooten.",

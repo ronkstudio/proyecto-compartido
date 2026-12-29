@@ -525,7 +525,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Se va en lancha desde Bocagrande o Manga.": "Anreise per Boot ab Bocagrande oder Manga.",
 "Pasadía en una playa privada de Tierra Bomba.": "Tagesausflug an einen Privatstrand auf Tierra Bomba.",
 "Preguntá qué incluye y la hora de vuelta.": "Frag, was inklusive ist und wann es zurückgeht.",
-"pasadía": "Tagespass",
 "Club de playa de cupos limitados, con almuerzo y lancha.": "Beachclub mit begrenzten Plätzen, inklusive Mittagessen und Boot.",
 "Pasadía con almuerzo en un club de playa frente a la ciudad.": "Tagespass mit Mittagessen in einem Beachclub gegenüber der Stadt.",
 "Llevá efectivo para los extras.": "Nimm Bargeld für Extras mit.",

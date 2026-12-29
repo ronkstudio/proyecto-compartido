@@ -1013,3 +1013,26 @@
 1013|Esses votos são de outra viagem
 1014|Minha viagem ficou ordenada por votos
 1015|Apagar os votos dos seus amigos?
+1016|Passeios perto de você
+1017|Até 300 km, por distância
+1018|Lugares para ir e voltar no mesmo dia ou passar um fim de semana, a no máximo 300 km.
+1019|De onde você sai?
+1020|Usar minha localização
+1021|Sua localização é usada só neste celular: não é salva nem enviada.
+1022|Cidades do guia por perto
+1023|Meio dia
+1024|Dia inteiro
+1025|Fim de semana
+1026|Até uns 80 km
+1027|De 80 a 150 km
+1028|De 150 a 300 km
+1029|de carro ou ônibus
+1030|Ver a ficha
+1031|Ver o guia
+1032|Os tempos são aproximados: dependem da estrada, do trânsito e de ter que atravessar de barco.
+1033|Não há passeios do guia a menos de 300 km
+1034|A cidade do guia mais próxima é:
+1035|Não há passeios do guia nesse raio, mas há estas cidades.
+1036|Buscando passeios
+1037|Não conseguimos carregar os passeios
+1038|Punta del Este

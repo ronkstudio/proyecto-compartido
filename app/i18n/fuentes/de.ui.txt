@@ -1013,3 +1013,26 @@
 1013|Diese Stimmen gehören zu einer anderen Reise
 1014|Meine Reise ist jetzt nach Stimmen sortiert
 1015|Die Stimmen deiner Freunde löschen?
+1016|Ausflüge in deiner Nähe
+1017|Bis 300 km, nach Entfernung
+1018|Ziele für einen Tagesausflug oder ein Wochenende, höchstens 300 km entfernt.
+1019|Von wo fährst du los?
+1020|Meinen Standort verwenden
+1021|Dein Standort wird nur auf diesem Handy verwendet: Er wird weder gespeichert noch gesendet.
+1022|Städte des Reiseführers in der Nähe
+1023|Halber Tag
+1024|Ganzer Tag
+1025|Wochenende
+1026|Bis etwa 80 km
+1027|80 bis 150 km
+1028|150 bis 300 km
+1029|mit Auto oder Bus
+1030|Details ansehen
+1031|Reiseführer öffnen
+1032|Die Zeiten sind ungefähr: Sie hängen von der Strecke, vom Verkehr und von einer möglichen Bootsfahrt ab.
+1033|Im Reiseführer gibt es keine Ausflüge im Umkreis von 300 km
+1034|Die nächste Stadt im Reiseführer ist:
+1035|In diesem Umkreis gibt es keine Ausflüge, aber diese Städte.
+1036|Ausflüge werden gesucht
+1037|Die Ausflüge konnten nicht geladen werden
+1038|Punta del Este
