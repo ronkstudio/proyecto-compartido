@@ -108,5 +108,7 @@ window.GUIA_CIUDADES = [
   { id: "iguazu", name: "Puerto Iguazú", country: "Argentina", flag: "🇦🇷", letra: "Nunito:wght@700;800",
     files: ["iguazu", "iguazu-coords", "iguazu-extra", "iguazu-zones", "iguazu-lugares", "iguazu-hoy", "iguazu-local"] },
   { id: "ushuaia", name: "Ushuaia", country: "Argentina", flag: "🇦🇷", letra: "Barlow+Condensed:wght@600;700",
-    files: ["ushuaia", "ushuaia-coords", "ushuaia-extra", "ushuaia-zones", "ushuaia-lugares", "ushuaia-hoy", "ushuaia-local"] }
+    files: ["ushuaia", "ushuaia-coords", "ushuaia-extra", "ushuaia-zones", "ushuaia-lugares", "ushuaia-hoy", "ushuaia-local"] },
+  { id: "sevilla", name: "Sevilla", country: "España", flag: "🇪🇸", letra: "Cormorant+Garamond:wght@600;700",
+    files: ["sevilla", "sevilla-coords", "sevilla-extra", "sevilla-zones", "sevilla-lugares", "sevilla-hoy", "sevilla-local"] }
 ];
