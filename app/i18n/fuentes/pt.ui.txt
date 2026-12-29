@@ -942,3 +942,19 @@
 942|Desfiles e corridas com ruas fechadas hoje
 943|Ruas fechadas
 944|Previsão de chuva: veja o roteiro em lugares cobertos →
+945|Ouvir
+946|Audioguia
+947|Parada
+948|Parada anterior
+949|Próxima parada
+950|Pausar
+951|Continuar
+952|Fechar o audioguia
+953|Avançar sozinho ao chegar a cada parada
+954|Não foi possível ler em voz alta. Tente de novo.
+955|Fim do roteiro. Aproveite!
+956|Quando você chegar à próxima parada, eu continuo sozinho.
+957|Toque em ⏭ quando chegar à próxima parada.
+958|Para avançar sozinho usamos sua localização. Ela não é salva.
+959|Sem permissão de localização: avance com ⏭.
+960|Seu celular não tem voz neste idioma: pode soar com outra.

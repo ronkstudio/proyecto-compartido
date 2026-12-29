@@ -956,7 +956,8 @@
     if (!it) return viewHome();
     const ids = it.steps.map(s => slug(s.ref)).filter(x => byId[x]);
     return '<p><a class="link" href="#/">← Inicio</a></p><h1 class="page-title">' + it.icon + " " + esc(it.name) + '</h1><p class="page-sub">' + esc(it.desc) + " Tocá cada parada para ver el detalle.</p>" +
-      '<p class="plan-actions"><button class="btn primary" data-additin="' + esc(it.id) + '">♥ Guardar todo en Mi viaje</button></p><ol class="steps">' +
+      '<p class="plan-actions"><button class="btn primary" data-additin="' + esc(it.id) + '">♥ Guardar todo en Mi viaje</button>' +
+      (window.AUDIOGUIA ? '<button class="btn" data-audio-it="' + esc(it.id) + '">🔊 Escuchar</button>' : "") + '</p><ol class="steps">' +  // audioguía: js/audioguia.js (tarjeta #466)
       it.steps.map(s => {
         const p = byId[slug(s.ref)];
         const inner = "<small>" + esc(s.when) + "</small><b>" + esc(p ? p.name : s.ref) + "</b><span>" + esc(s.note || (p ? p.sub + " · " + p.barrio : "")) + "</span>";
@@ -1004,6 +1005,7 @@
         (items.length ? '<span class="day-tools">' +
           (items.length > 2 ? '<button class="link" data-optimize="' + d + '">Ordenar recorrido</button>' : "") +
           (hasMap ? '<button class="link" data-planmap="' + d + '">Ver en mapa</button>' : "") +
+          (window.AUDIOGUIA ? '<button class="link" data-audio-ids="' + items.map(p => p.id).join(",") + '" data-audio-titulo="Día ' + d + '">🔊 Escuchar</button>' : "") +   // audioguía (tarjeta #466)
           '<a class="link" href="' + routeUrl(items) + '" target="_blank" rel="noopener">Ruta en Google Maps ↗</a></span>' : "") + "</div>" +
         (() => {   // pronóstico de ese día, si la fecha entra en los próximos 16 días
           const w = forecastFor(dt);
@@ -1297,6 +1299,7 @@
           (LOC.uber && p.ll && p.inCity ? '<a class="btn" href="https://m.uber.com/ul/?action=setPickup&pickup=my_location&dropoff%5Blatitude%5D=' + p.ll[0] + "&dropoff%5Blongitude%5D=" + p.ll[1] + "&dropoff%5Bnickname%5D=" + encodeURIComponent(p.name) + '" target="_blank" rel="noopener">🚕 Ir en Uber</a>' : "") +
           (p.cat === "dormir" && p.sub !== "Departamento" ? '<a class="btn" href="https://www.booking.com/searchresults.html?ss=' + encodeURIComponent(p.name + " " + MAPA) + '" target="_blank" rel="noopener">🛏️ Ver disponibilidad</a>' : "") +
           '<button class="btn" data-share="' + p.id + '">↗ Compartir</button>' +
+          (window.AUDIOGUIA ? '<button class="btn" data-audio-lugar="' + p.id + '">🔊 Escuchar</button>' : "") +   // audioguía (tarjeta #466)
         "</div>" +
         '<div id="sheet-plan">' + sheetPlanHtml(p.id) + "</div>" +
         '<dl class="facts">' +

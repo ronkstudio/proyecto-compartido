@@ -942,3 +942,19 @@
 942|Parades and races with street closures today
 943|Streets closed
 944|Rain is expected: see the indoor plan →
+945|Listen
+946|Audio guide
+947|Stop
+948|Previous stop
+949|Next stop
+950|Pause
+951|Resume
+952|Close the audio guide
+953|Move on automatically when you reach each stop
+954|Couldn't read aloud. Try again.
+955|End of the route. Enjoy!
+956|When you reach the next stop, I'll continue on my own.
+957|Tap ⏭ when you reach the next stop.
+958|To move on automatically we use your location. It isn't saved.
+959|No location permission: use ⏭ to move on.
+960|Your phone has no voice in this language: it may sound like another one.
