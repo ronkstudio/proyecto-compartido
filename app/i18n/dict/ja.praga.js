@@ -509,7 +509,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Confirmá el idioma de la visita.": "ツアーの言語を確認してください。",
 "La capilla decorada con huesos humanos, a una hora de tren.": "人骨で装飾された礼拝堂。列車で1時間です。",
 "La entrada suele combinarse con la catedral.": "入場券は大聖堂とのセットが一般的です。",
-"Kutná Hora": "クトナー・ホラ",
 "La catedral gótica de la antigua ciudad minera de la plata.": "かつての銀鉱の町に建つゴシック大聖堂。",
 "Caminá la calle con estatuas hasta el centro.": "彫像の並ぶ通りを歩いて中心部へ。",
 "El castillo gótico de Carlos IV sobre un bosque, muy cerca de Praga en tren.": "森を見下ろすカレル4世のゴシック様式の城。プラハから列車ですぐです。",
