@@ -112,7 +112,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "A la mañana temprano y a la salida del trabajo, los trenes van llenísimos. Si podés, evitá esas horas con valijas.": "De manhã cedo e no fim do expediente, os trens vão lotados. Se puder, evite esses horários com malas.",
 "El metro no anda toda la noche. Si salís tarde, fijate cuándo pasa el último tren o volvé en taxi.": "O metrô não funciona a noite toda. Se sair tarde, veja quando passa o último trem ou volte de táxi.",
 "Trenes bala y JR": "Trens-bala e JR",
-"Shinkansen": "Shinkansen",
 "Los trenes bala salen de las estaciones de Tokio, Shinagawa y Ueno. Se pagan aparte de la Suica: comprá el pasaje en las máquinas o la boletería de JR, o por la web.": "Os trens-bala saem das estações de Tóquio, Shinagawa e Ueno. São pagos à parte do Suica: compre a passagem nas máquinas ou na bilheteria da JR, ou pela internet.",
 "Japan Rail Pass": "Japan Rail Pass",
 "El pase de trenes de JR para todo Japón. Conviene solo si hacés viajes largos, por ejemplo Tokio, Kioto y Osaka en pocos días: hacé la cuenta antes.": "O passe de trens da JR para todo o Japão. Só compensa se fizer viagens longas, por exemplo Tóquio, Kyoto e Osaka em poucos dias: faça as contas antes.",

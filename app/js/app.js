@@ -684,6 +684,11 @@
       "</div></section>") +
 
 
+      /* Planear otro viaje: pantallas que miran todas las ciudades (js/viajes.js). Viajes de varias ciudades: tarjeta #458. */
+      '<section class="section">' + head("Planeá tu próximo viaje") + '<div class="cats">' +
+        linkCard("#/rutas", "#2f6f8f", "🗺️", "Viajes de varias ciudades", "Rutas armadas, días y traslados") +
+      "</div></section>" +
+
       '<section class="section">' + head("¿Cuánto es en mi moneda?") + convHtml() + "</section>" +
 
       '<section class="section">' + head("Antes de salir") + '<div class="cats">' +
@@ -1342,7 +1347,7 @@
   const scrolls = {};
   const parse = h => { const p = (h || "").replace(/^#\/?/, "").split("/").map(decodeURIComponent); return { name: p[0] || "inicio", arg: p[1] }; };
   const route = () => parse(rendered);
-  const NAV = { barrios: "explorar", itinerario: "inicio", armar: "viaje", guardados: "viaje", pasaporte: "viaje", moverse: "info", consejos: "info", grupo: "viaje", votos: "viaje", imprimir: "info" };
+  const NAV = { barrios: "explorar", itinerario: "inicio", armar: "viaje", guardados: "viaje", pasaporte: "viaje", moverse: "info", consejos: "info", grupo: "viaje", votos: "viaje", rutas: "inicio", ruta: "inicio", imprimir: "info" };
   const renderView = h => {
     const r = parse(h);
     destroyMap();

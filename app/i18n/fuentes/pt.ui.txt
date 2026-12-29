@@ -1013,32 +1013,83 @@
 1013|Esses votos são de outra viagem
 1014|Minha viagem ficou ordenada por votos
 1015|Apagar os votos dos seus amigos?
-1016|Imprimir
-1017|Imprimir o guia da cidade
-1018|Imprimir guia
-1019|Um documento limpo para imprimir ou salvar como PDF. Na janela de impressão, escolha "Salvar como PDF".
-1020|O que imprimir
-1021|A cidade inteira
-1022|O que incluir
-1023|Roteiros prontos
-1024|Dia a dia
-1025|O roteiro
-1026|Lugares por categoria
-1027|Todos os lugares, não só os destaques
-1028|Frases úteis
-1029|Números de emergência
-1030|Imprimir ou salvar PDF
-1031|Com todos os lugares o documento fica longo: pode ter muitas páginas.
-1032|Guia de viagem
-1033|Guia da cidade
-1034|Impresso em
-1035|Informação orientativa: horários e dias de funcionamento mudam. Confirme antes de ir.
-1036|Você ainda não salvou nada.
-1037|Os lugares fora da cidade ou sem localização não entram no mapa.
-1038|Os números são os da lista. Mapa aproximado, sem ruas: para chegar, use o app de mapas.
-1039|Mapa dos lugares numerados
-1040|Os lugares da sua viagem
-1041|Os lugares do roteiro
-1042|Todos os lugares
-1043|Lugares em destaque
-1044|Voltar ao roteiro
+1016|Planeje sua próxima viagem
+1017|Viagens por várias cidades
+1018|Roteiros prontos, dias e deslocamentos
+1019|Roteiros prontos com cidades do guia: quantos dias ficar em cada uma e como ir de uma para outra.
+1020|América do Sul
+1021|América do Norte
+1022|Europa
+1023|Ásia
+1024|Os tempos de viagem são aproximados. Confirme horários e preços com cada empresa antes de comprar.
+1025|Não encontramos esse roteiro
+1026|Ver todos os roteiros
+1027|Você está nesta cidade
+1028|Abrir esta cidade
+1029|Avião
+1030|Ônibus
+1031|Balsa
+1032|Os tempos são da viagem, sem contar o deslocamento até a estação ou o aeroporto. Confirme horários e preços com cada empresa antes de comprar.
+1033|Argentina: cidade, cataratas e lagos
+1034|O mais procurado da Argentina: Buenos Aires, as Cataratas do Iguaçu e os lagos da Patagônia.
+1035|Voo direto de Buenos Aires.
+1036|Quase sempre com escala em Buenos Aires: conte meio dia de viagem.
+1037|Rio da Prata
+1038|Buenos Aires, Montevidéu e as praias de Punta del Este, atravessando o rio de barco.
+1039|Há barcos diretos e outros que combinam com ônibus via Colonia.
+1040|Brasil de praia em praia
+1041|Salvador, Rio de Janeiro e Florianópolis: história, cidade e praias do sul.
+1042|Peru: Lima e Cusco
+1043|A cozinha de Lima e a cidade dos incas, porta de entrada para Machu Picchu.
+1044|Cusco fica a mais de 3.000 m de altitude: no primeiro dia, vá com calma.
+1045|México: capital e Caribe
+1046|Museus, mercados e comida na Cidade do México; depois, praias de água turquesa em Cancún.
+1047|Nova York e Flórida
+1048|Uma semana longa em Nova York e depois o sol de Miami e os parques de Orlando.
+1049|Também dá para ir de carro ou de ônibus.
+1050|Europa clássica em 15 dias
+1051|Londres, Paris, Amsterdã e Berlim, tudo de trem.
+1052|Pelo túnel sob o Canal da Mancha.
+1053|Itália de trem
+1054|Roma, Florença, Veneza e Milão, ligadas por trens rápidos.
+1055|Lisboa, Madri e Barcelona
+1056|O melhor de Portugal e da Espanha em dez dias.
+1057|Entre Lisboa e Madri não há trem rápido direto.
+1058|Trem de alta velocidade.
+1059|Europa central: de Berlim a Budapeste
+1060|Quatro capitais com história, cafés e música, uma depois da outra de trem.
+1061|Japão: Tóquio e Osaka
+1062|A maior cidade do mundo e a capital da comida japonesa.
+1063|Trem-bala (Shinkansen).
+1064|Sudeste Asiático
+1065|Bangkok, Kuala Lumpur e Singapura: templos, mercados de comida e arranha-céus.
+1066|Também há ônibus, de cerca de 5 h.
+1067|Imprimir
+1068|Imprimir o guia da cidade
+1069|Imprimir guia
+1070|Um documento limpo para imprimir ou salvar como PDF. Na janela de impressão, escolha "Salvar como PDF".
+1071|O que imprimir
+1072|A cidade inteira
+1073|O que incluir
+1074|Roteiros prontos
+1075|Dia a dia
+1076|O roteiro
+1077|Lugares por categoria
+1078|Todos os lugares, não só os destaques
+1079|Frases úteis
+1080|Números de emergência
+1081|Imprimir ou salvar PDF
+1082|Com todos os lugares o documento fica longo: pode ter muitas páginas.
+1083|Guia de viagem
+1084|Guia da cidade
+1085|Impresso em
+1086|Informação orientativa: horários e dias de funcionamento mudam. Confirme antes de ir.
+1087|Você ainda não salvou nada.
+1088|Os lugares fora da cidade ou sem localização não entram no mapa.
+1089|Os números são os da lista. Mapa aproximado, sem ruas: para chegar, use o app de mapas.
+1090|Mapa dos lugares numerados
+1091|Os lugares da sua viagem
+1092|Os lugares do roteiro
+1093|Todos os lugares
+1094|Lugares em destaque
+1095|Voltar ao roteiro
