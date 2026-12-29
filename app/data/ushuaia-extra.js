@@ -138,5 +138,12 @@ window.CITY_EXTRA.ushuaia = {
     "Terminales": [["Aeropuerto Malvinas Argentinas", -54.84166, -68.29584], ["Muelle Turístico", -54.80792, -68.30213]]
   },
   photos: {
+    "bahia-ensenada-zaratiegui": "3/3d/Bahia_Ensenada_Tierra_del_Fuego.JPG",
+    "faro-les-eclaireurs": "7/71/Les_Eclaireurs_Lighthouse.jpg",
+    "museo-del-fin-del-mundo": "9/9e/Museo_del_Fin_del_Mundo_-_Sede_Fundacional.jpg",
+    "museo-maritimo-de-ushuaia": "3/30/Ushuaia-museu-maritimo.jpg",
+    "plaza-islas-malvinas": "b/b9/Mural_escultórico_Héroes_de_Malvinas.jpg",
+    "cerro-castor": "e/e8/Cerro_Castor.jpg",
+    "reserva-natural-bahia-encerrada": "a/a7/Bahia_Encerrada_(15772924690).jpg",
   }
 };

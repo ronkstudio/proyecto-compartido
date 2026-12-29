@@ -556,7 +556,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Supermercado junto a la parada de metro.": "Supermarché près de la station de métro.",
 "Muy a mano.": "Très pratique.",
 "Supermercado económico en pleno centro.": "Supermarché bon marché en plein centre.",
-"Bueno para provisiones.": "Bien pour faire des provisions.",
 "Supermercado económico del lado de Buda.": "Supermarché bon marché côté Buda.",
 "Cerca de la estación Batthyány.": "Près de la station Batthyány.",
 "Supermercado económico junto al Mercado Central.": "Supermarché bon marché près du Marché central.",
