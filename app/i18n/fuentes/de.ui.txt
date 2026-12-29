@@ -1013,26 +1013,54 @@
 1013|Diese Stimmen gehören zu einer anderen Reise
 1014|Meine Reise ist jetzt nach Stimmen sortiert
 1015|Die Stimmen deiner Freunde löschen?
-1016|Ausflüge in deiner Nähe
-1017|Bis 300 km, nach Entfernung
-1018|Ziele für einen Tagesausflug oder ein Wochenende, höchstens 300 km entfernt.
-1019|Von wo fährst du los?
-1020|Meinen Standort verwenden
-1021|Dein Standort wird nur auf diesem Handy verwendet: Er wird weder gespeichert noch gesendet.
-1022|Städte des Reiseführers in der Nähe
-1023|Halber Tag
-1024|Ganzer Tag
-1025|Wochenende
-1026|Bis etwa 80 km
-1027|80 bis 150 km
-1028|150 bis 300 km
-1029|mit Auto oder Bus
-1030|Details ansehen
-1031|Reiseführer öffnen
-1032|Die Zeiten sind ungefähr: Sie hängen von der Strecke, vom Verkehr und von einer möglichen Bootsfahrt ab.
-1033|Im Reiseführer gibt es keine Ausflüge im Umkreis von 300 km
-1034|Die nächste Stadt im Reiseführer ist:
-1035|In diesem Umkreis gibt es keine Ausflüge, aber diese Städte.
-1036|Ausflüge werden gesucht
-1037|Die Ausflüge konnten nicht geladen werden
-1038|Punta del Este
+1016|Plane deine nächste Reise
+1017|Reisen durch mehrere Städte
+1018|Fertige Routen, Tage und Verbindungen
+1019|Fertige Routen mit Städten aus dem Reiseführer: wie viele Tage du in jeder bleibst und wie du von einer zur nächsten kommst.
+1020|Südamerika
+1021|Nordamerika
+1022|Europa
+1023|Asien
+1024|Die Reisezeiten sind ungefähr. Prüfe Fahrpläne und Preise vor dem Kauf bei jedem Anbieter.
+1025|Diese Route haben wir nicht gefunden
+1026|Alle Routen ansehen
+1027|Du bist in dieser Stadt
+1028|Diese Stadt öffnen
+1029|Flugzeug
+1030|Fernbus
+1031|Fähre
+1032|Die Zeiten gelten für die Fahrt selbst, ohne den Weg zum Bahnhof oder Flughafen. Prüfe Fahrpläne und Preise vor dem Kauf bei jedem Anbieter.
+1033|Argentinien: Stadt, Wasserfälle und Seen
+1034|Das Beliebteste in Argentinien: Buenos Aires, die Iguazú-Wasserfälle und die Seen Patagoniens.
+1035|Direktflug ab Buenos Aires.
+1036|Fast immer mit Umstieg in Buenos Aires: rechne mit einem halben Reisetag.
+1037|Río de la Plata
+1038|Buenos Aires, Montevideo und die Strände von Punta del Este, mit dem Schiff über den Fluss.
+1039|Es gibt direkte Schiffe und andere mit Busanschluss über Colonia.
+1040|Brasilien von Strand zu Strand
+1041|Salvador da Bahia, Rio de Janeiro und Florianópolis: Geschichte, Großstadt und Strände im Süden.
+1042|Peru: Lima und Cusco
+1043|Die Küche Limas und die Stadt der Inka, Tor zu Machu Picchu.
+1044|Cusco liegt über 3.000 m hoch: Lass es am ersten Tag ruhig angehen.
+1045|Mexiko: Hauptstadt und Karibik
+1046|Museen, Märkte und Essen in Mexiko-Stadt, danach türkisfarbene Strände in Cancún.
+1047|New York und Florida
+1048|Eine lange Woche in New York, danach die Sonne Miamis und die Freizeitparks von Orlando.
+1049|Geht auch mit dem Auto oder dem Fernbus.
+1050|Klassisches Europa in 15 Tagen
+1051|London, Paris, Amsterdam und Berlin, alles mit dem Zug.
+1052|Durch den Tunnel unter dem Ärmelkanal.
+1053|Italien mit dem Zug
+1054|Rom, Florenz, Venedig und Mailand, verbunden durch schnelle Züge.
+1055|Lissabon, Madrid und Barcelona
+1056|Das Beste aus Portugal und Spanien in zehn Tagen.
+1057|Zwischen Lissabon und Madrid gibt es keinen direkten Schnellzug.
+1058|Hochgeschwindigkeitszug.
+1059|Mitteleuropa: von Berlin nach Budapest
+1060|Vier Hauptstädte voller Geschichte, Cafés und Musik, eine nach der anderen mit dem Zug.
+1061|Japan: Tokio und Osaka
+1062|Die größte Stadt der Welt und die Hauptstadt des japanischen Essens.
+1063|Hochgeschwindigkeitszug (Shinkansen).
+1064|Südostasien
+1065|Bangkok, Kuala Lumpur und Singapur: Tempel, Essensmärkte und Wolkenkratzer.
+1066|Es gibt auch Fernbusse, etwa 5 Std.

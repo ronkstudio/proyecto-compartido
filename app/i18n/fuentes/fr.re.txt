@@ -58,3 +58,7 @@ Pas aujourd'hui ({1}) : ferme généralement le {2}.
 1 $1 ≈ $2 pesos chiliens
 1 $1 ≈ $2 soles péruviens
 1 $1 ≈ $2 pesos uruguayens
+$1 jours
+$1 villes
+environ $1,5 h
+environ $1 h

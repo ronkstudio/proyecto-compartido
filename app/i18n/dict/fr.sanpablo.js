@@ -498,7 +498,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un hotel en una de las zonas con más vida de noche, con restaurante buffet.": "Un hôtel dans l'un des quartiers les plus animés la nuit, avec restaurant buffet.",
 "Si buscás silencio, pedí habitación alta.": "Si vous cherchez le calme, demandez une chambre en hauteur.",
 "Habitaciones amplias, spa, gimnasio y un interior moderno; el exterior también tiene encanto.": "Des chambres spacieuses, un spa, une salle de sport et un intérieur moderne ; l'extérieur a aussi du charme.",
-"Reservá con anticipación en temporada.": "Réservez à l'avance en haute saison.",
 "Un hotel boutique de estilo europeo con restaurante, spa y piscina cubierta.": "Un hôtel de charme de style européen avec restaurant, spa et piscine intérieure.",
 "Pensado para escapadas románticas.": "Pensé pour des escapades romantiques.",
 "El hotel de la cadena Hilton en la Paulista, con restaurante, piscinas y habitaciones accesibles.": "L'hôtel de la chaîne Hilton sur la Paulista, avec restaurant, piscines et chambres accessibles.",

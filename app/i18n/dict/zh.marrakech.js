@@ -436,7 +436,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Centro comercial de Guéliz.": "Guéliz 的购物中心。",
 "Para tiendas de marcas.": "适合逛品牌店。",
 "Hipermercado grande de las afueras.": "郊区的大型超市。",
-"Se llega en taxi.": "需要打车前往。",
 "Hanut, la tienda de barrio, para agua, snacks y lo de todos los días.": "Hanut，街坊小店，可买水、零食和日常用品。",
 "Pedí el agua fría.": "请要冰的水。",
 "Hanut con productos básicos y bebidas, en Guéliz.": "Guéliz 的 hanut，有基本商品和饮料。",

@@ -58,3 +58,7 @@ Hoje não: costuma fechar {2}.
 1 $1 ≈ $2 pesos chilenos
 1 $1 ≈ $2 soles peruanos
 1 $1 ≈ $2 pesos uruguaios
+$1 dias
+$1 cidades
+cerca de $1,5 h
+cerca de $1 h

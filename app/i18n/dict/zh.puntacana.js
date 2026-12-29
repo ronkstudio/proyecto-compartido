@@ -479,7 +479,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Hostel con habitaciones privadas y compartidas, cocina y terraza en el techo.": "青年旅舍,有单间和合住房间、厨房和屋顶露台。",
 "Es de los pocos hostels de la zona.": "这是该地区为数不多的青年旅舍之一。",
 "Hostel en Bávaro.": "Bávaro 的青年旅舍。",
-"Para viajar con presupuesto ajustado.": "适合预算紧张的旅行。",
 "Casa de huéspedes en Verón.": "Verón 的民宿。",
 "Se combina con auto o transporte privado.": "建议搭配自驾或包车出行。",
 "Casa de huéspedes en una casa familiar, a pasos de la zona de Cortecito.": "设在家庭住宅里的民宿,离 Cortecito 地区只有几步路。",

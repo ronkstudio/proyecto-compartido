@@ -436,7 +436,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Centro comercial de Guéliz.": "Guélizにあるショッピングセンター。",
 "Para tiendas de marcas.": "ブランドショップを見るのに。",
 "Hipermercado grande de las afueras.": "郊外にある大型スーパー。",
-"Se llega en taxi.": "タクシーで行きます。",
 "Hanut, la tienda de barrio, para agua, snacks y lo de todos los días.": "Hanut（近所の小さな店）。水やスナック、日用品が買えます。",
 "Pedí el agua fría.": "冷たい水を頼みましょう。",
 "Hanut con productos básicos y bebidas, en Guéliz.": "Guélizにある、基本的な食料品と飲み物を扱うhanut。",

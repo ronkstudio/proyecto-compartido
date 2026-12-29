@@ -40,6 +40,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Bósforo y alrededores": "The Bosphorus and surroundings",
 "Pueblos sobre el agua": "Villages on the water",
 "Los pueblos de la orilla del Bósforo, fortalezas y parques con vista al estrecho.": "The villages on the Bosphorus shore, fortresses and parks with a view of the strait.",
+"Islas de los Príncipes": "Princes' Islands",
 "Sin autos, a una hora en barco": "No cars, one hour away by boat",
 "Büyükada y otras islas del mar de Mármara, con casas de madera y paseos en bici o coche de caballos.": "Büyükada and other islands in the Sea of Marmara, with wooden houses and rides by bike or horse carriage.",
 "Estambul en 1 día": "Istanbul in 1 day",

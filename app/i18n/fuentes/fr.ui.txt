@@ -1013,26 +1013,54 @@
 1013|Ces votes concernent un autre voyage
 1014|Mon voyage est trié par votes
 1015|Effacer les votes de vos amis ?
-1016|Escapades près de chez vous
-1017|Jusqu'à 300 km, par distance
-1018|Des lieux pour un aller-retour dans la journée ou un week-end, à 300 km maximum.
-1019|D'où partez-vous ?
-1020|Utiliser ma position
-1021|Votre position n'est utilisée que sur ce téléphone : elle n'est ni enregistrée ni envoyée.
-1022|Villes du guide à proximité
-1023|Demi-journée
-1024|Journée complète
-1025|Week-end
-1026|Jusqu'à environ 80 km
-1027|De 80 à 150 km
-1028|De 150 à 300 km
-1029|en voiture ou en car
-1030|Voir la fiche
-1031|Voir le guide
-1032|Les durées sont approximatives : elles dépendent de la route, de la circulation et d'une éventuelle traversée en bateau.
-1033|Aucune escapade du guide à moins de 300 km
-1034|La ville du guide la plus proche est :
-1035|Aucune escapade du guide dans ce rayon, mais il y a ces villes.
-1036|Recherche d'escapades
-1037|Impossible de charger les escapades
-1038|Punta del Este
+1016|Préparez votre prochain voyage
+1017|Voyages en plusieurs villes
+1018|Itinéraires prêts, jours et trajets
+1019|Des itinéraires prêts avec des villes du guide : combien de jours rester dans chacune et comment aller de l'une à l'autre.
+1020|Amérique du Sud
+1021|Amérique du Nord
+1022|Europe
+1023|Asie
+1024|Les temps de trajet sont approximatifs. Vérifiez horaires et prix auprès de chaque compagnie avant d'acheter.
+1025|Itinéraire introuvable
+1026|Voir tous les itinéraires
+1027|Vous êtes dans cette ville
+1028|Ouvrir cette ville
+1029|Avion
+1030|Car
+1031|Ferry
+1032|Les temps indiqués sont ceux du trajet, sans compter l'accès à la gare ou à l'aéroport. Vérifiez horaires et prix auprès de chaque compagnie avant d'acheter.
+1033|Argentine : ville, chutes et lacs
+1034|Le grand classique argentin : Buenos Aires, les chutes d'Iguazú et les lacs de Patagonie.
+1035|Vol direct depuis Buenos Aires.
+1036|Presque toujours avec escale à Buenos Aires : comptez une demi-journée de voyage.
+1037|Río de la Plata
+1038|Buenos Aires, Montevideo et les plages de Punta del Este, en traversant le fleuve en bateau.
+1039|Il y a des bateaux directs et d'autres combinés avec un car via Colonia.
+1040|Le Brésil de plage en plage
+1041|Salvador de Bahia, Rio de Janeiro et Florianópolis : histoire, ville et plages du sud.
+1042|Pérou : Lima et Cusco
+1043|La cuisine de Lima et la ville des Incas, porte du Machu Picchu.
+1044|Cusco est à plus de 3 000 m d'altitude : le premier jour, allez-y doucement.
+1045|Mexique : capitale et Caraïbes
+1046|Musées, marchés et cuisine à Mexico, puis plages turquoise à Cancún.
+1047|New York et la Floride
+1048|Une longue semaine à New York, puis le soleil de Miami et les parcs d'Orlando.
+1049|On peut aussi y aller en voiture ou en car.
+1050|L'Europe classique en 15 jours
+1051|Londres, Paris, Amsterdam et Berlin, tout en train.
+1052|Par le tunnel sous la Manche.
+1053|L'Italie en train
+1054|Rome, Florence, Venise et Milan, reliées par des trains rapides.
+1055|Lisbonne, Madrid et Barcelone
+1056|Le meilleur du Portugal et de l'Espagne en dix jours.
+1057|Il n'y a pas de train rapide direct entre Lisbonne et Madrid.
+1058|Train à grande vitesse.
+1059|L'Europe centrale : de Berlin à Budapest
+1060|Quatre capitales pleines d'histoire, de cafés et de musique, l'une après l'autre en train.
+1061|Japon : Tokyo et Osaka
+1062|La plus grande ville du monde et la capitale de la cuisine japonaise.
+1063|Train à grande vitesse (Shinkansen).
+1064|Asie du Sud-Est
+1065|Bangkok, Kuala Lumpur et Singapour : temples, marchés de rue et gratte-ciel.
+1066|Il y a aussi des cars, environ 5 h.

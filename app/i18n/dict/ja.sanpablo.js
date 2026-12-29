@@ -498,7 +498,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un hotel en una de las zonas con más vida de noche, con restaurante buffet.": "ナイトライフが最も盛んなエリアの一つにあるホテルで、ビュッフェレストランがあります。",
 "Si buscás silencio, pedí habitación alta.": "静けさを求めるなら、高層階の部屋をお願いしましょう。",
 "Habitaciones amplias, spa, gimnasio y un interior moderno; el exterior también tiene encanto.": "広い客室、スパ、ジム、モダンな内装があり、外観にも趣があります。",
-"Reservá con anticipación en temporada.": "繁忙期は早めに予約してください。",
 "Un hotel boutique de estilo europeo con restaurante, spa y piscina cubierta.": "ヨーロッパ風のブティックホテルで、レストラン、スパ、屋内プールがあります。",
 "Pensado para escapadas románticas.": "ロマンチックな小旅行向けです。",
 "El hotel de la cadena Hilton en la Paulista, con restaurante, piscinas y habitaciones accesibles.": "パウリスタ大通りにあるヒルトン系列のホテルで、レストラン、プール、バリアフリー対応の客室があります。",
