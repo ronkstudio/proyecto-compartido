@@ -9,7 +9,7 @@
    Los datos salen de data/escapadas.js (lo arma herramientas/ciudad/escapadas.js; se baja recién al abrir esta pantalla).
    La ubicación queda solo en memoria: no se guarda ni se envía. Lo que sí se guarda en el teléfono es la ciudad elegida como origen.
    El tiempo es aproximado: distancia en línea recta × 1,3 (las rutas no son rectas) a unos 70 km/h.
-   Este archivo se carga antes que js/app.js, que llama a GUIA_ESCAPADAS_VISTA() desde su router. */
+   Este archivo se carga antes que js/app.js y se anota en GUIA_VISTAS, la lista de pantallas en archivo propio que usa su router. */
 (() => {
   "use strict";
   const KEY = "guia.escapadas.origen";
@@ -134,7 +134,7 @@
     '<p class="page-sub">Lugares para ir y volver en el día o pasar un fin de semana, a no más de 300 km.</p>' +
     '<div id="esc-root">' + selector() + '<div id="esc-res" aria-live="polite">' + resultados() + "</div></div>";
 
-  /* Lo llama js/app.js al entrar a #/escapadas. */
+  /* Lo llama js/app.js (por GUIA_VISTAS) al entrar a #/escapadas. */
   window.GUIA_ESCAPADAS_VISTA = () => {
     if (!origen) {
       const g = guardado();
@@ -143,6 +143,7 @@
     cargar();
     return html();
   };
+  (window.GUIA_VISTAS = window.GUIA_VISTAS || {}).escapadas = () => window.GUIA_ESCAPADAS_VISTA();
   /* El globo deja elegido el origen antes de abrir la pantalla. */
   window.GUIA_ESCAPADAS_ORIGEN = o => { origen = o; guardar(o); };
 

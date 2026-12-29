@@ -525,6 +525,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Se va en lancha desde Bocagrande o Manga.": "ボカグランデかマンガからボートで行く。",
 "Pasadía en una playa privada de Tierra Bomba.": "ティエラ・ボンバのプライベートビーチ日帰りプラン。",
 "Preguntá qué incluye y la hora de vuelta.": "含まれる内容と帰りの時間を確認して。",
+"pasadía": "日帰りプラン",
 "Club de playa de cupos limitados, con almuerzo y lancha.": "定員制のビーチクラブ。昼食とボート付き。",
 "Pasadía con almuerzo en un club de playa frente a la ciudad.": "街の対岸のビーチクラブで過ごす昼食付き日帰りプラン。",
 "Llevá efectivo para los extras.": "追加料金用に現金を持参して。",

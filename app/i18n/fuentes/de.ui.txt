@@ -958,26 +958,58 @@
 958|Für das automatische Weiter nutzen wir deinen Standort. Er wird nicht gespeichert.
 959|Keine Standortfreigabe: weiter mit ⏭.
 960|Dein Handy hat keine Stimme in dieser Sprache: es kann eine andere klingen.
-961|Ausflüge in deiner Nähe
-962|Bis 300 km, nach Entfernung
-963|Ziele für einen Tagesausflug oder ein Wochenende, höchstens 300 km entfernt.
-964|Von wo fährst du los?
-965|Meinen Standort verwenden
-966|Dein Standort wird nur auf diesem Handy verwendet: Er wird weder gespeichert noch gesendet.
-967|Städte des Reiseführers in der Nähe
-968|Halber Tag
-969|Ganzer Tag
-970|Wochenende
-971|Bis etwa 80 km
-972|80 bis 150 km
-973|150 bis 300 km
-974|mit Auto oder Bus
-975|Details ansehen
-976|Reiseführer öffnen
-977|Die Zeiten sind ungefähr: Sie hängen von der Strecke, vom Verkehr und von einer möglichen Bootsfahrt ab.
-978|Im Reiseführer gibt es keine Ausflüge im Umkreis von 300 km
-979|Die nächste Stadt im Reiseführer ist:
-980|In diesem Umkreis gibt es keine Ausflüge, aber diese Städte.
-981|Ausflüge werden gesucht
-982|Die Ausflüge konnten nicht geladen werden
-983|Punta del Este
+961|Mit Freunden teilen
+962|Gruppenreise
+963|Schick deine Reise an deine Freunde: Jeder markiert die Orte mit 👍 oder 👎 und schickt dir einen Link mit seinen Stimmen zurück. Ohne Konto: Nichts wird außerhalb der Handys gespeichert.
+964|Füge Orte zu Meine Reise hinzu und teile sie dann mit deinen Freunden.
+965|1. Teile deine Reise
+966|Dein Spitzname (optional)
+967|Zum Beispiel Caro
+968|Link kopieren
+969|Der Link enthält nur deine Orte und die Tage. Wenn du die Reise änderst, schick den Link noch einmal.
+970|2. Füge die erhaltenen Stimmen hinzu
+971|Wenn du den Link eines Freundes geöffnet hast und er nicht gezählt wurde, füge ihn hier ein (auch mehrere auf einmal).
+972|Füge hier die Links deiner Freunde ein
+973|Stimmen hinzufügen
+974|Abgestimmt haben:
+975|Ohne Spitznamen
+976|3. Wie abgestimmt wurde
+977|In Reihenfolge der Reise zeigen
+978|Nach Stimmen sortieren
+979|Du hast noch keine Stimmen hinzugefügt.
+980|Stimmen
+981|Dafür
+982|Dagegen
+983|Meine Reise nach Stimmen sortieren
+984|Stimmen löschen
+985|„Meine Reise nach Stimmen sortieren“ stellt an jedem Tag die Orte mit den meisten Stimmen nach vorne.
+986|Dieser Link funktioniert nicht
+987|Vielleicht wurde er beim Kopieren abgeschnitten. Bitte die Person, die ihn geschickt hat, ihn noch einmal zu senden.
+988|Diese Reise ist für eine andere Stadt
+989|Reise öffnen
+990|Jemand hat eine Reise mit dir geteilt
+991|Reise von
+992|Markiere mit 👍, was du gerne machen würdest, und mit 👎, was nicht. Zum Schluss schickst du deine Stimmen mit dem Knopf unten.
+993|Einige Orte der Reise sind nicht mehr im Reiseführer und werden nicht angezeigt.
+994|Diese Reise hat keine Orte
+995|Gefällt mir
+996|Gefällt mir nicht
+997|Schick deine Stimmen
+998|Bewertete Orte:
+999|Damit man weiß, wer abgestimmt hat
+1000|Meine Stimmen senden
+1001|Es entsteht ein Link mit deinen Stimmen: Schick ihn an die Person, die dir die Reise geteilt hat. Dein Spitzname wird auf diesem Handy nicht gespeichert.
+1002|Stimmen hinzugefügt
+1003|Diese Stimmen gehören zu einer Reise in eine andere Stadt
+1004|Diese Stimmen gehören nicht zu deiner Reise auf diesem Handy
+1005|Öffne den Link in dem Browser, in dem du die Reise geplant hast, oder kopiere ihn und füge ihn unter Meine Reise → Gruppenreise ein.
+1006|Zur Gruppenreise
+1007|Meine Stimmen
+1008|Meine Stimmen für deine Reise
+1009|Hilfst du mir beim Aussuchen? Stimm über die Orte meiner Reise ab.
+1010|Link kopiert
+1011|Keine Abstimmungslinks gefunden
+1012|Einige Stimmen wurden hinzugefügt; andere gehörten zu einer anderen Reise
+1013|Diese Stimmen gehören zu einer anderen Reise
+1014|Meine Reise ist jetzt nach Stimmen sortiert
+1015|Die Stimmen deiner Freunde löschen?

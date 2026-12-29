@@ -399,6 +399,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Subí por las calles de Higashiyama, llenas de tiendas, y con tiempo de sobra.": "Go up through the streets of Higashiyama, full of shops, and give yourself plenty of time.",
 "El santuario que marca el borde del barrio de Gion, de entrada libre y abierto de noche.": "The shrine that marks the edge of the Gion neighborhood, free to enter and open at night.",
 "De noche está iluminado con faroles: es un buen cierre de día.": "At night it's lit with lanterns: it's a good way to end the day.",
+"Gion": "Gion",
 "El Pabellón de Plata, un templo con jardín de arena, que sale en todas las guías.": "The Silver Pavilion, a temple with a sand garden, which appears in every guidebook.",
 "Se combina con el Camino de la Filosofía hacia el sur.": "It combines with the Philosopher's Path heading south.",
 "Un templo con una gran puerta de madera y un acueducto de ladrillo en los jardines.": "A temple with a large wooden gate and a brick aqueduct in its gardens.",

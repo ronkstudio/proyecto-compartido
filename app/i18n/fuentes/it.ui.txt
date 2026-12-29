@@ -958,26 +958,58 @@
 958|Per andare avanti da sola usiamo la tua posizione. Non viene salvata.
 959|Senza permesso di posizione: vai avanti con ⏭.
 960|Il telefono non ha una voce in questa lingua: potrebbe usarne un'altra.
-961|Gite vicino a te
-962|Fino a 300 km, per distanza
-963|Posti per andare e tornare in giornata o passare un fine settimana, a non più di 300 km.
-964|Da dove parti?
-965|Usa la mia posizione
-966|La tua posizione viene usata solo su questo telefono: non viene salvata né inviata.
-967|Città della guida vicine
-968|Mezza giornata
-969|Giornata intera
-970|Fine settimana
-971|Fino a circa 80 km
-972|Da 80 a 150 km
-973|Da 150 a 300 km
-974|in auto o in pullman
-975|Vedi la scheda
-976|Vedi la guida
-977|I tempi sono indicativi: dipendono dalla strada, dal traffico e dall'eventuale traversata in barca.
-978|Non ci sono gite della guida entro 300 km
-979|La città della guida più vicina è:
-980|Non ci sono gite della guida in questo raggio, ma ci sono queste città.
-981|Cerco gite
-982|Non siamo riusciti a caricare le gite
-983|Punta del Este
+961|Condividi con gli amici
+962|Viaggio di gruppo
+963|Manda il tuo viaggio agli amici: ognuno segna 👍 o 👎 sui luoghi e ti rimanda un link con i suoi voti. Senza account: non si salva nulla fuori dai telefoni.
+964|Aggiungi luoghi a Il mio viaggio e poi condividili con gli amici.
+965|1. Condividi il tuo viaggio
+966|Il tuo soprannome (facoltativo)
+967|Per esempio, Caro
+968|Copia link
+969|Il link contiene solo i tuoi luoghi e i giorni. Se cambi il viaggio, rimanda il link.
+970|2. Aggiungi i voti che ti hanno mandato
+971|Se hai aperto il link di un amico e non è stato aggiunto, incollalo qui (puoi incollarne più di uno).
+972|Incolla qui i link dei tuoi amici
+973|Aggiungi voti
+974|Hanno votato:
+975|Senza soprannome
+976|3. Come hanno votato
+977|Vedi nell'ordine del viaggio
+978|Ordina per voti
+979|Non hai ancora aggiunto voti.
+980|Voti
+981|A favore
+982|Contro
+983|Ordina Il mio viaggio per voti
+984|Cancella voti
+985|"Ordina Il mio viaggio per voti" mette per primi, in ogni giorno, i luoghi più votati.
+986|Questo link non funziona
+987|Forse si è interrotto durante la copia. Chiedi a chi te l'ha mandato di rimandarlo.
+988|Questo viaggio è di un'altra città
+989|Apri il viaggio
+990|Ti hanno condiviso un viaggio
+991|Viaggio di
+992|Segna 👍 su ciò che ti piacerebbe fare e 👎 su ciò che no. Alla fine, manda i tuoi voti con il pulsante qui sotto.
+993|Alcuni luoghi del viaggio non sono più nella guida e non vengono mostrati.
+994|Questo viaggio non ha luoghi
+995|Mi piace
+996|Non mi piace
+997|Manda i tuoi voti
+998|Luoghi votati:
+999|Così sanno chi ha votato
+1000|Manda i miei voti
+1001|Si crea un link con i tuoi voti: mandalo a chi ti ha passato il viaggio. Il tuo soprannome non viene salvato su questo telefono.
+1002|Voti aggiunti
+1003|Questi voti sono di un viaggio in un'altra città
+1004|Questi voti non sono del tuo viaggio su questo telefono
+1005|Apri il link nel browser dove hai creato il viaggio, oppure copialo e incollalo in Il mio viaggio → Viaggio di gruppo.
+1006|Vai a Viaggio di gruppo
+1007|I miei voti
+1008|I miei voti per il tuo viaggio
+1009|Mi aiuti a scegliere? Vota i luoghi del mio viaggio.
+1010|Link copiato
+1011|Non abbiamo trovato link di voti
+1012|Alcuni voti sono stati aggiunti; altri erano di un altro viaggio
+1013|Quei voti sono di un altro viaggio
+1014|Il mio viaggio è ordinato per voti
+1015|Cancellare i voti dei tuoi amici?

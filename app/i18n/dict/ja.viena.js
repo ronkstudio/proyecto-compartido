@@ -570,6 +570,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Novena sinfonía": "第九交響曲",
 "La montaña clásica de los vieneses, con teleférico y senderos.": "ウィーンっ子おなじみの山。ロープウェイと登山道がある。",
 "Arriba el clima cambia rápido.": "山の上は天気が変わりやすい。",
+"Rax": "Rax",
 "El antiguo pabellón de caza ligado a la muerte del príncipe heredero Rodolfo, hoy convento.": "ルドルフ皇太子の死にゆかりのある旧狩猟館で、現在は修道院。",
 "Se combina con Heiligenkreuz.": "Heiligenkreuzと組み合わせられる。",
 "Hostel de cadena austríaca cerca del mercado.": "市場近くのオーストリア系チェーンのホステル。",

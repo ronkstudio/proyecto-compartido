@@ -509,6 +509,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Confirmá el idioma de la visita.": "请确认导览语言。",
 "La capilla decorada con huesos humanos, a una hora de tren.": "用人骨装饰的礼拜堂，乘火车约一小时。",
 "La entrada suele combinarse con la catedral.": "门票通常可与大教堂联票。",
+"Kutná Hora": "库特纳霍拉",
 "La catedral gótica de la antigua ciudad minera de la plata.": "昔日银矿之城的哥特式大教堂。",
 "Caminá la calle con estatuas hasta el centro.": "沿立有雕像的街道步行到市中心。",
 "El castillo gótico de Carlos IV sobre un bosque, muy cerca de Praga en tren.": "查理四世的哥特式城堡，矗立于森林之上，从布拉格乘火车很近。",
