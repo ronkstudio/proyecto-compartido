@@ -942,54 +942,70 @@
 942|Paraden und Läufe mit Straßensperrungen heute
 943|Straßen gesperrt
 944|Es wird Regen erwartet: Sieh dir den Plan für drinnen an →
-945|Plane deine nächste Reise
-946|Reisen durch mehrere Städte
-947|Fertige Routen, Tage und Verbindungen
-948|Fertige Routen mit Städten aus dem Reiseführer: wie viele Tage du in jeder bleibst und wie du von einer zur nächsten kommst.
-949|Südamerika
-950|Nordamerika
-951|Europa
-952|Asien
-953|Die Reisezeiten sind ungefähr. Prüfe Fahrpläne und Preise vor dem Kauf bei jedem Anbieter.
-954|Diese Route haben wir nicht gefunden
-955|Alle Routen ansehen
-956|Du bist in dieser Stadt
-957|Diese Stadt öffnen
-958|Flugzeug
-959|Fernbus
-960|Fähre
-961|Die Zeiten gelten für die Fahrt selbst, ohne den Weg zum Bahnhof oder Flughafen. Prüfe Fahrpläne und Preise vor dem Kauf bei jedem Anbieter.
-962|Argentinien: Stadt, Wasserfälle und Seen
-963|Das Beliebteste in Argentinien: Buenos Aires, die Iguazú-Wasserfälle und die Seen Patagoniens.
-964|Direktflug ab Buenos Aires.
-965|Fast immer mit Umstieg in Buenos Aires: rechne mit einem halben Reisetag.
-966|Río de la Plata
-967|Buenos Aires, Montevideo und die Strände von Punta del Este, mit dem Schiff über den Fluss.
-968|Es gibt direkte Schiffe und andere mit Busanschluss über Colonia.
-969|Brasilien von Strand zu Strand
-970|Salvador da Bahia, Rio de Janeiro und Florianópolis: Geschichte, Großstadt und Strände im Süden.
-971|Peru: Lima und Cusco
-972|Die Küche Limas und die Stadt der Inka, Tor zu Machu Picchu.
-973|Cusco liegt über 3.000 m hoch: Lass es am ersten Tag ruhig angehen.
-974|Mexiko: Hauptstadt und Karibik
-975|Museen, Märkte und Essen in Mexiko-Stadt, danach türkisfarbene Strände in Cancún.
-976|New York und Florida
-977|Eine lange Woche in New York, danach die Sonne Miamis und die Freizeitparks von Orlando.
-978|Geht auch mit dem Auto oder dem Fernbus.
-979|Klassisches Europa in 15 Tagen
-980|London, Paris, Amsterdam und Berlin, alles mit dem Zug.
-981|Durch den Tunnel unter dem Ärmelkanal.
-982|Italien mit dem Zug
-983|Rom, Florenz, Venedig und Mailand, verbunden durch schnelle Züge.
-984|Lissabon, Madrid und Barcelona
-985|Das Beste aus Portugal und Spanien in zehn Tagen.
-986|Zwischen Lissabon und Madrid gibt es keinen direkten Schnellzug.
-987|Hochgeschwindigkeitszug.
-988|Mitteleuropa: von Berlin nach Budapest
-989|Vier Hauptstädte voller Geschichte, Cafés und Musik, eine nach der anderen mit dem Zug.
-990|Japan: Tokio und Osaka
-991|Die größte Stadt der Welt und die Hauptstadt des japanischen Essens.
-992|Hochgeschwindigkeitszug (Shinkansen).
-993|Südostasien
-994|Bangkok, Kuala Lumpur und Singapur: Tempel, Essensmärkte und Wolkenkratzer.
-995|Es gibt auch Fernbusse, etwa 5 Std.
+945|Anhören
+946|Audioguide
+947|Station
+948|Vorherige Station
+949|Nächste Station
+950|Pause
+951|Weiter
+952|Audioguide schließen
+953|Automatisch weiter, wenn du eine Station erreichst
+954|Vorlesen hat nicht geklappt. Versuch es noch einmal.
+955|Ende der Tour. Viel Spaß!
+956|Wenn du die nächste Station erreichst, geht es automatisch weiter.
+957|Tippe auf ⏭, wenn du die nächste Station erreichst.
+958|Für das automatische Weiter nutzen wir deinen Standort. Er wird nicht gespeichert.
+959|Keine Standortfreigabe: weiter mit ⏭.
+960|Dein Handy hat keine Stimme in dieser Sprache: es kann eine andere klingen.
+961|Plane deine nächste Reise
+962|Reisen durch mehrere Städte
+963|Fertige Routen, Tage und Verbindungen
+964|Fertige Routen mit Städten aus dem Reiseführer: wie viele Tage du in jeder bleibst und wie du von einer zur nächsten kommst.
+965|Südamerika
+966|Nordamerika
+967|Europa
+968|Asien
+969|Die Reisezeiten sind ungefähr. Prüfe Fahrpläne und Preise vor dem Kauf bei jedem Anbieter.
+970|Diese Route haben wir nicht gefunden
+971|Alle Routen ansehen
+972|Du bist in dieser Stadt
+973|Diese Stadt öffnen
+974|Flugzeug
+975|Fernbus
+976|Fähre
+977|Die Zeiten gelten für die Fahrt selbst, ohne den Weg zum Bahnhof oder Flughafen. Prüfe Fahrpläne und Preise vor dem Kauf bei jedem Anbieter.
+978|Argentinien: Stadt, Wasserfälle und Seen
+979|Das Beliebteste in Argentinien: Buenos Aires, die Iguazú-Wasserfälle und die Seen Patagoniens.
+980|Direktflug ab Buenos Aires.
+981|Fast immer mit Umstieg in Buenos Aires: rechne mit einem halben Reisetag.
+982|Río de la Plata
+983|Buenos Aires, Montevideo und die Strände von Punta del Este, mit dem Schiff über den Fluss.
+984|Es gibt direkte Schiffe und andere mit Busanschluss über Colonia.
+985|Brasilien von Strand zu Strand
+986|Salvador da Bahia, Rio de Janeiro und Florianópolis: Geschichte, Großstadt und Strände im Süden.
+987|Peru: Lima und Cusco
+988|Die Küche Limas und die Stadt der Inka, Tor zu Machu Picchu.
+989|Cusco liegt über 3.000 m hoch: Lass es am ersten Tag ruhig angehen.
+990|Mexiko: Hauptstadt und Karibik
+991|Museen, Märkte und Essen in Mexiko-Stadt, danach türkisfarbene Strände in Cancún.
+992|New York und Florida
+993|Eine lange Woche in New York, danach die Sonne Miamis und die Freizeitparks von Orlando.
+994|Geht auch mit dem Auto oder dem Fernbus.
+995|Klassisches Europa in 15 Tagen
+996|London, Paris, Amsterdam und Berlin, alles mit dem Zug.
+997|Durch den Tunnel unter dem Ärmelkanal.
+998|Italien mit dem Zug
+999|Rom, Florenz, Venedig und Mailand, verbunden durch schnelle Züge.
+1000|Lissabon, Madrid und Barcelona
+1001|Das Beste aus Portugal und Spanien in zehn Tagen.
+1002|Zwischen Lissabon und Madrid gibt es keinen direkten Schnellzug.
+1003|Hochgeschwindigkeitszug.
+1004|Mitteleuropa: von Berlin nach Budapest
+1005|Vier Hauptstädte voller Geschichte, Cafés und Musik, eine nach der anderen mit dem Zug.
+1006|Japan: Tokio und Osaka
+1007|Die größte Stadt der Welt und die Hauptstadt des japanischen Essens.
+1008|Hochgeschwindigkeitszug (Shinkansen).
+1009|Südostasien
+1010|Bangkok, Kuala Lumpur und Singapur: Tempel, Essensmärkte und Wolkenkratzer.
+1011|Es gibt auch Fernbusse, etwa 5 Std.

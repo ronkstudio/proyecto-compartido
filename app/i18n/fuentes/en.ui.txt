@@ -942,54 +942,70 @@
 942|Parades and races with street closures today
 943|Streets closed
 944|Rain is expected: see the indoor plan →
-945|Plan your next trip
-946|Multi-city trips
-947|Ready-made routes, days and transfers
-948|Ready-made routes with cities from the guide: how many days to stay in each and how to get from one to the next.
-949|South America
-950|North America
-951|Europe
-952|Asia
-953|Travel times are approximate. Check schedules and prices with each company before buying.
-954|We couldn't find that route
-955|See all routes
-956|You're in this city
-957|Open this city
-958|Plane
-959|Bus
-960|Ferry
-961|Times are for the journey itself, not counting getting to the station or airport. Check schedules and prices with each company before buying.
-962|Argentina: city, waterfalls and lakes
-963|Argentina's favorites: Buenos Aires, Iguazú Falls and the lakes of Patagonia.
-964|Direct flight from Buenos Aires.
-965|Almost always with a stopover in Buenos Aires: allow half a day of travel.
-966|Río de la Plata
-967|Buenos Aires, Montevideo and the beaches of Punta del Este, crossing the river by boat.
-968|There are direct boats and others that connect with a bus via Colonia.
-969|Brazil, beach to beach
-970|Salvador da Bahia, Rio de Janeiro and Florianópolis: history, city life and southern beaches.
-971|Peru: Lima and Cusco
-972|Lima's food and the city of the Incas, gateway to Machu Picchu.
-973|Cusco is over 3,000 m above sea level: take the first day easy.
-974|Mexico: capital and Caribbean
-975|Museums, markets and food in Mexico City; then turquoise beaches in Cancún.
-976|New York and Florida
-977|A long week in New York, then the Miami sun and the Orlando theme parks.
-978|You can also go by car or bus.
-979|Classic Europe in 15 days
-980|London, Paris, Amsterdam and Berlin, all by train.
-981|Through the tunnel under the English Channel.
-982|Italy by train
-983|Rome, Florence, Venice and Milan, linked by fast trains.
-984|Lisbon, Madrid and Barcelona
-985|The best of Portugal and Spain in ten days.
-986|There is no direct fast train between Lisbon and Madrid.
-987|High-speed train.
-988|Central Europe: from Berlin to Budapest
-989|Four capitals full of history, cafés and music, one after another by train.
-990|Japan: Tokyo and Osaka
-991|The world's biggest city and the capital of Japanese food.
-992|Bullet train (Shinkansen).
-993|Southeast Asia
-994|Bangkok, Kuala Lumpur and Singapore: temples, food markets and skyscrapers.
-995|There are also buses, about 5 h.
+945|Listen
+946|Audio guide
+947|Stop
+948|Previous stop
+949|Next stop
+950|Pause
+951|Resume
+952|Close the audio guide
+953|Move on automatically when you reach each stop
+954|Couldn't read aloud. Try again.
+955|End of the route. Enjoy!
+956|When you reach the next stop, I'll continue on my own.
+957|Tap ⏭ when you reach the next stop.
+958|To move on automatically we use your location. It isn't saved.
+959|No location permission: use ⏭ to move on.
+960|Your phone has no voice in this language: it may sound like another one.
+961|Plan your next trip
+962|Multi-city trips
+963|Ready-made routes, days and transfers
+964|Ready-made routes with cities from the guide: how many days to stay in each and how to get from one to the next.
+965|South America
+966|North America
+967|Europe
+968|Asia
+969|Travel times are approximate. Check schedules and prices with each company before buying.
+970|We couldn't find that route
+971|See all routes
+972|You're in this city
+973|Open this city
+974|Plane
+975|Bus
+976|Ferry
+977|Times are for the journey itself, not counting getting to the station or airport. Check schedules and prices with each company before buying.
+978|Argentina: city, waterfalls and lakes
+979|Argentina's favorites: Buenos Aires, Iguazú Falls and the lakes of Patagonia.
+980|Direct flight from Buenos Aires.
+981|Almost always with a stopover in Buenos Aires: allow half a day of travel.
+982|Río de la Plata
+983|Buenos Aires, Montevideo and the beaches of Punta del Este, crossing the river by boat.
+984|There are direct boats and others that connect with a bus via Colonia.
+985|Brazil, beach to beach
+986|Salvador da Bahia, Rio de Janeiro and Florianópolis: history, city life and southern beaches.
+987|Peru: Lima and Cusco
+988|Lima's food and the city of the Incas, gateway to Machu Picchu.
+989|Cusco is over 3,000 m above sea level: take the first day easy.
+990|Mexico: capital and Caribbean
+991|Museums, markets and food in Mexico City; then turquoise beaches in Cancún.
+992|New York and Florida
+993|A long week in New York, then the Miami sun and the Orlando theme parks.
+994|You can also go by car or bus.
+995|Classic Europe in 15 days
+996|London, Paris, Amsterdam and Berlin, all by train.
+997|Through the tunnel under the English Channel.
+998|Italy by train
+999|Rome, Florence, Venice and Milan, linked by fast trains.
+1000|Lisbon, Madrid and Barcelona
+1001|The best of Portugal and Spain in ten days.
+1002|There is no direct fast train between Lisbon and Madrid.
+1003|High-speed train.
+1004|Central Europe: from Berlin to Budapest
+1005|Four capitals full of history, cafés and music, one after another by train.
+1006|Japan: Tokyo and Osaka
+1007|The world's biggest city and the capital of Japanese food.
+1008|Bullet train (Shinkansen).
+1009|Southeast Asia
+1010|Bangkok, Kuala Lumpur and Singapore: temples, food markets and skyscrapers.
+1011|There are also buses, about 5 h.
