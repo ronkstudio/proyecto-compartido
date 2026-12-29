@@ -390,7 +390,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Para ir de compras y comer algo.": "可以购物，也可以吃点东西。",
 "Shopping de la zona, con tiendas y cine.": "这一带的购物中心，有商店和电影院。",
 "Tiendas de ropa y marcas": "服装店与品牌",
-"Tienda de ropa de montaña.": "山地户外服装店。",
 "Para abrigo y accesorios.": "可买保暖衣物和配饰。",
 "Tienda de ropa deportiva.": "运动服装店。",
 "Para ropa de playa y deportes.": "可买沙滩服饰和运动服装。",

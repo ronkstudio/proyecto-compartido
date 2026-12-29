@@ -68,7 +68,7 @@
   const fila = (p, n, extra) => '<li class="imp-lugar"><span class="imp-n" style="--c:' + A.cats[p.cat].color + '">' + n + "</span><div><b>" + A.esc(p.name) + "</b>" +
     (extra ? ' <span class="imp-cuando">' + A.esc(extra) + "</span>" : "") +
     '<span class="imp-sub">' + A.esc(p.sub) + "</span>" +
-    '<span class="imp-dir">' + [p.address ? '<span data-notr>' + A.esc(p.address) + "</span>" : "", A.esc(p.barrio)].filter(Boolean).join(" · ") + "</span></div></li>";
+    '<span class="imp-dir">' + [p.address ? '<span data-notr>' + A.esc(p.address) + "</span>" : "", p.barrio ? "<span>" + A.esc(p.barrio) + "</span>" : ""].filter(Boolean).join(" · ") + "</span></div></li>";
 
   /* Lugares por categoría, con el número que ya tienen en el documento. */
   const porCategoria = (lista, titulo) => {
