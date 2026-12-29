@@ -8,6 +8,7 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 
 ## Últimos cambios
 
+- 29/12 · #458 · Viajes de varias ciudades: 12 recorridos armados (Argentina, Río de la Plata, Brasil, Perú, México, Nueva York y Florida, Europa clásica, Italia, Lisboa-Madrid-Barcelona, Europa central, Japón y Sudeste asiático) con días por ciudad, cómo ir de una a otra y botón para abrir cada ciudad. Se entra desde Inicio → "Planeá tu próximo viaje".
 - 28/12 · #456 · Revisión de París y Berlín: 80 lugares revisados, 0 cambiados, 0 sacados (39 siguen abiertos, 41 quedan sin confirmar porque su web no abrió). Solo se tocaron los registros y las fuentes.
 - 28/12 · #418 · Fotos, última tanda: 19 más en Berlín y París (ya revisadas). La cuarta pasada termina con 1.203 fotos nuevas en 46 ciudades; los lugares con foto pasan de 4.512 a 5.715.
 - 28/12 · #418 · Fotos, segunda tanda: 487 más en 18 ciudades (Viena, San Pablo, Osaka, Venecia, Atenas y otras), elegidas una por una en Wikimedia Commons; los lugares con foto llegan a 5.696. Se actualizan los números de "Faltan fotos".
@@ -17,7 +18,6 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 - 28/12 · #448 · Mapa: 16 lugares de San Pablo que no tenían punto ahora lo tienen (locales, escapadas y el Allianz Parque). En esta lista se borra lo que ya estaba hecho: Isla Saona tiene punto y las 6 ciudades que figuraban sin estaciones de metro ya las tienen.
 - 28/12 · #445 · París: "Al paso" suma Urfa Dürüm (comida kurda, Faubourg Saint-Denis) y Le Petit Vendôme (sándwiches, cerca de la Plaza Vendôme), con fuente; vuelve a tener 5 lugares, no todos en el Marais.
 - 28/12 · #48 · Plan "Salir de noche" en las 50 ciudades: atardecer, cena, un bar y música o un paseo de noche, con lugares cercanos que ya están en la guía. Las paradas "Noche" de todos los planes pasan a "De noche" (en inglés y otros idiomas salían como "Nightlife").
-- 28/12 · #402 · Revisión de Berlín y París: 80 lugares revisados, 11 cambiados, 1 sacado (el Marché des Enfants Rouges, por el incendio de octubre). Byblos ahora es Chez Nassib; L'Arpège, 100 % vegetal; ubicaciones corregidas; salen los destacados vencidos.
 
 ## Decidido
 
@@ -108,6 +108,7 @@ La cantidad de lugares se contó el 19/11/2026 desde `data/` (lista `places` de 
 - **Mi viaje:** lugares por día, orden por cercanía, ruta en Google Maps, compartir e imprimir, pronóstico, avisos de cierre, armado automático y perfil de viaje (dieta, presupuesto, chicos). El orden se cambia con flechas.
 - **Info:** Recién llegado, moverse (con alquiler de auto), seguridad, ayuda, info práctica, tu vuelo (check-in), apps útiles, calendario y frases.
 - **Pasaporte** con sellos por ciudad; **botón SOS** arriba, en todas las pantallas.
+- **Planeá tu próximo viaje** (Inicio): viajes de varias ciudades, con días por ciudad y traslados (`data/rutas.js`, `js/viajes.js`; tarjeta #458).
 - **Idiomas:** 8, con el traductor de `i18n/traductor.js` y diccionarios separados por ciudad (`i18n/dict/`). Los nombres de lugares, calles y barrios quedan en el idioma local a propósito.
 - **Sin internet:** listas y textos funcionan; el mapa y las fotos necesitan conexión. Se actualiza sola cuando hay versión nueva.
 

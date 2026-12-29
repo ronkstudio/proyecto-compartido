@@ -684,6 +684,11 @@
       "</div></section>") +
 
 
+      /* Planear otro viaje: pantallas que miran todas las ciudades (js/viajes.js). Viajes de varias ciudades: tarjeta #458. */
+      '<section class="section">' + head("Planeá tu próximo viaje") + '<div class="cats">' +
+        linkCard("#/rutas", "#2f6f8f", "🗺️", "Viajes de varias ciudades", "Rutas armadas, días y traslados") +
+      "</div></section>" +
+
       '<section class="section">' + head("¿Cuánto es en mi moneda?") + convHtml() + "</section>" +
 
       '<section class="section">' + head("Antes de salir") + '<div class="cats">' +
@@ -1338,7 +1343,9 @@
   const scrolls = {};
   const parse = h => { const p = (h || "").replace(/^#\/?/, "").split("/").map(decodeURIComponent); return { name: p[0] || "inicio", arg: p[1] }; };
   const route = () => parse(rendered);
-  const NAV = { barrios: "explorar", itinerario: "inicio", armar: "viaje", guardados: "viaje", pasaporte: "viaje", moverse: "info", consejos: "info" };
+  const NAV = { barrios: "explorar", itinerario: "inicio", armar: "viaje", guardados: "viaje", pasaporte: "viaje", moverse: "info", consejos: "info", rutas: "inicio", ruta: "inicio" };
+  /* Pantallas que miran todas las ciudades (js/viajes.js): viajes de varias ciudades (tarjeta #458). */
+  const VISTAS = window.GUIA_VISTAS || {};
   const renderView = h => {
     const r = parse(h);
     destroyMap();
@@ -1346,7 +1353,8 @@
       : r.name === "info" ? viewInfo(r.arg) : r.name === "moverse" ? viewInfo("moverse")
       : r.name === "consejos" ? viewInfo(r.arg === "practica" || r.arg === "calendario" ? r.arg : "seguridad")
       : r.name === "viaje" || r.name === "guardados" || r.name === "cuenta" ? viewTrip() : r.name === "itinerario" ? viewItinerary(r.arg)
-      : r.name === "armar" ? viewWizard() : r.name === "pasaporte" ? viewPassport() : viewHome();
+      : r.name === "armar" ? viewWizard() : r.name === "pasaporte" ? viewPassport()
+      : Object.prototype.hasOwnProperty.call(VISTAS, r.name) ? VISTAS[r.name](r.arg) : viewHome();
     paintResults();
     paintConv();
     const key = NAV[r.name] || r.name;
