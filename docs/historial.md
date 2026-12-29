@@ -330,3 +330,5 @@ Hasta el 13/11 estuvo en `ronkstudio/menu-3d-publico/guia-buenos-aires/`. Ese re
 - 23/12 · #440 · Puerto Iguazú, ciudad 50: 185 lugares con las Cataratas argentinas, la Garganta del Diablo, la isla San Martín, el lado brasileño, Parque das Aves, Itaipú, las Tres Fronteras, San Ignacio Miní y Posadas, identidad e intro propias y 8 idiomas
 
 - 28/12 · #48 · Plan "Día de lluvia" en las 33 ciudades que no lo tenían (de Pekín a Puerto Iguazú): 4 a 6 lugares bajo techo de cada ciudad; es el que Inicio recomienda cuando llueve.
+- 28/12 · #402 · Revisión de Berlín y París: 80 lugares revisados, 11 cambiados, 1 sacado (el Marché des Enfants Rouges, por el incendio de octubre). Byblos ahora es Chez Nassib; L'Arpège, 100 % vegetal; ubicaciones corregidas; salen los destacados vencidos.
+- 28/12 · #48 · Plan "Salir de noche" en las 50 ciudades: atardecer, cena, un bar y música o un paseo de noche, con lugares cercanos que ya están en la guía. Las paradas "Noche" de todos los planes pasan a "De noche" (en inglés y otros idiomas salían como "Nightlife").

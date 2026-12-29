@@ -942,3 +942,19 @@
 942|Défilés et courses avec rues fermées aujourd'hui
 943|Rues fermées
 944|De la pluie est prévue : voyez le programme à l'abri →
+945|Écouter
+946|Audioguide
+947|Étape
+948|Étape précédente
+949|Étape suivante
+950|Pause
+951|Reprendre
+952|Fermer l'audioguide
+953|Passer à la suite en arrivant à chaque étape
+954|Impossible de lire à voix haute. Réessayez.
+955|Fin du parcours. Profitez-en !
+956|Quand vous arriverez à l'étape suivante, je continuerai toute seule.
+957|Touchez ⏭ en arrivant à l'étape suivante.
+958|Pour avancer toute seule, nous utilisons votre position. Elle n'est pas enregistrée.
+959|Pas d'accès à la position : avancez avec ⏭.
+960|Votre téléphone n'a pas de voix dans cette langue : une autre peut être utilisée.

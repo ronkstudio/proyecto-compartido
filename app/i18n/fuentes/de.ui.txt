@@ -942,3 +942,19 @@
 942|Paraden und Läufe mit Straßensperrungen heute
 943|Straßen gesperrt
 944|Es wird Regen erwartet: Sieh dir den Plan für drinnen an →
+945|Anhören
+946|Audioguide
+947|Station
+948|Vorherige Station
+949|Nächste Station
+950|Pause
+951|Weiter
+952|Audioguide schließen
+953|Automatisch weiter, wenn du eine Station erreichst
+954|Vorlesen hat nicht geklappt. Versuch es noch einmal.
+955|Ende der Tour. Viel Spaß!
+956|Wenn du die nächste Station erreichst, geht es automatisch weiter.
+957|Tippe auf ⏭, wenn du die nächste Station erreichst.
+958|Für das automatische Weiter nutzen wir deinen Standort. Er wird nicht gespeichert.
+959|Keine Standortfreigabe: weiter mit ⏭.
+960|Dein Handy hat keine Stimme in dieser Sprache: es kann eine andere klingen.
