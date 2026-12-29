@@ -1064,44 +1064,67 @@
 1064|Asie du Sud-Est
 1065|Bangkok, Kuala Lumpur et Singapour : temples, marchés de rue et gratte-ciel.
 1066|Il y a aussi des cars, environ 5 h.
-1067|Quand partir ?
-1068|Climat, saison et fêtes, mois par mois
-1069|Où partir chaque mois ?
-1070|Les villes au meilleur climat ce mois-là
-1071|Quand partir ? Climat et saison mois par mois
-1072|Nous n'avons pas encore le climat de cette ville
-1073|Le climat de chaque mois (moyennes sur de nombreuses années), les périodes d'affluence et les grandes fêtes. Une année donnée peut être différente.
-1074|Meilleurs mois
-1075|Bonne période
-1076|Plus de monde
-1077|Moins de monde
-1078|Froid
-1079|Frais
-1080|Doux
-1081|Chaud
-1082|Très chaud
-1083|Canicule
-1084|Peu de pluie
-1085|Un peu de pluie
-1086|Assez pluvieux
-1087|Très pluvieux
-1088|Température agréable
-1089|Il fait froid
-1090|Il fait chaud
-1091|Il pleut pas mal
-1092|Mois par mois
-1093|Voir toutes les villes
-1094|Les villes du guide, de celle qui a le meilleur climat ce mois-là à celle qui a le moins bon : température pour marcher, peu de pluie, saison et fêtes.
-1095|Mois
-1096|janvier
-1097|février
-1098|mars
-1099|avril
-1100|mai
-1101|juin
-1102|juillet
-1103|août
-1104|septembre
-1105|octobre
-1106|novembre
-1107|décembre
+1067|Escapades près de chez vous
+1068|Jusqu'à 300 km, par distance
+1069|Des lieux pour un aller-retour dans la journée ou un week-end, à 300 km maximum.
+1070|D'où partez-vous ?
+1071|Utiliser ma position
+1072|Votre position n'est utilisée que sur ce téléphone : elle n'est ni enregistrée ni envoyée.
+1073|Villes du guide à proximité
+1074|Demi-journée
+1075|Journée complète
+1076|Week-end
+1077|Jusqu'à environ 80 km
+1078|De 80 à 150 km
+1079|De 150 à 300 km
+1080|en voiture ou en car
+1081|Voir la fiche
+1082|Voir le guide
+1083|Les durées sont approximatives : elles dépendent de la route, de la circulation et d'une éventuelle traversée en bateau.
+1084|Aucune escapade du guide à moins de 300 km
+1085|La ville du guide la plus proche est :
+1086|Aucune escapade du guide dans ce rayon, mais il y a ces villes.
+1087|Recherche d'escapades
+1088|Impossible de charger les escapades
+1089|Punta del Este
+1090|Quand partir ?
+1091|Climat, saison et fêtes, mois par mois
+1092|Où partir chaque mois ?
+1093|Les villes au meilleur climat ce mois-là
+1094|Quand partir ? Climat et saison mois par mois
+1095|Nous n'avons pas encore le climat de cette ville
+1096|Le climat de chaque mois (moyennes sur de nombreuses années), les périodes d'affluence et les grandes fêtes. Une année donnée peut être différente.
+1097|Meilleurs mois
+1098|Bonne période
+1099|Plus de monde
+1100|Moins de monde
+1101|Froid
+1102|Frais
+1103|Doux
+1104|Chaud
+1105|Très chaud
+1106|Canicule
+1107|Peu de pluie
+1108|Un peu de pluie
+1109|Assez pluvieux
+1110|Très pluvieux
+1111|Température agréable
+1112|Il fait froid
+1113|Il fait chaud
+1114|Il pleut pas mal
+1115|Mois par mois
+1116|Voir toutes les villes
+1117|Les villes du guide, de celle qui a le meilleur climat ce mois-là à celle qui a le moins bon : température pour marcher, peu de pluie, saison et fêtes.
+1118|Mois
+1119|janvier
+1120|février
+1121|mars
+1122|avril
+1123|mai
+1124|juin
+1125|juillet
+1126|août
+1127|septembre
+1128|octobre
+1129|novembre
+1130|décembre

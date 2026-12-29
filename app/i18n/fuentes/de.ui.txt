@@ -1064,44 +1064,67 @@
 1064|Südostasien
 1065|Bangkok, Kuala Lumpur und Singapur: Tempel, Essensmärkte und Wolkenkratzer.
 1066|Es gibt auch Fernbusse, etwa 5 Std.
-1067|Wann ist die beste Reisezeit?
-1068|Wetter, Saison und Feste, Monat für Monat
-1069|Wohin in welchem Monat?
-1070|Die Städte mit dem besten Wetter in diesem Monat
-1071|Wann ist die beste Reisezeit? Wetter und Saison Monat für Monat
-1072|Für diese Stadt haben wir noch keine Wetterdaten
-1073|Das Wetter jedes Monats (Mittelwerte vieler Jahre), wann am meisten los ist, und die großen Feste. Ein einzelnes Jahr kann anders ausfallen.
-1074|Beste Monate
-1075|Gute Reisezeit
-1076|Mehr Andrang
-1077|Weniger Andrang
-1078|Kalt
-1079|Kühl
-1080|Mild
-1081|Warm
-1082|Heiß
-1083|Sehr heiß
-1084|Wenig Regen
-1085|Etwas Regen
-1086|Recht regnerisch
-1087|Sehr regnerisch
-1088|Angenehme Temperatur
-1089|Es ist kalt
-1090|Es ist heiß
-1091|Es regnet recht viel
-1092|Monat für Monat
-1093|Alle Städte ansehen
-1094|Die Städte des Reiseführers, vom besten bis zum schlechtesten Wetter in diesem Monat: Temperatur zum Spazieren, wenig Regen, Saison und Feste.
-1095|Monat
-1096|Januar
-1097|Februar
-1098|März
-1099|April
-1100|Mai
-1101|Juni
-1102|Juli
-1103|August
-1104|September
-1105|Oktober
-1106|November
-1107|Dezember
+1067|Ausflüge in deiner Nähe
+1068|Bis 300 km, nach Entfernung
+1069|Ziele für einen Tagesausflug oder ein Wochenende, höchstens 300 km entfernt.
+1070|Von wo fährst du los?
+1071|Meinen Standort verwenden
+1072|Dein Standort wird nur auf diesem Handy verwendet: Er wird weder gespeichert noch gesendet.
+1073|Städte des Reiseführers in der Nähe
+1074|Halber Tag
+1075|Ganzer Tag
+1076|Wochenende
+1077|Bis etwa 80 km
+1078|80 bis 150 km
+1079|150 bis 300 km
+1080|mit Auto oder Bus
+1081|Details ansehen
+1082|Reiseführer öffnen
+1083|Die Zeiten sind ungefähr: Sie hängen von der Strecke, vom Verkehr und von einer möglichen Bootsfahrt ab.
+1084|Im Reiseführer gibt es keine Ausflüge im Umkreis von 300 km
+1085|Die nächste Stadt im Reiseführer ist:
+1086|In diesem Umkreis gibt es keine Ausflüge, aber diese Städte.
+1087|Ausflüge werden gesucht
+1088|Die Ausflüge konnten nicht geladen werden
+1089|Punta del Este
+1090|Wann ist die beste Reisezeit?
+1091|Wetter, Saison und Feste, Monat für Monat
+1092|Wohin in welchem Monat?
+1093|Die Städte mit dem besten Wetter in diesem Monat
+1094|Wann ist die beste Reisezeit? Wetter und Saison Monat für Monat
+1095|Für diese Stadt haben wir noch keine Wetterdaten
+1096|Das Wetter jedes Monats (Mittelwerte vieler Jahre), wann am meisten los ist, und die großen Feste. Ein einzelnes Jahr kann anders ausfallen.
+1097|Beste Monate
+1098|Gute Reisezeit
+1099|Mehr Andrang
+1100|Weniger Andrang
+1101|Kalt
+1102|Kühl
+1103|Mild
+1104|Warm
+1105|Heiß
+1106|Sehr heiß
+1107|Wenig Regen
+1108|Etwas Regen
+1109|Recht regnerisch
+1110|Sehr regnerisch
+1111|Angenehme Temperatur
+1112|Es ist kalt
+1113|Es ist heiß
+1114|Es regnet recht viel
+1115|Monat für Monat
+1116|Alle Städte ansehen
+1117|Die Städte des Reiseführers, vom besten bis zum schlechtesten Wetter in diesem Monat: Temperatur zum Spazieren, wenig Regen, Saison und Feste.
+1118|Monat
+1119|Januar
+1120|Februar
+1121|März
+1122|April
+1123|Mai
+1124|Juni
+1125|Juli
+1126|August
+1127|September
+1128|Oktober
+1129|November
+1130|Dezember

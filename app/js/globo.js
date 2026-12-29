@@ -107,6 +107,17 @@
     ja: { "Buscá una ciudad o un país": "都市名または国名で検索", "Todas": "すべて", "América del Sur": "南アメリカ", "América del Norte": "北アメリカ", "Europa": "ヨーロッパ", "África": "アフリカ", "Asia": "アジア", "Oceanía": "オセアニア", "Continentes": "大陸", "Borrar": "消去", "No encontramos esa ciudad. Probá con otro nombre o buscala en el globo.": "その都市は見つかりませんでした。別の名前で試すか、地球儀で探してください。" }
   };
   for (const k in MAS) TXT[k] = Object.assign(TXT[k] || {}, MAS[k]);
+  /* Botón "Escapadas cerca tuyo" (tarjeta #464): abre #/escapadas desde la ciudad elegida en "Salís desde" (js/escapadas.js). */
+  const ESC = {
+    en: { "Escapadas cerca tuyo, hasta 300 km": "Getaways near you, up to 300 km" },
+    pt: { "Escapadas cerca tuyo, hasta 300 km": "Passeios perto de você, até 300 km" },
+    fr: { "Escapadas cerca tuyo, hasta 300 km": "Escapades près de chez vous, jusqu'à 300 km" },
+    it: { "Escapadas cerca tuyo, hasta 300 km": "Gite vicino a te, fino a 300 km" },
+    de: { "Escapadas cerca tuyo, hasta 300 km": "Ausflüge in deiner Nähe, bis 300 km" },
+    zh: { "Escapadas cerca tuyo, hasta 300 km": "你附近的短途游，300 公里以内" },
+    ja: { "Escapadas cerca tuyo, hasta 300 km": "近くの小旅行（300 km 以内）" }
+  };
+  for (const k in ESC) TXT[k] = Object.assign(TXT[k] || {}, ESC[k]);
 
   /* ── Llegada después de recargar: un fundido azul que se abre (css/globo.css, "globo-llega") ── */
   const LLEGA = "guia.globoLlega";
@@ -267,7 +278,8 @@
         '<div class="globo-reg" role="group"></div>' +
         '<div class="globo-dest" role="group"></div>' +
         '<p class="globo-vacio" hidden role="status"></p>' +
-        '<p class="globo-origin"><label for="globo-origen"></label><select id="globo-origen"></select><span class="globo-note"></span></p></section>' +
+        '<p class="globo-origin"><label for="globo-origen"></label><select id="globo-origen"></select><span class="globo-note"></span></p>' +
+        (window.GUIA_ESCAPADAS_VISTA ? '<p class="globo-origin"><button type="button" class="globo-esc"></button></p>' : "") + '</section>' +
       (modo === "cambiar" ? '<button type="button" class="globo-x">✕</button>' : "") +
       '<div class="globo-flash" aria-hidden="true"></div>';
     const $ = s => root.querySelector(s);
@@ -279,6 +291,8 @@
     map.setAttribute("aria-label", t("Globo terráqueo. Arrastrá para girarlo."));
     destBox.setAttribute("aria-label", t("Destinos"));
     $(".globo-origin label").textContent = t("Salís desde");
+    const escBtn = $(".globo-esc");
+    if (escBtn) escBtn.textContent = "🚗 " + t("Escapadas cerca tuyo, hasta 300 km");
     qIn.placeholder = t("Buscá una ciudad o un país"); qIn.setAttribute("aria-label", t("Buscá una ciudad o un país"));
     borrar.setAttribute("aria-label", t("Borrar")); regBox.setAttribute("aria-label", t("Continentes"));
     vacio.textContent = t("No encontramos esa ciudad. Probá con otro nombre o buscala en el globo.");
@@ -1022,6 +1036,15 @@
       if (Math.abs(e.deltaY) > Math.abs(e.deltaX) && destBox.scrollWidth > destBox.clientWidth) { destBox.scrollLeft += e.deltaY * (e.deltaMode === 1 ? 16 : 1); e.preventDefault(); }
     }, { passive: false });
     filtrar();
+
+    /* Escapadas cerca tuyo (tarjeta #464): sale desde la ciudad elegida en "Salís desde". Si es una ciudad de la guía va su id; si no, su punto. */
+    if (escBtn) escBtn.addEventListener("click", () => {
+      const o = trip.origin || {};
+      const enGuia = o.id && C.lista.some(c => c.id === o.id);
+      if (o.p && window.GUIA_ESCAPADAS_ORIGEN) window.GUIA_ESCAPADAS_ORIGEN(enGuia ? { id: o.id } : { name: o.name, ll: [o.p[1], o.p[0]] });
+      cerrar();
+      location.hash = "#/escapadas";
+    });
 
     // Desde dónde salís
     ORIGINS.forEach((o, i) => { const opt = document.createElement("option"); opt.value = i; opt.textContent = nombre(o.name); originSel.appendChild(opt); });

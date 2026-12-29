@@ -40,7 +40,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Bósforo y alrededores": "博斯普鲁斯海峡及周边",
 "Pueblos sobre el agua": "水边的村庄",
 "Los pueblos de la orilla del Bósforo, fortalezas y parques con vista al estrecho.": "博斯普鲁斯海峡沿岸的村庄、要塞和可以俯瞰海峡的公园。",
-"Islas de los Príncipes": "王子群岛",
 "Sin autos, a una hora en barco": "没有汽车,乘船一小时即到",
 "Büyükada y otras islas del mar de Mármara, con casas de madera y paseos en bici o coche de caballos.": "马尔马拉海中的 Büyükada 及其他岛屿,有木屋,可以骑自行车或坐马车游览。",
 "Estambul en 1 día": "一天游伊斯坦布尔",

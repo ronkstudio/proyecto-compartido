@@ -40,7 +40,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Bósforo y alrededores": "ボスポラス海峡と周辺",
 "Pueblos sobre el agua": "水辺の村",
 "Los pueblos de la orilla del Bósforo, fortalezas y parques con vista al estrecho.": "ボスポラス海峡沿いの村、要塞、海峡を望む公園。",
-"Islas de los Príncipes": "プリンスィズ諸島",
 "Sin autos, a una hora en barco": "車のない島、船で1時間",
 "Büyükada y otras islas del mar de Mármara, con casas de madera y paseos en bici o coche de caballos.": "マルマラ海のビュユックアダなどの島々。木造の家が並び、自転車や馬車で巡れます。",
 "Estambul en 1 día": "イスタンブール1日コース",

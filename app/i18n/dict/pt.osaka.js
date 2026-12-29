@@ -398,7 +398,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Subí por las calles de Higashiyama, llenas de tiendas, y con tiempo de sobra.": "Suba pelas ruas de Higashiyama, cheias de lojas, e com tempo de sobra.",
 "El santuario que marca el borde del barrio de Gion, de entrada libre y abierto de noche.": "O santuário que marca a borda do bairro de Gion, de entrada livre e aberto à noite.",
 "De noche está iluminado con faroles: es un buen cierre de día.": "À noite fica iluminado com lanternas: é um bom fim de dia.",
-"Gion": "Gion",
 "El Pabellón de Plata, un templo con jardín de arena, que sale en todas las guías.": "O Pavilhão de Prata, um templo com jardim de areia, que aparece em todos os guias.",
 "Se combina con el Camino de la Filosofía hacia el sur.": "Combina com o Caminho da Filosofia rumo ao sul.",
 "Un templo con una gran puerta de madera y un acueducto de ladrillo en los jardines.": "Um templo com um grande portão de madeira e um aqueduto de tijolos nos jardins.",

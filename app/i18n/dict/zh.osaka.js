@@ -398,7 +398,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Subí por las calles de Higashiyama, llenas de tiendas, y con tiempo de sobra.": "走东山的街道上去，沿路都是商店，时间要留得充裕一些。",
 "El santuario que marca el borde del barrio de Gion, de entrada libre y abierto de noche.": "位于祇园街区边缘的神社，免费入场，晚上也开放。",
 "De noche está iluminado con faroles: es un buen cierre de día.": "晚上亮起灯笼：是结束一天的好去处。",
-"Gion": "祇园",
 "El Pabellón de Plata, un templo con jardín de arena, que sale en todas las guías.": "银阁寺，一座带沙庭的寺庙，每本旅游指南上都有。",
 "Se combina con el Camino de la Filosofía hacia el sur.": "可以和向南延伸的哲学之道一起游览。",
 "Un templo con una gran puerta de madera y un acueducto de ladrillo en los jardines.": "一座有大木门的寺庙，庭园里有一座砖砌水渠桥。",

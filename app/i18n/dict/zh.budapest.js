@@ -455,8 +455,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Hay que subir en auto, bus o caminando.": "需开车、乘公交或步行上山。",
 "Un gran palacio barroco con biblioteca, junto al lago Balaton.": "巴拉顿湖畔带图书馆的宏伟巴洛克宫殿。",
 "Es un viaje largo: mejor salir temprano.": "路途较远，最好早点出发。",
-"Festetics": "Festetics",
-"Balaton": "巴拉顿湖",
 "La fortaleza famosa por resistir a los otomanos.": "以抵抗奥斯曼人而闻名的要塞。",
 "Combinalo con las bodegas.": "可与酒庄游结合。",
 "El gran lago de Hungría, con costanera y veleros.": "匈牙利的大湖，有湖滨步道和帆船。",
