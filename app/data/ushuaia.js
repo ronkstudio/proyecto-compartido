@@ -41,7 +41,42 @@ window.CITY_DATA.ushuaia = {
   ],
 
   /* Planes armados. Cada paso nombra un lugar de data/ushuaia-lugares.js ("ref" = nombre exacto). Se completan al armar los lugares. */
-  itineraries: [],
+  itineraries: [
+    { id: "1-dia", name: "Ushuaia en 1 día", icon: "⚡", desc: "Lo esencial si tenés una sola jornada.", steps: [
+      { when: "Mañana", ref: "Parque Nacional Tierra del Fuego", note: "Entrá temprano, con abrigo e impermeable." },
+      { when: "Mañana", ref: "Bahía Lapataia", note: "El final del camino, con pasarelas y vista a las islas." },
+      { when: "Mediodía", ref: "Fin de la Ruta Nacional 3", note: "La foto clásica del viaje." },
+      { when: "Tarde", ref: "Museo del Fin del Mundo" },
+      { when: "Atardecer", ref: "Cartel del Fin del Mundo" },
+      { when: "De noche", ref: "Kaupé", note: "Centolla o cordero fueguino para cerrar el día." }
+    ] },
+    { id: "3-dias", name: "3 días clásicos", icon: "🗓️", desc: "Canal, montaña y Parque Nacional, a buen ritmo.", steps: [
+      { when: "Día 1 · mañana", ref: "Navegación por el Canal Beagle", note: "Salí del muelle y llevá abrigo para la cubierta." },
+      { when: "Día 1 · tarde", ref: "Museo Marítimo de Ushuaia" },
+      { when: "Día 1 · noche", ref: "La Casa de los Mariscos" },
+      { when: "Día 2 · mañana", ref: "Parque Nacional Tierra del Fuego" },
+      { when: "Día 2 · tarde", ref: "Tren del Fin del Mundo" },
+      { when: "Día 2 · tarde", ref: "Bahía Lapataia" },
+      { when: "Día 3 · mañana", ref: "Glaciar Martial", note: "Sendero empinado: llevá zapatos firmes." },
+      { when: "Día 3 · tarde", ref: "Laguna Esmeralda", note: "Caminata larga: salí temprano y volvé antes de que oscurezca." },
+      { when: "Día 3 · noche", ref: "Ice Bar" }
+    ] },
+    { id: "gratis", name: "Ushuaia gratis", icon: "💸", desc: "Paseos de la ciudad y la naturaleza sin pagar entrada.", steps: [
+      { when: "Mañana", ref: "Plaza Cívica 12 de Octubre" },
+      { when: "Mañana", ref: "Cartel del Fin del Mundo" },
+      { when: "Mediodía", ref: "Muelle Turístico" },
+      { when: "Tarde", ref: "Reserva Natural Urbana Bosque Yatana" },
+      { when: "Tarde", ref: "Camino de los Presos" },
+      { when: "Atardecer", ref: "Mirador Wallner" }
+    ] },
+    { id: "chicos", name: "Con chicos o con lluvia", icon: "🧒", desc: "Planes cortos con techo, animales y juegos.", steps: [
+      { when: "Mañana", ref: "Museo del Fin del Mundo" },
+      { when: "Mañana", ref: "Museo Marítimo de Ushuaia" },
+      { when: "Tarde", ref: "Parque Centenario" },
+      { when: "Tarde", ref: "Cine Pakewaia" },
+      { when: "De noche", ref: "Pizzeria Dieguito" }
+    ] }
+  ],
 
   /* ───────────── TRANSPORTE ───────────── */
   subte: [
