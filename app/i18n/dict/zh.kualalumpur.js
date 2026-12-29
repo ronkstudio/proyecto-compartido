@@ -159,7 +159,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Turismo de Malasia": "马来西亚旅游局",
 "Filarmónica de Malasia: conciertos": "马来西亚爱乐乐团：音乐会",
 "El aeropuerto principal es KLIA (KUL), con dos terminales separadas (la 1 y la 2, de bajo costo). Subang (SZB) tiene pocos vuelos regionales. Fijate bien de qué terminal sale tu vuelo.": "主要机场是KLIA（KUL），有两座分开的航站楼（1号和廉航使用的2号）。梳邦机场（SZB）只有少量区域航班。请务必确认航班从哪个航站楼出发。",
-"Buenos días": "早上好",
 "Buenas tardes": "下午好",
 "De nada": "不客气",
 "Por favor (para pedir ayuda)": "请（用于求助）",
