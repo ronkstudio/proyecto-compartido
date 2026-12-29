@@ -279,7 +279,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Café tranquilo en Barranco.": "Café tranquilo em Barranco.",
 "Ideal después de pasear por las galerías.": "Ideal depois de passear pelas galerias.",
 "Local dedicado al cacao peruano.": "Loja dedicada ao cacau peruano.",
-"Probá el chocolate caliente.": "Prove o chocolate quente.",
 "Bares y tabernas": "Bares e tabernas",
 "Una taberna antigua de Pueblo Libre, famosa por su pisco.": "Uma antiga taberna de Pueblo Libre, famosa pelo seu pisco.",
 "Pedí un chilcano.": "Peça um chilcano.",

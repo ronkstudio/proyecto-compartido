@@ -1013,3 +1013,54 @@
 1013|Quei voti sono di un altro viaggio
 1014|Il mio viaggio è ordinato per voti
 1015|Cancellare i voti dei tuoi amici?
+1016|Pianifica il tuo prossimo viaggio
+1017|Viaggi in più città
+1018|Percorsi pronti, giorni e spostamenti
+1019|Percorsi pronti con città della guida: quanti giorni restare in ognuna e come spostarsi dall'una all'altra.
+1020|America del Sud
+1021|America del Nord
+1022|Europa
+1023|Asia
+1024|I tempi di viaggio sono indicativi. Controlla orari e prezzi con ogni compagnia prima di comprare.
+1025|Non troviamo questo percorso
+1026|Vedi tutti i percorsi
+1027|Sei in questa città
+1028|Apri questa città
+1029|Aereo
+1030|Pullman
+1031|Traghetto
+1032|I tempi sono quelli del viaggio, senza contare come arrivare alla stazione o all'aeroporto. Controlla orari e prezzi con ogni compagnia prima di comprare.
+1033|Argentina: città, cascate e laghi
+1034|Il meglio dell'Argentina: Buenos Aires, le Cascate dell'Iguazú e i laghi della Patagonia.
+1035|Volo diretto da Buenos Aires.
+1036|Quasi sempre con scalo a Buenos Aires: calcola mezza giornata di viaggio.
+1037|Río de la Plata
+1038|Buenos Aires, Montevideo e le spiagge di Punta del Este, attraversando il fiume in nave.
+1039|Ci sono navi dirette e altre che proseguono in pullman via Colonia.
+1040|Brasile di spiaggia in spiaggia
+1041|Salvador de Bahia, Rio de Janeiro e Florianópolis: storia, città e spiagge del sud.
+1042|Perù: Lima e Cusco
+1043|La cucina di Lima e la città degli Inca, porta di Machu Picchu.
+1044|Cusco è a oltre 3.000 m di altitudine: il primo giorno prenditela con calma.
+1045|Messico: capitale e Caraibi
+1046|Musei, mercati e cibo a Città del Messico; poi spiagge turchesi a Cancún.
+1047|New York e Florida
+1048|Una settimana lunga a New York e poi il sole di Miami e i parchi di Orlando.
+1049|Si può andare anche in auto o in pullman.
+1050|Europa classica in 15 giorni
+1051|Londra, Parigi, Amsterdam e Berlino, tutto in treno.
+1052|Attraverso il tunnel sotto la Manica.
+1053|L'Italia in treno
+1054|Roma, Firenze, Venezia e Milano, collegate da treni veloci.
+1055|Lisbona, Madrid e Barcellona
+1056|Il meglio di Portogallo e Spagna in dieci giorni.
+1057|Tra Lisbona e Madrid non c'è un treno veloce diretto.
+1058|Treno ad alta velocità.
+1059|Europa centrale: da Berlino a Budapest
+1060|Quattro capitali di storia, caffè e musica, una dopo l'altra in treno.
+1061|Giappone: Tokyo e Osaka
+1062|La città più grande del mondo e la capitale del cibo giapponese.
+1063|Treno proiettile (Shinkansen).
+1064|Sud-est asiatico
+1065|Bangkok, Kuala Lumpur e Singapore: templi, mercati di street food e grattacieli.
+1066|Ci sono anche pullman, di circa 5 h.

@@ -25,6 +25,8 @@ La versión publicada está en https://ronkstudio.github.io/proyecto-compartido/
 | `js/intro.js`, `css/intro.css` | La intro animada al entrar a cada ciudad y las figuras al tocar la portada |
 | `js/ilustraciones.js` | Las escenas dibujadas que reemplazan la foto de los lugares que no tienen (una por tipo de lugar). Para verlas todas juntas: `zz-ilustraciones.html` (no se publica) |
 | `js/curso.js`, `css/curso.css`, `data/curso/` | El mini curso de idioma (Info → Info práctica): lecciones, audio con la voz del teléfono y juego. Las frases van por idioma, un archivo por idioma en `data/curso/` |
+| `js/viajes.js` | Las pantallas que miran todas las ciudades a la vez (viajes de varias ciudades, tarjeta #458). Se conectan al router de `js/app.js` con `GUIA_VISTAS` |
+| `data/rutas.js` | Los recorridos de "Viajes de varias ciudades": ciudades, días y traslados. Fuentes: `docs/fuentes-rutas.md` |
 | `js/audioguia.js` | Las audioguías (tarjeta #466): lee en voz alta un plan, un día de Mi viaje o una ficha con la voz del teléfono, con pausa, anterior, siguiente y "avanzar sola" con la ubicación |
 | `css/styles.css` | El diseño común (tarjetas, botones, modo oscuro) |
 | `css/temas.css` | Los colores, la letra y el dibujo de portada de cada ciudad |

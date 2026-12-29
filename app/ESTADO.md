@@ -9,6 +9,8 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 ## Últimos cambios
 
 - 29/12 · #465 · Mini curso de idioma (Info → Info práctica): 6 lecciones cortas (saludar, bar, moverse, números, compras, emergencias) más las frases de la ciudad, con pronunciación, audio con la voz del teléfono y un juego para practicar. 20 idiomas en `data/curso/`; el progreso queda en el celular.
+- 29/12 · #442 · Ciudad nueva: Ushuaia (207 lugares, 4 planes, 8 idiomas, tema azul del Canal Beagle y 7 fotos). Faltan fotos de la mayoría y lugares en varios niveles de precio (#260).
+- 29/12 · #458 · Viajes de varias ciudades: 12 recorridos armados (Argentina, Río de la Plata, Brasil, Perú, México, Nueva York y Florida, Europa clásica, Italia, Lisboa-Madrid-Barcelona, Europa central, Japón y Sudeste asiático) con días por ciudad, cómo ir de una a otra y botón para abrir cada ciudad. Se entra desde Inicio → "Planeá tu próximo viaje".
 - 29/12 · #462 · Viaje en grupo sin cuentas: en Mi viaje, "Compartir con amigos" arma un enlace con el viaje; cada amigo marca 👍/👎 y devuelve su enlace, y el dueño ve los votos y puede ordenar por votos. Solo un apodo opcional, nada se guarda fuera de los celulares (js/grupo.js).
 - 29/12 · #466 · Audioguías: botón "Escuchar" en los planes armados, en cada día de Mi viaje y en la ficha de cada lugar. El teléfono lee parada por parada con su propia voz, en el idioma elegido; tiene pausa, anterior y siguiente, y puede avanzar sola al llegar a la próxima parada si se da permiso de ubicación.
 - 28/12 · #456 · Revisión de París y Berlín: 80 lugares revisados, 0 cambiados, 0 sacados (39 siguen abiertos, 41 quedan sin confirmar porque su web no abrió). Solo se tocaron los registros y las fuentes.
@@ -16,8 +18,6 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 - 28/12 · #418 · Fotos, segunda tanda: 487 más en 18 ciudades (Viena, San Pablo, Osaka, Venecia, Atenas y otras), elegidas una por una en Wikimedia Commons; los lugares con foto llegan a 5.696. Se actualizan los números de "Faltan fotos".
 - 28/12 · #452 · Lisboa: la embajada de Uruguay (Rua Marquês de Fronteira 111) ya no está marcada como aproximada; su punto sale de OpenStreetMap y estaba corrido unos 300 m.
 - 28/12 · #48 · Plan "Día gastronómico" en 48 ciudades: café o desayuno, mercado o almuerzo clásico, algo dulce y cena típica, con lugares de la guía. No va en Dubái ni en Punta Cana, donde la lista de comida es floja.
-- 28/12 · #418 · Fotos: 697 más en 31 ciudades, elegidas una por una en Wikimedia Commons (de 4.512 a 5.209 lugares con foto). En la tabla de abajo, "Faltan fotos de N lugares" dice cuántos siguen sin foto. La búsqueda sigue en las ciudades que faltan.
-- 28/12 · #448 · Mapa: 16 lugares de San Pablo que no tenían punto ahora lo tienen (locales, escapadas y el Allianz Parque). En esta lista se borra lo que ya estaba hecho: Isla Saona tiene punto y las 6 ciudades que figuraban sin estaciones de metro ya las tienen.
 
 ## Decidido
 
@@ -96,6 +96,7 @@ Todas tienen la misma estructura: lugares en 9 categorías, mapa con puntos de a
 | Punta del Este (`puntadeleste`) | 163 | Agenda fija | `docs/fuentes-puntadeleste.md` | Faltan faltan fotos de 134 lugares; faltan lugares en varios niveles de precio (#260); ubicaciones de José Ignacio y Punta Ballena aproximadas |
 | Salvador de Bahía (`salvador`) | 224 | Agenda fija | `docs/fuentes-salvador.md` | Faltan faltan fotos de 139 lugares; faltan lugares en varios niveles de precio (#260); ubicaciones de Praia do Forte, las islas y Aracaju aproximadas |
 | Puerto Iguazú (`iguazu`) | 185 | Agenda fija | `docs/fuentes-iguazu.md` | Faltan faltan fotos de 152 lugares; faltan lugares en varios niveles de precio (#260); ubicaciones del lado brasileño y de Posadas aproximadas |
+| Ushuaia (`ushuaia`) | 207 | Agenda fija | `docs/fuentes-ushuaia.md` | Faltan fotos de 200 lugares; faltan lugares en varios niveles de precio (#260); ubicaciones de Tolhuin, Puerto Williams y las estancias aproximadas |
 
 La cantidad de lugares se contó el 19/11/2026 desde `data/` (lista `places` de cada ciudad). Las agendas automáticas las baja `.github/workflows/publicar-guia.yml` dos veces por día con los scripts de `herramientas/`. Solo Buenos Aires tiene las 6 capas de zonas del mapa.
 
@@ -108,6 +109,7 @@ La cantidad de lugares se contó el 19/11/2026 desde `data/` (lista `places` de 
 - **Mi viaje:** lugares por día, orden por cercanía, ruta en Google Maps, compartir e imprimir, pronóstico, avisos de cierre, armado automático y perfil de viaje (dieta, presupuesto, chicos). El orden se cambia con flechas.
 - **Info:** Recién llegado, moverse (con alquiler de auto), seguridad, ayuda, info práctica, tu vuelo (check-in), apps útiles, calendario y frases.
 - **Pasaporte** con sellos por ciudad; **botón SOS** arriba, en todas las pantallas.
+- **Planeá tu próximo viaje** (Inicio): viajes de varias ciudades, con días por ciudad y traslados (`data/rutas.js`, `js/viajes.js`; tarjeta #458).
 - **Idiomas:** 8, con el traductor de `i18n/traductor.js` y diccionarios separados por ciudad (`i18n/dict/`). Los nombres de lugares, calles y barrios quedan en el idioma local a propósito.
 - **Sin internet:** listas y textos funcionan; el mapa y las fotos necesitan conexión. Se actualiza sola cuando hay versión nueva.
 

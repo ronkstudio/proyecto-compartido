@@ -1013,3 +1013,54 @@
 1013|Those votes are for another trip
 1014|My trip is now sorted by votes
 1015|Delete your friends' votes?
+1016|Plan your next trip
+1017|Multi-city trips
+1018|Ready-made routes, days and transfers
+1019|Ready-made routes with cities from the guide: how many days to stay in each and how to get from one to the next.
+1020|South America
+1021|North America
+1022|Europe
+1023|Asia
+1024|Travel times are approximate. Check schedules and prices with each company before buying.
+1025|We couldn't find that route
+1026|See all routes
+1027|You're in this city
+1028|Open this city
+1029|Plane
+1030|Bus
+1031|Ferry
+1032|Times are for the journey itself, not counting getting to the station or airport. Check schedules and prices with each company before buying.
+1033|Argentina: city, waterfalls and lakes
+1034|Argentina's favorites: Buenos Aires, Iguazú Falls and the lakes of Patagonia.
+1035|Direct flight from Buenos Aires.
+1036|Almost always with a stopover in Buenos Aires: allow half a day of travel.
+1037|Río de la Plata
+1038|Buenos Aires, Montevideo and the beaches of Punta del Este, crossing the river by boat.
+1039|There are direct boats and others that connect with a bus via Colonia.
+1040|Brazil, beach to beach
+1041|Salvador da Bahia, Rio de Janeiro and Florianópolis: history, city life and southern beaches.
+1042|Peru: Lima and Cusco
+1043|Lima's food and the city of the Incas, gateway to Machu Picchu.
+1044|Cusco is over 3,000 m above sea level: take the first day easy.
+1045|Mexico: capital and Caribbean
+1046|Museums, markets and food in Mexico City; then turquoise beaches in Cancún.
+1047|New York and Florida
+1048|A long week in New York, then the Miami sun and the Orlando theme parks.
+1049|You can also go by car or bus.
+1050|Classic Europe in 15 days
+1051|London, Paris, Amsterdam and Berlin, all by train.
+1052|Through the tunnel under the English Channel.
+1053|Italy by train
+1054|Rome, Florence, Venice and Milan, linked by fast trains.
+1055|Lisbon, Madrid and Barcelona
+1056|The best of Portugal and Spain in ten days.
+1057|There is no direct fast train between Lisbon and Madrid.
+1058|High-speed train.
+1059|Central Europe: from Berlin to Budapest
+1060|Four capitals full of history, cafés and music, one after another by train.
+1061|Japan: Tokyo and Osaka
+1062|The world's biggest city and the capital of Japanese food.
+1063|Bullet train (Shinkansen).
+1064|Southeast Asia
+1065|Bangkok, Kuala Lumpur and Singapore: temples, food markets and skyscrapers.
+1066|There are also buses, about 5 h.

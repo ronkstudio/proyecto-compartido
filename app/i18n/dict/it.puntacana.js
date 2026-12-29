@@ -479,7 +479,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Hostel con habitaciones privadas y compartidas, cocina y terraza en el techo.": "Ostello con camere private e condivise, cucina e terrazza sul tetto.",
 "Es de los pocos hostels de la zona.": "È uno dei pochi ostelli della zona.",
 "Hostel en Bávaro.": "Ostello a Bávaro.",
-"Para viajar con presupuesto ajustado.": "Per viaggiare con un budget limitato.",
 "Casa de huéspedes en Verón.": "Guesthouse a Verón.",
 "Se combina con auto o transporte privado.": "Da abbinare ad auto o trasporto privato.",
 "Casa de huéspedes en una casa familiar, a pasos de la zona de Cortecito.": "Guesthouse in una casa di famiglia, a pochi passi dalla zona di Cortecito.",

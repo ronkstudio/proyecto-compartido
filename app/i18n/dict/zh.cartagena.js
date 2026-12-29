@@ -464,7 +464,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Comprá acá el protector solar antes de ir a la playa.": "去海滩前在这里买好防晒霜。",
 "Centro comercial en una antigua plaza de toros de madera.": "由旧木制斗牛场改建的购物中心。",
 "Centro comercial de Bocagrande con tiendas y cine.": "Bocagrande 的购物中心，有商店和电影院。",
-"Buen plan con lluvia.": "下雨天的好去处。",
 "Centro comercial grande y popular.": "大型平价购物中心。",
 "Más barato que el centro.": "比市中心便宜。",
 "Centro comercial moderno al pie del castillo.": "城堡脚下的现代购物中心。",
