@@ -1,0 +1,35 @@
+/* Mini curso de idioma (tarjeta #465). La pantalla la arma js/curso.js. */
+.cta.curso-cta { margin: 0 0 12px; background: linear-gradient(135deg, #3b2a6b, #5f3dc4); color: #fff; }
+.curso-idioma { margin: -6px 0 10px; font-weight: 700; color: var(--ink-2); }
+.curso-top { margin-top: 10px; }
+.curso-top b { font-size: 22px; }
+.curso-lecciones { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-top: 16px; }
+.curso-leccion { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 8px; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 12px; color: var(--ink); box-shadow: var(--shadow); }
+.curso-leccion em { font-style: normal; font-size: 24px; }
+.curso-leccion b { font-size: 14.5px; line-height: 1.25; }
+.curso-leccion i { font-style: normal; font-weight: 800; color: var(--ok-ink); }
+.curso-leccion.hecha { background: var(--ok-bg); border-color: color-mix(in srgb, var(--ok-ink) 35%, var(--line)); }
+.curso-fin { display: grid; gap: 2px; background: var(--ok-bg); color: var(--ok-ink); border-radius: var(--radius); padding: 14px 16px; }
+.curso-nota { font-size: 13.5px; color: var(--ink-3); margin-top: 14px; }
+.curso-frases { display: grid; gap: 8px; }
+.curso-frase { display: flex; align-items: center; gap: 10px; background: var(--surface); border: 1px solid var(--line); border-left: 4px solid #5f3dc4; border-radius: 14px; padding: 10px 12px; }
+.curso-frase > div { flex: 1; min-width: 0; display: grid; gap: 2px; }
+.curso-frase b { font-size: 17px; overflow-wrap: anywhere; }
+.curso-frase.grande b { font-size: 22px; }
+.curso-pron { font-style: italic; color: var(--ink-2); font-size: 14px; overflow-wrap: anywhere; }
+.curso-sig { color: var(--ink-3); font-size: 14px; }
+.curso-voz { flex: none; width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--line); background: var(--surface-2); font-size: 20px; }
+.curso-juego { margin-top: 18px; }
+.curso-preg { display: grid; gap: 10px; background: var(--surface-2); border-radius: var(--radius); padding: 14px; }
+.curso-paso b { font-size: 13px; color: var(--ink-3); }
+.curso-q { margin: 4px 0 0; font-weight: 700; }
+.curso-ops { display: grid; gap: 8px; }
+.curso-op { text-align: left; border: 1.5px solid var(--line); background: var(--surface); border-radius: 12px; padding: 12px; font-size: 15px; color: var(--ink); }
+.curso-op.bien { background: var(--ok-bg); border-color: var(--ok-ink); color: var(--ok-ink); font-weight: 700; }
+.curso-op.mal { background: var(--no-bg); border-color: var(--no-ink); color: var(--no-ink); }
+.curso-op:disabled { opacity: 1; }
+.curso-msj { font-weight: 700; margin-right: auto; }
+.curso-res { display: grid; justify-items: center; gap: 2px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px; }
+.curso-res b { font-size: 34px; font-variant-numeric: tabular-nums; }
+.curso-res span { color: var(--ink-3); font-size: 13px; }
+@media (min-width: 720px) { .curso-lecciones { grid-template-columns: repeat(3, 1fr); } }

@@ -936,7 +936,7 @@
       body = helpHtml();
     } else if (tab === "practica") {
       body = '<section class="section" style="margin-top:0">' + head("¿Cuánto es en mi moneda?") + convHtml() + "</section>" +
-        '<section class="section">' + head("Frases para defenderte") + frasesHtml() + "</section>" +
+        '<section class="section">' + head("Frases para defenderte") + (VISTAS.cursoCta ? VISTAS.cursoCta() : "") + frasesHtml() + "</section>" +
         '<section class="section">' + head("Lista para no olvidarte de nada") + checklistHtml() + "</section>" +
         '<div class="blocks" style="margin-top:24px">' + city.practical.concat(X.practicalMore || []).map((b, i) => blockHtml(b, i === 0)).join("") + "</div>";
     } else if (tab === "calendario") {
@@ -1333,12 +1333,17 @@
     if (sheetPushed) history.back(); else location.replace(rendered || "#/");
   };
 
+  /* Pantallas que viven en su propio archivo (por ahora js/curso.js, tarjeta #465): se anotan en window.GUIA_VISTAS
+     y reciben de acá lo que necesitan. Así cada función nueva no agranda este archivo. */
+  const VISTAS = window.GUIA_VISTAS || {};
+  window.GUIA_APP = { CITY_ID, city, LOC, X, esc, attr, store, head, toast, places, byId, prefs, savePrefs, rerender: () => rerender(), route: () => route() };
+
   /* ── Router ── */
   let rendered = null, isNewNav = false;
   const scrolls = {};
   const parse = h => { const p = (h || "").replace(/^#\/?/, "").split("/").map(decodeURIComponent); return { name: p[0] || "inicio", arg: p[1] }; };
   const route = () => parse(rendered);
-  const NAV = { barrios: "explorar", itinerario: "inicio", armar: "viaje", guardados: "viaje", pasaporte: "viaje", moverse: "info", consejos: "info" };
+  const NAV = { barrios: "explorar", itinerario: "inicio", armar: "viaje", guardados: "viaje", pasaporte: "viaje", moverse: "info", consejos: "info", curso: "info" };
   const renderView = h => {
     const r = parse(h);
     destroyMap();
@@ -1346,7 +1351,7 @@
       : r.name === "info" ? viewInfo(r.arg) : r.name === "moverse" ? viewInfo("moverse")
       : r.name === "consejos" ? viewInfo(r.arg === "practica" || r.arg === "calendario" ? r.arg : "seguridad")
       : r.name === "viaje" || r.name === "guardados" || r.name === "cuenta" ? viewTrip() : r.name === "itinerario" ? viewItinerary(r.arg)
-      : r.name === "armar" ? viewWizard() : r.name === "pasaporte" ? viewPassport() : viewHome();
+      : r.name === "armar" ? viewWizard() : r.name === "pasaporte" ? viewPassport() : VISTAS[r.name] ? VISTAS[r.name](r.arg) : viewHome();
     paintResults();
     paintConv();
     const key = NAV[r.name] || r.name;
