@@ -51,7 +51,7 @@
       '<p class="hint ruta-nota">Los tiempos de viaje son aproximados. Confirmá horarios y precios con cada empresa antes de comprar.</p>';
   };
 
-  V.ruta = id => {
+  V.ruta = (api, id) => {
     const r = rutas().find(x => x.id === id);
     if (!r) return '<div class="empty"><em>🗺️</em><b>No encontramos ese recorrido</b><p class="plan-actions"><a class="btn primary" href="#/rutas">Ver todos los recorridos</a></p></div>';
     const paso = (p, i) => {

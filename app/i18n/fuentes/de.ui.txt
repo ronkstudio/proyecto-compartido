@@ -958,54 +958,109 @@
 958|Für das automatische Weiter nutzen wir deinen Standort. Er wird nicht gespeichert.
 959|Keine Standortfreigabe: weiter mit ⏭.
 960|Dein Handy hat keine Stimme in dieser Sprache: es kann eine andere klingen.
-961|Plane deine nächste Reise
-962|Reisen durch mehrere Städte
-963|Fertige Routen, Tage und Verbindungen
-964|Fertige Routen mit Städten aus dem Reiseführer: wie viele Tage du in jeder bleibst und wie du von einer zur nächsten kommst.
-965|Südamerika
-966|Nordamerika
-967|Europa
-968|Asien
-969|Die Reisezeiten sind ungefähr. Prüfe Fahrpläne und Preise vor dem Kauf bei jedem Anbieter.
-970|Diese Route haben wir nicht gefunden
-971|Alle Routen ansehen
-972|Du bist in dieser Stadt
-973|Diese Stadt öffnen
-974|Flugzeug
-975|Fernbus
-976|Fähre
-977|Die Zeiten gelten für die Fahrt selbst, ohne den Weg zum Bahnhof oder Flughafen. Prüfe Fahrpläne und Preise vor dem Kauf bei jedem Anbieter.
-978|Argentinien: Stadt, Wasserfälle und Seen
-979|Das Beliebteste in Argentinien: Buenos Aires, die Iguazú-Wasserfälle und die Seen Patagoniens.
-980|Direktflug ab Buenos Aires.
-981|Fast immer mit Umstieg in Buenos Aires: rechne mit einem halben Reisetag.
-982|Río de la Plata
-983|Buenos Aires, Montevideo und die Strände von Punta del Este, mit dem Schiff über den Fluss.
-984|Es gibt direkte Schiffe und andere mit Busanschluss über Colonia.
-985|Brasilien von Strand zu Strand
-986|Salvador da Bahia, Rio de Janeiro und Florianópolis: Geschichte, Großstadt und Strände im Süden.
-987|Peru: Lima und Cusco
-988|Die Küche Limas und die Stadt der Inka, Tor zu Machu Picchu.
-989|Cusco liegt über 3.000 m hoch: Lass es am ersten Tag ruhig angehen.
-990|Mexiko: Hauptstadt und Karibik
-991|Museen, Märkte und Essen in Mexiko-Stadt, danach türkisfarbene Strände in Cancún.
-992|New York und Florida
-993|Eine lange Woche in New York, danach die Sonne Miamis und die Freizeitparks von Orlando.
-994|Geht auch mit dem Auto oder dem Fernbus.
-995|Klassisches Europa in 15 Tagen
-996|London, Paris, Amsterdam und Berlin, alles mit dem Zug.
-997|Durch den Tunnel unter dem Ärmelkanal.
-998|Italien mit dem Zug
-999|Rom, Florenz, Venedig und Mailand, verbunden durch schnelle Züge.
-1000|Lissabon, Madrid und Barcelona
-1001|Das Beste aus Portugal und Spanien in zehn Tagen.
-1002|Zwischen Lissabon und Madrid gibt es keinen direkten Schnellzug.
-1003|Hochgeschwindigkeitszug.
-1004|Mitteleuropa: von Berlin nach Budapest
-1005|Vier Hauptstädte voller Geschichte, Cafés und Musik, eine nach der anderen mit dem Zug.
-1006|Japan: Tokio und Osaka
-1007|Die größte Stadt der Welt und die Hauptstadt des japanischen Essens.
-1008|Hochgeschwindigkeitszug (Shinkansen).
-1009|Südostasien
-1010|Bangkok, Kuala Lumpur und Singapur: Tempel, Essensmärkte und Wolkenkratzer.
-1011|Es gibt auch Fernbusse, etwa 5 Std.
+961|Mit Freunden teilen
+962|Gruppenreise
+963|Schick deine Reise an deine Freunde: Jeder markiert die Orte mit 👍 oder 👎 und schickt dir einen Link mit seinen Stimmen zurück. Ohne Konto: Nichts wird außerhalb der Handys gespeichert.
+964|Füge Orte zu Meine Reise hinzu und teile sie dann mit deinen Freunden.
+965|1. Teile deine Reise
+966|Dein Spitzname (optional)
+967|Zum Beispiel Caro
+968|Link kopieren
+969|Der Link enthält nur deine Orte und die Tage. Wenn du die Reise änderst, schick den Link noch einmal.
+970|2. Füge die erhaltenen Stimmen hinzu
+971|Wenn du den Link eines Freundes geöffnet hast und er nicht gezählt wurde, füge ihn hier ein (auch mehrere auf einmal).
+972|Füge hier die Links deiner Freunde ein
+973|Stimmen hinzufügen
+974|Abgestimmt haben:
+975|Ohne Spitznamen
+976|3. Wie abgestimmt wurde
+977|In Reihenfolge der Reise zeigen
+978|Nach Stimmen sortieren
+979|Du hast noch keine Stimmen hinzugefügt.
+980|Stimmen
+981|Dafür
+982|Dagegen
+983|Meine Reise nach Stimmen sortieren
+984|Stimmen löschen
+985|„Meine Reise nach Stimmen sortieren“ stellt an jedem Tag die Orte mit den meisten Stimmen nach vorne.
+986|Dieser Link funktioniert nicht
+987|Vielleicht wurde er beim Kopieren abgeschnitten. Bitte die Person, die ihn geschickt hat, ihn noch einmal zu senden.
+988|Diese Reise ist für eine andere Stadt
+989|Reise öffnen
+990|Jemand hat eine Reise mit dir geteilt
+991|Reise von
+992|Markiere mit 👍, was du gerne machen würdest, und mit 👎, was nicht. Zum Schluss schickst du deine Stimmen mit dem Knopf unten.
+993|Einige Orte der Reise sind nicht mehr im Reiseführer und werden nicht angezeigt.
+994|Diese Reise hat keine Orte
+995|Gefällt mir
+996|Gefällt mir nicht
+997|Schick deine Stimmen
+998|Bewertete Orte:
+999|Damit man weiß, wer abgestimmt hat
+1000|Meine Stimmen senden
+1001|Es entsteht ein Link mit deinen Stimmen: Schick ihn an die Person, die dir die Reise geteilt hat. Dein Spitzname wird auf diesem Handy nicht gespeichert.
+1002|Stimmen hinzugefügt
+1003|Diese Stimmen gehören zu einer Reise in eine andere Stadt
+1004|Diese Stimmen gehören nicht zu deiner Reise auf diesem Handy
+1005|Öffne den Link in dem Browser, in dem du die Reise geplant hast, oder kopiere ihn und füge ihn unter Meine Reise → Gruppenreise ein.
+1006|Zur Gruppenreise
+1007|Meine Stimmen
+1008|Meine Stimmen für deine Reise
+1009|Hilfst du mir beim Aussuchen? Stimm über die Orte meiner Reise ab.
+1010|Link kopiert
+1011|Keine Abstimmungslinks gefunden
+1012|Einige Stimmen wurden hinzugefügt; andere gehörten zu einer anderen Reise
+1013|Diese Stimmen gehören zu einer anderen Reise
+1014|Meine Reise ist jetzt nach Stimmen sortiert
+1015|Die Stimmen deiner Freunde löschen?
+1016|Plane deine nächste Reise
+1017|Reisen durch mehrere Städte
+1018|Fertige Routen, Tage und Verbindungen
+1019|Fertige Routen mit Städten aus dem Reiseführer: wie viele Tage du in jeder bleibst und wie du von einer zur nächsten kommst.
+1020|Südamerika
+1021|Nordamerika
+1022|Europa
+1023|Asien
+1024|Die Reisezeiten sind ungefähr. Prüfe Fahrpläne und Preise vor dem Kauf bei jedem Anbieter.
+1025|Diese Route haben wir nicht gefunden
+1026|Alle Routen ansehen
+1027|Du bist in dieser Stadt
+1028|Diese Stadt öffnen
+1029|Flugzeug
+1030|Fernbus
+1031|Fähre
+1032|Die Zeiten gelten für die Fahrt selbst, ohne den Weg zum Bahnhof oder Flughafen. Prüfe Fahrpläne und Preise vor dem Kauf bei jedem Anbieter.
+1033|Argentinien: Stadt, Wasserfälle und Seen
+1034|Das Beliebteste in Argentinien: Buenos Aires, die Iguazú-Wasserfälle und die Seen Patagoniens.
+1035|Direktflug ab Buenos Aires.
+1036|Fast immer mit Umstieg in Buenos Aires: rechne mit einem halben Reisetag.
+1037|Río de la Plata
+1038|Buenos Aires, Montevideo und die Strände von Punta del Este, mit dem Schiff über den Fluss.
+1039|Es gibt direkte Schiffe und andere mit Busanschluss über Colonia.
+1040|Brasilien von Strand zu Strand
+1041|Salvador da Bahia, Rio de Janeiro und Florianópolis: Geschichte, Großstadt und Strände im Süden.
+1042|Peru: Lima und Cusco
+1043|Die Küche Limas und die Stadt der Inka, Tor zu Machu Picchu.
+1044|Cusco liegt über 3.000 m hoch: Lass es am ersten Tag ruhig angehen.
+1045|Mexiko: Hauptstadt und Karibik
+1046|Museen, Märkte und Essen in Mexiko-Stadt, danach türkisfarbene Strände in Cancún.
+1047|New York und Florida
+1048|Eine lange Woche in New York, danach die Sonne Miamis und die Freizeitparks von Orlando.
+1049|Geht auch mit dem Auto oder dem Fernbus.
+1050|Klassisches Europa in 15 Tagen
+1051|London, Paris, Amsterdam und Berlin, alles mit dem Zug.
+1052|Durch den Tunnel unter dem Ärmelkanal.
+1053|Italien mit dem Zug
+1054|Rom, Florenz, Venedig und Mailand, verbunden durch schnelle Züge.
+1055|Lissabon, Madrid und Barcelona
+1056|Das Beste aus Portugal und Spanien in zehn Tagen.
+1057|Zwischen Lissabon und Madrid gibt es keinen direkten Schnellzug.
+1058|Hochgeschwindigkeitszug.
+1059|Mitteleuropa: von Berlin nach Budapest
+1060|Vier Hauptstädte voller Geschichte, Cafés und Musik, eine nach der anderen mit dem Zug.
+1061|Japan: Tokio und Osaka
+1062|Die größte Stadt der Welt und die Hauptstadt des japanischen Essens.
+1063|Hochgeschwindigkeitszug (Shinkansen).
+1064|Südostasien
+1065|Bangkok, Kuala Lumpur und Singapur: Tempel, Essensmärkte und Wolkenkratzer.
+1066|Es gibt auch Fernbusse, etwa 5 Std.

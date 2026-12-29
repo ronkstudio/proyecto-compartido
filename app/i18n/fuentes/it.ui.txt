@@ -958,54 +958,109 @@
 958|Per andare avanti da sola usiamo la tua posizione. Non viene salvata.
 959|Senza permesso di posizione: vai avanti con ⏭.
 960|Il telefono non ha una voce in questa lingua: potrebbe usarne un'altra.
-961|Pianifica il tuo prossimo viaggio
-962|Viaggi in più città
-963|Percorsi pronti, giorni e spostamenti
-964|Percorsi pronti con città della guida: quanti giorni restare in ognuna e come spostarsi dall'una all'altra.
-965|America del Sud
-966|America del Nord
-967|Europa
-968|Asia
-969|I tempi di viaggio sono indicativi. Controlla orari e prezzi con ogni compagnia prima di comprare.
-970|Non troviamo questo percorso
-971|Vedi tutti i percorsi
-972|Sei in questa città
-973|Apri questa città
-974|Aereo
-975|Pullman
-976|Traghetto
-977|I tempi sono quelli del viaggio, senza contare come arrivare alla stazione o all'aeroporto. Controlla orari e prezzi con ogni compagnia prima di comprare.
-978|Argentina: città, cascate e laghi
-979|Il meglio dell'Argentina: Buenos Aires, le Cascate dell'Iguazú e i laghi della Patagonia.
-980|Volo diretto da Buenos Aires.
-981|Quasi sempre con scalo a Buenos Aires: calcola mezza giornata di viaggio.
-982|Río de la Plata
-983|Buenos Aires, Montevideo e le spiagge di Punta del Este, attraversando il fiume in nave.
-984|Ci sono navi dirette e altre che proseguono in pullman via Colonia.
-985|Brasile di spiaggia in spiaggia
-986|Salvador de Bahia, Rio de Janeiro e Florianópolis: storia, città e spiagge del sud.
-987|Perù: Lima e Cusco
-988|La cucina di Lima e la città degli Inca, porta di Machu Picchu.
-989|Cusco è a oltre 3.000 m di altitudine: il primo giorno prenditela con calma.
-990|Messico: capitale e Caraibi
-991|Musei, mercati e cibo a Città del Messico; poi spiagge turchesi a Cancún.
-992|New York e Florida
-993|Una settimana lunga a New York e poi il sole di Miami e i parchi di Orlando.
-994|Si può andare anche in auto o in pullman.
-995|Europa classica in 15 giorni
-996|Londra, Parigi, Amsterdam e Berlino, tutto in treno.
-997|Attraverso il tunnel sotto la Manica.
-998|L'Italia in treno
-999|Roma, Firenze, Venezia e Milano, collegate da treni veloci.
-1000|Lisbona, Madrid e Barcellona
-1001|Il meglio di Portogallo e Spagna in dieci giorni.
-1002|Tra Lisbona e Madrid non c'è un treno veloce diretto.
-1003|Treno ad alta velocità.
-1004|Europa centrale: da Berlino a Budapest
-1005|Quattro capitali di storia, caffè e musica, una dopo l'altra in treno.
-1006|Giappone: Tokyo e Osaka
-1007|La città più grande del mondo e la capitale del cibo giapponese.
-1008|Treno proiettile (Shinkansen).
-1009|Sud-est asiatico
-1010|Bangkok, Kuala Lumpur e Singapore: templi, mercati di street food e grattacieli.
-1011|Ci sono anche pullman, di circa 5 h.
+961|Condividi con gli amici
+962|Viaggio di gruppo
+963|Manda il tuo viaggio agli amici: ognuno segna 👍 o 👎 sui luoghi e ti rimanda un link con i suoi voti. Senza account: non si salva nulla fuori dai telefoni.
+964|Aggiungi luoghi a Il mio viaggio e poi condividili con gli amici.
+965|1. Condividi il tuo viaggio
+966|Il tuo soprannome (facoltativo)
+967|Per esempio, Caro
+968|Copia link
+969|Il link contiene solo i tuoi luoghi e i giorni. Se cambi il viaggio, rimanda il link.
+970|2. Aggiungi i voti che ti hanno mandato
+971|Se hai aperto il link di un amico e non è stato aggiunto, incollalo qui (puoi incollarne più di uno).
+972|Incolla qui i link dei tuoi amici
+973|Aggiungi voti
+974|Hanno votato:
+975|Senza soprannome
+976|3. Come hanno votato
+977|Vedi nell'ordine del viaggio
+978|Ordina per voti
+979|Non hai ancora aggiunto voti.
+980|Voti
+981|A favore
+982|Contro
+983|Ordina Il mio viaggio per voti
+984|Cancella voti
+985|"Ordina Il mio viaggio per voti" mette per primi, in ogni giorno, i luoghi più votati.
+986|Questo link non funziona
+987|Forse si è interrotto durante la copia. Chiedi a chi te l'ha mandato di rimandarlo.
+988|Questo viaggio è di un'altra città
+989|Apri il viaggio
+990|Ti hanno condiviso un viaggio
+991|Viaggio di
+992|Segna 👍 su ciò che ti piacerebbe fare e 👎 su ciò che no. Alla fine, manda i tuoi voti con il pulsante qui sotto.
+993|Alcuni luoghi del viaggio non sono più nella guida e non vengono mostrati.
+994|Questo viaggio non ha luoghi
+995|Mi piace
+996|Non mi piace
+997|Manda i tuoi voti
+998|Luoghi votati:
+999|Così sanno chi ha votato
+1000|Manda i miei voti
+1001|Si crea un link con i tuoi voti: mandalo a chi ti ha passato il viaggio. Il tuo soprannome non viene salvato su questo telefono.
+1002|Voti aggiunti
+1003|Questi voti sono di un viaggio in un'altra città
+1004|Questi voti non sono del tuo viaggio su questo telefono
+1005|Apri il link nel browser dove hai creato il viaggio, oppure copialo e incollalo in Il mio viaggio → Viaggio di gruppo.
+1006|Vai a Viaggio di gruppo
+1007|I miei voti
+1008|I miei voti per il tuo viaggio
+1009|Mi aiuti a scegliere? Vota i luoghi del mio viaggio.
+1010|Link copiato
+1011|Non abbiamo trovato link di voti
+1012|Alcuni voti sono stati aggiunti; altri erano di un altro viaggio
+1013|Quei voti sono di un altro viaggio
+1014|Il mio viaggio è ordinato per voti
+1015|Cancellare i voti dei tuoi amici?
+1016|Pianifica il tuo prossimo viaggio
+1017|Viaggi in più città
+1018|Percorsi pronti, giorni e spostamenti
+1019|Percorsi pronti con città della guida: quanti giorni restare in ognuna e come spostarsi dall'una all'altra.
+1020|America del Sud
+1021|America del Nord
+1022|Europa
+1023|Asia
+1024|I tempi di viaggio sono indicativi. Controlla orari e prezzi con ogni compagnia prima di comprare.
+1025|Non troviamo questo percorso
+1026|Vedi tutti i percorsi
+1027|Sei in questa città
+1028|Apri questa città
+1029|Aereo
+1030|Pullman
+1031|Traghetto
+1032|I tempi sono quelli del viaggio, senza contare come arrivare alla stazione o all'aeroporto. Controlla orari e prezzi con ogni compagnia prima di comprare.
+1033|Argentina: città, cascate e laghi
+1034|Il meglio dell'Argentina: Buenos Aires, le Cascate dell'Iguazú e i laghi della Patagonia.
+1035|Volo diretto da Buenos Aires.
+1036|Quasi sempre con scalo a Buenos Aires: calcola mezza giornata di viaggio.
+1037|Río de la Plata
+1038|Buenos Aires, Montevideo e le spiagge di Punta del Este, attraversando il fiume in nave.
+1039|Ci sono navi dirette e altre che proseguono in pullman via Colonia.
+1040|Brasile di spiaggia in spiaggia
+1041|Salvador de Bahia, Rio de Janeiro e Florianópolis: storia, città e spiagge del sud.
+1042|Perù: Lima e Cusco
+1043|La cucina di Lima e la città degli Inca, porta di Machu Picchu.
+1044|Cusco è a oltre 3.000 m di altitudine: il primo giorno prenditela con calma.
+1045|Messico: capitale e Caraibi
+1046|Musei, mercati e cibo a Città del Messico; poi spiagge turchesi a Cancún.
+1047|New York e Florida
+1048|Una settimana lunga a New York e poi il sole di Miami e i parchi di Orlando.
+1049|Si può andare anche in auto o in pullman.
+1050|Europa classica in 15 giorni
+1051|Londra, Parigi, Amsterdam e Berlino, tutto in treno.
+1052|Attraverso il tunnel sotto la Manica.
+1053|L'Italia in treno
+1054|Roma, Firenze, Venezia e Milano, collegate da treni veloci.
+1055|Lisbona, Madrid e Barcellona
+1056|Il meglio di Portogallo e Spagna in dieci giorni.
+1057|Tra Lisbona e Madrid non c'è un treno veloce diretto.
+1058|Treno ad alta velocità.
+1059|Europa centrale: da Berlino a Budapest
+1060|Quattro capitali di storia, caffè e musica, una dopo l'altra in treno.
+1061|Giappone: Tokyo e Osaka
+1062|La città più grande del mondo e la capitale del cibo giapponese.
+1063|Treno proiettile (Shinkansen).
+1064|Sud-est asiatico
+1065|Bangkok, Kuala Lumpur e Singapore: templi, mercati di street food e grattacieli.
+1066|Ci sono anche pullman, di circa 5 h.

@@ -958,54 +958,109 @@
 958|Para avançar sozinho usamos sua localização. Ela não é salva.
 959|Sem permissão de localização: avance com ⏭.
 960|Seu celular não tem voz neste idioma: pode soar com outra.
-961|Planeje sua próxima viagem
-962|Viagens por várias cidades
-963|Roteiros prontos, dias e deslocamentos
-964|Roteiros prontos com cidades do guia: quantos dias ficar em cada uma e como ir de uma para outra.
-965|América do Sul
-966|América do Norte
-967|Europa
-968|Ásia
-969|Os tempos de viagem são aproximados. Confirme horários e preços com cada empresa antes de comprar.
-970|Não encontramos esse roteiro
-971|Ver todos os roteiros
-972|Você está nesta cidade
-973|Abrir esta cidade
-974|Avião
-975|Ônibus
-976|Balsa
-977|Os tempos são da viagem, sem contar o deslocamento até a estação ou o aeroporto. Confirme horários e preços com cada empresa antes de comprar.
-978|Argentina: cidade, cataratas e lagos
-979|O mais procurado da Argentina: Buenos Aires, as Cataratas do Iguaçu e os lagos da Patagônia.
-980|Voo direto de Buenos Aires.
-981|Quase sempre com escala em Buenos Aires: conte meio dia de viagem.
-982|Rio da Prata
-983|Buenos Aires, Montevidéu e as praias de Punta del Este, atravessando o rio de barco.
-984|Há barcos diretos e outros que combinam com ônibus via Colonia.
-985|Brasil de praia em praia
-986|Salvador, Rio de Janeiro e Florianópolis: história, cidade e praias do sul.
-987|Peru: Lima e Cusco
-988|A cozinha de Lima e a cidade dos incas, porta de entrada para Machu Picchu.
-989|Cusco fica a mais de 3.000 m de altitude: no primeiro dia, vá com calma.
-990|México: capital e Caribe
-991|Museus, mercados e comida na Cidade do México; depois, praias de água turquesa em Cancún.
-992|Nova York e Flórida
-993|Uma semana longa em Nova York e depois o sol de Miami e os parques de Orlando.
-994|Também dá para ir de carro ou de ônibus.
-995|Europa clássica em 15 dias
-996|Londres, Paris, Amsterdã e Berlim, tudo de trem.
-997|Pelo túnel sob o Canal da Mancha.
-998|Itália de trem
-999|Roma, Florença, Veneza e Milão, ligadas por trens rápidos.
-1000|Lisboa, Madri e Barcelona
-1001|O melhor de Portugal e da Espanha em dez dias.
-1002|Entre Lisboa e Madri não há trem rápido direto.
-1003|Trem de alta velocidade.
-1004|Europa central: de Berlim a Budapeste
-1005|Quatro capitais com história, cafés e música, uma depois da outra de trem.
-1006|Japão: Tóquio e Osaka
-1007|A maior cidade do mundo e a capital da comida japonesa.
-1008|Trem-bala (Shinkansen).
-1009|Sudeste Asiático
-1010|Bangkok, Kuala Lumpur e Singapura: templos, mercados de comida e arranha-céus.
-1011|Também há ônibus, de cerca de 5 h.
+961|Compartilhar com amigos
+962|Viagem em grupo
+963|Mande sua viagem para seus amigos: cada um marca 👍 ou 👎 nos lugares e devolve um link com os votos. Sem contas: nada fica guardado fora dos celulares.
+964|Adicione lugares em Minha viagem e depois compartilhe com seus amigos.
+965|1. Compartilhe sua viagem
+966|Seu apelido (opcional)
+967|Por exemplo, Caro
+968|Copiar link
+969|O link leva só seus lugares e os dias. Se mudar a viagem, mande o link de novo.
+970|2. Some os votos que te mandaram
+971|Se você abriu o link de um amigo e ele não foi somado, cole aqui (dá para colar vários juntos).
+972|Cole aqui os links dos seus amigos
+973|Somar votos
+974|Votaram:
+975|Sem apelido
+976|3. Como votaram
+977|Ver na ordem da viagem
+978|Ordenar por votos
+979|Você ainda não somou votos.
+980|Votos
+981|A favor
+982|Contra
+983|Ordenar Minha viagem por votos
+984|Apagar votos
+985|"Ordenar Minha viagem por votos" coloca primeiro, em cada dia, os lugares mais votados.
+986|Este link não funciona
+987|Pode ter sido cortado ao copiar. Peça para quem mandou enviar de novo.
+988|Esta viagem é de outra cidade
+989|Abrir a viagem
+990|Compartilharam uma viagem com você
+991|Viagem de
+992|Marque 👍 no que você gostaria de fazer e 👎 no que não. No final, mande seus votos com o botão abaixo.
+993|Alguns lugares da viagem já não estão no guia e não aparecem.
+994|Esta viagem não tem lugares
+995|Gostei
+996|Não gostei
+997|Mande seus votos
+998|Lugares votados:
+999|Para saberem quem votou
+1000|Mandar meus votos
+1001|É criado um link com seus votos: mande para quem te passou a viagem. Seu apelido não fica salvo neste celular.
+1002|Votos somados
+1003|Estes votos são de uma viagem de outra cidade
+1004|Estes votos não são da sua viagem neste celular
+1005|Abra o link no navegador onde montou a viagem, ou copie e cole em Minha viagem → Viagem em grupo.
+1006|Ir para Viagem em grupo
+1007|Meus votos
+1008|Meus votos para sua viagem
+1009|Me ajuda a escolher? Vote nos lugares da minha viagem.
+1010|Link copiado
+1011|Não encontramos links de votos
+1012|Alguns votos foram somados; outros eram de outra viagem
+1013|Esses votos são de outra viagem
+1014|Minha viagem ficou ordenada por votos
+1015|Apagar os votos dos seus amigos?
+1016|Planeje sua próxima viagem
+1017|Viagens por várias cidades
+1018|Roteiros prontos, dias e deslocamentos
+1019|Roteiros prontos com cidades do guia: quantos dias ficar em cada uma e como ir de uma para outra.
+1020|América do Sul
+1021|América do Norte
+1022|Europa
+1023|Ásia
+1024|Os tempos de viagem são aproximados. Confirme horários e preços com cada empresa antes de comprar.
+1025|Não encontramos esse roteiro
+1026|Ver todos os roteiros
+1027|Você está nesta cidade
+1028|Abrir esta cidade
+1029|Avião
+1030|Ônibus
+1031|Balsa
+1032|Os tempos são da viagem, sem contar o deslocamento até a estação ou o aeroporto. Confirme horários e preços com cada empresa antes de comprar.
+1033|Argentina: cidade, cataratas e lagos
+1034|O mais procurado da Argentina: Buenos Aires, as Cataratas do Iguaçu e os lagos da Patagônia.
+1035|Voo direto de Buenos Aires.
+1036|Quase sempre com escala em Buenos Aires: conte meio dia de viagem.
+1037|Rio da Prata
+1038|Buenos Aires, Montevidéu e as praias de Punta del Este, atravessando o rio de barco.
+1039|Há barcos diretos e outros que combinam com ônibus via Colonia.
+1040|Brasil de praia em praia
+1041|Salvador, Rio de Janeiro e Florianópolis: história, cidade e praias do sul.
+1042|Peru: Lima e Cusco
+1043|A cozinha de Lima e a cidade dos incas, porta de entrada para Machu Picchu.
+1044|Cusco fica a mais de 3.000 m de altitude: no primeiro dia, vá com calma.
+1045|México: capital e Caribe
+1046|Museus, mercados e comida na Cidade do México; depois, praias de água turquesa em Cancún.
+1047|Nova York e Flórida
+1048|Uma semana longa em Nova York e depois o sol de Miami e os parques de Orlando.
+1049|Também dá para ir de carro ou de ônibus.
+1050|Europa clássica em 15 dias
+1051|Londres, Paris, Amsterdã e Berlim, tudo de trem.
+1052|Pelo túnel sob o Canal da Mancha.
+1053|Itália de trem
+1054|Roma, Florença, Veneza e Milão, ligadas por trens rápidos.
+1055|Lisboa, Madri e Barcelona
+1056|O melhor de Portugal e da Espanha em dez dias.
+1057|Entre Lisboa e Madri não há trem rápido direto.
+1058|Trem de alta velocidade.
+1059|Europa central: de Berlim a Budapeste
+1060|Quatro capitais com história, cafés e música, uma depois da outra de trem.
+1061|Japão: Tóquio e Osaka
+1062|A maior cidade do mundo e a capital da comida japonesa.
+1063|Trem-bala (Shinkansen).
+1064|Sudeste Asiático
+1065|Bangkok, Kuala Lumpur e Singapura: templos, mercados de comida e arranha-céus.
+1066|Também há ônibus, de cerca de 5 h.

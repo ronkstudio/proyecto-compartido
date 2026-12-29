@@ -958,54 +958,109 @@
 958|To move on automatically we use your location. It isn't saved.
 959|No location permission: use ⏭ to move on.
 960|Your phone has no voice in this language: it may sound like another one.
-961|Plan your next trip
-962|Multi-city trips
-963|Ready-made routes, days and transfers
-964|Ready-made routes with cities from the guide: how many days to stay in each and how to get from one to the next.
-965|South America
-966|North America
-967|Europe
-968|Asia
-969|Travel times are approximate. Check schedules and prices with each company before buying.
-970|We couldn't find that route
-971|See all routes
-972|You're in this city
-973|Open this city
-974|Plane
-975|Bus
-976|Ferry
-977|Times are for the journey itself, not counting getting to the station or airport. Check schedules and prices with each company before buying.
-978|Argentina: city, waterfalls and lakes
-979|Argentina's favorites: Buenos Aires, Iguazú Falls and the lakes of Patagonia.
-980|Direct flight from Buenos Aires.
-981|Almost always with a stopover in Buenos Aires: allow half a day of travel.
-982|Río de la Plata
-983|Buenos Aires, Montevideo and the beaches of Punta del Este, crossing the river by boat.
-984|There are direct boats and others that connect with a bus via Colonia.
-985|Brazil, beach to beach
-986|Salvador da Bahia, Rio de Janeiro and Florianópolis: history, city life and southern beaches.
-987|Peru: Lima and Cusco
-988|Lima's food and the city of the Incas, gateway to Machu Picchu.
-989|Cusco is over 3,000 m above sea level: take the first day easy.
-990|Mexico: capital and Caribbean
-991|Museums, markets and food in Mexico City; then turquoise beaches in Cancún.
-992|New York and Florida
-993|A long week in New York, then the Miami sun and the Orlando theme parks.
-994|You can also go by car or bus.
-995|Classic Europe in 15 days
-996|London, Paris, Amsterdam and Berlin, all by train.
-997|Through the tunnel under the English Channel.
-998|Italy by train
-999|Rome, Florence, Venice and Milan, linked by fast trains.
-1000|Lisbon, Madrid and Barcelona
-1001|The best of Portugal and Spain in ten days.
-1002|There is no direct fast train between Lisbon and Madrid.
-1003|High-speed train.
-1004|Central Europe: from Berlin to Budapest
-1005|Four capitals full of history, cafés and music, one after another by train.
-1006|Japan: Tokyo and Osaka
-1007|The world's biggest city and the capital of Japanese food.
-1008|Bullet train (Shinkansen).
-1009|Southeast Asia
-1010|Bangkok, Kuala Lumpur and Singapore: temples, food markets and skyscrapers.
-1011|There are also buses, about 5 h.
+961|Share with friends
+962|Group trip
+963|Send your trip to your friends: each one marks 👍 or 👎 on the places and sends you back a link with their votes. No accounts: nothing is stored outside the phones.
+964|Add places to My trip and then share them with your friends.
+965|1. Share your trip
+966|Your nickname (optional)
+967|For example, Caro
+968|Copy link
+969|The link only carries your places and the days. If you change the trip, send the link again.
+970|2. Add the votes you received
+971|If you opened a friend's link and it wasn't added, paste it here (you can paste several at once).
+972|Paste your friends' links here
+973|Add votes
+974|Voted:
+975|No nickname
+976|3. How they voted
+977|Show in trip order
+978|Sort by votes
+979|You haven't added any votes yet.
+980|Votes
+981|In favor
+982|Against
+983|Sort My trip by votes
+984|Delete votes
+985|"Sort My trip by votes" puts the most voted places first within each day.
+986|This link doesn't work
+987|It may have been cut off when copied. Ask the person who sent it to send it again.
+988|This trip is for another city
+989|Open the trip
+990|Someone shared a trip with you
+991|Trip by
+992|Mark 👍 on what you'd like to do and 👎 on what you wouldn't. At the end, send your votes with the button below.
+993|Some places in the trip are no longer in the guide and are not shown.
+994|This trip has no places
+995|I like it
+996|I don't like it
+997|Send your votes
+998|Places voted:
+999|So they know who voted
+1000|Send my votes
+1001|A link with your votes is created: send it to whoever shared the trip with you. Your nickname isn't saved on this phone.
+1002|Votes added
+1003|These votes are for a trip to another city
+1004|These votes aren't for your trip on this phone
+1005|Open the link in the browser where you planned the trip, or copy it and paste it in My trip → Group trip.
+1006|Go to Group trip
+1007|My votes
+1008|My votes for your trip
+1009|Can you help me choose? Vote on the places in my trip.
+1010|Link copied
+1011|We didn't find any vote links
+1012|Some votes were added; others were for another trip
+1013|Those votes are for another trip
+1014|My trip is now sorted by votes
+1015|Delete your friends' votes?
+1016|Plan your next trip
+1017|Multi-city trips
+1018|Ready-made routes, days and transfers
+1019|Ready-made routes with cities from the guide: how many days to stay in each and how to get from one to the next.
+1020|South America
+1021|North America
+1022|Europe
+1023|Asia
+1024|Travel times are approximate. Check schedules and prices with each company before buying.
+1025|We couldn't find that route
+1026|See all routes
+1027|You're in this city
+1028|Open this city
+1029|Plane
+1030|Bus
+1031|Ferry
+1032|Times are for the journey itself, not counting getting to the station or airport. Check schedules and prices with each company before buying.
+1033|Argentina: city, waterfalls and lakes
+1034|Argentina's favorites: Buenos Aires, Iguazú Falls and the lakes of Patagonia.
+1035|Direct flight from Buenos Aires.
+1036|Almost always with a stopover in Buenos Aires: allow half a day of travel.
+1037|Río de la Plata
+1038|Buenos Aires, Montevideo and the beaches of Punta del Este, crossing the river by boat.
+1039|There are direct boats and others that connect with a bus via Colonia.
+1040|Brazil, beach to beach
+1041|Salvador da Bahia, Rio de Janeiro and Florianópolis: history, city life and southern beaches.
+1042|Peru: Lima and Cusco
+1043|Lima's food and the city of the Incas, gateway to Machu Picchu.
+1044|Cusco is over 3,000 m above sea level: take the first day easy.
+1045|Mexico: capital and Caribbean
+1046|Museums, markets and food in Mexico City; then turquoise beaches in Cancún.
+1047|New York and Florida
+1048|A long week in New York, then the Miami sun and the Orlando theme parks.
+1049|You can also go by car or bus.
+1050|Classic Europe in 15 days
+1051|London, Paris, Amsterdam and Berlin, all by train.
+1052|Through the tunnel under the English Channel.
+1053|Italy by train
+1054|Rome, Florence, Venice and Milan, linked by fast trains.
+1055|Lisbon, Madrid and Barcelona
+1056|The best of Portugal and Spain in ten days.
+1057|There is no direct fast train between Lisbon and Madrid.
+1058|High-speed train.
+1059|Central Europe: from Berlin to Budapest
+1060|Four capitals full of history, cafés and music, one after another by train.
+1061|Japan: Tokyo and Osaka
+1062|The world's biggest city and the capital of Japanese food.
+1063|Bullet train (Shinkansen).
+1064|Southeast Asia
+1065|Bangkok, Kuala Lumpur and Singapore: temples, food markets and skyscrapers.
+1066|There are also buses, about 5 h.
