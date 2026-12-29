@@ -788,6 +788,32 @@ a.tile { color: inherit; text-decoration: none; }
 .hoy-cal { display: grid; place-items: center; }
 .hoy-cal em { font-style: normal; font-size: 52px; line-height: 1; filter: drop-shadow(0 2px 6px rgba(0, 0, 0, .25)); }
 
+/* Viajes de varias ciudades (tarjeta #458, js/viajes.js) */
+.rutas { display: grid; gap: 10px; }
+.ruta-card { display: flex; align-items: center; gap: 12px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 14px; box-shadow: var(--shadow); color: var(--ink); }
+.ruta-card:hover { border-color: var(--ink-3); }
+.ruta-card > em { font-style: normal; font-size: 28px; flex: none; }
+.ruta-card > span { flex: 1; min-width: 0; }
+.ruta-card b { display: block; font-size: 16px; line-height: 1.25; overflow-wrap: anywhere; }
+.ruta-card small { display: block; color: var(--ink-3); font-size: 12.5px; margin-top: 3px; }
+.ruta-card > i { font-style: normal; color: var(--ink-3); }
+.ruta-cadena { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 6px; font-size: 13.5px; color: var(--ink-2); margin-top: 3px; }
+.ruta-cadena i { font-style: normal; color: var(--ink-3); }
+.ruta-total { font-weight: 700; color: var(--ink-2); margin: -6px 0 14px; }
+.ruta-linea { list-style: none; margin: 0; padding: 0; }
+.ruta-parada { display: flex; gap: 10px; align-items: flex-start; }
+.ruta-num { flex: none; width: 30px; height: 30px; border-radius: 50%; background: var(--accent); color: var(--accent-ink); display: grid; place-items: center; font-weight: 800; margin-top: 12px; }
+.ruta-box { flex: 1; min-width: 0; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px; box-shadow: var(--shadow); display: grid; gap: 10px; }
+.ruta-ciudad { display: flex; align-items: center; gap: 10px; }
+.ruta-ciudad > em { font-style: normal; font-size: 24px; flex: none; width: 32px; height: 32px; display: grid; place-items: center; }
+.ruta-ciudad > span { flex: 1; min-width: 0; }
+.ruta-ciudad b { display: block; font-size: 17px; overflow-wrap: anywhere; }
+.ruta-ciudad small { display: block; color: var(--ink-3); font-size: 12.5px; }
+.ruta-ciudad strong { flex: none; font-size: 14px; color: var(--ink-2); }
+.ruta-tramo { display: flex; gap: 10px; align-items: center; margin: 4px 0 4px 14px; padding: 10px 0 10px 22px; border-left: 2px dashed var(--line); font-size: 14px; color: var(--ink-2); }
+.ruta-tramo .ruta-ico { font-size: 20px; flex: none; }
+.ruta-tramo small { display: block; color: var(--ink-3); font-size: 12.5px; margin-top: 2px; }
+.ruta-nota { margin-top: 14px; }
 /* ── Audioguía (tarjeta #466): barra fija abajo mientras el teléfono lee un plan o una ficha ── */
 .ag-bar { position: fixed; left: 8px; right: 8px; bottom: calc(var(--nav-h) + env(safe-area-inset-bottom) + 8px); z-index: 60; max-width: 520px; margin: 0 auto; display: grid; gap: 8px; padding: 10px 12px; background: var(--surface); color: var(--ink); border: 1px solid var(--line); border-radius: 18px; box-shadow: 0 8px 24px rgba(0, 0, 0, .18); }
 .ag-top { display: flex; align-items: center; gap: 10px; min-width: 0; }

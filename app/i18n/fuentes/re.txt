@@ -58,3 +58,7 @@
 ^1 ([A-Z]{3}) ≈ ([\d.,]+) pesos chilenos$
 ^1 ([A-Z]{3}) ≈ ([\d.,]+) soles$
 ^1 ([A-Z]{3}) ≈ ([\d.,]+) pesos uruguayos$
+^(\d+) días$
+^(\d+) ciudades$
+^unas (\d+),5 h$
+^unas (\d+) h$
