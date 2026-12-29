@@ -565,5 +565,15 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Parque pequeño del Centro, con espacio abierto.": "市中心的小公园，有开阔空间。",
 "Monumento en el Centro, cerca de la plaza cívica.": "市中心的纪念碑，靠近市政广场。",
 "Foto rápida si pasás por la plaza.": "路过广场时拍张照即可。",
-"🍺 Cervecerías y bares": "🍺 啤酒馆和酒吧"
+"🍺 Cervecerías y bares": "🍺 啤酒馆和酒吧",
+"Parque Nacional Tierra del Fuego ·": "火地岛国家公园 ·",
+"Aeropuerto, Centro y Parque": "机场、市中心和公园",
+"Entrada del Parque Nacional, Ruta 3": "国家公园入口，3号公路",
+"Los Ñires 2265, zona oeste": "Los Ñires 2265，西区",
+"12 de Octubre 65": "12 de Octubre 65",
+"Zona oeste, cerca del hospital": "西区，医院附近",
+"Península del aeropuerto, a pocos kilómetros del Centro": "机场半岛，距市中心几公里",
+"Canal, montaña y Parque Nacional, a buen ritmo. Tocá cada parada para ver el detalle.": "海峡、山和国家公园，节奏适中。点按每一站查看详情。",
+"Paseos de la ciudad y la naturaleza sin pagar entrada. Tocá cada parada para ver el detalle.": "无需门票的城市和自然漫步。点按每一站查看详情。",
+"Planes cortos con techo, animales y juegos. Tocá cada parada para ver el detalle.": "有遮蔽的短行程，有动物和游戏。点按每一站查看详情。"
 });

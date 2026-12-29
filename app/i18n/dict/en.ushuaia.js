@@ -565,5 +565,15 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Parque pequeño del Centro, con espacio abierto.": "Small park in the center, with open space.",
 "Monumento en el Centro, cerca de la plaza cívica.": "Monument in the center, near the civic square.",
 "Foto rápida si pasás por la plaza.": "Quick photo if you pass by the square.",
-"🍺 Cervecerías y bares": "🍺 Breweries and bars"
+"🍺 Cervecerías y bares": "🍺 Breweries and bars",
+"Parque Nacional Tierra del Fuego ·": "Tierra del Fuego National Park ·",
+"Aeropuerto, Centro y Parque": "Airport, Centre and Park",
+"Entrada del Parque Nacional, Ruta 3": "National Park entrance, Route 3",
+"Los Ñires 2265, zona oeste": "Los Ñires 2265, west side",
+"12 de Octubre 65": "12 de Octubre 65",
+"Zona oeste, cerca del hospital": "West side, near the hospital",
+"Península del aeropuerto, a pocos kilómetros del Centro": "Airport peninsula, a few kilometres from the centre",
+"Canal, montaña y Parque Nacional, a buen ritmo. Tocá cada parada para ver el detalle.": "Channel, mountain and National Park, at a good pace. Tap each stop to see the details.",
+"Paseos de la ciudad y la naturaleza sin pagar entrada. Tocá cada parada para ver el detalle.": "Walks in the city and in nature without paying an entrance fee. Tap each stop to see the details.",
+"Planes cortos con techo, animales y juegos. Tocá cada parada para ver el detalle.": "Short plans with a roof, animals and games. Tap each stop to see the details."
 });

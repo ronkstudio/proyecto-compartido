@@ -565,5 +565,15 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Parque pequeño del Centro, con espacio abierto.": "Pequeno parque do centro, com espaço aberto.",
 "Monumento en el Centro, cerca de la plaza cívica.": "Monumento no centro, perto da praça cívica.",
 "Foto rápida si pasás por la plaza.": "Foto rápida se passar pela praça.",
-"🍺 Cervecerías y bares": "🍺 Cervejarias e bares"
+"🍺 Cervecerías y bares": "🍺 Cervejarias e bares",
+"Parque Nacional Tierra del Fuego ·": "Parque Nacional da Terra do Fogo ·",
+"Aeropuerto, Centro y Parque": "Aeroporto, Centro e Parque",
+"Entrada del Parque Nacional, Ruta 3": "Entrada do Parque Nacional, Rota 3",
+"Los Ñires 2265, zona oeste": "Los Ñires 2265, zona oeste",
+"12 de Octubre 65": "12 de Octubre 65",
+"Zona oeste, cerca del hospital": "Zona oeste, perto do hospital",
+"Península del aeropuerto, a pocos kilómetros del Centro": "Península do aeroporto, a poucos quilômetros do centro",
+"Canal, montaña y Parque Nacional, a buen ritmo. Tocá cada parada para ver el detalle.": "Canal, montanha e Parque Nacional, em bom ritmo. Toque em cada parada para ver o detalhe.",
+"Paseos de la ciudad y la naturaleza sin pagar entrada. Tocá cada parada para ver el detalle.": "Passeios pela cidade e pela natureza sem pagar entrada. Toque em cada parada para ver o detalhe.",
+"Planes cortos con techo, animales y juegos. Tocá cada parada para ver el detalle.": "Planos curtos com teto, animais e brincadeiras. Toque em cada parada para ver o detalhe."
 });

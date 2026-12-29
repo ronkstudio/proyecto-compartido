@@ -565,5 +565,15 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Parque pequeño del Centro, con espacio abierto.": "Kleiner Park im Zentrum mit offener Fläche.",
 "Monumento en el Centro, cerca de la plaza cívica.": "Denkmal im Zentrum, nahe dem Bürgerplatz.",
 "Foto rápida si pasás por la plaza.": "Schnelles Foto, wenn du am Platz vorbeikommst.",
-"🍺 Cervecerías y bares": "🍺 Brauereien und Bars"
+"🍺 Cervecerías y bares": "🍺 Brauereien und Bars",
+"Parque Nacional Tierra del Fuego ·": "Nationalpark Feuerland ·",
+"Aeropuerto, Centro y Parque": "Flughafen, Zentrum und Park",
+"Entrada del Parque Nacional, Ruta 3": "Eingang des Nationalparks, Ruta 3",
+"Los Ñires 2265, zona oeste": "Los Ñires 2265, Weststadt",
+"12 de Octubre 65": "12 de Octubre 65",
+"Zona oeste, cerca del hospital": "Weststadt, in der Nähe des Krankenhauses",
+"Península del aeropuerto, a pocos kilómetros del Centro": "Flughafenhalbinsel, wenige Kilometer vom Zentrum entfernt",
+"Canal, montaña y Parque Nacional, a buen ritmo. Tocá cada parada para ver el detalle.": "Kanal, Berge und Nationalpark in gutem Tempo. Tippe auf jeden Halt, um Details zu sehen.",
+"Paseos de la ciudad y la naturaleza sin pagar entrada. Tocá cada parada para ver el detalle.": "Spaziergänge in der Stadt und in der Natur ohne Eintritt. Tippe auf jeden Halt, um Details zu sehen.",
+"Planes cortos con techo, animales y juegos. Tocá cada parada para ver el detalle.": "Kurze Pläne mit Dach über dem Kopf, Tieren und Spielen. Tippe auf jeden Halt, um Details zu sehen."
 });

@@ -565,5 +565,15 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Parque pequeño del Centro, con espacio abierto.": "中心部の小さな公園。開放的な広場があります。",
 "Monumento en el Centro, cerca de la plaza cívica.": "中心部の記念碑。市民広場の近くです。",
 "Foto rápida si pasás por la plaza.": "広場を通るときに、さっと写真を撮りましょう。",
-"🍺 Cervecerías y bares": "🍺 ビアホールとバー"
+"🍺 Cervecerías y bares": "🍺 ビアホールとバー",
+"Parque Nacional Tierra del Fuego ·": "ティエラ・デル・フエゴ国立公園 ·",
+"Aeropuerto, Centro y Parque": "空港、中心部、国立公園",
+"Entrada del Parque Nacional, Ruta 3": "国立公園の入口、3号線",
+"Los Ñires 2265, zona oeste": "Los Ñires 2265、西地区",
+"12 de Octubre 65": "12 de Octubre 65",
+"Zona oeste, cerca del hospital": "西地区、病院の近く",
+"Península del aeropuerto, a pocos kilómetros del Centro": "空港のある半島、中心部から数キロ",
+"Canal, montaña y Parque Nacional, a buen ritmo. Tocá cada parada para ver el detalle.": "海峡、山、国立公園をほどよいペースで。各スポットをタップすると詳細が見られます。",
+"Paseos de la ciudad y la naturaleza sin pagar entrada. Tocá cada parada para ver el detalle.": "入場料なしで楽しめる街と自然の散歩。各スポットをタップすると詳細が見られます。",
+"Planes cortos con techo, animales y juegos. Tocá cada parada para ver el detalle.": "屋根のある短いプラン。動物や遊びも。各スポットをタップすると詳細が見られます。"
 });
