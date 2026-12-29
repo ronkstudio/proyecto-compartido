@@ -62,6 +62,9 @@ jobs:
         continue-on-error: true
         shell: pwsh
         run: ./herramientas/armar-avisos.ps1 -out app/data/avisos-auto.json
+      - name: Armar el índice de "Escapadas cerca tuyo" (tarjeta #464), así las ciudades nuevas entran solas
+        continue-on-error: true
+        run: node herramientas/ciudad/escapadas.js
       - name: Armar la copia para publicar (sin documentos internos)
         run: |
           mkdir _site
