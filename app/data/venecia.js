@@ -46,7 +46,7 @@ window.CITY_DATA.venecia = {
       { when: "Mediodía", ref: "Palazzo Ducale" },
       { when: "Tarde", ref: "Ponte di Rialto" },
       { when: "Atardecer", ref: "Vaporetto línea 1 por el Gran Canal" },
-      { when: "Noche", ref: "Fondamenta della Misericordia" }
+      { when: "De noche", ref: "Fondamenta della Misericordia" }
     ] },
     { id: "3-dias", name: "3 días clásicos", icon: "🗓️", desc: "El recorrido completo para una primera visita.", steps: [
       { when: "Día 1 · mañana", ref: "Basilica di San Marco" },
@@ -58,6 +58,26 @@ window.CITY_DATA.venecia = {
       { when: "Día 3 · tarde", ref: "Museo del Vetro" },
       { when: "Día 3 · noche", ref: "Campo Santa Margherita de noche" }
     ] },
+    { id: "lluvia", name: "Día de lluvia", icon: "🌧️", desc: "Todo bajo techo.", steps: [
+      { when: "Mañana", ref: "Basilica di San Marco" },
+      { when: "Mañana", ref: "Palazzo Ducale" },
+      { when: "Mediodía", ref: "Mercado de Rialto" },
+      { when: "Tarde", ref: "Gallerie dell'Accademia" },
+      { when: "Tarde", ref: "Collezione Peggy Guggenheim" },
+      { when: "De noche", ref: "Teatro La Fenice" }
+    ] },
+    { id: "salir-de-noche", name: "Salir de noche", icon: "🌙", desc: "Atardecer, cena y salida.", steps: [
+      { when: "Atardecer", ref: "Fondamenta delle Zattere" },
+      { when: "De noche", ref: "La Bitta" },
+      { when: "De noche", ref: "Venice Jazz Club" },
+      { when: "Trasnoche", ref: "Campo Santa Margherita de noche" }
+    ] },
+    { id: "dia-gastronomico", name: "Día gastronómico", icon: "🍽️", desc: "Un día para comer lo más típico.", steps: [
+      { when: "Mañana", ref: "Caffè Florian" },
+      { when: "Mediodía", ref: "Cantina Do Spade" },
+      { when: "Tarde", ref: "Gelateria Ca' d'Oro" },
+      { when: "De noche", ref: "Trattoria Antiche Carampane" }
+    ] },
     { id: "gratis", name: "Venecia gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Piazza San Marco" },
       { when: "Mediodía", ref: "Mercado de Rialto" },
@@ -67,7 +87,7 @@ window.CITY_DATA.venecia = {
     { id: "chicos", name: "Con chicos", icon: "🧒", desc: "Un día pensado para chicos.", steps: [
       { when: "Mañana", ref: "Museo di Storia Naturale" },
       { when: "Tarde", ref: "Museo Storico Navale" },
-      { when: "Noche", ref: "Campo San Polo" }
+      { when: "De noche", ref: "Campo San Polo" }
     ] }
   ],
 

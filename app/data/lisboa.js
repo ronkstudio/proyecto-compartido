@@ -55,7 +55,7 @@ window.CITY_DATA.lisboa = {
       { when: "Tarde", ref: "Praça do Comércio" },
       { when: "Tarde", ref: "Alfama", note: "Subí caminando o en el Tranvía 28." },
       { when: "Atardecer", ref: "Miradouro da Senhora do Monte" },
-      { when: "Noche", ref: "Clube de Fado", note: "Cena con fado en vivo." }
+      { when: "De noche", ref: "Clube de Fado", note: "Cena con fado en vivo." }
     ] },
     { id: "3-dias", name: "3 días clásicos", icon: "🗓️", desc: "El recorrido completo para una primera visita.", steps: [
       { when: "Día 1 · mañana", ref: "Praça do Comércio" },
@@ -77,7 +77,19 @@ window.CITY_DATA.lisboa = {
       { when: "Mediodía", ref: "Time Out Market" },
       { when: "Tarde", ref: "Museu Calouste Gulbenkian" },
       { when: "Tarde", ref: "A Brasileira", note: "Un café en el Chiado." },
-      { when: "Noche", ref: "Tasca do Chico", note: "Fado en una tasca chiquita." }
+      { when: "De noche", ref: "Tasca do Chico", note: "Fado en una tasca chiquita." }
+    ] },
+    { id: "salir-de-noche", name: "Salir de noche", icon: "🌙", desc: "Atardecer, cena y salida.", steps: [
+      { when: "Atardecer", ref: "Miradouro de Santa Catarina" },
+      { when: "De noche", ref: "Cervejaria Trindade" },
+      { when: "De noche", ref: "Pavilhão Chinês" },
+      { when: "Trasnoche", ref: "Tasca do Chico" }
+    ] },
+    { id: "dia-gastronomico", name: "Día gastronómico", icon: "🍽️", desc: "Un día para comer lo más típico.", steps: [
+      { when: "Mañana", ref: "Confeitaria Nacional" },
+      { when: "Mediodía", ref: "Time Out Market" },
+      { when: "Tarde", ref: "Manteigaria" },
+      { when: "De noche", ref: "Taberna da Rua das Flores" }
     ] },
     { id: "gratis", name: "Lisboa gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Praça do Comércio" },

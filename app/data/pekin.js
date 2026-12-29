@@ -56,7 +56,7 @@ window.CITY_DATA.pekin = {
       { when: "Almuerzo", ref: "Siji Minfu", note: "Sacá número al llegar." },
       { when: "Tarde", ref: "Shichahai y Houhai" },
       { when: "Atardecer", ref: "Torres del Tambor y de la Campana" },
-      { when: "Noche", ref: "Nanluoguxiang" }
+      { when: "De noche", ref: "Nanluoguxiang" }
     ] },
     { id: "3-dias", name: "3 días clásicos", icon: "🗓️", desc: "El recorrido completo para una primera visita.", steps: [
       { when: "Día 1 · mañana", ref: "Ciudad Prohibida" },
@@ -77,7 +77,25 @@ window.CITY_DATA.pekin = {
       { when: "Mediodía", ref: "Yaoji Chaogan" },
       { when: "Tarde", ref: "Nanluoguxiang", note: "Metete en los callejones de los costados." },
       { when: "Atardecer", ref: "Shichahai y Houhai" },
-      { when: "Noche", ref: "Great Leap Brewing" }
+      { when: "De noche", ref: "Great Leap Brewing" }
+    ] },
+    { id: "lluvia", name: "Día de lluvia", icon: "🌧️", desc: "Todo bajo techo.", steps: [
+      { when: "Mañana", ref: "Museo Nacional de China" },
+      { when: "Mediodía", ref: "Daoxiangcun" },
+      { when: "Tarde", ref: "Museo Nacional de Arte de China" },
+      { when: "Tarde", ref: "Librería Sanlian" },
+      { when: "De noche", ref: "Centro de Artes de Tianqiao" }
+    ] },
+    { id: "salir-de-noche", name: "Salir de noche", icon: "🌙", desc: "Atardecer, cena y salida.", steps: [
+      { when: "Atardecer", ref: "Shichahai y Houhai" },
+      { when: "De noche", ref: "Nanmen Shuanrou" },
+      { when: "De noche", ref: "Drum & Bell Bar" },
+      { when: "Trasnoche", ref: "East Shore Live Jazz" }
+    ] },
+    { id: "dia-gastronomico", name: "Día gastronómico", icon: "🍽️", desc: "Un día para comer lo más típico.", steps: [
+      { when: "Mañana", ref: "Daoxiangcun" },
+      { when: "Mediodía", ref: "Calle de la comida de Wangfujing" },
+      { when: "De noche", ref: "Siji Minfu" }
     ] },
     { id: "gratis", name: "Pekín gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas (casi todo con reserva y pasaporte).", steps: [
       { when: "Amanecer", ref: "Izamiento de la bandera en Tiananmen" },
@@ -85,14 +103,14 @@ window.CITY_DATA.pekin = {
       { when: "Mediodía", ref: "Calle Qianmen" },
       { when: "Tarde", ref: "Museo del Hutong Shijia" },
       { when: "Tarde", ref: "Distrito de arte 798" },
-      { when: "Noche", ref: "Estadio Nacional (Nido de Pájaro)", note: "Desde afuera, con las luces." }
+      { when: "De noche", ref: "Estadio Nacional (Nido de Pájaro)", note: "Desde afuera, con las luces." }
     ] },
     { id: "chicos", name: "Con chicos", icon: "🧒", desc: "Un día pensado para chicos.", steps: [
       { when: "Mañana", ref: "Zoológico de Pekín", note: "Los pandas, temprano." },
       { when: "Mediodía", ref: "Acuario de Pekín" },
       { when: "Tarde", ref: "Museo de Ciencia y Tecnología de China" },
       { when: "Atardecer", ref: "Cubo de Agua" },
-      { when: "Noche", ref: "Teatro Chaoyang", note: "Acrobacias." }
+      { when: "De noche", ref: "Teatro Chaoyang", note: "Acrobacias." }
     ] }
   ],
 

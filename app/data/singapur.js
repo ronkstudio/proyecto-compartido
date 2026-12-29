@@ -46,7 +46,7 @@ window.CITY_DATA.singapur = {
       { when: "Mediodía", ref: "Maxwell Food Centre" },
       { when: "Tarde", ref: "Mezquita del Sultán" },
       { when: "Atardecer", ref: "Gardens by the Bay" },
-      { when: "Noche", ref: "Marina Bay Sands" }
+      { when: "De noche", ref: "Marina Bay Sands" }
     ] },
     { id: "3-dias", name: "3 días clásicos", icon: "🗓️", desc: "El recorrido completo para una primera visita.", steps: [
       { when: "Día 1 · mañana", ref: "Chinatown" },
@@ -60,16 +60,33 @@ window.CITY_DATA.singapur = {
       { when: "Día 3 · tarde", ref: "Merlion Park" },
       { when: "Día 3 · noche", ref: "Clarke Quay" }
     ] },
+    { id: "lluvia", name: "Día de lluvia", icon: "🌧️", desc: "Todo bajo techo.", steps: [
+      { when: "Mañana", ref: "Museo Nacional de Singapur" },
+      { when: "Mediodía", ref: "Lau Pa Sat" },
+      { when: "Tarde", ref: "Galería Nacional de Singapur" },
+      { when: "Tarde", ref: "Museo ArtScience" }
+    ] },
+    { id: "salir-de-noche", name: "Salir de noche", icon: "🌙", desc: "Atardecer, cena y salida.", steps: [
+      { when: "Atardecer", ref: "Merlion Park" },
+      { when: "De noche", ref: "Lau Pa Sat" },
+      { when: "De noche", ref: "Gardens by the Bay" },
+      { when: "Trasnoche", ref: "CÉ LA VI" }
+    ] },
+    { id: "dia-gastronomico", name: "Día gastronómico", icon: "🍽️", desc: "Un día para comer lo más típico.", steps: [
+      { when: "Mañana", ref: "Amoy Street Food Centre" },
+      { when: "Mediodía", ref: "Maxwell Food Centre" },
+      { when: "De noche", ref: "Lau Pa Sat" }
+    ] },
     { id: "gratis", name: "Singapur gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Jardín Botánico de Singapur" },
       { when: "Mediodía", ref: "Chinatown" },
       { when: "Tarde", ref: "Merlion Park" },
-      { when: "Noche", ref: "Marina Bay Sands" }
+      { when: "De noche", ref: "Marina Bay Sands" }
     ] },
     { id: "chicos", name: "Con chicos", icon: "🧒", desc: "Un día pensado para chicos.", steps: [
       { when: "Mañana", ref: "Zoo de Singapur" },
       { when: "Tarde", ref: "Gardens by the Bay" },
-      { when: "Noche", ref: "Isla de Sentosa" }
+      { when: "De noche", ref: "Isla de Sentosa" }
     ] }
   ],
 

@@ -104,7 +104,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Cada uno paga con su propia tarjeta o celular. Y usá siempre la misma: si cambiás entre el celular y la tarjeta, los viajes no se suman para el tope.": "每人用自己的卡或手机付款，而且一直用同一个：如果在手机和卡之间切换，行程不会合并计入封顶。",
 "Cuidado con el choque de tarjetas": "小心刷错卡",
 "Sacá de la billetera la tarjeta que vas a usar antes de apoyarla: si el lector detecta dos, puede cobrarle a la que no querías.": "刷卡前把要用的那张卡从钱包里拿出来：如果读卡器同时检测到两张，可能会从你不想用的那张扣款。",
-"Oyster": "Oyster",
 "La tarjeta recargable de Londres, para quien no tiene una tarjeta sin contacto. Se compra en las máquinas de las estaciones y se le carga saldo.": "伦敦的储值卡，适合没有非接触式银行卡的人。在车站售票机购买并充值。",
 "Los menores de 11 años viajan gratis en el metro y los colectivos si van con un adulto que paga.": "11岁以下儿童在付费成人陪同下免费乘坐地铁和公交。",
 "25 de noviembre de 2026. Si algo no coincide, valen los carteles del transporte y la web oficial, tfl.gov.uk.": "2026年11月25日。如有出入，以交通标识和官方网站 tfl.gov.uk 为准。",

@@ -139,8 +139,9 @@
     /* Al paso */
     ["comer", "Al paso", "L'As du Fallafel", "Le Marais", "34 Rue des Rosiers, 75004", 1, "El falafel más famoso de París, en pita con berenjena frita y salsas.", "La fila de llevar avanza rápido. Cierra los sábados.", ["al paso", "económico", "vegetariano"], true],
     ["comer", "Al paso", "Miznon", "Le Marais", "22 Rue des Ecouffes, 75004", 1, "Pitas israelíes rellenas y el famoso coliflor asado entero.", "Pedí el coliflor para compartir.", ["al paso", "económico"]],
-    ["comer", "Al paso", "Marché des Enfants Rouges", "Le Marais", "39 Rue de Bretagne, 75003", 1, "El mercado cubierto más antiguo de París, con puestos de comida de todo el mundo para comer en mesas compartidas.", "Cierra los lunes. Andá al mediodía y elegí puesto.", ["al paso", "mercado", "comida"]],
     ["comer", "Al paso", "Chez Alain Miam Miam", "Le Marais", "26 Rue Charlot, 75003", 1, "Sándwiches y crêpes enormes armados en el momento por un cocinero muy carismático.", "Hay fila: armate de paciencia, vale la pena.", ["al paso", "económico"]],
+    ["comer", "Al paso", "Urfa Dürüm", "Ópera y Grands Boulevards", "58 Rue du Faubourg Saint-Denis, 75010", 1, "Un local chiquito de comida kurda: estiran el pan a mano, lo cocinan a la vista y lo enrollan con carne a la parrilla, verduras y hierbas.", "Al mediodía suele haber fila. Probá también el lahmacun, una masa finita con carne picada.", ["al paso", "económico"]],
+    ["comer", "Al paso", "Le Petit Vendôme", "Ópera y Grands Boulevards", "8 Rue des Capucines, 75002", 1, "Un bistró de barrio a pasos de la Plaza Vendôme, famoso por sus sándwiches de jamón al hueso y productos del Aveyron, para llevar o comer en la barra.", "Los sándwiches se piden en el mostrador, sin reserva. Cierra los domingos.", ["al paso", "económico"]],
     /* Cocinas del mundo */
     ["comer", "Cocinas del mundo", "Chez Omar", "Le Marais", "47 Rue de Bretagne, 75003", 2, "Un clásico del cuscús en un salón antiguo de bistró.", "No toman reservas: andá temprano.", ["abundante", "clásico"]],
     ["comer", "Cocinas del mundo", "Pho Tai", "Distrito 13", "13 Rue Philibert Lucot, 75013", 1, "Una de las sopas phở más reconocidas del Barrio Chino, en un local chico y sencillo.", "Combinalo con el paseo por el Barrio Chino.", ["económico", "colectividades"]],
@@ -153,7 +154,7 @@
     ["comer", "De autor", "Frenchie", "Louvre y Palais-Royal", "5 Rue du Nil, 75002", 4, "Restaurante del chef Grégory Marchand, con menú de degustación en una callecita del barrio Sentier.", "Enfrente está su bar de vinos, más relajado y sin reserva.", ["alta cocina", "reserva"]],
     ["comer", "De autor", "Le Cinq", "Champs-Élysées", "31 Av. George V, 75008", 4, "El restaurante del hotel Four Seasons George V, de los más reconocidos de Francia por la guía Michelin.", "Es una experiencia de ocasión especial: reservá con mucho tiempo.", ["alta cocina", "lujo", "reserva"]],
     ["comer", "De autor", "Restaurant Guy Savoy", "Saint-Germain-des-Prés", "11 Quai de Conti, 75006", 4, "El restaurante de uno de los chefs más famosos de Francia, dentro de la Casa de la Moneda, con vista al Sena.", "Pedí la sopa de alcaucil con trufa, su plato emblemático.", ["alta cocina", "lujo", "reserva"]],
-    ["comer", "De autor", "L'Arpège", "Torre Eiffel y Trocadero", "84 Rue de Varenne, 75007", 4, "El restaurante de Alain Passard, famoso por cocinar sobre todo verduras de sus propias huertas.", "Una de las grandes mesas de París; también tiene opciones veganas.", ["alta cocina", "lujo", "reserva", "vegetariano"]],
+    ["comer", "De autor", "L'Arpège", "Torre Eiffel y Trocadero", "84 Rue de Varenne, 75007", 4, "El restaurante de Alain Passard, que desde 2025 cocina solo con vegetales: verduras, frutas, hierbas y flores de sus propias huertas.", "Una de las grandes mesas de París. Además de vegetales, usa miel de sus propias colmenas.", ["alta cocina", "lujo", "reserva", "vegetariano"]],
     /* Vegetariano */
     ["comer", "Vegetariano", "Le Potager de Charlotte", "Ópera y Grands Boulevards", "12 Rue Louise-Émilie de la Tour d'Auvergne, 75009", 2, "Restaurante 100 % vegetal con cocina francesa creativa.", "Reservá para la cena: es chico.", ["vegetariano", "vegano", "reserva"]],
     ["comer", "Vegetariano", "Le Grenier de Notre-Dame", "Barrio Latino", "18 Rue de la Bûcherie, 75005", 2, "Restaurante vegetariano desde 1978, frente a Notre-Dame.", "Buena parada después de visitar la catedral.", ["vegetariano", "clásico"]],
@@ -173,7 +174,7 @@
     ["noche", "Bar de cócteles", "Experimental Cocktail Club", "Louvre y Palais-Royal", "37 Rue Saint-Sauveur, 75002", 3, "El bar que inició la movida de los cócteles de autor en París, en una callecita cerca de Montorgueil.", "A partir de la medianoche se pone muy lleno.", ["cócteles", "noche"]],
     ["noche", "Bar de cócteles", "Harry's New York Bar", "Ópera y Grands Boulevards", "5 Rue Daunou, 75002", 3, "Bar histórico de 1911, con paneles de madera, donde dicen que se inventó el Bloody Mary.", "Pedí un Bloody Mary o un French 75, inventado también ahí.", ["cócteles", "historia", "clásico"]],
     /* Bares de vinos */
-    ["noche", "Bar de vinos", "Le Baron Rouge", "Bastille y Oberkampf", "1 Rue Théophile Roussel, 75012", 1, "Bar de vinos de barrio junto al mercado de Aligre, con vino de barril y mucha gente en la vereda.", "Los domingos a la mañana venden ostras en la puerta, después del mercado.", ["vinos", "vida de barrio", "económico"]],
+    ["noche", "Bar de vinos", "Le Baron Rouge", "Bastille y Oberkampf", "1 Rue Théophile Roussel, 75012", 1, "Bar de vinos de barrio junto al mercado de Aligre, con vino de barril y mucha gente en la vereda.", "Los sábados y domingos, de mediados de septiembre a fin de abril, venden ostras en la puerta.", ["vinos", "vida de barrio", "económico"]],
     ["noche", "Bar de vinos", "Le Verre Volé", "Canal Saint-Martin", "67 Rue de Lancry, 75010", 2, "Cave y bistró de vinos naturales a una cuadra del Canal Saint-Martin.", "Podés elegir una botella de las estanterías y tomarla ahí con algo para picar.", ["vinos", "picada"]],
     ["noche", "Bar de vinos", "Frenchie Bar à Vins", "Louvre y Palais-Royal", "6 Rue du Nil, 75002", 2, "El bar de vinos del restaurante Frenchie, con platitos para compartir y sin reservas.", "Llegá apenas abre para conseguir lugar.", ["vinos", "compartir"]],
     ["noche", "Bar de vinos", "L'Avant Comptoir de la Terre", "Saint-Germain-des-Prés", "3 Carrefour de l'Odéon, 75006", 2, "Barra mínima para comer tapas de pie con un vaso de vino, al lado de Le Comptoir du Relais.", "Al lado está la versión de mar, L'Avant Comptoir de la Mer.", ["vinos", "al paso", "compartir"]],
@@ -365,7 +366,7 @@
       { when: "Tarde", ref: "Jardín de las Tullerías" },
       { when: "Tarde", ref: "Avenida de los Campos Elíseos", note: "Desde la Concordia hasta el Arco." },
       { when: "Atardecer", ref: "Arco del Triunfo", note: "Subí a la terraza." },
-      { when: "Noche", ref: "Torre Eiffel", note: "Mirá el brillo de la hora en punto." }
+      { when: "De noche", ref: "Torre Eiffel", note: "Mirá el brillo de la hora en punto." }
     ] },
     { id: "3-dias", name: "3 días clásicos", icon: "🗓️", desc: "El recorrido completo para una primera visita.", steps: [
       { when: "Día 1 · Mañana", ref: "Catedral de Notre-Dame" },
@@ -392,7 +393,19 @@
       { when: "Tarde", ref: "Passage des Panoramas" },
       { when: "Tarde", ref: "Ópera Garnier" },
       { when: "Merienda", ref: "Angelina", note: "Chocolate caliente." },
-      { when: "Noche", ref: "Caveau de la Huchette" }
+      { when: "De noche", ref: "Caveau de la Huchette" }
+    ] },
+    { id: "salir-de-noche", name: "Salir de noche", icon: "🌙", desc: "Atardecer, cena y salida.", steps: [
+      { when: "Atardecer", ref: "Place des Vosges" },
+      { when: "De noche", ref: "Bofinger" },
+      { when: "De noche", ref: "Rue de Lappe" },
+      { when: "Trasnoche", ref: "Badaboum" }
+    ] },
+    { id: "dia-gastronomico", name: "Día gastronómico", icon: "🍽️", desc: "Un día para comer lo más típico.", steps: [
+      { when: "Mañana", ref: "Café de Flore" },
+      { when: "Mediodía", ref: "Le Procope" },
+      { when: "Tarde", ref: "Berthillon" },
+      { when: "De noche", ref: "Le Comptoir du Relais" }
     ] },
     { id: "gratis", name: "París gratis", icon: "💸", desc: "Un gran día sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Catedral de Notre-Dame" },
@@ -401,7 +414,7 @@
       { when: "Tarde", ref: "Petit Palais" },
       { when: "Tarde", ref: "Puente Alejandro III" },
       { when: "Atardecer", ref: "Terraza de las Galerías Lafayette" },
-      { when: "Noche", ref: "Parque de Belleville", note: "Vista de la Torre Eiffel iluminada." }
+      { when: "De noche", ref: "Parque de Belleville", note: "Vista de la Torre Eiffel iluminada." }
     ] },
     { id: "chicos", name: "Con chicos", icon: "🧒", desc: "Planes que funcionan en familia.", steps: [
       { when: "Mañana", ref: "Jardín de Luxemburgo", note: "Barquitos en la fuente." },

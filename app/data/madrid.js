@@ -62,8 +62,8 @@ window.CITY_DATA.madrid = {
       { when: "Tarde", ref: "Museo del Prado", note: "Elegí pocas salas: Velázquez y Goya." },
       { when: "Tarde", ref: "Parque del Retiro", note: "Alquilá un bote en el estanque." },
       { when: "Atardecer", ref: "Círculo de Bellas Artes", note: "La terraza, con vista a la Gran Vía." },
-      { when: "Noche", ref: "Gran Vía" },
-      { when: "Noche", ref: "Cava Baja", note: "Cena de tapas en La Latina." }
+      { when: "De noche", ref: "Gran Vía" },
+      { when: "De noche", ref: "Cava Baja", note: "Cena de tapas en La Latina." }
     ] },
     { id: "3-dias", name: "3 días clásicos", icon: "🗓️", desc: "El recorrido completo para una primera visita.", steps: [
       { when: "Día 1 · mañana", ref: "Puerta del Sol" },
@@ -89,7 +89,19 @@ window.CITY_DATA.madrid = {
       { when: "Mediodía", ref: "Mercado de San Miguel", note: "Almuerzo bajo techo." },
       { when: "Tarde", ref: "Museo Arqueológico Nacional" },
       { when: "Tarde", ref: "Chocolatería San Ginés" },
-      { when: "Noche", ref: "Café Central" }
+      { when: "De noche", ref: "Café Central" }
+    ] },
+    { id: "salir-de-noche", name: "Salir de noche", icon: "🌙", desc: "Atardecer, cena y salida.", steps: [
+      { when: "Atardecer", ref: "Círculo de Bellas Artes" },
+      { when: "De noche", ref: "Casa Alberto" },
+      { when: "De noche", ref: "Cardamomo" },
+      { when: "Trasnoche", ref: "Salmon Guru" }
+    ] },
+    { id: "dia-gastronomico", name: "Día gastronómico", icon: "🍽️", desc: "Un día para comer lo más típico.", steps: [
+      { when: "Mañana", ref: "La Mallorquina" },
+      { when: "Mediodía", ref: "Mercado de San Miguel" },
+      { when: "Tarde", ref: "Chocolatería San Ginés" },
+      { when: "De noche", ref: "Sobrino de Botín" }
     ] },
     { id: "gratis", name: "Madrid gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Puerta del Sol" },
@@ -99,7 +111,7 @@ window.CITY_DATA.madrid = {
       { when: "Tarde", ref: "Ermita de San Antonio de la Florida", note: "Los frescos de Goya, gratis." },
       { when: "Tarde", ref: "Templo de Debod" },
       { when: "Atardecer", ref: "Museo del Prado", note: "Las últimas dos horas del día son gratis." },
-      { when: "Noche", ref: "Barrio de las Letras" }
+      { when: "De noche", ref: "Barrio de las Letras" }
     ] },
     { id: "chicos", name: "Con chicos", icon: "🧒", desc: "Un día pensado para chicos.", steps: [
       { when: "Mañana", ref: "Zoo Aquarium de Madrid" },

@@ -52,7 +52,7 @@ window.CITY_EXTRA.berlin = {
     "bandol-sur-mer": ["Guía Michelin 2026 · 1 estrella"], "bricole": ["Guía Michelin 2026 · 1 estrella"],
     "hallmann-klee": ["Guía Michelin 2026 · 1 estrella"], "irma-la-douce": ["Guía Michelin 2026 · 1 estrella"],
     "barra": ["Guía Michelin 2026 · Bib Gourmand"], "remi": ["Guía Michelin 2026 · Bib Gourmand"],
-    "byblos": ["Guía Michelin 2026 · Bib Gourmand"], "salhino": ["Guía Michelin 2026 · Bib Gourmand"],
+    "chez-nassib": ["Guía Michelin 2026 · Bib Gourmand"], "salhino": ["Guía Michelin 2026 · Bib Gourmand"],
     "nu-baumerin": ["Guía Michelin 2026 · Bib Gourmand"], "november-brasserie": ["Guía Michelin 2026 · Bib Gourmand"],
     "cookies-cream": ["Guía Michelin 2026 · 1 estrella"], "bonvivant-cocktail-bistro": ["Guía Michelin 2026 · 1 estrella"],
     "lucky-leek": ["Guía Michelin 2026 · Bib Gourmand"], "wax-on": ["Europe's 50 Best Bars 2026 · puesto 17 (mejor bar de Alemania)"],
@@ -205,6 +205,11 @@ window.CITY_EXTRA.berlin = {
   /* Fotos (tarjeta #133, 14/11/2026): foto principal (P18) del elemento de Wikidata, de Wikimedia Commons con licencia libre,
      aceptada solo si su ubicación queda a menos de 1,5 km del lugar. Se probó que las 115 cargan. Se sacaron las que mostraban otra cosa. */
   photos: {
+    "oderberger-stra-e": "7/7f/Oderberger_Straße_6,_2024.jpg",
+    "helmholtzplatz": "3/31/PrenzlauerBergLettestraße.jpg",
+    "warschauer-stra-e": "a/a2/Street_(13852701123).jpg",
+    "memorial-de-la-resistencia-visita-guiada": "7/7c/Bendlerblock.jpg",
+    "conciertos-de-la-escuela-de-musica-hanns-eisler": "2/2b/Berlin_Mitte_Charlottenstraße_55_(09075005).JPG",
     "memorial-del-muro-visita-guiada": "5/5b/Berliner_Mauer,_Bernauer_Straße,_Berlin,_160326,_ako.jpg",
     "carcel-de-la-stasi-en-hohenschonhausen": "4/43/Berlin-Hohenschönhausen_-_Zellengang_imStasi-Gefängnis.jpg",
     "estadio-olimpico-visita-guiada": "4/4c/Berliner_Olympiastadion_innen.jpg",

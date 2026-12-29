@@ -59,6 +59,17 @@ window.CITY_DATA.florianopolis = {
       { when: "Día 3 · mañana", ref: "Praia do Campeche" },
       { when: "Día 3 · tarde", ref: "Ribeirão da Ilha", note: "Ostras frescas en el pueblo de pescadores." }
     ] },
+    { id: "salir-de-noche", name: "Salir de noche", icon: "🌙", desc: "Atardecer, cena y salida.", steps: [
+      { when: "Atardecer", ref: "Mirante da Lagoa da Conceição" },
+      { when: "De noche", ref: "Barracuda Restaurante" },
+      { when: "De noche", ref: "Avenida das Rendeiras" },
+      { when: "Trasnoche", ref: "Santa Club Lagoa" }
+    ] },
+    { id: "dia-gastronomico", name: "Día gastronómico", icon: "🍽️", desc: "Un día para comer lo más típico.", steps: [
+      { when: "Mañana", ref: "Chez Cris Café e Bistrô" },
+      { when: "Mediodía", ref: "Box 32" },
+      { when: "De noche", ref: "Ostradamus" }
+    ] },
     { id: "gratis", name: "Floripa gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Praça XV de Novembro y Velha Figueira" },
       { when: "Mañana", ref: "Catedral Metropolitana de Florianópolis" },
@@ -76,7 +87,7 @@ window.CITY_DATA.florianopolis = {
       { when: "Mañana", ref: "Casa da Alfândega" },
       { when: "Mediodía", ref: "Mercado Público de Florianópolis" },
       { when: "Tarde", ref: "Museu Victor Meirelles" },
-      { when: "Noche", ref: "Cine en Villa Romana Shopping" }
+      { when: "De noche", ref: "Cine en Villa Romana Shopping" }
     ] }
   ],
 

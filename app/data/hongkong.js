@@ -45,7 +45,7 @@ window.CITY_DATA.hongkong = {
       { when: "Mediodía", ref: "Tai Kwun" },
       { when: "Tarde", ref: "Peak Tram" },
       { when: "Atardecer", ref: "Victoria Peak" },
-      { when: "Noche", ref: "Victoria Harbour" }
+      { when: "De noche", ref: "Victoria Harbour" }
     ] },
     { id: "3-dias", name: "3 días clásicos", icon: "🗓️", desc: "El recorrido completo para una primera visita.", steps: [
       { when: "Día 1 · mañana", ref: "Man Mo Temple" },
@@ -57,16 +57,35 @@ window.CITY_DATA.hongkong = {
       { when: "Día 3 · tarde", ref: "Chi Lin Nunnery" },
       { when: "Día 3 · noche", ref: "Temple Street Night Market" }
     ] },
+    { id: "lluvia", name: "Día de lluvia", icon: "🌧️", desc: "Todo bajo techo.", steps: [
+      { when: "Mañana", ref: "Hong Kong Museum of History" },
+      { when: "Mediodía", ref: "Australia Dairy Company" },
+      { when: "Tarde", ref: "Hong Kong Palace Museum" },
+      { when: "Tarde", ref: "M+" },
+      { when: "De noche", ref: "Hong Kong Cultural Centre" }
+    ] },
+    { id: "salir-de-noche", name: "Salir de noche", icon: "🌙", desc: "Atardecer, cena y salida.", steps: [
+      { when: "Atardecer", ref: "Victoria Peak" },
+      { when: "De noche", ref: "Yung Kee" },
+      { when: "De noche", ref: "Lan Kwai Fong" },
+      { when: "Trasnoche", ref: "Peel Fresco" }
+    ] },
+    { id: "dia-gastronomico", name: "Día gastronómico", icon: "🍽️", desc: "Un día para comer lo más típico.", steps: [
+      { when: "Mañana", ref: "Lan Fong Yuen" },
+      { when: "Mediodía", ref: "Luk Yu Tea House" },
+      { when: "Tarde", ref: "Mak's Noodle" },
+      { when: "De noche", ref: "Yung Kee" }
+    ] },
     { id: "gratis", name: "Hong Kong gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Hong Kong Park" },
       { when: "Mediodía", ref: "Man Mo Temple" },
       { when: "Tarde", ref: "Avenue of Stars" },
-      { when: "Noche", ref: "Temple Street Night Market" }
+      { when: "De noche", ref: "Temple Street Night Market" }
     ] },
     { id: "chicos", name: "Con chicos", icon: "🧒", desc: "Un día pensado para chicos.", steps: [
       { when: "Mañana", ref: "Ocean Park" },
       { when: "Tarde", ref: "Hong Kong Space Museum" },
-      { when: "Noche", ref: "Avenue of Stars" }
+      { when: "De noche", ref: "Avenue of Stars" }
     ] }
   ],
 

@@ -54,7 +54,7 @@ window.CITY_DATA.bogota = {
       { when: "Tarde", ref: "Plaza de Bolívar" },
       { when: "Tarde", ref: "Museo Botero" },
       { when: "Tarde", ref: "Chorro de Quevedo" },
-      { when: "Noche", ref: "Zona G", note: "Cena en la zona gourmet." }
+      { when: "De noche", ref: "Zona G", note: "Cena en la zona gourmet." }
     ] },
     { id: "3-dias", name: "3 días clásicos", icon: "🗓️", desc: "El recorrido completo para una primera visita.", steps: [
       { when: "Día 1 · mañana", ref: "Museo del Oro" },
@@ -75,7 +75,19 @@ window.CITY_DATA.bogota = {
       { when: "Mediodía", ref: "Biblioteca Luis Ángel Arango" },
       { when: "Tarde", ref: "Museo Botero" },
       { when: "Tarde", ref: "Café San Alberto", note: "Un café colombiano de verdad." },
-      { when: "Noche", ref: "Teatro Colón" }
+      { when: "De noche", ref: "Teatro Colón" }
+    ] },
+    { id: "salir-de-noche", name: "Salir de noche", icon: "🌙", desc: "Atardecer, cena y salida.", steps: [
+      { when: "Atardecer", ref: "Parque de la 93" },
+      { when: "De noche", ref: "Andrés D.C." },
+      { when: "De noche", ref: "Black Bear" },
+      { when: "Trasnoche", ref: "Galería Café Libro" }
+    ] },
+    { id: "dia-gastronomico", name: "Día gastronómico", icon: "🍽️", desc: "Un día para comer lo más típico.", steps: [
+      { when: "Mañana", ref: "La Puerta Falsa" },
+      { when: "Mediodía", ref: "Plaza de Mercado La Perseverancia" },
+      { when: "Tarde", ref: "Pastelería Florida" },
+      { when: "De noche", ref: "Andrés D.C." }
     ] },
     { id: "gratis", name: "Bogotá gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Ciclovía", note: "Domingos y festivos." },

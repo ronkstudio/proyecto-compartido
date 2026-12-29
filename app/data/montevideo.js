@@ -44,7 +44,7 @@ window.CITY_DATA.montevideo = {
       { when: "Mediodía", ref: "Mercado del Puerto" },
       { when: "Tarde", ref: "Teatro Solís" },
       { when: "Atardecer", ref: "Rambla de Montevideo" },
-      { when: "Noche", ref: "Baar Fun Fun" }
+      { when: "De noche", ref: "Baar Fun Fun" }
     ] },
     { id: "3-dias", name: "3 días clásicos", icon: "🗓️", desc: "El recorrido completo para una primera visita.", steps: [
       { when: "Día 1 · mañana", ref: "Plaza Independencia" },
@@ -55,6 +55,25 @@ window.CITY_DATA.montevideo = {
       { when: "Día 2 · atardecer", ref: "Playa de Pocitos" },
       { when: "Día 3 · mañana", ref: "Parque Rodó" },
       { when: "Día 3 · tarde", ref: "Faro de Punta Carretas" }
+    ] },
+    { id: "lluvia", name: "Día de lluvia", icon: "🌧️", desc: "Todo bajo techo.", steps: [
+      { when: "Mañana", ref: "Museo Torres García" },
+      { when: "Mañana", ref: "Museo del Carnaval" },
+      { when: "Mediodía", ref: "Mercado del Puerto" },
+      { when: "Tarde", ref: "Visita guiada al Teatro Solís" },
+      { when: "De noche", ref: "Montevideo Shopping" }
+    ] },
+    { id: "salir-de-noche", name: "Salir de noche", icon: "🌙", desc: "Atardecer, cena y salida.", steps: [
+      { when: "Atardecer", ref: "Plaza Independencia" },
+      { when: "De noche", ref: "Es Mercat" },
+      { when: "De noche", ref: "Baar Fun Fun" },
+      { when: "Trasnoche", ref: "Shannon Irish Pub" }
+    ] },
+    { id: "dia-gastronomico", name: "Día gastronómico", icon: "🍽️", desc: "Un día para comer lo más típico.", steps: [
+      { when: "Mañana", ref: "Café Brasilero" },
+      { when: "Mediodía", ref: "Mercado del Puerto" },
+      { when: "Tarde", ref: "Oro del Rhin" },
+      { when: "De noche", ref: "La Pasiva" }
     ] },
     { id: "gratis", name: "Montevideo gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Plaza Independencia" },

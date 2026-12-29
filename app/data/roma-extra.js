@@ -160,6 +160,10 @@ window.CITY_EXTRA.roma = {
   /* Fotos (tarjeta #178): foto principal de cada lugar en Wikidata, de Wikimedia Commons con licencia libre,
      aceptada solo si el elemento de Wikidata está a menos de 1,5 km del lugar. Se probó que las 80 cargan; se sacaron 4 que mostraban otra cosa. */
   photos: {
+    "piazza-di-santa-maria-in-trastevere": "a/a6/Trastevere_-_piazza_di_s_Maria_1060258-9.JPG",
+    "piazza-di-pietra": "6/68/Tempio_di_Adriano_-_esterno.jpg",
+    "piazza-farnese": "c/ca/Piazza_Farnese_Rome.jpg",
+    "piazza-trilussa": "c/c8/Piazza_Trilussa_(14632511149).jpg",
     "hotel-forum": "0/06/Hotel_Forum_-_panoramio.jpg",
     "six-senses-rome": "e/e6/Six_Senses_Rome_(2023).jpg",
     "coliseo-arena-y-subterraneos": "f/f7/Colosseum_hypogeum.JPG",

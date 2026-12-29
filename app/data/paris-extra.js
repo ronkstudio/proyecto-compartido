@@ -31,13 +31,14 @@ window.CITY_EXTRA.paris = {
   /* Dietas (tarjeta #154). Solo con fuente: el sitio de cada local y OpenStreetMap ("diet:vegan" / "diet:gluten_free"), revisados el 13/11/2026.
      Sin TACC: Chambelland (chambelland.com), Copains (copains-paris.com), Judy (judy-paris.com) y Kapunka Vegan (kapunka-vegan.fr)
      dicen en su sitio que todo es sin gluten. Vegetarianos: Le Grenier de Notre-Dame (vegetariano desde 1978, según su sitio)
-     y los otros tres son 100 % veganos según su sitio u OpenStreetMap. L'As du Fallafel y L'Arpège tienen opciones vegetarianas. */
+     y los otros tres son 100 % veganos según su sitio u OpenStreetMap. L'Arpège cocina solo con vegetales desde el 21/7/2025 (alain-passard.com y la
+     Guía Michelin 2026, leídas el 28/12/2026); queda como vegetariano y no vegano porque usa miel de sus colmenas. L'As du Fallafel tiene opciones vegetarianas. */
   diet: {
     "chambelland": ["sin TACC"], "copains": ["sin TACC"], "judy": ["sin TACC"], "kapunka-vegan": ["sin TACC", "vegano", "vegetariano"],
     "le-potager-de-charlotte": ["vegano", "vegetariano"], "wild-the-moon": ["vegano", "vegetariano"], "le-potager-du-marais": ["vegano", "vegetariano"],
     "le-grenier-de-notre-dame": ["vegetariano"], "l-as-du-fallafel": ["vegetariano"], "l-arpege": ["vegetariano"]
   },
-  dietFull: ["chambelland", "copains", "judy", "kapunka-vegan", "le-potager-de-charlotte", "wild-the-moon", "le-potager-du-marais", "le-grenier-de-notre-dame"],
+  dietFull: ["chambelland", "copains", "judy", "kapunka-vegan", "le-potager-de-charlotte", "wild-the-moon", "le-potager-du-marais", "le-grenier-de-notre-dame", "l-arpege"],
   /* Días que abren o cierran (0 = domingo … 6 = sábado). Días fijos de cada lugar, según su sitio oficial; pueden cambiar en feriados. */
   only: {
     "marche-bastille": [4, 0], "marche-raspail": [2, 5, 0], "marche-president-wilson": [3, 6],
@@ -48,7 +49,7 @@ window.CITY_EXTRA.paris = {
     "museo-carnavalet": [1], "petit-palais": [1], "museo-del-quai-branly": [1], "museo-marmottan-monet": [1], "bourse-de-commerce": [2],
     "fundacion-louis-vuitton": [2], "museo-de-cluny": [1], "gran-galeria-de-la-evolucion": [2], "museo-de-artes-decorativas": [1],
     "catacumbas-de-paris": [1], "museo-de-las-cloacas": [1], "ciudad-de-las-ciencias-y-de-la-industria": [1],
-    "du-pain-et-des-idees": [6, 0], "l-as-du-fallafel": [6], "marche-des-enfants-rouges": [1], "marche-d-aligre": [1]
+    "du-pain-et-des-idees": [6, 0], "l-as-du-fallafel": [6], "marche-d-aligre": [1]
   },
 
   /* Lista de preparación del viaje (se tilda y queda guardada en el dispositivo). */
@@ -159,6 +160,20 @@ window.CITY_EXTRA.paris = {
      Solo se aceptó si el elemento de Wikidata tiene su ubicación a menos de 1,5 km del lugar; se revisaron una por una
      y se sacó la que no era del lugar. Los lugares sin foto muestran la tarjeta con su nombre. */
   photos: {
+    "canal-de-l-ourcq": "b/b5/Canal_de_l'Ourcq_July_2026_02.jpg",
+    "rue-de-lappe": "5/58/Rue_de_Lappe_vue.jpg",
+    "place-de-la-republique": "d/d2/Paris_-_2017-12-01_-_Place_de_la_République_-_5517.jpg",
+    "castillo-de-ecouen": "3/31/Écouen_(95),_château_d'Écouen,_façade_est_2.jpg",
+    "hermes-faubourg-saint-honore": "2/25/Rue_du_Faubourg-Saint-Honoré,_Paris_May_2006.jpg",
+    "louis-vuitton-champs-elysees": "f/f5/Louis_Vuitton_Maison_Champs_Élysées,_25_October_2014_-_panoramio.jpg",
+    "aquaboulevard": "c/c8/Aquaboulevard_int01.JPG",
+    "theatre-des-champs-elysees": "a/ab/Le_théâtre_des_Champs-Élysées_à_Paris,_2022.jpg",
+    "opera-comique": "e/ee/Théâtre_National_Opéra_Comique_-_Paris_II_(FR75)_-_2021-06-14_-_1.jpg",
+    "torre-jean-sans-peur": "8/8f/Tour_Jean_Sans_Peur.jpg",
+    "rue-oberkampf": "6/66/Rue_Oberkampf_-_Paris_XI_(FR75)_-_2026-04-11_-_1.jpg",
+    "ducasse-sur-seine": "7/78/Ducasse_sur_Seine_floating_restaurant_docked_on_the_Seine_River_in_Paris..jpg",
+    "chanel-avenue-montaigne": "b/b3/Chanel_store_on_Avenue_Montaigne,_Paris_2006.jpg",
+    "rue-de-la-roquette": "1/13/Rue_de_la_Roquette.JPG",
     "batobus": "d/d3/Batobus_on_the_Seine.jpg",
     "canauxrama": "6/6b/Canauxrama,_Canal_Saint-Martin,_Paris_July_2014.jpg",
     "museo-de-las-cloacas": "f/f6/Galerie_Musée_des_égouts_de_Paris.jpg",
@@ -207,7 +222,6 @@ window.CITY_EXTRA.paris = {
     "bouillon-pigalle": "9/93/Bouillon_Pigalle.jpg",
     "du-pain-et-des-idees": "9/9b/Du_Pain_et_des_Idées,_34_rue_Yves_Toudic,_75010_Paris,_September_2017.jpg",
     "l-as-du-fallafel": "3/31/L'As_du_Fallafel,_Jewish_Quarter,_Paris_2015.jpg",
-    "marche-des-enfants-rouges": "8/81/Paris_III-Marché_des_Enfants-Rouges.jpg",
     "rosa-bonheur": "0/03/Rosa_Bonheur,_Paris_5_June_2015.jpg",
     "rex-club": "7/74/GrandRexFacade90ans.jpg",
     "la-machine-du-moulin-rouge": "9/9e/Moulin_Rouge,_Paris_7_May_2018.jpg",

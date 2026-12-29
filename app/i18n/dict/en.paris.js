@@ -857,5 +857,12 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un teatro inaugurado en 1913, con tres salas para ópera, conciertos y danza.": "A theatre opened in 1913, with three halls for opera, concerts and dance.",
 "Sacá la entrada en su web: el valor cambia mucho según la ubicación.": "Buy your ticket on its website: the price varies a lot by seat.",
 "Un teatro nacional dedicado a la ópera, conocido también como sala Favart.": "A national theatre devoted to opera, also known as the Salle Favart.",
-"Mirá la programación en su web con anticipación.": "Check the programme on its website in advance."
+"Mirá la programación en su web con anticipación.": "Check the programme on its website in advance.",
+"El restaurante de Alain Passard, que desde 2025 cocina solo con vegetales: verduras, frutas, hierbas y flores de sus propias huertas.": "Alain Passard's restaurant, which since 2025 has cooked only with plants: vegetables, fruit, herbs and flowers from his own gardens.",
+"Una de las grandes mesas de París. Además de vegetales, usa miel de sus propias colmenas.": "One of the great tables of Paris. Besides plants, it uses honey from its own beehives.",
+"Los sábados y domingos, de mediados de septiembre a fin de abril, venden ostras en la puerta.": "On Saturdays and Sundays, from mid-September to the end of April, they sell oysters at the door.",
+"Un local chiquito de comida kurda: estiran el pan a mano, lo cocinan a la vista y lo enrollan con carne a la parrilla, verduras y hierbas.": "A tiny Kurdish spot: they stretch the bread by hand, bake it in front of you and roll it up with grilled meat, vegetables and herbs.",
+"Al mediodía suele haber fila. Probá también el lahmacun, una masa finita con carne picada.": "There's usually a line at lunchtime. Also try the lahmacun, a thin flatbread with minced meat.",
+"Un bistró de barrio a pasos de la Plaza Vendôme, famoso por sus sándwiches de jamón al hueso y productos del Aveyron, para llevar o comer en la barra.": "A neighborhood bistro steps from Place Vendôme, famous for its sandwiches of ham off the bone and products from Aveyron, to take away or eat at the counter.",
+"Los sándwiches se piden en el mostrador, sin reserva. Cierra los domingos.": "Sandwiches are ordered at the counter, no booking. Closed on Sundays."
 });

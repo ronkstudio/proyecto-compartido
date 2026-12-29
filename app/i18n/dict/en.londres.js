@@ -104,7 +104,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Cada uno paga con su propia tarjeta o celular. Y usá siempre la misma: si cambiás entre el celular y la tarjeta, los viajes no se suman para el tope.": "Everyone pays with their own card or phone. And always use the same one: if you switch between phone and card, your journeys don't add up towards the cap.",
 "Cuidado con el choque de tarjetas": "Beware of card clash",
 "Sacá de la billetera la tarjeta que vas a usar antes de apoyarla: si el lector detecta dos, puede cobrarle a la que no querías.": "Take the card you want to use out of your wallet before tapping: if the reader detects two, it may charge the wrong one.",
-"Oyster": "Oyster",
 "La tarjeta recargable de Londres, para quien no tiene una tarjeta sin contacto. Se compra en las máquinas de las estaciones y se le carga saldo.": "London's rechargeable card, for people without a contactless card. You buy it from station machines and top it up with credit.",
 "Los menores de 11 años viajan gratis en el metro y los colectivos si van con un adulto que paga.": "Under-11s travel free on the Tube and buses with a paying adult.",
 "25 de noviembre de 2026. Si algo no coincide, valen los carteles del transporte y la web oficial, tfl.gov.uk.": "25 November 2026. If anything doesn't match, the transport signs and the official website, tfl.gov.uk, take precedence.",

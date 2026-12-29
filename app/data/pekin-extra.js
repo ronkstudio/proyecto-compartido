@@ -146,6 +146,20 @@ window.CITY_EXTRA.pekin = {
 
   /* Fotos: de Wikimedia Commons con licencia libre (ver docs/fuentes-pekin.md). */
   photos: {
+    "gran-muralla-en-jiankou": "a/a5/Landscape_-_Great_Wall_of_China_at_Jiankou.jpg",
+    "paseo-por-el-foso-de-la-ciudad-prohibida": "d/df/Forbidden_City_northwest_corner_tower_and_moat.jpg",
+    "estadio-de-los-trabajadores": "5/5a/New_Beijing_Workers'_Stadium,_2023.jpg",
+    "sanlitun": "e/ee/三里屯太古里南区.jpg",
+    "tai-chi-en-el-templo-del-cielo": "5/5f/Temple_of_Heaven_20160323_01.jpg",
+    "the-place": "e/ed/The_Place_at_evening_(20210923181404).jpg",
+    "oriental-plaza": "a/a6/View_near_east_entrance_of_Oriental_Plaza_at_night_20160825.jpg",
+    "wf-central": "4/4d/Southeast_facade_of_WF_Central_(20210601094105).jpg",
+    "biblioteca-nacional-de-china": "b/bf/North_wing_of_the_National_Library_of_China_(20230318082607).jpg",
+    "parque-forestal-del-gran-canal": "d/d9/West_gate_of_Grand_Canal_Forest_Park_(20220415142954).jpg",
+    "mei-rosewood-beijing": "1/15/Jing_Guang_Centre_(20200724111340).jpg",
+    "china-world-mall": "7/70/国贸建筑群.jpg",
+    "the-peninsula-arcade": "0/04/The_Peninsula_Beijing_(20220908154859).jpg",
+    "museo-agricola-de-china": "4/46/China_Agricultural_Museum,_Beijing.jpg",
     "bares-de-houhai": "d/d7/后海酒吧街_-_panoramio_(1).jpg",
     "calle-del-te-de-maliandao": "3/3b/Maliandao_Rd,_central_(20210914102938).jpg",
     "calle-niujie": "e/ed/Zheng_Xing_De_Tea_Shop,_Niujie_(20260527170140).jpg",

@@ -47,7 +47,7 @@ window.CITY_DATA.praga = {
       { when: "Mediodía", ref: "Iglesia de San Nicolás de Malá Strana" },
       { when: "Tarde", ref: "Puente de Carlos" },
       { when: "Atardecer", ref: "Plaza de la Ciudad Vieja" },
-      { when: "Noche", ref: "U Zlatého tygra" }
+      { when: "De noche", ref: "U Zlatého tygra" }
     ] },
     { id: "3-dias", name: "3 días clásicos", icon: "🗓️", desc: "El recorrido completo para una primera visita.", steps: [
       { when: "Día 1 · mañana", ref: "Reloj Astronómico" },
@@ -59,17 +59,36 @@ window.CITY_DATA.praga = {
       { when: "Día 3 · tarde", ref: "Museo Nacional" },
       { when: "Día 3 · noche", ref: "U Fleků" }
     ] },
+    { id: "lluvia", name: "Día de lluvia", icon: "🌧️", desc: "Todo bajo techo.", steps: [
+      { when: "Mañana", ref: "Museo Nacional" },
+      { when: "Mediodía", ref: "Café Louvre" },
+      { when: "Tarde", ref: "Museo Mucha" },
+      { when: "Tarde", ref: "Casa Municipal" },
+      { when: "De noche", ref: "Ópera en el Teatro Nacional" }
+    ] },
+    { id: "salir-de-noche", name: "Salir de noche", icon: "🌙", desc: "Atardecer, cena y salida.", steps: [
+      { when: "Atardecer", ref: "Puente de Carlos" },
+      { when: "De noche", ref: "Lokál Dlouhá" },
+      { when: "De noche", ref: "U Zlatého tygra" },
+      { when: "Trasnoche", ref: "AghaRTA Jazz Centrum" }
+    ] },
+    { id: "dia-gastronomico", name: "Día gastronómico", icon: "🍽️", desc: "Un día para comer lo más típico.", steps: [
+      { when: "Mañana", ref: "Café Slavia" },
+      { when: "Mediodía", ref: "Lokál Dlouhá" },
+      { when: "Tarde", ref: "Cukrárna Myšák" },
+      { when: "De noche", ref: "La Degustation Bohême Bourgeoise" }
+    ] },
     { id: "gratis", name: "Praga gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Puente de Carlos" },
       { when: "Mediodía", ref: "Jardín Wallenstein" },
       { when: "Tarde", ref: "Colina de Petřín" },
       { when: "Atardecer", ref: "Riegrovy sady" },
-      { when: "Noche", ref: "Náplavka de noche" }
+      { when: "De noche", ref: "Náplavka de noche" }
     ] },
     { id: "chicos", name: "Con chicos", icon: "🧒", desc: "Un día pensado para chicos.", steps: [
       { when: "Mañana", ref: "Zoológico de Praga" },
       { when: "Tarde", ref: "Parque Stromovka" },
-      { when: "Noche", ref: "Teatro de marionetas" }
+      { when: "De noche", ref: "Teatro de marionetas" }
     ] }
   ],
 

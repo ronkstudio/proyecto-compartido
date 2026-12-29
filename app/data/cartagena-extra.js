@@ -119,6 +119,21 @@ window.CITY_EXTRA.cartagena = {
 
   /* Fotos: de Wikimedia Commons con licencia libre (ver docs/fuentes-cartagena.md). */
   photos: {
+    "cienaga-de-la-virgen-y-la-boquilla": "9/91/Cienaga_de_la_virgen.jpg",
+    "santa-marta": "5/52/2018_Santa_Marta_(Colombia)_-_Centro_Histórico,_Catedral_Basílica.jpg",
+    "estadio-jaime-moron": "6/67/Tribuna_occidental_estadio_Jaime_Morón_León.jpg",
+    "playa-de-la-boquilla": "5/51/Playa_La_Boquilla,_Cartagena.jpg",
+    "plaza-de-la-trinidad": "3/3a/Iglesia_de_la_Santísima_Trinidad,_Cartagena_02.jpg",
+    "plaza-de-la-trinidad-de-noche": "b/ba/Iglesia_de_la_Santísima_Trinidad,_Cartagena_01.jpg",
+    "paseo-nocturno-por-la-torre-del-reloj": "f/fe/024_Torre_del_Reloj_Cartagena_Colombia.JPG",
+    "lancha-a-bocachica-y-sus-fuertes": "b/b5/Fuerte_de_San_Fernando_de_Bocachica_2014-08-20_2.jpg",
+    "islas-del-rosario": "!f/f9/Karibiska_havet_i_Colombia.jpg",
+    "caminar-o-correr-por-las-murallas": "e/e3/Las_Murallas,_the_walls_of_Cartagena,_Colombia_(24216318379).jpg",
+    "snorkel-en-las-islas": "!f/f9/Karibiska_havet_i_Colombia.jpg",
+    "alma": "3/33/Alma_restaurante_Cartagena.jpg",
+    "plaza-de-santo-domingo-de-noche": "a/a5/Plaza_de_Santo_Domingo_Noche.JPG",
+    "murales-de-getsemani-por-tu-cuenta": "1/14/Getsemaní_(35671004).jpeg",
+    "centro-de-convenciones-julio-cesar-turbay": "4/44/Centro_de_Convenciones_(Convention_centre)_and_the_Downtown_area_of_Cartagena_(4626317504).jpg",
     "baluarte-de-santo-domingo": "d/df/Baluarte_de_Santo_Domingo._Cartagena.jpg",
     "barranquilla": "5/53/Plaza_de_la_Paz_y_catedral_Barranquilla.jpg",
     "biblioteca-bartolome-calvo": "4/4e/Banco_de_la_República_-_Biblioteca_Bartolomé_Calvo.JPG",

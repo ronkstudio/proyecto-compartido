@@ -46,7 +46,7 @@ window.CITY_DATA.atenas = {
       { when: "Mediodía", ref: "Museo de la Acrópolis" },
       { when: "Tarde", ref: "Barrio de Plaka" },
       { when: "Atardecer", ref: "Areópago" },
-      { when: "Noche", ref: "Calles de Psiri" }
+      { when: "De noche", ref: "Calles de Psiri" }
     ] },
     { id: "3-dias", name: "3 días clásicos", icon: "🗓️", desc: "El recorrido completo para una primera visita.", steps: [
       { when: "Día 1 · mañana", ref: "Acrópolis de Atenas" },
@@ -58,6 +58,25 @@ window.CITY_DATA.atenas = {
       { when: "Día 3 · mañana", ref: "Parlamento y cambio de guardia" },
       { when: "Día 3 · tarde", ref: "Cabo Sunión y templo de Poseidón" }
     ] },
+    { id: "lluvia", name: "Día de lluvia", icon: "🌧️", desc: "Todo bajo techo.", steps: [
+      { when: "Mañana", ref: "Museo de la Acrópolis" },
+      { when: "Mediodía", ref: "Mercado Central Varvakios" },
+      { when: "Tarde", ref: "Museo Arqueológico Nacional" },
+      { when: "Tarde", ref: "Museo Benaki de Cultura Griega" },
+      { when: "De noche", ref: "Megaron, sala de conciertos" }
+    ] },
+    { id: "salir-de-noche", name: "Salir de noche", icon: "🌙", desc: "Atardecer, cena y salida.", steps: [
+      { when: "Atardecer", ref: "Areópago" },
+      { when: "De noche", ref: "Karamanlidika" },
+      { when: "De noche", ref: "Attic Urban Rooftop" },
+      { when: "Trasnoche", ref: "Calles de Psiri" }
+    ] },
+    { id: "dia-gastronomico", name: "Día gastronómico", icon: "🍽️", desc: "Un día para comer lo más típico.", steps: [
+      { when: "Mañana", ref: "Yiasemi" },
+      { when: "Mediodía", ref: "Diporto" },
+      { when: "Tarde", ref: "Kokkion" },
+      { when: "De noche", ref: "Platanos" }
+    ] },
     { id: "gratis", name: "Atenas gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Parlamento y cambio de guardia" },
       { when: "Mediodía", ref: "Jardín Nacional" },
@@ -67,7 +86,7 @@ window.CITY_DATA.atenas = {
     { id: "chicos", name: "Con chicos", icon: "🧒", desc: "Un día pensado para chicos.", steps: [
       { when: "Mañana", ref: "Jardín Nacional" },
       { when: "Tarde", ref: "Parque de Flisvos" },
-      { when: "Noche", ref: "Planetario Eugenides" }
+      { when: "De noche", ref: "Planetario Eugenides" }
     ] }
   ],
 

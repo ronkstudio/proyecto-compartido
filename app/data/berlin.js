@@ -53,7 +53,7 @@ window.CITY_DATA.berlin = {
       { when: "Tarde", ref: "Unter den Linden", note: "Caminala hasta la Isla de los Museos." },
       { when: "Tarde", ref: "Neues Museum", note: "El busto de Nefertiti. Cierra los lunes." },
       { when: "Atardecer", ref: "Torre de Televisión", note: "Reservá horario por internet." },
-      { when: "Noche", ref: "Zur letzten Instanz", note: "Cena alemana en el bodegón más viejo de la ciudad." }
+      { when: "De noche", ref: "Zur letzten Instanz", note: "Cena alemana en el bodegón más viejo de la ciudad." }
     ] },
     { id: "3-dias", name: "3 días clásicos", icon: "🗓️", desc: "El recorrido completo para una primera visita.", steps: [
       { when: "Día 1 · Mañana", ref: "Reichstag y su cúpula", note: "Anotate antes para la cúpula." },
@@ -83,7 +83,19 @@ window.CITY_DATA.berlin = {
       { when: "Almuerzo", ref: "Monsieur Vuong" },
       { when: "Tarde", ref: "Palacio de las Lágrimas", note: "Entrada libre. Cierra los lunes." },
       { when: "Tarde", ref: "Dussmann das KulturKaufhaus", note: "Libros y discos en cinco pisos." },
-      { when: "Noche", ref: "Friedrichstadt-Palast" }
+      { when: "De noche", ref: "Friedrichstadt-Palast" }
+    ] },
+    { id: "salir-de-noche", name: "Salir de noche", icon: "🌙", desc: "Atardecer, cena y salida.", steps: [
+      { when: "Atardecer", ref: "Puente Oberbaum" },
+      { when: "De noche", ref: "Hasir" },
+      { when: "De noche", ref: "Würgeengel" },
+      { when: "Trasnoche", ref: "SO36" }
+    ] },
+    { id: "dia-gastronomico", name: "Día gastronómico", icon: "🍽️", desc: "Un día para comer lo más típico.", steps: [
+      { when: "Mañana", ref: "The Barn" },
+      { when: "Mediodía", ref: "Curry 61" },
+      { when: "Tarde", ref: "Cuore di Vetro" },
+      { when: "De noche", ref: "Zur letzten Instanz" }
     ] },
     { id: "gratis", name: "Berlín gratis", icon: "💸", desc: "Un gran día sin pagar entradas.", steps: [
       { when: "Mañana", ref: "Memorial del Muro de Berlín" },

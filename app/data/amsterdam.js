@@ -61,7 +61,7 @@ window.CITY_DATA.amsterdam = {
       { when: "Tarde", ref: "Plaza Dam" },
       { when: "Tarde", ref: "Paseo en barco por los canales" },
       { when: "Atardecer", ref: "El Jordaan" },
-      { when: "Noche", ref: "Café 't Smalle", note: "Una cerveza junto al canal." }
+      { when: "De noche", ref: "Café 't Smalle", note: "Una cerveza junto al canal." }
     ] },
     { id: "3-dias", name: "3 días clásicos", icon: "🗓️", desc: "El recorrido completo para una primera visita.", steps: [
       { when: "Día 1 · mañana", ref: "Plaza Dam" },
@@ -86,7 +86,19 @@ window.CITY_DATA.amsterdam = {
       { when: "Mediodía", ref: "Foodhallen", note: "Almuerzo bajo techo." },
       { when: "Tarde", ref: "Nuestro Señor en el Ático (Ons' Lieve Heer op Solder)" },
       { when: "Tarde", ref: "Winkel 43", note: "Tarta de manzana caliente." },
-      { when: "Noche", ref: "Pathé Tuschinski", note: "Una película en el cine más lindo." }
+      { when: "De noche", ref: "Pathé Tuschinski", note: "Una película en el cine más lindo." }
+    ] },
+    { id: "salir-de-noche", name: "Salir de noche", icon: "🌙", desc: "Atardecer, cena y salida.", steps: [
+      { when: "Atardecer", ref: "El Jordaan" },
+      { when: "De noche", ref: "Moeders" },
+      { when: "De noche", ref: "Café 't Smalle" },
+      { when: "Trasnoche", ref: "Paradiso" }
+    ] },
+    { id: "dia-gastronomico", name: "Día gastronómico", icon: "🍽️", desc: "Un día para comer lo más típico.", steps: [
+      { when: "Mañana", ref: "Scandinavian Embassy" },
+      { when: "Mediodía", ref: "Mercado Albert Cuyp (para comer)" },
+      { when: "Tarde", ref: "Lanskroon" },
+      { when: "De noche", ref: "Moeders" }
     ] },
     { id: "gratis", name: "Ámsterdam gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Begijnhof" },
@@ -96,7 +108,7 @@ window.CITY_DATA.amsterdam = {
       { when: "Tarde", ref: "Vondelpark" },
       { when: "Tarde", ref: "Biblioteca Pública (OBA Oosterdok)", note: "La vista desde el último piso." },
       { when: "Atardecer", ref: "NDSM", note: "Con el ferry gratis." },
-      { when: "Noche", ref: "Los siete puentes del Reguliersgracht" }
+      { when: "De noche", ref: "Los siete puentes del Reguliersgracht" }
     ] },
     { id: "chicos", name: "Con chicos", icon: "🧒", desc: "Un día pensado para chicos.", steps: [
       { when: "Mañana", ref: "NEMO Science Museum" },

@@ -163,6 +163,17 @@ window.CITY_EXTRA.madrid = {
   /* Fotos (tarjeta #191): foto principal de cada lugar en Wikidata, de Wikimedia Commons con licencia libre,
      aceptada solo si el elemento de Wikidata está a menos de 1,5 km del lugar (15 km las excursiones). Revisadas en el navegador el 18/11/2026. */
   photos: {
+    "plaza-de-chueca": "!f/fe/Plaza_de_Chueca_2007.jpg",
+    "plaza-de-la-paja": "c/c2/Madrid_Plaza_De_La_Plaja_Vue_Capilla_Del_Obispo_-_panoramio.jpg",
+    "plaza-de-olavide": "2/26/El_entorno_de_la_Plaza_de_Olavide,_más_seguro_gracias_al_Fondo_de_Reequilibrio_Territorial.jpg",
+    "plaza-de-las-comendadoras": "9/9f/Plaza_de_las_Comendadoras_(Madrid)_01.jpg",
+    "fundacion-juan-march": "d/d0/Fundación_Juan_March_(Madrid)_01.jpg",
+    "parque-juan-carlos-i": "a/a7/Parque_Juan_Carlos_I_view03.jpg",
+    "embalse-de-san-juan": "f/f1/Pantano_de_San_Juan_-_51994204112.jpg",
+    "la-pedriza": "0/0d/La_Pedriza_-_51679516874.jpg",
+    "puy-du-fou-espana": "f/f0/Puy_du_Fou_España.jpg",
+    "parque-lineal-del-manzanares": "9/9b/Parque_Lineal_del_Manzanares_-_El_Arbol_de_los_Abuelos_-_Madrid_06.jpg",
+    "hayedo-de-montejo": "7/70/Hayedo_Montejo.JPG",
     "posada-de-la-villa": "8/87/Posada_de_la_Villa,_horno_de_asar_(Madrid)_-_48415084336.jpg",
     "la-casa-del-abuelo": "c/cf/Casa_el_Abuelo-2009.jpg",
     "casa-toni": "b/bf/Casa_Toni_(Madrid).jpg",

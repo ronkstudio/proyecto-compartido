@@ -107,6 +107,23 @@ window.CITY_EXTRA.santiago = {
 
   /* Fotos: se cargan con meterfotos. */
   photos: {
+    "barrio-lastarria": "2/29/Barrio_Lastarria_2025_1.jpg",
+    "cambio-de-guardia-en-la-moneda": "2/21/Palacio_de_La_Moneda_-_miguelreflex.jpg",
+    "hotel-plaza-nunoa": "5/54/Hotel_Plaza_Ñuñoa_2023.jpg",
+    "parque-metropolitano-de-santiago": "0/00/Cumbres_Parque_Metropolitano_de_Santiago.jpg",
+    "visita-a-vina-concha-y-toro": "4/4f/Entrada_Viña_Concha_y_Toro.jpg",
+    "cascada-de-las-animas": "!5/55/Cascada_de_las_Animas.jpg",
+    "hyatt-place-vitacura": "7/78/Hyatt_Place_Santiago-Vitacura,_Vitacura,_Santiago_20260322.jpg",
+    "pueblito-los-dominicos": "1/18/Parque_Los_Dominicos,_Las_Condes,_Santiago_20230929.jpg",
+    "gran-sala-sinfonica-nacional": "b/bd/Gran_Sala_Sinfónica_Nacional,_Universidad_de_Chile,_Providencia,_Santiago_20260531_01.jpg",
+    "ocean-pacific": "2/29/Ocean_Pacific's_Buque_Insignia,_Santiago_20240501.jpg",
+    "aqui-esta-coco": "0/0c/Restaurante_Aquí_Está_Coco_-_Santiago_-_Chile_-_panoramio.jpg",
+    "borago": "e/ee/Boragó,_Vitacura,_Santiago_20240610_01.jpg",
+    "rubaiyat": "e/ec/Rubaiyat_Chile,_Vitacura,_Santiago_20250803.jpg",
+    "hostal-providencia": "7/76/A_room_at_the_Hostal_Providencia_in_Santiago.jpg",
+    "hotel-foresta": "7/70/Vista_del_Hotel_Foresta_desde_cerro_Santa_Lucía_-_A740174.jpg",
+    "hotel-fundador": "0/0e/Escultura_de_León_en_el_pórtico_del_Hotel_Blue_Tree_Fundador.jpg",
+    "caminata-al-cerro-san-cristobal": "4/41/Mirador_El_Hundimiento,_Cerro_San_Cristóbal_A74136420240121.jpg",
     "plaza-de-armas": "3/3e/Plaza_de_Armas.JPG",
     "catedral-metropolitana": "3/37/Catedral_Metropolitana_de_Santiago_I.jpg",
     "palacio-de-la-moneda": "2/21/Palacio_de_La_Moneda_-_miguelreflex.jpg",

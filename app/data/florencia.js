@@ -44,7 +44,7 @@ window.CITY_DATA.florencia = {
       { when: "Mediodía", ref: "Piazza della Signoria" },
       { when: "Tarde", ref: "Galleria degli Uffizi" },
       { when: "Atardecer", ref: "Ponte Vecchio" },
-      { when: "Noche", ref: "Piazzale Michelangelo" }
+      { when: "De noche", ref: "Piazzale Michelangelo" }
     ] },
     { id: "3-dias", name: "3 días clásicos", icon: "🗓️", desc: "El recorrido completo para una primera visita.", steps: [
       { when: "Día 1 · mañana", ref: "Santa Maria del Fiore" },
@@ -56,6 +56,25 @@ window.CITY_DATA.florencia = {
       { when: "Día 3 · tarde", ref: "Giardino di Boboli" },
       { when: "Día 3 · noche", ref: "Piazza Santo Spirito" }
     ] },
+    { id: "lluvia", name: "Día de lluvia", icon: "🌧️", desc: "Todo bajo techo.", steps: [
+      { when: "Mañana", ref: "Galleria degli Uffizi" },
+      { when: "Mañana", ref: "Palazzo Vecchio" },
+      { when: "Mediodía", ref: "Mercato Centrale" },
+      { when: "Tarde", ref: "Galleria dell'Accademia" },
+      { when: "De noche", ref: "Teatro della Pergola" }
+    ] },
+    { id: "salir-de-noche", name: "Salir de noche", icon: "🌙", desc: "Atardecer, cena y salida.", steps: [
+      { when: "Atardecer", ref: "Piazzale Michelangelo" },
+      { when: "De noche", ref: "Trattoria Cammillo" },
+      { when: "De noche", ref: "Piazza Santo Spirito de noche" },
+      { when: "Trasnoche", ref: "La Cité" }
+    ] },
+    { id: "dia-gastronomico", name: "Día gastronómico", icon: "🍽️", desc: "Un día para comer lo más típico.", steps: [
+      { when: "Mañana", ref: "Rivoire" },
+      { when: "Mediodía", ref: "Mercato Centrale" },
+      { when: "Tarde", ref: "Gelateria Perché No" },
+      { when: "De noche", ref: "Vini e Vecchi Sapori" }
+    ] },
     { id: "gratis", name: "Florencia gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Piazza del Duomo" },
       { when: "Mediodía", ref: "Piazza della Signoria" },
@@ -65,7 +84,7 @@ window.CITY_DATA.florencia = {
     { id: "chicos", name: "Con chicos", icon: "🧒", desc: "Un día pensado para chicos.", steps: [
       { when: "Mañana", ref: "Museo Galileo" },
       { when: "Tarde", ref: "Giardino di Boboli" },
-      { when: "Noche", ref: "Piazza della Repubblica" }
+      { when: "De noche", ref: "Piazza della Repubblica" }
     ] }
   ],
 

@@ -772,7 +772,7 @@ window.CITY_DATA.caba = {
       { when: "Tarde", ref: "Teatro Colón", note: "Visita guiada." },
       { when: "Tarde", ref: "El Ateneo Grand Splendid", note: "Subte D hasta Callao." },
       { when: "Tarde", ref: "Cementerio de la Recoleta", note: "Antes de que cierre." },
-      { when: "Noche", ref: "Parrilla Peña", note: "Cierre con un buen bife." }
+      { when: "De noche", ref: "Parrilla Peña", note: "Cierre con un buen bife." }
     ] },
     { id: "3-dias", name: "3 días clásicos", icon: "🗓️", desc: "El recorrido completo para una primera visita.", steps: [
       { when: "Día 1 · Mañana", ref: "Free walking tours (a la gorra)", note: "Para ubicarte en el Centro." },
@@ -801,7 +801,19 @@ window.CITY_DATA.caba = {
       { when: "Tarde", ref: "El Ateneo Grand Splendid" },
       { when: "Tarde", ref: "MALBA" },
       { when: "Merienda", ref: "Las Violetas" },
-      { when: "Noche", ref: "Teatros de la Avenida Corrientes" }
+      { when: "De noche", ref: "Teatros de la Avenida Corrientes" }
+    ] },
+    { id: "salir-de-noche", name: "Salir de noche", icon: "🌙", desc: "Atardecer, cena y salida.", steps: [
+      { when: "Atardecer", ref: "Bosques de Palermo y Rosedal" },
+      { when: "De noche", ref: "Don Julio" },
+      { when: "De noche", ref: "Tres Monos" },
+      { when: "Trasnoche", ref: "Salón Canning" }
+    ] },
+    { id: "dia-gastronomico", name: "Día gastronómico", icon: "🍽️", desc: "Un día para comer lo más típico.", steps: [
+      { when: "Mañana", ref: "Café Tortoni" },
+      { when: "Mediodía", ref: "Parrilla Peña" },
+      { when: "Tarde", ref: "Cadore" },
+      { when: "De noche", ref: "Pizzería Güerrin" }
     ] },
     { id: "gratis", name: "Buenos Aires gratis", icon: "💸", desc: "Un gran día sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Plaza de Mayo y Casa Rosada" },

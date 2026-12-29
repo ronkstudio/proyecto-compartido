@@ -1,5 +1,6 @@
 /* Ubicación de los lugares de San Pablo (tarjeta #388): CITY_COORDS.sanpablo[id] = [lat, lon].
-   Sale de OpenStreetMap (8/12/2026). Los lugares sin ubicación segura quedan sin punto en el mapa. */
+   Sale de OpenStreetMap (8/12/2026). Los lugares sin ubicación segura quedan sin punto en el mapa.
+   El 28/12/2026 (tarjeta #448) se sumaron 16 con Nominatim (OpenStreetMap): los locales por su dirección o su nombre, las escapadas en el centro de cada ciudad, Brás en su estación y el paseo en helicóptero en el aeropuerto Campo de Marte. Elídio Bar va en el medio de su calle (Rua Isabel Dias mide unos 240 m). Matsuya, Carlota y Zen Garden Hostel no aparecen con número y siguen sin punto. */
 window.CITY_COORDS = window.CITY_COORDS || {};
 window.CITY_COORDS.sanpablo = {
   "bar-brahma": [-23.54221, -46.64082],
@@ -210,5 +211,21 @@ window.CITY_COORDS.sanpablo = {
   "casa-de-pedra-escalada": [-23.53041, -46.67849],
   "kartodromo-granja-viana": [-23.60510, -46.83659],
   "paracaidismo-en-boituva": [-23.29850, -47.69089],
-  "teatro-oficina": [-23.55519, -46.64125]
+  "teatro-oficina": [-23.55519, -46.64125],
+  "yokoyama": [-23.60274, -46.64035],
+  "delicia-da-fruta-sucos": [-23.56955, -46.64457],
+  "a-baianeira": [-23.56186, -46.65540],
+  "elidio-bar": [-23.56745, -46.58852],
+  "baixa-augusta-rua-augusta": [-23.55172, -46.65178],
+  "caminata-nocturna-sao-paulo-night-walk": [-23.54577, -46.63798],
+  "bicicletada-de-sao-paulo": [-23.55620, -46.66237],
+  "paseo-en-helicoptero-campo-de-marte": [-23.50937, -46.63934],
+  "bras": [-23.54511, -46.61632],
+  "allianz-parque-nubank-parque": [-23.52750, -46.67853],
+  "santos": [-23.96094, -46.31663],
+  "bertioga": [-23.84857, -46.13959],
+  "sao-sebastiao-maresias": [-23.78696, -45.56164],
+  "ilhabela": [-23.84522, -45.34478],
+  "itu": [-23.26378, -47.29985],
+  "sao-roque": [-23.53213, -47.07889]
 };

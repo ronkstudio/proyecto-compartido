@@ -46,7 +46,7 @@ window.CITY_DATA.milan = {
       { when: "Mediodía", ref: "Galleria Vittorio Emanuele II" },
       { when: "Tarde", ref: "Castello Sforzesco" },
       { when: "Atardecer", ref: "Arco della Pace" },
-      { when: "Noche", ref: "Naviglio Grande" }
+      { when: "De noche", ref: "Naviglio Grande" }
     ] },
     { id: "3-dias", name: "3 días clásicos", icon: "🗓️", desc: "El recorrido completo para una primera visita.", steps: [
       { when: "Día 1 · mañana", ref: "Duomo di Milano" },
@@ -58,16 +58,35 @@ window.CITY_DATA.milan = {
       { when: "Día 3 · tarde", ref: "Castello Sforzesco" },
       { when: "Día 3 · noche", ref: "Zona de Corso Como" }
     ] },
+    { id: "lluvia", name: "Día de lluvia", icon: "🌧️", desc: "Todo bajo techo.", steps: [
+      { when: "Mañana", ref: "Cenacolo Vinciano" },
+      { when: "Mediodía", ref: "Galleria Vittorio Emanuele II" },
+      { when: "Tarde", ref: "Museo del Novecento" },
+      { when: "Tarde", ref: "Pinacoteca di Brera" },
+      { when: "De noche", ref: "Teatro alla Scala" }
+    ] },
+    { id: "salir-de-noche", name: "Salir de noche", icon: "🌙", desc: "Atardecer, cena y salida.", steps: [
+      { when: "Atardecer", ref: "Naviglio Grande" },
+      { when: "De noche", ref: "El Brellin" },
+      { when: "De noche", ref: "Mag Cafè" },
+      { when: "Trasnoche", ref: "La Darsena de noche" }
+    ] },
+    { id: "dia-gastronomico", name: "Día gastronómico", icon: "🍽️", desc: "Un día para comer lo más típico.", steps: [
+      { when: "Mañana", ref: "Pasticceria Marchesi" },
+      { when: "Mediodía", ref: "Spontini" },
+      { when: "Tarde", ref: "Gelateria Solferino" },
+      { when: "De noche", ref: "Antica Trattoria della Pesa" }
+    ] },
     { id: "gratis", name: "Milán gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "San Maurizio al Monastero Maggiore" },
       { when: "Mediodía", ref: "Galleria Vittorio Emanuele II" },
       { when: "Tarde", ref: "Parco Sempione" },
-      { when: "Noche", ref: "Naviglio Grande" }
+      { when: "De noche", ref: "Naviglio Grande" }
     ] },
     { id: "chicos", name: "Con chicos", icon: "🧒", desc: "Un día pensado para chicos.", steps: [
       { when: "Mañana", ref: "Museo della Scienza e della Tecnologia" },
       { when: "Tarde", ref: "Parco Sempione" },
-      { when: "Noche", ref: "Piazza del Duomo" }
+      { when: "De noche", ref: "Piazza del Duomo" }
     ] }
   ],
 

@@ -61,8 +61,8 @@ window.CITY_DATA.roma = {
       { when: "Tarde", ref: "Piazza Navona" },
       { when: "Tarde", ref: "Giolitti", note: "Un helado en el camino." },
       { when: "Atardecer", ref: "Fontana di Trevi", note: "Tirá la moneda de espaldas." },
-      { when: "Noche", ref: "Plaza de España" },
-      { when: "Noche", ref: "Armando al Pantheon", note: "Cena romana; reservá con tiempo." }
+      { when: "De noche", ref: "Plaza de España" },
+      { when: "De noche", ref: "Armando al Pantheon", note: "Cena romana; reservá con tiempo." }
     ] },
     { id: "3-dias", name: "3 días clásicos", icon: "🗓️", desc: "El recorrido completo para una primera visita.", steps: [
       { when: "Día 1 · mañana", ref: "Coliseo" },
@@ -88,7 +88,19 @@ window.CITY_DATA.roma = {
       { when: "Tarde", ref: "Palazzo Massimo alle Terme" },
       { when: "Tarde", ref: "Panteón", note: "Mirá cómo cae la lluvia por el óculo." },
       { when: "Tarde", ref: "Sant'Eustachio Il Caffè" },
-      { when: "Noche", ref: "Alexanderplatz Jazz Club" }
+      { when: "De noche", ref: "Alexanderplatz Jazz Club" }
+    ] },
+    { id: "salir-de-noche", name: "Salir de noche", icon: "🌙", desc: "Atardecer, cena y salida.", steps: [
+      { when: "Atardecer", ref: "Janículo" },
+      { when: "De noche", ref: "Da Enzo al 29" },
+      { when: "De noche", ref: "Freni e Frizioni" },
+      { when: "Trasnoche", ref: "Big Mama" }
+    ] },
+    { id: "dia-gastronomico", name: "Día gastronómico", icon: "🍽️", desc: "Un día para comer lo más típico.", steps: [
+      { when: "Mañana", ref: "Sant'Eustachio Il Caffè" },
+      { when: "Mediodía", ref: "Armando al Pantheon" },
+      { when: "Tarde", ref: "Giolitti" },
+      { when: "De noche", ref: "Da Enzo al 29" }
     ] },
     { id: "gratis", name: "Roma gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Plaza de San Pedro" },
@@ -98,7 +110,7 @@ window.CITY_DATA.roma = {
       { when: "Tarde", ref: "Circo Máximo" },
       { when: "Atardecer", ref: "Jardín de los Naranjos" },
       { when: "Atardecer", ref: "Cerradura de los Caballeros de Malta" },
-      { when: "Noche", ref: "Trastevere" }
+      { when: "De noche", ref: "Trastevere" }
     ] },
     { id: "chicos", name: "Con chicos", icon: "🧒", desc: "Un día pensado para chicos.", steps: [
       { when: "Mañana", ref: "Coliseo" },

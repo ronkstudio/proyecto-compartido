@@ -46,7 +46,7 @@ window.CITY_DATA.salvador = {
       { when: "Tarde", ref: "Elevador Lacerda", note: "Para bajar a la ciudad baja sin riesgos." },
       { when: "Tarde", ref: "Mercado Modelo", note: "Artesanías y recuerdos junto al puerto." },
       { when: "Atardecer", ref: "Farol da Barra", note: "El mejor lugar para ver el atardecer." },
-      { when: "Noche", ref: "Casa do Olodum", note: "Música bahiana para cerrar el día." }
+      { when: "De noche", ref: "Casa do Olodum", note: "Música bahiana para cerrar el día." }
     ] },
     { id: "3-dias", name: "3 días clásicos", icon: "🗓️", desc: "El recorrido completo para una primera visita.", steps: [
       { when: "Día 1 · mañana", ref: "Largo do Pelourinho" },
@@ -59,6 +59,22 @@ window.CITY_DATA.salvador = {
       { when: "Día 3 · mañana", ref: "Praia do Flamengo", note: "Playa de la costa norte." },
       { when: "Día 3 · tarde", ref: "Praia de Itapuã" },
       { when: "Día 3 · tarde", ref: "Lagoa do Abaeté", note: "Laguna rodeada de dunas." }
+    ] },
+    { id: "lluvia", name: "Día de lluvia", icon: "🌧️", desc: "Todo bajo techo.", steps: [
+      { when: "Mañana", ref: "Museu Afro-Brasileiro" },
+      { when: "Mañana", ref: "Casa do Carnaval da Bahia" },
+      { when: "Mediodía", ref: "Mercado Modelo" },
+      { when: "De noche", ref: "Teatro Castro Alves" }
+    ] },
+    { id: "salir-de-noche", name: "Salir de noche", icon: "🌙", desc: "Atardecer, cena y salida.", steps: [
+      { when: "Atardecer", ref: "Farol da Barra" },
+      { when: "De noche", ref: "Yemanjá" },
+      { when: "Trasnoche", ref: "Groove Bar" }
+    ] },
+    { id: "dia-gastronomico", name: "Día gastronómico", icon: "🍽️", desc: "Un día para comer lo más típico.", steps: [
+      { when: "Mañana", ref: "Cafélier" },
+      { when: "Mediodía", ref: "Restaurante Tropicália" },
+      { when: "De noche", ref: "Yemanjá" }
     ] },
     { id: "gratis", name: "Salvador gratis", icon: "💸", desc: "Plazas, playas y miradores sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Largo do Pelourinho" },

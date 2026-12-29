@@ -65,6 +65,17 @@ window.CITY_DATA.sidney = {
       { when: "Mediodía", ref: "Scenic World" },
       { when: "Tarde", ref: "Leura" }
     ] },
+    { id: "salir-de-noche", name: "Salir de noche", icon: "🌙", desc: "Atardecer, cena y salida.", steps: [
+      { when: "Atardecer", ref: "Mrs Macquarie's Chair" },
+      { when: "De noche", ref: "Opera Bar" },
+      { when: "De noche", ref: "Cafe Sydney" },
+      { when: "Trasnoche", ref: "The Baxter Inn" }
+    ] },
+    { id: "dia-gastronomico", name: "Día gastronómico", icon: "🍽️", desc: "Un día para comer lo más típico.", steps: [
+      { when: "Mañana", ref: "Reuben Hills" },
+      { when: "Mediodía", ref: "Sydney Fish Market" },
+      { when: "De noche", ref: "Mr. Wong" }
+    ] },
     { id: "gratis", name: "Sídney gratis", icon: "💸", desc: "Lo mejor sin gastar en entradas.", steps: [
       { when: "Mañana", ref: "Art Gallery of New South Wales" },
       { when: "Mediodía", ref: "Mrs Macquarie's Chair" },
@@ -75,13 +86,13 @@ window.CITY_DATA.sidney = {
       { when: "Mañana", ref: "Australian Museum" },
       { when: "Mediodía", ref: "Queen Victoria Building" },
       { when: "Tarde", ref: "SEA LIFE Sydney Aquarium" },
-      { when: "Noche", ref: "State Theatre" }
+      { when: "De noche", ref: "State Theatre" }
     ] },
     { id: "chicos", name: "Con chicos", icon: "🧒", desc: "Un día pensado para chicos.", steps: [
       { when: "Mañana", ref: "Taronga Zoo Sydney" },
       { when: "Tarde", ref: "Luna Park Sydney" },
       { when: "Tarde", ref: "Darling Quarter Playground" },
-      { when: "Noche", ref: "Pancakes on the Rocks" }
+      { when: "De noche", ref: "Pancakes on the Rocks" }
     ] }
   ],
 
