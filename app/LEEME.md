@@ -24,6 +24,7 @@ La versión publicada está en https://ronkstudio.github.io/proyecto-compartido/
 | `js/globo.js`, `css/globo.css`, `js/vendor/`, `data/globo-continentes.js` | El globo de entrada para elegir destino. La ubicación de cada ciudad va en `GEO` |
 | `js/intro.js`, `css/intro.css` | La intro animada al entrar a cada ciudad y las figuras al tocar la portada |
 | `js/ilustraciones.js` | Las escenas dibujadas que reemplazan la foto de los lugares que no tienen (una por tipo de lugar). Para verlas todas juntas: `zz-ilustraciones.html` (no se publica) |
+| `js/audioguia.js` | Las audioguías (tarjeta #466): lee en voz alta un plan, un día de Mi viaje o una ficha con la voz del teléfono, con pausa, anterior, siguiente y "avanzar sola" con la ubicación |
 | `css/styles.css` | El diseño común (tarjetas, botones, modo oscuro) |
 | `css/temas.css` | Los colores, la letra y el dibujo de portada de cada ciudad |
 | `data/ciudades.js` | La lista de ciudades, con sus archivos y su letra de títulos |
