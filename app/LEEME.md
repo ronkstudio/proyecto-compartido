@@ -25,6 +25,7 @@ La versión publicada está en https://ronkstudio.github.io/proyecto-compartido/
 | `js/intro.js`, `css/intro.css` | La intro animada al entrar a cada ciudad y las figuras al tocar la portada |
 | `js/ilustraciones.js` | Las escenas dibujadas que reemplazan la foto de los lugares que no tienen (una por tipo de lugar). Para verlas todas juntas: `zz-ilustraciones.html` (no se publica) |
 | `js/escapadas.js`, `data/escapadas.js` | "Escapadas cerca tuyo" (tarjeta #464): la pantalla `#/escapadas` y su índice con las escapadas de todas las ciudades. El índice lo arma `herramientas/ciudad/escapadas.js` (también al publicar); no se edita a mano |
+| `js/audioguia.js` | Las audioguías (tarjeta #466): lee en voz alta un plan, un día de Mi viaje o una ficha con la voz del teléfono, con pausa, anterior, siguiente y "avanzar sola" con la ubicación |
 | `css/styles.css` | El diseño común (tarjetas, botones, modo oscuro) |
 | `css/temas.css` | Los colores, la letra y el dibujo de portada de cada ciudad |
 | `data/ciudades.js` | La lista de ciudades, con sus archivos y su letra de títulos |
