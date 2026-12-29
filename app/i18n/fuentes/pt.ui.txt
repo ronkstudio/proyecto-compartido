@@ -1013,3 +1013,32 @@
 1013|Esses votos são de outra viagem
 1014|Minha viagem ficou ordenada por votos
 1015|Apagar os votos dos seus amigos?
+1016|Imprimir
+1017|Imprimir o guia da cidade
+1018|Imprimir guia
+1019|Um documento limpo para imprimir ou salvar como PDF. Na janela de impressão, escolha "Salvar como PDF".
+1020|O que imprimir
+1021|A cidade inteira
+1022|O que incluir
+1023|Roteiros prontos
+1024|Dia a dia
+1025|O roteiro
+1026|Lugares por categoria
+1027|Todos os lugares, não só os destaques
+1028|Frases úteis
+1029|Números de emergência
+1030|Imprimir ou salvar PDF
+1031|Com todos os lugares o documento fica longo: pode ter muitas páginas.
+1032|Guia de viagem
+1033|Guia da cidade
+1034|Impresso em
+1035|Informação orientativa: horários e dias de funcionamento mudam. Confirme antes de ir.
+1036|Você ainda não salvou nada.
+1037|Os lugares fora da cidade ou sem localização não entram no mapa.
+1038|Os números são os da lista. Mapa aproximado, sem ruas: para chegar, use o app de mapas.
+1039|Mapa dos lugares numerados
+1040|Os lugares da sua viagem
+1041|Os lugares do roteiro
+1042|Todos os lugares
+1043|Lugares em destaque
+1044|Voltar ao roteiro

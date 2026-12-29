@@ -1013,3 +1013,32 @@
 1013|Diese Stimmen gehören zu einer anderen Reise
 1014|Meine Reise ist jetzt nach Stimmen sortiert
 1015|Die Stimmen deiner Freunde löschen?
+1016|Drucken
+1017|Stadtführer drucken
+1018|Reiseführer drucken
+1019|Ein übersichtliches Dokument zum Drucken oder Speichern als PDF. Wähle im Druckfenster „Als PDF speichern“.
+1020|Was drucken
+1021|Die ganze Stadt
+1022|Was enthalten sein soll
+1023|Fertige Pläne
+1024|Tag für Tag
+1025|Der Plan
+1026|Orte nach Kategorie
+1027|Alle Orte, nicht nur die Highlights
+1028|Nützliche Sätze
+1029|Notrufnummern
+1030|Drucken oder als PDF speichern
+1031|Mit allen Orten wird das Dokument lang: Es kann viele Seiten haben.
+1032|Reiseführer
+1033|Stadtführer
+1034|Gedruckt am
+1035|Angaben ohne Gewähr: Öffnungszeiten und -tage ändern sich. Bitte vorher prüfen.
+1036|Du hast noch nichts gespeichert.
+1037|Orte außerhalb der Stadt oder ohne Standort sind nicht auf der Karte.
+1038|Die Nummern entsprechen der Liste. Ungefähre Karte ohne Straßen: Für den Weg nutze deine Karten-App.
+1039|Karte der nummerierten Orte
+1040|Die Orte deiner Reise
+1041|Die Orte des Plans
+1042|Alle Orte
+1043|Highlights
+1044|Zurück zum Plan

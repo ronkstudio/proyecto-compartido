@@ -1013,3 +1013,32 @@
 1013|Those votes are for another trip
 1014|My trip is now sorted by votes
 1015|Delete your friends' votes?
+1016|Print
+1017|Print the city guide
+1018|Print guide
+1019|A clean document to print or save as PDF. In the print window choose "Save as PDF".
+1020|What to print
+1021|The whole city
+1022|What to include
+1023|Ready-made plans
+1024|Day by day
+1025|The plan
+1026|Places by category
+1027|All places, not just the highlights
+1028|Useful phrases
+1029|Emergency numbers
+1030|Print or save as PDF
+1031|With all places the document is long: it may have many pages.
+1032|Travel guide
+1033|City guide
+1034|Printed on
+1035|For guidance only: opening hours and days change. Check before you go.
+1036|You haven't saved anything yet.
+1037|Places outside the city or without a location are not on the map.
+1038|The numbers match the list. Approximate map without streets: use your maps app to get there.
+1039|Map of the numbered places
+1040|The places on your trip
+1041|The places in the plan
+1042|All places
+1043|Highlights
+1044|Back to the plan

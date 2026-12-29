@@ -1,0 +1,64 @@
+/* Guía imprimible (tarjeta #463): js/imprimir.js. La hoja es siempre clara, también en modo oscuro. */
+.imp-ctrl { margin-bottom: 16px; }
+.imp-que-sel { display: flex; flex-direction: column; gap: 6px; font-weight: 600; font-size: 14px; margin: 10px 0; max-width: 420px; }
+.imp-que-sel select { border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 10px; padding: 10px; font: inherit; font-weight: 400; }
+.imp-ops { border: 1px solid var(--line); border-radius: 12px; padding: 8px 12px 10px; margin: 0; }
+.imp-ops legend { font-weight: 700; font-size: 14px; padding: 0 4px; }
+.imp-ops label { display: flex; gap: 10px; align-items: flex-start; padding: 5px 0; font-size: 14.5px; cursor: pointer; }
+.imp-ops input { width: 20px; height: 20px; flex: none; margin: 1px 0 0; accent-color: var(--accent); }
+
+.imp-hoja { background: #fff; color: #1d1d1d; border: 1px solid #ddd; border-radius: 12px; padding: 22px 18px; box-shadow: 0 2px 10px rgba(0,0,0,.08); font-size: 14px; line-height: 1.45; color-scheme: light; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.imp-hoja h1, .imp-hoja h2, .imp-hoja h3 { color: #111; }
+.imp-portada { text-align: center; padding: 18px 0 22px; border-bottom: 2px solid #222; margin-bottom: 18px; }
+.imp-kicker { text-transform: uppercase; letter-spacing: .14em; font-size: 12px; color: #666; margin: 0; }
+.imp-portada h1 { font-size: 40px; line-height: 1.1; margin: 6px 0 2px; }
+.imp-pais { color: #555; margin: 0 0 12px; }
+.imp-que { font-size: 19px; font-weight: 700; margin: 0 0 4px; }
+.imp-tag { color: #444; margin: 0 0 10px; }
+.imp-impreso, .imp-aviso { font-size: 12px; color: #666; margin: 4px 0 0; }
+.imp-sec { margin: 0 0 20px; }
+.imp-sec h2 { font-size: 20px; margin: 0 0 8px; padding-bottom: 4px; border-bottom: 1px solid #ccc; }
+.imp-sec h3 { font-size: 15.5px; margin: 14px 0 6px; }
+.imp-fecha { font-weight: 400; color: #666; font-size: 13px; }
+.imp-desc { color: #444; margin: 0 0 6px; }
+.imp-lista { list-style: none; padding: 0; margin: 0; }
+.imp-lugar { display: flex; gap: 10px; align-items: flex-start; padding: 6px 0; border-bottom: 1px dotted #d6d6d6; break-inside: avoid; }
+.imp-lugar > div { min-width: 0; flex: 1; }
+.imp-lugar b { font-size: 14.5px; }
+.imp-n { flex: none; width: 24px; height: 24px; border-radius: 50%; background: var(--c, #555); color: #fff; font-size: 11.5px; font-weight: 700; display: inline-flex; align-items: center; justify-content: center; margin-top: 1px; }
+.imp-sub, .imp-dir { display: block; font-size: 12.5px; color: #555; overflow-wrap: anywhere; }
+.imp-nota-paso { font-style: italic; }
+.imp-cuando { font-size: 12px; color: #6a4b12; background: #f6efe0; border-radius: 6px; padding: 1px 6px; white-space: nowrap; }
+.imp-it { break-inside: avoid; margin-bottom: 10px; }
+.imp-it ol { margin: 0; padding-left: 20px; }
+.imp-it li { margin: 2px 0; }
+.imp-mapa svg { width: 100%; height: auto; display: block; }
+.imp-nota { font-size: 12px; color: #666; margin: 6px 0 0; }
+.imp-frases dl { margin: 0; display: grid; gap: 6px; }
+.imp-frases dl > div { break-inside: avoid; }
+.imp-frases dt { font-weight: 700; }
+.imp-frases dd { margin: 0; color: #555; font-size: 13px; }
+.imp-sos ul { list-style: none; padding: 0; margin: 0; }
+.imp-sos li { padding: 4px 0; border-bottom: 1px dotted #d6d6d6; break-inside: avoid; }
+.imp-sos b { display: inline-block; min-width: 92px; }
+@media (min-width: 720px) {
+  .imp-hoja { padding: 36px 40px; }
+  .imp-lugares .imp-lista, .imp-frases dl { columns: 2; column-gap: 28px; }
+  .imp-frases dl { display: block; }
+  .imp-frases dl > div { margin-bottom: 6px; }
+}
+
+@media print {
+  html, body { background: #fff !important; }
+  .imp-ctrl, .lang-btn, .aviso-fondo { display: none !important; }
+  #view { padding: 0 !important; margin: 0 !important; max-width: none !important; }
+  .imp-hoja { border: 0; box-shadow: none; padding: 0; border-radius: 0; font-size: 11pt; }
+  .imp-portada { min-height: 40vh; display: flex; flex-direction: column; justify-content: center; }
+  .imp-portada h1 { font-size: 44pt; }
+  .imp-mapa, .imp-frases, .imp-sos { break-inside: avoid; }
+  .imp-lugares { break-before: page; }
+  .imp-lugares .imp-lista, .imp-frases dl { columns: 2; column-gap: 24px; }
+  .imp-frases dl { display: block; }
+  .imp-sec h2, .imp-sec h3 { break-after: avoid; }
+  @page { margin: 14mm; }
+}

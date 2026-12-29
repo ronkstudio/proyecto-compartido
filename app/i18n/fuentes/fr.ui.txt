@@ -1013,3 +1013,32 @@
 1013|Ces votes concernent un autre voyage
 1014|Mon voyage est trié par votes
 1015|Effacer les votes de vos amis ?
+1016|Imprimer
+1017|Imprimer le guide de la ville
+1018|Imprimer le guide
+1019|Un document propre à imprimer ou à enregistrer en PDF. Dans la fenêtre d'impression, choisissez « Enregistrer au format PDF ».
+1020|Quoi imprimer
+1021|Toute la ville
+1022|Quoi inclure
+1023|Itinéraires prêts
+1024|Jour par jour
+1025|L'itinéraire
+1026|Lieux par catégorie
+1027|Tous les lieux, pas seulement les incontournables
+1028|Phrases utiles
+1029|Numéros d'urgence
+1030|Imprimer ou enregistrer en PDF
+1031|Avec tous les lieux, le document est long : il peut compter beaucoup de pages.
+1032|Guide de voyage
+1033|Guide de la ville
+1034|Imprimé le
+1035|Informations indicatives : les horaires et jours d'ouverture changent. Vérifiez avant d'y aller.
+1036|Vous n'avez encore rien enregistré.
+1037|Les lieux hors de la ville ou sans emplacement ne figurent pas sur la carte.
+1038|Les numéros sont ceux de la liste. Carte approximative, sans rues : pour y aller, utilisez votre appli de cartes.
+1039|Carte des lieux numérotés
+1040|Les lieux de votre voyage
+1041|Les lieux de l'itinéraire
+1042|Tous les lieux
+1043|Lieux incontournables
+1044|Retour à l'itinéraire

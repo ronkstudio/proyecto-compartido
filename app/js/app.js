@@ -948,6 +948,7 @@
         '<section class="section">' + head("Teléfonos de emergencia", '<a class="link" href="#/info/ayuda">Más ayuda</a>') + sosHtml() + "</section>";
     }
     return '<h1 class="page-title">Info útil</h1><p class="page-sub">Cómo moverte, qué evitar, dónde pedir ayuda y todo lo práctico.</p>' +
+      '<p class="trip-more"><a class="link" href="#/imprimir">🖨️ Imprimir guía de la ciudad</a></p>' +
       '<div class="chips tabs">' + INFO_TABS.map(t => '<a class="chip' + (tab === t[0] ? " on" : "") + '" href="#/info/' + t[0] + '">' + t[1] + "</a>").join("") + "</div>" + body;
   };
 
@@ -956,7 +957,7 @@
     if (!it) return viewHome();
     const ids = it.steps.map(s => slug(s.ref)).filter(x => byId[x]);
     return '<p><a class="link" href="#/">← Inicio</a></p><h1 class="page-title">' + it.icon + " " + esc(it.name) + '</h1><p class="page-sub">' + esc(it.desc) + " Tocá cada parada para ver el detalle.</p>" +
-      '<p class="plan-actions"><button class="btn primary" data-additin="' + esc(it.id) + '">♥ Guardar todo en Mi viaje</button>' +
+      '<p class="plan-actions"><button class="btn primary" data-additin="' + esc(it.id) + '">♥ Guardar todo en Mi viaje</button><a class="btn" href="#/imprimir/' + esc(it.id) + '">🖨️ Imprimir</a>' +
       (window.AUDIOGUIA ? '<button class="btn" data-audio-it="' + esc(it.id) + '">🔊 Escuchar</button>' : "") + '</p><ol class="steps">' +  // audioguía: js/audioguia.js (tarjeta #466)
       it.steps.map(s => {
         const p = byId[slug(s.ref)];
@@ -992,7 +993,7 @@
     }
     const days = nDays();
     html += '<p class="trip-main"><a class="btn primary" href="#/armar">✨ Armar automático</a><button class="btn" data-shareplan>Compartir</button><a class="btn gr-ir" href="#/grupo">👥 Compartir con amigos</a></p>' +
-      '<p class="trip-more"><button class="link" data-addday>＋ Agregar un día</button><button class="link" data-print>Imprimir / PDF</button><a class="link" href="#/pasaporte">🛂 Pasaporte</a><button class="link danger" data-clearplan>Vaciar</button></p>' +
+      '<p class="trip-more"><button class="link" data-addday>＋ Agregar un día</button><a class="link" href="#/imprimir/viaje">🖨️ Imprimir / PDF</a><a class="link" href="#/pasaporte">🛂 Pasaporte</a><button class="link danger" data-clearplan>Vaciar</button></p>' +
       '<label class="trip-date"><span>¿Qué día llegás?</span><input type="date" id="trip-start" value="' + esc(prefs.start) + '"></label>' +
       '<p class="hint" style="margin-top:6px">' + (prefs.start ? "Te avisamos en rojo si un lugar suele cerrar el día que lo agendaste." : "Con la fecha te avisamos si algún lugar cierra el día que lo agendaste.") + "</p>" +
       (prefs.people ? '<p class="trip-people"><b>' + prefs.people + "</b> <span>" + (prefs.people === 1 ? "persona" : "personas") + "</span>" + groupTips(prefs.people).map(s => '<span class="tg">💡 ' + s + "</span>").join("") + "</p>" : "");
@@ -1341,7 +1342,7 @@
   const scrolls = {};
   const parse = h => { const p = (h || "").replace(/^#\/?/, "").split("/").map(decodeURIComponent); return { name: p[0] || "inicio", arg: p[1] }; };
   const route = () => parse(rendered);
-  const NAV = { barrios: "explorar", itinerario: "inicio", armar: "viaje", guardados: "viaje", pasaporte: "viaje", moverse: "info", consejos: "info", grupo: "viaje", votos: "viaje" };
+  const NAV = { barrios: "explorar", itinerario: "inicio", armar: "viaje", guardados: "viaje", pasaporte: "viaje", moverse: "info", consejos: "info", grupo: "viaje", votos: "viaje", imprimir: "info" };
   const renderView = h => {
     const r = parse(h);
     destroyMap();
@@ -1396,7 +1397,7 @@
   /* Pantallas que viven en su propio archivo (js/grupo.js, tarjeta #462): app.js les pasa lo que necesitan. */
   const VISTAS = window.GUIA_VISTAS || {};
   const API = {
-    city, CITY_ID, byId, places, cats, esc, attr, store, toast, priceHtml,
+    city, CITY_ID, byId, places, cats, esc, attr, store, toast, priceHtml, LOC, slug, dayDate,   // LOC, slug y dayDate: js/imprimir.js (tarjeta #463)
     get plan() { return plan; },
     setPlan: p => { plan = p; savePlan(); rerender(); },
     copyText: (t, m) => copyText(t, m), rerender: () => rerender(), go: (h, f) => go(h, f)
@@ -1432,7 +1433,7 @@
      donde está lo importante para no tener problemas. Sale una sola vez por celular; se cierra con el botón, la X, tocando afuera o con Escape. */
   const AVISO_KEY = porCiudad("guia.avisoInfo");
   const mostrarAviso = () => {
-    if (store.get(AVISO_KEY, 0) || /^#\/(info|grupo|votos)/.test(location.hash)) return;
+    if (store.get(AVISO_KEY, 0) || /^#\/(info|grupo|votos|imprimir)/.test(location.hash)) return;
     const w = document.createElement("div");
     w.className = "aviso-fondo";
     w.innerHTML = '<div class="aviso" role="dialog" aria-modal="true" aria-labelledby="aviso-t">' +

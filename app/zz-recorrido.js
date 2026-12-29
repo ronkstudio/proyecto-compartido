@@ -57,7 +57,7 @@
     const id = ciudad(), city = window.CITY_DATA[id];
     const ids = new Set(city.places.map(p => slug(p.name)));
     const its = new Set((city.itineraries || []).map(i => i.id));
-    const lista = ["#/", "#/explorar", "#/mapa", "#/barrios", "#/viaje", "#/armar", "#/pasaporte", "#/grupo"]
+    const lista = ["#/", "#/explorar", "#/mapa", "#/barrios", "#/viaje", "#/armar", "#/pasaporte", "#/grupo", "#/imprimir", "#/imprimir/viaje"]
       .concat(TABS.map(t => "#/info/" + t)).concat([...its].map(i => "#/itinerario/" + i));
     for (const h of lista) { await ir(h, o.pausa + 150); revisar(h, ids, its); }
     if (o.lugares) for (const p of ids) { await ir("#/lugar/" + p, o.pausa); revisar("#/lugar/" + p, ids, its); }
