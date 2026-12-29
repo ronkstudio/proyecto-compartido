@@ -942,3 +942,58 @@
 942|Parades and races with street closures today
 943|Streets closed
 944|Rain is expected: see the indoor plan →
+945|Share with friends
+946|Group trip
+947|Send your trip to your friends: each one marks 👍 or 👎 on the places and sends you back a link with their votes. No accounts: nothing is stored outside the phones.
+948|Add places to My trip and then share them with your friends.
+949|1. Share your trip
+950|Your nickname (optional)
+951|For example, Caro
+952|Copy link
+953|The link only carries your places and the days. If you change the trip, send the link again.
+954|2. Add the votes you received
+955|If you opened a friend's link and it wasn't added, paste it here (you can paste several at once).
+956|Paste your friends' links here
+957|Add votes
+958|Voted:
+959|No nickname
+960|3. How they voted
+961|Show in trip order
+962|Sort by votes
+963|You haven't added any votes yet.
+964|Votes
+965|In favor
+966|Against
+967|Sort My trip by votes
+968|Delete votes
+969|"Sort My trip by votes" puts the most voted places first within each day.
+970|This link doesn't work
+971|It may have been cut off when copied. Ask the person who sent it to send it again.
+972|This trip is for another city
+973|Open the trip
+974|Someone shared a trip with you
+975|Trip by
+976|Mark 👍 on what you'd like to do and 👎 on what you wouldn't. At the end, send your votes with the button below.
+977|Some places in the trip are no longer in the guide and are not shown.
+978|This trip has no places
+979|I like it
+980|I don't like it
+981|Send your votes
+982|Places voted:
+983|So they know who voted
+984|Send my votes
+985|A link with your votes is created: send it to whoever shared the trip with you. Your nickname isn't saved on this phone.
+986|Votes added
+987|These votes are for a trip to another city
+988|These votes aren't for your trip on this phone
+989|Open the link in the browser where you planned the trip, or copy it and paste it in My trip → Group trip.
+990|Go to Group trip
+991|My votes
+992|My votes for your trip
+993|Can you help me choose? Vote on the places in my trip.
+994|Link copied
+995|We didn't find any vote links
+996|Some votes were added; others were for another trip
+997|Those votes are for another trip
+998|My trip is now sorted by votes
+999|Delete your friends' votes?

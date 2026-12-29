@@ -942,3 +942,58 @@
 942|Parate e gare con strade chiuse oggi
 943|Strade chiuse
 944|È prevista pioggia: guarda il piano al coperto →
+945|Condividi con gli amici
+946|Viaggio di gruppo
+947|Manda il tuo viaggio agli amici: ognuno segna 👍 o 👎 sui luoghi e ti rimanda un link con i suoi voti. Senza account: non si salva nulla fuori dai telefoni.
+948|Aggiungi luoghi a Il mio viaggio e poi condividili con gli amici.
+949|1. Condividi il tuo viaggio
+950|Il tuo soprannome (facoltativo)
+951|Per esempio, Caro
+952|Copia link
+953|Il link contiene solo i tuoi luoghi e i giorni. Se cambi il viaggio, rimanda il link.
+954|2. Aggiungi i voti che ti hanno mandato
+955|Se hai aperto il link di un amico e non è stato aggiunto, incollalo qui (puoi incollarne più di uno).
+956|Incolla qui i link dei tuoi amici
+957|Aggiungi voti
+958|Hanno votato:
+959|Senza soprannome
+960|3. Come hanno votato
+961|Vedi nell'ordine del viaggio
+962|Ordina per voti
+963|Non hai ancora aggiunto voti.
+964|Voti
+965|A favore
+966|Contro
+967|Ordina Il mio viaggio per voti
+968|Cancella voti
+969|"Ordina Il mio viaggio per voti" mette per primi, in ogni giorno, i luoghi più votati.
+970|Questo link non funziona
+971|Forse si è interrotto durante la copia. Chiedi a chi te l'ha mandato di rimandarlo.
+972|Questo viaggio è di un'altra città
+973|Apri il viaggio
+974|Ti hanno condiviso un viaggio
+975|Viaggio di
+976|Segna 👍 su ciò che ti piacerebbe fare e 👎 su ciò che no. Alla fine, manda i tuoi voti con il pulsante qui sotto.
+977|Alcuni luoghi del viaggio non sono più nella guida e non vengono mostrati.
+978|Questo viaggio non ha luoghi
+979|Mi piace
+980|Non mi piace
+981|Manda i tuoi voti
+982|Luoghi votati:
+983|Così sanno chi ha votato
+984|Manda i miei voti
+985|Si crea un link con i tuoi voti: mandalo a chi ti ha passato il viaggio. Il tuo soprannome non viene salvato su questo telefono.
+986|Voti aggiunti
+987|Questi voti sono di un viaggio in un'altra città
+988|Questi voti non sono del tuo viaggio su questo telefono
+989|Apri il link nel browser dove hai creato il viaggio, oppure copialo e incollalo in Il mio viaggio → Viaggio di gruppo.
+990|Vai a Viaggio di gruppo
+991|I miei voti
+992|I miei voti per il tuo viaggio
+993|Mi aiuti a scegliere? Vota i luoghi del mio viaggio.
+994|Link copiato
+995|Non abbiamo trovato link di voti
+996|Alcuni voti sono stati aggiunti; altri erano di un altro viaggio
+997|Quei voti sono di un altro viaggio
+998|Il mio viaggio è ordinato per voti
+999|Cancellare i voti dei tuoi amici?

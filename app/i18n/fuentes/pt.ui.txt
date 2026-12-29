@@ -942,3 +942,58 @@
 942|Desfiles e corridas com ruas fechadas hoje
 943|Ruas fechadas
 944|Previsão de chuva: veja o roteiro em lugares cobertos →
+945|Compartilhar com amigos
+946|Viagem em grupo
+947|Mande sua viagem para seus amigos: cada um marca 👍 ou 👎 nos lugares e devolve um link com os votos. Sem contas: nada fica guardado fora dos celulares.
+948|Adicione lugares em Minha viagem e depois compartilhe com seus amigos.
+949|1. Compartilhe sua viagem
+950|Seu apelido (opcional)
+951|Por exemplo, Caro
+952|Copiar link
+953|O link leva só seus lugares e os dias. Se mudar a viagem, mande o link de novo.
+954|2. Some os votos que te mandaram
+955|Se você abriu o link de um amigo e ele não foi somado, cole aqui (dá para colar vários juntos).
+956|Cole aqui os links dos seus amigos
+957|Somar votos
+958|Votaram:
+959|Sem apelido
+960|3. Como votaram
+961|Ver na ordem da viagem
+962|Ordenar por votos
+963|Você ainda não somou votos.
+964|Votos
+965|A favor
+966|Contra
+967|Ordenar Minha viagem por votos
+968|Apagar votos
+969|"Ordenar Minha viagem por votos" coloca primeiro, em cada dia, os lugares mais votados.
+970|Este link não funciona
+971|Pode ter sido cortado ao copiar. Peça para quem mandou enviar de novo.
+972|Esta viagem é de outra cidade
+973|Abrir a viagem
+974|Compartilharam uma viagem com você
+975|Viagem de
+976|Marque 👍 no que você gostaria de fazer e 👎 no que não. No final, mande seus votos com o botão abaixo.
+977|Alguns lugares da viagem já não estão no guia e não aparecem.
+978|Esta viagem não tem lugares
+979|Gostei
+980|Não gostei
+981|Mande seus votos
+982|Lugares votados:
+983|Para saberem quem votou
+984|Mandar meus votos
+985|É criado um link com seus votos: mande para quem te passou a viagem. Seu apelido não fica salvo neste celular.
+986|Votos somados
+987|Estes votos são de uma viagem de outra cidade
+988|Estes votos não são da sua viagem neste celular
+989|Abra o link no navegador onde montou a viagem, ou copie e cole em Minha viagem → Viagem em grupo.
+990|Ir para Viagem em grupo
+991|Meus votos
+992|Meus votos para sua viagem
+993|Me ajuda a escolher? Vote nos lugares da minha viagem.
+994|Link copiado
+995|Não encontramos links de votos
+996|Alguns votos foram somados; outros eram de outra viagem
+997|Esses votos são de outra viagem
+998|Minha viagem ficou ordenada por votos
+999|Apagar os votos dos seus amigos?
