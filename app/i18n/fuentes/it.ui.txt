@@ -942,3 +942,19 @@
 942|Parate e gare con strade chiuse oggi
 943|Strade chiuse
 944|È prevista pioggia: guarda il piano al coperto →
+945|Ascolta
+946|Audioguida
+947|Tappa
+948|Tappa precedente
+949|Tappa successiva
+950|Pausa
+951|Riprendi
+952|Chiudi l'audioguida
+953|Vai avanti da sola all'arrivo a ogni tappa
+954|Impossibile leggere ad alta voce. Riprova.
+955|Fine del percorso. Buon divertimento!
+956|Quando arrivi alla prossima tappa, continuo da sola.
+957|Tocca ⏭ quando arrivi alla prossima tappa.
+958|Per andare avanti da sola usiamo la tua posizione. Non viene salvata.
+959|Senza permesso di posizione: vai avanti con ⏭.
+960|Il telefono non ha una voce in questa lingua: potrebbe usarne un'altra.
