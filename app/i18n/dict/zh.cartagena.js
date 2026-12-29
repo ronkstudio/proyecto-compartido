@@ -138,7 +138,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Bocagrande y las playas": "博卡格兰德与海滩",
 "Festival Internacional de Música": "国际音乐节",
 "Música clásica en teatros, iglesias y plazas de la ciudad vieja.": "在老城的剧院、教堂和广场上演的古典音乐。",
-"Hay Festival": "Hay Festival文学节",
 "Charlas y lecturas con escritores de todo el mundo.": "与世界各地作家的座谈和朗读会。",
 "Fiestas de la Candelaria": "圣烛节庆典",
 "Procesiones y subida al cerro de la Popa en honor a la patrona.": "为纪念主保圣人而举行的游行和登波帕山活动。",

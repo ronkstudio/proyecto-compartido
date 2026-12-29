@@ -183,7 +183,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Virada Cultural": "ヴィラーダ・クルトゥラル",
 "Una maratón cultural gratuita de 24 horas, sobre todo en el centro histórico.": "24時間の無料文化マラソン。主に歴史地区で開催されます。",
 "Mayo o junio, en el feriado de Corpus Christi": "5月または6月、聖体祭の祝日",
-"Parada del Orgullo": "プライド・パレード",
 "Una de las más grandes del mundo, sobre la Avenida Paulista.": "世界最大級のパレードの一つで、アベニーダ・パウリスタで行われます。",
 "Festival do Japão": "フェスティバル・ド・ジャポン",
 "El mayor evento de la comunidad japonesa de la ciudad: comida, tiendas y espectáculos.": "市内の日系コミュニティ最大のイベント：食べ物、お店、ショーが楽しめます。",

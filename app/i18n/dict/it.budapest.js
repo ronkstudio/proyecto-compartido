@@ -166,7 +166,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Fin de julio o principio de agosto": "Fine luglio o inizio agosto",
 "Gran Premio de Hungría": "Gran Premio d'Ungheria",
 "La Fórmula 1 en el circuito de Hungaroring, cerca de la ciudad.": "La Formula 1 sul circuito dell'Hungaroring, vicino alla città.",
-"Festival Sziget": "Sziget Festival",
 "Uno de los grandes festivales de música de Europa, en una isla del Danubio.": "Uno dei grandi festival musicali d'Europa, su un'isola del Danubio.",
 "20 de agosto": "20 agosto",
 "Día de San Esteban": "Festa di Santo Stefano",

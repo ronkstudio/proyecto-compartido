@@ -193,7 +193,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Centro y Tres Fronteras": "中心街と三国国境",
 "Es temporada alta, con calor, humedad y tormentas fuertes. Conviene reservar con anticipación y salir temprano al Parque Nacional.": "ハイシーズンで、暑く蒸し、激しい嵐もあります。早めに予約し、国立公園へは早い時間に出かけるのがおすすめです。",
 "Feriado nacional con la ciudad llena de visitantes: reservá hotel y excursiones con tiempo.": "祝日で街は観光客でいっぱいです。ホテルとツアーは早めに予約しましょう。",
-"Vacaciones de invierno": "冬休み",
 "Es temporada alta por las vacaciones escolares de Argentina y de Brasil: más gente en el Parque y precios más altos.": "アルゼンチンとブラジルの学校休暇でハイシーズンです。公園は混み合い、料金も高めになります。",
 "Feriado nacional, en plena temporada de vacaciones de invierno.": "祝日で、冬休みシーズンの真っ最中です。",
 "Kiosco y despensa": "キオスクと小さな商店",

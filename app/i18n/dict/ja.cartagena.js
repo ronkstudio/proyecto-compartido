@@ -138,7 +138,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Bocagrande y las playas": "ボカグランデとビーチ",
 "Festival Internacional de Música": "国際音楽祭",
 "Música clásica en teatros, iglesias y plazas de la ciudad vieja.": "旧市街の劇場、教会、広場で開かれるクラシック音楽。",
-"Hay Festival": "ヘイ・フェスティバル",
 "Charlas y lecturas con escritores de todo el mundo.": "世界中の作家によるトークと朗読会。",
 "Fiestas de la Candelaria": "カンデラリア祭",
 "Procesiones y subida al cerro de la Popa en honor a la patrona.": "守護聖人をたたえる行列とラ・ポパの丘への登拝。",

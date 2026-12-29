@@ -184,7 +184,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Centro y Lagoa": "市中心与潟湖",
 "Sur y norte de la isla": "岛的南部和北部",
 "Pleno verano: las playas, los bares y los colectivos van llenos y los hospedajes suben de precio. Conviene reservar con mucha anticipación.": "盛夏:海滩、酒吧和公交车都挤满了人,住宿价格上涨。最好提前很久预订。",
-"Fin de año en la playa": "海滩跨年",
 "Se recibe el año en las playas, con shows y fuegos artificiales, sobre todo en Jurerê y Canasvieiras.": "人们在海滩迎接新年,有演出和烟花,尤其是在茹雷雷和卡纳斯维艾拉斯。",
 "Bailes y bloques en el Centro y en las playas, con mucha gente de paso.": "市中心和海滩有舞会和街头巡游,过往游客很多。",
 "Fiesta de la Ostra": "生蚝节",

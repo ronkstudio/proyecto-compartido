@@ -21,3 +21,9 @@ Leídas el 4/12/2026.
 - Baile de la Ópera, Wiener Festwochen, Donauinselfest, Viennale y Concierto de Año Nuevo: Wikipedia.
 - Maratón: https://www.vienna-marathon.com/
 - Cine en la Rathausplatz y mercados de Navidad: Wikivoyage: Vienna.
+
+## Clima mes por mes (tarjeta #459)
+
+- Temperatura máxima y mínima promedio y lluvia de cada mes (pantalla "¿Cuándo conviene ir?", `app/data/clima.js`): tabla "Climate" de la Wikipedia en inglés, https://en.wikipedia.org/wiki/Vienna (estación: Vienna (Innere Stadt), 1991–2020 normals, extremes 1775–present). Bajado el 29/12/2026 con `herramientas/ciudad/clima.pl`.
+- Meses con más o menos gente y mejores meses: lo que ya dice Info de esta ciudad ("Clima y cuándo venir"), con las fuentes de este archivo.
+- Fiestas de cada mes: el calendario de la ciudad (`events` de `app/data/viena-extra.js`).

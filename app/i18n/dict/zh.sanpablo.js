@@ -183,7 +183,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Virada Cultural": "文化通宵节（Virada Cultural）",
 "Una maratón cultural gratuita de 24 horas, sobre todo en el centro histórico.": "为期24小时的免费文化马拉松，主要在历史中心举行。",
 "Mayo o junio, en el feriado de Corpus Christi": "5月或6月，圣体节假日期间",
-"Parada del Orgullo": "骄傲游行",
 "Una de las más grandes del mundo, sobre la Avenida Paulista.": "世界上规模最大的游行之一，沿Avenida Paulista举行。",
 "Festival do Japão": "日本节（Festival do Japão）",
 "El mayor evento de la comunidad japonesa de la ciudad: comida, tiendas y espectáculos.": "这座城市日本人社区最大的活动：美食、商店和表演。",

@@ -1064,3 +1064,44 @@
 1064|Sudeste Asiático
 1065|Bangkok, Kuala Lumpur e Singapura: templos, mercados de comida e arranha-céus.
 1066|Também há ônibus, de cerca de 5 h.
+1067|Quando vale a pena ir?
+1068|Clima, temporada e festas, mês a mês
+1069|Para onde ir em cada mês?
+1070|As cidades com o melhor clima naquele mês
+1071|Quando vale a pena ir? Clima e temporada mês a mês
+1072|Ainda não temos o clima desta cidade
+1073|O clima de cada mês (médias de muitos anos), quando há mais gente e as grandes festas. O tempo de um ano específico pode ser diferente.
+1074|Melhores meses
+1075|Boa época
+1076|Mais movimento
+1077|Menos movimento
+1078|Frio
+1079|Fresco
+1080|Ameno
+1081|Quente
+1082|Calor
+1083|Muito calor
+1084|Pouca chuva
+1085|Alguma chuva
+1086|Bastante chuva
+1087|Muita chuva
+1088|Temperatura agradável
+1089|Faz frio
+1090|Faz calor
+1091|Chove bastante
+1092|Mês a mês
+1093|Ver todas as cidades
+1094|As cidades do guia, da que tem o melhor clima naquele mês à que tem o pior: temperatura para caminhar, pouca chuva, temporada e festas.
+1095|Mês
+1096|janeiro
+1097|fevereiro
+1098|março
+1099|abril
+1100|maio
+1101|junho
+1102|julho
+1103|agosto
+1104|setembro
+1105|outubro
+1106|novembro
+1107|dezembro

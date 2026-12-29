@@ -1064,3 +1064,44 @@
 1064|Asie du Sud-Est
 1065|Bangkok, Kuala Lumpur et Singapour : temples, marchés de rue et gratte-ciel.
 1066|Il y a aussi des cars, environ 5 h.
+1067|Quand partir ?
+1068|Climat, saison et fêtes, mois par mois
+1069|Où partir chaque mois ?
+1070|Les villes au meilleur climat ce mois-là
+1071|Quand partir ? Climat et saison mois par mois
+1072|Nous n'avons pas encore le climat de cette ville
+1073|Le climat de chaque mois (moyennes sur de nombreuses années), les périodes d'affluence et les grandes fêtes. Une année donnée peut être différente.
+1074|Meilleurs mois
+1075|Bonne période
+1076|Plus de monde
+1077|Moins de monde
+1078|Froid
+1079|Frais
+1080|Doux
+1081|Chaud
+1082|Très chaud
+1083|Canicule
+1084|Peu de pluie
+1085|Un peu de pluie
+1086|Assez pluvieux
+1087|Très pluvieux
+1088|Température agréable
+1089|Il fait froid
+1090|Il fait chaud
+1091|Il pleut pas mal
+1092|Mois par mois
+1093|Voir toutes les villes
+1094|Les villes du guide, de celle qui a le meilleur climat ce mois-là à celle qui a le moins bon : température pour marcher, peu de pluie, saison et fêtes.
+1095|Mois
+1096|janvier
+1097|février
+1098|mars
+1099|avril
+1100|mai
+1101|juin
+1102|juillet
+1103|août
+1104|septembre
+1105|octobre
+1106|novembre
+1107|décembre

@@ -193,7 +193,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Centro y Tres Fronteras": "Centro und Tres Fronteras",
 "Es temporada alta, con calor, humedad y tormentas fuertes. Conviene reservar con anticipación y salir temprano al Parque Nacional.": "Es ist Hochsaison, mit Hitze, Schwüle und heftigen Gewittern. Am besten früh buchen und früh zum Nationalpark aufbrechen.",
 "Feriado nacional con la ciudad llena de visitantes: reservá hotel y excursiones con tiempo.": "Nationalfeiertag, die Stadt ist voller Besucher: Buche Hotel und Ausflüge rechtzeitig.",
-"Vacaciones de invierno": "Winterferien",
 "Es temporada alta por las vacaciones escolares de Argentina y de Brasil: más gente en el Parque y precios más altos.": "Wegen der Schulferien in Argentinien und Brasilien ist Hochsaison: mehr Leute im Park und höhere Preise.",
 "Feriado nacional, en plena temporada de vacaciones de invierno.": "Nationalfeiertag, mitten in der Winterferienzeit.",
 "Kiosco y despensa": "Kiosk und Tante-Emma-Laden",

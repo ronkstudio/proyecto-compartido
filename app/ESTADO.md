@@ -8,6 +8,7 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 
 ## Últimos cambios
 
+- 29/12 · #459 · ¿Cuándo conviene ir?: en cada ciudad, mes por mes, temperatura máxima y mínima promedio, lluvia, si hay más o menos gente, los mejores meses y las fiestas grandes (clima de la Wikipedia en inglés, 50 ciudades). Y "¿Adónde ir en <mes>?", que ordena las ciudades por el clima de ese mes. Desde Inicio y desde Info → Calendario.
 - 29/12 · #458 · Viajes de varias ciudades: 12 recorridos armados (Argentina, Río de la Plata, Brasil, Perú, México, Nueva York y Florida, Europa clásica, Italia, Lisboa-Madrid-Barcelona, Europa central, Japón y Sudeste asiático) con días por ciudad, cómo ir de una a otra y botón para abrir cada ciudad. Se entra desde Inicio → "Planeá tu próximo viaje".
 - 29/12 · #462 · Viaje en grupo sin cuentas: en Mi viaje, "Compartir con amigos" arma un enlace con el viaje; cada amigo marca 👍/👎 y devuelve su enlace, y el dueño ve los votos y puede ordenar por votos. Solo un apodo opcional, nada se guarda fuera de los celulares (js/grupo.js).
 - 29/12 · #466 · Audioguías: botón "Escuchar" en los planes armados, en cada día de Mi viaje y en la ficha de cada lugar. El teléfono lee parada por parada con su propia voz, en el idioma elegido; tiene pausa, anterior y siguiente, y puede avanzar sola al llegar a la próxima parada si se da permiso de ubicación.
@@ -17,7 +18,6 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 - 28/12 · #452 · Lisboa: la embajada de Uruguay (Rua Marquês de Fronteira 111) ya no está marcada como aproximada; su punto sale de OpenStreetMap y estaba corrido unos 300 m.
 - 28/12 · #48 · Plan "Día gastronómico" en 48 ciudades: café o desayuno, mercado o almuerzo clásico, algo dulce y cena típica, con lugares de la guía. No va en Dubái ni en Punta Cana, donde la lista de comida es floja.
 - 28/12 · #418 · Fotos: 697 más en 31 ciudades, elegidas una por una en Wikimedia Commons (de 4.512 a 5.209 lugares con foto). En la tabla de abajo, "Faltan fotos de N lugares" dice cuántos siguen sin foto. La búsqueda sigue en las ciudades que faltan.
-- 28/12 · #448 · Mapa: 16 lugares de San Pablo que no tenían punto ahora lo tienen (locales, escapadas y el Allianz Parque). En esta lista se borra lo que ya estaba hecho: Isla Saona tiene punto y las 6 ciudades que figuraban sin estaciones de metro ya las tienen.
 
 ## Decidido
 
@@ -108,7 +108,7 @@ La cantidad de lugares se contó el 19/11/2026 desde `data/` (lista `places` de 
 - **Mi viaje:** lugares por día, orden por cercanía, ruta en Google Maps, compartir e imprimir, pronóstico, avisos de cierre, armado automático y perfil de viaje (dieta, presupuesto, chicos). El orden se cambia con flechas.
 - **Info:** Recién llegado, moverse (con alquiler de auto), seguridad, ayuda, info práctica, tu vuelo (check-in), apps útiles, calendario y frases.
 - **Pasaporte** con sellos por ciudad; **botón SOS** arriba, en todas las pantallas.
-- **Planeá tu próximo viaje** (Inicio): viajes de varias ciudades, con días por ciudad y traslados (`data/rutas.js`, `js/viajes.js`; tarjeta #458).
+- **Planeá tu próximo viaje** (Inicio): viajes de varias ciudades, con días por ciudad y traslados (tarjeta #458); "¿Cuándo conviene ir?", el clima, la temporada y las fiestas de la ciudad mes por mes, y "¿Adónde ir en cada mes?" (tarjeta #459). Datos en `data/rutas.js` y `data/clima.js`; pantallas en `js/viajes.js`.
 - **Idiomas:** 8, con el traductor de `i18n/traductor.js` y diccionarios separados por ciudad (`i18n/dict/`). Los nombres de lugares, calles y barrios quedan en el idioma local a propósito.
 - **Sin internet:** listas y textos funcionan; el mapa y las fotos necesitan conexión. Se actualiza sola cuando hay versión nueva.
 

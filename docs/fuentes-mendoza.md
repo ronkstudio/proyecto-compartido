@@ -10,3 +10,9 @@ Leídas el 23/12/2026.
 - Calendario: la Fiesta Nacional de la Vendimia figura en Wikivoyage; los feriados nacionales son los habituales del país (no se consultó un calendario oficial).
 - Niveles de precio: estimados por tipo de lugar; no se guardan montos.
 - Sacados por no poder confirmarlos: Malbec Symphony Wine Tours, Bodega Argentia, Potrerillos Explorer, Sofía resto-bar (solo figuraban en Wikivoyage) y Casa de Fader, Las Leñas, Posada Borravino (sin ubicación).
+
+## Clima mes por mes (tarjeta #459)
+
+- Temperatura máxima y mínima promedio y lluvia de cada mes (pantalla "¿Cuándo conviene ir?", `app/data/clima.js`): tabla "Climate" de la Wikipedia en inglés, https://en.wikipedia.org/wiki/Mendoza,_Argentina (estación: Mendoza Airport, Argentina (1991–2020, extremes 1949–present)). Bajado el 29/12/2026 con `herramientas/ciudad/clima.pl`.
+- Meses con más o menos gente y mejores meses: lo que ya dice Info de esta ciudad ("Clima y cuándo venir"), con las fuentes de este archivo.
+- Fiestas de cada mes: el calendario de la ciudad (`events` de `app/data/mendoza-extra.js`).

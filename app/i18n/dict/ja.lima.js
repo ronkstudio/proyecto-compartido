@@ -130,7 +130,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Muestra de cine latinoamericano en varias salas.": "複数の映画館で開かれるラテンアメリカ映画の上映会。",
 "Santa Rosa de Lima": "リマの聖ロサ",
 "Muchos fieles visitan su santuario en el centro.": "多くの信者が中心部にある聖ロサの聖堂を訪れます。",
-"Señor de los Milagros": "奇跡の主の祭り",
 "Procesiones multitudinarias, con fieles vestidos de morado. Hay calles cortadas.": "紫の衣装の信者による大行列。一部の道路は通行止めになります。",
 "Día de la Canción Criolla": "クリオーリョ音楽の日",
 "Música criolla y afroperuana en peñas y plazas.": "ペーニャや広場でクリオーリョ音楽とアフロペルー音楽が楽しめます。",

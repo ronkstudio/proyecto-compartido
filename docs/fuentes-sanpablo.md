@@ -37,3 +37,9 @@ Todas leídas el 8/12/2026. Ningún texto visible las nombra.
 - Paracaidismo en Boituva: https://saopaulosecreto.com/skydiving-paraquedismo-em-sao-paulo/
 - Teatro Oficina: https://en.wikipedia.org/wiki/Teatro_Oficina ; https://catracalivre.com.br/gira/espetaculo-7-gatinhos-teatro-oficina-uzyna-uzona-sp/
 - Coordenadas: Nominatim (OpenStreetMap), consultas del 15/12/2026; Teatro Oficina coincide con Wikipedia (-23.55500, -46.64126).
+
+## Clima mes por mes (tarjeta #459)
+
+- Temperatura máxima y mínima promedio y lluvia de cada mes (pantalla "¿Cuándo conviene ir?", `app/data/clima.js`): tabla "Climate" de la Wikipedia en inglés, https://en.wikipedia.org/wiki/São_Paulo (estación: São Paulo (Mirante de Santana)). Bajado el 29/12/2026 con `herramientas/ciudad/clima.pl`.
+- Meses con más o menos gente y mejores meses: lo que ya dice Info de esta ciudad ("Clima y cuándo venir"), con las fuentes de este archivo.
+- Fiestas de cada mes: el calendario de la ciudad (`events` de `app/data/sanpablo-extra.js`).

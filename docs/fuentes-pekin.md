@@ -142,3 +142,9 @@ Primeros 30 lugares de la lista (comer), buscados en OpenStreetMap cerca de su u
 - **Lost Heaven** (comer, Qianmen y Templo del Cielo): sacado el 7/12/2026, el local de Pekín ya había cerrado antes de junio de 2020: SmartShanghai (5/6/2020) lo nombra entre los locales que el grupo ya había cerrado. Su web y OpenStreetMap todavía lo muestran, pero la web también sigue mostrando locales de Shanghái que cerraron. [fuente](https://www.smartshanghai.com/wire/dining/lost-heaven-closing-julu-lu-silk-road-restaurant-moving-lost-bakery)
 - **Jing Yaa Tang** (comer, Sanlitun): sacado el 7/12/2026, era el restaurante chino del hotel The Opposite House, que cerró con sus restaurantes el 30/6/2024 para convertirse en un centro comercial, según Jiemian (8/4/2024). La web del hotel ya no existe. [fuente](https://m.jiemian.com/article/11015804.html)
 - **The Opposite House** (dormir, Sanlitun): sacado el 8/12/2026, el hotel cerró el 30/6/2024 y Taikoo Li Sanlitun lo convierte en un espacio de tiendas, según Jiemian (8/4/2024). Se sacaron también su foto y su ubicación. [fuente](https://m.jiemian.com/article/11015804.html)
+
+## Clima mes por mes (tarjeta #459)
+
+- Temperatura máxima y mínima promedio y lluvia de cada mes (pantalla "¿Cuándo conviene ir?", `app/data/clima.js`): tabla "Climate" de la Wikipedia en inglés, https://en.wikipedia.org/wiki/Beijing (estación: Beijing (Haidian, Beijing)). Bajado el 29/12/2026 con `herramientas/ciudad/clima.pl`.
+- Meses con más o menos gente y mejores meses: lo que ya dice Info de esta ciudad ("Clima y cuándo venir"), con las fuentes de este archivo.
+- Fiestas de cada mes: el calendario de la ciudad (`events` de `app/data/pekin-extra.js`).

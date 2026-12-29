@@ -258,7 +258,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El festival de cine independiente de la ciudad.": "O festival de cinema independente da cidade.",
 "Todo junio": "Todo o mês de junho",
 "Arraiais en los barrios con sardinas asadas, música y guirnaldas. La gran noche es la de San Antonio, del 12 al 13 de junio, con las marchas populares por la Avenida da Liberdade.": "Arraiais nos bairros com sardinhas assadas, música e enfeites. A grande noite é a de Santo António, de 12 para 13 de junho, com as marchas populares na Avenida da Liberdade.",
-"NOS Alive": "NOS Alive",
 "Uno de los grandes festivales de música de Europa, junto al río en Algés.": "Um dos grandes festivais de música da Europa, junto ao rio em Algés.",
 "Maratón de Lisboa": "Maratona de Lisboa",
 "La maratón y la media maratón, con la llegada junto al río.": "A maratona e a meia maratona, com chegada junto ao rio.",

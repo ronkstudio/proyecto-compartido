@@ -166,7 +166,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Fin de julio o principio de agosto": "Late July or early August",
 "Gran Premio de Hungría": "Hungarian Grand Prix",
 "La Fórmula 1 en el circuito de Hungaroring, cerca de la ciudad.": "Formula 1 at the Hungaroring circuit, near the city.",
-"Festival Sziget": "Sziget Festival",
 "Uno de los grandes festivales de música de Europa, en una isla del Danubio.": "One of Europe's great music festivals, on an island in the Danube.",
 "20 de agosto": "August 20",
 "Día de San Esteban": "St. Stephen's Day",

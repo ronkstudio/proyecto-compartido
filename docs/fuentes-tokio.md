@@ -99,3 +99,9 @@ Salen de OpenStreetMap (buscador Nominatim, comercios con shop=convenience, kios
 - Wikivoyage en inglés (páginas de Chiyoda, Shibuya, Roppongi y Shinjuku), leída el 4/12/2026: visita gratis al Palacio Imperial, Center Gai, Keyakizaka y New York Bar. Korakuen Hall: Wikipedia en inglés.
 - Ubicación: OpenStreetMap (Nominatim).
 - Los niveles de Izuei, Cerulean Tower, Wako, Mikimoto, Fuji-Q Highland, Korakuen Hall y New York Bar son una estimación sin montos a partir del tipo de lugar y de la guía.
+
+## Clima mes por mes (tarjeta #459)
+
+- Temperatura máxima y mínima promedio y lluvia de cada mes (pantalla "¿Cuándo conviene ir?", `app/data/clima.js`): tabla "Climate" de la Wikipedia en inglés, https://en.wikipedia.org/wiki/Tokyo (estación: Kitanomaru Park, Chiyoda, Tokyo (1991–2020 normals, extremes 1875–present)). Bajado el 29/12/2026 con `herramientas/ciudad/clima.pl`.
+- Meses con más o menos gente y mejores meses: lo que ya dice Info de esta ciudad ("Clima y cuándo venir"), con las fuentes de este archivo.
+- Fiestas de cada mes: el calendario de la ciudad (`events` de `app/data/tokio-extra.js`).

@@ -31,3 +31,9 @@ Leídas el 10/12/2026.
 - Castillo Brunszvik de Martonvásár: https://turizmus.szekesfehervar.hu/catalog/details/414/lang/en , https://www.agroverzum.hu/latogatasinformaciok , https://en.wikipedia.org/wiki/Martonv%C3%A1s%C3%A1r ; coords Nominatim "Brunszvik-kastély, Martonvásár"
 - Hungaroring: https://en.wikipedia.org/wiki/Hungaroring
 - BOTANIQ Máriavölgyi Golf Klub: https://botaniqgolf.hu/ , https://botaniqgolf.hu/green-fee-arak/ ; coords Nominatim "golf Alcsútdoboz" (en OSM figura con el nombre anterior, Pannonia Golf & Country Club)
+
+## Clima mes por mes (tarjeta #459)
+
+- Temperatura máxima y mínima promedio y lluvia de cada mes (pantalla "¿Cuándo conviene ir?", `app/data/clima.js`): tabla "Climate" de la Wikipedia en inglés, https://en.wikipedia.org/wiki/Budapest (estación: Budapest (WMO station number:12840), (1991–2020 normals, extremes 1870–present)). Bajado el 29/12/2026 con `herramientas/ciudad/clima.pl`.
+- Meses con más o menos gente y mejores meses: lo que ya dice Info de esta ciudad ("Clima y cuándo venir"), con las fuentes de este archivo.
+- Fiestas de cada mes: el calendario de la ciudad (`events` de `app/data/budapest-extra.js`).

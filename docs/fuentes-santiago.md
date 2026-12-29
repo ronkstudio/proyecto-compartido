@@ -21,3 +21,9 @@ OpenStreetMap (Overpass): embajadas, comisarías, hospitales y oficinas de infor
 
 ## Webs oficiales que abrieron
 metro.cl, skyairline.com, jetsmart.com, entel.cl, wom.cl, transvip.cl, chile.travel, sernatur.cl, turistik.com, avis.cl, hertz.cl, europcar.cl, econorent.cl. La del aeropuerto (nuevopudahuel.cl) no deja entrar a los programas: queda el enlace oficial.
+
+## Clima mes por mes (tarjeta #459)
+
+- Temperatura máxima y mínima promedio y lluvia de cada mes (pantalla "¿Cuándo conviene ir?", `app/data/clima.js`): tabla "Climate" de la Wikipedia en inglés, https://en.wikipedia.org/wiki/Santiago (estación: Quinta Normal, Santiago (1991–2020 normals, extremes 1911–present)). Bajado el 29/12/2026 con `herramientas/ciudad/clima.pl`.
+- Meses con más o menos gente y mejores meses: lo que ya dice Info de esta ciudad ("Clima y cuándo venir"), con las fuentes de este archivo.
+- Fiestas de cada mes: el calendario de la ciudad (`events` de `app/data/santiago-extra.js`).

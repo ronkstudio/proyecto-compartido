@@ -193,7 +193,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Centro y Tres Fronteras": "Centro and Tres Fronteras",
 "Es temporada alta, con calor, humedad y tormentas fuertes. Conviene reservar con anticipación y salir temprano al Parque Nacional.": "It's high season, with heat, humidity and strong storms. Book ahead and head out early to the National Park.",
 "Feriado nacional con la ciudad llena de visitantes: reservá hotel y excursiones con tiempo.": "National holiday with the city full of visitors: book your hotel and tours in advance.",
-"Vacaciones de invierno": "Winter holidays",
 "Es temporada alta por las vacaciones escolares de Argentina y de Brasil: más gente en el Parque y precios más altos.": "It's high season because of school holidays in Argentina and Brazil: more people in the Park and higher prices.",
 "Feriado nacional, en plena temporada de vacaciones de invierno.": "National holiday, right in the middle of the winter holiday season.",
 "Kiosco y despensa": "Kiosk and corner shop",

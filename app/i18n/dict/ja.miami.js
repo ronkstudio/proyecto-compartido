@@ -160,7 +160,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un enorme festival de música electrónica en el centro.": "ダウンタウンで開かれる巨大な電子音楽フェス。",
 "Fuegos artificiales sobre la bahía y la playa.": "湾とビーチの上に上がる花火。",
 "Principios de diciembre": "十二月上旬",
-"Art Basel Miami Beach": "Art Basel Miami Beach",
 "La gran feria de arte, con muestras en toda la ciudad. Los hoteles se llenan.": "大規模なアートフェアで、街中で展示が開かれます。ホテルは満室になります。",
 "Comer en Miami": "マイアミで食べる",
 "Sándwich cubano": "キューバサンド",

@@ -245,7 +245,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El festival internacional de cine, con funciones en toda la ciudad.": "O festival internacional de cinema, com sessões em toda a cidade.",
 "Navidad en la Lagoa": "Natal na Lagoa",
 "Luces de Navidad en la laguna y en los barrios de la zona sur.": "Luzes de Natal na lagoa e nos bairros da zona sul.",
-"Réveillon en Copacabana": "Réveillon em Copacabana",
 "Millones de personas vestidas de blanco reciben el año en la playa, con shows y fuegos artificiales sobre el mar.": "Milhões de pessoas vestidas de branco recebem o ano na praia, com shows e fogos sobre o mar.",
 "Entrada y salida: en el metro, en los shoppings y en los negocios.": "Entrada e saída: no metrô, nos shoppings e nas lojas.",
 "Posto": "Posto",

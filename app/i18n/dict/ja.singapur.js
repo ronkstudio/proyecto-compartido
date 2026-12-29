@@ -527,7 +527,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El fin del Ramadán: el barrio de Geylang Serai se llena de luces y de un gran mercado. Es feriado.": "ラマダン明け。ゲイラン・セライ地区が明かりと大きな市場でにぎわいます。祝日です。",
 "9 de agosto": "8月9日",
 "El aniversario de la independencia, con un gran desfile, aviones y fuegos artificiales sobre Marina Bay.": "独立記念日。大パレードや航空ショー、マリーナ・ベイの花火があります。",
-"Gran Premio de Fórmula 1": "F1グランプリ",
 "Una carrera nocturna por las calles de Marina Bay: algunas calles se cierran y los hoteles se llenan.": "マリーナ・ベイの公道で行われるナイトレース。一部の道路が閉鎖され、ホテルは満室になります。",
 "Faroles en Chinatown y en los jardines, y los clásicos pasteles de luna.": "チャイナタウンや庭園の灯籠と、定番の月餅。",
 "Octubre o noviembre (cambia cada año)": "10月か11月（毎年変わります）",

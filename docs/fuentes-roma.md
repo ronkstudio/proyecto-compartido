@@ -61,3 +61,9 @@ Se sumaron 10 lugares. La ciudad pasa de 220 (tope orientativo); no se borró ni
 - Reclasificados a gratis según la regla del README: Frascati, Lago de Bracciano, Lago Albano, Playa de Ostia, Mercado Trionfale y Via del Governo Vecchio.
 - Sin fuente suficiente quedan: noche $ y $$$$; tours $ y $$$$; excursiones $$$ y $$$$; compras $$$; deporte $, $$$ y $$$$; entretenimiento gratis y $$$$.
 - Golf: el Circolo del Golf Roma Acquasanta (golfroma.it) es de los más caros, pero no se cargó porque un tipo nuevo necesita 4 lugares.
+
+## Clima mes por mes (tarjeta #459)
+
+- Temperatura máxima y mínima promedio y lluvia de cada mes (pantalla "¿Cuándo conviene ir?", `app/data/clima.js`): tabla "Climate" de la Wikipedia en inglés, https://en.wikipedia.org/wiki/Rome (estación: Rome Urbe Airport (1991–2020 averages, extremes 1862–present)). Bajado el 29/12/2026 con `herramientas/ciudad/clima.pl`.
+- Meses con más o menos gente y mejores meses: lo que ya dice Info de esta ciudad ("Clima y cuándo venir"), con las fuentes de este archivo.
+- Fiestas de cada mes: el calendario de la ciudad (`events` de `app/data/roma-extra.js`).

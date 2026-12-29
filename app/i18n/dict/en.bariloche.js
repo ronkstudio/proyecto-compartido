@@ -160,7 +160,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Centro y Circuito Chico": "Centro and Circuito Chico",
 "Cerros y excursiones": "Hills and excursions",
 "Es temporada alta de lagos y trekking, con muchos viajeros argentinos. Conviene reservar con anticipación.": "It is high season for lakes and trekking, with many Argentine travelers. It is best to book ahead.",
-"Temporada de nieve": "Snow season",
 "El centro de esquí abre cuando hay nieve suficiente: las fechas cambian cada año y se confirman con el centro de esquí. Las vacaciones de julio son la más cara y llena.": "The ski resort opens when there is enough snow: dates change every year and are confirmed with the ski resort. The July holidays are the most expensive and crowded.",
 "Feriado nacional con la ciudad llena de visitantes y la tradición de los huevos de Pascua de chocolate.": "National holiday with the city full of visitors and the tradition of chocolate Easter eggs.",
 "Feriado nacional, en plena temporada de nieve.": "National holiday, right in the middle of the snow season.",

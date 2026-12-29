@@ -130,7 +130,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Muestra de cine latinoamericano en varias salas.": "Rassegna di cinema latinoamericano in diverse sale.",
 "Santa Rosa de Lima": "Santa Rosa da Lima",
 "Muchos fieles visitan su santuario en el centro.": "Molti fedeli visitano il suo santuario in centro.",
-"Señor de los Milagros": "Signore dei Miracoli",
 "Procesiones multitudinarias, con fieles vestidos de morado. Hay calles cortadas.": "Processioni oceaniche, con fedeli vestiti di viola. Ci sono strade chiuse.",
 "Día de la Canción Criolla": "Giornata della canzone criolla",
 "Música criolla y afroperuana en peñas y plazas.": "Musica criolla e afroperuviana nelle peñas e nelle piazze.",

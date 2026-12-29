@@ -162,7 +162,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Lastarria y Bellavista": "ラスタリアとベジャビスタ",
 "Centro, Lastarria y Bellavista": "セントロ、ラスタリア、ベジャビスタ",
 "Providencia, Yungay y Las Condes": "プロビデンシア、ユンガイ、ラス・コンデス",
-"Santiago a Mil": "Santiago a Mil",
 "Un gran festival de teatro y artes escénicas, con funciones en salas y en la calle.": "劇場や街頭で公演がある、大規模な演劇・舞台芸術フェスティバル。",
 "Festival de Viña del Mar": "ビニャ・デル・マル音楽祭",
 "El festival de la canción más conocido de la región, en la vecina Viña del Mar.": "この地域で最も有名な歌の祭典。近隣のビニャ・デル・マルで開催。",

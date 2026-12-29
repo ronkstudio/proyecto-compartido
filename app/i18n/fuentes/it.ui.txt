@@ -1064,3 +1064,44 @@
 1064|Sud-est asiatico
 1065|Bangkok, Kuala Lumpur e Singapore: templi, mercati di street food e grattacieli.
 1066|Ci sono anche pullman, di circa 5 h.
+1067|Quando conviene andare?
+1068|Clima, stagione e feste, mese per mese
+1069|Dove andare ogni mese?
+1070|Le città con il clima migliore in quel mese
+1071|Quando conviene andare? Clima e stagione mese per mese
+1072|Non abbiamo ancora il clima di questa città
+1073|Il clima di ogni mese (medie di molti anni), quando c'è più gente e le grandi feste. Il tempo di un singolo anno può essere diverso.
+1074|Mesi migliori
+1075|Buon periodo
+1076|Più affollato
+1077|Meno affollato
+1078|Freddo
+1079|Fresco
+1080|Mite
+1081|Caldo
+1082|Molto caldo
+1083|Caldissimo
+1084|Poca pioggia
+1085|Un po' di pioggia
+1086|Piuttosto piovoso
+1087|Molto piovoso
+1088|Temperatura piacevole
+1089|Fa freddo
+1090|Fa caldo
+1091|Piove parecchio
+1092|Mese per mese
+1093|Vedi tutte le città
+1094|Le città della guida, da quella con il clima migliore in quel mese a quella con il peggiore: temperatura per camminare, poca pioggia, stagione e feste.
+1095|Mese
+1096|gennaio
+1097|febbraio
+1098|marzo
+1099|aprile
+1100|maggio
+1101|giugno
+1102|luglio
+1103|agosto
+1104|settembre
+1105|ottobre
+1106|novembre
+1107|dicembre

@@ -166,7 +166,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Fin de julio o principio de agosto": "7月底或8月初",
 "Gran Premio de Hungría": "匈牙利大奖赛",
 "La Fórmula 1 en el circuito de Hungaroring, cerca de la ciudad.": "在市郊的 Hungaroring 赛道观看一级方程式赛车。",
-"Festival Sziget": "Sziget 音乐节",
 "Uno de los grandes festivales de música de Europa, en una isla del Danubio.": "欧洲大型音乐节之一，在多瑙河的一座岛上举行。",
 "20 de agosto": "8月20日",
 "Día de San Esteban": "圣伊什特万节",

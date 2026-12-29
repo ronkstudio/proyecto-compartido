@@ -232,7 +232,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "5 y 6 de mayo": "5. und 6. Mai",
 "Hıdırellez": "Hıdırellez",
 "Fiesta popular turca que empieza la noche del 5 de mayo y termina el 6.": "Türkisches Volksfest, das am Abend des 5. Mai beginnt und am 6. endet.",
-"Festival de Jazz de Estambul": "Istanbul Jazz Festival",
 "Un festival que se hace todos los julios, con artistas de todo el mundo.": "Ein Festival, das jeden Juli stattfindet, mit Künstlern aus aller Welt.",
 "28 y 29 de octubre": "28. und 29. Oktober",
 "Día de la República": "Tag der Republik",
@@ -686,6 +685,5 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Para pedir un taxi amarillo con la app y ver el recorrido.": "Um ein gelbes Taxi per App zu rufen und die Strecke zu sehen.",
 "La app oficial de la tarjeta de transporte: cargás saldo y ves tus viajes.": "Die offizielle App der Verkehrskarte: Guthaben aufladen und Fahrten ansehen.",
 "Horarios y recorridos de colectivos, metro, tranvía y ferris.": "Fahrpläne und Routen für Busse, Metro, Straßenbahn und Fähren.",
-"Festival de los Tulipanes": "Tulpenfestival",
 "Millones de tulipanes florecen en los parques de la ciudad, como Emirgan, junto al Bósforo.": "Millionen Tulpen blühen in den Parks der Stadt, etwa in Emirgan am Bosporus."
 });

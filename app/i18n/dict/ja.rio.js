@@ -245,7 +245,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El festival internacional de cine, con funciones en toda la ciudad.": "国際映画祭。街じゅうで上映があります。",
 "Navidad en la Lagoa": "ラゴアのクリスマス",
 "Luces de Navidad en la laguna y en los barrios de la zona sur.": "ラグーンと南部ゾーンの街のクリスマスイルミネーション。",
-"Réveillon en Copacabana": "コパカバーナの年越し",
 "Millones de personas vestidas de blanco reciben el año en la playa, con shows y fuegos artificiales sobre el mar.": "白い服を着た何百万人もの人がビーチで新年を迎えます。ショーと海上の花火。",
 "Entrada y salida: en el metro, en los shoppings y en los negocios.": "入口と出口：地下鉄、ショッピングモール、店で。",
 "Posto": "Posto",

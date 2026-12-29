@@ -174,3 +174,9 @@ Se sumaron 9 lugares.
 - Malambo y La Querencia: Wikivoyage en inglés (nivel según lo que indica de precio) y web de La Querencia.
 - Ubicaciones: OpenStreetMap (Nominatim).
 - Sin fuente suficiente quedan: imperdibles $$$; tours $; deportes $$$$ (falta 2); entretenimiento $$$$.
+
+## Clima mes por mes (tarjeta #459)
+
+- Temperatura máxima y mínima promedio y lluvia de cada mes (pantalla "¿Cuándo conviene ir?", `app/data/clima.js`): tabla "Climate" de la Wikipedia en inglés, https://en.wikipedia.org/wiki/Buenos_Aires (estación: Buenos Aires Central Observatory, located in Agronomía (1991–2020, extremes 1906–present)). Bajado el 29/12/2026 con `herramientas/ciudad/clima.pl`.
+- Meses con más o menos gente y mejores meses: lo que ya dice Info de esta ciudad ("Clima y cuándo venir"), con las fuentes de este archivo.
+- Fiestas de cada mes: el calendario de la ciudad (`events` de `app/data/caba-extra.js`).

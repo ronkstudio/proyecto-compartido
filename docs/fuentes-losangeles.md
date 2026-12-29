@@ -19,3 +19,9 @@ No hay fuente para 3 opciones $$$$ en noche, deportes y entretenimiento: se deja
 - Pelican Hill Golf Club: https://www.pelicanhill.com/golf ; coords Nominatim "Pelican Hill Golf"
 - Trump National Golf Club Los Angeles: https://en.wikipedia.org/wiki/Trump_National_Golf_Club_Los_Angeles , https://www.trumpnationallosangeles.com/ ; coords Nominatim "Trump National Golf Club, Rancho Palos Verdes"
 - Medieval Times Buena Park: https://www.medievaltimes.com/plan-your-trip/buena-park-ca , https://en.wikipedia.org/wiki/Medieval_Times ; coords Nominatim "Medieval Times, 7662 Beach Boulevard, Buena Park"
+
+## Clima mes por mes (tarjeta #459)
+
+- Temperatura máxima y mínima promedio y lluvia de cada mes (pantalla "¿Cuándo conviene ir?", `app/data/clima.js`): tabla "Climate" de la Wikipedia en inglés, https://en.wikipedia.org/wiki/Template:Los_Angeles_weatherbox (estación: Los Angeles (Dodger Stadium, Downtown Los Angeles)). Bajado el 29/12/2026 con `herramientas/ciudad/clima.pl`.
+- Meses con más o menos gente y mejores meses: lo que ya dice Info de esta ciudad ("Clima y cuándo venir"), con las fuentes de este archivo.
+- Fiestas de cada mes: el calendario de la ciudad (`events` de `app/data/losangeles-extra.js`).

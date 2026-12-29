@@ -58,3 +58,9 @@ Consultadas entre el 6 y el 8/12/2026.
 - The Sumo Hall Hirakuza Osaka: https://hirakuza.net/sumohall/ ; https://www.veltra.com/en/a_31kgnzq4672d-the-sumo-hall-hirakuza-osaka-sumo-show-bento-plan (precios)
 - Coordenadas: Nominatim (OpenStreetMap) para casi todas; Wikipedia para Hirakata Park, Yamazaki, Saiho-ji, Minamiza y Teatro Nacional de Bunraku. En los tours sin lugar fijo se usó el punto de encuentro o su estación: Kintetsu Nipponbashi (Kuromon), estación Honmachi (Michelin), estación JR Tenma (bares de Tenma), estación Minamimorimachi (Home Feast) y Hachikenyahama (Duck Tour).
 - Centro Ecuestre de Hattori Ryokuchi: https://rurubu.jp/andmore/article/20970 (guía turística Rurubu; no encontré la web oficial con precios)
+
+## Clima mes por mes (tarjeta #459)
+
+- Temperatura máxima y mínima promedio y lluvia de cada mes (pantalla "¿Cuándo conviene ir?", `app/data/clima.js`): tabla "Climate" de la Wikipedia en inglés, https://en.wikipedia.org/wiki/Osaka (estación: Osaka (1991–2020 normals, extremes 1883–present)). Bajado el 29/12/2026 con `herramientas/ciudad/clima.pl`.
+- Meses con más o menos gente y mejores meses: lo que ya dice Info de esta ciudad ("Clima y cuándo venir"), con las fuentes de este archivo.
+- Fiestas de cada mes: el calendario de la ciudad (`events` de `app/data/osaka-extra.js`).

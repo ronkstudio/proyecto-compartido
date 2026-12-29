@@ -184,7 +184,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Centro y Lagoa": "Centro und Lagoa",
 "Sur y norte de la isla": "Süden und Norden der Insel",
 "Pleno verano: las playas, los bares y los colectivos van llenos y los hospedajes suben de precio. Conviene reservar con mucha anticipación.": "Hochsommer: Strände, Bars und Busse sind voll, und die Unterkünfte werden teurer. Am besten buchst du sehr früh.",
-"Fin de año en la playa": "Silvester am Strand",
 "Se recibe el año en las playas, con shows y fuegos artificiales, sobre todo en Jurerê y Canasvieiras.": "Das neue Jahr wird an den Stränden mit Shows und Feuerwerk begrüßt, vor allem in Jurerê und Canasvieiras.",
 "Bailes y bloques en el Centro y en las playas, con mucha gente de paso.": "Tanzveranstaltungen und Straßenumzüge im Zentrum und an den Stränden, mit vielen Durchreisenden.",
 "Fiesta de la Ostra": "Austernfest",

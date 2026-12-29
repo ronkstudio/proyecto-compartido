@@ -245,7 +245,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El festival internacional de cine, con funciones en toda la ciudad.": "国际电影节，全城都有放映。",
 "Navidad en la Lagoa": "泻湖的圣诞",
 "Luces de Navidad en la laguna y en los barrios de la zona sur.": "泻湖和南区各街区的圣诞灯饰。",
-"Réveillon en Copacabana": "科帕卡巴纳跨年",
 "Millones de personas vestidas de blanco reciben el año en la playa, con shows y fuegos artificiales sobre el mar.": "数百万身穿白衣的人在海滩迎接新年，有演出和海上烟花。",
 "Entrada y salida: en el metro, en los shoppings y en los negocios.": "入口和出口：在地铁、商场和商店里。",
 "Posto": "Posto",

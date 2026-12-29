@@ -17,3 +17,9 @@ Leídas el 11/12/2026.
 - Los niveles de precio son estimados a partir de Wikivoyage y del tipo de lugar.
 - Las webs de hoteles, restaurantes, bares y comercios no se abrieron una por una.
 - Wikivoyage puede estar desactualizado en juegos y shows de los parques: la guía carga sobre todo parques y lugares que figuran en OpenStreetMap hoy.
+
+## Clima mes por mes (tarjeta #459)
+
+- Temperatura máxima y mínima promedio y lluvia de cada mes (pantalla "¿Cuándo conviene ir?", `app/data/clima.js`): tabla "Climate" de la Wikipedia en inglés, https://en.wikipedia.org/wiki/Orlando,_Florida (estación: Orlando (Orlando International Airport), Florida (1991–2020 normals, extremes 1892–present)). Bajado el 29/12/2026 con `herramientas/ciudad/clima.pl`.
+- Meses con más o menos gente y mejores meses: lo que ya dice Info de esta ciudad ("Clima y cuándo venir"), con las fuentes de este archivo.
+- Fiestas de cada mes: el calendario de la ciudad (`events` de `app/data/orlando-extra.js`).

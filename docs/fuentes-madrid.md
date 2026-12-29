@@ -88,3 +88,9 @@ Se sumaron 18 lugares. La ciudad pasa de 220 (tope orientativo); no se borró ni
 - Ubicaciones: OpenStreetMap (Nominatim) y, para La Pedriza y el embalse, las coordenadas de Wikipedia; el globo usa el punto de Segovia ya cargado.
 - Sin fuente suficiente quedan: imperdibles $$$; noche $$$$; tours gratis, $, $$$ y $$$$; excursiones $$$ y $$$$; compras gratis y $$$; excursiones $$; deporte $$$ y $$$$; entretenimiento gratis y $$$$.
 - Las visitas al Congreso y al Senado no se cargaron: sus páginas no dejaron leerse.
+
+## Clima mes por mes (tarjeta #459)
+
+- Temperatura máxima y mínima promedio y lluvia de cada mes (pantalla "¿Cuándo conviene ir?", `app/data/clima.js`): tabla "Climate" de la Wikipedia en inglés, https://en.wikipedia.org/wiki/Madrid (estación: Madrid (667 m), Buen Retiro Park in the city centre (1991–2020 normals, sunshine 1981–2010, extremes 1920–present)). Bajado el 29/12/2026 con `herramientas/ciudad/clima.pl`.
+- Meses con más o menos gente y mejores meses: lo que ya dice Info de esta ciudad ("Clima y cuándo venir"), con las fuentes de este archivo.
+- Fiestas de cada mes: el calendario de la ciudad (`events` de `app/data/madrid-extra.js`).

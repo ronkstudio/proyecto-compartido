@@ -13,3 +13,9 @@ Leídas el 11/12/2026.
 - Los niveles de precio son estimados a partir de Wikivoyage, de las webs abiertas y del tipo de lugar.
 - Las webs de hoteles, restaurantes, bares y comercios no se abrieron una por una.
 - Wikivoyage puede estar desactualizado en bares y locales chicos.
+
+## Clima mes por mes (tarjeta #459)
+
+- Temperatura máxima y mínima promedio y lluvia de cada mes (pantalla "¿Cuándo conviene ir?", `app/data/clima.js`): tabla "Climate" de la Wikipedia en inglés, https://en.wikipedia.org/wiki/Template:Sydney_weatherbox (estación: Sydney (Sydney Observatory)). Bajado el 29/12/2026 con `herramientas/ciudad/clima.pl`.
+- Meses con más o menos gente y mejores meses: lo que ya dice Info de esta ciudad ("Clima y cuándo venir"), con las fuentes de este archivo.
+- Fiestas de cada mes: el calendario de la ciudad (`events` de `app/data/sidney-extra.js`).

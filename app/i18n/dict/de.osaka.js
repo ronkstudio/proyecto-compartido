@@ -173,7 +173,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Aizen Matsuri": "Aizen Matsuri",
 "Festival del templo Shoman-in.": "Das Fest des Shoman-in-Tempels.",
 "24 y 25 de julio": "24. und 25. Juli",
-"Tenjin Matsuri": "Tenjin Matsuri",
 "Uno de los grandes festivales de Osaka: una procesión de barcos con faroles sobre el río.": "Eines der großen Feste Osakas: eine Prozession von Booten mit Laternen auf dem Fluss.",
 "Del 30 de julio al 1 de agosto": "Vom 30. Juli bis 1. August",
 "Sumiyoshi Matsuri": "Sumiyoshi Matsuri",

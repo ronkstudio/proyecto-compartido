@@ -162,3 +162,9 @@ No aparecieron en el mapa y quedaron afuera: Metropolitan Opera (se ubicó el Li
 ## Agenda de "Hoy" y desfiles (#304, 3/12/2026)
 - Eventos públicos de los parques: NYC Parks Public Events – Upcoming 14 Days, datos abiertos de la Ciudad (https://data.cityofnewyork.us/d/w3wp-dpdi). Lo baja herramientas/armar-hoy-nuevayork.ps1 cada hora.
 - Desfiles y carreras con calles cortadas: NYC Permitted Event Information (https://data.cityofnewyork.us/d/tvpp-9vvx). Lo usa herramientas/armar-avisos.ps1.
+
+## Clima mes por mes (tarjeta #459)
+
+- Temperatura máxima y mínima promedio y lluvia de cada mes (pantalla "¿Cuándo conviene ir?", `app/data/clima.js`): tabla "Climate" de la Wikipedia en inglés, https://en.wikipedia.org/wiki/Template:New_York_City_weatherbox (estación: New York (Belvedere Castle, Central Park), 1991–2020 normals). Bajado el 29/12/2026 con `herramientas/ciudad/clima.pl`.
+- Meses con más o menos gente y mejores meses: lo que ya dice Info de esta ciudad ("Clima y cuándo venir"), con las fuentes de este archivo.
+- Fiestas de cada mes: el calendario de la ciudad (`events` de `app/data/nuevayork-extra.js`).

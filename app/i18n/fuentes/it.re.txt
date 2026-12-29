@@ -62,3 +62,5 @@ $1 giorni
 $1 città
 circa $1,5 h
 circa $1 h
+$1 mm
+Dove andare a {1}?

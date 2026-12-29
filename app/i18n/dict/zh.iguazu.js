@@ -193,7 +193,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Centro y Tres Fronteras": "市中心与三国交界处",
 "Es temporada alta, con calor, humedad y tormentas fuertes. Conviene reservar con anticipación y salir temprano al Parque Nacional.": "旺季,天气炎热潮湿,常有强雷雨。建议提前预订,并早点出发前往国家公园。",
 "Feriado nacional con la ciudad llena de visitantes: reservá hotel y excursiones con tiempo.": "全国公共假日,城里挤满游客:请提前预订酒店和游览项目。",
-"Vacaciones de invierno": "冬季假期",
 "Es temporada alta por las vacaciones escolares de Argentina y de Brasil: más gente en el Parque y precios más altos.": "因阿根廷和巴西学校放假,现在是旺季:公园里人更多,价格也更高。",
 "Feriado nacional, en plena temporada de vacaciones de invierno.": "全国公共假日,正值冬季假期旺季。",
 "Kiosco y despensa": "小卖部与杂货店",

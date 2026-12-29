@@ -20,3 +20,9 @@ Leídas entre el 11 y el 22/12/2026.
 - Guarda do Embaú: OSM relation 12303386 ; coordenadas: OSM relation 12303386 (Photon, suburb de Palhoça)
 - Praia do Rosa: https://www.gazetadopovo.com.br/santa-catarina/baleias-francas-temporada-2026-observacao-santa-catarina/ ; https://revistaoeste.com/oestegeral/?p=143907 (paseos en barco suspendidos desde 2013) ; coordenadas: OSM relation 6445104 (beach)
 - Golf en el Costão Golf: https://www.1golf.eu/en/club/costao-golf-club/ ; https://www.costao.com.br/en/faq ; https://www.hole19golf.com/courses/costao-golf-club ; coordenadas: Hole19 (no está en OSM)
+
+## Clima mes por mes (tarjeta #459)
+
+- Temperatura máxima y mínima promedio y lluvia de cada mes (pantalla "¿Cuándo conviene ir?", `app/data/clima.js`): tabla "Climate" de la Wikipedia en inglés, https://en.wikipedia.org/wiki/Florianópolis (estación: Florianópolis (1991–2020 normals, extremes 1961–present)). Bajado el 29/12/2026 con `herramientas/ciudad/clima.pl`.
+- Meses con más o menos gente y mejores meses: lo que ya dice Info de esta ciudad ("Clima y cuándo venir"), con las fuentes de este archivo.
+- Fiestas de cada mes: el calendario de la ciudad (`events` de `app/data/florianopolis-extra.js`).

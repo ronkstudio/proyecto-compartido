@@ -66,3 +66,9 @@ Se sumaron 5 lugares.
 - Niveles: gratis, Tunja, Ráquira y el Puente de Boyacá (recorrerlos no pide entrada; Guatavita y Villa de Leyva quedan en su nivel anterior); $$, Casa Terracota y Hotel Santafé Real (montos de Wikivoyage, comparados con los lugares ya cargados).
 - Quedaron afuera el Museo de la Policía como visita guiada y la tienda Louis Vuitton (está dentro del Centro Andino, ya cargado, y no hay fuente de nivel).
 - Siguen con menos de 3 (solo se buscó en Wikivoyage): imperdibles $$ y $$$; noche gratis, $ y $$$$; tours gratis, $, $$$ y $$$$; excursiones $$$ y $$$$; compras gratis, $$$ y $$$$; deporte $, $$, $$$ y $$$$; entretenimiento gratis, $$$ y $$$$.
+
+## Clima mes por mes (tarjeta #459)
+
+- Temperatura máxima y mínima promedio y lluvia de cada mes (pantalla "¿Cuándo conviene ir?", `app/data/clima.js`): tabla "Climate" de la Wikipedia en inglés, https://en.wikipedia.org/wiki/Bogotá (estación: Bogotá (El Dorado International Airport)). Bajado el 29/12/2026 con `herramientas/ciudad/clima.pl`.
+- Meses con más o menos gente y mejores meses: lo que ya dice Info de esta ciudad ("Clima y cuándo venir"), con las fuentes de este archivo.
+- Fiestas de cada mes: el calendario de la ciudad (`events` de `app/data/bogota-extra.js`).

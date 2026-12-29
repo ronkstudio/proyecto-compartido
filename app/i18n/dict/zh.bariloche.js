@@ -160,7 +160,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Centro y Circuito Chico": "市中心与小环线",
 "Cerros y excursiones": "山地与远足",
 "Es temporada alta de lagos y trekking, con muchos viajeros argentinos. Conviene reservar con anticipación.": "这是湖泊和徒步的旺季,有很多阿根廷游客。最好提前预订。",
-"Temporada de nieve": "雪季",
 "El centro de esquí abre cuando hay nieve suficiente: las fechas cambian cada año y se confirman con el centro de esquí. Las vacaciones de julio son la más cara y llena.": "滑雪场在雪量充足时开放:日期每年不同,需向滑雪场确认。七月假期最贵,人也最多。",
 "Feriado nacional con la ciudad llena de visitantes y la tradición de los huevos de Pascua de chocolate.": "全国假日,城里挤满游客,还有吃巧克力复活节彩蛋的传统。",
 "Feriado nacional, en plena temporada de nieve.": "全国假日,正值雪季。",
