@@ -958,3 +958,26 @@
 958|To move on automatically we use your location. It isn't saved.
 959|No location permission: use ⏭ to move on.
 960|Your phone has no voice in this language: it may sound like another one.
+961|Getaways near you
+962|Up to 300 km, by distance
+963|Places for a day trip or a weekend away, no more than 300 km away.
+964|Where are you leaving from?
+965|Use my location
+966|Your location is only used on this phone: it is not saved or sent anywhere.
+967|Nearby cities in the guide
+968|Half day
+969|Full day
+970|Weekend
+971|Up to about 80 km
+972|80 to 150 km
+973|150 to 300 km
+974|by car or bus
+975|See details
+976|See the guide
+977|Times are approximate: they depend on the road, traffic and whether you need to take a boat.
+978|There are no getaways in the guide within 300 km
+979|The closest city in the guide is:
+980|There are no getaways in the guide within that range, but there are these cities.
+981|Looking for getaways
+982|We couldn't load the getaways
+983|Punta del Este

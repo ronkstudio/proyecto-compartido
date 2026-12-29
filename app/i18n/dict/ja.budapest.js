@@ -456,8 +456,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Hay que subir en auto, bus o caminando.": "車、バス、徒歩で上る。",
 "Un gran palacio barroco con biblioteca, junto al lago Balaton.": "バラトン湖畔の図書室を備えた壮大なバロック宮殿。",
 "Es un viaje largo: mejor salir temprano.": "長旅なので早めの出発を。",
-"Festetics": "Festetics",
-"Balaton": "バラトン湖",
 "La fortaleza famosa por resistir a los otomanos.": "オスマン軍に抵抗したことで名高い要塞。",
 "Combinalo con las bodegas.": "ワイナリー巡りと組み合わせて。",
 "El gran lago de Hungría, con costanera y veleros.": "湖畔の遊歩道とヨットのあるハンガリーの大きな湖。",

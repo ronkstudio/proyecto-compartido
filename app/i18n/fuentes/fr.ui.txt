@@ -958,3 +958,26 @@
 958|Pour avancer toute seule, nous utilisons votre position. Elle n'est pas enregistrée.
 959|Pas d'accès à la position : avancez avec ⏭.
 960|Votre téléphone n'a pas de voix dans cette langue : une autre peut être utilisée.
+961|Escapades près de chez vous
+962|Jusqu'à 300 km, par distance
+963|Des lieux pour un aller-retour dans la journée ou un week-end, à 300 km maximum.
+964|D'où partez-vous ?
+965|Utiliser ma position
+966|Votre position n'est utilisée que sur ce téléphone : elle n'est ni enregistrée ni envoyée.
+967|Villes du guide à proximité
+968|Demi-journée
+969|Journée complète
+970|Week-end
+971|Jusqu'à environ 80 km
+972|De 80 à 150 km
+973|De 150 à 300 km
+974|en voiture ou en car
+975|Voir la fiche
+976|Voir le guide
+977|Les durées sont approximatives : elles dépendent de la route, de la circulation et d'une éventuelle traversée en bateau.
+978|Aucune escapade du guide à moins de 300 km
+979|La ville du guide la plus proche est :
+980|Aucune escapade du guide dans ce rayon, mais il y a ces villes.
+981|Recherche d'escapades
+982|Impossible de charger les escapades
+983|Punta del Este

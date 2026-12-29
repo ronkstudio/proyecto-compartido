@@ -748,8 +748,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Tour de comida por Tsukiji": "筑地美食之旅",
 "Vuelta al Palacio Imperial": "皇居环跑",
 "Palacio Imperial": "皇居",
-"Lago Kawaguchi": "河口湖",
-"Monte Takao": "高尾山",
 "Yokocho y noche": "横丁和夜生活",
 "Estación Keisei Ueno, Taito": "京成上野站，台东区",
 "Estación de Shibuya, Shibuya": "涩谷站，涩谷区",

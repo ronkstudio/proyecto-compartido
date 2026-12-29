@@ -958,3 +958,26 @@
 958|Para avançar sozinho usamos sua localização. Ela não é salva.
 959|Sem permissão de localização: avance com ⏭.
 960|Seu celular não tem voz neste idioma: pode soar com outra.
+961|Passeios perto de você
+962|Até 300 km, por distância
+963|Lugares para ir e voltar no mesmo dia ou passar um fim de semana, a no máximo 300 km.
+964|De onde você sai?
+965|Usar minha localização
+966|Sua localização é usada só neste celular: não é salva nem enviada.
+967|Cidades do guia por perto
+968|Meio dia
+969|Dia inteiro
+970|Fim de semana
+971|Até uns 80 km
+972|De 80 a 150 km
+973|De 150 a 300 km
+974|de carro ou ônibus
+975|Ver a ficha
+976|Ver o guia
+977|Os tempos são aproximados: dependem da estrada, do trânsito e de ter que atravessar de barco.
+978|Não há passeios do guia a menos de 300 km
+979|A cidade do guia mais próxima é:
+980|Não há passeios do guia nesse raio, mas há estas cidades.
+981|Buscando passeios
+982|Não conseguimos carregar os passeios
+983|Punta del Este

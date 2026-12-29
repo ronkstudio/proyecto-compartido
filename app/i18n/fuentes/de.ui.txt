@@ -958,3 +958,26 @@
 958|Für das automatische Weiter nutzen wir deinen Standort. Er wird nicht gespeichert.
 959|Keine Standortfreigabe: weiter mit ⏭.
 960|Dein Handy hat keine Stimme in dieser Sprache: es kann eine andere klingen.
+961|Ausflüge in deiner Nähe
+962|Bis 300 km, nach Entfernung
+963|Ziele für einen Tagesausflug oder ein Wochenende, höchstens 300 km entfernt.
+964|Von wo fährst du los?
+965|Meinen Standort verwenden
+966|Dein Standort wird nur auf diesem Handy verwendet: Er wird weder gespeichert noch gesendet.
+967|Städte des Reiseführers in der Nähe
+968|Halber Tag
+969|Ganzer Tag
+970|Wochenende
+971|Bis etwa 80 km
+972|80 bis 150 km
+973|150 bis 300 km
+974|mit Auto oder Bus
+975|Details ansehen
+976|Reiseführer öffnen
+977|Die Zeiten sind ungefähr: Sie hängen von der Strecke, vom Verkehr und von einer möglichen Bootsfahrt ab.
+978|Im Reiseführer gibt es keine Ausflüge im Umkreis von 300 km
+979|Die nächste Stadt im Reiseführer ist:
+980|In diesem Umkreis gibt es keine Ausflüge, aber diese Städte.
+981|Ausflüge werden gesucht
+982|Die Ausflüge konnten nicht geladen werden
+983|Punta del Este
