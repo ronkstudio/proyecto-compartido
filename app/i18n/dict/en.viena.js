@@ -570,6 +570,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Novena sinfonía": "Ninth Symphony",
 "La montaña clásica de los vieneses, con teleférico y senderos.": "The classic mountain of the Viennese, with a cable car and trails.",
 "Arriba el clima cambia rápido.": "Up top the weather changes fast.",
+"Rax": "Rax",
 "El antiguo pabellón de caza ligado a la muerte del príncipe heredero Rodolfo, hoy convento.": "The former hunting lodge linked to the death of Crown Prince Rudolf, now a convent.",
 "Se combina con Heiligenkreuz.": "Goes well with Heiligenkreuz.",
 "Hostel de cadena austríaca cerca del mercado.": "Austrian chain hostel near the market.",

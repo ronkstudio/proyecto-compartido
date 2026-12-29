@@ -524,6 +524,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Se va en lancha desde Bocagrande o Manga.": "从 Bocagrande 或 Manga 乘快艇前往。",
 "Pasadía en una playa privada de Tierra Bomba.": "Tierra Bomba 私人海滩一日游。",
 "Preguntá qué incluye y la hora de vuelta.": "问清包含项目和返程时间。",
+"pasadía": "一日游套票",
 "Club de playa de cupos limitados, con almuerzo y lancha.": "限定名额的海滩俱乐部，含午餐和快艇。",
 "Pasadía con almuerzo en un club de playa frente a la ciudad.": "城市对岸海滩俱乐部一日游，含午餐。",
 "Llevá efectivo para los extras.": "带些现金支付额外消费。",

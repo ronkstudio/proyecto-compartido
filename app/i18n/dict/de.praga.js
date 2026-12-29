@@ -509,6 +509,7 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Confirmá el idioma de la visita.": "Sprache der Führung prüfen.",
 "La capilla decorada con huesos humanos, a una hora de tren.": "Die mit Menschenknochen geschmückte Kapelle, eine Zugstunde entfernt.",
 "La entrada suele combinarse con la catedral.": "Oft gibt es ein Kombiticket mit der Kathedrale.",
+"Kutná Hora": "Kutná Hora",
 "La catedral gótica de la antigua ciudad minera de la plata.": "Die gotische Kathedrale der alten Silberbergbaustadt.",
 "Caminá la calle con estatuas hasta el centro.": "Gehen Sie die Statuenstraße entlang ins Zentrum.",
 "El castillo gótico de Carlos IV sobre un bosque, muy cerca de Praga en tren.": "Die gotische Burg Karls IV. über dem Wald, mit dem Zug ganz nah bei Prag.",

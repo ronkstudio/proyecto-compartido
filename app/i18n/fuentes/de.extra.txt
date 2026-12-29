@@ -319,3 +319,76 @@
 319|Genießertag
 320|Ein Tag, um das Typischste zu essen.
 321|Ein Tag, um das Typischste zu essen. Tippe auf jeden Halt, um Details zu sehen.
+322|Mini-Sprachkurs
+323|Fünf Minuten am Tag vor der Reise: eine Lektion anhören und spielen. Wird auf diesem Handy gespeichert.
+324|Erledigte Lektionen
+325|Übungstage
+326|Heute schon geübt
+327|Heute noch nicht
+328|Heutige Lektion
+329|Du hast alle Lektionen gemacht!
+330|Wiederhole ein bisschen, damit du nichts vergisst.
+331|Allgemeine Wiederholung
+332|Dein Handy hat keine Stimme für diese Sprache, daher gibt es kein Audio. Du kannst eine in den Sprachausgabe-Einstellungen des Handys hinzufügen.
+333|Die Aussprache ist ungefähr, damit du dich traust, es zu sagen. Mit einem Lächeln und einem „Danke" ist schon die Hälfte geschafft.
+334|Anhören
+335|Üben: wähle die Übersetzung
+336|Richtige Antworten
+337|Sehr gut! Lektion geschafft.
+338|Fast: Hör dir die Sätze noch einmal an und versuch es erneut.
+339|Nochmal spielen
+340|Zurück zum Kurs
+341|Sehr gut!
+342|Was bedeutet das?
+343|Richtig!
+344|Das war's nicht.
+345|Weiter
+346|Du sprichst die Sprache dieser Stadt schon
+347|Der Minikurs erscheint in Städten, in denen eine andere Sprache gesprochen wird.
+348|Der Kurs konnte nicht geladen werden
+349|Wird geladen…
+350|Fünf Minuten am Tag, damit du dich zu sprechen traust: Sätze, Audio und ein Spiel.
+351|Begrüßen
+352|Im Café
+353|Zahlen
+354|Einkaufen
+355|Sätze für diese Stadt
+356|Spanisch
+357|Englisch
+358|Brasilianisches Portugiesisch
+359|Europäisches Portugiesisch
+360|Französisch
+361|Italienisch
+362|Deutsch
+363|Katalanisch
+364|Niederländisch
+365|Griechisch
+366|Türkisch
+367|Ungarisch
+368|Tschechisch
+369|Arabisch
+370|Thailändisch
+371|Malaiisch
+372|Mandarin-Chinesisch
+373|Kantonesisch
+374|Japanisch
+375|Koreanisch
+376|Guten Morgen
+377|Einen Kaffee, bitte
+378|Wasser, bitte
+379|Ein Bier, bitte
+380|Einen Tisch für zwei, bitte
+381|Sehr lecker!
+382|Wo ist die U-Bahn?
+383|Eine Fahrkarte, bitte
+384|Zu dieser Adresse, bitte
+385|Ist es weit?
+386|Links
+387|Rechts
+388|Ich schaue nur, danke
+389|Ich nehme das
+390|Kann ich eine Tüte haben?
+391|Rufen Sie die Polizei!
+392|Ich habe mich verlaufen
+393|Wo ist das Krankenhaus?
+394|Ich wurde bestohlen

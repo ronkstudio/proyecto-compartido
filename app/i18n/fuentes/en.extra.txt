@@ -319,3 +319,76 @@
 319|Food day
 320|A day to eat the most typical food.
 321|A day to eat the most typical food. Tap each stop to see the details.
+322|Mini language course
+323|Five minutes a day before your trip: one lesson, listen to it and play. It's saved on this phone.
+324|Lessons done
+325|Days practiced
+326|You practiced today
+327|Not yet today
+328|Today's lesson
+329|You did all the lessons!
+330|Review for a bit so you don't forget.
+331|General review
+332|Your phone has no voice for this language, so there is no audio. You can add one in your phone's text-to-speech settings.
+333|The pronunciation is approximate, to help you dare to say it. With a smile and a "thank you" you're halfway there.
+334|Listen
+335|Practice: choose the translation
+336|Correct answers
+337|Well done! Lesson complete.
+338|Almost: listen to the phrases again and try once more.
+339|Play again
+340|Back to the course
+341|Well done!
+342|What does it mean?
+343|Correct!
+344|That wasn't it.
+345|Next
+346|You already speak this city's language
+347|The mini course appears in cities where another language is spoken.
+348|We couldn't load the course
+349|Loading…
+350|Five minutes a day to get you talking: phrases, audio and a game.
+351|Greetings
+352|At a café
+353|Numbers
+354|Shopping
+355|Phrases for this city
+356|Spanish
+357|English
+358|Brazilian Portuguese
+359|European Portuguese
+360|French
+361|Italian
+362|German
+363|Catalan
+364|Dutch
+365|Greek
+366|Turkish
+367|Hungarian
+368|Czech
+369|Arabic
+370|Thai
+371|Malay
+372|Mandarin Chinese
+373|Cantonese
+374|Japanese
+375|Korean
+376|Good morning
+377|A coffee, please
+378|Water, please
+379|A beer, please
+380|A table for two, please
+381|It's delicious!
+382|Where is the metro?
+383|A ticket, please
+384|To this address, please
+385|Is it far?
+386|To the left
+387|To the right
+388|I'm just looking, thanks
+389|I'll take this
+390|Can I have a bag?
+391|Call the police!
+392|I'm lost
+393|Where is the hospital?
+394|I've been robbed
