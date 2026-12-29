@@ -463,7 +463,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Comprá acá el protector solar antes de ir a la playa.": "ビーチへ行く前にここで日焼け止めを。",
 "Centro comercial en una antigua plaza de toros de madera.": "古い木造闘牛場を利用したショッピングセンター。",
 "Centro comercial de Bocagrande con tiendas y cine.": "ショップと映画館のあるボカグランデのモール。",
-"Buen plan con lluvia.": "雨の日におすすめ。",
 "Centro comercial grande y popular.": "大きくて庶民的なショッピングセンター。",
 "Más barato que el centro.": "中心部より安い。",
 "Centro comercial moderno al pie del castillo.": "城塞のふもとにある近代的なモール。",

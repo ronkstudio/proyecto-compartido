@@ -598,7 +598,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un hostel moderno y limpio con café, a pasos de Shinjuku Gyoen.": "现代干净的青旅，附设咖啡馆，离新宿御苑几步路。",
 "Bien ubicado para la noche de Shinjuku.": "去新宿夜游很方便。",
 "Un hostel con onda y cocina compartida, en Asakusa.": "浅草一家氛围很好的青旅，有共享厨房。",
-"Ideal para conocer otros viajeros.": "适合结识其他旅行者。",
 "Hostel y hotel con camas y cuartos privados, cerca de Akihabara.": "兼营青旅和酒店，有床位和单间，靠近秋叶原。",
 "Bien conectado con varias líneas.": "多条线路交汇，交通方便。",
 "Un hostel donde dormís en cápsulas escondidas detrás de una biblioteca.": "睡在书架后面胶囊里的青旅。",

@@ -18,7 +18,7 @@ my @CIUDADES = (
   [budapest => "Budapest"], [losangeles => "Los_Angeles"], [shanghai => "Shanghai"], [cusco => "Cusco"], [orlando => "Orlando,_Florida"],
   [sidney => "Sydney"], [cartagena => "Cartagena,_Colombia"], [marrakech => "Marrakesh"], [florianopolis => "Florianópolis"],
   [puntacana => "Punta_Cana"], [bariloche => "San_Carlos_de_Bariloche"], [mendoza => "Mendoza,_Argentina"], [puntadeleste => "Punta_del_Este"],
-  [salvador => "Salvador,_Bahia"], [iguazu => "Puerto_Iguazú"],
+  [salvador => "Salvador,_Bahia"], [iguazu => "Puerto_Iguazú"], [ushuaia => "Ushuaia"],
 );
 my %SOLO = map { $_ => 1 } @ARGV;   # opcional: solo algunas ciudades
 my @M = qw(Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec);

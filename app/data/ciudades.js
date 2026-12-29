@@ -106,5 +106,7 @@ window.GUIA_CIUDADES = [
   { id: "salvador", name: "Salvador de Bahía", country: "Brasil", flag: "🇧🇷", letra: "Rubik:wght@600;700",
     files: ["salvador", "salvador-coords", "salvador-extra", "salvador-zones", "salvador-lugares", "salvador-hoy", "salvador-local"] },
   { id: "iguazu", name: "Puerto Iguazú", country: "Argentina", flag: "🇦🇷", letra: "Nunito:wght@700;800",
-    files: ["iguazu", "iguazu-coords", "iguazu-extra", "iguazu-zones", "iguazu-lugares", "iguazu-hoy", "iguazu-local"] }
+    files: ["iguazu", "iguazu-coords", "iguazu-extra", "iguazu-zones", "iguazu-lugares", "iguazu-hoy", "iguazu-local"] },
+  { id: "ushuaia", name: "Ushuaia", country: "Argentina", flag: "🇦🇷", letra: "Barlow+Condensed:wght@600;700",
+    files: ["ushuaia", "ushuaia-coords", "ushuaia-extra", "ushuaia-zones", "ushuaia-lugares", "ushuaia-hoy", "ushuaia-local"] }
 ];

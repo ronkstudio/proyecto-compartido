@@ -504,7 +504,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Shopping con 160 tiendas y 8 salas de cine.": "购物中心有160家商店和8个影厅。",
 "Queda en la ruta al norte.": "位于去北部的路上。",
 "Centro comercial del centro.": "市中心的购物中心。",
-"Buen lugar para una pausa.": "适合休息一下的好地方。",
 "Mercadinho de barrio para agua, snacks y lo básico.": "社区小超市(mercadinho),可买水、零食和基本用品。",
 "Mercadinho es como se llama al almacén de barrio.": "Mercadinho是对社区小杂货店的称呼。",
 "Mercadinho de barrio con lo de todos los días.": "社区小超市,出售日常用品。",

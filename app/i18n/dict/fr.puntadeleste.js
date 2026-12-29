@@ -390,7 +390,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Para ir de compras y comer algo.": "Pour faire du shopping et manger un morceau.",
 "Shopping de la zona, con tiendas y cine.": "Centre commercial de la zone, avec boutiques et cinéma.",
 "Tiendas de ropa y marcas": "Magasins de vêtements et marques",
-"Tienda de ropa de montaña.": "Magasin de vêtements de montagne.",
 "Para abrigo y accesorios.": "Pour les vêtements chauds et les accessoires.",
 "Tienda de ropa deportiva.": "Magasin de vêtements de sport.",
 "Para ropa de playa y deportes.": "Pour les vêtements de plage et de sport.",

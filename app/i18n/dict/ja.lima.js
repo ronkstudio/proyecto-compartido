@@ -278,7 +278,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Café tranquilo en Barranco.": "Barrancoの静かなカフェ。",
 "Ideal después de pasear por las galerías.": "ギャラリー巡りの後に最適。",
 "Local dedicado al cacao peruano.": "ペルー産カカオの専門店。",
-"Probá el chocolate caliente.": "ホットチョコレートを試してみましょう。",
 "Bares y tabernas": "バーと居酒屋",
 "Una taberna antigua de Pueblo Libre, famosa por su pisco.": "ピスコで有名なPueblo Libreの老舗居酒屋。",
 "Pedí un chilcano.": "チルカーノを注文しましょう。",

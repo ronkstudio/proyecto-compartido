@@ -504,7 +504,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Shopping con 160 tiendas y 8 salas de cine.": "160店舗と8つのスクリーンがあるショッピングモール。",
 "Queda en la ruta al norte.": "北へ向かう道沿いにあります。",
 "Centro comercial del centro.": "中心部のショッピングセンター。",
-"Buen lugar para una pausa.": "ひと休みにいい場所です。",
 "Mercadinho de barrio para agua, snacks y lo básico.": "水やスナックなど基本のものが買える地域のメルカジーニョ(小さな商店)。",
 "Mercadinho es como se llama al almacén de barrio.": "メルカジーニョとは、地域の小さな商店のことです。",
 "Mercadinho de barrio con lo de todos los días.": "日用品がそろう地域のメルカジーニョ。",

@@ -589,7 +589,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Reservá con la empresa operadora y no vayas con vértigo.": "Book with the operating company, and don't go if you fear heights.",
 "Spa de hotel con circuito de aguas y masajes, abierto a quienes no se alojan.": "Hotel spa with a water circuit and massages, open to non-guests.",
 "Tratamientos y masajes dentro del hotel del antiguo convento.": "Treatments and massages inside the hotel in the former convent.",
-"Pedí turno antes.": "Make an appointment beforehand.",
 "Masajes en los jardines de un hotel histórico.": "Massages in the gardens of a historic hotel.",
 "Preguntá si atienden a quienes no se alojan.": "Ask whether they serve non-guests.",
 "La versión breve del Camino Inca, que entra por la Puerta del Sol.": "The short version of the Inca Trail, which enters through the Sun Gate.",

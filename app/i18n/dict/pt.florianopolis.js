@@ -504,7 +504,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Shopping con 160 tiendas y 8 salas de cine.": "Shopping com 160 lojas e 8 salas de cinema.",
 "Queda en la ruta al norte.": "Fica na estrada para o norte.",
 "Centro comercial del centro.": "Centro comercial do centro.",
-"Buen lugar para una pausa.": "Bom lugar para uma pausa.",
 "Mercadinho de barrio para agua, snacks y lo básico.": "Mercadinho de bairro para água, lanches e o básico.",
 "Mercadinho es como se llama al almacén de barrio.": "Mercadinho é como se chama o armazém de bairro.",
 "Mercadinho de barrio con lo de todos los días.": "Mercadinho de bairro com o do dia a dia.",

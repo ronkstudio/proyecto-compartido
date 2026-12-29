@@ -95,7 +95,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "A Cascais": "Nach Cascais",
 "Trenes de CP desde Cais do Sodré, por la costa, pasando por Belém y las playas.": "CP-Züge ab Cais do Sodré entlang der Küste, über Belém und die Strände.",
 "Desde Cais do Sodré salen los barcos a Cacilhas, al otro lado del río: un paseo corto con vista a la ciudad.": "Von Cais do Sodré fahren die Fähren nach Cacilhas auf der anderen Flussseite: eine kurze Fahrt mit Blick auf die Stadt.",
-"Larga distancia": "Fernverkehr",
 "Los trenes a Oporto y al Algarve salen de Santa Apolónia y de Oriente.": "Die Züge nach Porto und an die Algarve fahren ab Santa Apolónia und Oriente.",
 "Aeropuerto Humberto Delgado (LIS)": "Flughafen Humberto Delgado (LIS)",
 "Está dentro de la ciudad, a unos 20 minutos del centro. Tiene dos terminales: la 1 para la mayoría de los vuelos y la 2 para algunas low cost, unidas por un colectivo.": "Er liegt in der Stadt, etwa 20 Minuten vom Zentrum. Er hat zwei Terminals: 1 für die meisten Flüge und 2 für einige Billigflieger, verbunden durch einen Bus.",

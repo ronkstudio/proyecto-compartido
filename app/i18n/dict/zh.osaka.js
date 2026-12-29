@@ -481,7 +481,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Supermercado japonés de la cadena AEON, con comida, bebidas y productos para el hogar.": "AEON连锁的日本超市，有食品、饮料和家居用品。",
 "Es práctico para comprar bebidas y comida lista.": "买饮料和现成的食品很方便。",
 "Supermercado japonés de la cadena Tamade, conocido por sus precios muy bajos.": "玉出（Tamade）连锁的日本超市，以价格非常便宜闻名。",
-"Sirve para una comida rápida y barata.": "适合吃一顿又快又便宜的饭。",
 "Tiendas y recuerdos": "商店和纪念品",
 "Tienda de baratijas japonesa, donde casi todo cuesta un precio fijo bajo.": "日本的小商品店，几乎所有东西都是统一的低价。",
 "Es buena para recuerdos livianos, cosas de viaje y souvenirs.": "适合买轻便的纪念品和旅行用品。",

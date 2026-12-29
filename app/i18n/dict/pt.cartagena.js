@@ -463,7 +463,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Comprá acá el protector solar antes de ir a la playa.": "Compre aqui o protetor solar antes de ir à praia.",
 "Centro comercial en una antigua plaza de toros de madera.": "Shopping em uma antiga praça de touros de madeira.",
 "Centro comercial de Bocagrande con tiendas y cine.": "Shopping de Bocagrande com lojas e cinema.",
-"Buen plan con lluvia.": "Bom programa para dias de chuva.",
 "Centro comercial grande y popular.": "Shopping grande e popular.",
 "Más barato que el centro.": "Mais barato que o centro.",
 "Centro comercial moderno al pie del castillo.": "Shopping moderno ao pé do castelo.",

@@ -589,7 +589,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Reservá con la empresa operadora y no vayas con vértigo.": "Reserve com a empresa operadora e não vá se tiver vertigem.",
 "Spa de hotel con circuito de aguas y masajes, abierto a quienes no se alojan.": "Spa de hotel com circuito de águas e massagens, aberto a não hóspedes.",
 "Tratamientos y masajes dentro del hotel del antiguo convento.": "Tratamentos e massagens dentro do hotel no antigo convento.",
-"Pedí turno antes.": "Agende antes.",
 "Masajes en los jardines de un hotel histórico.": "Massagens nos jardins de um hotel histórico.",
 "Preguntá si atienden a quienes no se alojan.": "Pergunte se atendem não hóspedes.",
 "La versión breve del Camino Inca, que entra por la Puerta del Sol.": "A versão curta da Trilha Inca, que entra pela Porta do Sol.",

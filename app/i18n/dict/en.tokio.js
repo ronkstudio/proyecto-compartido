@@ -598,7 +598,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un hostel moderno y limpio con café, a pasos de Shinjuku Gyoen.": "A modern, clean hostel with a café, steps from Shinjuku Gyoen.",
 "Bien ubicado para la noche de Shinjuku.": "Well placed for Shinjuku's nightlife.",
 "Un hostel con onda y cocina compartida, en Asakusa.": "A hostel with a good vibe and a shared kitchen, in Asakusa.",
-"Ideal para conocer otros viajeros.": "Ideal for meeting other travellers.",
 "Hostel y hotel con camas y cuartos privados, cerca de Akihabara.": "Hostel and hotel with beds and private rooms, near Akihabara.",
 "Bien conectado con varias líneas.": "Well connected to several lines.",
 "Un hostel donde dormís en cápsulas escondidas detrás de una biblioteca.": "A hostel where you sleep in capsules hidden behind a library.",

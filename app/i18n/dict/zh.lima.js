@@ -278,7 +278,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Café tranquilo en Barranco.": "Barranco 的安静咖啡馆。",
 "Ideal después de pasear por las galerías.": "逛完画廊后的理想去处。",
 "Local dedicado al cacao peruano.": "专营秘鲁可可的店铺。",
-"Probá el chocolate caliente.": "尝尝热巧克力。",
 "Bares y tabernas": "酒吧与小酒馆",
 "Una taberna antigua de Pueblo Libre, famosa por su pisco.": "Pueblo Libre 的一家老酒馆，以皮斯科酒闻名。",
 "Pedí un chilcano.": "点一杯 chilcano。",

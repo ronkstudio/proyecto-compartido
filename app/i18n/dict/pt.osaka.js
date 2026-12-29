@@ -481,7 +481,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Supermercado japonés de la cadena AEON, con comida, bebidas y productos para el hogar.": "Um supermercado japonês da rede AEON, com comida, bebidas e produtos para o lar.",
 "Es práctico para comprar bebidas y comida lista.": "É prático para comprar bebidas e comida pronta.",
 "Supermercado japonés de la cadena Tamade, conocido por sus precios muy bajos.": "Um supermercado japonês da rede Tamade, conhecido pelos preços muito baixos.",
-"Sirve para una comida rápida y barata.": "Serve para uma refeição rápida e barata.",
 "Tiendas y recuerdos": "Lojas e lembranças",
 "Tienda de baratijas japonesa, donde casi todo cuesta un precio fijo bajo.": "Uma loja japonesa de bugigangas, onde quase tudo custa um preço fixo baixo.",
 "Es buena para recuerdos livianos, cosas de viaje y souvenirs.": "É boa para lembranças leves, coisas de viagem e souvenirs.",

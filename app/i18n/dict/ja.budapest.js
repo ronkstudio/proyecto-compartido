@@ -555,7 +555,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Supermercado junto a la parada de metro.": "地下鉄駅そばのスーパー。",
 "Muy a mano.": "とても便利。",
 "Supermercado económico en pleno centro.": "中心部の格安スーパー。",
-"Bueno para provisiones.": "買い出しにぴったり。",
 "Supermercado económico del lado de Buda.": "ブダ側の格安スーパー。",
 "Cerca de la estación Batthyány.": "Batthyány 駅の近く。",
 "Supermercado económico junto al Mercado Central.": "中央市場そばの格安スーパー。",

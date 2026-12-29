@@ -497,7 +497,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un hotel en una de las zonas con más vida de noche, con restaurante buffet.": "A hotel in one of the areas with the most nightlife, with a buffet restaurant.",
 "Si buscás silencio, pedí habitación alta.": "If you want quiet, ask for a high room.",
 "Habitaciones amplias, spa, gimnasio y un interior moderno; el exterior también tiene encanto.": "Spacious rooms, spa, gym and a modern interior; the exterior has charm too.",
-"Reservá con anticipación en temporada.": "Book ahead in high season.",
 "Un hotel boutique de estilo europeo con restaurante, spa y piscina cubierta.": "A European-style boutique hotel with a restaurant, spa and indoor pool.",
 "Pensado para escapadas románticas.": "Designed for romantic getaways.",
 "El hotel de la cadena Hilton en la Paulista, con restaurante, piscinas y habitaciones accesibles.": "The Hilton chain hotel on Paulista, with a restaurant, pools and accessible rooms.",

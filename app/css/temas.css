@@ -2073,3 +2073,43 @@
   }
 }
 :root[data-ciudad="iguazu"] { font-synthesis: none; }
+
+/* Ushuaia (tarjeta #442): el Canal Beagle, las cumbres con nieve y el faro del fin del mundo. Letra Barlow Condensed. */
+:root[data-ciudad="ushuaia"] {
+  --accent: #1d5f99;
+  --accent-ink: #ffffff;
+  --bg: #f1f6fb;
+  --brand: #0a2540;
+  --hero-bg: linear-gradient(170deg, #071a2e 0%, #0f3f6e 40%, #1a5a90 72%, #2f78ad 100%);
+  --hero-glow: radial-gradient(circle, rgba(225, 242, 255, .42), rgba(225, 242, 255, 0) 66%);
+  --hero-motif: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 40 40' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M20 6v12M14 9l12 6M26 9l-12 6'/%3E%3Cpath d='M6 28v8M2 32h8'/%3E%3C/svg%3E");
+  --hero-motif-op: .1;
+  --hero-motif-size: 40px 40px;
+  --hero-shadow: rgba(10, 37, 64, .3);
+  --ink: #10243a;
+  --ink-2: #3b5570;
+  --ink-3: #5b7590;
+  --line: #d2e1ef;
+  --radius: 10px;
+  --serif: "Barlow Condensed", "Arial Narrow", sans-serif;
+  --shadow: 0 6px 18px rgba(10, 37, 64, .13);
+  --sun: #d9531e;
+  --sun-ink: #fff4ec;
+  --surface: #ffffff;
+  --surface-2: #e1edf8;
+}
+@media (prefers-color-scheme: dark) {
+  :root[data-ciudad="ushuaia"] {
+    --accent: #7cc0f0;
+    --accent-ink: #051a2e;
+    --bg: #07121e;
+    --brand: #040b13;
+    --ink: #e4f0fa;
+    --ink-2: #b2c9dd;
+    --ink-3: #87a2ba;
+    --line: #1c3248;
+    --surface: #0e1d2d;
+    --surface-2: #152a3f;
+  }
+}
+:root[data-ciudad="ushuaia"] { font-synthesis: none; }

@@ -479,7 +479,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Hostel con habitaciones privadas y compartidas, cocina y terraza en el techo.": "Hostel with private and shared rooms, kitchen and rooftop terrace.",
 "Es de los pocos hostels de la zona.": "It's one of the few hostels in the area.",
 "Hostel en Bávaro.": "Hostel in Bávaro.",
-"Para viajar con presupuesto ajustado.": "For traveling on a tight budget.",
 "Casa de huéspedes en Verón.": "Guesthouse in Verón.",
 "Se combina con auto o transporte privado.": "Combine it with a car or private transport.",
 "Casa de huéspedes en una casa familiar, a pasos de la zona de Cortecito.": "Guesthouse in a family home, steps from the Cortecito area.",

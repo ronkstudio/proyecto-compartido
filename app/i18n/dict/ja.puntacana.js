@@ -479,7 +479,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Hostel con habitaciones privadas y compartidas, cocina y terraza en el techo.": "個室と相部屋、キッチン、屋上テラスがあるホステル。",
 "Es de los pocos hostels de la zona.": "このエリアでは数少ないホステルのひとつ。",
 "Hostel en Bávaro.": "Bávaro のホステル。",
-"Para viajar con presupuesto ajustado.": "予算を抑えて旅行したい人向け。",
 "Casa de huéspedes en Verón.": "Verón のゲストハウス。",
 "Se combina con auto o transporte privado.": "車や専用の送迎と組み合わせるのがおすすめ。",
 "Casa de huéspedes en una casa familiar, a pasos de la zona de Cortecito.": "家族の住む家にあるゲストハウスで、Cortecito エリアのすぐ近く。",

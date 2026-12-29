@@ -497,7 +497,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un hotel en una de las zonas con más vida de noche, con restaurante buffet.": "一家位于夜生活最热闹地区之一的酒店,设有自助餐厅。",
 "Si buscás silencio, pedí habitación alta.": "如果想要安静,请要高楼层的房间。",
 "Habitaciones amplias, spa, gimnasio y un interior moderno; el exterior también tiene encanto.": "房间宽敞,设有水疗中心和健身房,内部装修现代;外观也很有魅力。",
-"Reservá con anticipación en temporada.": "旺季请提前预订。",
 "Un hotel boutique de estilo europeo con restaurante, spa y piscina cubierta.": "一家欧式精品酒店,设有餐厅、水疗中心和室内游泳池。",
 "Pensado para escapadas románticas.": "专为浪漫小旅行而设计。",
 "El hotel de la cadena Hilton en la Paulista, con restaurante, piscinas y habitaciones accesibles.": "希尔顿连锁酒店的保利斯塔大道分店,设有餐厅、游泳池和无障碍客房。",
