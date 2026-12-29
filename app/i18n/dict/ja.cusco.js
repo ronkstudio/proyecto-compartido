@@ -591,7 +591,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Reservá con la empresa operadora y no vayas con vértigo.": "運営会社に予約を。高所恐怖症の方は避けましょう。",
 "Spa de hotel con circuito de aguas y masajes, abierto a quienes no se alojan.": "水浴施設とマッサージのあるホテルのスパ。宿泊者以外も利用可。",
 "Tratamientos y masajes dentro del hotel del antiguo convento.": "旧修道院のホテル内でトリートメントやマッサージ。",
-"Pedí turno antes.": "事前に予約してください。",
 "Masajes en los jardines de un hotel histórico.": "歴史あるホテルの庭園でマッサージ。",
 "Preguntá si atienden a quienes no se alojan.": "宿泊者以外も利用できるか確認しましょう。",
 "La versión breve del Camino Inca, que entra por la Puerta del Sol.": "太陽の門から入る、インカ道の短縮版。",

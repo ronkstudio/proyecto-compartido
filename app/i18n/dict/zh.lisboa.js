@@ -95,7 +95,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "A Cascais": "去卡斯凯什",
 "Trenes de CP desde Cais do Sodré, por la costa, pasando por Belém y las playas.": "从索德雷码头坐CP火车沿海岸走，经过贝伦和海滩。",
 "Desde Cais do Sodré salen los barcos a Cacilhas, al otro lado del río: un paseo corto con vista a la ciudad.": "去对岸卡西利亚斯的渡轮从索德雷码头出发：短程，能看城市风景。",
-"Larga distancia": "长途",
 "Los trenes a Oporto y al Algarve salen de Santa Apolónia y de Oriente.": "去波尔图和阿尔加维的火车从圣阿波罗尼亚站和东方站出发。",
 "Aeropuerto Humberto Delgado (LIS)": "温贝托·德尔加多机场（LIS）",
 "Está dentro de la ciudad, a unos 20 minutos del centro. Tiene dos terminales: la 1 para la mayoría de los vuelos y la 2 para algunas low cost, unidas por un colectivo.": "机场在市内，离市中心约20分钟。有两个航站楼：1号是大多数航班，2号是部分廉航，之间有巴士相连。",

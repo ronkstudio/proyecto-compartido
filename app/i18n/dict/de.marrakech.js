@@ -436,7 +436,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Centro comercial de Guéliz.": "Einkaufszentrum in Guéliz.",
 "Para tiendas de marcas.": "Für Markengeschäfte.",
 "Hipermercado grande de las afueras.": "Großer Hypermarkt am Stadtrand.",
-"Se llega en taxi.": "Man kommt mit dem Taxi hin.",
 "Hanut, la tienda de barrio, para agua, snacks y lo de todos los días.": "Hanut, der Laden im Viertel, für Wasser, Snacks und Alltägliches.",
 "Pedí el agua fría.": "Frag nach kaltem Wasser.",
 "Hanut con productos básicos y bebidas, en Guéliz.": "Hanut mit Grundnahrungsmitteln und Getränken in Guéliz.",

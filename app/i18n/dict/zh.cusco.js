@@ -591,7 +591,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Reservá con la empresa operadora y no vayas con vértigo.": "请向运营公司预订，恐高者勿去。",
 "Spa de hotel con circuito de aguas y masajes, abierto a quienes no se alojan.": "酒店水疗中心，设水疗路线和按摩，非住客也可使用。",
 "Tratamientos y masajes dentro del hotel del antiguo convento.": "在由旧修道院改建的酒店内享受护理和按摩。",
-"Pedí turno antes.": "请提前预约。",
 "Masajes en los jardines de un hotel histórico.": "在历史酒店的花园里按摩。",
 "Preguntá si atienden a quienes no se alojan.": "请询问是否接待非住客。",
 "La versión breve del Camino Inca, que entra por la Puerta del Sol.": "印加古道的短程版，经太阳门进入。",

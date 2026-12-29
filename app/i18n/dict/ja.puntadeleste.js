@@ -390,7 +390,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Para ir de compras y comer algo.": "買い物をして軽く食事もできます。",
 "Shopping de la zona, con tiendas y cine.": "このエリアのショッピングモールで、店舗と映画館があります。",
 "Tiendas de ropa y marcas": "衣料品店とブランド",
-"Tienda de ropa de montaña.": "アウトドア・登山ウェアの店。",
 "Para abrigo y accesorios.": "防寒着や小物が買えます。",
 "Tienda de ropa deportiva.": "スポーツウェアの店。",
 "Para ropa de playa y deportes.": "ビーチウェアやスポーツウェアが買えます。",
