@@ -336,3 +336,5 @@ Hasta el 13/11 estuvo en `ronkstudio/menu-3d-publico/guia-buenos-aires/`. Ese re
 - 28/12 · #445 · París: "Al paso" suma Urfa Dürüm (comida kurda, Faubourg Saint-Denis) y Le Petit Vendôme (sándwiches, cerca de la Plaza Vendôme), con fuente; vuelve a tener 5 lugares, no todos en el Marais.
 - 28/12 · #448 · Mapa: 16 lugares de San Pablo que no tenían punto ahora lo tienen (locales, escapadas y el Allianz Parque). En esta lista se borra lo que ya estaba hecho: Isla Saona tiene punto y las 6 ciudades que figuraban sin estaciones de metro ya las tienen.
 - 28/12 · #418 · Fotos: 697 más en 31 ciudades, elegidas una por una en Wikimedia Commons (de 4.512 a 5.209 lugares con foto). En la tabla de abajo, "Faltan fotos de N lugares" dice cuántos siguen sin foto. La búsqueda sigue en las ciudades que faltan.
+
+- 28/12 · #48 · Plan "Día gastronómico" en 48 ciudades: café o desayuno, mercado o almuerzo clásico, algo dulce y cena típica, con lugares de la guía. No va en Dubái ni en Punta Cana, donde la lista de comida es floja.
