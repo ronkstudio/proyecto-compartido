@@ -39,7 +39,8 @@ window.CITY_DATA.sevilla = {
     { name: "Parque de María Luisa y El Prado", vibe: "Verde y señorial", desc: "La Plaza de España, el gran Parque de María Luisa, la Plaza de América con sus museos, la antigua Fábrica de Tabacos y la estación de autobuses de Prado.", stay: "Tranquilo y con hoteles de categoría; algo alejado de la zona de tapeo." },
     { name: "La Macarena", vibe: "Murallas y barrio de vecinos", desc: "Un barrio popular al norte del centro, con la muralla almohade, la Basílica de la Macarena, iglesias, mercados y bares de toda la vida.", stay: "Auténtico y barato; queda a unos veinte minutos a pie del casco antiguo." },
     { name: "Isla de la Cartuja", vibe: "La Expo del 92", desc: "Una isla entre brazos del río con el Monasterio de la Cartuja, el Pabellón de la Navegación, el Parque Científico y restos de la Expo 92.", stay: "Se ve en una visita; para dormir hay pocas opciones." },
-    { name: "Nervión y Los Remedios", vibe: "Moderno y de feria", desc: "Nervión, con el estadio y centros comerciales, y Los Remedios, un barrio residencial junto al río donde se arma la Feria de Abril.", stay: "Zonas tranquilas y de compras; para el turismo hay que tomar bus, tranvía o taxi." }
+    { name: "Nervión y Los Remedios", vibe: "Moderno y de feria", desc: "Nervión, con el estadio y centros comerciales, y Los Remedios, un barrio residencial junto al río donde se arma la Feria de Abril.", stay: "Zonas tranquilas y de compras; para el turismo hay que tomar bus, tranvía o taxi." },
+    { name: "Alrededores y excursiones", vibe: "Fuera de la ciudad", desc: "Pueblos y ciudades cercanas para una escapada de un día: Itálica, Carmona, Córdoba, Cádiz, Jerez, Ronda y Doñana.", stay: "No es para dormir: se vuelve a Sevilla; conviene salir temprano." }
   ],
 
   /* Planes armados. Cada paso nombra un lugar de data/sevilla-lugares.js ("ref" = nombre exacto). Se completan al armar los lugares. */
