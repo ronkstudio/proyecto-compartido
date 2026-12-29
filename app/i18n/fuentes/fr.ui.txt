@@ -958,3 +958,58 @@
 958|Pour avancer toute seule, nous utilisons votre position. Elle n'est pas enregistrée.
 959|Pas d'accès à la position : avancez avec ⏭.
 960|Votre téléphone n'a pas de voix dans cette langue : une autre peut être utilisée.
+961|Partager avec des amis
+962|Voyage en groupe
+963|Envoyez votre voyage à vos amis : chacun met 👍 ou 👎 sur les lieux et vous renvoie un lien avec ses votes. Sans compte : rien n'est enregistré en dehors des téléphones.
+964|Ajoutez des lieux à Mon voyage, puis partagez-les avec vos amis.
+965|1. Partagez votre voyage
+966|Votre surnom (facultatif)
+967|Par exemple, Caro
+968|Copier le lien
+969|Le lien ne contient que vos lieux et les jours. Si vous modifiez le voyage, renvoyez le lien.
+970|2. Ajoutez les votes reçus
+971|Si vous avez ouvert le lien d'un ami et qu'il n'a pas été ajouté, collez-le ici (vous pouvez en coller plusieurs).
+972|Collez ici les liens de vos amis
+973|Ajouter les votes
+974|Ont voté :
+975|Sans surnom
+976|3. Comment ils ont voté
+977|Voir dans l'ordre du voyage
+978|Trier par votes
+979|Vous n'avez encore ajouté aucun vote.
+980|Votes
+981|Pour
+982|Contre
+983|Trier Mon voyage par votes
+984|Effacer les votes
+985|« Trier Mon voyage par votes » place en premier, dans chaque jour, les lieux les plus votés.
+986|Ce lien ne fonctionne pas
+987|Il a peut-être été coupé lors de la copie. Demandez à la personne qui vous l'a envoyé de le renvoyer.
+988|Ce voyage concerne une autre ville
+989|Ouvrir le voyage
+990|On vous a partagé un voyage
+991|Voyage de
+992|Mettez 👍 sur ce que vous aimeriez faire et 👎 sur le reste. À la fin, envoyez vos votes avec le bouton ci-dessous.
+993|Certains lieux du voyage ne sont plus dans le guide et ne s'affichent pas.
+994|Ce voyage n'a aucun lieu
+995|J'aime
+996|Je n'aime pas
+997|Envoyez vos votes
+998|Lieux votés :
+999|Pour qu'on sache qui a voté
+1000|Envoyer mes votes
+1001|Un lien avec vos votes est créé : envoyez-le à la personne qui vous a partagé le voyage. Votre surnom n'est pas enregistré sur ce téléphone.
+1002|Votes ajoutés
+1003|Ces votes concernent un voyage dans une autre ville
+1004|Ces votes ne concernent pas votre voyage sur ce téléphone
+1005|Ouvrez le lien dans le navigateur où vous avez préparé le voyage, ou copiez-le et collez-le dans Mon voyage → Voyage en groupe.
+1006|Aller à Voyage en groupe
+1007|Mes votes
+1008|Mes votes pour ton voyage
+1009|Tu m'aides à choisir ? Vote pour les lieux de mon voyage.
+1010|Lien copié
+1011|Aucun lien de votes trouvé
+1012|Certains votes ont été ajoutés ; d'autres concernaient un autre voyage
+1013|Ces votes concernent un autre voyage
+1014|Mon voyage est trié par votes
+1015|Effacer les votes de vos amis ?

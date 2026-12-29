@@ -205,7 +205,7 @@
     if (juego && e.target.closest("[data-curso-sig]")) { juego.i++; juego.listo = false; pintar(); }
   });
 
-  V.curso = arg => {
+  V.curso = (api, arg) => {
     juego = null;
     const c = cursoDe();
     if (!c) return volver + '<div class="empty"><em>🗣️</em><b>Ya hablás el idioma de esta ciudad</b><p>El mini curso aparece en las ciudades donde se habla otro idioma.</p></div>';
