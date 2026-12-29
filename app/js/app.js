@@ -664,6 +664,7 @@
         city.categories.map(c => '<button class="cat" style="--c:' + c.color + '" data-go="' + attr({ cat: c.id }) + '"><span class="ico" aria-hidden="true">' + c.icon + "</span><span><b>" + esc(c.name) + "</b><span>" + esc(c.desc) + "</span></span></button>").join("") +
         (hasMap ? '<button class="cat" style="--c:#0c8599" data-go="' + attr({ mode: "mapa" }) + '"><span class="ico" aria-hidden="true">🗺️</span><span><b>Mapa</b><span>Todo sobre el plano</span></span></button>' : "") +
         linkCard("#/barrios", "#5b6b7c", "🏘️", "Barrios", "Qué tiene cada zona") +
+        linkCard("#/escapadas", "#2b8a3e", "🚗", "Escapadas cerca tuyo", "Hasta 300 km, por distancia") +   // tarjeta #464
       "</div></section>" +
 
       (!hay ? "" : '<section class="section">' + (plan.length ? '<a class="cta" href="#/armar"><span><b>✨ Armá tu viaje en 10 segundos</b><span>Decinos cuántos días venís y qué te gusta: te dejamos el recorrido listo, día por día.</span></span><i aria-hidden="true">→</i></a>' : "") +
@@ -1346,7 +1347,7 @@
       : r.name === "info" ? viewInfo(r.arg) : r.name === "moverse" ? viewInfo("moverse")
       : r.name === "consejos" ? viewInfo(r.arg === "practica" || r.arg === "calendario" ? r.arg : "seguridad")
       : r.name === "viaje" || r.name === "guardados" || r.name === "cuenta" ? viewTrip() : r.name === "itinerario" ? viewItinerary(r.arg)
-      : r.name === "armar" ? viewWizard() : r.name === "pasaporte" ? viewPassport() : viewHome();
+      : r.name === "armar" ? viewWizard() : r.name === "pasaporte" ? viewPassport() : r.name === "escapadas" && window.GUIA_ESCAPADAS_VISTA ? window.GUIA_ESCAPADAS_VISTA() : viewHome();
     paintResults();
     paintConv();
     const key = NAV[r.name] || r.name;
