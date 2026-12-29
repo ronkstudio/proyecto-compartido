@@ -9,6 +9,7 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 ## Últimos cambios
 
 - 29/12 · #463 · Guía imprimible / PDF: "Imprimir guía" (en Info, en cada plan y en Mi viaje) arma un documento limpio con portada, el plan o los planes, lugares por categoría con dirección y barrio, un mapa simple numerado, frases y emergencias; se imprime o se guarda como PDF desde el navegador (js/imprimir.js).
+- 29/12 · #465 · Mini curso de idioma (Info → Info práctica): 6 lecciones cortas (saludar, bar, moverse, números, compras, emergencias) más las frases de la ciudad, con pronunciación, audio con la voz del teléfono y un juego para practicar. 20 idiomas en `data/curso/`; el progreso queda en el celular.
 - 29/12 · #442 · Ciudad nueva: Ushuaia (207 lugares, 4 planes, 8 idiomas, tema azul del Canal Beagle y 7 fotos). Faltan fotos de la mayoría y lugares en varios niveles de precio (#260).
 - 29/12 · #458 · Viajes de varias ciudades: 12 recorridos armados (Argentina, Río de la Plata, Brasil, Perú, México, Nueva York y Florida, Europa clásica, Italia, Lisboa-Madrid-Barcelona, Europa central, Japón y Sudeste asiático) con días por ciudad, cómo ir de una a otra y botón para abrir cada ciudad. Se entra desde Inicio → "Planeá tu próximo viaje".
 - 29/12 · #462 · Viaje en grupo sin cuentas: en Mi viaje, "Compartir con amigos" arma un enlace con el viaje; cada amigo marca 👍/👎 y devuelve su enlace, y el dueño ve los votos y puede ordenar por votos. Solo un apodo opcional, nada se guarda fuera de los celulares (js/grupo.js).
@@ -17,7 +18,6 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 - 28/12 · #418 · Fotos, última tanda: 19 más en Berlín y París (ya revisadas). La cuarta pasada termina con 1.203 fotos nuevas en 46 ciudades; los lugares con foto pasan de 4.512 a 5.715.
 - 28/12 · #418 · Fotos, segunda tanda: 487 más en 18 ciudades (Viena, San Pablo, Osaka, Venecia, Atenas y otras), elegidas una por una en Wikimedia Commons; los lugares con foto llegan a 5.696. Se actualizan los números de "Faltan fotos".
 - 28/12 · #452 · Lisboa: la embajada de Uruguay (Rua Marquês de Fronteira 111) ya no está marcada como aproximada; su punto sale de OpenStreetMap y estaba corrido unos 300 m.
-- 28/12 · #48 · Plan "Día gastronómico" en 48 ciudades: café o desayuno, mercado o almuerzo clásico, algo dulce y cena típica, con lugares de la guía. No va en Dubái ni en Punta Cana, donde la lista de comida es floja.
 
 ## Decidido
 

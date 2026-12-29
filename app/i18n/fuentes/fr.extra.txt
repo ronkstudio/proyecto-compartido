@@ -319,3 +319,76 @@
 319|Journée gourmande
 320|Une journée pour goûter le plus typique.
 321|Une journée pour goûter le plus typique. Touchez chaque étape pour voir le détail.
+322|Mini-cours de langue
+323|Cinq minutes par jour avant le voyage : une leçon, écoutez-la et jouez. C'est enregistré sur ce téléphone.
+324|Leçons faites
+325|Jours de pratique
+326|Vous avez pratiqué aujourd'hui
+327|Pas encore aujourd'hui
+328|Leçon du jour
+329|Vous avez fait toutes les leçons !
+330|Révisez un peu pour ne pas oublier.
+331|Révision générale
+332|Votre téléphone n'a pas de voix pour cette langue, donc pas d'audio. Vous pouvez en ajouter une dans les réglages de synthèse vocale du téléphone.
+333|La prononciation est approximative, pour vous donner le courage de le dire. Avec un sourire et un « merci », c'est déjà gagné à moitié.
+334|Écouter
+335|S'entraîner : choisissez la traduction
+336|Bonnes réponses
+337|Très bien ! Leçon terminée.
+338|Presque : réécoutez les phrases et réessayez.
+339|Rejouer
+340|Retour au cours
+341|Très bien !
+342|Qu'est-ce que ça veut dire ?
+343|Bravo !
+344|Ce n'était pas ça.
+345|Suivant
+346|Vous parlez déjà la langue de cette ville
+347|Le mini-cours apparaît dans les villes où l'on parle une autre langue.
+348|Impossible de charger le cours
+349|Chargement…
+350|Cinq minutes par jour pour oser parler : phrases, audio et un jeu.
+351|Saluer
+352|Au café
+353|Nombres
+354|Shopping
+355|Phrases de cette ville
+356|Espagnol
+357|Anglais
+358|Portugais du Brésil
+359|Portugais du Portugal
+360|Français
+361|Italien
+362|Allemand
+363|Catalan
+364|Néerlandais
+365|Grec
+366|Turc
+367|Hongrois
+368|Tchèque
+369|Arabe
+370|Thaï
+371|Malais
+372|Chinois mandarin
+373|Cantonais
+374|Japonais
+375|Coréen
+376|Bonjour
+377|Un café, s'il vous plaît
+378|De l'eau, s'il vous plaît
+379|Une bière, s'il vous plaît
+380|Une table pour deux, s'il vous plaît
+381|C'est délicieux !
+382|Où est le métro ?
+383|Un billet, s'il vous plaît
+384|À cette adresse, s'il vous plaît
+385|C'est loin ?
+386|À gauche
+387|À droite
+388|Je regarde seulement, merci
+389|Je prends ça
+390|Je peux avoir un sac ?
+391|Appelez la police !
+392|Je suis perdu
+393|Où est l'hôpital ?
+394|On m'a volé
