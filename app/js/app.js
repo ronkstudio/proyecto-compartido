@@ -130,6 +130,8 @@
     byId[p.id] = p;
   });
   const places = city.places;
+  /* Desafíos por ciudad (js/desafios.js, tarjeta #471): sus sellos se suman a los del pasaporte y se cuentan con "ids". */
+  if (window.GUIA_VISTAS && window.GUIA_VISTAS.desafiosSellos) X.stamps = (X.stamps || []).concat(window.GUIA_VISTAS.desafiosSellos(byId));
   const stations = [];
   Object.keys(X.stations || {}).forEach(line => X.stations[line].forEach(s => stations.push({ line, name: s[0], ll: [s[1], s[2]] })));
   const lineColor = {};
@@ -176,6 +178,7 @@
   const visitedPlaces = () => places.filter(p => prefs.visited[p.id]);
   const stampCount = s => {
     const v = visitedPlaces();
+    if (s.ids) return s.ids.filter(i => prefs.visited[i]).length;
     if (s.barrios) return new Set(v.filter(p => p.inCity && p.barrio !== "Varios").map(p => p.barrio)).size;
     return v.filter(p => (!s.cat || p.cat === s.cat) && (!s.sub || p.sub === s.sub) && (!s.q || p.q >= s.q) && (!s.tag || (p.tags || []).some(t => s.tag.indexOf(t) > -1))).length;
   };
@@ -196,7 +199,7 @@
     return '<p><a class="link" href="#/viaje">← Mi viaje</a></p><h1 class="page-title">🛂 ' + esc(LOC.pasaporte || "Pasaporte") + '</h1>' +
       '<p class="page-sub">Marcá "Ya fui" en cada lugar que conozcas y ganá sellos. Queda guardado en este dispositivo.</p>' +
       '<div class="pass-top"><div><b>' + v.length + "</b><span>" + (v.length === 1 ? "lugar visitado" : "lugares visitados") + "</span></div><div><b>" + barrios + "</b><span>" + (barrios === 1 ? "barrio" : "barrios") + "</span></div><div><b>" + got.length + "/" + stamps.length + "</b><span>sellos</span></div></div>" +
-      '<div class="stamps">' + stamps.map(s => {
+      (window.GUIA_VISTAS && window.GUIA_VISTAS.desafiosCta ? window.GUIA_VISTAS.desafiosCta() : "") + '<div class="stamps">' + stamps.map(s => {
         const c = Math.min(stampCount(s), s.n), done = c >= s.n;
         return '<div class="stamp' + (done ? " done" : "") + '"><em aria-hidden="true">' + s.icon + "</em><b>" + esc(s.name) + "</b><span>" + esc(s.desc) + '</span><i>' + (done ? "¡Conseguido!" : c + " de " + s.n) + "</i></div>";
       }).join("") + "</div>" +
@@ -1350,7 +1353,7 @@
   const scrolls = {};
   const parse = h => { const p = (h || "").replace(/^#\/?/, "").split("/").map(decodeURIComponent); return { name: p[0] || "inicio", arg: p[1] }; };
   const route = () => parse(rendered);
-  const NAV = { barrios: "explorar", itinerario: "inicio", armar: "viaje", guardados: "viaje", pasaporte: "viaje", moverse: "info", consejos: "info", grupo: "viaje", votos: "viaje", rutas: "inicio", ruta: "inicio", curso: "info" };
+  const NAV = { barrios: "explorar", itinerario: "inicio", armar: "viaje", guardados: "viaje", pasaporte: "viaje", moverse: "info", consejos: "info", grupo: "viaje", votos: "viaje", rutas: "inicio", ruta: "inicio", curso: "info", desafios: "viaje" };
   const renderView = h => {
     const r = parse(h);
     destroyMap();

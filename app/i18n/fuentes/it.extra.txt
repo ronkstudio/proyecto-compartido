@@ -392,3 +392,34 @@
 392|Mi sono perso
 393|Dov'è l'ospedale?
 394|Mi hanno derubato
+395|Sfide
+396|Sfide da fare in famiglia. Tocca "Segna come visitato" in ogni luogo: quando completi una sfida, guadagni il suo timbro nel passaporto.
+397|Sfide completate
+398|Timbro ottenuto!
+399|Non ci sono ancora sfide per questa città
+400|Nel frattempo, continua a raccogliere timbri nel passaporto.
+401|Sfide per grandi e piccoli: completale e guadagna più timbri.
+402|Cacciatore di monumenti
+403|Trova questi luoghi famosi e scattati una foto in ognuno.
+404|Sali su un belvedere
+405|Guarda la città dall'alto e prova a trovare dove dormi.
+406|Detective dei musei
+407|Entra e scegli la cosa che ti piace di più in tutto il museo.
+408|Al parco a giocare
+409|Un po' all'aria aperta per correre, giocare e riposare.
+410|Assaggia il cibo tipico
+411|Siediti a mangiare qualcosa di davvero tipico di questa città.
+412|Qualcosa di dolce
+413|Un gelato, una torta o un dolce tipico della città.
+414|Giorno di mercato
+415|Gira per un mercato e guarda cosa compra la gente del posto.
+416|Viaggio nel passato
+417|Luoghi pieni di storia: immagina come si viveva una volta.
+418|Vicino all'acqua
+419|Fiume, canale o mare: una passeggiata vicino all'acqua.
+420|Animali e scienza
+421|Animali, stelle ed esperimenti per scoprire cose nuove.
+422|Torri e cupole
+423|Edifici enormi da guardare all'insù. Dentro si entra in silenzio.
+424|Passeggiata nel quartiere
+425|Cammina per queste strade e piazze piene di colore.

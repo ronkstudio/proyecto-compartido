@@ -392,3 +392,34 @@
 392|Ich habe mich verlaufen
 393|Wo ist das Krankenhaus?
 394|Ich wurde bestohlen
+395|Challenges
+396|Challenges für die ganze Familie. Tippe bei jedem Ort auf „Als besucht markieren": Wenn du eine Challenge schaffst, bekommst du ihren Stempel im Pass.
+397|Geschaffte Challenges
+398|Stempel geschafft!
+399|Für diese Stadt gibt es noch keine Challenges
+400|Sammle bis dahin weiter Stempel im Pass.
+401|Challenges für Groß und Klein: Schaff sie und sammle mehr Stempel.
+402|Wahrzeichen-Jäger
+403|Finde diese berühmten Orte und mach an jedem ein Foto.
+404|Steig auf einen Aussichtspunkt
+405|Schau dir die Stadt von oben an und such, wo du übernachtest.
+406|Museumsdetektiv
+407|Geh hinein und such dir dein Lieblingsstück im ganzen Museum aus.
+408|Ab in den Park
+409|Eine Weile draußen zum Rennen, Spielen und Ausruhen.
+410|Probier das typische Essen
+411|Setz dich hin und iss etwas, das typisch für diese Stadt ist.
+412|Etwas Süßes
+413|Ein Eis, ein Kuchen oder eine typische Süßigkeit der Stadt.
+414|Markttag
+415|Lauf über einen Markt und schau, was die Leute hier kaufen.
+416|Reise in die Vergangenheit
+417|Orte voller Geschichte: Stell dir vor, wie man früher gelebt hat.
+418|Am Wasser
+419|Fluss, Kanal oder Meer: ein Spaziergang am Wasser.
+420|Tiere und Wissenschaft
+421|Tiere, Sterne und Experimente, um Neues zu entdecken.
+422|Türme und Kuppeln
+423|Riesige Gebäude zum Hochschauen. Drinnen ist man leise.
+424|Spaziergang durchs Viertel
+425|Spazier durch diese bunten Straßen und Plätze.

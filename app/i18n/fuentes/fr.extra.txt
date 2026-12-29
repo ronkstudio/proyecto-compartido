@@ -392,3 +392,34 @@
 392|Je suis perdu
 393|Où est l'hôpital ?
 394|On m'a volé
+395|Défis
+396|Des défis à faire en famille. Touchez « Marquer comme visité » à chaque lieu : quand vous terminez un défi, vous gagnez son tampon dans le passeport.
+397|Défis réussis
+398|Tampon obtenu !
+399|Pas encore de défis pour cette ville
+400|En attendant, continuez à collectionner des tampons dans le passeport.
+401|Des défis pour petits et grands : réussissez-les et gagnez plus de tampons.
+402|Chasseur de monuments
+403|Trouvez ces lieux célèbres et prenez une photo devant chacun.
+404|Montez à un point de vue
+405|Regardez la ville d'en haut et essayez de trouver où vous dormez.
+406|Détective de musées
+407|Entrez et choisissez ce que vous préférez dans tout le musée.
+408|Au parc !
+409|Un moment en plein air pour courir, jouer et se reposer.
+410|Goûtez la cuisine typique
+411|Asseyez-vous pour manger quelque chose de vraiment local.
+412|Une douceur
+413|Une glace, un gâteau ou une douceur typique de la ville.
+414|Jour de marché
+415|Faites le tour d'un marché et regardez ce qu'achètent les gens d'ici.
+416|Voyage dans le passé
+417|Des lieux chargés d'histoire : imaginez comment on vivait autrefois.
+418|Au bord de l'eau
+419|Rivière, canal ou mer : une balade au bord de l'eau.
+420|Animaux et sciences
+421|Des animaux, des étoiles et des expériences pour découvrir de nouvelles choses.
+422|Tours et coupoles
+423|D'immenses édifices à admirer en levant la tête. À l'intérieur, on entre en silence.
+424|Balade dans le quartier
+425|Promenez-vous dans ces rues et places pleines de couleurs.

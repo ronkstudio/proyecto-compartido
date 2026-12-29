@@ -25,6 +25,7 @@ La versión publicada está en https://ronkstudio.github.io/proyecto-compartido/
 | `js/intro.js`, `css/intro.css` | La intro animada al entrar a cada ciudad y las figuras al tocar la portada |
 | `js/ilustraciones.js` | Las escenas dibujadas que reemplazan la foto de los lugares que no tienen (una por tipo de lugar). Para verlas todas juntas: `zz-ilustraciones.html` (no se publica) |
 | `js/curso.js`, `css/curso.css`, `data/curso/` | El mini curso de idioma (Info → Info práctica): lecciones, audio con la voz del teléfono y juego. Las frases van por idioma, un archivo por idioma en `data/curso/` |
+| `js/desafios.js`, `css/desafios.css`, `data/desafios.js` | Los desafíos por ciudad (tarjeta #471): retos con lugares de la guía que dan sellos en el pasaporte. Los retos de cada ciudad están en `data/desafios.js` |
 | `js/viajes.js` | Las pantallas que miran todas las ciudades a la vez (viajes de varias ciudades, tarjeta #458). Se conectan al router de `js/app.js` con `GUIA_VISTAS` |
 | `data/rutas.js` | Los recorridos de "Viajes de varias ciudades": ciudades, días y traslados. Fuentes: `docs/fuentes-rutas.md` |
 | `js/audioguia.js` | Las audioguías (tarjeta #466): lee en voz alta un plan, un día de Mi viaje o una ficha con la voz del teléfono, con pausa, anterior, siguiente y "avanzar sola" con la ubicación |
@@ -57,6 +58,7 @@ Casi todo se cambia en `data/`, sin tocar el funcionamiento:
 
 - **Sumar un lugar:** agregarlo a la lista de lugares de su ciudad copiando el formato de otro, y su ubicación en `<id>-coords.js`. El nombre interno se arma solo con el nombre: minúsculas, sin acentos y con guiones ("Café Tortoni" es `cafe-tortoni`). Sus textos se traducen con las listas de `i18n/fuentes/`.
 - **Cargar un aviso de paro o corte:** en `data/avisos.json` : dentro de la ciudad, uno con `tipo` (paro, marcha, corte u otro), `titulo`, `texto`, `desde` y `hasta` (AAAA-MM-DD, inclusive), `fuente` y `link` (https). Se ve solo entre esas fechas y después desaparece.
+- **Sumar desafíos a una ciudad:** en `data/desafios.js`, un bloque con su `id` y 8 a 12 filas `[modelo, cuántos, [lugares]]` (los modelos están en `js/desafios.js`). Sin bares ni salidas de noche: son para chicos.
 - **Sumar una ciudad:** pedile a Claude que use la skill `crear-ciudad`. Los pasos a mano están en [NUEVA-CIUDAD.md](NUEVA-CIUDAD.md) y los scripts en `herramientas/ciudad/`.
 
 Reglas: nada de precios ni horarios exactos, y los datos de salud (sin TACC, alergias) solo con una fuente.

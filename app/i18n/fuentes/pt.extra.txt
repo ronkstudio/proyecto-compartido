@@ -392,3 +392,34 @@
 392|Estou perdido
 393|Onde fica o hospital?
 394|Fui roubado
+395|Desafios
+396|Desafios para fazer em família. Toque em "Marcar que fui" em cada lugar: quando você completa um desafio, ganha o selo dele no passaporte.
+397|Desafios cumpridos
+398|Selo conquistado!
+399|Ainda não há desafios para esta cidade
+400|Enquanto isso, continue juntando selos no passaporte.
+401|Desafios para crianças e adultos: cumpra e ganhe mais selos.
+402|Caçador de ícones
+403|Encontre estes lugares famosos e tire uma foto em cada um.
+404|Suba a um mirante
+405|Olhe a cidade lá de cima e tente achar onde você está hospedado.
+406|Detetive de museus
+407|Entre e escolha o que você mais gostar no museu todo.
+408|Hora de brincar no parque
+409|Um tempo ao ar livre para correr, brincar e descansar.
+410|Prove a comida típica
+411|Sente-se para comer algo bem típico desta cidade.
+412|Algo doce
+413|Um sorvete, um bolo ou um doce típico da cidade.
+414|Dia de feira
+415|Percorra um mercado e veja o que o pessoal daqui compra.
+416|Viagem ao passado
+417|Lugares com muita história: imagine como se vivia antigamente.
+418|Perto da água
+419|Rio, canal ou mar: um passeio perto da água.
+420|Animais e ciência
+421|Animais, estrelas e experimentos para descobrir coisas novas.
+422|Torres e cúpulas
+423|Edifícios enormes para olhar para cima. Lá dentro, silêncio.
+424|Passeio pelo bairro
+425|Caminhe por estas ruas e praças cheias de cor.

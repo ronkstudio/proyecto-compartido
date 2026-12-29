@@ -57,7 +57,7 @@
     const id = ciudad(), city = window.CITY_DATA[id];
     const ids = new Set(city.places.map(p => slug(p.name)));
     const its = new Set((city.itineraries || []).map(i => i.id));
-    const lista = ["#/", "#/explorar", "#/mapa", "#/barrios", "#/viaje", "#/armar", "#/pasaporte", "#/curso", "#/curso/saludar", "#/curso/bar", "#/curso/ciudad", "#/curso/repaso", "#/grupo"]
+    const lista = ["#/", "#/explorar", "#/mapa", "#/barrios", "#/viaje", "#/armar", "#/pasaporte", "#/curso", "#/curso/saludar", "#/curso/bar", "#/curso/ciudad", "#/curso/repaso", "#/desafios", "#/grupo"]
       .concat(TABS.map(t => "#/info/" + t)).concat([...its].map(i => "#/itinerario/" + i))
       /* Las pantallas de js/viajes.js (viajes de varias ciudades y las que vengan, tarjeta #458). */
       .concat(window.GUIA_VISTAS_RECORRIDO ? window.GUIA_VISTAS_RECORRIDO() : []);

@@ -392,3 +392,34 @@
 392|I'm lost
 393|Where is the hospital?
 394|I've been robbed
+395|Challenges
+396|Challenges to do as a family. Tap "Mark as visited" at each place: when you complete a challenge, you earn its stamp in the passport.
+397|Challenges completed
+398|Stamp earned!
+399|There are no challenges for this city yet
+400|Meanwhile, keep collecting stamps in the passport.
+401|Challenges for kids and grown-ups: complete them and earn more stamps.
+402|Landmark hunter
+403|Find these famous places and take a photo at each one.
+404|Climb up to a viewpoint
+405|Look at the city from above and try to find where you're staying.
+406|Museum detective
+407|Go in and pick your favorite thing in the whole museum.
+408|Off to the park
+409|Some time outdoors to run, play and rest.
+410|Try the local food
+411|Sit down and eat something truly from this city.
+412|Something sweet
+413|An ice cream, a cake or a typical sweet from the city.
+414|Market day
+415|Walk around a market and see what the locals buy.
+416|Journey to the past
+417|Places full of history: imagine how people used to live.
+418|By the water
+419|River, canal or sea: a walk by the water.
+420|Animals and science
+421|Animals, stars and experiments to discover new things.
+422|Towers and domes
+423|Huge buildings to look up at. Inside, keep quiet.
+424|Neighborhood stroll
+425|Walk through these colorful streets and squares.
