@@ -8,6 +8,7 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 
 ## Últimos cambios
 
+- 29/12 · #464 · Escapadas cerca tuyo: desde Inicio o el globo, elegís de dónde salís (o usás tu ubicación, que no se guarda) y la guía muestra las ciudades y escapadas de todas las ciudades a menos de 300 km, en medio día, día completo y fin de semana, con tiempo aproximado. El índice (`data/escapadas.js`) se arma solo al publicar.
 - 28/12 · #456 · Revisión de París y Berlín: 80 lugares revisados, 0 cambiados, 0 sacados (39 siguen abiertos, 41 quedan sin confirmar porque su web no abrió). Solo se tocaron los registros y las fuentes.
 - 28/12 · #418 · Fotos, última tanda: 19 más en Berlín y París (ya revisadas). La cuarta pasada termina con 1.203 fotos nuevas en 46 ciudades; los lugares con foto pasan de 4.512 a 5.715.
 - 28/12 · #418 · Fotos, segunda tanda: 487 más en 18 ciudades (Viena, San Pablo, Osaka, Venecia, Atenas y otras), elegidas una por una en Wikimedia Commons; los lugares con foto llegan a 5.696. Se actualizan los números de "Faltan fotos".
@@ -17,7 +18,6 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 - 28/12 · #448 · Mapa: 16 lugares de San Pablo que no tenían punto ahora lo tienen (locales, escapadas y el Allianz Parque). En esta lista se borra lo que ya estaba hecho: Isla Saona tiene punto y las 6 ciudades que figuraban sin estaciones de metro ya las tienen.
 - 28/12 · #445 · París: "Al paso" suma Urfa Dürüm (comida kurda, Faubourg Saint-Denis) y Le Petit Vendôme (sándwiches, cerca de la Plaza Vendôme), con fuente; vuelve a tener 5 lugares, no todos en el Marais.
 - 28/12 · #48 · Plan "Salir de noche" en las 50 ciudades: atardecer, cena, un bar y música o un paseo de noche, con lugares cercanos que ya están en la guía. Las paradas "Noche" de todos los planes pasan a "De noche" (en inglés y otros idiomas salían como "Nightlife").
-- 28/12 · #402 · Revisión de Berlín y París: 80 lugares revisados, 11 cambiados, 1 sacado (el Marché des Enfants Rouges, por el incendio de octubre). Byblos ahora es Chez Nassib; L'Arpège, 100 % vegetal; ubicaciones corregidas; salen los destacados vencidos.
 
 ## Decidido
 
@@ -101,7 +101,7 @@ La cantidad de lugares se contó el 19/11/2026 desde `data/` (lista `places` de 
 
 ## Qué hay en la app
 
-- **Inicio:** sugerencias según la hora, el día y el clima; "Hoy en …" en carruseles (de día, a la noche, mañana, esta semana, este mes); colecciones; planes armados; "Armá tu viaje"; avisos de paros y cortes (`data/avisos.json`); cambiar destino.
+- **Inicio:** sugerencias según la hora, el día y el clima; "Hoy en …" en carruseles (de día, a la noche, mañana, esta semana, este mes); colecciones; planes armados; "Armá tu viaje"; avisos de paros y cortes (`data/avisos.json`); cambiar destino; "Escapadas cerca tuyo" (también desde el globo): ciudades y escapadas a menos de 300 km de donde salís.
 - **Explorar:** buscador con sinónimos; filtros por tipo, barrio, precio, dieta y "abre hoy"; orden por recomendación, cercanía o precio.
 - **Ficha de lugar:** foto o portada con el nombre, consejo, precio en niveles, estación más cercana, cómo llegar, Google Maps, Uber, Booking para hoteles, qué hay cerca, "Marcar que fui".
 - **Mapa:** lugares, puntos de ayuda (turismo, comisarías, hospitales, consulados, estaciones) y, en Buenos Aires, capas de zonas.
@@ -114,7 +114,7 @@ La cantidad de lugares se contó el 19/11/2026 desde `data/` (lista `places` de 
 ## Qué NO se probó
 
 - Nada en un iPhone ni en un Android de verdad: fluidez del globo y de las intros, "reducir movimiento", instalación, uso sin internet real.
-- "Cerca mío" y "Mi ubicación" con el permiso real de un celular (se probó con una ubicación simulada).
+- "Cerca mío", "Mi ubicación" y "Usar mi ubicación" de Escapadas con el permiso real de un celular (se probó con una ubicación simulada).
 - Compartir con el menú del celular, la ventana de impresión de verdad, y que los enlaces de Uber, Google Maps, Booking, WhatsApp y teléfonos abran bien (se revisó que estén bien armados).
 
 ## Qué falta o está flojo en todas las ciudades

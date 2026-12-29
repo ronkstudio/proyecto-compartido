@@ -89,7 +89,7 @@
   const actual = () => (window.GUIA_CIUDAD && window.GUIA_CIUDAD.id) || "";
   const enlaceFicha = l => l.c.id === actual() ? "#/lugar/" + encodeURIComponent(l.id) : "?ciudad=" + l.c.id + "#/lugar/" + encodeURIComponent(l.id);
 
-  const fila = l => '<li class="esc-item"><span class="esc-txt"><b>' + esc(l.name) + "</b>" +
+  const fila = l => '<li class="esc-item"><span class="esc-txt"><b data-notr>' + esc(l.name) + "</b>" +
       '<span class="esc-meta">' + bandera(l.c) + "<span>" + esc(l.c.name) + '</span> · <span data-notr>' + dist(l.d) + "</span> · <span data-notr>" + tiempo(l.d) + "</span> <span>en auto o micro</span></span></span>" +
       '<a class="btn esc-ver" href="' + enlaceFicha(l) + '">Ver la ficha</a></li>';
   const filaCiudad = x => '<li class="esc-item"><span class="esc-txt"><b>' + bandera(x.c) + "<span>" + esc(x.c.name) + "</span></b>" +
