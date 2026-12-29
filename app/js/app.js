@@ -991,7 +991,7 @@
         '<p class="plan-actions"><a class="btn primary" href="#/armar">✨ Armar mi viaje automático</a><button class="btn" data-go="' + attr({}) + '">Explorar lugares</button></p></div>' + profileHtml();
     }
     const days = nDays();
-    html += '<p class="trip-main"><a class="btn primary" href="#/armar">✨ Armar automático</a><button class="btn" data-shareplan>Compartir</button></p>' +
+    html += '<p class="trip-main"><a class="btn primary" href="#/armar">✨ Armar automático</a><button class="btn" data-shareplan>Compartir</button><a class="btn gr-ir" href="#/grupo">👥 Compartir con amigos</a></p>' +
       '<p class="trip-more"><button class="link" data-addday>＋ Agregar un día</button><button class="link" data-print>Imprimir / PDF</button><a class="link" href="#/pasaporte">🛂 Pasaporte</a><button class="link danger" data-clearplan>Vaciar</button></p>' +
       '<label class="trip-date"><span>¿Qué día llegás?</span><input type="date" id="trip-start" value="' + esc(prefs.start) + '"></label>' +
       '<p class="hint" style="margin-top:6px">' + (prefs.start ? "Te avisamos en rojo si un lugar suele cerrar el día que lo agendaste." : "Con la fecha te avisamos si algún lugar cierra el día que lo agendaste.") + "</p>" +
@@ -1341,7 +1341,7 @@
   const scrolls = {};
   const parse = h => { const p = (h || "").replace(/^#\/?/, "").split("/").map(decodeURIComponent); return { name: p[0] || "inicio", arg: p[1] }; };
   const route = () => parse(rendered);
-  const NAV = { barrios: "explorar", itinerario: "inicio", armar: "viaje", guardados: "viaje", pasaporte: "viaje", moverse: "info", consejos: "info" };
+  const NAV = { barrios: "explorar", itinerario: "inicio", armar: "viaje", guardados: "viaje", pasaporte: "viaje", moverse: "info", consejos: "info", grupo: "viaje", votos: "viaje" };
   const renderView = h => {
     const r = parse(h);
     destroyMap();
@@ -1349,7 +1349,8 @@
       : r.name === "info" ? viewInfo(r.arg) : r.name === "moverse" ? viewInfo("moverse")
       : r.name === "consejos" ? viewInfo(r.arg === "practica" || r.arg === "calendario" ? r.arg : "seguridad")
       : r.name === "viaje" || r.name === "guardados" || r.name === "cuenta" ? viewTrip() : r.name === "itinerario" ? viewItinerary(r.arg)
-      : r.name === "armar" ? viewWizard() : r.name === "pasaporte" ? viewPassport() : viewHome();
+      : r.name === "armar" ? viewWizard() : r.name === "pasaporte" ? viewPassport()
+      : VISTAS[r.name] ? VISTAS[r.name](API, r.arg) : viewHome();
     paintResults();
     paintConv();
     const key = NAV[r.name] || r.name;
@@ -1392,6 +1393,14 @@
     go(toMap ? "#/mapa" : "#/explorar", true);
   };
   window.addEventListener("hashchange", sync);
+  /* Pantallas que viven en su propio archivo (js/grupo.js, tarjeta #462): app.js les pasa lo que necesitan. */
+  const VISTAS = window.GUIA_VISTAS || {};
+  const API = {
+    city, CITY_ID, byId, places, cats, esc, attr, store, toast, priceHtml,
+    get plan() { return plan; },
+    setPlan: p => { plan = p; savePlan(); rerender(); },
+    copyText: (t, m) => copyText(t, m), rerender: () => rerender(), go: (h, f) => go(h, f)
+  };
 
   /* Eventos del día de la agenda oficial de la Ciudad (tarjeta #65). Un paso automático los baja una vez por día a data/hoy.json.
      Si el archivo no está, no carga o es viejo (más de 3 días), la sección "Hoy" sigue solo con la agenda fija. */
@@ -1423,7 +1432,7 @@
      donde está lo importante para no tener problemas. Sale una sola vez por celular; se cierra con el botón, la X, tocando afuera o con Escape. */
   const AVISO_KEY = porCiudad("guia.avisoInfo");
   const mostrarAviso = () => {
-    if (store.get(AVISO_KEY, 0) || /^#\/info/.test(location.hash)) return;
+    if (store.get(AVISO_KEY, 0) || /^#\/(info|grupo|votos)/.test(location.hash)) return;
     const w = document.createElement("div");
     w.className = "aviso-fondo";
     w.innerHTML = '<div class="aviso" role="dialog" aria-modal="true" aria-labelledby="aviso-t">' +
