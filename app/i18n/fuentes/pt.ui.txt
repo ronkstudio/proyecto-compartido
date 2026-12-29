@@ -1087,3 +1087,44 @@
 1087|Buscando passeios
 1088|Não conseguimos carregar os passeios
 1089|Punta del Este
+1090|Quando vale a pena ir?
+1091|Clima, temporada e festas, mês a mês
+1092|Para onde ir em cada mês?
+1093|As cidades com o melhor clima naquele mês
+1094|Quando vale a pena ir? Clima e temporada mês a mês
+1095|Ainda não temos o clima desta cidade
+1096|O clima de cada mês (médias de muitos anos), quando há mais gente e as grandes festas. O tempo de um ano específico pode ser diferente.
+1097|Melhores meses
+1098|Boa época
+1099|Mais movimento
+1100|Menos movimento
+1101|Frio
+1102|Fresco
+1103|Ameno
+1104|Quente
+1105|Calor
+1106|Muito calor
+1107|Pouca chuva
+1108|Alguma chuva
+1109|Bastante chuva
+1110|Muita chuva
+1111|Temperatura agradável
+1112|Faz frio
+1113|Faz calor
+1114|Chove bastante
+1115|Mês a mês
+1116|Ver todas as cidades
+1117|As cidades do guia, da que tem o melhor clima naquele mês à que tem o pior: temperatura para caminhar, pouca chuva, temporada e festas.
+1118|Mês
+1119|janeiro
+1120|fevereiro
+1121|março
+1122|abril
+1123|maio
+1124|junho
+1125|julho
+1126|agosto
+1127|setembro
+1128|outubro
+1129|novembro
+1130|dezembro

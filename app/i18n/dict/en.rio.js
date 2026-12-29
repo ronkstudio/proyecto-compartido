@@ -245,7 +245,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El festival internacional de cine, con funciones en toda la ciudad.": "The international film festival, with screenings all over the city.",
 "Navidad en la Lagoa": "Christmas at the Lagoa",
 "Luces de Navidad en la laguna y en los barrios de la zona sur.": "Christmas lights on the lagoon and in the south-zone neighbourhoods.",
-"Réveillon en Copacabana": "New Year's Eve in Copacabana",
 "Millones de personas vestidas de blanco reciben el año en la playa, con shows y fuegos artificiales sobre el mar.": "Millions of people dressed in white welcome the new year on the beach, with shows and fireworks over the sea.",
 "Entrada y salida: en el metro, en los shoppings y en los negocios.": "Entrance and exit: on the metro, in malls and in shops.",
 "Posto": "Posto",

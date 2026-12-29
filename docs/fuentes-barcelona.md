@@ -110,3 +110,9 @@ Se sumaron 20 lugares. La ciudad pasa de 220 (tope orientativo); no se borró ni
 - Loewe: la tienda en Passeig de Gràcia 35 está en OpenStreetMap.
 - Ubicación: OpenStreetMap (Nominatim).
 - Siguen con menos de 3: noche $$$$; tours $, $$$ y $$$$; excursiones $$$ y $$$$; deporte $$$; entretenimiento gratis y $$$$.
+
+## Clima mes por mes (tarjeta #459)
+
+- Temperatura máxima y mínima promedio y lluvia de cada mes (pantalla "¿Cuándo conviene ir?", `app/data/clima.js`): tabla "Climate" de la Wikipedia en inglés, https://en.wikipedia.org/wiki/Barcelona (estación: Josep Tarradellas Barcelona–El Prat Airport). Bajado el 29/12/2026 con `herramientas/ciudad/clima.pl`.
+- Meses con más o menos gente y mejores meses: lo que ya dice Info de esta ciudad ("Clima y cuándo venir"), con las fuentes de este archivo.
+- Fiestas de cada mes: el calendario de la ciudad (`events` de `app/data/barcelona-extra.js`).

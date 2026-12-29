@@ -138,7 +138,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Bocagrande y las playas": "Bocagrande and the beaches",
 "Festival Internacional de Música": "International Music Festival",
 "Música clásica en teatros, iglesias y plazas de la ciudad vieja.": "Classical music in the old city's theaters, churches and squares.",
-"Hay Festival": "Hay Festival",
 "Charlas y lecturas con escritores de todo el mundo.": "Talks and readings with writers from all over the world.",
 "Fiestas de la Candelaria": "Candelaria festivities",
 "Procesiones y subida al cerro de la Popa en honor a la patrona.": "Processions and a climb up La Popa hill in honor of the patron saint.",

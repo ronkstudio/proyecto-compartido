@@ -583,7 +583,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Autos con chofer, taxis y comida a domicilio, muy usada en Dubái.": "VTC, taxis et livraison de repas, très utilisée à Dubaï.",
 "La app oficial del transporte: recorridos, horarios y saldo de la tarjeta Nol.": "L'appli officielle des transports : itinéraires, horaires et solde de la carte Nol.",
 "De mediados de diciembre a fines de enero": "De mi-décembre à fin janvier",
-"Dubai Shopping Festival": "Dubai Shopping Festival",
 "Más de un mes de descuentos en tiendas y centros comerciales, con fuegos artificiales, recitales y sorteos.": "Plus d'un mois de soldes dans les boutiques et centres commerciaux, avec feux d'artifice, concerts et tirages au sort.",
 "Fecha cambia cada año (en 2027, febrero y marzo)": "La date change chaque année (en 2027, février et mars)",
 "Eid al-Fitr y Eid al-Adha": "Aïd al-Fitr et Aïd al-Adha",

@@ -67,3 +67,9 @@ Se sumaron 14 lugares. Datos y nivel de precio leídos en Wikivoyage en inglés 
 - Quedaron afuera Cook in Rio (la dirección no coincide entre fuentes) y la lancha de Paraty (fuente de un solo operador, sin punto confirmado).
 - Quedó afuera Rio Design Hotel: no aparece en OpenStreetMap.
 - Siguen con menos de 3 (solo se buscó en Wikivoyage): imperdibles $$$; noche gratis, $, $$$ y $$$$; tours $, $$$ y $$$$; excursiones $$$ y $$$$; dormir $$$; compras $$$ y $$$$; deporte $$$ y $$$$; entretenimiento gratis, $ y $$$$.
+
+## Clima mes por mes (tarjeta #459)
+
+- Temperatura máxima y mínima promedio y lluvia de cada mes (pantalla "¿Cuándo conviene ir?", `app/data/clima.js`): tabla "Climate" de la Wikipedia en inglés, https://en.wikipedia.org/wiki/Rio_de_Janeiro (estación: Rio de Janeiro (Saúde, Rio de Janeiro)). Bajado el 29/12/2026 con `herramientas/ciudad/clima.pl`.
+- Meses con más o menos gente y mejores meses: lo que ya dice Info de esta ciudad ("Clima y cuándo venir"), con las fuentes de este archivo.
+- Fiestas de cada mes: el calendario de la ciudad (`events` de `app/data/rio-extra.js`).

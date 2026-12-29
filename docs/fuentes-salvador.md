@@ -11,3 +11,9 @@ Leídas el 23/12/2026.
 - Webs oficiales enlazadas (metro, aeropuerto, movilidad, turismo de Bahía): revisadas el 23/12/2026.
 - Niveles de precio: estimados por tipo de lugar y zona; no se guardan montos.
 - Sin datos de dieta ni premios: no hay fuente leída.
+
+## Clima mes por mes (tarjeta #459)
+
+- Temperatura máxima y mínima promedio y lluvia de cada mes (pantalla "¿Cuándo conviene ir?", `app/data/clima.js`): tabla "Climate" de la Wikipedia en inglés, https://en.wikipedia.org/wiki/Salvador,_Bahia (estación: Salvador (Bahia) 1991–2020 normals, extremes 1911–present). Bajado el 29/12/2026 con `herramientas/ciudad/clima.pl`.
+- Meses con más o menos gente y mejores meses: lo que ya dice Info de esta ciudad ("Clima y cuándo venir"), con las fuentes de este archivo.
+- Fiestas de cada mes: el calendario de la ciudad (`events` de `app/data/salvador-extra.js`).

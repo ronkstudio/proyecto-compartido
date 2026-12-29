@@ -160,7 +160,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un enorme festival de música electrónica en el centro.": "在市中心举行的大型电子音乐节。",
 "Fuegos artificiales sobre la bahía y la playa.": "海湾和海滩上空的烟花。",
 "Principios de diciembre": "十二月初",
-"Art Basel Miami Beach": "Art Basel Miami Beach",
 "La gran feria de arte, con muestras en toda la ciudad. Los hoteles se llenan.": "大型艺术博览会，全城都有展览。酒店会爆满。",
 "Comer en Miami": "在迈阿密用餐",
 "Sándwich cubano": "古巴三明治",

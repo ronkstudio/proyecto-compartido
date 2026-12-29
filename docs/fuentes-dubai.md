@@ -22,3 +22,9 @@ Todas leídas el 2/12/2026.
 ## Estaciones (#337)
 
 - OpenStreetMap (Overpass, relaciones de metro, tren y tranvía y sus paradas), consultado el 4/12/2026.
+
+## Clima mes por mes (tarjeta #459)
+
+- Temperatura máxima y mínima promedio y lluvia de cada mes (pantalla "¿Cuándo conviene ir?", `app/data/clima.js`): tabla "Climate" de la Wikipedia en inglés, https://en.wikipedia.org/wiki/Climate_of_Dubai (estación: Dubai (maximum records from both Jebel Ali and international airport)). Bajado el 29/12/2026 con `herramientas/ciudad/clima.pl`.
+- Meses con más o menos gente y mejores meses: lo que ya dice Info de esta ciudad ("Clima y cuándo venir"), con las fuentes de este archivo.
+- Fiestas de cada mes: el calendario de la ciudad (`events` de `app/data/dubai-extra.js`).

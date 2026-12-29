@@ -25,3 +25,9 @@ Teléfonos de emergencia, seguridad y datos del país: los mismos de Bogotá (do
 
 ## Fotos
 - 40 fotos de Wikimedia Commons con licencia libre (búsqueda en Wikidata y Commons), revisadas a ojo.
+
+## Clima mes por mes (tarjeta #459)
+
+- Temperatura máxima y mínima promedio y lluvia de cada mes (pantalla "¿Cuándo conviene ir?", `app/data/clima.js`): tabla "Climate" de la Wikipedia en inglés, https://en.wikipedia.org/wiki/Cartagena,_Colombia (estación: Cartagena (Rafael Núñez International Airport) 1991–2020). Bajado el 29/12/2026 con `herramientas/ciudad/clima.pl`.
+- Meses con más o menos gente y mejores meses: lo que ya dice Info de esta ciudad ("Clima y cuándo venir"), con las fuentes de este archivo.
+- Fiestas de cada mes: el calendario de la ciudad (`events` de `app/data/cartagena-extra.js`).

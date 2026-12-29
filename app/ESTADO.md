@@ -8,6 +8,7 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 
 ## Últimos cambios
 
+- 29/12 · #459 · ¿Cuándo conviene ir?: en cada ciudad, mes por mes, temperatura máxima y mínima promedio, lluvia, si hay más o menos gente, los mejores meses y las fiestas grandes (clima de la Wikipedia en inglés, 51 ciudades con Ushuaia). Y "¿Adónde ir en <mes>?", que ordena las ciudades por el clima de ese mes. Desde Inicio y desde Info → Calendario.
 - 29/12 · #464 · Escapadas cerca tuyo: desde Inicio o el globo, elegís de dónde salís (o usás tu ubicación, que no se guarda) y la guía muestra las ciudades y escapadas de todas las ciudades a menos de 300 km, en medio día, día completo y fin de semana, con tiempo aproximado. El índice (`data/escapadas.js`) se arma solo al publicar.
 - 29/12 · #465 · Mini curso de idioma (Info → Info práctica): 6 lecciones cortas (saludar, bar, moverse, números, compras, emergencias) más las frases de la ciudad, con pronunciación, audio con la voz del teléfono y un juego para practicar. 20 idiomas en `data/curso/`; el progreso queda en el celular.
 - 29/12 · #442 · Ciudad nueva: Ushuaia (207 lugares, 4 planes, 8 idiomas, tema azul del Canal Beagle y 7 fotos). Faltan fotos de la mayoría y lugares en varios niveles de precio (#260).
@@ -17,7 +18,6 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 - 28/12 · #456 · Revisión de París y Berlín: 80 lugares revisados, 0 cambiados, 0 sacados (39 siguen abiertos, 41 quedan sin confirmar porque su web no abrió). Solo se tocaron los registros y las fuentes.
 - 28/12 · #418 · Fotos, última tanda: 19 más en Berlín y París (ya revisadas). La cuarta pasada termina con 1.203 fotos nuevas en 46 ciudades; los lugares con foto pasan de 4.512 a 5.715.
 - 28/12 · #418 · Fotos, segunda tanda: 487 más en 18 ciudades (Viena, San Pablo, Osaka, Venecia, Atenas y otras), elegidas una por una en Wikimedia Commons; los lugares con foto llegan a 5.696. Se actualizan los números de "Faltan fotos".
-- 28/12 · #452 · Lisboa: la embajada de Uruguay (Rua Marquês de Fronteira 111) ya no está marcada como aproximada; su punto sale de OpenStreetMap y estaba corrido unos 300 m.
 
 ## Decidido
 
@@ -109,7 +109,7 @@ La cantidad de lugares se contó el 19/11/2026 desde `data/` (lista `places` de 
 - **Mi viaje:** lugares por día, orden por cercanía, ruta en Google Maps, compartir e imprimir, pronóstico, avisos de cierre, armado automático y perfil de viaje (dieta, presupuesto, chicos). El orden se cambia con flechas.
 - **Info:** Recién llegado, moverse (con alquiler de auto), seguridad, ayuda, info práctica, tu vuelo (check-in), apps útiles, calendario y frases.
 - **Pasaporte** con sellos por ciudad; **botón SOS** arriba, en todas las pantallas.
-- **Planeá tu próximo viaje** (Inicio): viajes de varias ciudades, con días por ciudad y traslados (`data/rutas.js`, `js/viajes.js`; tarjeta #458).
+- **Planeá tu próximo viaje** (Inicio): viajes de varias ciudades, con días por ciudad y traslados (tarjeta #458); "¿Cuándo conviene ir?", el clima, la temporada y las fiestas de la ciudad mes por mes, y "¿Adónde ir en cada mes?" (tarjeta #459). Datos en `data/rutas.js` y `data/clima.js`; pantallas en `js/viajes.js`.
 - **Idiomas:** 8, con el traductor de `i18n/traductor.js` y diccionarios separados por ciudad (`i18n/dict/`). Los nombres de lugares, calles y barrios quedan en el idioma local a propósito.
 - **Sin internet:** listas y textos funcionan; el mapa y las fotos necesitan conexión. Se actualiza sola cuando hay versión nueva.
 

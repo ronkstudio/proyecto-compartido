@@ -527,7 +527,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El fin del Ramadán: el barrio de Geylang Serai se llena de luces y de un gran mercado. Es feriado.": "The end of Ramadan: the Geylang Serai neighbourhood fills with lights and a big market. It is a public holiday.",
 "9 de agosto": "9 August",
 "El aniversario de la independencia, con un gran desfile, aviones y fuegos artificiales sobre Marina Bay.": "The independence anniversary, with a big parade, aircraft and fireworks over Marina Bay.",
-"Gran Premio de Fórmula 1": "Formula 1 Grand Prix",
 "Una carrera nocturna por las calles de Marina Bay: algunas calles se cierran y los hoteles se llenan.": "A night race through the streets of Marina Bay: some roads close and hotels fill up.",
 "Faroles en Chinatown y en los jardines, y los clásicos pasteles de luna.": "Lanterns in Chinatown and in the gardens, and the classic mooncakes.",
 "Octubre o noviembre (cambia cada año)": "October or November (changes every year)",

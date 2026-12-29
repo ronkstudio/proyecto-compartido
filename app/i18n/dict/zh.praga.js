@@ -193,7 +193,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Es feriado: los supermercados y negocios grandes suelen cerrar.": "当天是公共假日：超市和大型商店通常关门。",
 "Primero de mayo en Petřín": "佩特任山的五一节",
 "Según la tradición, las parejas se besan bajo un árbol en flor, junto a la estatua del poeta Mácha.": "按照传统，情侣们会在诗人马哈雕像旁的花树下接吻。",
-"Primavera de Praga": "布拉格之春",
 "El gran festival de música clásica de la ciudad.": "这座城市盛大的古典音乐节。",
 "28 de septiembre": "9月28日",
 "Día de San Wenceslao": "圣瓦茨拉夫日",

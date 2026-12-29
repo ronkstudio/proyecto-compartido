@@ -28,3 +28,9 @@ Leídas el 5/12/2026.
 ## Más opciones por precio (tarjeta #404, 15/12/2026)
 - Champagne Bar de The Surf Club: https://www.townofsurfsidefl.gov/departments-services/visit-surfside/food-and-beverage/the-champagne-bar-at-the-surf-club (nombre "Champagne Bar at The Surf Club", 9011 Collins Avenue, en el antiguo salón de baile del club de los años treinta, la mayor selección de champanes de Miami) ; coordenadas: Nominatim (Four Seasons Hotel at The Surf Club, 9011 Collins Avenue)
 - Nado con delfines en Theater of the Sea: https://theaterofthesea.com/ (abierto todo el año, 84721 Overseas Hwy, Islamorada; programas de nado con delfines y lobos marinos que incluyen la entrada general; los acompañantes miran desde el borde; shows y playa en la laguna) ; coordenadas: Nominatim (Theater of the Sea, 84721 Overseas Highway)
+
+## Clima mes por mes (tarjeta #459)
+
+- Temperatura máxima y mínima promedio y lluvia de cada mes (pantalla "¿Cuándo conviene ir?", `app/data/clima.js`): tabla "Climate" de la Wikipedia en inglés, https://en.wikipedia.org/wiki/Template:Miami_weatherbox (estación: Miami International Airport, 1991−2020 normals). Bajado el 29/12/2026 con `herramientas/ciudad/clima.pl`.
+- Meses con más o menos gente y mejores meses: lo que ya dice Info de esta ciudad ("Clima y cuándo venir"), con las fuentes de este archivo.
+- Fiestas de cada mes: el calendario de la ciudad (`events` de `app/data/miami-extra.js`).

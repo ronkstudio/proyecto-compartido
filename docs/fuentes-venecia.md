@@ -22,3 +22,9 @@ Leídas el 5/12/2026.
 - Salieron Bar Longhi y Skyline Rooftop Bar por no tener una página que se pudiera leer.
 - Los niveles quedan completos (3 o más) en todas las categorías; reemplaza lo anotado arriba.
 - Consulado de Perú: la embajada en Roma (docs/fuentes-roma.md).
+
+## Clima mes por mes (tarjeta #459)
+
+- Temperatura máxima y mínima promedio y lluvia de cada mes (pantalla "¿Cuándo conviene ir?", `app/data/clima.js`): tabla "Climate" de la Wikipedia en inglés, https://en.wikipedia.org/wiki/Venice (estación: Venice). Bajado el 29/12/2026 con `herramientas/ciudad/clima.pl`.
+- Meses con más o menos gente y mejores meses: lo que ya dice Info de esta ciudad ("Clima y cuándo venir"), con las fuentes de este archivo.
+- Fiestas de cada mes: el calendario de la ciudad (`events` de `app/data/venecia-extra.js`).

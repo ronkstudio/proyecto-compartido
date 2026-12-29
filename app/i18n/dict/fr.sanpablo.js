@@ -183,7 +183,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Virada Cultural": "Virada Cultural",
 "Una maratón cultural gratuita de 24 horas, sobre todo en el centro histórico.": "Un marathon culturel gratuit de 24 heures, surtout dans le centre historique.",
 "Mayo o junio, en el feriado de Corpus Christi": "Mai ou juin, pour le jour férié de la Fête-Dieu",
-"Parada del Orgullo": "Marche des fiertés",
 "Una de las más grandes del mundo, sobre la Avenida Paulista.": "L'une des plus grandes du monde, sur l'Avenida Paulista.",
 "Festival do Japão": "Festival do Japão",
 "El mayor evento de la comunidad japonesa de la ciudad: comida, tiendas y espectáculos.": "Le plus grand événement de la communauté japonaise de la ville : cuisine, boutiques et spectacles.",

@@ -160,7 +160,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Centro y Circuito Chico": "中心街とチコ周遊コース",
 "Cerros y excursiones": "山と小旅行",
 "Es temporada alta de lagos y trekking, con muchos viajeros argentinos. Conviene reservar con anticipación.": "湖とトレッキングのハイシーズンで、アルゼンチン人の旅行者がたくさん訪れます。早めの予約がおすすめです。",
-"Temporada de nieve": "雪のシーズン",
 "El centro de esquí abre cuando hay nieve suficiente: las fechas cambian cada año y se confirman con el centro de esquí. Las vacaciones de julio son la más cara y llena.": "スキー場は十分な雪があるときに開きます。日程は毎年変わるので、スキー場に確認してください。7月の休暇期間が最も高く、混み合います。",
 "Feriado nacional con la ciudad llena de visitantes y la tradición de los huevos de Pascua de chocolate.": "全国的な祝日で、街は観光客でいっぱいになります。チョコレートのイースターエッグの習慣があります。",
 "Feriado nacional, en plena temporada de nieve.": "全国的な祝日で、雪のシーズンの真っ只中です。",

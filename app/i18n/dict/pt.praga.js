@@ -193,7 +193,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Es feriado: los supermercados y negocios grandes suelen cerrar.": "É feriado: supermercados e lojas grandes costumam fechar.",
 "Primero de mayo en Petřín": "Primeiro de maio em Petřín",
 "Según la tradición, las parejas se besan bajo un árbol en flor, junto a la estatua del poeta Mácha.": "Segundo a tradição, os casais se beijam sob uma árvore florida, junto à estátua do poeta Mácha.",
-"Primavera de Praga": "Primavera de Praga",
 "El gran festival de música clásica de la ciudad.": "O grande festival de música clássica da cidade.",
 "28 de septiembre": "28 de setembro",
 "Día de San Wenceslao": "Dia de São Venceslau",

@@ -62,3 +62,5 @@ $1 Tage
 $1 Städte
 etwa $1,5 Std.
 etwa $1 Std.
+$1 mm
+Wohin im {1}?

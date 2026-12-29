@@ -1087,3 +1087,44 @@
 1087|Recherche d'escapades
 1088|Impossible de charger les escapades
 1089|Punta del Este
+1090|Quand partir ?
+1091|Climat, saison et fêtes, mois par mois
+1092|Où partir chaque mois ?
+1093|Les villes au meilleur climat ce mois-là
+1094|Quand partir ? Climat et saison mois par mois
+1095|Nous n'avons pas encore le climat de cette ville
+1096|Le climat de chaque mois (moyennes sur de nombreuses années), les périodes d'affluence et les grandes fêtes. Une année donnée peut être différente.
+1097|Meilleurs mois
+1098|Bonne période
+1099|Plus de monde
+1100|Moins de monde
+1101|Froid
+1102|Frais
+1103|Doux
+1104|Chaud
+1105|Très chaud
+1106|Canicule
+1107|Peu de pluie
+1108|Un peu de pluie
+1109|Assez pluvieux
+1110|Très pluvieux
+1111|Température agréable
+1112|Il fait froid
+1113|Il fait chaud
+1114|Il pleut pas mal
+1115|Mois par mois
+1116|Voir toutes les villes
+1117|Les villes du guide, de celle qui a le meilleur climat ce mois-là à celle qui a le moins bon : température pour marcher, peu de pluie, saison et fêtes.
+1118|Mois
+1119|janvier
+1120|février
+1121|mars
+1122|avril
+1123|mai
+1124|juin
+1125|juillet
+1126|août
+1127|septembre
+1128|octobre
+1129|novembre
+1130|décembre

@@ -116,7 +116,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Rambla, Pocitos y Carrasco": "Rambla, Pocitos e Carrasco",
 "Fines de enero a comienzos de marzo": "Da fine gennaio a inizio marzo",
 "Uno de los carnavales más largos del mundo, con murgas y tablados en los barrios.": "Uno dei carnevali più lunghi del mondo, con murgas e palchi nei quartieri.",
-"Desfile de Llamadas": "Sfilata delle Llamadas",
 "Las comparsas de candombe recorren las calles con sus tambores.": "I gruppi di candombe percorrono le strade con i loro tamburi.",
 "Semana de Turismo (Semana Santa)": "Settimana del Turismo (Settimana Santa)",
 "Semana Criolla del Prado": "Semana Criolla del Prado",

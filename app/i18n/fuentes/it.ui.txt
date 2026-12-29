@@ -1087,3 +1087,44 @@
 1087|Cerco gite
 1088|Non siamo riusciti a caricare le gite
 1089|Punta del Este
+1090|Quando conviene andare?
+1091|Clima, stagione e feste, mese per mese
+1092|Dove andare ogni mese?
+1093|Le città con il clima migliore in quel mese
+1094|Quando conviene andare? Clima e stagione mese per mese
+1095|Non abbiamo ancora il clima di questa città
+1096|Il clima di ogni mese (medie di molti anni), quando c'è più gente e le grandi feste. Il tempo di un singolo anno può essere diverso.
+1097|Mesi migliori
+1098|Buon periodo
+1099|Più affollato
+1100|Meno affollato
+1101|Freddo
+1102|Fresco
+1103|Mite
+1104|Caldo
+1105|Molto caldo
+1106|Caldissimo
+1107|Poca pioggia
+1108|Un po' di pioggia
+1109|Piuttosto piovoso
+1110|Molto piovoso
+1111|Temperatura piacevole
+1112|Fa freddo
+1113|Fa caldo
+1114|Piove parecchio
+1115|Mese per mese
+1116|Vedi tutte le città
+1117|Le città della guida, da quella con il clima migliore in quel mese a quella con il peggiore: temperatura per camminare, poca pioggia, stagione e feste.
+1118|Mese
+1119|gennaio
+1120|febbraio
+1121|marzo
+1122|aprile
+1123|maggio
+1124|giugno
+1125|luglio
+1126|agosto
+1127|settembre
+1128|ottobre
+1129|novembre
+1130|dicembre

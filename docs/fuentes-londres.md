@@ -89,3 +89,9 @@ Almacenes y supermercados: fichas de OpenStreetMap, con la sucursal exacta. Ubic
 
 Huecos que quedan por falta de fuente leída: noche $$$ (1) y $$$$ (2); tours gratis (1), $$$ (2) y $$$$ (1); excursiones $$$$ (2); hospedaje $$ (1); compras $$ (1) y $$$$ (3); deportes gratis (1), $ (1), $$$ (3) y $$$$ (3); entretenimiento $$$$ (2).
 No entraron por no tener ubicación o web legible: estación Aldwych, Lincoln House Hotel, Mudchute; English Heritage y Southbank Centre piden verificación.
+
+## Clima mes por mes (tarjeta #459)
+
+- Temperatura máxima y mínima promedio y lluvia de cada mes (pantalla "¿Cuándo conviene ir?", `app/data/clima.js`): tabla "Climate" de la Wikipedia en inglés, https://en.wikipedia.org/wiki/Template:London_weatherbox (estación: London (LHR)). Bajado el 29/12/2026 con `herramientas/ciudad/clima.pl`.
+- Meses con más o menos gente y mejores meses: lo que ya dice Info de esta ciudad ("Clima y cuándo venir"), con las fuentes de este archivo.
+- Fiestas de cada mes: el calendario de la ciudad (`events` de `app/data/londres-extra.js`).

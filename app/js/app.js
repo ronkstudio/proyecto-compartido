@@ -688,6 +688,9 @@
       /* Planear otro viaje: pantallas que miran todas las ciudades (js/viajes.js). Viajes de varias ciudades: tarjeta #458. */
       '<section class="section">' + head("Planeá tu próximo viaje") + '<div class="cats">' +
         linkCard("#/rutas", "#2f6f8f", "🗺️", "Viajes de varias ciudades", "Rutas armadas, días y traslados") +
+        /* ¿Cuándo conviene ir? y ¿Adónde ir en cada mes? (tarjeta #459) */
+        linkCard("#/cuando", "#c2410c", "☀️", "¿Cuándo conviene ir?", "Clima, temporada y fiestas, mes por mes") +
+        linkCard("#/mes", "#0f766e", "🧭", "¿Adónde ir en cada mes?", "Las ciudades con mejor clima ese mes") +
       "</div></section>" +
 
       '<section class="section">' + head("¿Cuánto es en mi moneda?") + convHtml() + "</section>" +
@@ -946,7 +949,9 @@
         '<section class="section">' + head("Lista para no olvidarte de nada") + checklistHtml() + "</section>" +
         '<div class="blocks" style="margin-top:24px">' + city.practical.concat(X.practicalMore || []).map((b, i) => blockHtml(b, i === 0)).join("") + "</div>";
     } else if (tab === "calendario") {
-      body = '<p class="hint">Fechas habituales: confirmá cada año antes de planificar.</p><div class="events">' + (X.events || []).map(e =>
+      /* El clima mes por mes de la ciudad (tarjeta #459). */
+      body = '<p><a class="link" href="#/cuando">☀️ ¿Cuándo conviene ir? Clima y temporada mes por mes →</a></p>' +
+        '<p class="hint">Fechas habituales: confirmá cada año antes de planificar.</p><div class="events">' + (X.events || []).map(e =>
         '<div class="event' + (e.m.indexOf(month) > -1 ? " now" : "") + '"><em aria-hidden="true">' + e.icon + "</em><span><small>" + esc(e.when) + (e.m.indexOf(month) > -1 ? " · este mes" : "") + "</small><b>" + esc(e.name) + "</b><span>" + esc(e.desc) + "</span></span></div>").join("") + "</div>";
     } else {
       body =
@@ -1351,7 +1356,7 @@
   const scrolls = {};
   const parse = h => { const p = (h || "").replace(/^#\/?/, "").split("/").map(decodeURIComponent); return { name: p[0] || "inicio", arg: p[1] }; };
   const route = () => parse(rendered);
-  const NAV = { barrios: "explorar", itinerario: "inicio", armar: "viaje", guardados: "viaje", pasaporte: "viaje", moverse: "info", consejos: "info", grupo: "viaje", votos: "viaje", rutas: "inicio", ruta: "inicio", curso: "info" };
+  const NAV = { barrios: "explorar", itinerario: "inicio", armar: "viaje", guardados: "viaje", pasaporte: "viaje", moverse: "info", consejos: "info", grupo: "viaje", votos: "viaje", rutas: "inicio", ruta: "inicio", curso: "info", cuando: "inicio", mes: "inicio" };
   const renderView = h => {
     const r = parse(h);
     destroyMap();

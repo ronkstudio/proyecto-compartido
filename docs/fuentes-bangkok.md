@@ -102,3 +102,9 @@ La ubicación de cada una sale de OpenStreetMap (office=diplomatic), 1/12/2026.
 - Horas en que no se vende alcohol y días budistas sin venta: se dice en general, sin horas, y puede haber cambiado.
 - Fechas del calendario (Songkran, Loy Krathong, festival vegetariano, Visakha Bucha, feria del Monte Dorado): fechas habituales, a confirmar cada año.
 - Que la Ciudad Antigua, Safari World, KidZania y el Museo de los Niños sigan abiertos con esos nombres: confirmados en OpenStreetMap, no en sus webs.
+
+## Clima mes por mes (tarjeta #459)
+
+- Temperatura máxima y mínima promedio y lluvia de cada mes (pantalla "¿Cuándo conviene ir?", `app/data/clima.js`): tabla "Climate" de la Wikipedia en inglés, https://en.wikipedia.org/wiki/Bangkok (estación: Bangkok Metropolis (1991–2020, extremes 1951–present)). Bajado el 29/12/2026 con `herramientas/ciudad/clima.pl`.
+- Meses con más o menos gente y mejores meses: lo que ya dice Info de esta ciudad ("Clima y cuándo venir"), con las fuentes de este archivo.
+- Fiestas de cada mes: el calendario de la ciudad (`events` de `app/data/bangkok-extra.js`).

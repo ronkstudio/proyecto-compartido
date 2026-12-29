@@ -1087,3 +1087,44 @@
 1087|Looking for getaways
 1088|We couldn't load the getaways
 1089|Punta del Este
+1090|When is the best time to go?
+1091|Weather, season and festivals, month by month
+1092|Where to go each month?
+1093|The cities with the best weather that month
+1094|When is the best time to go? Weather and season month by month
+1095|We don't have this city's weather yet
+1096|The weather in each month (averages over many years), when it's busiest and the big festivals. Any given year can be different.
+1097|Best months
+1098|Good time to go
+1099|Busier
+1100|Quieter
+1101|Cold
+1102|Cool
+1103|Mild
+1104|Warm
+1105|Hot
+1106|Very hot
+1107|Little rain
+1108|Some rain
+1109|Quite rainy
+1110|Very rainy
+1111|Pleasant temperature
+1112|It's cold
+1113|It's hot
+1114|Quite a lot of rain
+1115|Month by month
+1116|See all cities
+1117|The cities in the guide, from best to worst weather that month: temperature for walking, little rain, season and festivals.
+1118|Month
+1119|January
+1120|February
+1121|March
+1122|April
+1123|May
+1124|June
+1125|July
+1126|August
+1127|September
+1128|October
+1129|November
+1130|December

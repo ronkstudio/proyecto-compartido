@@ -75,3 +75,9 @@ Salen de OpenStreetMap (buscador Nominatim, comercios con shop=convenience, kios
 - Abrieron sus webs el 4/12/2026: 100maneiras.com, restauranteleven.com, lisboncharters.com, hoteltravelpark.com, vistaalegre.com, oitavosdunes.com, penhalonga.com, lisbonclub.com.
 - Los niveles de golf son una estimación: las webs no muestran el valor de la salida.
 - Quedaron afuera por pedir verificación o no abrir: Fifty Seconds, Chafariz do Vinho, Casino Lisboa y el Mercado de Campo de Ourique.
+
+## Clima mes por mes (tarjeta #459)
+
+- Temperatura máxima y mínima promedio y lluvia de cada mes (pantalla "¿Cuándo conviene ir?", `app/data/clima.js`): tabla "Climate" de la Wikipedia en inglés, https://en.wikipedia.org/wiki/Lisbon (estación: Lisbon (Instituto Geofísico D. Luís) (1991–2020 normals, extremes 1854–present)). Bajado el 29/12/2026 con `herramientas/ciudad/clima.pl`.
+- Meses con más o menos gente y mejores meses: lo que ya dice Info de esta ciudad ("Clima y cuándo venir"), con las fuentes de este archivo.
+- Fiestas de cada mes: el calendario de la ciudad (`events` de `app/data/lisboa-extra.js`).

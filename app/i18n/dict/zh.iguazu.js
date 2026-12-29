@@ -179,7 +179,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Parque Nacional y la selva": "国家公园与丛林",
 "Centro y Tres Fronteras": "市中心与三国交界处",
 "Es temporada alta, con calor, humedad y tormentas fuertes. Conviene reservar con anticipación y salir temprano al Parque Nacional.": "旺季,天气炎热潮湿,常有强雷雨。建议提前预订,并早点出发前往国家公园。",
-"Vacaciones de invierno": "冬季假期",
 "Es temporada alta por las vacaciones escolares de Argentina y de Brasil: más gente en el Parque y precios más altos.": "因阿根廷和巴西学校放假,现在是旺季:公园里人更多,价格也更高。",
 "Colectivo y remis": "公交车与预约出租车",
 "El colectivo es el bus urbano; el remis, un auto con chofer que se pide por teléfono.": "colectivo是市内公交车;remis是电话预约的带司机的车。",

@@ -193,7 +193,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Es feriado: los supermercados y negocios grandes suelen cerrar.": "It's a public holiday: supermarkets and large shops are usually closed.",
 "Primero de mayo en Petřín": "May Day on Petřín",
 "Según la tradición, las parejas se besan bajo un árbol en flor, junto a la estatua del poeta Mácha.": "By tradition, couples kiss under a blossoming tree next to the statue of the poet Mácha.",
-"Primavera de Praga": "Prague Spring",
 "El gran festival de música clásica de la ciudad.": "The city's great classical music festival.",
 "28 de septiembre": "September 28",
 "Día de San Wenceslao": "St. Wenceslas Day",
