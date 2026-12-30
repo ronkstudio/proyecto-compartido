@@ -499,3 +499,8 @@ Se revisaron 40 lugares; la mayoría de las webs oficiales no abrieron desde est
 - Temperatura máxima y mínima promedio y lluvia de cada mes (pantalla "¿Cuándo conviene ir?", `app/data/clima.js`): tabla "Climate" de la Wikipedia en inglés, https://en.wikipedia.org/wiki/Berlin (estación: Berlin (Brandenburg), 1991–2020, extremes 1957–present). Bajado el 29/12/2026 con `herramientas/ciudad/clima.pl`.
 - Meses con más o menos gente y mejores meses: lo que ya dice Info de esta ciudad ("Clima y cuándo venir"), con las fuentes de este archivo.
 - Fiestas de cada mes: el calendario de la ciudad (`events` de `app/data/berlin-extra.js`).
+
+## Revisión del 30/12/2026 (tarjeta #382)
+
+- Lugares de noche y tours: 22 siguen abiertos según su web oficial (agenda o contenido de fines de 2026 o 2027); el detalle por lugar está en `docs/revisiones/berlin.tsv`. 18 quedan sin confirmar porque la web no abrió, no mostraba fechas actuales o no se encontró una fuente oficial. Nada se sacó ni se cambió.
+- Mercado de Navidad del Gendarmenmarkt (destacado de `berlin-hoy.js`): `hasta` 31/12/2026, todavía vigente el 30/12; vence solo.

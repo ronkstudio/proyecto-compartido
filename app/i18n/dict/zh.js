@@ -1683,6 +1683,8 @@ window.I18N_FULL = {
 "Información turística": "旅游咨询",
 "Pasaportes, documentos y ayuda a sus ciudadanos. Dirección confirmada en el Ministerio de Relaciones Exteriores de Alemania.": "护照、证件及对本国公民的协助。地址经德国联邦外交部确认。",
 "Para hablar con quien no habla tu idioma: traduce lo que decís, textos y carteles con la cámara.": "和不会说你语言的人交流：翻译你说的话、文字，还能用相机翻译标牌。",
+"Montmartre": "Montmartre",
+"Roland Garros": "Roland Garros",
 "Todo lo que necesitás para recorrer la ciudad": "游览这座城市所需的一切",
 "Centro Histórico": "历史中心",
 "Día 1 · mañana": "第1天 · 上午",
