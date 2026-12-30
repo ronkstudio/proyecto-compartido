@@ -14,7 +14,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Torres, museos y mercados": "Hochhäuser, Museen und Märkte",
 "Walt Disney Concert Hall, los museos, Little Tokyo, Grand Central Market y Olvera Street.": "Walt Disney Concert Hall, die Museen, Little Tokyo, Grand Central Market und Olvera Street.",
 "Bien comunicado; de noche conviene moverse en app.": "Gut angebunden; nachts besser mit Fahrdienst-App unterwegs.",
-"Santa Mónica": "Santa Monica",
 "Muelle y playa": "Pier und Strand",
 "El muelle, la playa ancha, la peatonal y los hoteles frente al mar.": "Der Pier, der breite Strand, die Fußgängerzone und Hotels direkt am Meer.",
 "La opción de playa más cómoda sin auto.": "Die bequemste Strandoption ohne Auto.",

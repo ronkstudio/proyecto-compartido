@@ -192,7 +192,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Mayo a septiembre": "5月至9月",
 "Temporada de ballenas": "观鲸季",
 "En el invierno austral se pueden ver ballenas francas cerca de la costa sur y de Garopaba.": "南半球的冬季,可以在南部海岸和加罗帕巴附近看到露脊鲸。",
-"Septiembre a noviembre": "9月至11月",
 "Primavera tranquila": "宁静的春天",
 "Playas casi vacías, clima agradable y precios más bajos que en el verano.": "海滩几乎没人,天气宜人,价格比夏天低。",
 "Entrada y salida: en las terminales, en los shoppings y en los negocios.": "入口和出口:在车站、购物中心和商店里。",

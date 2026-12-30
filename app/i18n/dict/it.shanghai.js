@@ -420,7 +420,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Hostel cerca de Plaza del Pueblo y la calle Nanjing.": "Ostello vicino a Piazza del Popolo e a via Nanchino.",
 "Buen punto para moverte en metro.": "Buona base per spostarsi in metro.",
 "Hostel conocido en la zona de Jing'an.": "Ostello noto nella zona di Jing'an.",
-"Tiene espacios comunes para conocer gente.": "Ha spazi comuni per conoscere gente.",
 "Cadena china de hoteles sencillos y prolijos.": "Catena cinese di hotel semplici e curati.",
 "Confirmá que la sucursal reciba extranjeros.": "Verifica che la sede accetti stranieri.",
 "Cadena china de categoría media, cómoda.": "Catena cinese di fascia media, comoda.",

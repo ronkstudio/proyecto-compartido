@@ -58,7 +58,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Tren y buses de larga distancia": "火车和长途巴士",
 "Marrakech es la última parada hacia el sur: de ahí salen trenes a Casablanca, Rabat, Tánger y Fez.": "马拉喀什是南线的终点站:这里有开往卡萨布兰卡、拉巴特、丹吉尔和菲斯的火车。",
 "La terminal nueva reemplazó a la de Bab Doukkala; CTM y Alsa conectan con Essaouira, Agadir y Ouarzazate.": "新车站取代了巴布杜卡拉的旧车站;CTM和Alsa开往索维拉、阿加迪尔和瓦尔扎扎特。",
-"Comprar el pasaje": "购票",
 "Hacelo en la boletería, no con los que te lo ofrecen en la calle.": "请在售票处购买,不要买街上有人兜售的票。",
 "Marrakech-Menara (RAK)": "马拉喀什-梅纳拉机场(RAK)",
 "Está a pocos kilómetros del centro, con dos terminales en un mismo edificio.": "距市中心只有几公里,同一栋楼里有两个航站楼。",

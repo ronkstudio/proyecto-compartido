@@ -373,7 +373,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Heladería muy popular junto al canal.": "A very popular ice cream parlour by the canal.",
 "En días de calor hay fila.": "There's a queue on hot days.",
 "Helados italianos y copas grandes.": "Italian gelato and big sundaes.",
-"Se puede pedir para llevar.": "You can get it to take away.",
 "Lugeck": "Lugeck",
 "Helado hecho con leche de campo.": "Ice cream made with farm milk.",
 "Heladería clásica sobre la calle comercial.": "Classic ice cream parlour on the shopping street.",

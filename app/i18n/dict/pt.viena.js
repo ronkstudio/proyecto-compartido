@@ -373,7 +373,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Heladería muy popular junto al canal.": "Sorveteria muito popular junto ao canal.",
 "En días de calor hay fila.": "Em dias de calor há fila.",
 "Helados italianos y copas grandes.": "Sorvetes italianos e taças grandes.",
-"Se puede pedir para llevar.": "Dá para pedir para levar.",
 "Lugeck": "Lugeck",
 "Helado hecho con leche de campo.": "Sorvete feito com leite de fazenda.",
 "Heladería clásica sobre la calle comercial.": "Sorveteria clássica na rua comercial.",

@@ -373,7 +373,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Heladería muy popular junto al canal.": "运河边人气很旺的冰淇淋店。",
 "En días de calor hay fila.": "天热时要排队。",
 "Helados italianos y copas grandes.": "意式冰淇淋和大杯圣代。",
-"Se puede pedir para llevar.": "可以外带。",
 "Lugeck": "Lugeck",
 "Helado hecho con leche de campo.": "用农场牛奶制作的冰淇淋。",
 "Heladería clásica sobre la calle comercial.": "商业街上的经典冰淇淋店。",

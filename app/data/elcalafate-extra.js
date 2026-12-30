@@ -137,5 +137,8 @@ window.CITY_EXTRA.elcalafate = {
     "Terminales": [["Aeropuerto Comandante Armando Tola", -50.28084, -72.05131], ["Terminal de Ómnibus de El Calafate", -50.33737, -72.24537]]
   },
   photos: {
+    "glaciarium": "4/41/Glaciarium.jpg",
+    "glaciobar-bar-de-hielo-del-glaciarium": "4/41/Glaciarium.jpg",
+    "glaciar-perito-moreno": "c/c8/Glaciar-Perito-Moreno-01.jpg"
   }
 };

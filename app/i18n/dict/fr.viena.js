@@ -373,7 +373,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Heladería muy popular junto al canal.": "Glacier très populaire près du canal.",
 "En días de calor hay fila.": "Les jours de chaleur, il y a la queue.",
 "Helados italianos y copas grandes.": "Glaces à l'italienne et grandes coupes.",
-"Se puede pedir para llevar.": "On peut le prendre à emporter.",
 "Lugeck": "Lugeck",
 "Helado hecho con leche de campo.": "Glace faite avec du lait fermier.",
 "Heladería clásica sobre la calle comercial.": "Glacier classique sur la rue commerçante.",

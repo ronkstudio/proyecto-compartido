@@ -192,7 +192,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Mayo a septiembre": "May to September",
 "Temporada de ballenas": "Whale season",
 "En el invierno austral se pueden ver ballenas francas cerca de la costa sur y de Garopaba.": "In the southern winter you can see southern right whales near the southern coast and Garopaba.",
-"Septiembre a noviembre": "September to November",
 "Primavera tranquila": "Quiet spring",
 "Playas casi vacías, clima agradable y precios más bajos que en el verano.": "Nearly empty beaches, pleasant weather and lower prices than in summer.",
 "Entrada y salida: en las terminales, en los shoppings y en los negocios.": "Entrance and exit: in terminals, shopping malls and stores.",

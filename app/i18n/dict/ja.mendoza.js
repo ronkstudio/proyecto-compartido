@@ -276,7 +276,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Trattoria de cocina italiana, a unas cuadras de la terminal.": "イタリア料理のトラットリアで、ターミナルから数ブロック。",
 "Queda lejos del centro: conviene remís.": "中心街から遠いので、タクシーで行くのがおすすめ。",
 "Restaurante de sushi sobre la avenida Belgrano.": "ベルグラノ大通りにある寿司レストラン。",
-"Para variar después de varios días de carne.": "何日も肉が続いたあとの気分転換に。",
 "Restaurante de comida china de barrio.": "近所の中華料理店。",
 "Para una cena económica.": "安く夕食をすませたいときに。",
 "Bistró de cocina mediterránea y platos de estación.": "地中海料理と季節の料理を出すビストロ。",
