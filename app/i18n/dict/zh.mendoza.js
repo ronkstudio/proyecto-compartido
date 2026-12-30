@@ -175,7 +175,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Bodegas y excursiones": "酒庄与郊游",
 "Es temporada alta, con calor fuerte y seco. Conviene reservar bodegas y hospedaje con anticipación.": "这是旺季,天气炎热干燥。最好提前预订酒庄和住宿。",
 "Fines de febrero o principios de marzo": "2月底或3月初",
-"Fiesta Nacional de la Vendimia": "Fiesta Nacional de la Vendimia",
 "La fiesta más grande de la provincia, con desfile, shows y la elección de la reina. Las fechas se confirman cada año.": "这是全省最大的节日,有游行、演出和选美女王。日期每年确认。",
 "Es la época de la cosecha de la uva: las bodegas están en plena actividad y los viñedos cambian de color.": "这是葡萄收获的季节:酒庄忙得热火朝天,葡萄园的颜色也在变化。",
 "Los centros de esquí de la alta montaña abren cuando hay nieve suficiente: las fechas cambian cada año. Las vacaciones de julio son la época más cara.": "高山滑雪场在积雪足够时开放:日期每年不同。7月假期是最贵的时期。",

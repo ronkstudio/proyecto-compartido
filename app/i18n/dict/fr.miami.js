@@ -160,7 +160,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un enorme festival de música electrónica en el centro.": "Un immense festival de musique électronique au centre-ville.",
 "Fuegos artificiales sobre la bahía y la playa.": "Feux d'artifice sur la baie et la plage.",
 "Principios de diciembre": "Début décembre",
-"Art Basel Miami Beach": "Art Basel Miami Beach",
 "La gran feria de arte, con muestras en toda la ciudad. Los hoteles se llenan.": "La grande foire d'art, avec des expositions dans toute la ville. Les hôtels affichent complet.",
 "Comer en Miami": "Manger à Miami",
 "Sándwich cubano": "Sandwich cubain",

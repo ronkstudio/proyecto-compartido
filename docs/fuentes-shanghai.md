@@ -47,3 +47,9 @@ De dónde sale cada dato de Shanghái en la guía. Revisado el 11/12/2026.
 - Shanghai Film Park: https://english.shanghai.gov.cn/en-ScenicSpots/20240528/732ccc77c52b4b1381dfcf54f27629fc.html ; https://english.shanghai.gov.cn/en-2026ShanghaiTourismFestival/20260911/3e3819baabc249c6b82f8b2c64288cb8.html ; coords Nominatim (车墩影视基地)
 - Legoland Shanghai: https://en.wikipedia.org/wiki/Legoland_Shanghai ; https://english.shanghai.gov.cn/en-2026ShanghaiTourismFestival/20260911/3e3819baabc249c6b82f8b2c64288cb8.html ; coords Wikipedia
 - Haichang Ocean Park: https://en.wikipedia.org/wiki/Shanghai_Haichang_Ocean_Park ; https://english.shanghai.gov.cn/en-2026ShanghaiTourismFestival/20260911/3e3819baabc249c6b82f8b2c64288cb8.html ; coords Wikipedia
+
+## Clima mes por mes (tarjeta #459)
+
+- Temperatura máxima y mínima promedio y lluvia de cada mes (pantalla "¿Cuándo conviene ir?", `app/data/clima.js`): tabla "Climate" de la Wikipedia en inglés, https://en.wikipedia.org/wiki/Shanghai (estación: Shanghai (Xujiahui)). Bajado el 29/12/2026 con `herramientas/ciudad/clima.pl`.
+- Meses con más o menos gente y mejores meses: lo que ya dice Info de esta ciudad ("Clima y cuándo venir"), con las fuentes de este archivo.
+- Fiestas de cada mes: el calendario de la ciudad (`events` de `app/data/shanghai-extra.js`).

@@ -31,3 +31,9 @@ Leídas entre el 21 y el 22/12/2026.
 - Dolphin Explorer: https://www.amstardmc.com/en/excursions/dolphin-explorer ; https://amstardmc.com/en/excursions/dolphin-explorer-funtastic ; https://www.expedia.com/Dolphin-Explorer-Punta-Cana.d553248628693655402.Vacation-Attraction ; coordenadas: Photon/OSM node 1934106175 ("Exploracion de Delfin", tourism=zoo, Cabeza de Toro, junto a Serenade/Sunscape Coco como dicen las fichas)
 - La Hacienda Park: https://www.godominicanrepublic.com/que-hacer/la-hacienda-park ; https://www.aaa.com/tripcanvas/thing-to-do/la-hacienda-park-7in1-zipline-chairlift-atv-ride-horse-and-more-347247P1 ; coordenadas: Photon/OSM way 1467074018 (theme_park)
 - Anfiteatro de Altos de Chavón: https://www.songkick.com/venues/3151734-anfiteatro-altos-de-chavon ; https://eldia.com.do/temporada-de-conciertos-para-ultimos-meses-de-2026/ ; coordenadas: Photon/OSM way 140159249 (amenity=theatre)
+
+## Clima mes por mes (tarjeta #459)
+
+- Temperatura máxima y mínima promedio y lluvia de cada mes (pantalla "¿Cuándo conviene ir?", `app/data/clima.js`): tabla "Climate" de la Wikipedia en inglés, https://en.wikipedia.org/wiki/Punta_Cana (estación: Punta Cana International Airport (1991–2020)). Bajado el 29/12/2026 con `herramientas/ciudad/clima.pl`.
+- Meses con más o menos gente y mejores meses: lo que ya dice Info de esta ciudad ("Clima y cuándo venir"), con las fuentes de este archivo.
+- Fiestas de cada mes: el calendario de la ciudad (`events` de `app/data/puntacana-extra.js`).

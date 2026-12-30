@@ -787,6 +787,19 @@ a.tile { color: inherit; text-decoration: none; }
 .tile-media .hoy-tag { font-size: 12.5px; line-height: 1.3; max-width: calc(100% - 16px); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .hoy-cal { display: grid; place-items: center; }
 .hoy-cal em { font-style: normal; font-size: 52px; line-height: 1; filter: drop-shadow(0 2px 6px rgba(0, 0, 0, .25)); }
+/* Escapadas cerca tuyo (tarjeta #464). */
+.esc-origen { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 4px 0 10px; }
+.esc-origen label { font-weight: 700; width: 100%; }
+.esc-origen select { flex: 1 1 180px; min-width: 0; padding: 10px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); color: var(--ink); font: inherit; }
+.esc-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.esc-item { display: flex; align-items: center; gap: 10px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 10px 12px; }
+.esc-txt { flex: 1; min-width: 0; }
+.esc-txt b { display: flex; align-items: center; gap: 6px; font-size: 15px; line-height: 1.25; overflow-wrap: anywhere; }
+.esc-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 0 4px; font-size: 12.5px; color: var(--ink-3); margin-top: 2px; }
+.esc-flag { font-style: normal; display: inline-flex; width: 18px; flex: none; }
+.esc-flag svg { width: 18px; height: auto; border-radius: 2px; }
+.esc-ver { flex: none; padding: 8px 10px; font-size: 13.5px; }
+.esc-nota { margin-top: 14px; }
 
 /* Viajes de varias ciudades (tarjeta #458, js/viajes.js) */
 .rutas { display: grid; gap: 10px; }
@@ -835,3 +848,24 @@ a.tile { color: inherit; text-decoration: none; }
 body.ag-on #view, body.ag-on .sheet { padding-bottom: 190px; }
 @media (min-width: 900px) { .ag-bar { bottom: 16px; } }
 @media print { .ag-bar { display: none !important; } }
+
+/* ¿Cuándo conviene ir? y ¿Adónde ir en…? (tarjeta #459, js/viajes.js) */
+.mes-ciudad { display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 17px; margin: 0 0 6px; }
+.mes-ciudad .bandera-c { width: 26px; height: 26px; display: inline-grid; }
+.mes-mejor { display: grid; gap: 8px; margin-bottom: 14px; }
+.meses, .dests { display: grid; gap: 10px; }
+.mes, .dest { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 14px; box-shadow: var(--shadow); min-width: 0; }
+.mes.ahora { border-color: var(--accent); }
+.mes h2 { font-size: 18px; display: flex; align-items: center; gap: 8px; margin: 0 0 4px; }
+.mes-datos { display: flex; flex-wrap: wrap; gap: 4px 14px; margin: 2px 0 6px; font-size: 14px; color: var(--ink-2); }
+.mes-datos b { color: var(--ink); }
+.mes-fiestas { list-style: none; margin: 6px 0 0; padding: 0; display: grid; gap: 3px; font-size: 13.5px; color: var(--ink-2); }
+.mes-fiestas li { display: flex; gap: 6px; align-items: baseline; }
+.mes-fiestas em { font-style: normal; flex: none; }
+.mes-chips { margin-bottom: 14px; }
+.dest-top { display: flex; align-items: center; gap: 10px; margin-bottom: 4px; }
+.dest-top .bandera-c { width: 30px; height: 30px; flex: none; display: grid; }
+.dest-top b { display: block; font-size: 17px; overflow-wrap: anywhere; }
+.dest-top small { display: block; color: var(--ink-3); font-size: 12.5px; }
+.dest-por { font-size: 13px; color: var(--ink-3); margin: 0 0 4px; }
+.dest-acc { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 10px; }

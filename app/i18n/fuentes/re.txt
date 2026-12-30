@@ -62,3 +62,5 @@
 ^(\d+) ciudades$
 ^unas (\d+),5 h$
 ^unas (\d+) h$
+^(\d+) mm$
+^¿Adónde ir en (\S+)\?$

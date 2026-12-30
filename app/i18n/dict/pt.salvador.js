@@ -207,7 +207,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Es temporada de calor y de playa: más gente y precios más altos, sobre todo en enero y febrero.": "É temporada de calor e de praia: mais gente e preços mais altos, principalmente em janeiro e fevereiro.",
 "El carnaval de Salvador dura una semana y es de los más grandes del mundo, con desfiles en el centro histórico, en Campo Grande y entre la Barra y Ondina. Las fechas cambian cada año: reservá con mucha anticipación.": "O carnaval de Salvador dura uma semana e é um dos maiores do mundo, com desfiles no centro histórico, no Campo Grande e entre a Barra e Ondina. As datas mudam a cada ano: reserve com muita antecedência.",
 "Es feriado en muchos lugares: confirmá cómo funcionan comercios y transporte.": "É feriado em muitos lugares: confirme como funcionam o comércio e o transporte.",
-"Independencia de Bahía": "Independência da Bahia",
 "Feriado del estado de Bahía, con desfiles y fiestas en la ciudad.": "Feriado do estado da Bahia, com desfiles e festas na cidade.",
 "Independencia de Brasil": "Independência do Brasil",
 "Nuestra Señora Aparecida": "Nossa Senhora Aparecida",

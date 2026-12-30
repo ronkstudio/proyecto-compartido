@@ -207,7 +207,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Es temporada de calor y de playa: más gente y precios más altos, sobre todo en enero y febrero.": "暑くてビーチの季節です。人が多く料金も高めで、特に1月と2月はそうです。",
 "El carnaval de Salvador dura una semana y es de los más grandes del mundo, con desfiles en el centro histórico, en Campo Grande y entre la Barra y Ondina. Las fechas cambian cada año: reservá con mucha anticipación.": "サルバドルのカーニバルは1週間続き、世界最大級です。歴史地区、Campo Grande、バーハとオンジーナの間でパレードがあります。日程は毎年変わるので、かなり早めに予約してください。",
 "Es feriado en muchos lugares: confirmá cómo funcionan comercios y transporte.": "多くの場所で祝日です。お店や交通機関の営業を確認してください。",
-"Independencia de Bahía": "バイーア独立記念日",
 "Feriado del estado de Bahía, con desfiles y fiestas en la ciudad.": "バイーア州の祝日で、街ではパレードやお祭りがあります。",
 "Independencia de Brasil": "ブラジル独立記念日",
 "Nuestra Señora Aparecida": "聖母アパレシーダの日",

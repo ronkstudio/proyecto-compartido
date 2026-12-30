@@ -54,3 +54,9 @@ Se miraron 40 lugares de noche, tours, ocio y comer al paso: 28 siguen y 12 qued
 - Webs oficiales leídas el 28/12/2026 (con programación o fechas de 2026/2027): Sunset-Sunside, Le Baiser Salé, New Morning, Moulin Rouge, Crazy Horse, Paradis Latin, Au Lapin Agile, La Machine du Moulin Rouge, Badaboum, L'Olympia, La Cigale, Bataclan, Philharmonie, Batobus, Vedettes du Pont Neuf, Canauxrama, Le Grand Rex, Max Linder, Studio 28, Comédie-Française, Musée des Égouts (musee-egouts.paris.fr), 4 Roues sous 1 Parapluie. Bateaux Mouches, Fat Tire, Tootbus y Paris Greeters (greeters.paris) tienen la web activa pero sin fechas del día: se dieron por abiertos con menos certeza.
 - Sin confirmar: Rex Club (web sin fechas actuales), Djoon (la web no muestra contenido), Bateaux Parisiens y Big Bus (bloquean a los robots), Ducasse sur Seine (web sin fechas), Le Champo (su dominio no abre), las 4 calles y plazas de Bastille y República, y las dos entradas genéricas de visitas guiadas.
 - Los destacados de Luces y Mercado de Navidad (`paris-hoy.js`) vencen el 4/1/2027, todavía vigentes: se retoman en la próxima revisión.
+
+## Clima mes por mes (tarjeta #459)
+
+- Temperatura máxima y mínima promedio y lluvia de cada mes (pantalla "¿Cuándo conviene ir?", `app/data/clima.js`): tabla "Climate" de la Wikipedia en inglés, https://en.wikipedia.org/wiki/Template:Paris_weatherbox (estación: Paris (Parc Montsouris)). Bajado el 29/12/2026 con `herramientas/ciudad/clima.pl`.
+- Meses con más o menos gente y mejores meses: lo que ya dice Info de esta ciudad ("Clima y cuándo venir"), con las fuentes de este archivo.
+- Fiestas de cada mes: el calendario de la ciudad (`events` de `app/data/paris-extra.js`).

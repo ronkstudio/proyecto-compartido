@@ -184,7 +184,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Centro y Lagoa": "中心街とラゴア",
 "Sur y norte de la isla": "島の南部と北部",
 "Pleno verano: las playas, los bares y los colectivos van llenos y los hospedajes suben de precio. Conviene reservar con mucha anticipación.": "真夏:ビーチ、バー、バスは混雑し、宿の料金も上がります。かなり早めの予約がおすすめです。",
-"Fin de año en la playa": "ビーチで年越し",
 "Se recibe el año en las playas, con shows y fuegos artificiales, sobre todo en Jurerê y Canasvieiras.": "ビーチでショーと花火とともに新年を迎えます。特にジュレレとカナスビエイラスが有名です。",
 "Bailes y bloques en el Centro y en las playas, con mucha gente de paso.": "中心街やビーチでダンスパーティーやブロコ(街角パレード)があり、多くの旅行者でにぎわいます。",
 "Fiesta de la Ostra": "カキ祭り",

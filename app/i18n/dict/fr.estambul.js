@@ -40,7 +40,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Bósforo y alrededores": "Le Bosphore et ses environs",
 "Pueblos sobre el agua": "Des villages au bord de l'eau",
 "Los pueblos de la orilla del Bósforo, fortalezas y parques con vista al estrecho.": "Les villages au bord du Bosphore, des forteresses et des parcs avec vue sur le détroit.",
-"Islas de los Príncipes": "Îles des Princes",
 "Sin autos, a una hora en barco": "Sans voitures, à une heure en bateau",
 "Büyükada y otras islas del mar de Mármara, con casas de madera y paseos en bici o coche de caballos.": "Büyükada et d'autres îles de la mer de Marmara, avec des maisons en bois et des balades à vélo ou en calèche.",
 "Estambul en 1 día": "Istanbul en 1 jour",
@@ -232,7 +231,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "5 y 6 de mayo": "5 et 6 mai",
 "Hıdırellez": "Hıdırellez",
 "Fiesta popular turca que empieza la noche del 5 de mayo y termina el 6.": "Fête populaire turque qui commence le soir du 5 mai et se termine le 6.",
-"Festival de Jazz de Estambul": "Festival de jazz d'Istanbul",
 "Un festival que se hace todos los julios, con artistas de todo el mundo.": "Un festival qui a lieu chaque mois de juillet, avec des artistes du monde entier.",
 "28 y 29 de octubre": "28 et 29 octobre",
 "Día de la República": "Fête de la République",
@@ -685,6 +683,5 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Para pedir un taxi amarillo con la app y ver el recorrido.": "Pour commander un taxi jaune avec l'appli et voir le trajet.",
 "La app oficial de la tarjeta de transporte: cargás saldo y ves tus viajes.": "L'appli officielle de la carte de transport : rechargez votre solde et consultez vos trajets.",
 "Horarios y recorridos de colectivos, metro, tranvía y ferris.": "Horaires et itinéraires des bus, métro, tramway et ferries.",
-"Festival de los Tulipanes": "Festival des tulipes",
 "Millones de tulipanes florecen en los parques de la ciudad, como Emirgan, junto al Bósforo.": "Des millions de tulipes fleurissent dans les parcs de la ville, comme Emirgan, au bord du Bosphore."
 });

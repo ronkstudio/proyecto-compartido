@@ -1064,3 +1064,67 @@
 1064|Sudeste Asiático
 1065|Bangkok, Kuala Lumpur e Singapura: templos, mercados de comida e arranha-céus.
 1066|Também há ônibus, de cerca de 5 h.
+1067|Passeios perto de você
+1068|Até 300 km, por distância
+1069|Lugares para ir e voltar no mesmo dia ou passar um fim de semana, a no máximo 300 km.
+1070|De onde você sai?
+1071|Usar minha localização
+1072|Sua localização é usada só neste celular: não é salva nem enviada.
+1073|Cidades do guia por perto
+1074|Meio dia
+1075|Dia inteiro
+1076|Fim de semana
+1077|Até uns 80 km
+1078|De 80 a 150 km
+1079|De 150 a 300 km
+1080|de carro ou ônibus
+1081|Ver a ficha
+1082|Ver o guia
+1083|Os tempos são aproximados: dependem da estrada, do trânsito e de ter que atravessar de barco.
+1084|Não há passeios do guia a menos de 300 km
+1085|A cidade do guia mais próxima é:
+1086|Não há passeios do guia nesse raio, mas há estas cidades.
+1087|Buscando passeios
+1088|Não conseguimos carregar os passeios
+1089|Punta del Este
+1090|Quando vale a pena ir?
+1091|Clima, temporada e festas, mês a mês
+1092|Para onde ir em cada mês?
+1093|As cidades com o melhor clima naquele mês
+1094|Quando vale a pena ir? Clima e temporada mês a mês
+1095|Ainda não temos o clima desta cidade
+1096|O clima de cada mês (médias de muitos anos), quando há mais gente e as grandes festas. O tempo de um ano específico pode ser diferente.
+1097|Melhores meses
+1098|Boa época
+1099|Mais movimento
+1100|Menos movimento
+1101|Frio
+1102|Fresco
+1103|Ameno
+1104|Quente
+1105|Calor
+1106|Muito calor
+1107|Pouca chuva
+1108|Alguma chuva
+1109|Bastante chuva
+1110|Muita chuva
+1111|Temperatura agradável
+1112|Faz frio
+1113|Faz calor
+1114|Chove bastante
+1115|Mês a mês
+1116|Ver todas as cidades
+1117|As cidades do guia, da que tem o melhor clima naquele mês à que tem o pior: temperatura para caminhar, pouca chuva, temporada e festas.
+1118|Mês
+1119|janeiro
+1120|fevereiro
+1121|março
+1122|abril
+1123|maio
+1124|junho
+1125|julho
+1126|agosto
+1127|setembro
+1128|outubro
+1129|novembro
+1130|dezembro

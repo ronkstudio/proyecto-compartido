@@ -40,7 +40,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Bósforo y alrededores": "Il Bosforo e dintorni",
 "Pueblos sobre el agua": "Paesi sull'acqua",
 "Los pueblos de la orilla del Bósforo, fortalezas y parques con vista al estrecho.": "I paesi sulla riva del Bosforo, fortezze e parchi con vista sullo stretto.",
-"Islas de los Príncipes": "Isole dei Principi",
 "Sin autos, a una hora en barco": "Senza auto, a un'ora di barca",
 "Büyükada y otras islas del mar de Mármara, con casas de madera y paseos en bici o coche de caballos.": "Büyükada e altre isole del mar di Marmara, con case di legno e giri in bici o in carrozza.",
 "Estambul en 1 día": "Istanbul in 1 giorno",
@@ -232,7 +231,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "5 y 6 de mayo": "5 e 6 maggio",
 "Hıdırellez": "Hıdırellez",
 "Fiesta popular turca que empieza la noche del 5 de mayo y termina el 6.": "Festa popolare turca che inizia la sera del 5 maggio e finisce il 6.",
-"Festival de Jazz de Estambul": "Festival del Jazz di Istanbul",
 "Un festival que se hace todos los julios, con artistas de todo el mundo.": "Un festival che si tiene ogni luglio, con artisti da tutto il mondo.",
 "28 y 29 de octubre": "28 e 29 ottobre",
 "Día de la República": "Festa della Repubblica",
@@ -685,6 +683,5 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Para pedir un taxi amarillo con la app y ver el recorrido.": "Per chiamare un taxi giallo con l'app e vedere il percorso.",
 "La app oficial de la tarjeta de transporte: cargás saldo y ves tus viajes.": "L'app ufficiale della carta dei trasporti: ricarichi il saldo e vedi i tuoi viaggi.",
 "Horarios y recorridos de colectivos, metro, tranvía y ferris.": "Orari e percorsi di autobus, metro, tram e traghetti.",
-"Festival de los Tulipanes": "Festival dei tulipani",
 "Millones de tulipanes florecen en los parques de la ciudad, como Emirgan, junto al Bósforo.": "Milioni di tulipani fioriscono nei parchi della città, come Emirgan, sul Bosforo."
 });

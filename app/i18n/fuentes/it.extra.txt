@@ -319,3 +319,76 @@
 319|Giornata gastronomica
 320|Una giornata per mangiare il più tipico.
 321|Una giornata per mangiare il più tipico. Tocca ogni tappa per vedere i dettagli.
+322|Mini corso di lingua
+323|Cinque minuti al giorno prima del viaggio: una lezione, ascoltala e gioca. Resta salvato su questo telefono.
+324|Lezioni fatte
+325|Giorni di pratica
+326|Oggi hai già fatto pratica
+327|Oggi non ancora
+328|Lezione di oggi
+329|Hai fatto tutte le lezioni!
+330|Ripassa un po' per non dimenticare.
+331|Ripasso generale
+332|Il tuo telefono non ha una voce per questa lingua, quindi non c'è audio. Puoi aggiungerla nelle impostazioni di sintesi vocale del telefono.
+333|La pronuncia è approssimativa, per darti il coraggio di dirlo. Con un sorriso e un "grazie" sei già a metà strada.
+334|Ascolta
+335|Esercitati: scegli la traduzione
+336|Risposte giuste
+337|Molto bene! Lezione fatta.
+338|Quasi: riascolta le frasi e riprova.
+339|Gioca ancora
+340|Torna al corso
+341|Molto bene!
+342|Cosa significa?
+343|Giusto!
+344|Non era quella.
+345|Avanti
+346|Parli già la lingua di questa città
+347|Il mini corso compare nelle città dove si parla un'altra lingua.
+348|Non siamo riusciti a caricare il corso
+349|Caricamento…
+350|Cinque minuti al giorno per lanciarti a parlare: frasi, audio e un gioco.
+351|Salutare
+352|Al bar
+353|Numeri
+354|Fare acquisti
+355|Frasi di questa città
+356|Spagnolo
+357|Inglese
+358|Portoghese del Brasile
+359|Portoghese del Portogallo
+360|Francese
+361|Italiano
+362|Tedesco
+363|Catalano
+364|Olandese
+365|Greco
+366|Turco
+367|Ungherese
+368|Ceco
+369|Arabo
+370|Thailandese
+371|Malese
+372|Cinese mandarino
+373|Cantonese
+374|Giapponese
+375|Coreano
+376|Buongiorno
+377|Un caffè, per favore
+378|Acqua, per favore
+379|Una birra, per favore
+380|Un tavolo per due, per favore
+381|È buonissimo!
+382|Dov'è la metro?
+383|Un biglietto, per favore
+384|A questo indirizzo, per favore
+385|È lontano?
+386|A sinistra
+387|A destra
+388|Sto solo guardando, grazie
+389|Prendo questo
+390|Mi dà una busta?
+391|Chiamate la polizia!
+392|Mi sono perso
+393|Dov'è l'ospedale?
+394|Mi hanno derubato

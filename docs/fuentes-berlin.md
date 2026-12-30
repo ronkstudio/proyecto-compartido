@@ -493,3 +493,9 @@ Se revisaron 40 lugares; la mayoría de las webs oficiales no abrieron desde est
 - **Prater Garten** (Cervecería y Biergarten, Prenzlauer Berg): web oficial activa; el biergarten está en pausa de invierno. [fuente](https://www.pratergarten.de/)
 - **Café am Neuen See** (Cervecería y Biergarten, Tiergarten): web oficial activa. [fuente](https://www.cafeamneuensee.de/)
 - Mercado de Navidad del Gendarmenmarkt (agenda de `berlin-hoy.js`, hasta el 31/12/2026): sigue vigente; vence solo.
+
+## Clima mes por mes (tarjeta #459)
+
+- Temperatura máxima y mínima promedio y lluvia de cada mes (pantalla "¿Cuándo conviene ir?", `app/data/clima.js`): tabla "Climate" de la Wikipedia en inglés, https://en.wikipedia.org/wiki/Berlin (estación: Berlin (Brandenburg), 1991–2020, extremes 1957–present). Bajado el 29/12/2026 con `herramientas/ciudad/clima.pl`.
+- Meses con más o menos gente y mejores meses: lo que ya dice Info de esta ciudad ("Clima y cuándo venir"), con las fuentes de este archivo.
+- Fiestas de cada mes: el calendario de la ciudad (`events` de `app/data/berlin-extra.js`).

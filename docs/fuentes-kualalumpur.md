@@ -11,3 +11,9 @@ Leídas el 3/12/2026 y el 4/12/2026.
 - Pista de hielo: sunwaypyramidice.com.
 - Webs de transporte, aerolíneas, agencias de autos y chips de celular de `kualalumpur-local.js`, revisadas el 3/12/2026.
 - Los niveles de precio son estimaciones.
+
+## Clima mes por mes (tarjeta #459)
+
+- Temperatura máxima y mínima promedio y lluvia de cada mes (pantalla "¿Cuándo conviene ir?", `app/data/clima.js`): tabla "Climate" de la Wikipedia en inglés, https://en.wikipedia.org/wiki/Template:Kuala_Lumpur_weatherbox (estación: Kuala Lumpur (Sultan Abdul Aziz Shah Airport) (1991–2020 normals, extremes 1963–2020)). Bajado el 29/12/2026 con `herramientas/ciudad/clima.pl`.
+- Meses con más o menos gente y mejores meses: lo que ya dice Info de esta ciudad ("Clima y cuándo venir"), con las fuentes de este archivo.
+- Fiestas de cada mes: el calendario de la ciudad (`events` de `app/data/kualalumpur-extra.js`).

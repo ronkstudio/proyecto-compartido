@@ -207,7 +207,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Es temporada de calor y de playa: más gente y precios más altos, sobre todo en enero y febrero.": "这是炎热的海滩旺季:人更多,价格更高,尤其是1月和2月。",
 "El carnaval de Salvador dura una semana y es de los más grandes del mundo, con desfiles en el centro histórico, en Campo Grande y entre la Barra y Ondina. Las fechas cambian cada año: reservá con mucha anticipación.": "萨尔瓦多狂欢节持续一周,是世界上规模最大的狂欢节之一,在历史中心、Campo Grande以及巴拉区与翁迪纳之间都有游行。日期每年不同:请提前很早预订。",
 "Es feriado en muchos lugares: confirmá cómo funcionan comercios y transporte.": "许多地方放假:请确认商店和交通的运营情况。",
-"Independencia de Bahía": "巴伊亚独立日",
 "Feriado del estado de Bahía, con desfiles y fiestas en la ciudad.": "巴伊亚州的公共假日,城里有游行和庆祝活动。",
 "Independencia de Brasil": "巴西独立日",
 "Nuestra Señora Aparecida": "阿帕雷西达圣母节",

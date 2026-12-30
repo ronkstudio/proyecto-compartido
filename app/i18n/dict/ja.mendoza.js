@@ -175,7 +175,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Bodegas y excursiones": "ボデガと小旅行",
 "Es temporada alta, con calor fuerte y seco. Conviene reservar bodegas y hospedaje con anticipación.": "ハイシーズンで、強く乾いた暑さになる。ボデガと宿は早めに予約するのがおすすめ。",
 "Fines de febrero o principios de marzo": "2月下旬または3月上旬",
-"Fiesta Nacional de la Vendimia": "Fiesta Nacional de la Vendimia",
 "La fiesta más grande de la provincia, con desfile, shows y la elección de la reina. Las fechas se confirman cada año.": "州で最大のお祭りで、パレード、ショー、女王の選出がある。日程は毎年確認すること。",
 "Es la época de la cosecha de la uva: las bodegas están en plena actividad y los viñedos cambian de color.": "ブドウの収穫の時期で、ボデガは大忙し。ブドウ畑の色も変わる。",
 "Los centros de esquí de la alta montaña abren cuando hay nieve suficiente: las fechas cambian cada año. Las vacaciones de julio son la época más cara.": "高山のスキー場は雪が十分あるときに開く。日程は毎年変わる。7月の休暇シーズンがいちばん高い。",

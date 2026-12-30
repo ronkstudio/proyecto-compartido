@@ -179,7 +179,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Parque Nacional y la selva": "Parc national et la jungle",
 "Centro y Tres Fronteras": "Centro et Tres Fronteras",
 "Es temporada alta, con calor, humedad y tormentas fuertes. Conviene reservar con anticipación y salir temprano al Parque Nacional.": "C'est la haute saison, avec chaleur, humidité et orages violents. Il vaut mieux réserver à l'avance et partir tôt pour le Parc national.",
-"Vacaciones de invierno": "Vacances d'hiver",
 "Es temporada alta por las vacaciones escolares de Argentina y de Brasil: más gente en el Parque y precios más altos.": "C'est la haute saison à cause des vacances scolaires en Argentine et au Brésil : plus de monde dans le Parc et des prix plus élevés.",
 "Colectivo y remis": "Colectivo et remis",
 "El colectivo es el bus urbano; el remis, un auto con chofer que se pide por teléfono.": "Le colectivo est le bus urbain ; le remis est une voiture avec chauffeur que l'on commande par téléphone.",

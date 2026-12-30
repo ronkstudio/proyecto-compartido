@@ -1064,3 +1064,67 @@
 1064|Sud-est asiatico
 1065|Bangkok, Kuala Lumpur e Singapore: templi, mercati di street food e grattacieli.
 1066|Ci sono anche pullman, di circa 5 h.
+1067|Gite vicino a te
+1068|Fino a 300 km, per distanza
+1069|Posti per andare e tornare in giornata o passare un fine settimana, a non più di 300 km.
+1070|Da dove parti?
+1071|Usa la mia posizione
+1072|La tua posizione viene usata solo su questo telefono: non viene salvata né inviata.
+1073|Città della guida vicine
+1074|Mezza giornata
+1075|Giornata intera
+1076|Fine settimana
+1077|Fino a circa 80 km
+1078|Da 80 a 150 km
+1079|Da 150 a 300 km
+1080|in auto o in pullman
+1081|Vedi la scheda
+1082|Vedi la guida
+1083|I tempi sono indicativi: dipendono dalla strada, dal traffico e dall'eventuale traversata in barca.
+1084|Non ci sono gite della guida entro 300 km
+1085|La città della guida più vicina è:
+1086|Non ci sono gite della guida in questo raggio, ma ci sono queste città.
+1087|Cerco gite
+1088|Non siamo riusciti a caricare le gite
+1089|Punta del Este
+1090|Quando conviene andare?
+1091|Clima, stagione e feste, mese per mese
+1092|Dove andare ogni mese?
+1093|Le città con il clima migliore in quel mese
+1094|Quando conviene andare? Clima e stagione mese per mese
+1095|Non abbiamo ancora il clima di questa città
+1096|Il clima di ogni mese (medie di molti anni), quando c'è più gente e le grandi feste. Il tempo di un singolo anno può essere diverso.
+1097|Mesi migliori
+1098|Buon periodo
+1099|Più affollato
+1100|Meno affollato
+1101|Freddo
+1102|Fresco
+1103|Mite
+1104|Caldo
+1105|Molto caldo
+1106|Caldissimo
+1107|Poca pioggia
+1108|Un po' di pioggia
+1109|Piuttosto piovoso
+1110|Molto piovoso
+1111|Temperatura piacevole
+1112|Fa freddo
+1113|Fa caldo
+1114|Piove parecchio
+1115|Mese per mese
+1116|Vedi tutte le città
+1117|Le città della guida, da quella con il clima migliore in quel mese a quella con il peggiore: temperatura per camminare, poca pioggia, stagione e feste.
+1118|Mese
+1119|gennaio
+1120|febbraio
+1121|marzo
+1122|aprile
+1123|maggio
+1124|giugno
+1125|luglio
+1126|agosto
+1127|settembre
+1128|ottobre
+1129|novembre
+1130|dicembre

@@ -40,7 +40,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Bósforo y alrededores": "Bósforo e arredores",
 "Pueblos sobre el agua": "Vilarejos à beira da água",
 "Los pueblos de la orilla del Bósforo, fortalezas y parques con vista al estrecho.": "Os vilarejos da margem do Bósforo, fortalezas e parques com vista para o estreito.",
-"Islas de los Príncipes": "Ilhas dos Príncipes",
 "Sin autos, a una hora en barco": "Sem carros, a uma hora de barco",
 "Büyükada y otras islas del mar de Mármara, con casas de madera y paseos en bici o coche de caballos.": "Büyükada e outras ilhas do mar de Mármara, com casas de madeira e passeios de bicicleta ou charrete.",
 "Estambul en 1 día": "Istambul em 1 dia",
@@ -232,7 +231,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "5 y 6 de mayo": "5 e 6 de maio",
 "Hıdırellez": "Hıdırellez",
 "Fiesta popular turca que empieza la noche del 5 de mayo y termina el 6.": "Festa popular turca que começa na noite de 5 de maio e termina no dia 6.",
-"Festival de Jazz de Estambul": "Festival de Jazz de Istambul",
 "Un festival que se hace todos los julios, con artistas de todo el mundo.": "Um festival que acontece todo mês de julho, com artistas do mundo inteiro.",
 "28 y 29 de octubre": "28 e 29 de outubro",
 "Día de la República": "Dia da República",
@@ -685,6 +683,5 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Para pedir un taxi amarillo con la app y ver el recorrido.": "Para pedir um táxi amarelo pelo aplicativo e ver o trajeto.",
 "La app oficial de la tarjeta de transporte: cargás saldo y ves tus viajes.": "O aplicativo oficial do cartão de transporte: você recarrega o saldo e vê suas viagens.",
 "Horarios y recorridos de colectivos, metro, tranvía y ferris.": "Horários e trajetos de ônibus, metrô, bonde e balsas.",
-"Festival de los Tulipanes": "Festival das Tulipas",
 "Millones de tulipanes florecen en los parques de la ciudad, como Emirgan, junto al Bósforo.": "Milhões de tulipas florescem nos parques da cidade, como Emirgan, junto ao Bósforo."
 });

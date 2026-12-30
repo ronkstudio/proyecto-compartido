@@ -179,7 +179,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Parque Nacional y la selva": "国立公園とジャングル",
 "Centro y Tres Fronteras": "中心街と三国国境",
 "Es temporada alta, con calor, humedad y tormentas fuertes. Conviene reservar con anticipación y salir temprano al Parque Nacional.": "ハイシーズンで、暑く蒸し、激しい嵐もあります。早めに予約し、国立公園へは早い時間に出かけるのがおすすめです。",
-"Vacaciones de invierno": "冬休み",
 "Es temporada alta por las vacaciones escolares de Argentina y de Brasil: más gente en el Parque y precios más altos.": "アルゼンチンとブラジルの学校休暇でハイシーズンです。公園は混み合い、料金も高めになります。",
 "Colectivo y remis": "コレクティーボとリミス",
 "El colectivo es el bus urbano; el remis, un auto con chofer que se pide por teléfono.": "コレクティーボは市内バス、リミスは電話で呼ぶ運転手付きの車です。",

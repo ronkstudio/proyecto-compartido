@@ -162,7 +162,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Lastarria y Bellavista": "Lastarria e Bellavista",
 "Centro, Lastarria y Bellavista": "Centro, Lastarria e Bellavista",
 "Providencia, Yungay y Las Condes": "Providencia, Yungay e Las Condes",
-"Santiago a Mil": "Santiago a Mil",
 "Un gran festival de teatro y artes escénicas, con funciones en salas y en la calle.": "Um grande festival de teatro e artes cênicas, com apresentações em salas e na rua.",
 "Festival de Viña del Mar": "Festival de Viña del Mar",
 "El festival de la canción más conocido de la región, en la vecina Viña del Mar.": "O festival de música mais conhecido da região, na vizinha Viña del Mar.",

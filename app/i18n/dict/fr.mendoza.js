@@ -175,7 +175,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Bodegas y excursiones": "Bodegas et excursions",
 "Es temporada alta, con calor fuerte y seco. Conviene reservar bodegas y hospedaje con anticipación.": "C'est la haute saison, avec une chaleur forte et sèche. Il vaut mieux réserver les bodegas et l'hébergement à l'avance.",
 "Fines de febrero o principios de marzo": "Fin février ou début mars",
-"Fiesta Nacional de la Vendimia": "Fiesta Nacional de la Vendimia",
 "La fiesta más grande de la provincia, con desfile, shows y la elección de la reina. Las fechas se confirman cada año.": "La plus grande fête de la province, avec défilé, spectacles et l'élection de la reine. Les dates sont confirmées chaque année.",
 "Es la época de la cosecha de la uva: las bodegas están en plena actividad y los viñedos cambian de color.": "C'est la période de la récolte du raisin : les bodegas sont en pleine activité et les vignobles changent de couleur.",
 "Los centros de esquí de la alta montaña abren cuando hay nieve suficiente: las fechas cambian cada año. Las vacaciones de julio son la época más cara.": "Les stations de ski de haute montagne ouvrent quand il y a assez de neige : les dates changent chaque année. Les vacances de juillet sont la période la plus chère.",

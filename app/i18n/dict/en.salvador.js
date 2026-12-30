@@ -207,7 +207,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Es temporada de calor y de playa: más gente y precios más altos, sobre todo en enero y febrero.": "It is hot and beach season: more people and higher prices, especially in January and February.",
 "El carnaval de Salvador dura una semana y es de los más grandes del mundo, con desfiles en el centro histórico, en Campo Grande y entre la Barra y Ondina. Las fechas cambian cada año: reservá con mucha anticipación.": "Salvador's carnival lasts a week and is one of the biggest in the world, with parades in the historic center, in Campo Grande and between Barra and Ondina. The dates change every year: book well in advance.",
 "Es feriado en muchos lugares: confirmá cómo funcionan comercios y transporte.": "It is a holiday in many places: check how shops and transport work.",
-"Independencia de Bahía": "Bahia Independence Day",
 "Feriado del estado de Bahía, con desfiles y fiestas en la ciudad.": "State holiday in Bahia, with parades and celebrations in the city.",
 "Independencia de Brasil": "Brazilian Independence Day",
 "Nuestra Señora Aparecida": "Our Lady of Aparecida",

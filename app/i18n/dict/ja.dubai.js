@@ -583,7 +583,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Autos con chofer, taxis y comida a domicilio, muy usada en Dubái.": "配車、タクシー、フードデリバリー。ドバイでよく使われています。",
 "La app oficial del transporte: recorridos, horarios y saldo de la tarjeta Nol.": "公式の交通アプリ。ルート、時刻表、Nolカードの残高がわかります。",
 "De mediados de diciembre a fines de enero": "12月中旬から1月下旬",
-"Dubai Shopping Festival": "ドバイ・ショッピング・フェスティバル",
 "Más de un mes de descuentos en tiendas y centros comerciales, con fuegos artificiales, recitales y sorteos.": "1か月以上にわたり店やショッピングモールでセールがあり、花火やコンサート、抽選会も行われます。",
 "Fecha cambia cada año (en 2027, febrero y marzo)": "日付は毎年変わります（2027年は2月と3月）",
 "Eid al-Fitr y Eid al-Adha": "イード・アル＝フィトルとイード・アル＝アドハー",

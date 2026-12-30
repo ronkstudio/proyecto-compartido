@@ -319,3 +319,76 @@
 319|Dia gastronômico
 320|Um dia para comer o mais típico.
 321|Um dia para comer o mais típico. Toque em cada parada para ver os detalhes.
+322|Minicurso de idioma
+323|Cinco minutos por dia antes da viagem: uma lição, ouça e jogue. Fica salvo neste celular.
+324|Lições feitas
+325|Dias de prática
+326|Você já praticou hoje
+327|Hoje ainda não
+328|Lição de hoje
+329|Você fez todas as lições!
+330|Revise um pouco para não esquecer.
+331|Revisão geral
+332|Seu celular não tem voz para este idioma, então não há áudio. Dá para adicionar nas configurações de texto para fala do celular.
+333|A pronúncia é aproximada, para você se animar a falar. Com um sorriso e um "obrigado" já ganhou metade.
+334|Ouvir
+335|Praticar: escolha a tradução
+336|Respostas certas
+337|Muito bem! Lição feita.
+338|Quase: ouça as frases de novo e tente outra vez.
+339|Jogar de novo
+340|Voltar ao curso
+341|Muito bem!
+342|O que significa?
+343|Certo!
+344|Não era essa.
+345|Próxima
+346|Você já fala o idioma desta cidade
+347|O minicurso aparece nas cidades onde se fala outro idioma.
+348|Não conseguimos carregar o curso
+349|Carregando…
+350|Cinco minutos por dia para você se animar a falar: frases, áudio e um jogo.
+351|Cumprimentar
+352|Num bar
+353|Números
+354|Compras
+355|Frases desta cidade
+356|Espanhol
+357|Inglês
+358|Português do Brasil
+359|Português de Portugal
+360|Francês
+361|Italiano
+362|Alemão
+363|Catalão
+364|Holandês
+365|Grego
+366|Turco
+367|Húngaro
+368|Tcheco
+369|Árabe
+370|Tailandês
+371|Malaio
+372|Chinês mandarim
+373|Cantonês
+374|Japonês
+375|Coreano
+376|Bom dia
+377|Um café, por favor
+378|Água, por favor
+379|Uma cerveja, por favor
+380|Uma mesa para dois, por favor
+381|Está uma delícia!
+382|Onde fica o metrô?
+383|Uma passagem, por favor
+384|Para este endereço, por favor
+385|É longe?
+386|À esquerda
+387|À direita
+388|Só estou olhando, obrigado
+389|Vou levar este
+390|Pode me dar uma sacola?
+391|Chamem a polícia!
+392|Estou perdido
+393|Onde fica o hospital?
+394|Fui roubado

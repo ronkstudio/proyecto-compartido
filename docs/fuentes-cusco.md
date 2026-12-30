@@ -20,3 +20,9 @@ Leídas el 11/12/2026.
 - Agendas: https://www.peru.travel/ , https://www.emufec.gob.pe/
 - Frases en quechua: https://en.wikivoyage.org/wiki/Quechua_phrasebook
 - Calendario: Wikivoyage Cusco y fechas fijas tradicionales (Inti Raymi 24 de junio, Santurantikuy 24 de diciembre); las movibles van sin día.
+
+## Clima mes por mes (tarjeta #459)
+
+- Temperatura máxima y mínima promedio y lluvia de cada mes (pantalla "¿Cuándo conviene ir?", `app/data/clima.js`): tabla "Climate" de la Wikipedia en inglés, https://en.wikipedia.org/wiki/Cusco (estación: Cusco (Alejandro Velasco Astete International Airport)). Bajado el 29/12/2026 con `herramientas/ciudad/clima.pl`.
+- Meses con más o menos gente y mejores meses: lo que ya dice Info de esta ciudad ("Clima y cuándo venir"), con las fuentes de este archivo.
+- Fiestas de cada mes: el calendario de la ciudad (`events` de `app/data/cusco-extra.js`).

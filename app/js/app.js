@@ -664,6 +664,7 @@
         city.categories.map(c => '<button class="cat" style="--c:' + c.color + '" data-go="' + attr({ cat: c.id }) + '"><span class="ico" aria-hidden="true">' + c.icon + "</span><span><b>" + esc(c.name) + "</b><span>" + esc(c.desc) + "</span></span></button>").join("") +
         (hasMap ? '<button class="cat" style="--c:#0c8599" data-go="' + attr({ mode: "mapa" }) + '"><span class="ico" aria-hidden="true">🗺️</span><span><b>Mapa</b><span>Todo sobre el plano</span></span></button>' : "") +
         linkCard("#/barrios", "#5b6b7c", "🏘️", "Barrios", "Qué tiene cada zona") +
+        linkCard("#/escapadas", "#2b8a3e", "🚗", "Escapadas cerca tuyo", "Hasta 300 km, por distancia") +   // tarjeta #464
       "</div></section>" +
 
       (!hay ? "" : '<section class="section">' + (plan.length ? '<a class="cta" href="#/armar"><span><b>✨ Armá tu viaje en 10 segundos</b><span>Decinos cuántos días venís y qué te gusta: te dejamos el recorrido listo, día por día.</span></span><i aria-hidden="true">→</i></a>' : "") +
@@ -687,6 +688,9 @@
       /* Planear otro viaje: pantallas que miran todas las ciudades (js/viajes.js). Viajes de varias ciudades: tarjeta #458. */
       '<section class="section">' + head("Planeá tu próximo viaje") + '<div class="cats">' +
         linkCard("#/rutas", "#2f6f8f", "🗺️", "Viajes de varias ciudades", "Rutas armadas, días y traslados") +
+        /* ¿Cuándo conviene ir? y ¿Adónde ir en cada mes? (tarjeta #459) */
+        linkCard("#/cuando", "#c2410c", "☀️", "¿Cuándo conviene ir?", "Clima, temporada y fiestas, mes por mes") +
+        linkCard("#/mes", "#0f766e", "🧭", "¿Adónde ir en cada mes?", "Las ciudades con mejor clima ese mes") +
       "</div></section>" +
 
       '<section class="section">' + head("¿Cuánto es en mi moneda?") + convHtml() + "</section>" +
@@ -941,11 +945,13 @@
       body = helpHtml();
     } else if (tab === "practica") {
       body = '<section class="section" style="margin-top:0">' + head("¿Cuánto es en mi moneda?") + convHtml() + "</section>" +
-        '<section class="section">' + head("Frases para defenderte") + frasesHtml() + "</section>" +
+        '<section class="section">' + head("Frases para defenderte") + (VISTAS.cursoCta ? VISTAS.cursoCta() : "") + frasesHtml() + "</section>" +
         '<section class="section">' + head("Lista para no olvidarte de nada") + checklistHtml() + "</section>" +
         '<div class="blocks" style="margin-top:24px">' + city.practical.concat(X.practicalMore || []).map((b, i) => blockHtml(b, i === 0)).join("") + "</div>";
     } else if (tab === "calendario") {
-      body = '<p class="hint">Fechas habituales: confirmá cada año antes de planificar.</p><div class="events">' + (X.events || []).map(e =>
+      /* El clima mes por mes de la ciudad (tarjeta #459). */
+      body = '<p><a class="link" href="#/cuando">☀️ ¿Cuándo conviene ir? Clima y temporada mes por mes →</a></p>' +
+        '<p class="hint">Fechas habituales: confirmá cada año antes de planificar.</p><div class="events">' + (X.events || []).map(e =>
         '<div class="event' + (e.m.indexOf(month) > -1 ? " now" : "") + '"><em aria-hidden="true">' + e.icon + "</em><span><small>" + esc(e.when) + (e.m.indexOf(month) > -1 ? " · este mes" : "") + "</small><b>" + esc(e.name) + "</b><span>" + esc(e.desc) + "</span></span></div>").join("") + "</div>";
     } else {
       body =
@@ -1341,12 +1347,16 @@
     if (sheetPushed) history.back(); else location.replace(rendered || "#/");
   };
 
+  /* Lo que usan las pantallas de su propio archivo fuera de su dibujo (js/curso.js, tarjeta #465: botones de audio y juego).
+     Las pantallas se anotan en window.GUIA_VISTAS (ver VISTAS, más abajo). */
+  window.GUIA_APP = { CITY_ID, city, LOC, X, esc, attr, store, head, toast, places, byId, prefs, savePrefs, rerender: () => rerender(), route: () => route() };
+
   /* ── Router ── */
   let rendered = null, isNewNav = false;
   const scrolls = {};
   const parse = h => { const p = (h || "").replace(/^#\/?/, "").split("/").map(decodeURIComponent); return { name: p[0] || "inicio", arg: p[1] }; };
   const route = () => parse(rendered);
-  const NAV = { barrios: "explorar", itinerario: "inicio", armar: "viaje", guardados: "viaje", pasaporte: "viaje", moverse: "info", consejos: "info", grupo: "viaje", votos: "viaje", rutas: "inicio", ruta: "inicio" };
+  const NAV = { barrios: "explorar", itinerario: "inicio", armar: "viaje", guardados: "viaje", pasaporte: "viaje", moverse: "info", consejos: "info", grupo: "viaje", votos: "viaje", rutas: "inicio", ruta: "inicio", curso: "info", cuando: "inicio", mes: "inicio" };
   const renderView = h => {
     const r = parse(h);
     destroyMap();

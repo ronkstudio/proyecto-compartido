@@ -159,7 +159,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Turismo de Malasia": "マレーシア政府観光局",
 "Filarmónica de Malasia: conciertos": "マレーシア・フィル：コンサート",
 "El aeropuerto principal es KLIA (KUL), con dos terminales separadas (la 1 y la 2, de bajo costo). Subang (SZB) tiene pocos vuelos regionales. Fijate bien de qué terminal sale tu vuelo.": "主要空港はKLIA（KUL）で、2つの別々のターミナル（第1と格安航空会社用の第2）がある。スバン（SZB）は近距離便が少しだけ。どのターミナル発かをよく確認しよう。",
-"Buenos días": "おはようございます",
 "Buenas tardes": "こんにちは",
 "De nada": "どういたしまして",
 "Por favor (para pedir ayuda)": "お願いします（助けを求めるとき）",

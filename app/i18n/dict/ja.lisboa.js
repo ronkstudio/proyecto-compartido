@@ -257,7 +257,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El festival de cine independiente de la ciudad.": "市のインディペンデント映画祭。",
 "Todo junio": "6月いっぱい",
 "Arraiais en los barrios con sardinas asadas, música y guirnaldas. La gran noche es la de San Antonio, del 12 al 13 de junio, con las marchas populares por la Avenida da Liberdade.": "各地区でイワシの炭火焼き、音楽、飾りつけのあるお祭り（アライアル）。最大の夜は6月12日から13日の聖アントニオの夜で、リベルダーデ通りを民衆パレードが練り歩きます。",
-"NOS Alive": "NOS Alive",
 "Uno de los grandes festivales de música de Europa, junto al río en Algés.": "ヨーロッパ有数の音楽フェス。アルジェスの川沿いで開催。",
 "Maratón de Lisboa": "リスボン・マラソン",
 "La maratón y la media maratón, con la llegada junto al río.": "フルマラソンとハーフマラソン。ゴールは川沿い。",
