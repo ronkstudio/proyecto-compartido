@@ -499,7 +499,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Llevá protecciones.": "请携带护具。",
 "Parque del malecón con figuras inspiradas en las líneas de Nazca.": "海滨步道上的公园，有以纳斯卡线条为灵感的图案。",
 "Se ve lindo al atardecer.": "日落时分很美。",
-"Teatros y espectáculos": "剧院与演出",
 "La gran sala de espectáculos del país.": "全国顶级的大型演艺场馆。",
 "Sacá las entradas antes.": "请提前购票。",
 "Compañía de circo con espectáculos para toda la familia.": "带来合家欢演出的马戏团。",

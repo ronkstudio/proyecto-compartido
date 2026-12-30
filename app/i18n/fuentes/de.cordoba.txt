@@ -1,0 +1,751 @@
+1|Córdoba
+2|Córdoba, la Docta
+3|La Docta: Jesuitenviertel, Studentenleben und Tor zu den Sierras
+4|Jesuitenviertel, Kolonialkirchen, Plätze und Parks
+5|Lomitos, Milanesas, Grillrestaurants, Cafés und Eisdielen
+6|Bars in Güemes und Nueva Córdoba, Brauereien und Clubs
+7|Reisebüros und Autovermietungen, um die Sierras zu erkunden
+8|Jesuitenestancias, Alta Gracia, Capilla del Monte und die Sierras
+9|Hotels, Hostels und Apartments im Zentrum und in Nueva Córdoba
+10|Märkte, Messen, Einkaufszentren, Kioske und Supermärkte
+11|Leihfahrräder, Stadien und Sportplätze
+12|Museen, Theater, Kinos und Ideen für drinnen
+13|Zentrum und Manzana Jesuítica
+14|Geschichte und Fußgängerzonen
+15|Die Altstadt rund um die Plaza San Martín: die Kathedrale, das Cabildo, die Manzana Jesuítica, die Kolonialkirchen und die Fußgängerzonen mit Geschäften.
+16|Die bequemste Gegend für Besichtigungen zu Fuß; nachts ist die Innenstadt ruhiger und man fährt besser mit einem Remís.
+17|Nueva Córdoba und Parque Sarmiento
+18|Studenten und Parks
+19|Das Universitätsviertel südlich des Zentrums, mit neokolonialen Häusern, Bars, Cafés, modernen Gebäuden, dem Parque Sarmiento und dem Paseo del Buen Pastor.
+20|Lebhaft, mit großem Angebot an Essen und Unterkünften; nachts ist es die belebteste Gegend.
+21|Güemes und Paseo de las Artes
+22|Kunst und Bars
+23|Das alte Viertel südwestlich des Zentrums, mit geschützten niedrigen Häusern, Werkstätten, Galerien, Bars und dem Kunsthandwerksmarkt am Wochenende.
+24|Bohemehaft und angesagt; es gibt wenige Hotels und mehr Bars, daher eignet es sich besser zum Ausgehen als zum Übernachten.
+25|Alberdi und General Paz
+26|Traditionelle Viertel
+27|Wohnviertel zu beiden Seiten des Zentrums, mit Kliniken, Nachbarschaftsmärkten, dem Parque Las Heras und dem Alltagsleben der Stadt.
+28|Günstiger und ruhiger; mit dem Stadtbus ist man in wenigen Minuten im Zentrum.
+29|Cerro de las Rosas und Chateau
+30|Wohngegend und Kunst
+31|Der Nordwesten der Stadt, mit baumbestandenen Alleen, Bars, dem Centro de Arte Contemporáneo del Chateau Carreras und dem Kempes-Stadion.
+32|Wohngegend und teurer; sinnvoll, wenn du mit dem Auto kommst oder für ein Spiel oder eine Veranstaltung.
+33|Sierras im Norden
+34|Sierras und Museen
+35|Orte der Sierras Chicas und des Nordens, wie Cosquín, La Falda und Capilla del Monte, mit Hügeln, Stauseen und kuriosen Museen.
+36|Es sind Tagesausflüge oder mehrtägige Ausflüge; siehe Ausflüge.
+37|Alta Gracia und Calamuchita
+38|Estancias und Täler
+39|Südlich der Stadt: die Jesuitenestancia von Alta Gracia, das Kinderhaus von Che Guevara und die Täler von Calamuchita mit dem Cerro Champaquí.
+40|Man besucht sie an einem Tag oder übernachtet im Ort; siehe Ausflüge.
+41|Córdoba an einem Tag
+42|Das Wichtigste der Altstadt und ein wenig Nueva Córdoba.
+43|Weltkulturerbe: jesuitische Kirche, Kolleg und Universität.
+44|Ein Lomito, das typische Sandwich der Stadt.
+45|Kolonialstadt, Museen und Viertel sowie ein Ausflug nach Alta Gracia.
+46|Man fährt mit dem Bus vom Busbahnhof; erkundige dich nach der Abfahrt.
+47|Es findet am Wochenende statt.
+48|Córdoba gratis
+49|Plätze, Parks und Spaziergänge in der Stadt ohne Eintritt.
+50|Museen und Ideen für drinnen an sehr heißen Tagen oder bei Gewitter.
+51|Flughafen Taravella, Zentrum, Busbahnhof und Bahnhof Mitre
+52|Flughafen Taravella, Plaza San Martín, Busbahnhof, Bahnhof Mitre
+53|Ingeniero Aeronáutico Ambrosio Taravella (COR)
+54|Es ist der internationale Flughafen der Stadt, etwa zehn Kilometer nördlich des Zentrums. Er wird von vielen Städten Argentiniens und Südamerikas angeflogen.
+55|Es gibt einen Stadtbus und einen Sonderservice, der den Flughafen mit wichtigen Punkten der Stadt verbindet, außerdem Taxis und Remises. Mit viel Gepäck lassen dich manche Fahrer nicht in den Bus einsteigen.
+56|Die wichtigsten Autovermieter haben ein Büro am Flughafen.
+57|Hauptterminal
+58|Er liegt östlich des Zentrums, einige Straßenblöcke zu Fuß von der Innenstadt entfernt. Er hat zwei durch einen Tunnel verbundene Gebäude: Im alten halten die meisten Fernbusse.
+59|Es gibt Direktbusse nach Buenos Aires, Salta, Rosario, Mendoza und in fast alle Landeshauptstädte.
+60|Mercado Sur
+61|Südlich der Plaza San Martín gibt es einen weiteren, kleineren Busbahnhof: Von dort fahren lokale und regionale Busse, zum Beispiel nach Villa Carlos Paz.
+62|Bahnhof Mitre
+63|Er liegt in der Nähe des Busbahnhofs. Der Zug nach Buenos Aires ist günstiger als der Bus, braucht aber deutlich länger, und in der Hochsaison muss man früh reservieren.
+64|Tren de las Sierras
+65|Er fährt vom Bahnhof Alta Córdoba durch das Punilla-Tal nach Capilla del Monte: eine schöne, aber langsame Fahrt. Erkundige dich vorher nach dem aktuellen Angebot.
+66|Stadtbusse und Orientierung
+67|Man bezahlt mit einer wiederaufladbaren Karte, die man an teilnehmenden Kiosken kauft, vor allem an den Busbahnhöfen. An Bord kann man nicht bar bezahlen.
+68|Nullpunkt
+69|An der Ecke der Plaza San Martín beginnt die Nummerierung und die Straßen wechseln den Namen; das hilft bei der Orientierung.
+70|Man bestellt sie per Telefon oder App; frag vor dem Einsteigen nach dem ungefähren Preis.
+71|Fahrräder und Spaziergänge
+72|Es ist das Leihfahrradsystem der Stadt, mit Stationen auf Plätzen und in Parks. Man nutzt es mit der App.
+73|Die Altstadt und Nueva Córdoba erkundet man zu Fuß; vermeide im Sommer die heißesten Stunden.
+74|In der Innenstadt, in den Fußgängerzonen und im öffentlichen Nahverkehr gibt es Gelegenheitsdiebstähle und Handtaschenraub: Halte Handy und Rucksack dicht bei dir.
+75|Benutze dein Handy nicht auf dem Gehsteig nahe der Bordsteinkante und lass es nicht auf dem Tisch im Freien liegen.
+76|Für den Rückweg bei Nacht bestell lieber ein Remís oder ein Auto per App, statt allein durch leere Straßen zu gehen.
+77|In Güemes und Nueva Córdoba sind nachts viele Leute unterwegs; pass trotzdem auf deine Sachen auf.
+78|Pass in den Clubs auf dein Getränk auf und nimm keine Drinks von Fremden an.
+79|Hitze und Gewitter
+80|Der Sommer ist sehr heiß und feucht: Trink Wasser, benutze Sonnencreme und ruh dich in den Stunden mit der stärksten Sonne aus.
+81|Im Sommer sind schwere Gewitter mit Hagel und überfluteten Straßen häufig: Bei einer Warnung bleib drinnen.
+82|In den Sierras geh nicht in die Bäche, wenn es in der Höhe geregnet hat: Sie schwellen plötzlich an.
+83|In den Sierras
+84|Nimm für den Aufstieg auf einen Berg Wasser und warme Kleidung mit und sag jemandem Bescheid; das Wetter ändert sich schnell.
+85|Die höchsten Berge besteigt man besser mit einem Führer.
+86|Auf Bergstraßen fahr vorsichtig und nicht bei Nacht.
+87|Bewahre eine Kopie deines Ausweises und deines Tickets auf.
+88|Sie werden in Hotels, Restaurants und Geschäften akzeptiert. Auf Märkten und an kleinen Kiosken brauchst du Bargeld.
+89|Im Zentrum und in Nueva Córdoba gibt es Geldautomaten, aber nicht alle funktionieren oder haben Scheine: Probier es an mehr als einem.
+90|Viele Geschäfte im Zentrum schließen zur Siesta und öffnen am Nachmittag wieder; Einkaufszentren und Supermärkte haben meist durchgehend geöffnet.
+91|Das Abendessen beginnt spät, und Bars und Clubs füllen sich nach Mitternacht.
+92|Viele Museen und Geschäfte sind montags oder sonntags geschlossen: Am besten bestätigst du das vorher.
+93|Sehr heiß und feucht, mit starken Gewittern am Nachmittag.
+94|Es ist die beste Reisezeit: milde Tage, allerdings mit plötzlichen Temperaturwechseln.
+95|Tagsüber trocken und sonnig, mit kalten Nächten und leichtem Frost.
+96|In Hotels, Bars und Cafés gibt es WLAN. Um überall Datenempfang zu haben, ist eine lokale SIM-Karte oder eine eSIM am einfachsten.
+97|Es gibt Touristeninformationen im Zentrum und am Busbahnhof.
+98|Lomito, Milanesa, Asado, alfajores cordobeses, Fernet con Cola und Cuarteto, die Volksmusik der Stadt.
+99|La Docta
+100|Córdoba wird wegen seiner Universitäten so genannt: Es gibt unzählige Studenten und das ganze Jahr über kulturelles Leben.
+101|Außerhalb von Córdoba
+102|Córdoba-Pass
+103|Markiere die Orte, die du kennst, und sammle Stempel: Manzana Jesuítica, Kirchen, Museen, Güemes, Sierras …
+104|Spätnacht in Córdoba
+105|Wonach suchst du? Lomito, Museum, Grillrestaurant …
+106|Z. B.: Plaza San Martín, Parque Sarmiento, Terminal …
+107|Z. B.: Zentrum, Güemes, Nueva Córdoba …
+108|Lomitos
+109|Vom Flughafen Córdoba (COR)
+110|Flughafen Córdoba
+111|Vom Flughafen ins Zentrum gibt es einen Stadtbus, einen Sonderservice zu wichtigen Punkten der Stadt, Taxis und Remises.
+112|Mit viel Gepäck lassen dich manche Fahrer nicht in den Bus einsteigen: Ein Taxi oder ein Remís ist einfacher.
+113|Auf den Bergen und an den Straßen der Sierras gibt es wenig Empfang: Lade die Karten vor der Abfahrt herunter.
+114|Stadtbusse, Remises, Fernbusse und Auto
+115|Der Stadtbus wird mit einer wiederaufladbaren Karte bezahlt, die man an teilnehmenden Kiosken kauft, zum Beispiel am Busbahnhof.
+116|Taxis und Remises bestellt man per Telefon oder App: Frag vor dem Einsteigen nach dem ungefähren Preis.
+117|Nach Alta Gracia, Villa Carlos Paz oder Capilla del Monte fahren Busse vom Busbahnhof und von Mercado Sur.
+118|Mit dem Auto erkundest du in deinem eigenen Tempo die Jesuitenestancias, die Stauseen und die Orte der Sierras.
+119|Bergstraßen erfordern vorsichtiges Fahren, vor allem nach Regen: Erkundige dich vor der Abfahrt nach dem Zustand.
+120|Tank voll und nimm Wasser mit, bevor du in die Sierras fährst.
+121|Municipalidad de Córdoba: offizielle Website der Stadt
+122|Die Flüge landen am Internationalen Flughafen Ingeniero Ambrosio Taravella (COR), etwa zehn Kilometer nördlich des Zentrums; die meisten starten in Buenos Aires.
+123|Um das typische Sandwich zu bestellen
+124|🚌 Fortbewegung: Stadtbusse, Remises und Fernbusse
+125|🌤️ Klima, Hitze und Sommergewitter
+126|⛰️ Ausflüge in die Sierras
+127|Touristeninformation in der Altstadt, mit Karten und Tipps.
+128|Touristeninformation am Busbahnhof
+129|Informationsstelle für alle, die mit dem Bus ankommen.
+130|Central de Policía de Córdoba
+131|Comisaría 1.ª
+132|Polizeiwache in der Innenstadt.
+133|Hospital Nacional de Clínicas
+134|Universitätsklinik mit Notaufnahme. Für einen Krankenwagen ruf die 107 an.
+135|Hospital de Urgencias
+136|Städtisches Notfallkrankenhaus im Zentrum.
+137|Hospital Rawson
+138|Nuevo Hospital San Roque
+139|Hospital Misericordia
+140|Krankenhaus der Stadt.
+141|Terminal de Ómnibus de Córdoba
+142|Von hier fahren die Fernbusse ab. Es hat zwei durch einen Tunnel verbundene Gebäude.
+143|Fernbahnhof, in der Nähe des Busbahnhofs.
+144|Flughafen Taravella (COR)
+145|Internationaler Flughafen: Es gibt Bus, Taxis und Remises ins Zentrum.
+146|Bolivien · Konsulat in Córdoba
+147|Brasilien · Generalkonsulat in Córdoba
+148|Chile · Konsulat in Córdoba
+149|Spanien · Generalkonsulat in Córdoba
+150|Frankreich · Konsulat in Córdoba
+151|Peru · Generalkonsulat in Córdoba
+152|Suche Konsulate und Botschaften auf der Karte. Einige sind in der Stadt, die übrigen in Buenos Aires.
+153|Jesuitisches Erbe
+154|3 Orte im Jesuitenviertel und in den Kirchen
+155|Jesuitenviertel und Kirchen
+156|2 Plätze, Parks oder Promenaden
+157|Plätze, Parks und Promenaden
+158|Lomito cordobés
+159|2 Lomiterías, Milanesas oder Parrillas
+160|Lomitos, Milanesas und Parrillas
+161|Museen der Docta
+162|Nacht in Córdoba
+163|Eine Bar oder ein Club
+164|Jesuitenestancias
+165|Eine Estancia außerhalb der Stadt
+166|Ehrenhafter Cordobés
+167|Leichte Kleidung im Sommer; im Winter warme Kleidung für die kalten Nächte
+168|Sonnencreme, Sonnenbrille und bequeme Schuhe zum Laufen
+169|Die Buskarte an einem teilnehmenden Kiosk kaufen
+170|Die Ausflüge in die Berge und zu den Estancias reservieren
+171|Den Wetterbericht prüfen: Im Sommer gibt es nachmittags heftige Gewitter
+172|Für die Rückfahrt nachts ein Remís oder ein Auto per App rufen
+173|Klassiker von Córdoba
+174|Estancias und Berge
+175|Lomitos und Parrillas
+176|Museen und Theater
+177|Nachtleben in Córdoba
+178|Centro und Nueva Córdoba
+179|Starke, feuchte Hitze mit Gewittern am Nachmittag. Viele Cordobeses fahren in die Berge.
+180|Die beste Reisezeit
+181|Laut den Reiseführern sind Herbst und Frühling die besten Monate: milde Tage mit plötzlichen Temperaturwechseln.
+182|Der Colectivo ist der Stadtbus. Das Remís ist ein Auto mit Fahrer, das man telefonisch oder in einer Agentur bestellt.
+183|Spitzname der Stadt, wegen ihrer Universitäten.
+184|Lomito
+185|Sandwich mit Rinderlende und Zutaten wie Schinken, Käse, Ei und Salat: der Klassiker für unterwegs.
+186|Cuarteto
+187|Das typischste populäre Musikgenre der Stadt, mit viel Tanz.
+188|Das Ensemble jesuitischer Gebäude im Zentrum, zusammen mit den Estancias der Provinz, zum Weltkulturerbe erklärt.
+189|Flughafen COR
+190|Der Internationale Flughafen Ingeniero Ambrosio Taravella.
+191|Rufen Sie 911 oder 107 für einen Krankenwagen. Die Stadt hat öffentliche Krankenhäuser, private Sanatorien und Kliniken sowie Gesundheitszentren in den Vierteln.
+192|Im Sommer oft Wasser trinken, Sonnencreme benutzen und die Stunden mit der stärksten Sonne meiden.
+193|Das koloniale Herz der Stadt: Kirche, Kolleg und Universität, im 17. und 18. Jahrhundert von den Jesuiten erbaut und von der UNESCO zum Weltkulturerbe erklärt.
+194|Am besten mit einer Führung besuchen, um zu verstehen, was jedes Gebäude ist.
+195|Die Hauptkirche der Stadt, gegenüber der Plaza San Martín, zwischen dem 16. und 18. Jahrhundert mit einer großen Kuppel erbaut.
+196|Mit angemessener Kleidung und außerhalb der Messen eintreten.
+197|Wahrscheinlich die größte Attraktion des Jesuitenviertels: eine Kirche aus dem 17. Jahrhundert mit einer Holzdecke, die den Rumpf eines Schiffes nachahmt.
+198|Betrachten Sie die Zedernholzdecke vom Mittelschiff aus.
+199|Kleine Kapelle im Jesuitenviertel, Teil des historischen Ensembles.
+200|Sie ist nicht immer geöffnet: Fragen Sie am Eingang des Viertels nach.
+201|Ehemaliges Jesuitenkolleg, das bis heute als Schule in Betrieb ist, mit kolonialen Innenhöfen.
+202|Fragen Sie nach der Führung, um die Kreuzgänge zu sehen.
+203|Krypta des ehemaligen Jesuitennoviziats, heute ein Kulturraum und Museum im Zentrum.
+204|Oft gibt es Ausstellungen: Informieren Sie sich vorher, was gezeigt wird.
+205|Historische Kirche im Zentrum, nahe der Plaza San Martín.
+206|Sie liegt nur wenige Blocks von der Kathedrale entfernt: leicht zu kombinieren.
+207|Basilika in einem der alten Viertel des Zentrums, eine der schönsten der Gegend.
+208|Kommen Sie außerhalb der Messzeiten vorbei.
+209|Rosafarbenes Barockgebäude nahe der Kathedrale, in dem sich ein Klausurkloster befindet.
+210|Am schönsten sieht man es von der Straße aus; der Innenraum ist nur begrenzt zugänglich.
+211|Neugotische Kirche in Nueva Córdoba, bekannt als die Kirche der Kapuziner, gegenüber dem Paseo del Buen Pastor.
+212|Machen Sie Fotos bei Sonnenuntergang, wenn die Fassade beleuchtet wird.
+213|nueva córdoba
+214|Kirche mit einer schönen Kuppel, nahe dem Platz, auf dem die Statue des Stadtgründers steht.
+215|Verbinden Sie sie mit einem Besuch der Kathedrale und des Cabildo.
+216|Basilika im Zentrum mit ihrer eigenen Kolonialgeschichte.
+217|Gehen Sie kurz hinein und sehen Sie sich den Innenraum an.
+218|Neugotische Kirche an der Plaza Colón, im Viertel Alberdi.
+219|Besuchen Sie sie auf dem Weg durch das Viertel Alberdi.
+220|Eine der ältesten Kapellen der Stadt, vor mehr als 400 Jahren von den Jesuiten erbaut.
+221|Sie liegt abseits der Touristenrouten: Fahren Sie mit dem Auto oder Taxi.
+222|Der Hauptplatz, umgeben vom Cabildo und der Kathedrale, mit dem Denkmal des Befreiers.
+223|Es ist der beste Ausgangspunkt für einen Spaziergang durch das historische Zentrum.
+224|Weißes Kolonialgebäude mit Arkaden am Platz, heute ein Kulturraum mit Ausstellungen.
+225|Informieren Sie sich, welche Ausstellung läuft und ob Führungen angeboten werden.
+226|Ehemaliges Kloster, das zu einer Kulturpromenade umgebaut wurde, mit Kapelle, Innenhof, Cafés und Ausstellungen.
+227|Am Wochenende gibt es im Innenhof meist Märkte und Aufführungen.
+228|Der große Park der Stadt mit Wegen, einem See, einem Zoo und Choripán-Ständen.
+229|Nehmen Sie Mate mit und bleiben Sie eine Weile: Es ist die grüne Lunge von Nueva Córdoba.
+230|Platz mit Brunnen, neben zwei Kunstmuseen und dem Eingang zum Parque Sarmiento.
+231|Er dient als Treffpunkt für einen Spaziergang durch das Museumsviertel.
+232|Ein Leuchtturm tausend Kilometer vom Meer entfernt, zum Bicentenario erbaut, nahe dem Parque Sarmiento.
+233|Ein guter Ort für Fotos mit der Stadt im Hintergrund.
+234|Baumbestandener Platz im Zentrum, neben dem Museo Histórico Provincial.
+235|Eine gute Pause zwischen den Museen im Zentrum.
+236|Park im Viertel Alberdi nahe dem Zentrum, mit öffentlichen Fahrrädern und Wegen.
+237|Er wird von Einheimischen genutzt: ruhig, zum Spazierengehen oder Radfahren.
+238|Park mit einem Bereich einheimischer Vegetation am Fluss Suquía.
+239|Lässt sich gut mit einem Spaziergang an der Uferpromenade verbinden.
+240|Denkmäler und Architektur
+241|Fußballstadion, das 1978 Austragungsort der Weltmeisterschaft war und Konzerte und große Spiele beherbergt.
+242|Schauen Sie in den Kalender: Führungen gibt es nur an einigen Terminen.
+243|Reiterstandbild des Befreiers in der Mitte des Hauptplatzes.
+244|Er dient als Orientierungspunkt im Zentrum.
+245|Denkmal für Evita im Stadtzentrum.
+246|Für ein schnelles Foto beim Spazierengehen.
+247|Palast im französischen Stil vom Anfang des 20. Jahrhunderts, heute Sitz des Provinzkunstmuseums.
+248|Fassade und Gärten lohnen sich auch, wenn Sie nicht hineingehen.
+249|Sitz der Stadtverwaltung, ein großes modernes Gebäude im Bereich des Paseo de las Artes.
+250|Er dient als Orientierung für den Fußweg nach Güemes.
+251|Ein kurioses Gebäude im Zentrum, das durch seine schmale Form auffällt.
+252|Ein kleines Schloss aus dem 19. Jahrhundert mit Innenhof und Garten im Parque San Martín, in dem zeitgenössische Kunst gezeigt wird.
+253|Verbinden Sie es mit einem Rundgang durch den Park.
+254|Denkmal für Juan Bautista Bustos, den ersten Gouverneur der Provinz.
+255|Es gehört zur Route der Denkmäler im Zentrum.
+256|Museum in dem Gebäude, das während der Diktatur ein Haftzentrum war, heute ein Gedenkort.
+257|Es ist ein eindrücklicher und bewegender Ort; planen Sie genug Zeit ein.
+258|Lomitería der Stadt: Der Lomito cordobés ist ein großes, leckeres Sandwich, typisch für die Provinz.
+259|Bestellen Sie den Lomito completo und teilen Sie ihn, wenn Sie nicht so hungrig sind.
+260|Lomitería mit großen Lomitos und Pommes, für eine schnelle Mahlzeit.
+261|Man kehrt hier kurz ein, nicht für ein langes Beisammensitzen.
+262|Lomitos nach Córdoba-Art, in einem beliebten Lokal.
+263|Abends kommen viele junge Leute.
+264|Lokal, das auf Milanesas spezialisiert ist, das meistbestellte Gericht der Stadt.
+265|Die Portionen sind groß: Teilen Sie.
+266|Lomitería im Viertel mit Lomitos und Sandwiches.
+267|Ein guter Ort, um günstig zu essen.
+268|Lokal mit verschiedenen Milanesas und Beilagen.
+269|Schauen Sie, ob es eine Milanesa napolitana gibt.
+270|Choripán-Stand im Park: Chorizo-Sandwiches, ein klassisches Essen beim Ausflug.
+271|Die Stände im Parque Sarmiento gehören zum Sonntagsprogramm.
+272|Choripán-Stand für einen schnellen Happen.
+273|Bestellen Sie ihn mit Chimichurri.
+274|Argentinische Parrilla mit verschiedenen Fleischstücken.
+275|Bestellen Sie eine Parrillada zum Teilen.
+276|Parrilla im Viertel mit Asado und Innereien.
+277|Am Wochenende kann es Wartezeit geben.
+278|Parrilla mit Fleisch vom offenen Feuer.
+279|Am Wochenende sollten Sie reservieren.
+280|fogón
+281|Hochwertige Parrilla etwas abseits der Touristenrouten, mit entspannter Atmosphäre.
+282|Nehmen Sie ein Taxi: Es liegt außerhalb des Zentrums.
+283|Argentinische Parrilla mit guten Fleischstücken, zu eher hohen Preisen.
+284|Es liegt weit vom Zentrum entfernt: am besten mit dem Auto oder Taxi hinfahren.
+285|Exklusives Restaurant mit traditioneller argentinischer Küche, spezialisiert auf Fleisch.
+286|Reservieren Sie im Voraus und kleiden Sie sich etwas besser.
+287|Restaurant in einer ehemaligen Bäckerei, in dem Sie vor dem Essen im Weinkeller mit einem Glas Wein und kleinen Häppchen empfangen werden.
+288|Reservieren Sie: Es ist mehr ein Erlebnis als nur ein Essen.
+289|Traditionelles Café mit altmodischem Ambiente, an der Obispo Trejo, nur wenige Schritte vom Jesuitenviertel entfernt.
+290|Es gibt kein WLAN: ideal zum Plaudern.
+291|Café mit Büchern und WLAN im Zentrum.
+292|Ein guter Ort, um eine Weile zu arbeiten.
+293|Café einer nationalen Kette mit Kaffee, Medialunas und getoasteten Sandwiches.
+294|Passt für ein klassisches Frühstück.
+295|Café der argentinischen Alfajor-Marke, mit Kaffee und Alfajores.
+296|Nimm eine Schachtel Alfajores als Geschenk mit.
+297|Café einer internationalen Kette.
+298|Praktisch, wenn du den Kaffee von zu Hause vermisst.
+299|Café im Viertel.
+300|Probier eine Medialuna.
+301|Café mit entspannter Atmosphäre.
+302|Für eine Pause am Nachmittag.
+303|Café in der Nähe des Platzes.
+304|Gut zum Frühstücken.
+305|Laden mit warmen Medialunas, ein typisches Frühstück.
+306|Bestell einen Café con leche und zwei Medialunas.
+307|Laden mit frisch gebackenen Medialunas fürs Frühstück.
+308|Die Bedienung ist schnell, ideal für einen Halt unterwegs.
+309|Eis und Essen für unterwegs
+310|Eisdiele einer nationalen Kette mit günstigen Preisen.
+311|Lohnt sich für ein Eis nach dem Spazieren.
+312|Probier das Dulce de leche granizado.
+313|Handwerkliche Eisdiele der Stadt.
+314|Es gibt mehrere Filialen im Zentrum.
+315|Eisdiele der Stadt.
+316|Bestell eine Waffel mit mehreren Sorten.
+317|Empanada-Laden zum Mitnehmen oder für einen schnellen Happen.
+318|Empanadas bestellt man dutzendweise.
+319|Argentinische Burgerkette.
+320|Bei jungen Leuten sehr beliebt.
+321|Der traditionellste Markt im Zentrum, mit Essensständen, Empanadas und frischen Produkten.
+322|Ideal für ein günstiges Mittagessen unter einheimischen Händlern.
+323|Argentinische Fast-Food-Kette.
+324|Eine günstige und schnelle Option.
+325|Einfaches Restaurant mit nahöstlicher Küche, mit einer weiteren Filiale in Alta Córdoba.
+326|Die arabischen Empanadas sind eine gute Vorspeise.
+327|Restaurant mit arabischer Küche und guter Atmosphäre, heute im Viertel General Paz.
+328|Bestell eine Auswahl zum Teilen.
+329|Restaurant am Fluss Suquía mit mitteleuropäischer Küche und Biergarten.
+330|Passt gut zu einem Bier im Freien.
+331|Restaurant mit Küche aus dem Norden Argentiniens, etwa Empanadas, Locro und Humitas.
+332|Probier das Locro, wenn es kalt ist.
+333|Nordargentinien
+334|Pizzeria in einem Innenhof, der auch als Raum für Musik und Kunst dient.
+335|Ein guter Plan für einen Abend mit Pizza und Musik.
+336|Restaurant mit mexikanischer Küche, das am Wochenende oft voll ist.
+337|Reservier, wenn du am Wochenende gehst.
+338|Asiatisches Einkaufszentrum mit einem großen Buffet aus chinesischen, argentinischen und internationalen Gerichten.
+339|Gut für einen Besuch in der Gruppe.
+340|Italienische Küche mit Pizza und Pasta, in der Gegend des Cerro de las Rosas.
+341|Es liegt in einem Wohnviertel: nimm ein Taxi.
+342|Argentinische und internationale Küche mit guter Weinkarte.
+343|Bestell einen Wein aus der Provinz.
+344|Sushi-Restaurant mit Chef-Menü.
+345|Restaurant mit thailändischer Küche.
+346|Bestell ein Curry zum Teilen.
+347|Restaurant mit peruanischer Küche.
+348|Probier ein Ceviche oder ein Lomo saltado.
+349|Sushi-Lokal.
+350|Wird zum Teilen bestellt.
+351|Bars und Craft-Bier
+352|Craft-Brauerei mit Blick vom Balkon auf den Paseo del Buen Pastor und die Kirche der Capuchinos.
+353|Bestell das Hausbier und schau dir die Fassade von oben an.
+354|Bar mit Drinks und Live-Musik aus Rock und Elektro, für den Feierabend.
+355|Am Wochenende ist es oft voll.
+356|Kleine Rockbar in Nueva Córdoba, bei Studenten sehr beliebt.
+357|Die Preise sind niedrig und die Stimmung studentisch.
+358|Lokale Bar für Punkrock und Heavy Metal, besucht von Studenten und Rockern.
+359|Ein guter Plan für alle, die schlichte Bars suchen.
+360|Brauerei mit eigenen Craft-Bieren.
+361|Probier eine Verkostung verschiedener Sorten.
+362|Bar mit Signature-Cocktails.
+363|Am Wochenende solltest du einen Tisch reservieren.
+364|Dachterrassenbar in Güemes, mit Drinks und Blick auf das Viertel.
+365|Bar, spezialisiert auf Gin Tonics und Drinks mit Gin.
+366|Bestell eine der Mischungen des Hauses.
+367|Clubs und Live-Musik
+368|Bar im Ruin-Bar-Stil mit alternativer Atmosphäre.
+369|Ein guter Plan für einen Abend mit Freunden.
+370|Die Clubs öffnen sehr spät: Komm nicht zu früh.
+371|Veranstaltungsort für Konzerte und Live-Shows.
+372|Schau ins Programm und kauf das Ticket im Voraus.
+373|Club im Gebiet von Nueva Córdoba.
+374|Man kommt gegen Mitternacht an.
+375|Club mit elektronischer Musik und Tanzmusik.
+376|Der Eintritt kann über eine Gästeliste laufen.
+377|Tanzclub.
+378|Frag nach, ob ein Vorverkaufsticket nötig ist.
+379|Agenturen und Vermietung
+380|Reisebüro im Zentrum.
+381|Frag nach Ausflügen in die Sierras.
+382|Reiseagentur in der Nähe von Nueva Córdoba.
+383|Frag nach Paketen in die Sierras.
+384|Frag nach Tickets und Ausflügen.
+385|Autovermietung im Zentrum, praktisch für Ausflüge in die Sierras.
+386|Mit dem Auto kommst du auf eigene Faust in die Sierras.
+387|Autovermietung im Stadtzentrum.
+388|Du kannst die Preise mehrerer Anbieter vergleichen.
+389|Sierras Chicas und Punilla
+390|Der berühmteste Berg der Sierras de Córdoba, neben Capilla del Monte, mit einer langen Wanderung zum Gipfel.
+391|Nimm Wasser und warme Kleidung mit und starte früh.
+392|Stausee und Berglandschaft nahe Capilla del Monte.
+393|Verbinde es mit dem Uritorco.
+394|Stadt in Punilla, berühmt für das größte Folklorefestival des Landes.
+395|Das Festival findet im Januar statt: Buch sehr früh.
+396|cosquín
+397|Bergstadt in Punilla, mit einem alten Bahnhof und Häusern im europäischen Stil.
+398|Man kommt mit dem Bus vom Terminal von Córdoba hin.
+399|la falda
+400|Museum im Tal von Punilla.
+401|Man besucht es auf dem Weg nach Norden.
+402|Kurioses Museum über die Hippie-Kultur in den Sierras.
+403|Ein guter Plan für ein paar Stunden.
+404|Jesuitenestancia und UNESCO-Welterbe, im Zentrum von Alta Gracia in ein Museum verwandelt.
+405|Man kann morgens von Córdoba aus hinfahren.
+406|Museumshaus, in dem Che Guevara als Kind lebte, in Alta Gracia.
+407|Lässt sich gut mit der Jesuitenestancia verbinden.
+408|che guevara
+409|Jesuitenestancia im Norden der Provinz, Teil der Welterbestätten.
+410|Es liegt weit weg: Am besten fährst du mit dem Auto.
+411|Jesuitenestancia in Colonia Caroya, Teil der Welterbestätten.
+412|Man besucht sie zusammen mit Colonia Caroya.
+413|Abgelegene Jesuitenestancia in den westlichen Sierras.
+414|Die Anfahrt ist schwierig: Frag nach dem Weg.
+415|Täler und Seen
+416|Der höchste Gipfel der Sierras de Córdoba, mit einem mehrtägigen Aufstieg.
+417|Mach es mit einem Führer und guter Ausrüstung.
+418|Großes, kurioses Museum mit Tausenden Objekten aus der ganzen Welt, im Tal von Traslasierra.
+419|Man kommt mit dem Auto hin: Plane einen halben Tag ein.
+420|Wildreservat in den Sierras de Calamuchita.
+421|Frag nach den Besuchen.
+422|Berg bei Cosquín mit Blick auf die Sierras von Punilla.
+423|Steig früh auf und nimm Wasser mit.
+424|Hotels im Zentrum
+425|Zentrales Hotel, praktisch, um zu Fuß unterwegs zu sein.
+426|Bitte nur dann um ein Zimmer nach vorne, wenn dich der Lärm nicht stört.
+427|Hotel im historischen Zentrum.
+428|Es liegt in der Nähe der Kathedrale.
+429|Zentrales Hotel der Mittelklasse.
+430|In der Nähe der Gegenden zum Essen.
+431|Hotel im Stadtzentrum.
+432|Ein guter Ausgangspunkt zu Fuß.
+433|Hotel neben La Cañada, im Gebiet von Güemes.
+434|Es liegt nahe den Märkten von Güemes.
+435|Bitte um ein Zimmer mit Fenster.
+436|Hotel im Zentrum nahe dem Parque Sarmiento.
+437|Praktisch, um Nueva Córdoba zu erkunden.
+438|Hotel einer internationalen Kette im Zentrum.
+439|Reserviere an Feiertagen früh.
+440|Hotel einer internationalen Kette mit den Leistungen eines großen Hotels.
+441|Meist ist ein Frühstücksbuffet inklusive.
+442|Gehobenes Hotel im Zentrum.
+443|In der Nähe von Lokalen zum Essen.
+444|Boutique-Hotel im Zentrum.
+445|Frag nach Zimmern mit Balkon, falls vorhanden.
+446|Gehobenes Hotel in Córdoba.
+447|Frag nach, ob es einen Pool gibt.
+448|Großes Hotel der gehobenen Klasse im Zentrum.
+449|Frag nach den Wochenendtarifen.
+450|Hotel der gehobenen Klasse im Zentrum.
+451|In der Hochsaison steigen die Preise.
+452|Hotel der gehobenen Klasse mit modernem Turm.
+453|In den oberen Stockwerken hat man meist Blick auf die Stadt.
+454|Modernes Hotel der gehobenen Klasse.
+455|Frag nach Tarifen mit Frühstück.
+456|Hostel in Córdoba mit Mehrbettzimmern.
+457|Hostel in Córdoba.
+458|Meist gibt es eine Gemeinschaftsküche.
+459|Hostel für Reisende.
+460|Frag nach Gruppenaktivitäten.
+461|Frag nach Privatzimmern.
+462|Gebucht wird online.
+463|In der Nähe des historischen Zentrums.
+464|Hostel in der Stadt.
+465|Frag nach den Gemeinschaftsbereichen.
+466|Apartmenthotels und Suiten
+467|Apartmenthotel mit voll ausgestatteten Apartments.
+468|Apartmenthotel mit Küche.
+469|Suiten mit Hotelservice.
+470|Schau nach, was inbegriffen ist.
+471|Apartmenthotel mit Apartments.
+472|Gut für Gruppen.
+473|Hotel mit Suiten im Zentrum.
+474|In der Nähe von Nueva Córdoba.
+475|Traditioneller Markt im Zentrum mit Essensständen, Fleisch und frischen Produkten.
+476|Geh essen und schau dem Treiben zu.
+477|Traditioneller Markt mit Ständen und Geschäften.
+478|Gut, um lokale Produkte zu sehen.
+479|Markt für Kunsthandwerk, Design und Antiquitäten in Güemes.
+480|Am besten am Wochenende.
+481|Straßen mit Galerien, Kunsthandwerkern und Ausstellungen im Viertel Güemes.
+482|Am besten geht man, wenn die Stände geöffnet sind.
+483|Klassisches Einkaufszentrum im Zentrum, in einem historischen Gebäude.
+484|Gut für Regentage.
+485|Einkaufszentrum mit Bekleidungsgeschäften und Gastronomie.
+486|Es liegt etwas abseits des Zentrums.
+487|Großes Einkaufszentrum der Stadt.
+488|Geschenkladen.
+489|Gut für Souvenirs.
+490|Weinhandlung der Stadt.
+491|Lass dir Weine aus der Provinz empfehlen.
+492|Die ganze Nacht geöffneter Drugstore: Kiosk mit Süßigkeiten, Getränken und dem Nötigsten.
+493|Praktisch in den frühen Morgenstunden, wenn fast alles geschlossen ist.
+494|Drugstore mit Getränken und Süßigkeiten.
+495|Für eine schnelle Besorgung auf dem Weg zum Hotel.
+496|Maxikiosco: Hier gibt es Süßigkeiten, Getränke, Zigaretten und Alltagsdinge.
+497|Maxikioscos sind die einheimische Art, ein bisschen von allem zu kaufen.
+498|Kiosk an der Avenida Colón mit Getränken, Süßigkeiten und Snacks.
+499|Um Wasser und etwas für unterwegs zu kaufen.
+500|Avenida Colón
+501|Nachbarschaftsladen in Güemes mit Aufschnitt, Wein und verschiedenen Produkten.
+502|Despensa im Viertel: Hier gibt es Essen und Getränke für den Alltag.
+503|Die Despensa ist der typische Laden im Viertel.
+504|Maxikiosco im Viertel mit Getränken und Süßigkeiten.
+505|Viele haben lange geöffnet.
+506|Kiosk, 24 Stunden geöffnet.
+507|Praktisch, wenn du nachts etwas brauchst.
+508|Supermarkt einer Kette im Viertel Nueva Córdoba.
+509|Ein guter Ort, um Essen für den Tag zu kaufen.
+510|Supermarkt einer Kette im Zentrum.
+511|Es gibt mehrere Filialen in der Nähe des Zentrums.
+512|Supermarkt einer lokalen Kette mit vielen Filialen.
+513|Es ist eine Kette aus Córdoba: Man findet sie in fast jedem Viertel.
+514|lokale Kette
+515|Kleiner Kettensupermarkt für den täglichen Einkauf.
+516|Kleiner Supermarkt einer landesweiten Kette.
+517|Gut für das Nötigste.
+518|Es liegt weiter vom Zentrum entfernt.
+519|Fahrräder und Parks
+520|Verleihstation für öffentliche Fahrräder im Park.
+521|So kommt man gut durch die Parks.
+522|Station für öffentliche Fahrräder neben den Museen.
+523|Man nutzt es mit der App des Programms.
+524|Station für öffentliche Fahrräder.
+525|Verbinde es mit dem Park.
+526|Station des öffentlichen Fahrradsystems der Stadt.
+527|Praktisch, um sich im Zentrum fortzubewegen.
+528|Stadion des Clubs Instituto.
+529|Schau nach, ob ein Spiel stattfindet.
+530|Fußballstadion der Stadt.
+531|Finde heraus, ob ein Spiel stattfindet.
+532|Club mit Padel- und Tennisplätzen.
+533|Die Plätze werden zeitweise gebucht.
+534|Ein Spiel oder ein Konzert im WM-Stadion von 1978 im Parque San Martín erleben.
+535|Schau in den Kalender für Fußball und Konzerte.
+536|Museum zur Geschichte der Stadt und des Landes mit Schwerpunkt auf der Kolonialzeit, in einem historischen Gebäude.
+537|Verbinde es mit dem Paseo Sobremonte.
+538|Universitätsmuseum mit archäologischen Stücken, die über 10.000 Jahre alt sind, und solchen späterer Kulturen.
+539|Er ist kurz und kostenlos: ideal für eine Regenpause.
+540|Helles Museum im Parque Sarmiento, das das Leben der Provinz über Millionen von Jahren zeigt.
+541|Passt gut zu Kindern.
+542|Museum mit einer guten Sammlung argentinischer Malerei vom 19. Jahrhundert bis zu modernen Werken.
+543|Das Gebäude gehört zum Besuch dazu.
+544|Provinzielles Museum der Schönen Künste, gewidmet der zeitgenössischen argentinischen und lateinamerikanischen Kunst.
+545|Es liegt gegenüber der Plaza España, neben dem Naturwissenschaftlichen Museum.
+546|Das zweitgrößte Kunstmuseum der Stadt, etwas alternativer, mit Dauer- und Wechselausstellungen.
+547|Gilt als eines der besten Museen für religiöse Kunst des Landes, im historischen Zentrum.
+548|Passt gut zum Besuch der Kathedrale.
+549|religiöse Kunst
+550|Universitätssammlung mit Fossilien, Zoologie und Mineralogie.
+551|Kurz und kurios, nur wenige Schritte von der Manzana Jesuítica entfernt.
+552|Volkskunst indigener Völker Lateinamerikas und typische Stücke des Kontinents.
+553|Es liegt am Paseo de las Artes: Verbinde es mit den Märkten.
+554|Lateinamerika
+555|Museum, das achtzig Jahre der Volksmusik von Córdoba erzählt, den Cuarteto.
+556|Um zu verstehen, woher die Musik der lokalen Tanzabende kommt.
+557|Das wichtigste historische Theater der Stadt, Spielort für Oper, Ballett und Konzerte.
+558|Reserviere Tickets für die großen Aufführungen rechtzeitig.
+559|Raum für Theater und unabhängige Aufführungen in der Stadt.
+560|Schau nach, welche Vorstellung in der Woche läuft.
+561|Unabhängiges Theater in Córdoba mit lokalen Stücken.
+562|Gebucht wird über die sozialen Netzwerke.
+563|Kino im Zentrum mit mehreren Sälen und neuen Filmen.
+564|Mittwochs gibt es in vielen Kinos meist Ermäßigung.
+565|Kinokette mit modernen Sälen und Hollywood-Neuheiten.
+566|Viele Kinos zeigen eine untertitelte Version: Schau ins Programm.
+567|Unabhängiges Kulturzentrum mit Musik, Ausstellungen und Workshops.
+568|Verfolge sein Programm, um zu sehen, was in der Woche läuft.
+569|Großes Einkaufszentrum mit Kinos, Food Court und Spielen für Kinder.
+570|Ein guter Plan für einen Regen- oder Hitzetag.
+571|Clubs und Schwimmbäder
+572|Städtisches Schwimmbad im Bereich des Parque Sarmiento, um ein bisschen zu schwimmen.
+573|Schau vorher nach, an welchen Tagen und zu welchen Zeiten er für die Öffentlichkeit geöffnet ist.
+574|Padelplätze zum Mieten, ein in Argentinien sehr beliebter Sport.
+575|Am besten vorher telefonisch oder über soziale Netzwerke reservieren.
+576|Padelclub mit Plätzen, die man zeitweise buchen kann.
+577|Bring bequeme Sportschuhe mit; Schläger kann man meist mieten.
+578|Traditioneller Club der Stadt mit mehreren Sportarten, darunter Rugby und Hockey.
+579|Besucher kommen meist auf Einladung eines Mitglieds: Frag vorher nach.
+580|Gesellschafts- und Sportclub der Stadt, verbunden mit dem Pferderennsport.
+581|Der Zutritt ist meist Mitgliedern oder Gästen vorbehalten: Frag vorher nach.
+582|Sportclub mit Rugby und Hockey, einer der bekanntesten der Stadt.
+583|Man besucht ihn vor allem, um Spiele zu sehen; schau in den Kalender.
+584|Einkaufen und Märkte
+585|Tag 1 · Vormittag
+586|Tag 1 · Nachmittag
+587|Tag 1 · Abend
+588|Tag 2 · Vormittag
+589|Tag 2 · Nachmittag
+590|Tag 3 · Vormittag
+591|Tag 3 · Nachmittag
+592|Tag 3 · Abend
+593|Mit Kindern oder bei Regen
+594|Flughafen
+595|Ins Zentrum
+596|Autos
+597|Busbahnhof
+598|Fernverkehr
+599|Zug
+600|Stadtbusse
+601|Taxis und Remises
+602|Notfälle (Polizei, Krankenwagen, Feuerwehr)
+603|Medizinische Notfälle (Krankenwagen)
+604|Polizei
+605|Entreißdiebstähle
+606|Lassen Sie keine Gegenstände sichtbar im Auto liegen.
+607|Mit diesen Vorsichtsmaßnahmen verlaufen die meisten Besuche ohne Probleme.
+608|Schließ eine Reisekrankenversicherung ab.
+609|Argentinischer Peso (ARS). Die Preise ändern sich sehr oft: Prüfe vor der Reise den aktuellen Wechselkurs und die Zahlungsmöglichkeiten.
+610|Geldautomaten
+611|In Restaurants gibt man üblicherweise etwa zehn Prozent Trinkgeld, wenn der Service gut war.
+612|Öffnungszeiten und Siesta
+613|Sonntage
+614|Sommer
+615|Herbst und Frühling
+616|Winter
+617|220 V mit Steckdosen für zwei runde Stifte oder drei Stifte in V-Form; bring einen Adapter mit, wenn du aus einem anderen Land kommst.
+618|Fragen Sie in Ihrer Unterkunft, ob das Leitungswasser trinkbar ist. Nehmen Sie bei Ausflügen eine Flasche mit.
+619|Touristeninformation
+620|Es ist ein argentinischer Brauch und wird geteilt: Wenn man Ihnen etwas anbietet, trinkt man und gibt es dem Zubereiter zurück.
+621|Weit von den Haltestellen entfernt: besser mit Taxi, Remise oder Auto
+622|Z. B.: Aerolíneas Argentinas, Flybondi, JetSMART...
+623|Argentinische Pesos
+624|Bis ins Zentrum
+625|Website des Flughafens
+626|Fragen Sie nach dem Preis, bevor Sie in ein Taxi oder Remís steigen.
+627|Wenn Sie nachts ankommen, bestellen Sie das Remís am Schalter und nicht bei Fremden.
+628|Wenn dein Handy eSIM unterstützt, kannst du sie vor der Reise aktivieren: am bequemsten.
+629|Die Währung ist der Argentinische Peso. Prüfe vor der Reise den aktuellen Wechselkurs und die Zahlungsmöglichkeiten.
+630|Nehmen Sie Pesos in bar für die Märkte, die Kioske und die kleinen Geschäfte mit.
+631|Wechsle Geld nur in Wechselstuben oder Banken und prüfe jeden Schein.
+632|Bereite dich auf die Fortbewegung vor
+633|Busse, Remises und Ausflüge
+634|Hertz
+635|Avis
+636|Europcar
+637|Mach vor der Abfahrt Fotos vom Auto: Wenn es Dellen hat, lass sie im Vertrag vermerken.
+638|Karten und Routen mit dem Auto, zu Fuß und mit dem Bus.
+639|Öffentliche Verkehrsmittel und Fahrpläne, soweit Daten vorhanden sind.
+640|Zum Kommunizieren
+641|Essen, Supermarkt und Apotheke mit Lieferung nach Hause, wo der Service verfügbar ist.
+642|Zum Bezahlen
+643|Zum Übersetzen
+644|Um mit Menschen zu sprechen, die deine Sprache nicht sprechen: übersetzt, was du sagst, Texte und Schilder mit der Kamera.
+645|Streiks, Unwetter und Straßensperrungen in den Tagesnachrichten.
+646|⭐ Highlights der Woche. Für weitere Ideen frag im Tourismusbüro oder bei deiner Ausflugsagentur: Bestätige vorher.
+647|Um vor dem Kauf nach dem Preis zu fragen
+648|Der kleine Laden, in dem man Wasser und Süßigkeiten kauft
+649|Der Tante-Emma-Laden im Viertel
+650|Der Stadtbus
+651|Um die Rechnung zu bitten
+652|Um zu fragen, ob Karten angenommen werden
+653|Um nach dem Weg zu fragen
+654|Auto mit Fahrer, das man telefonisch bestellt
+655|Um die Rückkehr von einem Ausflug zu bestätigen
+656|🛬 So kommst du vom Flughafen zu deinem Hotel
+657|Krankenhäuser und Kliniken
+658|Konsulate
+659|Flughafen und Busbahnhöfe
+660|Touristeninformation
+661|Um einen Diebstahl oder Verlust anzuzeigen. Im Notfall rufen Sie 101 oder 911 an.
+662|Öffentliches Krankenhaus der Stadt.
+663|Kolumbien · Botschaft in Buenos Aires
+664|Sie liegt in Buenos Aires, man kommt mit dem Flugzeug hin. Hilfe für die eigenen Staatsbürger: Pässe und Dokumente.
+665|Italien · Generalkonsulat in Buenos Aires
+666|Es liegt in Buenos Aires, man kommt mit dem Flugzeug hin. Pässe, Dokumente und Hilfe für die eigenen Staatsbürger.
+667|Mexiko · Botschaft in Buenos Aires
+668|Uruguay · Botschaft in Buenos Aires
+669|Vereinigte Staaten · Botschaft in Buenos Aires
+670|Geöffnete Apotheken auf der Karte.
+671|Kiosk oder Tante-Emma-Laden
+672|Plätze und Parks
+673|Museen und Kultur
+674|Gebietsentdecker
+675|Orte in 3 verschiedenen Gegenden
+676|Gültiger Ausweis oder Reisepass und eine Kopie auf dem Handy
+677|Bargeld in Pesos für Märkte, Kioske und kleine Geschäfte mitnehmen
+678|Märkte und Messen
+679|Dezember bis Februar
+680|März oder April
+681|Karwoche
+682|Nationalfeiertag mit vielen Reisenden: Hotel und Ausflüge rechtzeitig buchen.
+683|1. Januar
+684|Neujahr
+685|Landesweiter Feiertag: Viele Geschäfte und Dienste haben abweichende Öffnungszeiten.
+686|2. April
+687|Tag der Veteranen und Gefallenen des Malwinenkrieges
+688|Landesweiter Feiertag.
+689|25. Mai
+690|9. Juli
+691|Unabhängigkeitstag
+692|Nationalfeiertag, mitten in der Winterferienzeit.
+693|25. Dezember
+694|Weihnachten
+695|Wörter, die du sehen wirst
+696|Kiosk und Tante-Emma-Laden
+697|Kleine Läden, in denen man Wasser, Süßigkeiten und Handyguthaben kauft. Die „despensa“ ist ein Laden im Viertel.
+698|Colectivo und Remís
+699|Argentinischer Peso (ARS)
+700|Die Landeswährung: Prüfe den aktuellen Wechselkurs, bevor du tauschst.
+701|Sehr empfehlenswert: Ohne Versicherung ist private Behandlung teuer.
+702|Der Führer enthält nur Orte, die es wirklich gibt und die man besuchen kann, entnommen aus Reiseführern und offenen Karten.
+703|Basilika
+704|neugotisch
+705|Kuppel
+706|lokales Essen
+707|schnell
+708|Cafés und Bäckereien
+709|Eisdiele einer argentinischen Kette.
+710|Fast Food
+711|nahöstlich
+712|asiatisch
+713|Reservierung erforderlich.
+714|Balkon
+715|Livemusik
+716|Cocktailbar
+717|Geh zum Sonnenuntergang hinauf.
+718|güemes
+719|Nachtclub mit Tanzmusik.
+720|Elektro
+721|Reisebüro im Stadtzentrum.
+722|Berg
+723|Schau nach, ob das Frühstück inklusive ist.
+724|Zentral gelegenes Hotel.
+725|Hotels der gehobenen Klasse
+726|Hostels
+727|Ein guter Ort, um andere Reisende kennenzulernen.
+728|Zentrales Hostel für Rucksackreisende.
+729|Im Sommer früh reservieren.
+730|Hostel für Rucksackreisende.
+731|Hostel im Zentrum.
+732|Praktisch für lange Aufenthalte.
+733|Ideal für Familien.
+734|Eine gute Idee bei Regen.
+735|24 Stunden
+736|Gut, um ein Picknick zusammenzustellen.
+737|Lebensmittelladen
+738|Bis spät geöffnet.
+739|Hypermarkt einer Kette.
+740|Stadien und Sportplätze
+741|Padel
+742|Show
+743|Archäologie
+744|Kinder
+745|zeitgenössische Kunst
+746|Schau vorher nach, welche Ausstellung läuft.
+747|Fossilien
+748|Theater und Shows
+749|Kulturzentrum
+750|Schwimmen
+751|🍻 Bars und Clubs

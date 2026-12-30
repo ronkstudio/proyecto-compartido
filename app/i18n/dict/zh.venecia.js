@@ -624,7 +624,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El cine del centro, con varias salas.": "市中心的影院，设有多个放映厅。",
 "Fijate si la función es en idioma original.": "请确认场次是否为原声版。",
 "Cine de Cannaregio.": "Cannaregio 的电影院。",
-"Buen plan de lluvia.": "下雨天的好去处。",
 "La sala y archivo de cine de la ciudad.": "本市的电影放映厅与资料馆。",
 "Mirá el programa antes.": "请事先查看节目安排。",
 "La gran muestra de arte y arquitectura, con pabellones por país.": "大型艺术与建筑展，设有各国国家馆。",

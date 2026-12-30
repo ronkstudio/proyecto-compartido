@@ -488,7 +488,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Consultá las salidas del barco, que son de temporada.": "请咨询船班时间，这是季节性的。",
 "Hostel del centro con habitaciones compartidas y terraza.": "市中心的青年旅舍，有合住房间和露台。",
 "Pedí información sobre las actividades del hostel.": "可以咨询旅舍的活动。",
-"Hostel céntrico para mochileros.": "位于市中心的背包客旅舍。",
 "Se llena en Semana Santa y feria: reservá con tiempo.": "圣周和四月集市（feria）期间会住满：请提前预订。",
 "Hostel del centro con dormitorios compartidos.": "市中心的青年旅舍，有多人间宿舍。",
 "Es una opción tranquila y económica.": "安静又实惠的选择。",

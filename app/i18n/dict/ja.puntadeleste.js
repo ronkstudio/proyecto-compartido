@@ -331,7 +331,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Hotel de la zona de Playa Brava.": "Playa Brava エリアのホテル。",
 "Para estar cerca del mar abierto.": "外洋のすぐ近くに泊まれます。",
 "Queda cerca de la avenida Gorlero.": "Gorlero 通りの近くにあります。",
-"Fijate si incluye desayuno.": "朝食が含まれているか確認しましょう。",
 "Hotel cerca del puerto.": "港の近くのホテル。",
 "Para estar cerca de los paseos en barco.": "ボートツアーに近くて便利です。",
 "Hotel sencillo de la península.": "半島にあるシンプルなホテル。",

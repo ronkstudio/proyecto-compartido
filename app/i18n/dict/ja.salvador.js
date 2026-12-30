@@ -134,7 +134,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Llevá algo de efectivo para los puestos callejeros y las bancas, pero poco: el cuidado del dinero importa acá.": "屋台やbancaのために少し現金を持ち歩きましょう。ただし多すぎないように。ここではお金の管理が大切です。",
 "Metro, buses, taxis y apps": "地下鉄、バス、タクシー、アプリ",
 "Cómo moverte entre barrios": "地区間の移動方法",
-"Para volver de noche": "夜に帰るには",
 "Usá siempre el Elevador Lacerda para subir y bajar entre la ciudad alta y la baja.": "高台の街と下の街を行き来するときは、必ずElevador Lacerdaを使ってください。",
 "Los buses paran a la medianoche: para volver de noche, mejor taxi o app.": "バスは夜12時に止まります。夜に帰るならタクシーかアプリが安心です。",
 "Mirá siempre la web oficial del metro y de la movilidad de la ciudad: las tarifas y los recorridos cambian.": "地下鉄や市の交通の公式サイトを必ず確認してください。料金やルートは変わります。",

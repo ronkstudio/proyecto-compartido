@@ -217,7 +217,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Las calles van de este a oeste y aumentan hacia el norte; las carreras van de norte a sur y aumentan hacia el oeste, lejos de los cerros.": "カジェ（通り）は東西に走り北へ行くほど番号が増え、カレラは南北に走り山から離れる西へ行くほど番号が増えます。",
 "\"Carrera 7 # 28-66\"": "\"Carrera 7 # 28-66\"",
 "Quiere decir sobre la Carrera 7, a la altura de la Calle 28, a 66 metros de la esquina.": "カレラ7沿い、カジェ28の位置で、角から66mという意味です。",
-"Los cerros": "山並み",
 "Si ves las montañas, mirás hacia el este.": "山が見えたら東を向いています。",
 "Sur y Este": "スールとエステ",
 "\"Sur\" o \"Este\" al final de la dirección quiere decir que está al sur de la Calle 1 o al este de la Carrera 1.": "住所の最後の「Sur」「Este」は、カジェ1より南、カレラ1より東という意味です。",

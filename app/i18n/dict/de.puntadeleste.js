@@ -331,7 +331,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Hotel de la zona de Playa Brava.": "Hotel in der Gegend von Playa Brava.",
 "Para estar cerca del mar abierto.": "Um nah am offenen Meer zu sein.",
 "Queda cerca de la avenida Gorlero.": "Es liegt in der Nähe der Avenida Gorlero.",
-"Fijate si incluye desayuno.": "Schau nach, ob das Frühstück inklusive ist.",
 "Hotel cerca del puerto.": "Hotel in der Nähe des Hafens.",
 "Para estar cerca de los paseos en barco.": "Um nah an den Bootsausflügen zu sein.",
 "Hotel sencillo de la península.": "Einfaches Hotel auf der Halbinsel.",

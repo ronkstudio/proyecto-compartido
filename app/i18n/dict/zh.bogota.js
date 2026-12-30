@@ -217,7 +217,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Las calles van de este a oeste y aumentan hacia el norte; las carreras van de norte a sur y aumentan hacia el oeste, lejos de los cerros.": "Calle 东西走向，编号往北递增；Carrera 南北走向，编号往西（远离山）递增。",
 "\"Carrera 7 # 28-66\"": "\"Carrera 7 # 28-66\"",
 "Quiere decir sobre la Carrera 7, a la altura de la Calle 28, a 66 metros de la esquina.": "意思是在第7大道上，第28街附近，离路口66米。",
-"Los cerros": "山",
 "Si ves las montañas, mirás hacia el este.": "看得到山，就是面朝东方。",
 "Sur y Este": "Sur（南）和 Este（东）",
 "\"Sur\" o \"Este\" al final de la dirección quiere decir que está al sur de la Calle 1 o al este de la Carrera 1.": "地址末尾的\"Sur\"或\"Este\"表示位于第1街以南或第1大道以东。",

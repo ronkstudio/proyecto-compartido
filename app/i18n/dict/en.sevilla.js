@@ -488,7 +488,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Consultá las salidas del barco, que son de temporada.": "Check the boat departures, which are seasonal.",
 "Hostel del centro con habitaciones compartidas y terraza.": "Hostel in the center with shared rooms and a terrace.",
 "Pedí información sobre las actividades del hostel.": "Ask about the hostel's activities.",
-"Hostel céntrico para mochileros.": "Central hostel for backpackers.",
 "Se llena en Semana Santa y feria: reservá con tiempo.": "It fills up during Holy Week and the feria: book ahead.",
 "Hostel del centro con dormitorios compartidos.": "Hostel in the center with shared dorms.",
 "Es una opción tranquila y económica.": "It's a quiet and affordable option.",

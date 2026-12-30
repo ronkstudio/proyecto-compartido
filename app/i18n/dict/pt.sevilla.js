@@ -488,7 +488,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Consultá las salidas del barco, que son de temporada.": "Consulte as saídas do barco, que são de temporada.",
 "Hostel del centro con habitaciones compartidas y terraza.": "Hostel do centro com quartos compartilhados e terraço.",
 "Pedí información sobre las actividades del hostel.": "Peça informações sobre as atividades do hostel.",
-"Hostel céntrico para mochileros.": "Hostel central para mochileiros.",
 "Se llena en Semana Santa y feria: reservá con tiempo.": "Lota na Semana Santa e na feira: reserve com tempo.",
 "Hostel del centro con dormitorios compartidos.": "Hostel do centro com dormitórios compartilhados.",
 "Es una opción tranquila y económica.": "É uma opção tranquila e econômica.",

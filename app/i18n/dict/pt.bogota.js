@@ -217,7 +217,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Las calles van de este a oeste y aumentan hacia el norte; las carreras van de norte a sur y aumentan hacia el oeste, lejos de los cerros.": "As calles vão de leste a oeste e aumentam para o norte; as carreras vão de norte a sul e aumentam para o oeste, longe dos morros.",
 "\"Carrera 7 # 28-66\"": "\"Carrera 7 # 28-66\"",
 "Quiere decir sobre la Carrera 7, a la altura de la Calle 28, a 66 metros de la esquina.": "Quer dizer na Carrera 7, na altura da Calle 28, a 66 metros da esquina.",
-"Los cerros": "Os morros",
 "Si ves las montañas, mirás hacia el este.": "Se você vê as montanhas, está olhando para o leste.",
 "Sur y Este": "Sur e Este",
 "\"Sur\" o \"Este\" al final de la dirección quiere decir que está al sur de la Calle 1 o al este de la Carrera 1.": "\"Sur\" ou \"Este\" no final do endereço quer dizer que fica ao sul da Calle 1 ou a leste da Carrera 1.",

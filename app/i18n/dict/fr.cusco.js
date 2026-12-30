@@ -483,7 +483,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Las agencias llevan la bici y el casco.": "Les agences fournissent le vélo et le casque.",
 "Parque de aventura con juegos de altura en las afueras.": "Parc d'aventure avec attractions en hauteur en périphérie.",
 "Pileta municipal climatizada del valle.": "Piscine municipale chauffée de la vallée.",
-"Estadios y canchas": "Stades et terrains",
 "El estadio de Cienciano y el fútbol cusqueño.": "Le stade du Cienciano et le football de Cusco.",
 "La altura pesa en los visitantes.": "L'altitude pèse sur les visiteurs.",
 "Cancha y pista de la universidad.": "Terrain et piste de l'université.",

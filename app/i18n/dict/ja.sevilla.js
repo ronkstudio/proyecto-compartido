@@ -488,7 +488,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Consultá las salidas del barco, que son de temporada.": "船の出発時間は季節限定なので、確認しましょう。",
 "Hostel del centro con habitaciones compartidas y terraza.": "市の中心にあるホステルで、相部屋とテラスがあります。",
 "Pedí información sobre las actividades del hostel.": "ホステルのアクティビティについて聞いてみましょう。",
-"Hostel céntrico para mochileros.": "バックパッカー向けの、中心部にあるホステルです。",
 "Se llena en Semana Santa y feria: reservá con tiempo.": "聖週間とフェリアの時期は満室になるので、早めに予約しましょう。",
 "Hostel del centro con dormitorios compartidos.": "市の中心にあるホステルで、ドミトリーがあります。",
 "Es una opción tranquila y económica.": "静かで手頃な価格の宿です。",

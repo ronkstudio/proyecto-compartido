@@ -331,7 +331,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Hotel de la zona de Playa Brava.": "位于 Playa Brava 一带的酒店。",
 "Para estar cerca del mar abierto.": "靠近开阔的海面。",
 "Queda cerca de la avenida Gorlero.": "离 Gorlero 大道很近。",
-"Fijate si incluye desayuno.": "请确认是否含早餐。",
 "Hotel cerca del puerto.": "港口附近的酒店。",
 "Para estar cerca de los paseos en barco.": "靠近乘船游览的出发点。",
 "Hotel sencillo de la península.": "半岛上的简易酒店。",

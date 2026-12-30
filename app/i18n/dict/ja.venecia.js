@@ -624,7 +624,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El cine del centro, con varias salas.": "複数のスクリーンを持つ中心部の映画館。",
 "Fijate si la función es en idioma original.": "原語上映かどうか確認しましょう。",
 "Cine de Cannaregio.": "Cannaregio の映画館。",
-"Buen plan de lluvia.": "雨の日におすすめ。",
 "La sala y archivo de cine de la ciudad.": "街の映画上映ホール兼アーカイブ。",
 "Mirá el programa antes.": "事前にプログラムを確認しましょう。",
 "La gran muestra de arte y arquitectura, con pabellones por país.": "国別パビリオンが並ぶ、大規模な美術と建築の展覧会。",

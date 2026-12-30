@@ -483,7 +483,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Las agencias llevan la bici y el casco.": "自転車とヘルメットは旅行会社が用意します。",
 "Parque de aventura con juegos de altura en las afueras.": "郊外にある高所アトラクションのアドベンチャーパーク。",
 "Pileta municipal climatizada del valle.": "谷にある市営の温水プール。",
-"Estadios y canchas": "スタジアムとグラウンド",
 "El estadio de Cienciano y el fútbol cusqueño.": "シエンシアーノのスタジアムとクスコのサッカー。",
 "La altura pesa en los visitantes.": "高地はアウェーチームにこたえます。",
 "Cancha y pista de la universidad.": "大学のグラウンドと陸上トラック。",

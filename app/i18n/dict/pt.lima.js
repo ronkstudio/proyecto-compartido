@@ -499,7 +499,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Llevá protecciones.": "Leve equipamentos de proteção.",
 "Parque del malecón con figuras inspiradas en las líneas de Nazca.": "Parque do malecón com figuras inspiradas nas linhas de Nazca.",
 "Se ve lindo al atardecer.": "Fica bonito ao entardecer.",
-"Teatros y espectáculos": "Teatros e espetáculos",
 "La gran sala de espectáculos del país.": "A grande sala de espetáculos do país.",
 "Sacá las entradas antes.": "Compre os ingressos com antecedência.",
 "Compañía de circo con espectáculos para toda la familia.": "Companhia de circo com espetáculos para toda a família.",

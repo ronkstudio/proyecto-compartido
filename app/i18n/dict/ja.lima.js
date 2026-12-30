@@ -499,7 +499,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Llevá protecciones.": "プロテクターを持参しましょう。",
 "Parque del malecón con figuras inspiradas en las líneas de Nazca.": "ナスカの地上絵をモチーフにした図像があるマレコンの公園。",
 "Se ve lindo al atardecer.": "夕暮れ時がきれいです。",
-"Teatros y espectáculos": "劇場とショー",
 "La gran sala de espectáculos del país.": "国を代表する大劇場。",
 "Sacá las entradas antes.": "チケットは前もって購入を。",
 "Compañía de circo con espectáculos para toda la familia.": "家族みんなで楽しめるショーを行うサーカス団。",

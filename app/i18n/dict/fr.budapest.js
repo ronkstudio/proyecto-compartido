@@ -361,7 +361,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Sopas y sándwiches creativos en un local chico.": "Soupes et sandwichs créatifs dans un petit local.",
 "El bar en ruinas más famoso, con salas y patios llenos de objetos.": "Le plus célèbre ruin bar, avec salles et cours remplies d'objets.",
 "De día es más calmo y se recorre mejor.": "Plus calme en journée et plus facile à visiter.",
-"ruin bar": "ruin bar",
 "Szimpla": "Szimpla",
 "Complejo de salas, patios y pistas en un edificio antiguo.": "Ensemble de salles, cours et pistes de danse dans un vieil immeuble.",
 "Un patio relajado con mesas de ping pong y buenos precios.": "Une cour détendue avec tables de ping-pong et bons prix.",

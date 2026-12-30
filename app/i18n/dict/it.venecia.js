@@ -624,7 +624,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El cine del centro, con varias salas.": "Il cinema del centro, con diverse sale.",
 "Fijate si la función es en idioma original.": "Controlla se la proiezione è in lingua originale.",
 "Cine de Cannaregio.": "Cinema di Cannaregio.",
-"Buen plan de lluvia.": "Buon programma in caso di pioggia.",
 "La sala y archivo de cine de la ciudad.": "La sala e archivio del cinema della città.",
 "Mirá el programa antes.": "Controlla prima il programma.",
 "La gran muestra de arte y arquitectura, con pabellones por país.": "La grande mostra di arte e architettura, con padiglioni nazionali.",

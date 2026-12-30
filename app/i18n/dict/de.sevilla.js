@@ -488,7 +488,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Consultá las salidas del barco, que son de temporada.": "Erkundige dich nach den Abfahrten des Schiffs, die saisonal sind.",
 "Hostel del centro con habitaciones compartidas y terraza.": "Hostel im Zentrum mit Mehrbettzimmern und Terrasse.",
 "Pedí información sobre las actividades del hostel.": "Frag nach den Aktivitäten des Hostels.",
-"Hostel céntrico para mochileros.": "Zentrales Hostel für Rucksackreisende.",
 "Se llena en Semana Santa y feria: reservá con tiempo.": "In der Semana Santa und zur Feria ist es voll: Reservier rechtzeitig.",
 "Hostel del centro con dormitorios compartidos.": "Hostel im Zentrum mit Mehrbettzimmern.",
 "Es una opción tranquila y económica.": "Eine ruhige und günstige Option.",

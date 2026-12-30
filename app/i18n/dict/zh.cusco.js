@@ -483,7 +483,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Las agencias llevan la bici y el casco.": "旅行社提供自行车和头盔。",
 "Parque de aventura con juegos de altura en las afueras.": "位于城郊的探险公园，设有高空项目。",
 "Pileta municipal climatizada del valle.": "山谷里的市立恒温泳池。",
-"Estadios y canchas": "体育场与球场",
 "El estadio de Cienciano y el fútbol cusqueño.": "Cienciano队的主场与库斯科足球。",
 "La altura pesa en los visitantes.": "高海拔让客队很吃力。",
 "Cancha y pista de la universidad.": "大学的球场和跑道。",

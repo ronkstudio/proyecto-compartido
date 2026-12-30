@@ -361,7 +361,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Sopas y sándwiches creativos en un local chico.": "小さな店の創作スープとサンドイッチ。",
 "El bar en ruinas más famoso, con salas y patios llenos de objetos.": "最も有名な廃墟バー。部屋と中庭に雑多な品がぎっしり。",
 "De día es más calmo y se recorre mejor.": "昼間は静かで見て回りやすい。",
-"ruin bar": "廃墟バー",
 "Szimpla": "Szimpla",
 "Complejo de salas, patios y pistas en un edificio antiguo.": "古い建物にある部屋、中庭、ダンスフロアの複合施設。",
 "Un patio relajado con mesas de ping pong y buenos precios.": "卓球台があって値段も手頃な、くつろげる中庭。",

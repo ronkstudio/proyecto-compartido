@@ -134,7 +134,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Llevá algo de efectivo para los puestos callejeros y las bancas, pero poco: el cuidado del dinero importa acá.": "带一点现金用于街边摊位和 banca，但不要带太多：在这里要注意保管好钱。",
 "Metro, buses, taxis y apps": "地铁、公交车、出租车和打车软件",
 "Cómo moverte entre barrios": "如何在各街区之间出行",
-"Para volver de noche": "夜间返程",
 "Usá siempre el Elevador Lacerda para subir y bajar entre la ciudad alta y la baja.": "在上城和下城之间上下，请一律乘坐 Elevador Lacerda。",
 "Los buses paran a la medianoche: para volver de noche, mejor taxi o app.": "公交车午夜停运：夜间返程最好乘出租车或用打车软件。",
 "Mirá siempre la web oficial del metro y de la movilidad de la ciudad: las tarifas y los recorridos cambian.": "请随时查看地铁和城市交通的官方网站：票价和路线会有变化。",

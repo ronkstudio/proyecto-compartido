@@ -134,7 +134,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Llevá algo de efectivo para los puestos callejeros y las bancas, pero poco: el cuidado del dinero importa acá.": "Nimm etwas Bargeld für Straßenstände und die Bancas mit, aber nicht viel: Hier ist Vorsicht mit dem Geld wichtig.",
 "Metro, buses, taxis y apps": "U-Bahn, Busse, Taxis und Apps",
 "Cómo moverte entre barrios": "So kommst du zwischen den Vierteln voran",
-"Para volver de noche": "Für den Rückweg bei Nacht",
 "Usá siempre el Elevador Lacerda para subir y bajar entre la ciudad alta y la baja.": "Nimm immer den Elevador Lacerda, um zwischen Ober- und Unterstadt hinauf- und hinunterzufahren.",
 "Los buses paran a la medianoche: para volver de noche, mejor taxi o app.": "Die Busse fahren um Mitternacht nicht mehr: Für den Rückweg nachts nimm besser ein Taxi oder eine App.",
 "Mirá siempre la web oficial del metro y de la movilidad de la ciudad: las tarifas y los recorridos cambian.": "Sieh immer auf der offiziellen Website der U-Bahn und der städtischen Mobilität nach: Preise und Strecken ändern sich.",

@@ -537,7 +537,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "En verano suele haber paseos; confirmá antes de ir.": "Im Sommer gibt es meist Ausflüge; bestätigt vorher.",
 "Cervecerías y boliches": "Brauereien und Nachtclubs",
 "La Paz 800": "La Paz 800",
-"Zona sur de la ciudad": "Südlicher Stadtteil",
 "12 de Octubre 16, costanera": "12 de Octubre 16, Uferpromenade",
 "24 de Septiembre, Centro": "24 de Septiembre, Zentrum",
 "20 de Febrero, Centro": "20 de Febrero, Zentrum",
