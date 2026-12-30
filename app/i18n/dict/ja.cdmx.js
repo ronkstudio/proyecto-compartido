@@ -1,4 +1,4 @@
-/* Diccionario 'ja' de Ciudad de México: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
+/* Diccionario 'ja' de Ciudad de MÃ©xico: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
 Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Pirámides, murales, mercados y tacos a cualquier hora": "ピラミッド、壁画、市場、そしていつでも食べられるタコス",
 "Centro histórico, museos, barrios y parques": "歴史地区、博物館、街区、公園",

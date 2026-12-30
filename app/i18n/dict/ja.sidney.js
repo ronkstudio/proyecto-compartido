@@ -1,4 +1,4 @@
-/* Diccionario 'ja' de Sídney: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
+/* Diccionario 'ja' de SÃ­dney: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
 Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Puerto, playas y barrios: todo lo que necesitás": "港、ビーチ、街歩き：必要な情報をすべて",
 "El puerto, museos, jardines, playas y barrios": "港、博物館、庭園、ビーチ、街",

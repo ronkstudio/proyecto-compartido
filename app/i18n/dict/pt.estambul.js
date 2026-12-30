@@ -1,5 +1,6 @@
 /* Diccionario 'pt' de Estambul: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
 Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
+"Turquía": "Turquia",
 "Todo lo que necesitás para recorrer la ciudad entre dos continentes": "Tudo o que você precisa para conhecer a cidade entre dois continentes",
 "Mezquitas, palacios, cisternas, museos y barrios": "Mesquitas, palácios, cisternas, museus e bairros",
 "Kebabs, meze, desayunos turcos, pescado y dulces": "Kebabs, meze, cafés da manhã turcos, peixe e doces",

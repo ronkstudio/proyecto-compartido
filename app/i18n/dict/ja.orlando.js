@@ -471,7 +471,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Parque de cupo limitado para nadar entre peces, con opción de delfines.": "魚と一緒に泳げる入場制限制のパーク。イルカのオプションあり。",
 "Hay que reservar el día.": "日付の予約が必要です。",
 "Casa dada vuelta con juegos de ciencia interactivos.": "体験型の科学ゲームがある逆さまの家。",
-"Sirve para una tarde de lluvia.": "雨の午後にぴったり。",
 "Minigolf con cascadas y caimanes de decoración.": "滝とワニの飾りがあるミニゴルフ。",
 "Mejor de noche, con menos calor.": "涼しい夜がおすすめ。",
 "Minigolf de piratas.": "海賊テーマのミニゴルフ。",

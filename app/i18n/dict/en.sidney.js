@@ -1,4 +1,4 @@
-/* Diccionario 'en' de Sídney: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
+/* Diccionario 'en' de SÃ­dney: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
 Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Puerto, playas y barrios: todo lo que necesitás": "Harbour, beaches and neighbourhoods: everything you need",
 "El puerto, museos, jardines, playas y barrios": "The harbour, museums, gardens, beaches and neighbourhoods",

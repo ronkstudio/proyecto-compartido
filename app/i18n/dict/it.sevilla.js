@@ -465,7 +465,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Consultá las excursiones del día.": "Chiedi delle escursioni del giorno.",
 "Agencia de viajes en el barrio de Triana.": "Agenzia di viaggi nel quartiere di Triana.",
 "Pedí información de excursiones.": "Chiedi informazioni sulle escursioni.",
-"Agencia de viajes del centro.": "Agenzia di viaggi del centro.",
 "Consultá excursiones.": "Chiedi delle escursioni.",
 "Ciudades y parques cercanos": "Città e parchi vicini",
 "Conjunto arqueológico romano con anfiteatro y mosaicos, a pocos kilómetros de la ciudad.": "Complesso archeologico romano con anfiteatro e mosaici, a pochi chilometri dalla città.",

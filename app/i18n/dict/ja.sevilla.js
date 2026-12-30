@@ -465,7 +465,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Consultá las excursiones del día.": "その日のツアーについて聞いてみましょう。",
 "Agencia de viajes en el barrio de Triana.": "トリアナ地区にある旅行会社です。",
 "Pedí información de excursiones.": "ツアーについて問い合わせてみましょう。",
-"Agencia de viajes del centro.": "市の中心にある旅行会社です。",
 "Consultá excursiones.": "ツアーについて聞いてみましょう。",
 "Ciudades y parques cercanos": "近郊の町と公園",
 "Conjunto arqueológico romano con anfiteatro y mosaicos, a pocos kilómetros de la ciudad.": "円形劇場とモザイクのあるローマ時代の遺跡群で、市内から数キロの場所にあります。",

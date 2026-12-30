@@ -463,7 +463,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Las entradas suelen pagarse aparte.": "Admission tickets are usually paid separately.",
 "Hostel clásico para mochileros, con recepción las 24 horas.": "Classic backpacker hostel with 24-hour reception.",
 "Alojamiento sencillo en pleno Plaka.": "Simple accommodation right in Plaka.",
-"Pedí habitación al patio.": "Ask for a room facing the courtyard.",
 "Hostel económico.": "Budget hostel.",
 "Mirá las opiniones sobre la habitación.": "Check the reviews about the room.",
 "Hostel sobre la calle Ermou.": "Hostel on Ermou Street.",

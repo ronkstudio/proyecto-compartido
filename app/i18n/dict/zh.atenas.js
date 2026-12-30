@@ -463,7 +463,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Las entradas suelen pagarse aparte.": "门票通常需另付。",
 "Hostel clásico para mochileros, con recepción las 24 horas.": "经典背包客旅舍，前台24小时服务。",
 "Alojamiento sencillo en pleno Plaka.": "位于Plaka中心的简朴住宿。",
-"Pedí habitación al patio.": "请要求入住朝向内院的房间。",
 "Hostel económico.": "经济型旅舍。",
 "Mirá las opiniones sobre la habitación.": "请查看有关房间的评价。",
 "Hostel sobre la calle Ermou.": "位于Ermou街的旅舍。",

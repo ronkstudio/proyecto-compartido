@@ -377,7 +377,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Beach club frente a la playa de Los Corales.": "Los Corales のビーチに面したビーチクラブ。",
 "Ideal para una tarde de playa con tragos.": "カクテルを片手にビーチで午後を過ごすのにぴったり。",
 "Lounge de narguile en la calle Italia.": "Italia 通りにあるシーシャラウンジ。",
-"Es solo para mayores de edad.": "成人限定です。",
 "Bar de café, ron y cigarros en Bávaro.": "Bávaroにあるコーヒー、ラム酒、葉巻のバー。",
 "Pedí un ron dominicano para probar.": "ドミニカのラム酒を頼んで試してみよう。",
 "Bar de rock con música, en Friusa.": "Friusaにある音楽付きのロックバー。",

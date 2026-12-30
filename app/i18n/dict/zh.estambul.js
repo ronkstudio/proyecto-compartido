@@ -1,5 +1,6 @@
 /* Diccionario 'zh' de Estambul: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
 Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
+"Turquía": "土耳其",
 "Todo lo que necesitás para recorrer la ciudad entre dos continentes": "游览这座横跨两大洲的城市所需的一切",
 "Mezquitas, palacios, cisternas, museos y barrios": "清真寺、宫殿、地下水宫、博物馆和街区",
 "Kebabs, meze, desayunos turcos, pescado y dulces": "烤肉串、meze 开胃小菜、土耳其早餐、鱼和甜点",

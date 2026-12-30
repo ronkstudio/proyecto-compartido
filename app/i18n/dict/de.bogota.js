@@ -1,4 +1,4 @@
-/* Diccionario 'de' de Bogotá: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
+/* Diccionario 'de' de BogotÃ¡: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
 Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Museos, La Candelaria, Monserrate y parques": "Museen, La Candelaria, Monserrate und Parks",
 "Ajiaco, cafés, mercados y cocina de autor": "Ajiaco, Cafés, Märkte und Spitzenküche",

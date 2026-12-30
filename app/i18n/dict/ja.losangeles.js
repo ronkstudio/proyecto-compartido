@@ -1,4 +1,4 @@
-/* Diccionario 'ja' de Los Ángeles: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
+/* Diccionario 'ja' de Los Ãngeles: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
 Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Cine, museos, playas y barrios": "映画、美術館、ビーチと街歩き",
 "Tacos, clásicos, cocinas del mundo y cafés": "タコス、名店、世界の料理とカフェ",

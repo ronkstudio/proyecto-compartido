@@ -1,5 +1,6 @@
-/* Diccionario 'zh' de Dubái: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
+/* Diccionario 'zh' de DubÃ¡i: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
 Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
+"Emiratos Árabes Unidos": "阿拉伯联合酋长国",
 "Rascacielos, zocos y desierto: todo lo que necesitás para recorrerla": "摩天大楼、市集和沙漠：游览所需的一切",
 "Rascacielos, barrios históricos, mezquitas y museos": "摩天大楼、历史街区、清真寺和博物馆",
 "Shawarma, cocina árabe, cocinas del mundo y restaurantes con vista": "沙威玛、阿拉伯美食、世界各地风味和景观餐厅",
@@ -303,7 +304,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un restaurante de cocina india o paquistaní en Deira.": "Deira的一家印度或巴基斯坦菜餐厅。",
 "Un local de shawarma y comida árabe al paso en Bur Dubai y Al Fahidi.": "Bur Dubai和Al Fahidi的一家沙威玛和阿拉伯街头小吃店。",
 "El shawarma se pide en el mostrador y se come de pie o para llevar.": "沙威玛在柜台点,站着吃或打包带走。",
-"comida árabe": "阿拉伯美食",
 "Un restaurante de cocina árabe, libanesa o de Medio Oriente en Bur Dubai y Al Fahidi.": "Bur Dubai和Al Fahidi的一家阿拉伯、黎巴嫩或中东菜餐厅。",
 "Un café en Bur Dubai y Al Fahidi para hacer una pausa con café, té y algo dulce o salado.": "Bur Dubai和Al Fahidi的一家咖啡馆,可以喝咖啡、茶,吃点甜的或咸的小憩一下。",
 "Un café en Deira para hacer una pausa con café, té y algo dulce o salado.": "Deira的一家咖啡馆,可以喝咖啡、茶,吃点甜的或咸的小憩一下。",

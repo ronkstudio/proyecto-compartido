@@ -1,4 +1,4 @@
-/* Diccionario 'it' de Río de Janeiro: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
+/* Diccionario 'it' de RÃ­o de Janeiro: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
 Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Cristo, Pan de Azúcar, playas, morros y museos": "Cristo, Pan di Zucchero, spiagge, colline e musei",
 "Botecos, churrasco, feijoada y jugos": "Botecos, churrasco, feijoada e succhi",

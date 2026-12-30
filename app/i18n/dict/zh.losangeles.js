@@ -1,4 +1,4 @@
-/* Diccionario 'zh' de Los Ángeles: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
+/* Diccionario 'zh' de Los Ãngeles: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
 Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Cine, museos, playas y barrios": "电影、博物馆、海滩与街区",
 "Tacos, clásicos, cocinas del mundo y cafés": "塔可、经典老店、世界美食与咖啡馆",

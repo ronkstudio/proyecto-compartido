@@ -1,4 +1,4 @@
-/* Diccionario 'de' de Ámsterdam: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
+/* Diccionario 'de' de Ãmsterdam: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
 Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Museos, canales, parques y barrios": "Museen, Grachten, Parks und Viertel",
 "Panqueques, arenque, rijsttafel y cafés": "Pfannkuchen, Hering, Rijsttafel und Cafés",

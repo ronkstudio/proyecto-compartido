@@ -1,4 +1,4 @@
-/* Diccionario 'de' de Shanghái: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
+/* Diccionario 'de' de ShanghÃ¡i: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
 Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El Bund, rascacielos, jardines, templos y museos": "Der Bund, Wolkenkratzer, Gärten, Tempel und Museen",
 "Xiaolongbao, cocina de Shanghái y de toda China": "Xiaolongbao, Küche aus Shanghai und ganz China",
@@ -435,7 +435,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El rascacielos de 1934 frente al Parque del Pueblo.": "Der Wolkenkratzer von 1934 gegenüber dem Volkspark.",
 "Diseño de Hudec.": "Entwurf von Hudec.",
 "Hotel de la década de 1920 en la calle Nanjing.": "Hotel aus den 1920er-Jahren an der Nanjing-Straße.",
-"Pedí habitación al frente.": "Bitte um ein Zimmer zur Vorderseite.",
 "El edificio de 1934 junto al puente Waibaidu.": "Das Gebäude von 1934 an der Waibaidu-Brücke.",
 "La vista del río es su punto fuerte.": "Der Blick auf den Fluss ist seine Stärke.",
 "Hotel histórico en la Concesión Francesa, con jardines.": "Historisches Hotel mit Gärten in der Französischen Konzession.",

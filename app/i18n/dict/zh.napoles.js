@@ -1,4 +1,4 @@
-/* Diccionario 'zh' de Nápoles: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
+/* Diccionario 'zh' de NÃ¡poles: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
 Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Pizza, callejones y el Vesubio sobre la bahía": "比萨、小巷，还有俯瞰海湾的维苏威火山",
 "Centro histórico, castillos, palacios y la bahía": "历史中心、城堡、宫殿和海湾",

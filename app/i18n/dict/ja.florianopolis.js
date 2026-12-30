@@ -1,4 +1,4 @@
-/* Diccionario 'ja' de Florianópolis: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
+/* Diccionario 'ja' de FlorianÃ³polis: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
 Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Todo lo que necesitás para recorrer la isla": "島をめぐるために必要なことすべて",
 "Playas, dunas, lagunas, miradores y pueblos de pescadores": "ビーチ、砂丘、潟湖、展望台、漁村",
@@ -314,7 +314,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Lugar acogedor de menú variado y bien condimentado.": "居心地のよい店で、メニューが豊富で味付けもいい。",
 "Buena opción para un almuerzo casero sin apuro.": "急がずゆっくり家庭料理のランチを楽しむのにいい。",
 "Restaurante de cocina regional en el centro.": "中心部にある郷土料理のレストラン。",
-"Preguntá por los platos del día.": "日替わり料理を聞いてみよう。",
 "Costillar y cocina brasileña en el norte de la isla.": "島の北部にある、スペアリブとブラジル料理の店。",
 "Pedí porciones para compartir.": "シェア用のポーションを頼もう。",
 "Restaurante de cocina de autor en el centro.": "中心部にある創作料理のレストラン。",
@@ -324,7 +323,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Churrasquería a la carta con pan de ajo y ensalada incluidos.": "アラカルト制のシュラスカリアで、ガーリックパンとサラダ付き。",
 "Queda del otro lado del puente.": "橋の反対側にある。",
 "Churrasquería tradicional de cortes a la parrilla.": "炭火焼きの肉を出す伝統的なシュラスカリア。",
-"Pedí cortes para compartir.": "シェア用に肉の部位を頼もう。",
 "Casa de carnes y parrilla.": "ステーキハウス兼グリル。",
 "Cadena de carnes a la parrilla en el shopping.": "ショッピングモール内の炭火焼き肉チェーン。",
 "Es un plan seguro con chicos.": "子連れでも安心。",
@@ -473,7 +471,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Hotel chico en una casa portuguesa del siglo XIX con 11 suites y jardín.": "19世紀のポルトガル風の家にある小さなホテルで、スイートが11室、庭もあります。",
 "Hotel de 120 habitaciones con pileta y sauna.": "客室120室のホテルで、プールとサウナがあります。",
 "Tiene vista a la bahía.": "湾が見えます。",
-"Hotel de cadena en el centro.": "中心部のチェーンホテル。",
 "Buen punto para visitar el casco histórico.": "歴史地区を訪ねるのに便利な場所です。",
 "Hotel de categoría con vistas a la bahía.": "湾の眺めがある高級ホテル。",
 "Reservá con vista.": "眺めのよい部屋を予約しましょう。",
@@ -523,7 +520,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Sirve para aprovisionarse.": "買いだめに便利です。",
 "Supermercado de cadena local.": "地元チェーンのスーパー。",
 "Buena opción para cargar agua.": "水をまとめ買いするのにいい選択です。",
-"Hipermercado de cadena.": "チェーンの大型スーパー。",
 "Buen lugar para compras grandes.": "まとめ買いに向いている場所です。",
 "Supermercado de cadena cerca de Jurerê.": "Jurerê近くのチェーンのスーパー。",
 "Útil si te alojás en el norte.": "北部に泊まるなら便利です。",

@@ -310,7 +310,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Calles empedradas con bares chicos y mucha onda bohemia.": "小さなバーが並ぶ石畳の通りは、ボヘミアンな雰囲気たっぷり。",
 "Volvé por calles iluminadas.": "帰りは明るい通りを歩こう。",
 "Pub irlandés con balcón a un paso de la plaza.": "広場のすぐそばにある、バルコニー付きのアイリッシュパブ。",
-"Buen lugar para ver partidos.": "試合観戦にいい店。",
 "Taproom de una cervecería artesanal del valle.": "谷のクラフトビール醸造所のタップルーム。",
 "Pub tranquilo y económico del centro.": "中心部の静かで手頃なパブ。",
 "Para una cerveza sin ruido.": "静かにビールを飲みたいときに。",

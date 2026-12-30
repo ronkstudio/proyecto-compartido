@@ -1,4 +1,4 @@
-/* Diccionario 'ja' de Pekín: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
+/* Diccionario 'ja' de PekÃ­n: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
 Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Palacios, templos, museos, parques y hutongs": "宮殿、寺院、博物館、公園、胡同",
 "Pato laqueado, olla caliente, fideos y bocaditos": "北京ダック、火鍋、麺、軽食",

@@ -377,7 +377,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Beach club frente a la playa de Los Corales.": "海滩俱乐部，面朝 Los Corales 海滩。",
 "Ideal para una tarde de playa con tragos.": "非常适合在海滩度过一个有鸡尾酒的下午。",
 "Lounge de narguile en la calle Italia.": "水烟吧，位于 Italia 街。",
-"Es solo para mayores de edad.": "仅限成年人。",
 "Bar de café, ron y cigarros en Bávaro.": "位于Bávaro的咖啡、朗姆酒和雪茄吧。",
 "Pedí un ron dominicano para probar.": "点一杯多米尼加朗姆酒尝尝。",
 "Bar de rock con música, en Friusa.": "位于Friusa的摇滚音乐酒吧。",

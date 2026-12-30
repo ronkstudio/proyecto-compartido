@@ -1,4 +1,4 @@
-/* Diccionario 'pt' de Florianópolis: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
+/* Diccionario 'pt' de FlorianÃ³polis: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
 Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Todo lo que necesitás para recorrer la isla": "Tudo o que você precisa para conhecer a ilha",
 "Playas, dunas, lagunas, miradores y pueblos de pescadores": "Praias, dunas, lagoas, mirantes e vilas de pescadores",
@@ -314,7 +314,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Lugar acogedor de menú variado y bien condimentado.": "Lugar aconchegante com cardápio variado e bem temperado.",
 "Buena opción para un almuerzo casero sin apuro.": "Boa opção para um almoço caseiro sem pressa.",
 "Restaurante de cocina regional en el centro.": "Restaurante de culinária regional no centro.",
-"Preguntá por los platos del día.": "Pergunte pelos pratos do dia.",
 "Costillar y cocina brasileña en el norte de la isla.": "Costela e culinária brasileira no norte da ilha.",
 "Pedí porciones para compartir.": "Peça porções para dividir.",
 "Restaurante de cocina de autor en el centro.": "Restaurante de cozinha autoral no centro.",
@@ -324,7 +323,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Churrasquería a la carta con pan de ajo y ensalada incluidos.": "Churrascaria à la carte com pão de alho e salada inclusos.",
 "Queda del otro lado del puente.": "Fica do outro lado da ponte.",
 "Churrasquería tradicional de cortes a la parrilla.": "Churrascaria tradicional com cortes na brasa.",
-"Pedí cortes para compartir.": "Peça cortes para dividir.",
 "Casa de carnes y parrilla.": "Casa de carnes e churrasqueira.",
 "Cadena de carnes a la parrilla en el shopping.": "Rede de carnes na brasa no shopping.",
 "Es un plan seguro con chicos.": "É um programa seguro com crianças.",
@@ -473,7 +471,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Hotel chico en una casa portuguesa del siglo XIX con 11 suites y jardín.": "Hotel pequeno numa casa portuguesa do século XIX com 11 suítes e jardim.",
 "Hotel de 120 habitaciones con pileta y sauna.": "Hotel de 120 quartos com piscina e sauna.",
 "Tiene vista a la bahía.": "Tem vista para a baía.",
-"Hotel de cadena en el centro.": "Hotel de rede no centro.",
 "Buen punto para visitar el casco histórico.": "Bom ponto para visitar o centro histórico.",
 "Hotel de categoría con vistas a la bahía.": "Hotel de categoria com vista para a baía.",
 "Reservá con vista.": "Reserve um quarto com vista.",
@@ -523,7 +520,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Sirve para aprovisionarse.": "Serve para se abastecer.",
 "Supermercado de cadena local.": "Supermercado de rede local.",
 "Buena opción para cargar agua.": "Boa opção para comprar bastante água.",
-"Hipermercado de cadena.": "Hipermercado de rede.",
 "Buen lugar para compras grandes.": "Bom lugar para compras grandes.",
 "Supermercado de cadena cerca de Jurerê.": "Supermercado de rede perto de Jurerê.",
 "Útil si te alojás en el norte.": "Útil se você está hospedado no norte.",

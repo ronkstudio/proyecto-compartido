@@ -1,4 +1,4 @@
-/* Diccionario 'ja' de Puerto Iguazú: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
+/* Diccionario 'ja' de Puerto IguazÃº: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
 Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Puerto Iguazú y las Cataratas": "プエルト・イグアスと滝",
 "Las Cataratas, la selva y la Triple Frontera": "滝、ジャングル、三国国境",
@@ -44,7 +44,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "La vista panorámica desde Brasil.": "ブラジル側からのパノラマビュー。",
 "Mesas, cerveza y picadas en la feria de la avenida Brasil.": "ブラジル通りの市場で、テーブル席、ビール、おつまみ盛り合わせ。",
 "Iguazú gratis": "無料で楽しむイグアス",
-"Paseos de la ciudad sin pagar entrada.": "入場料なしで楽しめる町の散歩。",
 "Planes cortos con animales, plantas y techo.": "動物や植物に会える、屋根付きの短いプラン。",
 "El espectáculo de luz y sonido es de noche.": "光と音のショーは夜です。",
 "Aeropuerto, terminal de buses, Centro y Parque Nacional": "空港、バスターミナル、中心街、国立公園",
@@ -136,7 +135,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Centro de Informes": "インフォメーションセンター",
 "Informes Turísticos de la ruta": "道沿いの観光案内",
 "Punto de información en el camino al Parque Nacional.": "国立公園へ向かう道の途中にある案内所です。",
-"Comisaría Primera": "第一警察署",
 "Fuerza que controla la frontera y las rutas.": "国境と道路を取り締まる部隊です。",
 "Controla el puerto y el cruce en balsa.": "港と渡し船の越境を管理しています。",
 "Hospital SAMIC Doctora Marta Schwartz": "Hospital SAMIC Doctora Marta Schwartz",
@@ -454,7 +452,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Buena base para ir a pie.": "歩いて回るのにいい拠点です。",
 "Hostels y posadas": "ホステルと宿",
 "Hostel con parque y pileta.": "庭とプールのあるホステルです。",
-"Buen lugar para conocer viajeros.": "旅行者と知り合うのにいい場所です。",
 "Hostel tranquilo y verde, con pileta.": "静かで緑豊かな、プール付きのホステルです。",
 "Queda cerca de la terminal.": "ターミナルの近くです。",
 "Hostel con desayuno y pileta.": "朝食とプール付きのホステルです。",
@@ -467,7 +464,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Hostel del Centro.": "中心街のホステルです。",
 "Pedí recomendaciones de excursiones.": "おすすめのツアーを聞いてみましょう。",
 "Posada céntrica.": "中心街にある宿です。",
-"Pedí desayuno incluido.": "朝食付きでお願いしましょう。",
 "Posada con jardín cerca del centro.": "中心街の近くにある、庭付きの宿です。",
 "Camping cerca de las Cataratas.": "滝の近くにあるキャンプ場です。",
 "Ferias, regalos y shopping": "市場、お土産、ショッピング",
@@ -487,7 +483,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Útil para agua y comida.": "水や食べ物を買うのに便利です。",
 "Cerca de los hostels.": "ホステルの近くです。",
 "Supermercado de la avenida Brasil.": "ブラジル通りにあるスーパーです。",
-"Abre hasta tarde.": "遅くまで開いています。",
 "Útil para snacks.": "お菓子を買うのに便利です。",
 "Tienda de regalos y recuerdos.": "お土産とギフトのお店です。",
 "Compará con la feria.": "市場と比べてみましょう。",

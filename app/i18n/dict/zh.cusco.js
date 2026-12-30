@@ -310,7 +310,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Calles empedradas con bares chicos y mucha onda bohemia.": "石板街上有许多小酒吧，波希米亚气息浓厚。",
 "Volvé por calles iluminadas.": "回程请走有灯光的街道。",
 "Pub irlandés con balcón a un paso de la plaza.": "广场旁带阳台的爱尔兰酒吧。",
-"Buen lugar para ver partidos.": "看球赛的好去处。",
 "Taproom de una cervecería artesanal del valle.": "山谷精酿啤酒厂的直营酒吧。",
 "Pub tranquilo y económico del centro.": "市中心安静实惠的酒吧。",
 "Para una cerveza sin ruido.": "适合安安静静喝杯啤酒。",

@@ -1,4 +1,4 @@
-/* Diccionario 'pt' de Salvador de Bahía: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
+/* Diccionario 'pt' de Salvador de BahÃ­a: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
 Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Centro histórico, música afrobrasileña y playas del nordeste": "Centro histórico, música afro-brasileira e praias do Nordeste",
 "Pelourinho, iglesias, fuertes, miradores y playas": "Pelourinho, igrejas, fortes, mirantes e praias",
@@ -337,7 +337,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Restaurante de cocina regional en el centro histórico.": "Restaurante de cozinha regional no centro histórico.",
 "Restaurante de cocina regional, con sabores del interior y del mar.": "Restaurante de cozinha regional, com sabores do interior e do mar.",
 "Para variar del acarajé.": "Para variar do acarajé.",
-"Restaurante de cocina regional del centro.": "Restaurante de cozinha regional no centro.",
 "Bueno para el almuerzo.": "Bom para o almoço.",
 "Restaurante de cocina brasileña en la zona del centro histórico.": "Restaurante de cozinha brasileira na região do centro histórico.",
 "Para una cena o un almuerzo sin apuro.": "Para um jantar ou almoço sem pressa.",
@@ -362,7 +361,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Parrilla de carnes.": "Churrascaria.",
 "Para los amantes de la carne.": "Para os amantes de carne.",
 "Para ir con hambre.": "Vá com fome.",
-"Hamburguesería de cadena.": "Hamburgueria de rede.",
 "Para comer algo rápido sin sorpresas.": "Para comer algo rápido sem surpresas.",
 "Parrilla de cadena internacional.": "Churrascaria de rede internacional.",
 "Para una cena de carne al estilo estadounidense.": "Para um jantar de carne ao estilo americano.",
@@ -387,7 +385,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Para refrescarte después de la playa.": "Para se refrescar depois da praia.",
 "Local de açaí con tapioca.": "Loja de açaí com tapioca.",
 "Para una merienda barata.": "Para um lanche barato.",
-"Heladería de cadena.": "Sorveteria de rede.",
 "Para un helado en la tarde calurosa.": "Para um sorvete numa tarde quente.",
 "Cadena de sándwiches, con varios locales.": "Rede de sanduíches, com várias unidades.",
 "Para algo rápido y barato.": "Para algo rápido e barato.",
@@ -492,7 +489,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Rio Vermelho y Pituba": "Rio Vermelho e Pituba",
 "Hotel de cadena económica.": "Hotel de rede econômico.",
 "Opción práctica.": "Opção prática.",
-"Hotel de cadena internacional.": "Hotel de rede internacional.",
 "Hotel de cadena en Rio Vermelho.": "Hotel de rede em Rio Vermelho.",
 "Para una zona de bares.": "Para uma zona de bares.",
 "Hotel de nivel alto frente al mar.": "Hotel de alto nível em frente ao mar.",

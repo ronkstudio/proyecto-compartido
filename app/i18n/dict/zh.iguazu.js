@@ -1,4 +1,4 @@
-/* Diccionario 'zh' de Puerto Iguazú: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
+/* Diccionario 'zh' de Puerto IguazÃº: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
 Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Puerto Iguazú y las Cataratas": "伊瓜苏港与大瀑布",
 "Las Cataratas, la selva y la Triple Frontera": "大瀑布、丛林与三国交界处",
@@ -44,7 +44,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "La vista panorámica desde Brasil.": "从巴西一侧看到的全景。",
 "Mesas, cerveza y picadas en la feria de la avenida Brasil.": "在巴西大道的集市上,有桌位、啤酒和小吃拼盘。",
 "Iguazú gratis": "免费游伊瓜苏",
-"Paseos de la ciudad sin pagar entrada.": "逛城区,无需门票。",
 "Planes cortos con animales, plantas y techo.": "看动物和植物的短途活动,有顶棚遮蔽。",
 "El espectáculo de luz y sonido es de noche.": "灯光音响秀在晚上。",
 "Aeropuerto, terminal de buses, Centro y Parque Nacional": "机场、长途汽车站、市中心和国家公园",
@@ -136,7 +135,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Centro de Informes": "信息中心",
 "Informes Turísticos de la ruta": "沿途旅游信息",
 "Punto de información en el camino al Parque Nacional.": "前往国家公园路上的咨询点。",
-"Comisaría Primera": "第一警察局",
 "Fuerza que controla la frontera y las rutas.": "负责管控边境和公路的部队。",
 "Controla el puerto y el cruce en balsa.": "负责管控港口和渡轮过境。",
 "Hospital SAMIC Doctora Marta Schwartz": "Hospital SAMIC Doctora Marta Schwartz",
@@ -454,7 +452,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Buena base para ir a pie.": "适合步行游览的好据点。",
 "Hostels y posadas": "青年旅舍和小旅馆",
 "Hostel con parque y pileta.": "带庭院和游泳池的青年旅舍。",
-"Buen lugar para conocer viajeros.": "结识其他旅行者的好地方。",
 "Hostel tranquilo y verde, con pileta.": "安静、绿意盎然的青年旅舍，带游泳池。",
 "Queda cerca de la terminal.": "离汽车站很近。",
 "Hostel con desayuno y pileta.": "含早餐、带游泳池的青年旅舍。",
@@ -467,7 +464,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Hostel del Centro.": "市中心的青年旅舍。",
 "Pedí recomendaciones de excursiones.": "可以请他们推荐游览行程。",
 "Posada céntrica.": "市中心的小旅馆。",
-"Pedí desayuno incluido.": "请要求含早餐。",
 "Posada con jardín cerca del centro.": "靠近市中心、带花园的小旅馆。",
 "Camping cerca de las Cataratas.": "靠近瀑布的露营地。",
 "Ferias, regalos y shopping": "集市、礼品和购物",
@@ -487,7 +483,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Útil para agua y comida.": "买水和食物很方便。",
 "Cerca de los hostels.": "靠近青年旅舍。",
 "Supermercado de la avenida Brasil.": "巴西大道上的超市。",
-"Abre hasta tarde.": "营业到很晚。",
 "Útil para snacks.": "买零食很方便。",
 "Tienda de regalos y recuerdos.": "礼品和纪念品商店。",
 "Compará con la feria.": "可以和集市比较一下。",

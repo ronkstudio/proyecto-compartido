@@ -471,7 +471,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Parque de cupo limitado para nadar entre peces, con opción de delfines.": "Parque de vagas limitadas para nadar entre peixes, com opção de golfinhos.",
 "Hay que reservar el día.": "É preciso reservar o dia.",
 "Casa dada vuelta con juegos de ciencia interactivos.": "Casa de cabeça para baixo com jogos interativos de ciência.",
-"Sirve para una tarde de lluvia.": "Serve para uma tarde de chuva.",
 "Minigolf con cascadas y caimanes de decoración.": "Minigolfe com cascatas e jacarés de decoração.",
 "Mejor de noche, con menos calor.": "Melhor à noite, com menos calor.",
 "Minigolf de piratas.": "Minigolfe de piratas.",

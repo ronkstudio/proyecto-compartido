@@ -1,4 +1,4 @@
-/* Diccionario 'ja' de Berlín: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
+/* Diccionario 'ja' de BerlÃ­n: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
 Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Currywurst, döner, cocina alemana y del mundo": "カリーヴルスト、ドネルケバブ、ドイツ料理と世界の料理",
 "Bares, clubes, música en vivo y teatro": "バー、クラブ、ライブ音楽、劇場",

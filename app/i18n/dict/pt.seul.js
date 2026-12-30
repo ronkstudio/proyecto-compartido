@@ -1,4 +1,4 @@
-/* Diccionario 'pt' de Seúl: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
+/* Diccionario 'pt' de SeÃºl: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
 Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Palacios, mercados, montañas y barrios que no duermen": "Palácios, mercados, montanhas e bairros que não dormem",
 "Palacios, templos, barrios tradicionales y museos": "Palácios, templos, bairros tradicionais e museus",

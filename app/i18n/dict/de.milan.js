@@ -1,4 +1,4 @@
-/* Diccionario 'de' de Milán: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
+/* Diccionario 'de' de MilÃ¡n: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
 Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Moda, diseño, el Duomo y el aperitivo junto a los canales": "Mode, Design, der Duomo und Aperitivo an den Kanälen",
 "El Duomo, iglesias, museos, plazas y parques": "Der Duomo, Kirchen, Museen, Plätze und Parks",

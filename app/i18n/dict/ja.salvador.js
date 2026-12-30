@@ -1,4 +1,4 @@
-/* Diccionario 'ja' de Salvador de Bahía: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
+/* Diccionario 'ja' de Salvador de BahÃ­a: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
 Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Centro histórico, música afrobrasileña y playas del nordeste": "歴史地区、アフロブラジル音楽、北東部のビーチ",
 "Pelourinho, iglesias, fuertes, miradores y playas": "Pelourinho、教会、要塞、展望台、ビーチ",
@@ -337,7 +337,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Restaurante de cocina regional en el centro histórico.": "歴史地区にある郷土料理のレストラン。",
 "Restaurante de cocina regional, con sabores del interior y del mar.": "内陸と海の味が楽しめる郷土料理のレストラン。",
 "Para variar del acarajé.": "アカラジェ以外のものが食べたいときに。",
-"Restaurante de cocina regional del centro.": "中心部にある郷土料理のレストラン。",
 "Bueno para el almuerzo.": "ランチにおすすめです。",
 "Restaurante de cocina brasileña en la zona del centro histórico.": "歴史地区の周辺にあるブラジル料理のレストラン。",
 "Para una cena o un almuerzo sin apuro.": "ゆっくり夕食やランチを楽しみたいときに。",
@@ -362,7 +361,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Parrilla de carnes.": "肉料理のグリル店。",
 "Para los amantes de la carne.": "肉好きの方におすすめです。",
 "Para ir con hambre.": "お腹を空かせて行きましょう。",
-"Hamburguesería de cadena.": "チェーンのハンバーガー店。",
 "Para comer algo rápido sin sorpresas.": "手早く、外れのない食事をしたいときに。",
 "Parrilla de cadena internacional.": "国際チェーンのグリル店。",
 "Para una cena de carne al estilo estadounidense.": "アメリカ風の肉料理のディナーに。",
@@ -387,7 +385,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Para refrescarte después de la playa.": "ビーチの後にひと息ついて涼むのに。",
 "Local de açaí con tapioca.": "アサイー（açaí）とタピオカ（tapioca）の店。",
 "Para una merienda barata.": "安く軽食をとりたいときに。",
-"Heladería de cadena.": "チェーンのアイスクリーム店。",
 "Para un helado en la tarde calurosa.": "暑い午後のアイスクリームに。",
 "Cadena de sándwiches, con varios locales.": "サンドイッチのチェーンで、店舗がいくつもあります。",
 "Para algo rápido y barato.": "手早く安く済ませたいときに。",
@@ -492,7 +489,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Rio Vermelho y Pituba": "Rio Vermelho と Pituba",
 "Hotel de cadena económica.": "低価格のチェーンホテルです。",
 "Opción práctica.": "便利な選択肢です。",
-"Hotel de cadena internacional.": "国際チェーンのホテルです。",
 "Hotel de cadena en Rio Vermelho.": "Rio Vermelho のチェーンホテルです。",
 "Para una zona de bares.": "バーが集まるエリアに泊まりたい人向けです。",
 "Hotel de nivel alto frente al mar.": "海沿いの高級ホテルです。",

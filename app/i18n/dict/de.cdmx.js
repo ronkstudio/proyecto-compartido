@@ -1,4 +1,4 @@
-/* Diccionario 'de' de Ciudad de México: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
+/* Diccionario 'de' de Ciudad de MÃ©xico: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
 Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Pirámides, murales, mercados y tacos a cualquier hora": "Pyramiden, Wandmalereien, Märkte und Tacos rund um die Uhr",
 "Centro histórico, museos, barrios y parques": "Historisches Zentrum, Museen, Viertel und Parks",

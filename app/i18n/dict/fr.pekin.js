@@ -1,4 +1,4 @@
-/* Diccionario 'fr' de Pekín: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
+/* Diccionario 'fr' de PekÃ­n: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
 Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Palacios, templos, museos, parques y hutongs": "Palais, temples, musées, parcs et hutongs",
 "Pato laqueado, olla caliente, fideos y bocaditos": "Canard laqué, fondue chinoise, nouilles et en-cas",

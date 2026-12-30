@@ -310,7 +310,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Calles empedradas con bares chicos y mucha onda bohemia.": "Vie acciottolate con piccoli bar e un'atmosfera molto bohémien.",
 "Volvé por calles iluminadas.": "Tornate per strade illuminate.",
 "Pub irlandés con balcón a un paso de la plaza.": "Pub irlandese con balcone a un passo dalla piazza.",
-"Buen lugar para ver partidos.": "Buon posto per vedere le partite.",
 "Taproom de una cervecería artesanal del valle.": "Taproom di un birrificio artigianale della valle.",
 "Pub tranquilo y económico del centro.": "Pub tranquillo ed economico del centro.",
 "Para una cerveza sin ruido.": "Per una birra senza rumore.",

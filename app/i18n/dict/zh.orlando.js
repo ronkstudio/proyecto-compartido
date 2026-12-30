@@ -471,7 +471,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Parque de cupo limitado para nadar entre peces, con opción de delfines.": "限流公园，可与鱼同游，另有海豚项目可选。",
 "Hay que reservar el día.": "需提前预约日期。",
 "Casa dada vuelta con juegos de ciencia interactivos.": "设有科学互动游戏的倒立屋。",
-"Sirve para una tarde de lluvia.": "适合下雨的午后。",
 "Minigolf con cascadas y caimanes de decoración.": "带瀑布和鳄鱼造景的迷你高尔夫。",
 "Mejor de noche, con menos calor.": "晚上较凉快，体验更好。",
 "Minigolf de piratas.": "海盗主题迷你高尔夫。",

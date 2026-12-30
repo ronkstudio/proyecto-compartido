@@ -1,4 +1,4 @@
-/* Diccionario 'zh' de Seúl: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
+/* Diccionario 'zh' de SeÃºl: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
 Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Palacios, mercados, montañas y barrios que no duermen": "宫殿、市场、山峦和不眠的街区",
 "Palacios, templos, barrios tradicionales y museos": "宫殿、寺庙、传统街区和博物馆",

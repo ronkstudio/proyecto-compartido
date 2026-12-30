@@ -463,7 +463,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Las entradas suelen pagarse aparte.": "Les billets d'entrée sont généralement en supplément.",
 "Hostel clásico para mochileros, con recepción las 24 horas.": "Auberge de jeunesse classique pour routards, avec réception ouverte 24 h/24.",
 "Alojamiento sencillo en pleno Plaka.": "Hébergement simple en plein Plaka.",
-"Pedí habitación al patio.": "Demandez une chambre côté cour.",
 "Hostel económico.": "Auberge de jeunesse bon marché.",
 "Mirá las opiniones sobre la habitación.": "Consultez les avis sur la chambre.",
 "Hostel sobre la calle Ermou.": "Auberge de jeunesse dans la rue Ermou.",

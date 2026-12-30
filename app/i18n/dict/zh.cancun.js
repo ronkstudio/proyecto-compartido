@@ -1,4 +1,4 @@
-/* Diccionario 'zh' de Cancún: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
+/* Diccionario 'zh' de CancÃºn: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
 Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Mar turquesa, ruinas mayas, cenotes e islas": "碧蓝大海、玛雅遗址、天然井和海岛",
 "Ruinas, museos, playas y miradores": "遗址、博物馆、海滩和观景台",
@@ -205,7 +205,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Café con ambiente bohemio y música en vivo.": "有波希米亚氛围和现场音乐的咖啡馆。",
 "Andá de noche para escuchar trova.": "晚上去可以听特罗瓦民谣。",
 "Restaurante de comida mexicana sobre la avenida Tulum.": "图卢姆大道上的墨西哥餐厅。",
-"Probá los platos para compartir.": "尝尝适合分享的菜。",
 "Carnes e internacional": "烤肉与国际料理",
 "Parrilla de cortes en la avenida Yaxchilán.": "亚希奇兰大道上的牛排烧烤店。",
 "Conviene reservar los fines de semana.": "周末最好提前订位。",
@@ -378,7 +377,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Hotel sencillo sobre la avenida Tulum.": "位于图卢姆大道的简易酒店。",
 "Cerca de la terminal y de las palapas.": "靠近汽车站和Las Palapas公园。",
 "Hotel del centro, práctico y sin lujos.": "市中心酒店，实用不奢华。",
-"Pedí habitación interna.": "请要求内侧房间。",
 "Hotel chico cerca de la avenida Cobá.": "Cobá大道附近的小酒店。",
 "Para paradas cortas.": "适合短暂停留。",
 "Hotel pequeño y colorido en Playa del Carmen.": "卡门海滩一家色彩缤纷的小酒店。",
@@ -529,7 +527,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Para una pausa a la sombra.": "适合在树荫下歇脚。",
 "Discotecas, bares y música": "夜店、酒吧与音乐",
 "Playa del Carmen ·": "Playa del Carmen ·",
-"Sur de la ciudad": "市区南部",
 "El Embarcadero": "El Embarcadero",
 "Turismo (Playa del Carmen)": "旅游咨询（Playa del Carmen）",
 "Policía turística (Playa del Carmen)": "旅游警察（Playa del Carmen）",

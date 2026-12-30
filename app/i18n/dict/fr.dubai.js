@@ -1,5 +1,6 @@
-/* Diccionario 'fr' de Dubái: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
+/* Diccionario 'fr' de DubÃ¡i: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
 Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
+"Emiratos Árabes Unidos": "Émirats arabes unis",
 "Rascacielos, zocos y desierto: todo lo que necesitás para recorrerla": "Gratte-ciel, souks et désert : tout ce qu'il faut pour la parcourir",
 "Rascacielos, barrios históricos, mezquitas y museos": "Gratte-ciel, quartiers historiques, mosquées et musées",
 "Shawarma, cocina árabe, cocinas del mundo y restaurantes con vista": "Shawarma, cuisine arabe, cuisines du monde et restaurants avec vue",
@@ -303,7 +304,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un restaurante de cocina india o paquistaní en Deira.": "Un restaurant de cuisine indienne ou pakistanaise à Deira.",
 "Un local de shawarma y comida árabe al paso en Bur Dubai y Al Fahidi.": "Un petit établissement de shawarma et de street food arabe à Bur Dubai et Al Fahidi.",
 "El shawarma se pide en el mostrador y se come de pie o para llevar.": "Le shawarma se commande au comptoir et se mange debout ou à emporter.",
-"comida árabe": "cuisine arabe",
 "Un restaurante de cocina árabe, libanesa o de Medio Oriente en Bur Dubai y Al Fahidi.": "Un restaurant de cuisine arabe, libanaise ou du Moyen-Orient à Bur Dubai et Al Fahidi.",
 "Un café en Bur Dubai y Al Fahidi para hacer una pausa con café, té y algo dulce o salado.": "Un café à Bur Dubai et Al Fahidi pour faire une pause avec un café, un thé et quelque chose de sucré ou de salé.",
 "Un café en Deira para hacer una pausa con café, té y algo dulce o salado.": "Un café à Deira pour faire une pause avec un café, un thé et quelque chose de sucré ou de salé.",

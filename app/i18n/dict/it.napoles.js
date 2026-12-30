@@ -1,4 +1,4 @@
-/* Diccionario 'it' de Nápoles: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
+/* Diccionario 'it' de NÃ¡poles: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
 Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Pizza, callejones y el Vesubio sobre la bahía": "Pizza, vicoli e il Vesuvio sulla baia",
 "Centro histórico, castillos, palacios y la bahía": "Centro storico, castelli, palazzi e la baia",

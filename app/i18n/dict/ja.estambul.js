@@ -1,5 +1,6 @@
 /* Diccionario 'ja' de Estambul: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
 Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
+"Turquía": "トルコ",
 "Todo lo que necesitás para recorrer la ciudad entre dos continentes": "二つの大陸にまたがる街を巡るために必要なすべて",
 "Mezquitas, palacios, cisternas, museos y barrios": "モスク、宮殿、地下貯水池、博物館、そして街の地区",
 "Kebabs, meze, desayunos turcos, pescado y dulces": "ケバブ、メゼ、トルコの朝食、魚料理、スイーツ",
