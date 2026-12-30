@@ -31,7 +31,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Diverso y de moda": "Diverso e na moda",
 "El corazón LGBTI de Madrid, con terrazas, tiendas de diseño, el Mercado de San Antón y mucha vida nocturna.": "O coração LGBTI de Madri, com terraços, lojas de design, o Mercado de San Antón e muita vida noturna.",
 "Céntrico y con mucho ambiente, sobre todo los fines de semana.": "Central e muito animado, principalmente nos fins de semana.",
-"Elegante y de compras": "Elegante e de compras",
 "Calles anchas con edificios señoriales, las marcas de lujo de la calle Serrano y restaurantes de nivel.": "Ruas largas com prédios senhoriais, as marcas de luxo da rua Serrano e restaurantes de nível.",
 "Seguro y tranquilo; suele ser caro.": "Seguro e tranquilo; costuma ser caro.",
 "El Madrid de los madrileños": "A Madri dos madrilenhos",

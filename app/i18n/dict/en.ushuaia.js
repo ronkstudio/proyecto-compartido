@@ -436,7 +436,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Está cerca del muelle.": "It is near the pier.",
 "Hoteles y hosterías": "Hotels and inns",
 "Hostería céntrica.": "Inn in the center.",
-"hostería": "inn",
 "Hostería en la zona oeste.": "Inn in the west area.",
 "Más tranquila; usá remís.": "Quieter; take a taxi.",
 "Cerca de las agencias de navegación.": "Close to the boat tour agencies.",

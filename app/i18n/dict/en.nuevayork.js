@@ -226,7 +226,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Información y reclamos de la ciudad (no es para emergencias).": "City information and complaints (not for emergencies).",
 "Bodega o deli": "Bodega or deli",
 "Pizza neoyorquina": "New York pizza",
-"3 pizzerías": "3 pizzerias",
 "Pastrami y bagels": "Pastrami and bagels",
 "2 delis clásicos": "2 classic delis",
 "Noche de jazz": "Jazz night",

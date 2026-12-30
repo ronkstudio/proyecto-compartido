@@ -8,6 +8,7 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 
 ## Últimos cambios
 
+- 30/12 · #480 · Ciudad nueva: Nápoles (220 lugares, 4 planes, 8 idiomas, tema azul bahía con el Vesubio y 56 fotos). Faltan fotos de la mayoría y revisar los niveles de precio (#260).
 - 30/12 · #475 · Ciudad nueva: Sevilla (208 lugares, 4 planes, 8 idiomas, tema terracota con la Giralda y 45 fotos). Faltan fotos de la mayoría y revisar los niveles de precio (#260).
 - 29/12 · #459 · ¿Cuándo conviene ir?: en cada ciudad, mes por mes, temperatura máxima y mínima promedio, lluvia, si hay más o menos gente, los mejores meses y las fiestas grandes (clima de la Wikipedia en inglés, 51 ciudades con Ushuaia). Y "¿Adónde ir en <mes>?", que ordena las ciudades por el clima de ese mes. Desde Inicio y desde Info → Calendario.
 - 29/12 · #464 · Escapadas cerca tuyo: desde Inicio o el globo, elegís de dónde salís (o usás tu ubicación, que no se guarda) y la guía muestra las ciudades y escapadas de todas las ciudades a menos de 300 km, en medio día, día completo y fin de semana, con tiempo aproximado. El índice (`data/escapadas.js`) se arma solo al publicar.
@@ -17,7 +18,6 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 - 29/12 · #462 · Viaje en grupo sin cuentas: en Mi viaje, "Compartir con amigos" arma un enlace con el viaje; cada amigo marca 👍/👎 y devuelve su enlace, y el dueño ve los votos y puede ordenar por votos. Solo un apodo opcional, nada se guarda fuera de los celulares (js/grupo.js).
 - 29/12 · #466 · Audioguías: botón "Escuchar" en los planes armados, en cada día de Mi viaje y en la ficha de cada lugar. El teléfono lee parada por parada con su propia voz, en el idioma elegido; tiene pausa, anterior y siguiente, y puede avanzar sola al llegar a la próxima parada si se da permiso de ubicación.
 - 28/12 · #456 · Revisión de París y Berlín: 80 lugares revisados, 0 cambiados, 0 sacados (39 siguen abiertos, 41 quedan sin confirmar porque su web no abrió). Solo se tocaron los registros y las fuentes.
-- 28/12 · #418 · Fotos, última tanda: 19 más en Berlín y París (ya revisadas). La cuarta pasada termina con 1.203 fotos nuevas en 46 ciudades; los lugares con foto pasan de 4.512 a 5.715.
 
 ## Decidido
 
@@ -96,7 +96,8 @@ Todas tienen la misma estructura: lugares en 9 categorías, mapa con puntos de a
 | Punta del Este (`puntadeleste`) | 163 | Agenda fija | `docs/fuentes-puntadeleste.md` | Faltan faltan fotos de 134 lugares; faltan lugares en varios niveles de precio (#260); ubicaciones de José Ignacio y Punta Ballena aproximadas |
 | Salvador de Bahía (`salvador`) | 224 | Agenda fija | `docs/fuentes-salvador.md` | Faltan faltan fotos de 139 lugares; faltan lugares en varios niveles de precio (#260); ubicaciones de Praia do Forte, las islas y Aracaju aproximadas |
 | Puerto Iguazú (`iguazu`) | 185 | Agenda fija | `docs/fuentes-iguazu.md` | Faltan faltan fotos de 152 lugares; faltan lugares en varios niveles de precio (#260); ubicaciones del lado brasileño y de Posadas aproximadas |
-| Sevilla (`sevilla`) | 208 | Agenda fija | `docs/fuentes-sevilla.md` | Faltan fotos de 163 lugares; niveles de precio (#260) sin medir; ubicaciones de las excursiones aproximadas |
+| Sevilla (`sevilla`) | 208 | Agenda fija | `docs/fuentes-sevilla.md` | Faltan fotos de 164 lugares; niveles de precio (#260) sin medir; ubicaciones de las excursiones aproximadas |
+| Nápoles (`napoles`) | 220 | Agenda fija | `docs/fuentes-napoles.md` | Faltan fotos de 164 lugares; niveles de precio (#260) con huecos; ubicaciones de las excursiones y consulados aproximadas |
 | Ushuaia (`ushuaia`) | 207 | Agenda fija | `docs/fuentes-ushuaia.md` | Faltan fotos de 200 lugares; faltan lugares en varios niveles de precio (#260); ubicaciones de Tolhuin, Puerto Williams y las estancias aproximadas |
 
 La cantidad de lugares se contó el 19/11/2026 desde `data/` (lista `places` de cada ciudad). Las agendas automáticas las baja `.github/workflows/publicar-guia.yml` dos veces por día con los scripts de `herramientas/`. Solo Buenos Aires tiene las 6 capas de zonas del mapa.

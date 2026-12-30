@@ -110,5 +110,7 @@ window.GUIA_CIUDADES = [
   { id: "ushuaia", name: "Ushuaia", country: "Argentina", flag: "🇦🇷", letra: "Barlow+Condensed:wght@600;700",
     files: ["ushuaia", "ushuaia-coords", "ushuaia-extra", "ushuaia-zones", "ushuaia-lugares", "ushuaia-hoy", "ushuaia-local"] },
   { id: "sevilla", name: "Sevilla", country: "España", flag: "🇪🇸", letra: "Cormorant+Garamond:wght@600;700",
-    files: ["sevilla", "sevilla-coords", "sevilla-extra", "sevilla-zones", "sevilla-lugares", "sevilla-hoy", "sevilla-local"] }
+    files: ["sevilla", "sevilla-coords", "sevilla-extra", "sevilla-zones", "sevilla-lugares", "sevilla-hoy", "sevilla-local"] },
+  { id: "napoles", name: "Nápoles", country: "Italia", flag: "🇮🇹", letra: "Lilita+One",
+    files: ["napoles", "napoles-coords", "napoles-extra", "napoles-zones", "napoles-lugares", "napoles-hoy", "napoles-local"] }
 ];

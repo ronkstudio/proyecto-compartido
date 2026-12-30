@@ -337,7 +337,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Fijate en la web oficial por reservas.": "预订请查看官方网站。",
 "Uno de los primeros restaurantes japoneses con rodízio de la ciudad.": "这是城里最早提供自助轮上(rodízio)的日本餐厅之一。",
 "Es de comer todo lo que quieras: andá con hambre.": "可以随便吃,饿着肚子去吧。",
-"rodízio": "rodízio",
 "Matsuya, Rua Leandro Dupret 848, São Paulo": "Matsuya, Rua Leandro Dupret 848, São Paulo",
 "Un restaurante indio auténtico, con cordero, pollo y opciones de verduras.": "这是一家地道的印度餐厅,有羊肉、鸡肉和蔬菜菜品。",
 "Una buena opción distinta a la comida de siempre.": "这是跳出日常饮食的不错选择。",

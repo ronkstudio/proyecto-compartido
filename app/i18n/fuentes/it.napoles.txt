@@ -1,0 +1,915 @@
+1|Napoli
+2|Pizza, vicoli e il Vesuvio sulla baia
+3|Centro storico, castelli, palazzi e la baia
+4|Pizza napoletana, fritti, pesce e pasticceria
+5|Bar, enoteche e musica in centro e a Chiaia
+6|Sottosuolo, Pompei, il Vesuvio e gite in barca
+7|Pompei, Ercolano, Capri, Ischia e la Costiera Amalfitana
+8|Hotel sulla baia, ostelli e case in centro
+9|Mercati, presepi di San Gregorio Armeno e moda
+10|Calcio, passeggiate sul mare, spiagge e sentieri
+11|Teatri, musei, acquario e idee con i bambini
+12|Vicoli, chiese e pizza
+13|Il cuore antico, Patrimonio dell'Umanità, con Spaccanapoli, Via dei Tribunali, il Duomo, le cappelle, i presepi di San Gregorio Armeno e le pizzerie classiche.
+14|Molto autentico e vicino a tutto; è rumoroso e le strade sono strette e confuse di notte.
+15|Piazza Municipio e il Porto
+16|Castelli e partenze per le isole
+17|Il Castel Nuovo, il Palazzo Reale, la Galleria Umberto I, il teatro San Carlo, piazza del Plebiscito e il molo da cui partono i battelli per le isole.
+18|Centrale e comodo per arrivare in barca o in metro; ci sono hotel di categoria e molto movimento di giorno.
+19|Quartieri Spagnoli e Toledo
+20|Vita di quartiere e via dello shopping
+21|Via Toledo, con negozi e stazioni della metro con opere d'arte, e i Quartieri Spagnoli, un labirinto di stradine con altarini, murales e panni stesi.
+22|Economico e vivace; di giorno è interessante, ma di notte conviene non infilarsi nei vicoli deserti.
+23|Lungomare e Santa Lucia
+24|Baia e Castel dell'Ovo
+25|La passeggiata sul mare con il Castel dell'Ovo, il borgo dei Marinari, ristoranti di pesce, hotel con vista sul Vesuvio e la Villa Comunale.
+26|La zona più bella dove alloggiare, con vista sulla baia; è più cara, ma tranquilla e sicura.
+27|Chiaia
+28|Un quartiere di vie dello shopping, piazze con caffè, vita notturna giovane, la Villa Comunale e l'acquario più antico d'Europa.
+29|Comodo, con buoni bar e ristoranti; i prezzi sono un po' più alti che in centro.
+30|Vomero
+31|Belvedere e vita residenziale
+32|Il quartiere sulla collina, con la Certosa di San Martino, il Castel Sant'Elmo, la Villa Floridiana e le viste migliori sulla baia e sul Vesuvio.
+33|Tranquillo e sicuro, con le funicolari per il centro; è più lontano dalla zona delle pizzerie.
+34|Mergellina e Posillipo
+35|Porto turistico e costa
+36|La zona di Mergellina, con il suo porto di pescatori e di aliscafi, il Parco Virgiliano, la tomba di Virgilio, ville e piccole spiagge sulla costa di Posillipo.
+37|Residenziale e con una bella vista; va bene per alloggiare se preferisci la calma e il mare.
+38|Capodimonte e Sanità
+39|Arte e quartiere popolare
+40|Il Museo Archeologico, la reggia e il bosco di Capodimonte, le catacombe di San Gaudioso e San Gennaro e il rione Sanità, con la casa di Totò.
+41|Da visitare di giorno; la Sanità è popolare e di notte non è la zona più tranquilla.
+42|Mete vicine per una gita di un giorno: Pompei, Ercolano, il Vesuvio, Capri, Ischia, Procida, la Costiera Amalfitana, Caserta e i Campi Flegrei.
+43|Non per dormire (tranne una notte sulle isole); si torna a Napoli in treno o in barca.
+44|Napoli in 1 giorno
+45|Compra il biglietto prima: i posti sono limitati.
+46|Percorrilo a piedi, tra chiese e botteghe.
+47|Pizza classica, margherita o marinara.
+48|Un caffè al banco, come i napoletani.
+49|La vista sul Vesuvio è tra le migliori della città.
+50|Una passeggiata tranquilla sul mare.
+51|Centro storico, Pompei e la baia, a buon ritmo.
+52|Parti presto con la Circumvesuviana e porta dell'acqua.
+53|La vista sulla baia dalla terrazza è la grande ricompensa.
+54|Napoli gratis
+55|Idee al coperto o con giochi per le ore difficili.
+56|Mosaici e statue di Pompei, ideali per i giorni di pioggia.
+57|Fritti nel cono di carta da mangiare camminando.
+58|Salire al Vomero in funicolare piace tantissimo ai bambini.
+59|Piscinola, Vomero, Museo, Toledo, Municipio e Garibaldi
+60|Garibaldi, Università, Municipio, Toledo, Museo e Vanvitelli
+61|Pozzuoli, Campi Flegrei, Montesanto, Garibaldi e Gianturco
+62|Mergellina, Cavour, Garibaldi e Campi Flegrei
+63|Mostra e Municipio, passando per Mergellina
+64|Mergellina, Chiaia, Arco Mirelli e Municipio
+65|Aeroporto di Napoli (NAP)
+66|Si chiama anche Capodichino e si trova a pochi chilometri a nord del centro. Ha voli da buona parte dell'Europa e collegamenti con altre città italiane.
+67|Alibus
+68|Il bus dell'aeroporto ha due fermate: la stazione Centrale e piazza Municipio, vicino al porto. Il biglietto si compra a bordo ed è l'opzione più semplice.
+69|Ci sono tariffe fisse per diverse destinazioni che devono essere esposte all'interno dell'auto. Usa solo taxi autorizzati, con la tariffa in vista, ed evita chi ti avvicina nel terminal.
+70|Napoli Centrale
+71|È la stazione principale, in piazza Garibaldi, con treni ad alta velocità per Roma, Firenze, Milano e il sud. Lascia qualche minuto in più per trovare il tuo binario.
+72|Roma
+73|Il treno veloce impiega poco più di un'ora; ci sono anche i regionali, più lenti e più economici.
+74|Il terminal dei bus si trova a sud della stazione e riunisce molte compagnie, nazionali e internazionali.
+75|Le navi da crociera e i traghetti per Sardegna, Sicilia e altri porti arrivano alla Stazione Marittima, vicino a piazza Municipio.
+76|Metro, funicolari e tram
+77|Ci sono tre linee. La 1 collega il centro al Vomero ed è la più utile; la 2 è un treno urbano che attraversa la città; la 6 è una metropolitana leggera fino a Mergellina.
+78|Funicolari
+79|Quattro funicolari salgono alla collina del Vomero e a Posillipo. Sono veloci e un buon modo per arrivare ai panorami.
+80|Gli autobus urbani sono spesso pieni e nel traffico: usali la sera e nei fine settimana. Ci sono due linee di tram, una delle quali lungo la costa.
+81|Biglietti
+82|Esiste un biglietto integrato valido su tutti i mezzi in città. Si compra nelle tabaccherie, nelle edicole, nelle stazioni e con un'app; non si vende a bordo e ci sono controlli con multa.
+83|Pagamento con carta
+84|In metro e su alcuni treni si può pagare con carta contactless. Bisogna appoggiarla anche all'uscita.
+85|Treni locali e battelli
+86|Circumvesuviana
+87|È il treno locale che parte vicino alla stazione Centrale e va a Ercolano, Pompei e Sorrento. Di solito è pieno e ci sono borseggiatori: fai attenzione alle tue cose.
+88|Cumana e Circumflegrea
+89|Partono da Montesanto e attraversano i Campi Flegrei e la costa di Pozzuoli.
+90|Battelli e aliscafi
+91|Per Capri, Ischia, Procida e la Costiera Amalfitana partono dal Molo Beverello, da Mergellina e da Pozzuoli. Conviene comprare il biglietto alla biglietteria ufficiale o sul sito di ciascuna compagnia.
+92|Taxi e a piedi
+93|Il centro si gira a piedi, ma le strade sono di sampietrini e molto trafficate.
+94|Chiedi sempre di usare il tassametro o concorda una tariffa fissa prima di partire. Se ti fanno pagare diversamente da quanto dice il listino in auto, chiedi che te lo mostrino.
+95|Scooter e biciclette
+96|Si noleggiano, ma il traffico è intenso e le strade sono difficili: solo per chi ha esperienza.
+97|Polizia di Stato
+98|Napoli è simile ad altre grandi città europee, ma i borseggiatori agiscono alla stazione Centrale, sulla Circumvesuviana e nei luoghi molto affollati.
+99|Porta la borsa a tracolla sul petto, non lasciarla appesa a una spalla ed evita orologi costosi o gioielli vistosi.
+100|Fai attenzione ai motociclisti che passano vicino al marciapiede: non usare il cellulare in vista vicino alla strada.
+101|Zone di notte
+102|I Quartieri Spagnoli e la Sanità sono interessanti di giorno, ma di notte conviene evitare i vicoli isolati.
+103|Piazza Garibaldi, davanti alla stazione, non è un bel posto dove trattenersi più del necessario, soprattutto di notte.
+104|Il Lungomare, Mergellina e Chiaia sono di solito pieni di gente fino a tardi e sono più tranquilli.
+105|Taxi e truffe
+106|Sali solo su taxi autorizzati (bianchi, con lo stemma della città e il numero sulla portiera) e chiedi il tassametro o la tariffa fissa prima di partire.
+107|Se qualcuno ti offre regali o foto della città per poi chiederti dei soldi, di' di no e vai avanti.
+108|Diffida di chi ti offre biglietti per strada: compra sul sito ufficiale di ogni luogo.
+109|Il traffico è intenso e i motociclisti non sempre rispettano i semafori: attraversa con decisione e guarda più volte.
+110|Si guida a destra: quando attraversi, guarda prima a sinistra.
+111|Se noleggi un'auto, attenzione alle zone a traffico limitato e ai parcheggi: è meglio non usare l'auto in centro.
+112|Calcio e buone pratiche
+113|Il calcio si vive con passione: non indossare maglie di altri club italiani per strada e nei giorni di partita.
+114|Euro (EUR). Si paga con la carta quasi ovunque; per caffè, bancarelle e mercati conviene avere un po' di contanti.
+115|Non è obbligatoria. In molti posti si fa già pagare il pane e il servizio (coperto); se il servizio è stato buono, di solito si arrotonda.
+116|Il pranzo è nel primo pomeriggio e la cena si serve dopo le otto. Molte pizzerie aprono la sera e nei posti famosi c'è la coda.
+117|Il caffè si beve in piedi, al banco, ed è corto e forte. Sedersi a un tavolo di solito costa di più.
+118|Chiusure
+119|Molti locali chiudono il lunedì o ad agosto per ferie. La domenica alcuni negozi chiudono e le chiese celebrano la messa.
+120|È uno dei periodi migliori: mite, con giornate lunghe e meno caldo che in estate. È alta stagione per visitare le isole.
+121|Molto caldo e soleggiato, con molta gente sulle isole e sulla costa. Conviene visitare presto e riposare a mezzogiorno.
+122|Mite e più piovoso; ci sono meno turisti e si mangia molto bene.
+123|Breve e mite, con un po' di pioggia. È un buon periodo per musei, pizze e gite tranquille.
+124|230 V con prese a due o tre spinotti rotondi sottili; porta un adattatore se vieni da un altro paese.
+125|L'acqua del rubinetto si può bere. Ci sono fontanelle in diverse piazze.
+126|Ci sono punti informativi nel centro storico, vicino al Museo Archeologico, e in stazione e in aeroporto.
+127|Alcuni musei e siti sono a pagamento e c'è la coda: compra il biglietto sul sito ufficiale. Esiste una tessera turistica regionale che comprende musei e trasporti.
+128|Pizza napoletana, pizza fritta, sfogliatella, babà, mozzarella di bufala, spaghetti alle vongole e il caffè con la crema.
+129|La pizza si mangia subito, con coltello e forchetta o piegata in quattro. Le pizzerie classiche sono semplici e veloci.
+130|Per entrare bisogna avere spalle e ginocchia coperte. Molte fanno pagare l'ingresso o chiudono un po' a mezzogiorno.
+131|Superstizione
+132|A Napoli si crede molto nei portafortuna: il cornetto rosso è molto popolare come souvenir.
+133|Fuori Napoli
+134|Passaporto napoletano
+135|Segna i posti che conosci e vinci i timbri: pizza, castelli, sottosuolo, Pompei...
+136|Notte fonda a Napoli
+137|🍕 Pizza e bar
+138|Nessuna stazione vicina: meglio a piedi o in funicolare
+139|Cosa cerchi? Pizza, sfogliatella, Pompei, Spaccanapoli...
+140|Es.: Castel dell'Ovo, Plebiscito, Spaccanapoli...
+141|Es.: Duomo, Napoli Centrale, Mergellina...
+142|Sottosuolo
+143|Fino al centro (piazza del Plebiscito)
+144|Dall'aeroporto di Napoli (NAP)
+145|Dalla stazione Napoli Centrale
+146|Aeroporto di Napoli
+147|EAV: Circumvesuviana, Cumana e Circumflegrea
+148|Sito ufficiale dei treni locali per Pompei, Ercolano e Sorrento
+149|Trenitalia: treni
+150|L'Alibus è il bus dell'aeroporto: ha solo due fermate, la stazione Centrale e piazza Municipio, vicino al porto. Si paga a bordo.
+151|I taxi autorizzati sono all'uscita e hanno tariffe fisse per diverse destinazioni, che devono essere esposte nell'auto. Evita chi ti avvicina dentro il terminal.
+152|Se fai scalo in questo aeroporto, non c'è un passaggio diretto dagli arrivi all'imbarco: si ripassa il controllo.
+153|Se arrivi in treno ad alta velocità alla stazione Centrale, la metro e la Circumvesuviana partono dallo stesso edificio.
+154|Biglietti, metro, funicolari e treni locali
+155|EAV: treni locali
+156|Sito ufficiale della Circumvesuviana e della Cumana
+157|Metro, funicolari, tram, taxi e battelli
+158|Esiste un biglietto integrato per tutti i mezzi in città; si compra nelle stazioni, nelle tabaccherie e nelle edicole, e non si vende a bordo.
+159|In metro si può pagare con carta contactless e bisogna appoggiarla anche all'uscita.
+160|I controlli dei biglietti sono a campione e la multa per non averlo è alta.
+161|Per spostarsi a Napoli non serve: il traffico è intenso e parcheggiare è difficile. Serve per uscire dalla città, per esempio verso la Costiera Amalfitana, Caserta o il sud Italia.
+162|Non entrare nel centro storico: ci sono zone a traffico limitato (ZTL) e le multe arrivano poi sulla tua carta. Ritira l'auto in aeroporto o in stazione e lasciala in un parcheggio.
+163|Per chiamare i taxi ufficiali nelle città italiane.
+164|Per viaggiare fuori Napoli
+165|Notizie sul servizio e scioperi della Circumvesuviana e della Cumana.
+166|Visit Naples: sito turistico
+167|Info Turismo Napoli
+168|Napoli ha un solo aeroporto (NAP), chiamato anche Capodichino, a pochi chilometri dal centro. Dall'Argentina quasi sempre si arriva con scalo a Madrid, Roma o in un'altra città europea.
+169|Per ordinare la pizza classica con pomodoro, mozzarella e basilico
+170|💳 Come pagare e cos'è il coperto
+171|🎫 Come comprare il biglietto della metro e della funicolare
+172|⚠️ Attenzione ai borseggiatori e ai taxi abusivi
+173|Punto informativo nel centro storico, a pochi passi dal Museo Archeologico, con mappe e consigli per i viaggiatori.
+174|Informazioni turistiche · Centro Antico
+175|Ufficio informazioni nel centro storico, con mappe e consigli per la visita.
+176|Questura di Napoli
+177|Sede della Polizia di Stato. Per denunciare un furto o lo smarrimento di documenti. In caso di emergenza chiama il 112 o il 113.
+178|Carabinieri · Comando Provinciale
+179|Polizia militare italiana. In caso di emergenza chiama il 112.
+180|Carabinieri · Stazione Chiaia
+181|Stazione dei Carabinieri del quartiere di Chiaia. Per denunciare un furto o uno smarrimento.
+182|Carabinieri · Stazione Borgo Loreto
+183|Stazione dei Carabinieri vicino alla stazione Centrale.
+184|Ospedale dei Pellegrini
+185|Ospedale pubblico del centro, vicino al mercato di Pignasecca. Chiedi del pronto soccorso; in caso di emergenza chiama il 118.
+186|Ospedale Cardarelli
+187|Grande ospedale pubblico della città, sulla collina del Vomero. Per un'ambulanza chiama il 118.
+188|Ospedale Loreto Mare
+189|Ospedale pubblico vicino alla stazione Centrale. In caso di emergenza chiama il 118.
+190|Ospedale Fatebenefratelli (pronto soccorso)
+191|Ospedale con pronto soccorso, nella zona di Posillipo.
+192|Santobono (pronto soccorso pediatrico)
+193|Ospedale pediatrico con pronto soccorso per bambini.
+194|Brasile · Consolato
+195|Colombia · Consolato
+196|Ecuador · Consolato
+197|Perù · Consolato
+198|Venezuela · Consolato
+199|Paraguay · Consolato
+200|Stati Uniti · Consolato
+201|Spagna · Consolato
+202|Francia · Consolato
+203|Germania · Consolato
+204|Giappone · Consolato
+205|Stazione di Napoli Centrale
+206|La stazione principale: alta velocità, treni regionali e metropolitana. Fai attenzione alle tue cose in piazza.
+207|Circumvesuviana · Porta Nolana
+208|Treno locale per Ercolano, Pompei e Sorrento.
+209|Stazione di Napoli Mergellina
+210|Stazione dei treni, metropolitana e porto degli aliscafi nella zona ovest della città.
+211|Molo Beverello (battelli per le isole)
+212|Battelli e aliscafi per Capri, Ischia, Procida e Sorrento, accanto al Castel Nuovo.
+213|Terminal degli autobus Metropark
+214|Autobus a lunga percorrenza di varie compagnie, a sud della stazione.
+215|L'aeroporto della città: il bus Alibus arriva in centro e alla stazione.
+216|Alimentari (negozio di alimentari)
+217|Chiese e cappelle
+218|3 chiese o cappelle
+219|Napoli sotterranea
+220|Un percorso sotto la città
+221|Sottosuolo e catacombe
+222|Pizzaiolo
+223|3 pizzerie classiche
+224|Pizzerie classiche
+225|Dolci napoletani
+226|2 pasticcerie o caffè
+227|Pasticcerie e caffè
+228|Napoletano onorario
+229|Controlla se la tua nazionalità richiede qualche formalità per entrare in Italia
+230|Prenotare in anticipo la Cappella Sansevero, il Museo Archeologico e Pompei
+231|Scarpe comode per le strade di ciottoli e le scalinate
+232|Fare attenzione a cellulare e borsa alla stazione Centrale, sulla Circumvesuviana e nelle strade molto affollate
+233|Comprare il biglietto del trasporto in una tabaccheria o in stazione prima di salire
+234|Portare contanti in euro per caffè, bancarelle e mercati
+235|Se vai a Pompei o al Vesuvio, porta acqua, cappello e scarpe chiuse
+236|I classici di Napoli
+237|Pizza e fritti
+238|Presepi e artigianato
+239|Mercati e artigianato
+240|Centro Storico e Municipio
+241|Baia, Chiaia e Vomero
+242|b&b
+243|Dicembre e inizio gennaio
+244|I presepi di San Gregorio Armeno
+245|La via delle botteghe dei presepi si riempie di gente e di nuove statuine: conviene andare presto e fare attenzione al portafoglio.
+246|Settimana prima di Pasqua e lunedì successivo
+247|Settimana Santa e Pasqua
+248|Processioni e messe nelle chiese del centro; molti negozi chiudono il lunedì di Pasqua e si assaggia la pastiera, il dolce tipico.
+249|Sabato prima della prima domenica di maggio
+250|Miracolo di San Gennaro
+251|Cerimonia in cattedrale in cui si attende che il sangue del santo si sciolga; si ripete il 19 settembre e il 16 dicembre.
+252|19 settembre
+253|Festa di San Gennaro
+254|Festa del santo patrono della città, con processione e cerimonia in cattedrale.
+255|È il periodo più caldo e affollato sulle isole e sulla costa: visita i luoghi all'aperto presto e prenota i battelli.
+256|Ferragosto
+257|Festa nazionale in piena estate: molti negozi e ristoranti chiudono per ferie.
+258|1 e 6 gennaio
+259|Capodanno ed Epifania
+260|Festività nazionali: molti negozi e servizi funzionano in modo diverso.
+261|Festa nazionale, con cerimonie in città.
+262|1 novembre
+263|Ognissanti
+264|Festa nazionale: si visitano i cimiteri.
+265|8, 25 e 26 dicembre
+266|Immacolata, Natale e Santo Stefano
+267|Festività nazionali; la città si riempie di luci e di presepi.
+268|Pizza margherita e marinara
+269|Le due pizze classiche: la margherita ha pomodoro, mozzarella e basilico; la marinara, pomodoro, aglio e origano.
+270|Un costo a persona per il pane e il coperto che molti ristoranti fanno pagare a parte.
+271|Cuoppo
+272|Un cono di carta con fritti assortiti: crocchette, pasta fritta, calamari e verdure.
+273|Sfogliatella e babà
+274|Due dolci tipici: la sfogliatella è una sfoglia ripiena di ricotta; il babà, un dolce lievitato bagnato nel rum.
+275|Caffè sospeso
+276|Usanza napoletana di pagare un caffè in più perché lo beva qualcuno che non può permetterselo.
+277|Negozio di alimentari di quartiere con salumi, formaggi, pane e bevande.
+278|Tabaccheria
+279|Negozio con una T bianca su sfondo nero, dove si comprano biglietti del trasporto, francobolli e tabacco.
+280|La lunga strada dritta che taglia in due il centro storico.
+281|Chiama il 112 per qualsiasi emergenza, o il 118 per un'ambulanza. Se sei un turista dell'Unione Europea, porta la tessera sanitaria; gli altri, un'assicurazione di viaggio.
+282|D'estate bevi acqua spesso, metti il cappello ed evita di camminare a mezzogiorno: a Pompei e sul Vesuvio c'è poca ombra.
+283|Residenza dei re borbonici di fronte a Piazza del Plebiscito, con sale di rappresentanza, il teatro di corte e un grande scalone d'onore.
+284|Entra dalla piazza e guarda la facciata con le statue dei re di Napoli.
+285|Fortezza medievale accanto al porto, con torri rotonde e un arco trionfale rinascimentale; all'interno ospita un museo e la Cappella Palatina.
+286|La foto migliore è da Piazza Municipio, con il castello e il porto sullo sfondo.
+287|Castello su un isolotto collegato alla costa da un camminamento, con vista sul golfo e sul Vesuvio; è il castello più antico della città.
+288|Cammina sulle mura al tramonto e scendi al porto di Borgo Marinari.
+289|Fortezza a forma di stella sulla collina del Vomero, con terrazze panoramiche su tutta la città, il golfo e il Vesuvio.
+290|Si sale in funicolare o con l'ascensore del Vomero; porta una giacca se c'è vento.
+291|Galleria commerciale coperta di fine Ottocento, con cupola di ferro e vetro e un pavimento a mosaico con i segni zodiacali.
+292|Entra dall'ingresso di Via San Carlo e cerca il segno zodiacale sotto la cupola.
+293|Uno dei teatri d'opera più antichi d'Europa, con una sala di sei ordini di palchi in rosso e oro.
+294|Si può vedere con una visita guidata quando non c'è spettacolo; prenota dal sito ufficiale.
+295|Antico castello dei re normanni e poi palazzo di giustizia; ha un cortile e un grande salone storici.
+296|È un edificio di tribunali: guarda il cortile e la facciata da Porta Capuana.
+297|Porta rinascimentale dell'antica cinta muraria della città, fiancheggiata da due torri di pietra e marmo.
+298|È accanto al mercato della zona, con movimento tutto il giorno.
+299|Palazzo barocco su Via Toledo che ospita il museo d'arte di una banca, con una famosa tela di Caravaggio.
+300|È una visita breve di un'ora e si trova in pieno passeggio di Via Toledo.
+301|Villa neoclassica di una famiglia nobile, con museo delle carrozze e un giardino pubblico di fronte alla Villa Comunale.
+302|Il giardino ha ombra e panchine; è una buona pausa a Chiaia.
+303|Porta medievale delle mura con due torri, circondata da un mercato di strada di pesce e verdure molto animato.
+304|Ideale per vedere la vita di quartiere; fai attenzione alle tue cose tra la folla.
+305|Cattedrale di San Gennaro, con la cappella del tesoro del santo e una cripta barocca; ogni anno si attende il miracolo del sangue.
+306|L'ingresso alla navata è gratuito; la cappella del tesoro ha un biglietto a parte.
+307|san gennaro
+308|Cappella barocca con il Cristo velato, una scultura di marmo famosa per la delicatezza del velo.
+309|Prendi il biglietto in anticipo: posti limitati e molta richiesta.
+310|Chiesa con una facciata di pietra scolpita a punta di diamante che la rende inconfondibile, di fronte a una piazza con una colonna.
+311|All'interno ha affreschi e marmi molto ricchi; vestiti in modo rispettoso.
+312|Basilica gotica con un chiostro di maioliche dipinte a mano con scene rurali e un giardino di colonne.
+313|Il chiostro è a pagamento ed è uno dei luoghi più tranquilli del centro.
+314|Chiesa e convento accanto alla via dei presepi; il suo chiostro e la sua chiesa sono una pausa di calma in un quartiere molto movimentato.
+315|La via dei presepi si riempie a dicembre: vai presto.
+316|Chiesa gotica sotto la quale si trovano gli scavi di una strada e di un mercato romano e greco; si scende per una scala.
+317|Si abbina a un museo; gli scavi sono una buona idea per i giorni di pioggia.
+318|Basilica gotica su una piazza con obelisco, con tombe di re e la cella di San Tommaso d'Aquino.
+319|La piazza è un buon punto d'incontro del centro ed è circondata da bar.
+320|Chiesa neoclassica con una cupola e un colonnato semicircolare ispirati al Pantheon, di fronte al Palazzo Reale.
+321|Il colonnato incornicia Piazza del Plebiscito: si vede meglio dal centro.
+322|Chiesa dei carmelitani, con un alto campanile e un crocifisso molto venerato, vicino alla zona del porto e della stazione.
+323|Il chiostro vicino è poco conosciuto e silenzioso.
+324|Visita guidata al sottosuolo della città, tra antiche cisterne greche e romane, tunnel e rifugi di guerra.
+325|Porta una giacca: sotto fa fresco tutto l'anno e il percorso passa per passaggi stretti.
+326|tunnel
+327|Tunnel costruito dai re borbonici come via di fuga, usato poi come rifugio antiaereo e deposito.
+328|Si visita con guida; ci sono vari percorsi di diversa difficoltà.
+329|Catacombe paleocristiane con affreschi e tombe di vescovi, in un quartiere collinare accanto al museo di Capodimonte.
+330|Si visitano con guida; si abbinano bene a Capodimonte.
+331|Catacombe sotto la basilica della Sanità, con tombe e un ossario dove i teschi dei nobili erano esposti sulle pareti.
+332|Si visita insieme alla chiesa di Santa Maria della Sanità.
+333|Sanità
+334|Antica cava di tufo trasformata in ossario, con migliaia di teschi accatastati che venivano venerati nel quartiere.
+335|L'ingresso di solito è gratuito; è molto impressionante, visitalo con rispetto.
+336|Resti di un teatro romano nascosti tra le case del centro storico; oggi si vede parte delle gradinate all'interno di un edificio.
+337|Si visita su prenotazione e di solito con piccoli gruppi.
+338|Uno dei musei di archeologia più importanti del mondo, con mosaici, statue e oggetti di Pompei ed Ercolano.
+339|Prendi il biglietto sul sito ufficiale; se vai a Pompei, visitalo prima.
+340|Antico palazzo reale su una collina, trasformato in un grande museo di pittura, circondato da un immenso parco.
+341|Il bosco è gratuito e va bene per passeggiare anche se non entri nel museo.
+342|Antico monastero sul Vomero con chiostri, chiesa barocca, un museo della città e un'ampia vista sul golfo.
+343|Scendi a piedi per la scalinata fino al centro, se te la senti: ci sono viste per tutto il percorso.
+344|Museo d'arte contemporanea in un palazzo del centro, con installazioni di artisti della regione e di altri luoghi.
+345|Di solito ci sono mostre temporanee; guarda il programma prima.
+346|Museo all'interno della Villa Floridiana, con porcellane, avori e ceramiche d'Europa e d'Oriente.
+347|Il parco della villa è gratuito e ha vista sul mare.
+348|Palazzo rinascimentale con una collezione di armi, ceramiche e dipinti riunita da un principe collezionista.
+349|È un museo piccolo e quasi senza gente.
+350|collezione
+351|Museo accanto alla cattedrale con gioielli, busti e oggetti preziosi che re e papi hanno donato al santo patrono della città.
+352|Il biglietto è separato da quello della cattedrale: si abbinano in un'unica passeggiata.
+353|Museo ferroviario nelle ex officine di locomotive, con le prime macchine a vapore e i treni di lusso storici.
+354|Ci si arriva in treno locale da Napoli; va bene per andare con i bambini.
+355|Grande piazza semicircolare tra il Palazzo Reale e la chiesa di San Francesco di Paola; è pedonale ed è il centro della vita pubblica.
+356|Di notte si illumina e c'è poca gente: una bella foto senza folla.
+357|Parco pubblico sul mare, con fontane, alberi, chioschi e l'acquario più antico d'Europa.
+358|È un buon posto per riposare dalle strade del centro.
+359|Piccolo porto di pescatori ai piedi del Castel dell'Ovo, con ristoranti di pesce e vista sul golfo.
+360|È una passeggiata breve e molto fotogenica, soprattutto al tramonto.
+361|Parco in alto a Posillipo con vista sul golfo e sulle isole, accanto a un monumento attribuito alla tomba del poeta.
+362|Ci si arriva in funicolare fino a Mergellina o in bus; la vista è aperta e senza edifici.
+363|Collina del primo insediamento greco di Napoli, con un belvedere e un ascensore panoramico a ingresso gratuito.
+364|L'ascensore si prende da Via Santa Lucia ed è molto comodo.
+365|Enorme parco dei re borbonici con alberi centenari, sentieri e viste sul Vesuvio.
+366|È ideale per correre, andare in bicicletta o fare un picnic.
+367|Piazza circondata da bar e librerie dove si vedono, su un lato, i resti delle mura greche dell'antica Neapolis.
+368|Di notte si riempie di giovani; di giorno è tranquilla.
+369|Lunga strada dritta che taglia in due il centro storico, con chiese, botteghe, bar e venditori.
+370|Percorrila tutta, da Santa Chiara fino alla zona della stazione; è la passeggiata migliore per sentire la città.
+371|Strada stretta con botteghe che fabbricano statuine del presepe e personaggi dell'attualità tutto l'anno.
+372|È molto affollata: fai attenzione al portafoglio e vai presto.
+373|Orto botanico universitario fondato nell'Ottocento, con serre, palme e piante di tutto il mondo.
+374|Ci sono panchine e ombra; è un posto tranquillo per riposare.
+375|Pizzeria storica del centro, con solo due pizze nel menu, marinara e margherita, e fila all'ingresso.
+376|Si aspetta in piedi in strada; prendi il numero e non allontanarti troppo.
+377|Pizzeria di quartiere con una lunga storia, conosciuta per la pizza fritta e le sue pizze classiche nel forno a legna.
+378|È a Materdei, un po' lontana dal centro; ideale per andarci con calma.
+379|Pizzeria che dice di aver inventato la pizza margherita in onore di una regina; è in centro, vicino a Toledo.
+380|La pizza si mangia con coltello e forchetta, come chiederebbero i napoletani.
+381|Pizzeria di Via dei Tribunali, con una famiglia di pizzaioli molto conosciuti e file molto lunghe.
+382|Arriva prima dell'ora di punta e aspetta alla porta; la famiglia ha più di un locale.
+383|Pizzeria storica di via dei Tribunali, nota per la pizza fritta, la fritta, che si mangia per strada.
+384|Ordina una pizza fritta da portare via e fai un giro per il quartiere.
+385|Pizzeria con grande sala e una lunga storia, di fronte alla stazione e nota per l'impasto morbido e alto.
+386|Va bene se arrivi affamato dalla stazione.
+387|Pizzeria moderna a Chiaia, con ingredienti del territorio e vista sulla Villa Comunale.
+388|Ha tavoli all'aperto quando il tempo è bello.
+389|Pizzeria di una famiglia di pizzaioli a Chiaia, con un menu più lungo rispetto alle classiche.
+390|Si riempie di gente del quartiere; prenota se vai in gruppo.
+391|Pizzeria storica del centro, con un lungo menu di pizze e piatti della cucina napoletana.
+392|È comoda per i gruppi e non c'è molta coda.
+393|Pizza fritta e cibo di strada
+394|Fritti napoletani serviti in un cono di carta: crocchette, pasta fritta, calamari e verdure.
+395|Si mangia in piedi, caldo; è una merenda ideale in centro.
+396|Chiosco di pizza fritta ripiena e calzone al volo, vicinissimo a piazza del Plebiscito.
+397|Si può prendere da portare via e mangiare in piazza.
+398|pizza fritta
+399|Toledo
+400|Locale di pizza fritta ripiena di ricotta, salumi e verdure, vicino alla stazione.
+401|Un'opzione veloce ed economica per chi ha fretta.
+402|Friggitoria di quartiere al Vomero, con fritti napoletani e crocchette da portare via.
+403|Ordina un cuoppo misto per assaggiare un po' di tutto.
+404|Chiosco di fritti su via Toledo, con pasta fritta, crocchette e piccole pizze fritte.
+405|È una sosta veloce durante lo shopping.
+406|Trattorie napoletane
+407|Trattoria semplice vicino al porto, con pasta, pesce e piatti casalinghi del giorno.
+408|Ha tavoli in strada e molta gente del posto.
+409|Trattoria nascosta in un vicolo dei Quartieri Spagnoli, con cucina napoletana casalinga.
+410|Ordina il piatto del giorno e dividi le porzioni.
+411|Quartieri
+412|Trattoria di quartiere in via dei Tribunali, con paste e piatti tradizionali a prezzo moderato.
+413|Le porzioni sono abbondanti; ordinane una per due se non hai molta fame.
+414|Tribunali
+415|Locale specializzato nel ragù napoletano, il sugo di carne cotto per molte ore, servito con la pasta.
+416|C'è anche una versione da asporto in un'altra via del centro.
+417|ragù
+418|Osteria di cucina regionale con piatti di pasta fatta in casa, a pochi passi dall'università.
+419|La sera si lavora su prenotazione.
+420|Trattoria di via Santa Brigida, vicino al Castel Nuovo, con piatti napoletani e pizza.
+421|È un'opzione comoda per pranzare vicino al porto.
+422|Enotrattoria che unisce cucina di pesce e piatti italiani, in una zona a nord del centro.
+423|Ci sono tavoli all'aperto e vini della regione.
+424|Ristorante di pesce e baccalà, vicino a piazza Dante, con cucina marinara.
+425|Ordina il baccalà, che è la specialità della casa.
+426|Taverna di cucina regionale italiana e pizza, sulla strada per Capodimonte.
+427|Capodimonte
+428|Ristoranti di pesce e d'autore
+429|Ristorante di fronte al porto di Borgo Marinari, con cucina di pesce e frutti di mare e terrazza con vista.
+430|Prenota in anticipo un tavolo in terrazza.
+431|Ristorante di pesce con tavoli sull'acqua, nel piccolo porto di pescatori.
+432|La vista sulla baia è l'attrazione principale.
+433|Ristorante sul Lungomare con paste e pesce fresco, di fronte al castello.
+434|Per una cena con vista; conviene prenotare.
+435|Lungomare
+436|Ristorante di alta cucina in un palazzo del centro storico, con una cucina creativa a base di prodotti del territorio.
+437|È una cena speciale: prenota per tempo e chiedi del menu degustazione.
+438|Ristorante con terrazza panoramica in un hotel del centro, con vista sui tetti e sulla baia.
+439|Si prenota in anticipo per cenare con vista.
+440|Hostaria di cucina napoletana con piatti di pesce, in un vicolo del centro storico.
+441|Un posto tranquillo per una cena senza fretta.
+442|Locale con pesce fresco cucinato al momento, nelle strade dietro Toledo.
+443|Chiedi il pesce del giorno, in base a ciò che è arrivato.
+444|Ristorante di cucina italiana moderna accanto alla Galleria Umberto I, a pochi passi dall'opera.
+445|Una buona opzione prima o dopo uno spettacolo al San Carlo.
+446|Caffè storico dei primi del Novecento con sale decorate, accanto a piazza del Plebiscito, famoso per i suoi pasticcini.
+447|Prendi il caffè al banco, costa molto meno che ai tavoli.
+448|Pasticceria classica di Napoli, nota per il ministeriale, un cioccolatino, e per la sfogliatella.
+449|Assaggia il babà e portati via una scatola di dolci.
+450|babà
+451|Pasticceria accanto alla stazione, famosa per le sfogliatelle calde, sfoglie ripiene di ricotta.
+452|Si mangiano calde e appena fatte, ideali per una colazione appena arrivati.
+453|Pasticceria della Sanità, inventrice del fiocco di neve, un panino dolce ripieno di crema.
+454|Si trova in un quartiere popolare, vicino alle catacombe.
+455|fiocco di neve
+456|Bar da caffè con un espresso cremoso e molto dolce, servito in pochi secondi e in piedi.
+457|È un caffè corto e veloce; ideale per una pausa.
+458|Pasticceria a Chiaia con torte, pasticcini e la famosa torta caprese.
+459|Assaggia la caprese al cioccolato e mandorle.
+460|Gelateria al Vomero con gelati artigianali e coppe con panna.
+461|Un bel modo per concludere una passeggiata nel quartiere.
+462|Gelateria in piazza Trieste e Trento, a pochi passi dal Gambrinus e dal Palazzo Reale.
+463|Una pausa dolce ai piedi del Palazzo Reale.
+464|Gelateria storica di via Toledo, con gelati artigianali e specialità di pasticceria.
+465|Prendi un cono per passeggiare lungo via Toledo.
+466|Ristorante asiatico vicino al porto, con sushi e cucina cinese e giapponese.
+467|Un'alternativa per quando vuoi cambiare sapori.
+468|Churrascaria brasiliana al Vomero, con tagli di carne serviti in stile rodízio.
+469|Una buona tappa per gli argentini che hanno nostalgia dell'asado.
+470|Locale di tacos messicani da asporto, nel centro della città.
+471|Un pasto veloce e piccante tra una pizza e l'altra.
+472|Hamburgeria in piazza del Nilo, nel pieno centro storico, con carne del territorio.
+473|È vicino a Spaccanapoli ed è buona per mangiare qualcosa al volo.
+474|Locale di pasta fresca da asporto, a pochi passi dal porto, con porzioni e sughi del giorno.
+475|Ideale per mangiare in fretta prima di prendere una barca.
+476|Cibo casual
+477|Locale di toast e panini veloci in piazza Municipio, vicino al porto.
+478|Una sosta veloce prima di prendere la barca.
+479|Chiosco di cibo di strada napoletano nel mercato di Pignasecca, con trippa e altri piatti tradizionali di interiora.
+480|È un sapore molto locale, non per tutti i palati.
+481|Locale specializzato in mozzarella di bufala, con taglieri e piatti freddi e caldi in una via pedonale di Chiaia.
+482|Un buon posto per una cena leggera con un bicchiere di vino.
+483|Locale di latticini e piatti leggeri con mozzarella, in una via pedonale di Chiaia.
+484|Va bene per un pranzo leggero.
+485|latticini
+486|Bar e musica
+487|Bar con una piccola vetrina di reperti archeologici, in una via di librerie e bar del centro.
+488|È un buon inizio di serata nel centro storico.
+489|Bar di drink vicino all'università, con un bancone ampio e tavoli sulla strada.
+490|Di solito è pieno di studenti e giovani.
+491|Bar di birre e distillati in una via pedonale di Chiaia, con un'ampia selezione di birre artigianali.
+492|È uno dei posti da cui iniziare la serata a Chiaia.
+493|Caffè e libreria storica in piazza Bellini, con tavoli all'aperto e una programmazione culturale.
+494|Un posto dove bere qualcosa e leggere.
+495|Bar di spritz nei Quartieri Spagnoli, con tavoli in una via stretta e musica tranquilla.
+496|È un buon posto per iniziare la serata con un aperitivo.
+497|Bar di aperitivi in una via dei Quartieri Spagnoli, con spritz e taglieri.
+498|Spiaggia urbana con bar e musica accanto al Lungomare, aperta di giorno e al tramonto in estate.
+499|Si entra dal lungomare; in estate si riempie di giovani.
+500|Spiaggia con bar e discoteca estiva, nella zona di Bagnoli, con musica e feste all'aperto.
+501|In estate è il posto per ballare in riva al mare; si arriva con la linea 2 o con la Cumana.
+502|Centro culturale autogestito in un ex convento, con concerti, teatro e incontri aperti.
+503|La programmazione è varia: guarda sui loro social cosa c'è quando vai.
+504|Passeggiata sul mare, pedonale di giorno e molto frequentata fino a tardi, con vista su Castel dell'Ovo e sul Vesuvio.
+505|Si cammina con tranquillità e di solito è pieno di gente del posto.
+506|Bar della zona di piazza Bellini, l'area dei bar e della vita notturna del centro storico.
+507|Si beve qualcosa in piedi o ai tavoli della piazza.
+508|Bellini
+509|Bar nella zona di piazza Bellini, dove i giovani si ritrovano per bere qualcosa prima di uscire.
+510|È un posto semplice da cui iniziare la serata.
+511|Bar di drink nella zona di piazza Bellini, con tavoli sulla strada.
+512|Ideale per una birra prima di cena.
+513|Metro dell'arte e funicolari
+514|Una delle stazioni della metropolitana più belle d'Europa, con un tunnel blu di mosaici e luci che simulano il mare.
+515|Scendi anche se non prendi la metro: si può vedere senza viaggiare, con un biglietto della metro.
+516|Stazione della metropolitana con opere d'arte contemporanea di artisti di vari paesi, a pochi passi dall'università.
+517|Si abbina bene a una passeggiata su Spaccanapoli.
+518|Stazione della linea 1 in piazza Dante, con opere d'arte e un design moderno sotto il centro storico.
+519|È in centro, vicino a piazza Bellini.
+520|Dante
+521|Funicolare che collega via Toledo al Vomero in pochi minuti, con vagoni di legno e vista sulla città.
+522|Usa lo stesso biglietto integrato della metro.
+523|Funicolare che sale da Chiaia al Vomero, un modo rapido per arrivare a Castel Sant'Elmo e al quartiere in alto.
+524|È la scelta migliore se vai a San Martino con scarpe comode.
+525|Funicolare che parte da Montesanto e sale al quartiere del Vomero, vicino alla Certosa e a Castel Sant'Elmo.
+526|Si combina con il treno Cumana, che parte dalla stessa stazione.
+527|Montesanto
+528|Agenzie e noleggi
+529|Agenzia del centro che organizza escursioni di un giorno a Pompei, Capri e sulla costiera amalfitana.
+530|Chiedi un preventivo via e-mail e confrontalo con l'andare per conto tuo.
+531|Pompei
+532|Agenzia di viaggi ed escursioni di Napoli, per tour guidati della città e della regione.
+533|Chiedi cosa include il prezzo, come i biglietti d'ingresso e i trasferimenti.
+534|Agenzia di viaggi vicino alla stazione, con escursioni di gruppo ai siti archeologici e alle isole.
+535|È un'opzione pratica se arrivi in treno.
+536|Agenzia di viaggi e biglietti con sede in centro, vicino a Corso Umberto.
+537|Utile per prenotare traghetti e trasferimenti.
+538|Agenzia di viaggi vicino alla zona del porto, con servizi di biglietteria ed escursioni.
+539|Chiedi dei battelli per le isole dal molo vicino.
+540|Noleggio di biciclette elettriche per girare il Lungomare e i quartieri in un giorno.
+541|Le strade hanno i sampietrini e molto traffico: usa le bici dove c'è la pista ciclabile.
+542|elettrica
+543|Ufficio di informazioni turistiche nel centro storico, vicino al Museo Archeologico, con mappe e consigli per la visita.
+544|Chiedi una mappa di carta e informati sulle visite guidate.
+545|Agenzia di viaggi del centro con escursioni e biglietti marittimi per le isole del golfo.
+546|Controlla gli orari dei battelli prima di partire.
+547|Principale imbarco di battelli e aliscafi per Capri, Ischia, Procida e Sorrento, accanto al Castel Nuovo.
+548|Compra il biglietto alle biglietterie ufficiali e arriva con anticipo.
+549|Città romana sepolta dall'eruzione del Vesuvio del 79 d.C., con strade, case, teatri e affreschi molto ben conservati.
+550|Si arriva in treno Circumvesuviana fino a Pompei Scavi; porta acqua e un cappello.
+551|Vesuvio
+552|Città romana anch'essa sepolta dal Vesuvio, più piccola di Pompei ma con case, mosaici e legni molto ben conservati.
+553|Si arriva in Circumvesuviana (stazione Ercolano Scavi) e si visita in una mattina.
+554|Complesso di terme e ville romane in riva al mare nei Campi Flegrei, con mosaici e sale con vista sulla baia.
+555|Si arriva in treno Cumana da Montesanto.
+556|Campi Flegrei
+557|Anfiteatro romano molto ben conservato, con sotterranei visibili per intero; uno dei più grandi d'Italia.
+558|È a pochi passi dalla stazione di Pozzuoli.
+559|Pozzuoli
+560|Prima colonia greca d'Italia, con un'acropoli e l'antro attribuito alla sibilla cumana.
+561|È un posto tranquillo e con pochi turisti.
+562|Cratere vulcanico dormiente con fumarole di vapore e fango bollente, a pochi chilometri da Napoli.
+563|Segui i sentieri segnalati: il suolo è caldo.
+564|cratere
+565|Tre templi greci molto ben conservati in una pianura a sud di Salerno, accanto a un museo.
+566|È a un paio d'ore da Napoli in treno; conviene partire presto.
+567|Salerno
+568|Isole, costa e parchi
+569|Vulcano attivo sul golfo, con un sentiero che sale fino al bordo del cratere e una vista su tutta la baia.
+570|Porta scarpe chiuse e qualcosa di caldo: in alto c'è vento e fa fresco.
+571|Isola di scogliere e vicoli sul mare, con la piazza della Piazzetta, la Grotta Azzurra e giardini con vista.
+572|Arriva presto in barca e torna prima dell'ultima, che non aspetta.
+573|Grotta Azzurra
+574|Paese nella parte alta dell'isola di Capri, con Villa San Michele e una seggiovia per il Monte Solaro.
+575|Sali in autobus da Capri e scendi a piedi se te la senti.
+576|Isola vulcanica con acque termali e giardini, e un castello aragonese su un isolotto collegato al paese.
+577|È l'isola più grande del golfo; conviene prendere un autobus o noleggiare uno scooter.
+578|Isola piccola e colorata, con un porto di pescatori dalle case color pastello e strade tranquille.
+579|È l'isola più tranquilla del golfo; si gira a piedi in un giorno.
+580|Paese della costiera amalfitana costruito su una scogliera, con case colorate, scalinate e una spiaggia di ciottoli.
+581|Gli autobus lungo la costa sono pieni d'estate: prenota con anticipo.
+582|Città della costiera amalfitana con una cattedrale dalla scalinata monumentale e un chiostro del XIII secolo sulla piazza principale.
+583|La salita alla cattedrale è ripida; abbinala a una passeggiata al porto.
+584|Paese in alto sulla costiera amalfitana con giardini panoramici e una villa medievale con una torre.
+585|Ci si arriva in autobus da Amalfi e si visita in mezza giornata.
+586|Città su una scogliera di fronte al golfo, con vicoli, limoncello e belvedere; capolinea della linea Circumvesuviana.
+587|È il punto di partenza per Capri e la costiera amalfitana.
+588|Palazzo reale barocco con sale enormi e un giardino di fontane e cascate lungo oltre tre chilometri; è stato set di film.
+589|Ci si arriva in treno da Napoli; il parco è molto grande, si possono noleggiare biciclette.
+590|Area marina protetta di fronte a Posillipo, con rovine romane sott'acqua e due piccoli isolotti.
+591|Si visita in barca con il fondo di vetro o facendo snorkeling.
+592|Tunnel romano scavato nella roccia che collegava Posillipo con la costa, con un'apertura sul mare.
+593|Si visita con una guida; informati su quando ci sono le visite.
+594|Posillipo
+595|Ostello vicino al porto, con camere condivise e private e un'atmosfera molto da zaino in spalla.
+596|È a pochi passi dalle barche per le isole.
+597|Ostello in centro città, con camere condivise e cucina per gli ospiti.
+598|È un posto semplice ed economico.
+599|Ostello vicino alla stazione Centrale, utile per arrivi e partenze in treno.
+600|La zona della stazione è movimentata di notte: arriva presto.
+601|Ostello dall'atmosfera giovane e con attività per gli ospiti, nel centro storico.
+602|Chiedi del rumore della strada prima di prenotare.
+603|Ostello in centro con arredamento artistico e camere condivise.
+604|È vicino a Spaccanapoli.
+605|Ostelli e B&B
+606|Piccola pensione in centro, con camere semplici e colazione spesso inclusa.
+607|Si prenota via e-mail o tramite piattaforma; chiedi dell'arrivo tardivo.
+608|B&B su via Toledo, vicino alla metropolitana e ai Quartieri Spagnoli.
+609|Il rumore della strada fa parte dell'esperienza.
+610|B&B accanto al teatro dell'opera e alla Galleria Umberto I, in centro.
+611|È una posizione eccellente per girare a piedi.
+612|B&B con l'atmosfera di una residenza storica, vicino a piazza Dante.
+613|La zona è rumorosa di notte ma molto comoda.
+614|B&B sulla via del Duomo, nel cuore del centro storico.
+615|Chiedi se l'ascensore arriva al tuo piano.
+616|Hotel a 2 e 3 stelle
+617|Hotel semplice di fronte alla stazione Centrale, utile per viaggi brevi e arrivi tardivi.
+618|La piazza della stazione è movimentata di notte; chiedi una camera interna.
+619|Hotel di prezzo moderato in via Mezzocannone, vicino a piazza San Domenico Maggiore e all'università.
+620|È a pochi passi da Spaccanapoli e dalle zone dei bar.
+621|Hotel in stile moderno con arredi di design, su piazza Bellini, in pieno centro.
+622|Di notte la piazza è animata; meglio avere i tappi per le orecchie.
+623|Hotel ospitato in un palazzo storico di Spaccanapoli, accanto al Duomo.
+624|Si trova in un vicolo pedonale; arrivare in taxi con le valigie è complicato.
+625|Hotel di charme in un palazzo del Settecento, a pochi passi da Santa Chiara.
+626|Le camere hanno affreschi originali; chiedine una interna per dormire meglio.
+627|Piccolo hotel elegante vicino alla basilica di Santa Chiara.
+628|È un buon posto per girare Spaccanapoli a piedi.
+629|Santa Chiara
+630|Hotel nella zona del Duomo, a pochi passi da Via Tribunali.
+631|Si trova su una strada molto frequentata; il rumore notturno è comune.
+632|Hotel moderno su via Toledo, vicino alla metropolitana e a piazza del Plebiscito.
+633|Una buona base per andare a piedi al Palazzo Reale e ai castelli.
+634|Hotel di fronte alla stazione centrale, utile se parti con un treno la mattina presto.
+635|La piazza è movimentata; arriva di giorno.
+636|Hotel classico sul Lungomare, con vista sul Vesuvio e su Castel dell'Ovo, che ha ospitato molti artisti.
+637|La terrazza del ristorante ha una bella vista; vale la pena anche se non alloggi qui.
+638|Hotel di lusso di fronte al castello di Borgo Marinari, con camere vista baia.
+639|Hotel storico sulla collina di Chiaia, con terrazza panoramica e vista sul golfo.
+640|Ci si arriva in taxi o in funicolare; è una buona base per chi preferisce la calma.
+641|Hotel di lusso sul mare sul Lungomare, a pochi passi dal castello.
+642|Molte camere affacciano sulla baia.
+643|Hotel di una catena internazionale in un edificio storico di Chiaia, con vista sulla città.
+644|Conviene chiedere se c'è una tariffa con colazione.
+645|Piccolo hotel con giardino e piscina nascosti dietro un portone del centro storico, accanto a piazza Bellini.
+646|È uno dei pochi posti del centro con un giardino.
+647|Hotel boutique in un palazzo del centro storico, con poche camere e arredi curati.
+648|Si arriva in taxi fino alla piazza; il resto è a piedi.
+649|Hotel vicino alla cappella Sansevero, in una strada del centro storico.
+650|Il giovedì e nei fine settimana la strada si riempie di gente la sera.
+651|Sansevero
+652|Mercato di strada di frutta, verdura, pesce e cibo di strada, uno dei più antichi e vivaci della città.
+653|Prova la pizza fritta o la trippa alle bancarelle all'ingresso.
+654|Mercato di pesce, verdura e cibo di strada intorno all'antica porta della città.
+655|Attento al portafoglio: è un mercato molto affollato.
+656|Mercato di quartiere al Vomero, con banchi di verdura, pesce e prodotti regionali.
+657|È più tranquillo e più locale di quelli del centro.
+658|Laboratorio e negozio di statuine del presepe e quadri, sulla strada di Spaccanapoli.
+659|I prezzi dipendono dalla dimensione e dal dettaglio; chiedi prima di comprare.
+660|Negozio di statuine del presepe e artigianato, nella strada dei presepi.
+661|Compra nei laboratori: si vede come vengono fatti i pezzi.
+662|Negozio di statue e oggetti religiosi del centro, con figure di santi e di presepe.
+663|Negozio di souvenir su via Toledo, con calamite, magliette e oggetti di Napoli.
+664|È più cara delle bancarelle del mercato: confronta.
+665|Negozio di souvenir della squadra di calcio e della città, nella strada che sale verso Toledo.
+666|Ci sono maglie della squadra di calcio e sciarpe azzurre.
+667|Dolci e panetterie
+668|Panetteria con tarallucci e taralli, biscotti salati napoletani con le mandorle, ideali da portare via.
+669|I taralli sono uno spuntino tipico e leggero per la valigia.
+670|Panetteria in via Chiaia con pane e assaggi dolci e salati della regione.
+671|Una buona tappa per una colazione veloce.
+672|Panetteria tradizionale nella strada del mercato di Pignasecca, con pane, pizza al taglio e fritti.
+673|Chiedi la pizza al taglio calda.
+674|Pignasecca
+675|Negozio di dolci e torroni in una strada accanto al teatro San Carlo.
+676|Porta a casa del torrone da regalare.
+677|torrone
+678|La grande strada pedonale dello shopping della città, con negozi di moda, calzature e catene internazionali.
+679|Nei fine settimana si riempie; attenzione alle borse.
+680|Strada commerciale di Chiaia con negozi di moda italiana, accessori e gioiellerie.
+681|Passa dal Gambrinus per un caffè dopo lo shopping.
+682|Strada elegante di Chiaia con boutique di marchi italiani e internazionali, gallerie d'arte e antiquari.
+683|È più una passeggiata tra le vetrine che un giro di acquisti.
+684|Negozio di moda maschile e femminile napoletana su via Toledo, con abiti di sartoria.
+685|La sartoria napoletana è famosa: chiedi di camicie e giacche.
+686|Negozio di abbigliamento e calzature sportive al Vomero, un'opzione pratica se ti serve qualcosa per camminare.
+687|Serve se hai dimenticato le scarpe comode.
+688|Alimentari di quartiere con salumi, formaggi, pane e bevande; è il negozio di alimentari tradizionale napoletano.
+689|Chiedi un panino preparato al momento.
+690|Alimentari dei Quartieri Spagnoli, con cibo pronto, bevande e articoli di base.
+691|Utile per comprare acqua e qualcosa da sgranocchiare.
+692|Minimarket aperto fino a tardi nei Quartieri Spagnoli, con bevande, snack e prodotti di uso quotidiano.
+693|È un'opzione quando i supermercati chiudono.
+694|Minimarket vicino a piazza Municipio con bevande, snack e articoli di base.
+695|Utile vicino al porto.
+696|Municipio
+697|Minimarket a Chiaia con prodotti di uso quotidiano, bevande e snack.
+698|È vicino alla Villa Comunale.
+699|Edicola di giornali e riviste, che vende anche schede telefoniche, biglietti dei trasporti e souvenir.
+700|I biglietti dei mezzi pubblici si comprano anche nelle tabaccherie.
+701|Negozio di alimentari di quartiere con prodotti alimentari e bevande in una strada dei Quartieri Spagnoli.
+702|Utile per comprare acqua e qualcosa per la giornata.
+703|Supermercato in centro, a pochi passi da piazza Municipio e da Toledo.
+704|È utile per preparare un picnic.
+705|Supermercato a prezzi bassi vicino a Toledo.
+706|Un'opzione economica per comprare da mangiare.
+707|Supermercato in centro, con panetteria, salumi e bevande.
+708|Ci sono carrelli e buste.
+709|Supermercato in centro della catena Sole 365, vicino al Castel Nuovo.
+710|Va bene per comprare acqua e snack prima delle barche.
+711|Supermercato vicino alla stazione Centrale, con una buona varietà di prodotti locali.
+712|Utile se alloggi vicino alla stazione.
+713|Supermercato della catena Carrefour al Vomero, con prodotti freschi e confezioni multiple.
+714|Va bene se alloggi nella zona alta.
+715|Supermercato della catena Decò vicino all'università, con prezzi moderati.
+716|Una buona opzione se sei vicino al centro storico.
+717|Stadio del club calcistico della città, nel quartiere di Fuorigrotta, con un'atmosfera appassionata nei giorni di partita.
+718|Le partite fanno il tutto esaurito: compra i biglietti in anticipo e arriva in metropolitana.
+719|Enorme murale dell'idolo locale nei Quartieri Spagnoli, meta di pellegrinaggio per i tifosi.
+720|È gratis e si trova in una strada di quartiere: vai, lo vedi e prosegui.
+721|Murale dedicato all'idolo del calcio in un quartiere popolare, vicino alla Sanità.
+722|Si abbina bene alla visita al Cimitero delle Fontanelle.
+723|Circolo nautico storico di Posillipo, con piscina e attività di canottaggio e pallanuoto.
+724|Aperto ai soci e ai visitatori con invito: informati prima.
+725|Circolo di tennis con campi in terra battuta, sopra la Villa Comunale.
+726|Si può giocare se prenoti con un socio o con il circolo.
+727|Centro sportivo con palestra e piscina nella zona del Vomero.
+728|Ci sono ingressi giornalieri per i visitatori.
+729|Mare e aria aperta
+730|Passeggiata sul mare, pedonale nei fine settimana, ideale per correre o andare in bici con vista sul Vesuvio.
+731|La strada è in parte pedonale e si riempie al tramonto.
+732|Piccola spiaggia rocciosa sulla costa di Posillipo, con bagni di mare e vista sulla baia.
+733|Porta scarpe da scoglio, la spiaggia è di sassi.
+734|Circolo velico della Lega Navale Italiana, nel porto di Molosiglio, con corsi e uscite in barca.
+735|Contattali per lezioni o noleggi brevi.
+736|Circolo ippico in centro, con lezioni e passeggiate a cavallo.
+737|Serve la prenotazione e un'esperienza precedente.
+738|Acquario storico dentro la Villa Comunale, il più antico d'Europa, con specie del golfo di Napoli.
+739|È piccolo e si visita in fretta; ideale con i bambini.
+740|Teatro dell'Ottocento nel centro storico, con una grande sala e una programmazione di teatro e musica.
+741|Guarda il cartellone e compra in anticipo.
+742|Teatro di via Toledo con commedia, musica e spettacoli popolari.
+743|Funziona con spettacoli serali e nei fine settimana.
+744|Teatro storico di Chiaia, uno dei più antichi della città, con opere di teatro napoletano.
+745|Le opere sono di solito in italiano e dialetto.
+746|Teatro stabile della città, accanto a piazza Municipio, con opere classiche e contemporanee.
+747|Si compra online o alla biglietteria del teatro.
+748|Cinema a più sale vicino a Spaccanapoli, con film d'autore e anteprime.
+749|A volte hanno la versione originale con i sottotitoli.
+750|Museo del corallo lavorato e dei cammei, dentro una gioielleria storica del centro.
+751|È una visita breve che si abbina a una passeggiata al porto.
+752|Piccolo museo e laboratorio dove si riparano bambole antiche, una curiosità del centro storico.
+753|È piccolo e molto particolare, a pochi passi da Spaccanapoli.
+754|bambole
+755|Parco pubblico sulla collina del Vomero, con alberi, sentieri e un belvedere sulla baia.
+756|È un posto tranquillo per riposare e fare un picnic.
+757|Giardino accanto al porto, con vista sul Castel Nuovo e sul mare, un buon posto per riposare.
+758|Ci sono panchine e poca gente; un buon riposo prima delle barche.
+759|Parco pubblico di quartiere a nord del centro, con aree giochi e sentieri panoramici.
+760|È un parco dei residenti, tranquillo e senza turisti.
+761|Museo universitario con pezzi anatomici e una collezione storica di scienze mediche.
+762|È una visita per curiosi; non adatta ai più impressionabili.
+763|Shopping e mercati
+764|Centro storico
+765|Elegante e per lo shopping
+766|Dintorni ed escursioni
+767|Fuori città
+768|L'essenziale se hai una sola giornata.
+769|Giorno 1 · mattina
+770|Giorno 1 · mezzogiorno
+771|Giorno 1 · pomeriggio
+772|Giorno 2 · mattina
+773|Giorno 2 · pomeriggio
+774|Giorno 2 · sera
+775|Giorno 3 · mattina
+776|Giorno 3 · pomeriggio
+777|Giorno 3 · tramonto
+778|Passeggiate, piazze ed edifici senza pagare l'ingresso.
+779|Con i bambini o con la pioggia
+780|Aeroporto
+781|Taxi
+782|Treni e autobus a lunga percorrenza
+783|Autobus
+784|Battelli
+785|Metro
+786|Autobus e tram
+787|Emergenze (polizia, ambulanza, vigili del fuoco)
+788|Ambulanza
+789|Scippi
+790|Traffico
+791|Stipula un'assicurazione sanitaria per viaggiatori; i cittadini dell'Unione Europea possono usare la tessera sanitaria europea.
+792|Con queste precauzioni, la maggior parte delle visite si svolge senza problemi.
+793|Bancomat e cambio
+794|Ci sono bancomat in tutto il centro. Se ti chiedono se pagare in euro o nella tua valuta, scegli di pagare in euro. Evita di cambiare denaro per strada.
+795|IVA
+796|I viaggiatori di fuori dall'Unione Europea possono chiedere il rimborso dell'IVA sugli acquisti importanti, con il modulo del negozio e la pratica in aeroporto.
+797|Orari e pasti
+798|Pranzo e cena
+799|Caffè
+800|Primavera
+801|Estate
+802|Autunno
+803|Inverno
+804|C'è il wifi negli hotel, nei bar e all'ufficio turistico. Con la SIM di un altro operatore dell'Unione Europea il roaming si usa senza costi aggiuntivi.
+805|Informazioni turistiche
+806|Biglietti d’ingresso
+807|Pizza
+808|Chiese
+809|Es.: ITA Airways, Iberia, Ryanair…
+810|Sito ufficiale dell'aeroporto
+811|Sito ufficiale di Trenitalia
+812|SIM prepagata, si attiva alle macchinette nei negozi
+813|In Italia, per attivare una SIM chiedono il passaporto.
+814|Molti bar e musei hanno il Wi-Fi gratuito.
+815|Con la carta puoi pagare quasi tutto, anche contactless.
+816|Preleva agli sportelli delle banche (Bancomat): gli sportelli isolati nelle zone turistiche costano di più.
+817|Se lo sportello o il POS ti propone l'addebito nella tua valuta, scegli di pagare in euro.
+818|Maggiore
+819|Locauto
+820|Hertz
+821|Avis
+822|Europcar
+823|Sixt
+824|Se la tua patente non è dell'Unione Europea, in Italia devi avere anche il permesso internazionale di guida o una traduzione ufficiale.
+825|Le autostrade sono a pedaggio: si paga all'uscita, con carta o in contanti.
+826|Percorsi in metro, autobus e tram, con orari in tempo reale.
+827|it.ud.microtek.ITTaxi
+828|Taxi e auto con conducente, con prezzo stimato.
+829|Taxi e auto con conducente. Vedi il prezzo prima di ordinare.
+830|Treni veloci e regionali in tutta Italia: orari, biglietti e ritardi.
+831|Treni veloci per le grandi città italiane: orari e biglietti.
+832|Per mangiare
+833|Prenotazioni al ristorante, a volte con sconto.
+834|Cibo a domicilio.
+835|Per tradurre
+836|Per parlare con chi non parla la tua lingua: traduce quello che dici, testi e cartelli con la fotocamera.
+837|Scioperi e manifestazioni nelle notizie del giorno.
+838|⭐ In evidenza questa settimana. Verifica sulla loro pagina prima di andare.
+839|Saluto entrando in qualsiasi negozio (il pomeriggio, "Buonasera")
+840|Al banco: è un espresso
+841|Pratiche e assistenza consolare.
+842|Messico · Consolato
+843|Uruguay · Consolato
+844|Bolivia · Consolato
+845|Le farmacie aperte, sulla mappa.
+846|Pasticceria
+847|Polizia
+848|Castelli e palazzi
+849|3 monumenti o palazzi
+850|Monumenti e palazzi
+851|Arte e memoria
+852|2 musei
+853|Luoghi in 4 quartieri diversi
+854|Passaporto valido e una copia sul cellulare
+855|Salvare i numeri di emergenza (112)
+856|Con i bambini e con il caldo
+857|Gite di un giorno
+858|Luglio e agosto
+859|Caldo intenso
+860|15 agosto
+861|25 aprile
+862|Giorno della Liberazione
+863|1º maggio
+864|Festa dei Lavoratori
+865|Festa nazionale.
+866|2 giugno
+867|Festa della Repubblica
+868|Parole che vedrai
+869|Coperto
+870|Si riconoscono da una croce verde; i turni di guardia sono indicati sulla porta di ognuna.
+871|La guida include solo luoghi che esistono e si possono visitare, tratti da guide di viaggio e mappe aperte.
+872|baia
+873|galleria
+874|cupola
+875|basilica
+876|gotico
+877|tunnel
+878|contemporaneo
+879|ceramica
+880|Piazze, parchi e belvedere
+881|classica
+882|stazione
+883|Buona sosta dopo il museo.
+884|locanda
+885|asiatica
+886|brasiliana
+887|veloce
+888|libreria
+889|La sera si riempie di giovani.
+890|informazioni
+891|Siti archeologici
+892|vulcano
+893|Ostelli e ostelli per giovani
+894|pratico
+895|Hotel di lusso
+896|Chiedi una camera vista mare.
+897|artigianato
+898|Chiedi un imballaggio per il viaggio.
+899|Moda e design
+900|sartoria
+901|alimentari
+902|Stadi e club
+903|Teatri e musei
+904|Parchi e divertimenti
+905|Pizza e bar
+906|Linea 6 della metropolitana
+907|Zona di Santa Chiara e Spaccanapoli
+908|Zona di Toledo
+909|Zona della stazione Centrale
+910|Zona del Vomero
+911|Porto di Napoli
+912|Capodichino, a circa cinque chilometri a nord del centro
+913|Centro storico, Pompei e la baia, a buon ritmo. Tocca ogni tappa per vedere i dettagli.
+914|Passeggiate, piazze ed edifici senza pagare l'ingresso. Tocca ogni tappa per vedere i dettagli.
+915|Piani al coperto o con giochi per i momenti difficili. Tocca ogni tappa per vedere i dettagli.

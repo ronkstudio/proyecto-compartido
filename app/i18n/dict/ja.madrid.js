@@ -31,7 +31,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Diverso y de moda": "多様でおしゃれ",
 "El corazón LGBTI de Madrid, con terrazas, tiendas de diseño, el Mercado de San Antón y mucha vida nocturna.": "マドリードのLGBTIの中心。テラス、デザインショップ、サン・アントン市場、にぎやかな夜。",
 "Céntrico y con mucho ambiente, sobre todo los fines de semana.": "中心部でにぎやか。特に週末。",
-"Elegante y de compras": "優雅でショッピング向き",
 "Calles anchas con edificios señoriales, las marcas de lujo de la calle Serrano y restaurantes de nivel.": "広い通りに風格ある建物、セラーノ通りの高級ブランド、上質なレストラン。",
 "Seguro y tranquilo; suele ser caro.": "安全で静か。たいてい高め。",
 "El Madrid de los madrileños": "地元っ子のマドリード",

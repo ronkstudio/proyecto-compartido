@@ -436,7 +436,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Está cerca del muelle.": "靠近码头。",
 "Hoteles y hosterías": "酒店和旅馆",
 "Hostería céntrica.": "市中心的旅馆。",
-"hostería": "旅馆",
 "Hostería en la zona oeste.": "西区的旅馆。",
 "Más tranquila; usá remís.": "更安静；请打车前往。",
 "Cerca de las agencias de navegación.": "靠近游船旅行社。",

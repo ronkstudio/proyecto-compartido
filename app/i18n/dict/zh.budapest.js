@@ -519,7 +519,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Mercado del barrio junto al metro Széll Kálmán.": "Széll Kálmán 地铁站旁的社区市场。",
 "Probá lángos en los puestos.": "尝尝摊位上的 lángos 炸饼。",
 "La porcelana pintada a mano más famosa de Hungría.": "匈牙利最著名的手绘瓷器。",
-"Pedí embalaje para el viaje.": "请店员做好旅行防护包装。",
 "Marca húngara de moda de diseño.": "匈牙利设计师时装品牌。",
 "Las colecciones cambian por temporada.": "系列按季节更换。",
 "Boutique de lujo sobre la avenida elegante.": "位于优雅大道上的奢侈品店。",

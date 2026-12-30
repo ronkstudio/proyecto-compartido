@@ -74,7 +74,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Las estaciones grandes como Châtelet tienen pasillos muy largos. Si vas cargado, buscá una combinación más simple.": "像夏特雷这样的大站通道很长。带着行李的话，选择更简单的换乘。",
 "Accesibilidad": "无障碍",
 "Muchas estaciones de metro tienen solo escaleras. La línea 14 y buena parte del RER tienen ascensores.": "很多地铁站只有楼梯。14号线和大部分RER车站有电梯。",
-"Buses y tranvías": "公交和有轨电车",
 "Cubren toda la ciudad y sirven para ver París desde la ventana. El boleto se valida al subir, en la maquinita junto al chofer.": "覆盖全城，可以透过车窗看巴黎。上车时在司机旁边的机器上验票。",
 "Cuando cierra el metro funcionan los buses nocturnos Noctilien (con la letra N). Varios salen de Châtelet y de las grandes estaciones.": "地铁停运后有夜间巴士Noctilien（以字母N开头），不少从夏特雷和各大火车站发车。",
 "Rodean la ciudad por los bulevares de las afueras. Son útiles para ir de un borde a otro sin pasar por el centro.": "沿外环大道绕城行驶，适合从城市一边到另一边而不经过市中心。",

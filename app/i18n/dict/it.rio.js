@@ -466,7 +466,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Hotel de diseño frente al Arpoador, con una pileta en la terraza con vista a toda la playa.": "Hotel di design davanti all'Arpoador, con piscina in terrazza e vista su tutta la spiaggia.",
 "El bar de la terraza es exclusivo para huéspedes.": "Il bar in terrazza è riservato agli ospiti.",
 "Hotel boutique de lujo frente al mar en Copacabana, con terraza y pileta.": "Hotel boutique di lusso sul lungomare di Copacabana, con terrazza e piscina.",
-"Pedí habitación con vista al mar.": "Chiedi una camera vista mare.",
 "Un hotel frente a la playa en la punta de Copacabana, con pileta en la terraza y vista al Fuerte.": "Un hotel sulla spiaggia alla punta di Copacabana, con piscina in terrazza e vista sul Forte.",
 "El bar de la terraza es lindo al atardecer.": "Il bar in terrazza è bellissimo al tramonto.",
 "Una vieja hacienda de café convertida en hotel con jardines y vista a la bahía.": "Un'antica tenuta di caffè trasformata in hotel con giardini e vista sulla baia.",

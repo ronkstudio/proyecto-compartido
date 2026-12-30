@@ -424,7 +424,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Cerveza propia y patio en Neubau.": "位于Neubau，自酿啤酒配庭院。",
 "El patio se llena en verano.": "夏天庭院很热闹。",
 "Cervecería junto al Belvedere, con platos abundantes.": "美景宫旁的啤酒屋，菜量丰盛。",
-"Buena parada después del museo.": "参观博物馆后的好去处。",
 "Cervecería de barrio con jardín.": "带花园的社区啤酒屋。",
 "Preguntá por la cerveza de estación.": "问问时令啤酒。",
 "Taberna de vino en una casa donde vivió Beethoven.": "开在贝多芬故居之一的葡萄酒馆。",
