@@ -45,6 +45,46 @@ window.CITY_DATA.napoles = {
 
   /* Planes armados. Cada paso nombra un lugar de data/napoles-lugares.js ("ref" = nombre exacto). Se completan al armar los lugares. */
   itineraries: [
+    { id: "1-dia", name: "Nápoles en 1 día", icon: "⚡", desc: "Lo esencial si tenés una sola jornada.", steps: [
+      { when: "Mañana", ref: "Capilla Sansevero", note: "Sacá la entrada antes: el cupo es limitado." },
+      { when: "Mañana", ref: "Spaccanapoli", note: "Recorrela a pie, entre iglesias y talleres." },
+      { when: "Mediodía", ref: "L'Antica Pizzeria da Michele", note: "Pizza clásica, margarita o marinara." },
+      { when: "Tarde", ref: "Plaza del Plebiscito" },
+      { when: "Tarde", ref: "Gran Caffè Gambrinus", note: "Un café en la barra, como los napolitanos." },
+      { when: "Atardecer", ref: "Castel dell'Ovo", note: "La vista al Vesubio es de las mejores de la ciudad." },
+      { when: "De noche", ref: "Lungomare Caracciolo", note: "Un paseo tranquilo frente al mar." }
+    ] },
+    { id: "3-dias", name: "3 días clásicos", icon: "🗓️", desc: "Centro histórico, Pompeya y la bahía, a buen ritmo.", steps: [
+      { when: "Día 1 · mañana", ref: "Catedral de Nápoles (Duomo)" },
+      { when: "Día 1 · mañana", ref: "Capilla Sansevero" },
+      { when: "Día 1 · mediodía", ref: "Gino Sorbillo" },
+      { when: "Día 1 · tarde", ref: "Basílica de Santa Chiara y claustro" },
+      { when: "Día 1 · tarde", ref: "Napoli Sotterranea" },
+      { when: "Día 2 · mañana", ref: "Pompeya (excavaciones)", note: "Salí temprano en Circumvesuviana y llevá agua." },
+      { when: "Día 2 · tarde", ref: "Herculano (excavaciones)" },
+      { when: "Día 2 · noche", ref: "Pizzería Starita" },
+      { when: "Día 3 · mañana", ref: "Palacio Real de Nápoles" },
+      { when: "Día 3 · mañana", ref: "Castel Nuovo (Maschio Angioino)" },
+      { when: "Día 3 · tarde", ref: "Certosa y Museo de San Martino", note: "La vista de la bahía desde la terraza es la gran recompensa." },
+      { when: "Día 3 · atardecer", ref: "Borgo Marinari" }
+    ] },
+    { id: "gratis", name: "Nápoles gratis", icon: "💸", desc: "Paseos, plazas y edificios sin pagar entrada.", steps: [
+      { when: "Mañana", ref: "Spaccanapoli" },
+      { when: "Mañana", ref: "Gesù Nuovo" },
+      { when: "Mediodía", ref: "Mercado de la Pignasecca" },
+      { when: "Tarde", ref: "Galleria Umberto I" },
+      { when: "Tarde", ref: "Plaza del Plebiscito" },
+      { when: "Atardecer", ref: "Castel dell'Ovo" },
+      { when: "Noche", ref: "Lungomare Caracciolo" }
+    ] },
+    { id: "chicos", name: "Con chicos o con lluvia", icon: "🧒", desc: "Planes bajo techo o con juegos para las horas difíciles.", steps: [
+      { when: "Mañana", ref: "Museo Arqueológico Nacional (MANN)", note: "Mosaicos y estatuas de Pompeya, ideal para días de lluvia." },
+      { when: "Mediodía", ref: "Il Cuoppo", note: "Fritos en cono de papel para comer caminando." },
+      { when: "Tarde", ref: "Acuario Anton Dohrn" },
+      { when: "Tarde", ref: "Villa Floridiana (parque)" },
+      { when: "Tarde", ref: "Funicular Central", note: "Subir al Vomero en funicular les encanta a los chicos." },
+      { when: "Atardecer", ref: "Il Gelato Mennella" }
+    ] }
   ],
 
   /* ───────────── TRANSPORTE ───────────── */
