@@ -74,7 +74,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Pedí por app o a una empresa conocida y evitá parar taxis en las zonas muy turísticas. Siempre pueden darte recibo.": "Book by app or with a well-known company and avoid hailing taxis in very touristy areas. They can always give you a receipt.",
 "El centro se camina bien, pero con calzado cómodo.": "The centre is very walkable, but wear comfortable shoes.",
 "Cruzá por la senda y con el hombrecito en verde: se puede multar.": "Cross at the crosswalk on the green man: you can be fined.",
-"Policía municipal": "Municipal police",
 "Actúan en grupo en el Puente de Carlos, la plaza Wenceslao, la plaza de la Ciudad Vieja y los tranvías llenos.": "Gangs work Charles Bridge, Wenceslas Square, Old Town Square and crowded trams.",
 "Llevá la mochila cerrada y adelante, y la billetera fuera del bolsillo de atrás.": "Keep your backpack closed and in front, and your wallet out of your back pocket.",
 "Cambio y cajeros": "Exchange and ATMs",

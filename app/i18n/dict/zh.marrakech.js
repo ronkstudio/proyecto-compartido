@@ -596,7 +596,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Festival Internacional de Cine de Marrakech": "马拉喀什国际电影节",
 "Nueve días de películas de todo el mundo y alfombra roja con figuras del cine, con funciones en distintas salas de la ciudad.": "九天放映来自世界各地的电影，红毯上星光云集，影片在城中多家影院放映。",
 "Terrazas y noche": "露台与夜生活",
-"Trenes y buses de larga distancia": "长途火车和巴士",
 "Cómo orientarte en la medina": "如何在老城区辨别方向",
 "La medina es un laberinto: muchos callejones sin salida y sin cartel. Llevá el mapa del celular descargado.": "老城区像一座迷宫：死胡同很多，路上也没有路牌。请提前下载好手机地图。",
 "Puntos de referencia": "参照地标",

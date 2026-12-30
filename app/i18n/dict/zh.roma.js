@@ -183,7 +183,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "La fiesta popular de Trastevere, con procesión por el río y puestos en las calles.": "越台伯河区的民间节日，有河上游行和街头摊位。",
 "Fiesta del Cine de Roma": "罗马电影节",
 "Festival de cine en el Auditorium Parco della Musica, con estrellas internacionales.": "在罗马音乐公园礼堂举办的电影节，有国际明星出席。",
-"8 de diciembre": "12月8日",
 "La Inmaculada": "圣母无染原罪节",
 "El papa visita la columna de la Inmaculada junto a Plaza de España. Empiezan las fiestas.": "教宗前往西班牙广场旁的圣母无染原罪柱致敬。节日季开始。",
 "Navidad en Roma": "罗马的圣诞节",

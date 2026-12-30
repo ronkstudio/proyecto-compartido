@@ -485,7 +485,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Para comprar agua y gaseosas.": "可以买水和汽水。",
 "Supermercado de la avenida principal.": "主干道上的超市。",
 "Buena opción para aprovisionarte antes del parque.": "去公园前补给的好选择。",
-"Supermercado céntrico.": "市中心的超市。",
 "Útil para agua y comida.": "买水和食物很方便。",
 "Cerca de los hostels.": "靠近青年旅舍。",
 "Supermercado de la avenida Brasil.": "巴西大道上的超市。",

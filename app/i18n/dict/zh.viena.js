@@ -583,7 +583,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Conveniente para familias.": "适合家庭入住。",
 "Favoriten": "Favoriten",
 "hostel hotel": "青旅酒店",
-"Pensión sencilla en el centro.": "市中心的简朴旅馆。",
 "Preguntá por el baño privado.": "请询问是否有独立卫浴。",
 "Pensión chica cerca de la Karlsplatz.": "Karlsplatz附近的小旅馆。",
 "Pensión a pasos de la Kärntner Straße.": "距Kärntner Straße几步之遥的旅馆。",

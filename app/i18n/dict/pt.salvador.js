@@ -598,7 +598,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Teatro de la Pituba.": "Teatro da Pituba.",
 "Para ver espectáculos.": "Para ver espetáculos.",
 "Teatro de la ciudad.": "Teatro da cidade.",
-"Consultá la cartelera.": "Consulte a programação.",
 "Cine histórico de la ciudad.": "Cinema histórico da cidade.",
 "Para cine de autor.": "Para cinema de autor.",
 "Cine de cadena.": "Cinema de rede.",

@@ -204,7 +204,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El gran festival de música internacional de la ciudad.": "城市大型国际音乐节。",
 "Feria del Libro (FILBo)": "书展（FILBo）",
 "La feria internacional del libro, en Corferias, con charlas, firmas y un país invitado.": "在 Corferias 举办的国际书展，有讲座、签售和主宾国。",
-"Junio o julio": "六月或七月",
 "Rock al Parque": "Rock al Parque",
 "Festival de rock gratis en el Parque Simón Bolívar, de los más grandes de América Latina.": "在西蒙·玻利瓦尔公园举办的免费摇滚音乐节，拉丁美洲最大的之一。",
 "6 de agosto": "8月6日",

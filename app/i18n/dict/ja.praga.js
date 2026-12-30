@@ -74,7 +74,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Pedí por app o a una empresa conocida y evitá parar taxis en las zonas muy turísticas. Siempre pueden darte recibo.": "アプリか有名な会社で呼び、観光客の多い場所での流しは避けましょう。領収書は必ずもらえます。",
 "El centro se camina bien, pero con calzado cómodo.": "中心部は歩きやすいが、履き慣れた靴で。",
 "Cruzá por la senda y con el hombrecito en verde: se puede multar.": "横断歩道で青信号を守って。罰金の対象になります。",
-"Policía municipal": "市警察",
 "Actúan en grupo en el Puente de Carlos, la plaza Wenceslao, la plaza de la Ciudad Vieja y los tranvías llenos.": "カレル橋、ヴァーツラフ広場、旧市街広場、混雑したトラムでは集団で行動します。",
 "Llevá la mochila cerrada y adelante, y la billetera fuera del bolsillo de atrás.": "リュックは閉じて前に抱え、財布は後ろポケットに入れないで。",
 "Cambio y cajeros": "両替とATM",

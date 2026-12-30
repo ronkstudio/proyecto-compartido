@@ -502,7 +502,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Almacén chico en Bellavista para lo de último momento.": "Small almacén (corner store) in Bellavista for last-minute things.",
 "Mirá los precios antes.": "Check the prices first.",
 "Almacén en Matucana, cerca de los museos del poniente.": "Almacén (corner store) on Matucana, near the museums on the west side.",
-"Buen lugar para comprar agua.": "A good place to buy water.",
 "Almacén del barrio Yungay.": "Almacén (corner store) in the Yungay neighborhood.",
 "Preguntá por el pan del día.": "Ask for the day's bread.",
 "Tienda de conveniencia, parecida a un almacén grande.": "Convenience store, like a large almacén (corner store).",

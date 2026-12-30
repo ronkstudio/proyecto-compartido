@@ -583,7 +583,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Conveniente para familias.": "家族連れに便利。",
 "Favoriten": "Favoriten",
 "hostel hotel": "ホステルホテル",
-"Pensión sencilla en el centro.": "中心部の素朴なペンション。",
 "Preguntá por el baño privado.": "専用バスルームの有無を確認して。",
 "Pensión chica cerca de la Karlsplatz.": "Karlsplatz近くの小さなペンション。",
 "Pensión a pasos de la Kärntner Straße.": "Kärntner Straßeからすぐのペンション。",

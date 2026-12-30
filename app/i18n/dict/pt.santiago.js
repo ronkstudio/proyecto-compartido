@@ -502,7 +502,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Almacén chico en Bellavista para lo de último momento.": "Pequeno almacén (mercadinho) em Bellavista para coisas de última hora.",
 "Mirá los precios antes.": "Veja os preços antes.",
 "Almacén en Matucana, cerca de los museos del poniente.": "Almacén (mercadinho) na Matucana, perto dos museus da zona oeste.",
-"Buen lugar para comprar agua.": "Bom lugar para comprar água.",
 "Almacén del barrio Yungay.": "Almacén (mercadinho) do bairro Yungay.",
 "Preguntá por el pan del día.": "Pergunte pelo pão do dia.",
 "Tienda de conveniencia, parecida a un almacén grande.": "Loja de conveniência, parecida com um almacén (mercadinho) grande.",

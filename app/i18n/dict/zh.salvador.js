@@ -598,7 +598,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Teatro de la Pituba.": "Pituba 的剧院。",
 "Para ver espectáculos.": "可以看演出。",
 "Teatro de la ciudad.": "城里的剧院。",
-"Consultá la cartelera.": "请查看演出节目单。",
 "Cine histórico de la ciudad.": "城里的历史老电影院。",
 "Para cine de autor.": "适合看艺术电影。",
 "Cine de cadena.": "连锁影院。",

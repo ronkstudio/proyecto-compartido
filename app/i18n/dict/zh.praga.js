@@ -74,7 +74,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Pedí por app o a una empresa conocida y evitá parar taxis en las zonas muy turísticas. Siempre pueden darte recibo.": "通过应用或知名公司叫车，避免在游客密集区拦车。司机都可以开收据。",
 "El centro se camina bien, pero con calzado cómodo.": "市中心适合步行，但要穿舒适的鞋。",
 "Cruzá por la senda y con el hombrecito en verde: se puede multar.": "走人行横道并等绿灯：否则可能被罚款。",
-"Policía municipal": "市政警察",
 "Actúan en grupo en el Puente de Carlos, la plaza Wenceslao, la plaza de la Ciudad Vieja y los tranvías llenos.": "扒手常结伙出没于查理大桥、瓦茨拉夫广场、老城广场和拥挤的电车上。",
 "Llevá la mochila cerrada y adelante, y la billetera fuera del bolsillo de atrás.": "背包拉好并背在身前，钱包别放后裤兜。",
 "Cambio y cajeros": "换汇与取款机",

@@ -204,7 +204,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El gran festival de música internacional de la ciudad.": "街の大型国際音楽フェス。",
 "Feria del Libro (FILBo)": "ブックフェア（FILBo）",
 "La feria internacional del libro, en Corferias, con charlas, firmas y un país invitado.": "コルフェリアスで開かれる国際ブックフェア。講演、サイン会、ゲスト国。",
-"Junio o julio": "6月か7月",
 "Rock al Parque": "Rock al Parque",
 "Festival de rock gratis en el Parque Simón Bolívar, de los más grandes de América Latina.": "シモン・ボリバル公園で開かれる無料のロックフェス。中南米最大級。",
 "6 de agosto": "8月6日",

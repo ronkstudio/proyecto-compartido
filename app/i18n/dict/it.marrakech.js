@@ -596,7 +596,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Festival Internacional de Cine de Marrakech": "Festival internazionale del cinema di Marrakech",
 "Nueve días de películas de todo el mundo y alfombra roja con figuras del cine, con funciones en distintas salas de la ciudad.": "Nove giorni di film da tutto il mondo e tappeto rosso con personaggi del cinema, con proiezioni in varie sale della città.",
 "Terrazas y noche": "Terrazze e vita notturna",
-"Trenes y buses de larga distancia": "Treni e autobus a lunga percorrenza",
 "Cómo orientarte en la medina": "Come orientarsi nella medina",
 "La medina es un laberinto: muchos callejones sin salida y sin cartel. Llevá el mapa del celular descargado.": "La medina è un labirinto: molti vicoli ciechi e senza indicazioni. Scarica la mappa sul cellulare.",
 "Puntos de referencia": "Punti di riferimento",

@@ -183,7 +183,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "La fiesta popular de Trastevere, con procesión por el río y puestos en las calles.": "Trastevere's popular festival, with a procession on the river and stalls in the streets.",
 "Fiesta del Cine de Roma": "Rome Film Fest",
 "Festival de cine en el Auditorium Parco della Musica, con estrellas internacionales.": "Film festival at the Auditorium Parco della Musica, with international stars.",
-"8 de diciembre": "8 December",
 "La Inmaculada": "The Immaculate Conception",
 "El papa visita la columna de la Inmaculada junto a Plaza de España. Empiezan las fiestas.": "The Pope visits the column of the Immaculate Conception by the Spanish Steps. The festive season begins.",
 "Navidad en Roma": "Christmas in Rome",

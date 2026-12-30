@@ -134,7 +134,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "En el aeropuerto, en el puerto y en las estaciones usá solo la fila de taxis oficial. Todos tienen que aceptar tarjeta.": "Am Flughafen, im Hafen und an den Bahnhöfen nur die offizielle Taxischlange nutzen. Alle müssen Karten akzeptieren.",
 "El centro se recorre caminando: de la Plaça de Catalunya a la Barceloneta son unos 30 minutos por La Rambla o el Gòtic. Para el Park Güell y Montjuïc hay subidas fuertes.": "Das Zentrum erkundet man zu Fuß: Von der Plaça de Catalunya zur Barceloneta sind es etwa 30 Minuten über La Rambla oder durch das Gòtic. Zum Park Güell und auf den Montjuïc geht es steil bergauf.",
 "El Bicing, las bicis públicas, es solo para residentes. Para pasear, alquilá una en un negocio de alquiler o hacé un tour en bici: hay muchos carriles bici.": "Bicing, das öffentliche Leihradsystem, ist nur für Einwohner. Zum Radeln leihst du eins in einem Verleih oder machst eine Radtour: Es gibt viele Radwege.",
-"Monopatines": "E-Scooter",
 "No hay monopatines eléctricos de alquiler, y en el transporte público no se pueden subir monopatines eléctricos.": "Es gibt keine E-Scooter zum Ausleihen, und in öffentlichen Verkehrsmitteln sind E-Scooter nicht erlaubt.",
 "Mossos d'Esquadra (la policía de Cataluña)": "Mossos d'Esquadra (die Polizei Kataloniens)",
 "Guàrdia Urbana (policía de la ciudad)": "Guàrdia Urbana (Stadtpolizei)",

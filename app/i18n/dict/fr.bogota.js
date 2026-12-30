@@ -204,7 +204,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El gran festival de música internacional de la ciudad.": "Le grand festival de musique internationale de la ville.",
 "Feria del Libro (FILBo)": "Salon du livre (FILBo)",
 "La feria internacional del libro, en Corferias, con charlas, firmas y un país invitado.": "Le salon international du livre, à Corferias, avec conférences, dédicaces et un pays invité.",
-"Junio o julio": "Juin ou juillet",
 "Rock al Parque": "Rock al Parque",
 "Festival de rock gratis en el Parque Simón Bolívar, de los más grandes de América Latina.": "Festival de rock gratuit au parc Simón Bolívar, l'un des plus grands d'Amérique latine.",
 "6 de agosto": "6 août",

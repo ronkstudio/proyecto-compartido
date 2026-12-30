@@ -457,7 +457,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Las casas angostas y torcidas sobre el agua del Damrak, la postal más típica al salir de la estación.": "The narrow, crooked houses on the water of the Damrak, the classic postcard as you leave the station.",
 "La foto sale mejor desde el puente frente a la estación.": "The photo looks best from the bridge in front of the station.",
 "Una plaza con la estatua de Rembrandt y las figuras de La ronda de noche, rodeada de bares y terrazas.": "A square with Rembrandt's statue and the figures from The Night Watch, surrounded by bars and terraces.",
-"De noche se llena de gente.": "It fills up at night.",
 "La plaza de la movida: teatros, bares, músicos callejeros y tranvías que pasan todo el tiempo.": "The nightlife square: theatres, bars, street musicians and trams passing all the time.",
 "Atento a las bicis y los tranvías al cruzar.": "Watch out for bikes and trams when crossing.",
 "La gran plaza verde entre el Rijksmuseum, el Van Gogh, el Stedelijk y el Concertgebouw. En invierno, pista de patinaje.": "The large green square between the Rijksmuseum, the Van Gogh, the Stedelijk and the Concertgebouw. In winter, an ice rink.",
