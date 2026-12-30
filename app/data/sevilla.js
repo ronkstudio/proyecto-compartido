@@ -44,7 +44,49 @@ window.CITY_DATA.sevilla = {
   ],
 
   /* Planes armados. Cada paso nombra un lugar de data/sevilla-lugares.js ("ref" = nombre exacto). Se completan al armar los lugares. */
-  itineraries: [],
+  itineraries: [
+    { id: "1-dia", name: "Sevilla en 1 día", icon: "⚡", desc: "Lo esencial si tenés una sola jornada.", steps: [
+      { when: "Mañana", ref: "Real Alcázar de Sevilla", note: "Entrá temprano y con entrada sacada de antes." },
+      { when: "Mañana", ref: "Catedral de Sevilla y Giralda" },
+      { when: "Mediodía", ref: "Barrio de Santa Cruz", note: "Callejones con naranjos para pasear sin apuro." },
+      { when: "Mediodía", ref: "Bar Las Teresas", note: "Tapeo en el corazón del barrio." },
+      { when: "Tarde", ref: "Plaza de España" },
+      { when: "Atardecer", ref: "Torre del Oro" },
+      { when: "De noche", ref: "Tablao Flamenco Pura Esencia", note: "Reservá con tiempo el espectáculo." }
+    ] },
+    { id: "3-dias", name: "3 días clásicos", icon: "🗓️", desc: "Palacios, Triana y flamenco, a buen ritmo.", steps: [
+      { when: "Día 1 · mañana", ref: "Real Alcázar de Sevilla" },
+      { when: "Día 1 · mediodía", ref: "Catedral de Sevilla y Giralda" },
+      { when: "Día 1 · tarde", ref: "Casa de Pilatos" },
+      { when: "Día 1 · noche", ref: "El Rinconcillo", note: "Uno de los bares de tapas más antiguos de la ciudad." },
+      { when: "Día 2 · mañana", ref: "Parque de María Luisa" },
+      { when: "Día 2 · mañana", ref: "Plaza de España" },
+      { when: "Día 2 · tarde", ref: "Torre del Oro" },
+      { when: "Día 2 · tarde", ref: "Puente de Triana" },
+      { when: "Día 2 · noche", ref: "Tablao Flamenco Pura Esencia" },
+      { when: "Día 3 · mañana", ref: "Mercado de Triana" },
+      { when: "Día 3 · tarde", ref: "Setas de Sevilla", note: "La terraza ofrece una vista amplia del casco antiguo." },
+      { when: "Día 3 · tarde", ref: "Alameda de Hércules" },
+      { when: "Día 3 · noche", ref: "Bodeguita Romero" }
+    ] },
+    { id: "gratis", name: "Sevilla gratis", icon: "💸", desc: "Paseos, plazas y edificios sin pagar entrada.", steps: [
+      { when: "Mañana", ref: "Barrio de Santa Cruz" },
+      { when: "Mañana", ref: "Jardines de Murillo" },
+      { when: "Mediodía", ref: "Archivo General de Indias", note: "Mirá el edificio y la escalera principal." },
+      { when: "Tarde", ref: "Plaza de España" },
+      { when: "Tarde", ref: "Parque de María Luisa" },
+      { when: "Atardecer", ref: "Puente de Triana" },
+      { when: "Noche", ref: "Alameda de Hércules" }
+    ] },
+    { id: "chicos", name: "Con chicos o con calor", icon: "🧒", desc: "Planes con sombra, juegos y techo para las horas fuertes.", steps: [
+      { when: "Mañana", ref: "Parque de María Luisa", note: "Tiene sombra y espacio para correr." },
+      { when: "Mañana", ref: "Coche de caballos en el parque" },
+      { when: "Mediodía", ref: "Casa de la Ciencia de Sevilla" },
+      { when: "Tarde", ref: "Andalucía de los Niños" },
+      { when: "Tarde", ref: "Isla Mágica" },
+      { when: "Atardecer", ref: "Heladería La Fiorentina" }
+    ] }
+  ],
 
   /* ───────────── TRANSPORTE ───────────── */
   subte: [
