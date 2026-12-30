@@ -11,3 +11,8 @@ Leídas el 30/12/2026.
 - Zona horaria America/Argentina/Salta (base IANA). Teléfonos de emergencia: ver data/salta.js.
 - Niveles de precio: estimados por tipo de lugar; no se guardan montos.
 - Lugares leídos solo en el mapa (sin web oficial leída): descripciones generales, a confirmar en el lugar.
+
+## Clima mes por mes (tarjeta #459)
+
+- Temperatura máxima y mínima promedio y lluvia de cada mes (pantalla "¿Cuándo conviene ir?", `app/data/clima.js`): tabla de clima de Wikivoyage (Salta), con datos de NOAA y de la Universidad Nacional de La Plata.
+- Fiestas de cada mes: el calendario de la ciudad (`events` de `app/data/salta-extra.js`).
