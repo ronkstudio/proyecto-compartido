@@ -2153,3 +2153,43 @@
   }
 }
 :root[data-ciudad="sevilla"] { font-synthesis: none; }
+
+/* Nápoles (tarjeta #480): azul de la bahía, rojo tomate de la pizza y la ceniza del Vesubio. Letra Lilita One. */
+:root[data-ciudad="napoles"] {
+  --accent: #b8321f;
+  --accent-ink: #ffffff;
+  --bg: #f4f7fa;
+  --brand: #0c2438;
+  --hero-bg: linear-gradient(175deg, #0a2a46 0%, #0f4a73 40%, #1b628f 68%, #a8452c 100%);
+  --hero-glow: radial-gradient(circle, rgba(255, 220, 190, .5), rgba(255, 220, 190, 0) 66%);
+  --hero-motif: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='44' viewBox='0 0 44 44' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M0 14q11-10 22 0t22 0'/%3E%3Cpath d='M0 34q11-10 22 0t22 0'/%3E%3C/svg%3E");
+  --hero-motif-op: .12;
+  --hero-motif-size: 44px 44px;
+  --hero-shadow: rgba(12, 36, 56, .3);
+  --ink: #14202b;
+  --ink-2: #3f5163;
+  --ink-3: #5d7184;
+  --line: #d8e2ea;
+  --radius: 12px;
+  --serif: "Lilita One", "Trebuchet MS", sans-serif;
+  --shadow: 0 6px 18px rgba(12, 36, 56, .13);
+  --sun: #0b6e99;
+  --sun-ink: #eaf6fc;
+  --surface: #ffffff;
+  --surface-2: #e8eff5;
+}
+@media (prefers-color-scheme: dark) {
+  :root[data-ciudad="napoles"] {
+    --accent: #ff9c86;
+    --accent-ink: #2a0a05;
+    --bg: #0a1620;
+    --brand: #060f16;
+    --ink: #e8f0f6;
+    --ink-2: #b9cad8;
+    --ink-3: #93a9bb;
+    --line: #1f3446;
+    --surface: #10202d;
+    --surface-2: #162b3c;
+  }
+}
+:root[data-ciudad="napoles"] { font-synthesis: none; }

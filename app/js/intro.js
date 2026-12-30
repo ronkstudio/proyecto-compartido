@@ -463,6 +463,15 @@
       s += '<g class="a-pop" style="' + D(.8) + '" fill="#6b1d52" stroke="#e8c6da" stroke-width="2"><circle cx="186" cy="262" r="12"/><circle cx="212" cy="262" r="12"/><circle cx="199" cy="278" r="12"/><circle cx="173" cy="278" r="12"/><circle cx="225" cy="278" r="12"/><circle cx="199" cy="294" r="12"/><path d="M199 250q2 -14 14 -20" fill="none" stroke="#3f7a4a" stroke-width="4"/></g>';
       return s;
     },
+    /* Nápoles (tarjeta #480): el sol sobre la bahía, el Vesubio con su penacho de humo y las olas. */
+    napoles: () => {
+      let s = '<circle class="a-amanece" style="' + D(0) + '" cx="82" cy="84" r="26" fill="#ffd9b0" opacity=".95"/>';
+      s += '<g class="a-sube" style="' + D(.15) + '"><path d="M120 222L214 82L248 118L278 92L372 222Z" fill="#3e4f60"/><path d="M214 82L228 100L240 96L248 118L232 126L216 112Z" fill="#566a7e"/><path d="M0 222H400V250H0Z" fill="#2c3b49"/></g>';
+      s += '<g class="a-sube" style="' + D(.3) + '"><path d="M220 78Q210 52 230 38Q240 24 256 34Q272 36 262 58Q252 70 236 70Z" fill="#cfd8e0" opacity=".8"/><path d="M262 40Q282 30 296 46Q304 60 288 66Z" fill="#e4eaef" opacity=".75"/></g>';
+      s += '<g class="a-agua" style="' + D(.5) + '"><path d="M0 242Q100 230 200 242T400 238V300H0Z" fill="#136a9c"/><path d="M0 266Q100 254 200 266T400 262V300H0Z" fill="#3b9ac4" opacity=".85"/></g>';
+      s += '<g class="a-pop" style="' + D(.8) + '"><path d="M70 262q22-20 54 0z" fill="#ffffff"/><path d="M96 262V228L122 260Z" fill="#fde3d6" opacity=".9"/><rect x="95" y="226" width="2" height="36" fill="#14202b" opacity=".6"/></g>';
+      return s;
+    },
     /* Sevilla (tarjeta #475): el sol, la Giralda, los arcos y el río Guadalquivir. */
     sevilla: () => {
       let s = '<circle class="a-amanece" style="' + D(0) + '" cx="318" cy="78" r="26" fill="#ffe3b8" opacity=".95"/>';
@@ -651,6 +660,7 @@
     atenas: '<path d="M3 4h16v3H3Z" fill="#f3eee2" stroke="#0f5390" stroke-width=".9"/><path d="M5 7h12l-1 2H6Z" fill="#d8cfbd"/><path d="M7 9h8v9H7Z" fill="#f3eee2" stroke="#0f5390" stroke-width=".9"/><path d="M9.500 9v9M12.500 9v9" stroke="#0f5390" stroke-width=".8"/><path d="M5 18h12v2.500H5Z" fill="#d8cfbd"/>',
     bariloche: '<path d="M1 19L8 7L12 13L15 9L21 19Z" fill="#4a7a9e" stroke="#fff" stroke-width=".7"/><path d="M8 7L6.500 9.500L8 9L9 10Z" fill="#fff"/><path d="M0 20q3-2 5 0t5 0 5 0 5 0" fill="none" stroke="#9fd4f0" stroke-width="1.400"/>',
     mendoza: '<circle cx="8" cy="9" r="3" fill="#7b2d5e" stroke="#fff" stroke-width=".7"/><circle cx="14" cy="9" r="3" fill="#7b2d5e" stroke="#fff" stroke-width=".7"/><circle cx="11" cy="14" r="3" fill="#7b2d5e" stroke="#fff" stroke-width=".7"/><circle cx="6" cy="14" r="3" fill="#7b2d5e" stroke="#fff" stroke-width=".7"/><circle cx="16" cy="14" r="3" fill="#7b2d5e" stroke="#fff" stroke-width=".7"/><path d="M11 6q1-4 6-5" fill="none" stroke="#3f7a4a" stroke-width="1.400"/>',
+    napoles: '<path d="M2 20L9 7L11 9L13 6L21 20Z" fill="#b8321f" stroke="#fff" stroke-width=".7"/><path d="M9 7Q8 3 11 2Q14 2 13 5" fill="none" stroke="#9db4c6" stroke-width="1.200"/><path d="M1 22q3-2 5 0t5 0 5 0 5 0" fill="none" stroke="#ff9c86" stroke-width="1.400"/>',
     sevilla: '<rect x="9" y="3" width="6" height="16" fill="#b03d1c" stroke="#fff" stroke-width=".7"/><path d="M10 3Q12 0 14 3Z" fill="#b03d1c"/><path d="M2 21q3-2 5 0t5 0 5 0 5 0" fill="none" stroke="#f0a27a" stroke-width="1.400"/>',
     ushuaia: '<path d="M1 19L8 7L12 13L16 5L23 19Z" fill="#1d5f99" stroke="#fff" stroke-width=".7"/><path d="M16 5L13.500 9.500L16 9L17.500 10.500Z" fill="#fff"/><path d="M0 21q3-2 5 0t5 0 5 0 5 0" fill="none" stroke="#7cc0f0" stroke-width="1.400"/>',
     iguazu: '<path d="M2 20V9h20v11Z" fill="#0b6b4c" stroke="#fff" stroke-width=".7"/><path d="M6 9v10M11 9v8M16 9v10" stroke="#e6f7fb" stroke-width="2.200" stroke-linecap="round"/><path d="M2 21q3-2 5 0t5 0 5 0 5 0" fill="none" stroke="#2a9fb0" stroke-width="1.400"/>',
@@ -660,7 +670,7 @@
     cancun: '<ellipse cx="11" cy="12" rx="7" ry="6" fill="#3f8f5f" stroke="#0b3b2a" stroke-width=".9"/><circle cx="19" cy="11" r="2.600" fill="#6fbf86" stroke="#0b3b2a" stroke-width=".8"/><path d="M6 8L2 5M15 7l3-3M6 16l-4 3M15 17l3 3" stroke="#3f8f5f" stroke-width="2.400" stroke-linecap="round"/><path d="M8 10l3-2 3 2v4l-3 2-3-2Z" fill="none" stroke="#cdeed8" stroke-width=".8"/>'
   };
   /* Cómo se mueven: "cae" (con gravedad, como monedas tiradas), "sube" (como burbujas) o "explota" (para todos lados). */
-  const MOV = { sevilla: "sube", ushuaia: "sube", iguazu: "sube", salvador: "sube", puntadeleste: "sube", mendoza: "sube", bariloche: "sube", puntacana: "sube", marrakech: "sube", cartagena: "sube", sidney: "sube", orlando: "explota", cusco: "sube", shanghai: "sube", losangeles: "explota", budapest: "sube", cancun: "sube", roma: "cae", rio: "sube", amsterdam: "cae", paris: "explota", madrid: "explota", berlin: "explota", caba: "explota", barcelona: "explota", bogota: "explota", lisboa: "cae", tokio: "cae", pekin: "sube", londres: "sube", bangkok: "explota", nuevayork: "cae", estambul: "cae", dubai: "explota", singapur: "explota", seul: "sube", cdmx: "cae", hongkong: "cae", milan: "sube", kualalumpur: "cae", praga: "sube", viena: "sube", santiago: "cae", lima: "cae", montevideo: "sube", miami: "sube", florencia: "sube", venecia: "sube", atenas: "cae", osaka: "cae", sanpablo: "sube", florianopolis: "sube" };
+  const MOV = { napoles: "sube", sevilla: "sube", ushuaia: "sube", iguazu: "sube", salvador: "sube", puntadeleste: "sube", mendoza: "sube", bariloche: "sube", puntacana: "sube", marrakech: "sube", cartagena: "sube", sidney: "sube", orlando: "explota", cusco: "sube", shanghai: "sube", losangeles: "explota", budapest: "sube", cancun: "sube", roma: "cae", rio: "sube", amsterdam: "cae", paris: "explota", madrid: "explota", berlin: "explota", caba: "explota", barcelona: "explota", bogota: "explota", lisboa: "cae", tokio: "cae", pekin: "sube", londres: "sube", bangkok: "explota", nuevayork: "cae", estambul: "cae", dubai: "explota", singapur: "explota", seul: "sube", cdmx: "cae", hongkong: "cae", milan: "sube", kualalumpur: "cae", praga: "sube", viena: "sube", santiago: "cae", lima: "cae", montevideo: "sube", miami: "sube", florencia: "sube", venecia: "sube", atenas: "cae", osaka: "cae", sanpablo: "sube", florianopolis: "sube" };
 
   const nombreCiudad = id => {
     const c = (window.GUIA_CIUDADES || []).find(x => x.id === id);
