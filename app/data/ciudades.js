@@ -109,6 +109,8 @@ window.GUIA_CIUDADES = [
     files: ["iguazu", "iguazu-coords", "iguazu-extra", "iguazu-zones", "iguazu-lugares", "iguazu-hoy", "iguazu-local"] },
   { id: "elcalafate", name: "El Calafate", country: "Argentina", flag: "🇦🇷", letra: "Exo+2:wght@600;700",
     files: ["elcalafate", "elcalafate-coords", "elcalafate-extra", "elcalafate-zones", "elcalafate-lugares", "elcalafate-hoy", "elcalafate-local"] },
+  { id: "cordoba", name: "Córdoba", country: "Argentina", flag: "🇦🇷", letra: "Libre+Baskerville:wght@700",
+    files: ["cordoba", "cordoba-coords", "cordoba-extra", "cordoba-zones", "cordoba-lugares", "cordoba-hoy", "cordoba-local"] },
   { id: "salta", name: "Salta", country: "Argentina", flag: "🇦🇷", letra: "Bitter:wght@600;700",
     files: ["salta", "salta-coords", "salta-extra", "salta-zones", "salta-lugares", "salta-hoy", "salta-local"] },
   { id: "ushuaia", name: "Ushuaia", country: "Argentina", flag: "ð¦ð·", letra: "Barlow+Condensed:wght@600;700",

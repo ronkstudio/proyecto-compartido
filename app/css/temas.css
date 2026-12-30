@@ -2273,3 +2273,43 @@
   }
 }
 :root[data-ciudad="elcalafate"] { font-synthesis: none; }
+
+/* Córdoba (tarjeta #492): terracota de la Manzana Jesuítica, crema de las fachadas y marrón de las sierras. Letra Libre Baskerville. */
+:root[data-ciudad="cordoba"] {
+  --accent: #9c3d1b;
+  --accent-ink: #ffffff;
+  --bg: #fbf4ec;
+  --brand: #3a1a10;
+  --hero-bg: linear-gradient(175deg, #3a1a10 0%, #7a3118 38%, #9c3d1b 72%, #b4522c 100%);
+  --hero-glow: radial-gradient(circle, rgba(255, 226, 190, .6), rgba(255, 226, 190, 0) 66%);
+  --hero-motif: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='44' viewBox='0 0 44 44' fill='none' stroke='%23fff' stroke-width='2' stroke-linejoin='round'%3E%3Cpath d='M8 40V24H14V40ZM30 40V24H36V40Z'/%3E%3Cpath d='M12 40V26Q22 6 32 26V40Z'/%3E%3Cpath d='M22 9V3M19 6H25'/%3E%3C/svg%3E");
+  --hero-motif-op: .12;
+  --hero-motif-size: 44px 44px;
+  --hero-shadow: rgba(58, 26, 16, .3);
+  --ink: #2a1a14;
+  --ink-2: #5c4538;
+  --ink-3: #7a6254;
+  --line: #ecdccb;
+  --radius: 6px;
+  --serif: "Libre Baskerville", Georgia, serif;
+  --shadow: 0 6px 18px rgba(58, 26, 16, .14);
+  --sun: #6e4a12;
+  --sun-ink: #fbeede;
+  --surface: #ffffff;
+  --surface-2: #f4e7d8;
+}
+@media (prefers-color-scheme: dark) {
+  :root[data-ciudad="cordoba"] {
+    --accent: #eca47e;
+    --accent-ink: #2e1308;
+    --bg: #1a100c;
+    --brand: #120a07;
+    --ink: #f6ebe1;
+    --ink-2: #d6bfae;
+    --ink-3: #b19b8b;
+    --line: #3b2a21;
+    --surface: #251712;
+    --surface-2: #31201a;
+  }
+}
+:root[data-ciudad="cordoba"] { font-synthesis: none; }
