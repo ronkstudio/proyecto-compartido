@@ -16,7 +16,7 @@
     pasaporteSub: "Marcá los lugares que conocés y ganá sellos: casco histórico, cerro San Bernardo, museos, peñas, valles…",
     trasnoche: "Trasnoche en Salta",
     interesNoche: "🪕 Peñas y bares",
-    metro: "Colectivos y remises",                     // igual al título del bloque de transporte
+    metro: "Colectivos y micros",                     // igual al título del bloque de transporte
     sinEstacion: "Lejos de las paradas: mejor en taxi, remís o auto",
     buscarEj: "¿Qué buscás? Empanadas, peñas, museo…",
     rutaEj: "Ej.: Plaza 9 de Julio, Cerro San Bernardo, Terminal…",
@@ -51,7 +51,8 @@
         ["🚌", "Cómo moverte", "#/info/moverse", "Colectivos, remises, buses de larga distancia y auto"]
       ],
       tips: ["El colectivo urbano no recibe efectivo: se paga con tarjeta SAETA o con tarjeta de débito.",
-        "Los taxis usan taxímetro: preguntá el precio aproximado antes de subir.",\n        "Para ir a Cafayate, Cachi o Jujuy hay buses de larga distancia desde la terminal de ómnibus."]
+        "Los taxis usan taxímetro: preguntá el precio aproximado antes de subir.",
+        "Para ir a Cafayate, Cachi o Jujuy hay buses de larga distancia desde la terminal de ómnibus."]
     },
     moverseSub: "Colectivos, remises, buses de larga distancia y auto",
     autos: {
@@ -61,7 +62,8 @@
         ["🚗", "Avis", "https://www.avis.com/", "Web oficial para alquilar"],
         ["🚗", "Europcar", "https://www.europcar.com/", "Web oficial para alquilar"]
       ],
-      tips: ["Los caminos de montaña y de ripio piden manejar con cuidado: preguntá cómo están antes de salir.",\n        "Llevá el tanque lleno y agua: en los valles hay tramos largos sin estaciones de servicio.",
+      tips: ["Los caminos de montaña y de ripio piden manejar con cuidado: preguntá cómo están antes de salir.",
+        "Llevá el tanque lleno y agua: en los valles hay tramos largos sin estaciones de servicio.",
         "Sacale fotos al auto antes de salir: si tiene algún golpe, que quede anotado en el contrato."]
     },
     /* Apps útiles: número del App Store y nombre en Google Play, los mismos que usan las otras ciudades. */
@@ -124,7 +126,8 @@
     ],
 
     /* Aviso de bienvenida: qué hay en Info */
-    aviso: ["🛬 Cómo salir del aeropuerto y llegar a tu hotel", "🚌 Cómo moverte: colectivos, remises y buses",\n      "🌤️ Clima, tormentas de verano y altura", "🍷 Excursiones a los valles", "🆘 Teléfonos de emergencia, para tocar y llamar"]
+    aviso: ["🛬 Cómo salir del aeropuerto y llegar a tu hotel", "🚌 Cómo moverte: colectivos, remises y buses",
+      "🌤️ Clima, tormentas de verano y altura", "🍷 Excursiones a los valles", "🆘 Teléfonos de emergencia, para tocar y llamar"]
   };
 
 })();
