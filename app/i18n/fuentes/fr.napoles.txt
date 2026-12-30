@@ -1,0 +1,904 @@
+1|Naples
+2|Pizza, ruelles et le Vésuve au-dessus de la baie
+3|Centre historique, châteaux, palais et la baie
+4|Pizza napolitaine, fritures, poisson et pâtisseries
+5|Bars, caves à vin et musique dans le centre et à Chiaia
+6|Souterrains, Pompéi, le Vésuve et balades en bateau
+7|Pompéi, Herculanum, Capri, Ischia et la côte amalfitaine
+8|Hôtels face à la baie, auberges de jeunesse et maisons du centre
+9|Marchés, crèches de San Gregorio Armeno et mode
+10|Football, balades en bord de mer, plages et sentiers
+11|Théâtres, musées, aquarium et sorties avec les enfants
+12|Ruelles, églises et pizza
+13|Le cœur ancien, classé au patrimoine mondial, avec la Spaccanapoli, la Via dei Tribunali, la cathédrale, les chapelles, les crèches de San Gregorio Armeno et les pizzerias classiques.
+14|Très authentique et à deux pas de tout ; c'est bruyant et les rues sont étroites et déroutantes la nuit.
+15|Place Municipio et le port
+16|Châteaux et départs vers les îles
+17|Le Castel Nuovo, le Palais royal, la Galleria Umberto I, le théâtre San Carlo, la place du Plébiscite et le quai d'où partent les bateaux pour les îles.
+18|Central et pratique pour arriver en bateau ou en métro ; il y a des hôtels haut de gamme et beaucoup d'animation en journée.
+19|Quartieri Spagnoli et Toledo
+20|Vie de quartier et rue commerçante
+21|La Via Toledo, avec ses commerces et ses stations de métro ornées d'œuvres d'art, et les Quartieri Spagnoli, un labyrinthe de ruelles avec des autels, des fresques et du linge qui sèche.
+22|Bon marché et animé ; intéressant de jour, mais la nuit mieux vaut éviter les ruelles désertes.
+23|Lungomare et Santa Lucia
+24|Baie et Castel dell'Ovo
+25|La promenade en bord de mer avec le Castel dell'Ovo, le borgo des Marinari, des restaurants de poisson, des hôtels avec vue sur le Vésuve et la Villa Comunale.
+26|Le plus joli quartier pour séjourner, avec vue sur la baie ; il est plus cher, mais calme et sûr.
+27|Chiaia
+28|Un quartier de rues commerçantes, de places avec des cafés, de vie nocturne jeune, avec la Villa Comunale et le plus ancien aquarium d'Europe.
+29|Pratique, avec de bons bars et restaurants ; les prix sont un peu plus élevés que dans le centre.
+30|Vomero
+31|Belvédère et vie résidentielle
+32|Le quartier de la colline, avec la chartreuse de San Martino, le Castel Sant'Elmo, la Villa Floridiana et les plus belles vues sur la baie et le Vésuve.
+33|Calme et sûr, avec des funiculaires vers le centre ; il est plus éloigné du quartier des pizzerias.
+34|Mergellina et Posillipo
+35|Port touristique et côte
+36|Le quartier de Mergellina, avec son port de pêche et d'hydroglisseurs, le parc Virgilien, le tombeau de Virgile, des villas et de petites plages sur la côte de Posillipo.
+37|Résidentiel et avec une belle vue ; convient si vous préférez le calme et la mer.
+38|Capodimonte et Sanità
+39|Art et quartier populaire
+40|Le musée archéologique, le palais et le bois de Capodimonte, les catacombes de San Gaudioso et San Gennaro et le quartier de la Sanità, avec la maison de Totò.
+41|À visiter de jour ; la Sanità est populaire et n'est pas le quartier le plus tranquille la nuit.
+42|Destinations proches pour une excursion d'une journée : Pompéi, Herculanum, le Vésuve, Capri, Ischia, Procida, la côte amalfitaine, Caserte et les Champs Phlégréens.
+43|Pas pour y dormir (sauf une nuit sur les îles) ; on rentre à Naples en train ou en bateau.
+44|Naples en 1 jour
+45|Prenez votre billet à l'avance : les places sont limitées.
+46|Parcourez-le à pied, entre églises et ateliers.
+47|Pizza classique, margherita ou marinara.
+48|Un café au comptoir, comme les Napolitains.
+49|La vue sur le Vésuve est l'une des plus belles de la ville.
+50|Une balade tranquille en bord de mer.
+51|Centre historique, Pompéi et la baie, à bon rythme.
+52|Partez tôt en Circumvesuviana et emportez de l'eau.
+53|La vue sur la baie depuis la terrasse est la grande récompense.
+54|Naples gratuit
+55|Des idées à l'abri ou avec des jeux pour les moments difficiles.
+56|Mosaïques et statues de Pompéi, idéal les jours de pluie.
+57|Fritures dans un cornet en papier à manger en marchant.
+58|Monter au Vomero en funiculaire plaît beaucoup aux enfants.
+59|Piscinola, Vomero, Museo, Toledo, Municipio et Garibaldi
+60|Garibaldi, Università, Municipio, Toledo, Museo et Vanvitelli
+61|Pozzuoli, Campi Flegrei, Montesanto, Garibaldi et Gianturco
+62|Mergellina, Cavour, Garibaldi et Campi Flegrei
+63|Mostra et Municipio, via Mergellina
+64|Mergellina, Chiaia, Arco Mirelli et Municipio
+65|Aéroport de Naples (NAP)
+66|On l'appelle aussi Capodichino ; il se trouve à quelques kilomètres au nord du centre. Il accueille des vols de toute l'Europe ou presque et des liaisons avec d'autres villes d'Italie.
+67|Alibus
+68|Le bus de l'aéroport a deux arrêts : la gare Centrale et la place Municipio, près du port. On achète le billet à bord et c'est l'option la plus simple.
+69|Il existe des tarifs fixes vers plusieurs destinations, qui doivent être affichés à l'intérieur de la voiture. Prenez uniquement des taxis agréés, avec le tarif visible, et évitez toute personne qui vous aborde dans le terminal.
+70|Napoli Centrale
+71|C'est la gare principale, place Garibaldi, avec des trains à grande vitesse pour Rome, Florence, Milan et le sud. Prévoyez quelques minutes de marge pour trouver votre quai.
+72|Rome
+73|Le train rapide met un peu plus d'une heure ; il y a aussi des trains régionaux, plus lents et moins chers.
+74|La gare routière se trouve au sud de la gare et réunit de nombreuses compagnies, nationales et internationales.
+75|Les paquebots et les ferries pour la Sardaigne, la Sicile et d'autres ports arrivent à la Stazione Marittima, près de la place Municipio.
+76|Métro, funiculaires et tramway
+77|Il y a trois lignes. La 1 relie le centre au Vomero et c'est la plus utile ; la 2 est un train urbain qui traverse la ville ; la 6 est un métro léger jusqu'à Mergellina.
+78|Funiculaires
+79|Quatre funiculaires montent sur la colline du Vomero et à Posillipo. Ils sont rapides et constituent une bonne façon d'atteindre les points de vue.
+80|Les bus urbains sont souvent bondés et pris dans la circulation : utilisez-les le soir et le week-end. Il y a deux lignes de tramway, dont une longe la côte.
+81|Billets
+82|Il existe un billet intégré valable sur tous les transports de la ville. On l'achète dans les tabaccherie, les kiosques, les stations et via une appli ; il ne se vend pas à bord et il y a des contrôles avec amende.
+83|Paiement par carte
+84|Dans le métro et dans certains trains, on peut payer par carte sans contact. Il faut aussi la présenter en sortant.
+85|Trains locaux et bateaux
+86|Circumvesuviana
+87|C'est le train local qui part près de la gare Centrale et dessert Herculanum, Pompéi et Sorrente. Il est souvent bondé et fréquenté par des pickpockets : surveillez vos affaires.
+88|Cumana et Circumflegrea
+89|Elles partent de Montesanto et parcourent les Champs Phlégréens et la côte de Pozzuoli.
+90|Bateaux et hydroglisseurs
+91|Pour Capri, Ischia, Procida et la côte amalfitaine, ils partent du Molo Beverello, de Mergellina et de Pozzuoli. Il vaut mieux acheter le billet au guichet officiel ou sur le site de chaque compagnie.
+92|Taxis et à pied
+93|Le centre se visite à pied, mais les rues sont pavées et très fréquentées.
+94|Demandez toujours qu'on utilise le taximètre ou convenez d'un tarif fixe avant de partir. Si on vous facture autre chose que ce qu'indique la liste dans la voiture, demandez qu'on vous la montre.
+95|Scooters et vélos
+96|On peut en louer, mais la circulation est dense et les rues sont difficiles : seulement pour les personnes expérimentées.
+97|Police d'État
+98|Naples ressemble aux autres grandes villes européennes, mais les pickpockets sévissent à la gare Centrale, dans la Circumvesuviana et dans les endroits très fréquentés.
+99|Portez votre sac en bandoulière sur la poitrine, ne le laissez pas pendre à l'épaule et évitez les montres chères ou les bijoux voyants.
+100|Faites attention aux motards qui passent près du trottoir : n'utilisez pas votre téléphone en évidence au bord de la rue.
+101|Quartiers la nuit
+102|Les Quartieri Spagnoli et la Sanità sont intéressants de jour, mais la nuit mieux vaut éviter les ruelles isolées.
+103|La place Garibaldi, devant la gare, n'est pas un bon endroit où s'attarder plus que nécessaire, surtout la nuit.
+104|Le Lungomare, Mergellina et Chiaia sont généralement pleins de monde jusque tard et sont plus tranquilles.
+105|Taxis et arnaques
+106|Montez uniquement dans des taxis agréés (blancs, avec l'écusson de la ville et un numéro sur la portière) et demandez le taximètre ou le tarif fixe avant de partir.
+107|Si quelqu'un vous offre des cadeaux ou des photos de la ville pour vous demander ensuite de l'argent, dites non et poursuivez votre chemin.
+108|Méfiez-vous de ceux qui proposent de vous vendre des billets dans la rue : achetez sur le site officiel de chaque lieu.
+109|La circulation est dense et les motards ne respectent pas toujours les feux : traversez avec assurance et regardez plusieurs fois.
+110|On roule à droite : en traversant, regardez d'abord à gauche.
+111|Si vous louez une voiture, attention aux zones à circulation limitée et au stationnement : mieux vaut ne pas utiliser de voiture dans le centre.
+112|Football et bonnes pratiques
+113|Le football se vit avec passion : ne portez pas de maillots d'autres clubs italiens dans la rue ni les jours de match.
+114|Euro (EUR). On paie par carte presque partout ; pour les cafés, les stands et les marchés, mieux vaut avoir un peu d'espèces.
+115|Ce n'est pas obligatoire. Dans beaucoup d'endroits, le pain et le service (coperto) sont déjà facturés ; si le service était bon, on arrondit en général.
+116|Le déjeuner se prend tôt dans l'après-midi et le dîner est servi après vingt heures. Beaucoup de pizzerias ouvrent le soir et il y a la queue dans les adresses célèbres.
+117|Le café se boit debout, au comptoir, et il est court et fort. S'asseoir à une table coûte en général plus cher.
+118|Fermetures
+119|Beaucoup d'établissements ferment le lundi ou en août pour les vacances. Le dimanche, certains commerces ferment et les églises célèbrent la messe.
+120|C'est l'une des meilleures périodes : douce, avec de longues journées et moins de chaleur qu'en été. C'est la haute saison pour visiter les îles.
+121|Très chaud et ensoleillé, avec beaucoup de monde sur les îles et sur la côte. Il vaut mieux visiter tôt et se reposer à midi.
+122|Doux et plus pluvieux ; il y a moins de touristes et on mange très bien.
+123|Court et doux, avec un peu de pluie. C'est une bonne période pour les musées, les pizzas et les excursions tranquilles.
+124|230 V avec des prises à deux ou trois fines broches rondes ; emportez un adaptateur si vous venez d'un autre pays.
+125|L'eau du robinet est potable. Il y a des fontaines sur plusieurs places.
+126|Il y a des points d'information dans le centre historique, près du musée archéologique, ainsi qu'à la gare et à l'aéroport.
+127|Certains musées et sites sont payants et il y a la queue : achetez votre billet sur le site officiel. Il existe une carte touristique régionale qui inclut musées et transports.
+128|Pizza napolitaine, pizza frite, sfogliatella, babà, mozzarella de bufflonne, spaghetti aux palourdes et le café à la crème.
+129|La pizza se mange tout de suite, avec couteau et fourchette ou pliée en quatre. Les pizzerias classiques sont simples et rapides.
+130|Pour entrer, il faut avoir les épaules et les genoux couverts. Beaucoup sont payantes ou ferment un moment à midi.
+131|Superstition
+132|À Naples, on croit beaucoup aux porte-bonheur : la corne rouge est très populaire comme souvenir.
+133|Hors de Naples
+134|Passeport napolitain
+135|Marquez les lieux que vous connaissez et gagnez des tampons : pizza, châteaux, souterrains, Pompéi...
+136|Nuit blanche à Naples
+137|🍕 Pizza et bars
+138|Pas de station à proximité : mieux vaut y aller à pied ou en funiculaire
+139|Que cherchez-vous ? Pizza, sfogliatella, Pompéi, Spaccanapoli...
+140|Ex. : Castel dell'Ovo, Plébiscite, Spaccanapoli...
+141|Ex. : Duomo, Napoli Centrale, Mergellina...
+142|Souterrains
+143|Jusqu'au centre (place du Plébiscite)
+144|Depuis l'aéroport de Naples (NAP)
+145|Depuis la gare Napoli Centrale
+146|Aéroport de Naples
+147|EAV : Circumvesuviana, Cumana et Circumflegrea
+148|Site officiel des trains locaux pour Pompéi, Herculanum et Sorrente
+149|Trenitalia : trains
+150|L'Alibus est le bus de l'aéroport : il n'a que deux arrêts, la gare Centrale et la place Municipio, près du port. On paie à bord.
+151|Les taxis agréés se trouvent à la sortie et appliquent des tarifs fixes vers plusieurs destinations, qui doivent être affichés dans la voiture. Évitez toute personne qui vous aborde dans le terminal.
+152|Si vous faites escale dans cet aéroport, il n'y a pas de passage direct des arrivées vers l'embarquement : on repasse par le contrôle.
+153|Si vous arrivez en train à grande vitesse à la gare Centrale, le métro et la Circumvesuviana partent du même bâtiment.
+154|Billets, métro, funiculaires et trains locaux
+155|EAV : trains locaux
+156|Site officiel de la Circumvesuviana et de la Cumana
+157|Métro, funiculaires, tramway, taxis et bateaux
+158|Il existe un billet intégré pour tous les transports de la ville ; on l'achète dans les stations, les tabaccherie et les kiosques, et il ne se vend pas à bord.
+159|Dans le métro, on peut payer par carte sans contact et il faut aussi la présenter en sortant.
+160|Les contrôles de billets sont aléatoires et l'amende en cas d'absence de billet est élevée.
+161|Ce n'est pas nécessaire pour se déplacer dans Naples : la circulation est dense et se garer est difficile. Cela sert pour sortir de la ville, par exemple vers la côte amalfitaine, Caserte ou le sud de l'Italie.
+162|N'entrez pas dans le centre historique : il comporte des zones à circulation limitée (ZTL) et les amendes arrivent ensuite sur votre carte. Récupérez la voiture à l'aéroport ou à la gare et laissez-la dans un parking.
+163|Pour commander des taxis officiels dans les villes d'Italie.
+164|Pour voyager hors de Naples
+165|Actualités du service et grèves (sciopero) de la Circumvesuviana et de la Cumana.
+166|Visit Naples : site de tourisme
+167|Info Tourisme Naples
+168|Naples n'a qu'un seul aéroport (NAP), aussi appelé Capodichino, à quelques kilomètres du centre. Depuis l'Argentine, on arrive presque toujours avec une escale à Madrid, Rome ou une autre ville européenne.
+169|Pour commander la pizza classique à la tomate, mozzarella et basilic
+170|💳 Comment payer et ce qu'est le coperto
+171|🎫 Comment acheter un billet de métro et de funiculaire
+172|⚠️ Attention aux pickpockets et aux taxis non agréés
+173|Point d'information dans le centre historique, à deux pas du musée archéologique, avec des plans et des conseils pour les voyageurs.
+174|Information touristique · Centre historique
+175|Bureau d'information dans le centre historique, avec des plans et des conseils de visite.
+176|Questura de Naples
+177|Siège de la Police d'État. Pour déclarer un vol ou une perte de documents. En cas d'urgence, appelez le 112 ou le 113.
+178|Carabinieri · Commandement provincial
+179|Police militaire italienne. En cas d'urgence, appelez le 112.
+180|Carabinieri · Poste de Chiaia
+181|Poste des Carabinieri du quartier de Chiaia. Pour déclarer un vol ou une perte.
+182|Carabinieri · Poste de Borgo Loreto
+183|Poste des Carabinieri près de la gare Centrale.
+184|Hôpital des Pellegrini
+185|Hôpital public du centre, près du marché de Pignasecca. Demandez les urgences ; en cas d'urgence, appelez le 118.
+186|Hôpital Cardarelli
+187|Grand hôpital public de la ville, sur la colline du Vomero. Pour une ambulance, appelez le 118.
+188|Hôpital Loreto Mare
+189|Hôpital public près de la gare Centrale. En cas d'urgence, appelez le 118.
+190|Hôpital Fatebenefratelli (urgences)
+191|Hôpital avec service d'urgences, dans le quartier de Posillipo.
+192|Santobono (urgences pédiatriques)
+193|Hôpital pédiatrique avec urgences pour les enfants.
+194|Brésil · Consulat
+195|Colombie · Consulat
+196|Équateur · Consulat
+197|Pérou · Consulat
+198|Venezuela · Consulat
+199|Paraguay · Consulat
+200|États-Unis · Consulat
+201|Espagne · Consulat
+202|France · Consulat
+203|Allemagne · Consulat
+204|Japon · Consulat
+205|Gare de Napoli Centrale
+206|La gare principale : trains à grande vitesse, trains régionaux et métro. Faites attention à vos affaires sur la place.
+207|Circumvesuviana · Porta Nolana
+208|Train local vers Herculanum, Pompéi et Sorrente.
+209|Gare de Napoli Mergellina
+210|Gare, métro et port des hydroglisseurs à l'ouest de la ville.
+211|Molo Beverello (bateaux vers les îles)
+212|Bateaux et hydroglisseurs pour Capri, Ischia, Procida et Sorrente, à côté du Castel Nuovo.
+213|Gare routière Metropark
+214|Bus longue distance de plusieurs compagnies, au sud de la gare.
+215|L'aéroport de la ville : le bus Alibus rejoint le centre et la gare.
+216|Épicerie (alimentari)
+217|Églises et chapelles
+218|3 églises ou chapelles
+219|Naples souterraine
+220|Un parcours sous la ville
+221|Sous-sol et catacombes
+222|Pizzaiolo
+223|3 pizzerias classiques
+224|Pizzerias classiques
+225|Douceurs napolitaines
+226|2 pâtisseries ou cafés
+227|Pâtisseries et cafés
+228|Napolitain honoraire
+229|Vérifier si votre nationalité nécessite une démarche pour entrer en Italie
+230|Réserver à l'avance la chapelle Sansevero, le Musée archéologique et Pompéi
+231|Des chaussures confortables pour les rues pavées et les escaliers
+232|Faire attention à son téléphone et à son sac à la gare Centrale, dans la Circumvesuviana et dans les rues très fréquentées
+233|Acheter son billet de transport dans une tabaccheria ou en gare avant de monter
+234|Prévoir des euros en espèces pour les cafés, les stands et les marchés
+235|Si vous allez à Pompéi ou au Vésuve, emportez de l'eau, un chapeau et des chaussures fermées
+236|Les classiques de Naples
+237|Pizza et fritures
+238|Crèches et artisanat
+239|Marchés et artisanat
+240|Centre historique et Municipio
+241|Baie, Chiaia et Vomero
+242|b&b
+243|Décembre et début janvier
+244|Les crèches de San Gregorio Armeno
+245|La rue des ateliers de crèches se remplit de monde et de nouvelles figurines : mieux vaut y aller tôt et faire attention à son portefeuille.
+246|Semaine avant Pâques et le lundi suivant
+247|Semaine sainte et Pâques
+248|Processions et messes dans les églises du centre ; beaucoup de commerces ferment le lundi de Pâques et on goûte la pastiera, le dessert typique.
+249|Samedi précédant le premier dimanche de mai
+250|Miracle de saint Janvier
+251|Cérémonie à la cathédrale au cours de laquelle on attend la liquéfaction du sang du saint ; elle se répète le 19 septembre et le 16 décembre.
+252|19 septembre
+253|Fête de saint Janvier
+254|Fête du saint patron de la ville, avec procession et cérémonie à la cathédrale.
+255|C'est la période la plus chaude et la plus fréquentée sur les îles et la côte : visitez les sites en plein air tôt et réservez les bateaux.
+256|Ferragosto
+257|Jour férié national en plein été : de nombreux commerces et restaurants ferment pour les vacances.
+258|1er et 6 janvier
+259|Nouvel An et Épiphanie
+260|Jours fériés nationaux : de nombreux commerces et services fonctionnent différemment.
+261|Jour férié national, avec des cérémonies dans la ville.
+262|1er novembre
+263|Toussaint
+264|Jour férié national : on visite les cimetières.
+265|8, 25 et 26 décembre
+266|Immaculée Conception, Noël et Saint-Étienne
+267|Jours fériés nationaux ; la ville se remplit de lumières et de crèches.
+268|Pizza margherita et marinara
+269|Les deux pizzas classiques : la margherita contient de la tomate, de la mozzarella et du basilic ; la marinara, de la tomate, de l'ail et de l'origan.
+270|Un supplément par personne pour le pain et le couvert que beaucoup de restaurants facturent à part.
+271|Cuoppo
+272|Un cornet en papier avec des fritures variées : croquettes, pâtes frites, calamars et légumes.
+273|Sfogliatella et babà
+274|Deux desserts typiques : la sfogliatella est une pâte feuilletée fourrée à la ricotta ; le babà, un gâteau imbibé de rhum.
+275|Caffè sospeso
+276|Coutume napolitaine qui consiste à payer un café en plus pour qu'une personne qui n'en a pas les moyens puisse le boire.
+277|Épicerie de quartier avec charcuterie, fromages, pain et boissons.
+278|Tabaccheria
+279|Commerce avec un T blanc sur fond noir, où l'on achète des billets de transport, des timbres et du tabac.
+280|La longue rue droite qui coupe le centre historique en deux.
+281|Appelez le 112 pour toute urgence, ou le 118 pour une ambulance. Si vous êtes touriste de l'Union européenne, emportez votre carte de santé ; les autres, une assurance voyage.
+282|En été, buvez de l'eau souvent, portez un chapeau et évitez de marcher à midi : il y a peu d'ombre à Pompéi et au Vésuve.
+283|Résidence des rois Bourbons face à la Piazza del Plebiscito, avec des salons d'apparat, le théâtre de la cour et un grand escalier d'honneur.
+284|Entrez par la place et regardez la façade avec les statues des rois de Naples.
+285|Forteresse médiévale près du port, avec des tours rondes et un arc de triomphe de la Renaissance ; à l'intérieur se trouvent un musée et la chapelle Palatine.
+286|La meilleure photo se prend depuis la Piazza Municipio, avec le château et le port en arrière-plan.
+287|Château sur un îlot relié à la côte par une chaussée, avec vue sur la baie et le Vésuve ; c'est le plus ancien château de la ville.
+288|Promenez-vous sur les remparts au coucher du soleil et descendez au port de Borgo Marinari.
+289|Forteresse en forme d'étoile sur la colline du Vomero, avec des terrasses panoramiques sur toute la ville, le golfe et le Vésuve.
+290|On y monte en funiculaire ou par l'ascenseur du Vomero ; emportez une veste s'il y a du vent.
+291|Galerie commerçante couverte de la fin du XIXe siècle, avec une coupole de fer et de verre et un sol en mosaïque orné des signes du zodiaque.
+292|Entrez par la Via San Carlo et cherchez le signe du zodiaque sous la coupole.
+293|L'un des plus anciens opéras d'Europe, avec une salle à six niveaux de loges rouge et or.
+294|On peut la visiter lors d'une visite guidée quand il n'y a pas de représentation ; réservez sur le site officiel.
+295|Ancien château des rois normands, devenu ensuite palais de justice ; il possède une cour et une grande salle historiques.
+296|C'est un palais de justice : regardez la cour et la façade depuis Porta Capuana.
+297|Porte Renaissance de l'ancienne muraille de la ville, flanquée de deux tours de pierre et de marbre.
+298|Elle se trouve à côté du marché du quartier, animé toute la journée.
+299|Palais baroque sur la Via Toledo abritant le musée d'art d'une banque, avec une célèbre toile du Caravage.
+300|C'est une courte visite d'une heure, en plein sur la promenade de la Via Toledo.
+301|Villa néoclassique d'une famille noble, avec un musée de voitures à cheval et un jardin public face à la Villa Comunale.
+302|Le jardin offre de l'ombre et des bancs ; c'est une bonne halte à Chiaia.
+303|Porte médiévale de la muraille avec deux tours, entourée d'un marché de rue très animé de poisson et de légumes.
+304|Idéal pour voir la vie du quartier ; faites attention à vos affaires dans la foule.
+305|Cathédrale de saint Janvier, avec la chapelle du trésor du saint et une crypte baroque ; chaque année on y attend le miracle du sang.
+306|L'entrée dans la nef est gratuite ; la chapelle du trésor a un billet à part.
+307|saint janvier
+308|Chapelle baroque abritant le Christ voilé, une sculpture de marbre célèbre pour la finesse de son voile.
+309|Prenez votre billet à l'avance : capacité limitée et forte demande.
+310|Église dont la façade en pierre taillée en pointes de diamant la rend inimitable, face à une place ornée d'une colonne.
+311|À l'intérieur, on trouve de très riches fresques et marbres ; habillez-vous avec respect.
+312|Basilique gothique avec un cloître de carreaux peints à la main représentant des scènes rurales et un jardin de colonnes.
+313|Le cloître est payant et c'est l'un des endroits les plus calmes du centre.
+314|Église et couvent à côté de la rue des crèches ; son cloître et son église offrent une pause de calme dans un quartier très animé.
+315|La rue des crèches est bondée en décembre : allez-y tôt.
+316|Église gothique sous laquelle se trouvent les fouilles d'une rue et d'un marché romain et grec ; on y descend par un escalier.
+317|Elle se combine avec un musée ; les fouilles sont un bon plan pour les jours de pluie.
+318|Basilique gothique sur une place ornée d'un obélisque, avec des tombeaux de rois et la cellule de saint Thomas d'Aquin.
+319|La place est un bon point de rendez-vous dans le centre et est entourée de bars.
+320|Église néoclassique avec une coupole et une colonnade semi-circulaire inspirées du Panthéon, face au Palais royal.
+321|La colonnade encadre la Piazza del Plebiscito : on la voit mieux depuis le centre.
+322|Église des carmes, avec un haut campanile et un crucifix très vénéré, près de la zone du port et de la gare.
+323|Le cloître voisin est peu connu et silencieux.
+324|Visite guidée du sous-sol de la ville, à travers d'anciennes citernes grecques et romaines, des tunnels et des abris de guerre.
+325|Emportez une veste : il y fait frais toute l'année, et le parcours passe par des passages étroits.
+326|tunnels
+327|Tunnel construit par les rois Bourbons comme voie d'évasion, utilisé ensuite comme abri antiaérien et entrepôt.
+328|Visite avec guide ; il existe plusieurs parcours de difficulté variable.
+329|Catacombes paléochrétiennes avec fresques et tombeaux d'évêques, dans un quartier de colline à côté du musée de Capodimonte.
+330|Visite avec guide ; elles se combinent bien avec Capodimonte.
+331|Catacombes sous la basilique de la Sanità, avec des tombeaux et un ossuaire où les crânes des nobles étaient exposés sur les murs.
+332|Se visite avec l'église Santa Maria della Sanità.
+333|Sanità
+334|Ancienne carrière de tuf transformée en ossuaire, avec des milliers de crânes empilés qui étaient vénérés dans le quartier.
+335|L'entrée est généralement gratuite ; c'est très impressionnant, visitez-le avec respect.
+336|Vestiges d'un théâtre romain cachés parmi les maisons du centre historique ; on voit aujourd'hui une partie des gradins à l'intérieur d'un immeuble.
+337|Visite sur réservation, généralement en petits groupes.
+338|L'un des plus importants musées d'archéologie du monde, avec des mosaïques, des statues et des objets de Pompéi et d'Herculanum.
+339|Prenez votre billet sur le site officiel ; si vous allez à Pompéi, visitez-le avant.
+340|Ancien palais royal sur une colline, devenu un grand musée de peinture, entouré d'un immense parc.
+341|Le bois est gratuit et agréable pour une promenade même si vous n'entrez pas dans le musée.
+342|Ancien monastère sur le Vomero avec des cloîtres, une église baroque, un musée de la ville et une vaste vue sur la baie.
+343|Descendez à pied par l'escalier jusqu'au centre si vous vous en sentez le courage : il y a des vues tout le long.
+344|Musée d'art contemporain dans un palais du centre, avec des installations d'artistes de la région et d'ailleurs.
+345|Il y a généralement des expositions temporaires ; consultez la programmation avant d'y aller.
+346|Musée à l'intérieur de la Villa Floridiana, avec des porcelaines, des ivoires et des céramiques d'Europe et d'Orient.
+347|Le parc de la villa est gratuit et offre une vue sur la mer.
+348|Palais Renaissance avec une collection d'armes, de céramiques et de peintures réunie par un prince collectionneur.
+349|C'est un petit musée, presque sans monde.
+350|collection
+351|Musée à côté de la cathédrale avec des bijoux, des bustes et des objets précieux que des rois et des papes ont offerts au saint patron de la ville.
+352|Le billet est distinct de celui de la cathédrale : on les combine dans une même sortie.
+353|Musée ferroviaire dans les anciennes usines de locomotives, avec les premières machines à vapeur et les trains de luxe historiques.
+354|On s'y rend en train local depuis Naples ; c'est une bonne sortie avec des enfants.
+355|Grande place semi-circulaire entre le Palais royal et l'église San Francesco di Paola ; elle est piétonne et constitue le centre de la vie publique.
+356|La nuit, elle est illuminée et il y a peu de monde : une belle photo sans foule.
+357|Parc public en bord de mer, avec des fontaines, des arbres, des kiosques et le plus ancien aquarium d'Europe.
+358|C'est un bon endroit pour souffler loin des rues du centre.
+359|Petit port de pêcheurs au pied du Castel dell'Ovo, avec des restaurants de poisson et une vue sur la baie.
+360|C'est une courte promenade très photogénique, surtout au coucher du soleil.
+361|Parc en hauteur à Posillipo avec vue sur la baie et les îles, à côté d'un monument attribué au tombeau du poète.
+362|On y accède en funiculaire jusqu'à Mergellina ou en bus ; la vue est dégagée, sans immeubles.
+363|Colline du premier établissement grec de Naples, avec un belvédère et un ascenseur panoramique d'accès gratuit.
+364|L'ascenseur se prend depuis la Via Santa Lucia et c'est très pratique.
+365|Immense parc des rois Bourbons avec des arbres centenaires, des allées et des vues sur le Vésuve.
+366|C'est idéal pour courir, faire du vélo ou pique-niquer.
+367|Place entourée de bars et de librairies où l'on voit, sur un côté, les vestiges des remparts grecs de l'antique Neapolis.
+368|La nuit, elle se remplit de jeunes ; le jour, elle est tranquille.
+369|Longue rue droite qui coupe le centre historique en deux, avec des églises, des ateliers, des bars et des vendeurs.
+370|Parcourez-la en entier, de Santa Chiara jusqu'au quartier de la gare ; c'est la meilleure promenade pour sentir la ville.
+371|Rue étroite avec des ateliers qui fabriquent toute l'année des figurines de crèche et des personnages de l'actualité.
+372|Elle est très fréquentée : faites attention à votre portefeuille et allez-y tôt.
+373|Jardin botanique universitaire fondé au XIXe siècle, avec des serres, des palmiers et des plantes du monde entier.
+374|Il y a des bancs et de l'ombre ; c'est un endroit calme pour se reposer.
+375|Pizzeria historique du centre, avec seulement deux pizzas au menu, marinara et margherita, et la queue à la porte.
+376|On attend debout dans la rue ; prenez un numéro et ne vous éloignez pas.
+377|Pizzeria de quartier avec une longue histoire, connue pour sa pizza frite et ses pizzas classiques au feu de bois.
+378|Elle se trouve à Materdei, un peu à l'écart du centre ; idéal pour y aller sans se presser.
+379|Pizzeria qui affirme avoir inventé la pizza margherita en l'honneur d'une reine ; elle se trouve dans le centre, près de Toledo.
+380|La pizza se mange avec un couteau et une fourchette, comme le demanderaient les Napolitains.
+381|Pizzeria de la Via dei Tribunali, avec une famille de pizzaiolos très connus et des files d'attente très longues.
+382|Arrivez avant l'heure de pointe et attendez à la porte ; la famille a plus d'un établissement.
+383|Pizzeria historique de la rue Tribunali, connue pour sa pizza frite, la fritta, qui se mange dans la rue.
+384|Commandez une pizza frite à emporter et promenez-vous dans le quartier.
+385|Grande pizzeria avec une vaste salle et une longue histoire, en face de la gare, connue pour sa pâte moelleuse et épaisse.
+386|C'est une bonne option si vous arrivez affamé de la gare.
+387|Pizzeria moderne à Chiaia, avec des ingrédients de la région et vue sur la Villa Comunale.
+388|Il y a des tables dehors quand il fait beau.
+389|Pizzeria d'une famille de pizzaiolos à Chiaia, avec une carte plus longue que celle des pizzerias classiques.
+390|Elle se remplit d'habitants du quartier ; réservez si vous venez en groupe.
+391|Pizzeria historique du centre, avec une longue carte de pizzas et de plats de la cuisine napolitaine.
+392|C'est pratique pour les groupes et il n'y a pas beaucoup de file d'attente.
+393|Pizza frite et street food
+394|Fritures napolitaines servies dans un cornet en papier : croquettes, pâtes frites, calamars et légumes.
+395|Ça se mange debout, bien chaud ; c'est un goûter idéal dans le centre.
+396|Stand de pizza frite farcie et de calzone à emporter, tout près de la place du Plébiscite.
+397|On peut la prendre à emporter et la manger sur la place.
+398|pizza frite
+399|Toledo
+400|Boutique de pizza frite farcie à la ricotta, charcuterie et légumes, près de la gare.
+401|Une option rapide et bon marché quand on est pressé.
+402|Friggitoria de quartier au Vomero, avec des fritures napolitaines et des croquettes à emporter.
+403|Commandez un cuoppo mixte pour goûter à tout.
+404|Stand de fritures sur la rue Toledo, avec des pâtes frites, des croquettes et de petites pizzas frites.
+405|C'est un arrêt rapide au milieu du shopping.
+406|Trattorias napolitaines
+407|Trattoria simple près du port, avec des pâtes, du poisson et des plats maison du jour.
+408|Il y a des tables dans la rue et beaucoup d'habitués du quartier.
+409|Trattoria cachée dans une ruelle des Quartiers Espagnols, avec une cuisine napolitaine maison.
+410|Commandez le plat du jour et partagez les portions.
+411|Quartieri
+412|Trattoria de quartier sur la Via dei Tribunali, avec des pâtes et des plats traditionnels à prix modéré.
+413|Les portions sont copieuses ; commandez-en une pour deux si vous n'avez pas très faim.
+414|Tribunali
+415|Adresse spécialisée dans le ragù napolitain, la sauce à la viande mijotée pendant de longues heures, servie avec des pâtes.
+416|Il y a aussi une version à emporter dans une autre rue du centre.
+417|ragù
+418|Osteria de cuisine régionale avec des plats de pâtes maison, à deux pas de l'université.
+419|Elle fonctionne sur réservation le soir.
+420|Trattoria de la rue Santa Brigida, près du Castel Nuovo, avec des plats napolitains et de la pizza.
+421|C'est une option pratique pour déjeuner près du port.
+422|Enotrattoria qui mêle cuisine de poisson et plats italiens, dans un quartier au nord du centre.
+423|Il y a des tables en terrasse et des vins de la région.
+424|Restaurant de poisson et de morue près de la place Dante, avec une cuisine de marin.
+425|Commandez la morue, qui est la spécialité de la maison.
+426|Taverne de cuisine régionale italienne et de pizza, sur le chemin de Capodimonte.
+427|Capodimonte
+428|Restaurants de poisson et de cuisine d'auteur
+429|Restaurant face au port de Borgo Marinari, avec une cuisine de poisson et de fruits de mer et une terrasse avec vue.
+430|Réservez une table en terrasse à l'avance.
+431|Restaurant de poisson avec des tables au-dessus de l'eau, dans le petit port de pêche.
+432|La vue sur la baie est le principal attrait.
+433|Restaurant sur le Lungomare avec des pâtes et du poisson frais, face au château.
+434|Pour un dîner avec vue ; il vaut mieux réserver.
+435|Lungomare
+436|Restaurant gastronomique dans un palais du centre historique, avec une cuisine créative de produits de la région.
+437|C'est un dîner d'exception : réservez à l'avance et renseignez-vous sur le menu dégustation.
+438|Restaurant avec terrasse en hauteur dans un hôtel du centre, avec vue sur les toits et la baie.
+439|On réserve à l'avance pour dîner avec vue.
+440|Auberge de cuisine napolitaine avec des plats de poisson, dans une ruelle du centre historique.
+441|Un endroit tranquille pour dîner sans se presser.
+442|Adresse avec du poisson frais cuisiné à la minute, dans les rues derrière Toledo.
+443|Demandez le poisson du jour, selon l'arrivage.
+444|Restaurant de cuisine italienne moderne à côté de la Galleria Umberto I, à deux pas de l'opéra.
+445|Une bonne option avant ou après un spectacle au San Carlo.
+446|Café historique du début du XXe siècle avec des salons décorés, à côté de la place du Plébiscite, célèbre pour ses petites pâtisseries.
+447|Prenez votre café au comptoir, c'est beaucoup moins cher qu'aux tables.
+448|Pâtisserie classique de Naples, connue pour le ministeriale, un bonbon au chocolat, et la sfogliatella.
+449|Goûtez le babà et rapportez une boîte de douceurs.
+450|babà
+451|Pâtisserie à côté de la gare, célèbre pour ses sfogliatelle chaudes, des feuilletés fourrés à la ricotta.
+452|On les mange chaudes et fraîchement faites, idéal pour un petit-déjeuner à l'arrivée.
+453|Pâtisserie de la Sanità, inventrice du fiocco di neve, un pain sucré fourré de crème.
+454|Elle se trouve dans un quartier populaire, près des catacombes.
+455|fiocco di neve
+456|Café de comptoir, avec un espresso crémeux et très sucré, servi en quelques secondes et debout.
+457|C'est un café court et rapide ; idéal pour une pause.
+458|Pâtisserie à Chiaia avec des tartes, des petites pâtisseries et la fameuse torta caprese.
+459|Goûtez la caprese au chocolat et aux amandes.
+460|Glacier au Vomero avec des glaces artisanales et des coupes avec de la crème.
+461|Une belle façon de terminer une balade dans le quartier.
+462|Glacier sur la place Trieste e Trento, à deux pas du Gambrinus et du Palais Royal.
+463|Une pause sucrée au pied du Palais Royal.
+464|Glacier historique de la rue Toledo, avec des glaces artisanales et des spécialités de pâtisserie.
+465|Prenez un cornet pour vous promener sur la Toledo.
+466|Restaurant asiatique près du port, avec des sushis et de la cuisine chinoise et japonaise.
+467|Une alternative quand on veut changer de saveurs.
+468|Churrascaria brésilienne au Vomero, avec des morceaux de viande servis à la façon des rodízios.
+469|Une bonne étape pour les Argentins qui ont la nostalgie de l'asado.
+470|Local de tacos mexicains à emporter, dans le centre-ville.
+471|Un repas rapide et épicé entre deux pizzas.
+472|Hamburgerie sur la place du Nil, en plein centre historique, avec de la viande de la région.
+473|C'est près de Spaccanapoli et pratique pour manger un morceau rapidement.
+474|Boutique de pâtes fraîches à emporter, à deux pas du port, avec des portions et des sauces du jour.
+475|Idéal pour manger vite avant de prendre un bateau.
+476|Cuisine décontractée
+477|Adresse de croque-monsieur et de sandwichs rapides sur la place Municipio, près du port.
+478|Un arrêt rapide avant de prendre le bateau.
+479|Stand de street food napolitain au marché de Pignasecca, avec des tripes et d'autres plats traditionnels d'abats.
+480|C'est un goût très local, pas pour tous les palais.
+481|Adresse spécialisée dans la mozzarella de bufflonne, avec des planches et des plats froids et chauds dans une rue piétonne de Chiaia.
+482|Un bon endroit pour un dîner léger avec du vin.
+483|Boutique de produits laitiers et de plats légers à la mozzarella, dans une rue piétonne de Chiaia.
+484|Ça convient bien pour un déjeuner léger.
+485|produits laitiers
+486|Bars et musique
+487|Bar avec une petite vitrine de vestiges archéologiques, dans une rue de librairies et de bars du centre.
+488|C'est un bon début de soirée dans le centre historique.
+489|Bar à cocktails près de l'université, avec un grand comptoir et des tables dans la rue.
+490|Il y a généralement beaucoup d'étudiants et de jeunes.
+491|Bar à bières et spiritueux dans une rue piétonne de Chiaia, avec un large choix de bières artisanales.
+492|C'est l'un des endroits pour commencer la soirée à Chiaia.
+493|Café et librairie historique sur la place Bellini, avec des tables dehors et une programmation culturelle.
+494|Un endroit pour boire un verre et lire.
+495|Bar à spritz dans les Quartiers Espagnols, avec des tables dans une rue étroite et une musique tranquille.
+496|C'est un bon endroit pour commencer la soirée avec un apéritif.
+497|Bar à apéritifs dans une rue des Quartiers Espagnols, avec des spritz et des planches.
+498|Plage urbaine avec bar et musique au bord du Lungomare, ouverte le jour et à la tombée du soir en été.
+499|On y entre depuis la promenade ; en été, elle se remplit de jeunes.
+500|Plage avec des bars et une discothèque d'été, dans le quartier de Bagnoli, avec de la musique et des fêtes en plein air.
+501|En été, c'est l'endroit pour danser au bord de la mer ; on y arrive par la ligne 2 ou par la Cumana.
+502|Centre culturel autogéré dans un ancien couvent, avec des concerts, du théâtre et des rencontres ouvertes.
+503|La programmation est variée : consultez leurs réseaux sociaux pour savoir ce qu'il y a quand vous y allez.
+504|Promenade en bord de mer, piétonne le jour et très fréquentée jusque tard, avec vue sur le Castel dell'Ovo et le Vésuve.
+505|On s'y promène tranquillement et il y a généralement beaucoup d'habitants.
+506|Bar du quartier de la place Bellini, la zone de bars et de vie nocturne du centre historique.
+507|On boit un verre debout ou aux tables de la place.
+508|Bellini
+509|Bar dans le quartier de la place Bellini, où les jeunes se retrouvent pour boire un verre avant de sortir.
+510|C'est un endroit simple pour commencer la soirée.
+511|Bar à cocktails dans le quartier de la place Bellini, avec des tables dans la rue.
+512|Idéal pour une bière avant le dîner.
+513|Métro de l'art et funiculaires
+514|L'une des plus belles stations de métro d'Europe, avec un tunnel bleu de mosaïques et des lumières qui évoquent la mer.
+515|Descendez même si vous ne prenez pas le métro : on peut la voir sans voyager, avec un ticket de métro.
+516|Station de métro avec des œuvres d'art contemporain d'artistes de plusieurs pays, à deux pas de l'université.
+517|Elle se combine bien avec une promenade sur Spaccanapoli.
+518|Station de la ligne 1 sur la place Dante, avec des œuvres d'art et un design moderne sous le centre historique.
+519|Elle est dans le centre, près de la place Bellini.
+520|Dante
+521|Funiculaire qui relie la rue Toledo au Vomero en quelques minutes, avec des wagons en bois et une vue sur la ville.
+522|Utilisez le même billet intégré que pour le métro.
+523|Funiculaire qui monte de Chiaia au Vomero, un moyen rapide de rejoindre le Castel Sant'Elmo et le quartier du haut.
+524|C'est la meilleure option si vous allez à San Martino avec des chaussures confortables.
+525|Funiculaire qui part de Montesanto et monte au quartier du Vomero, près de la Chartreuse et du Castel Sant'Elmo.
+526|Elle se combine avec le train Cumana, qui part de la même station.
+527|Montesanto
+528|Agences et locations
+529|Agence du centre qui organise des excursions d'une journée à Pompéi, Capri et sur la côte amalfitaine.
+530|Demandez un devis par e-mail et comparez-le avec le fait d'y aller par vos propres moyens.
+531|Pompéi
+532|Agence de voyages et d'excursions de Naples, pour des visites guidées de la ville et de la région.
+533|Demandez ce que le prix comprend, comme les billets d'entrée et les transferts.
+534|Agence de voyages près de la gare, avec des excursions en groupe vers les sites archéologiques et les îles.
+535|C'est une option pratique si vous arrivez en train.
+536|Agence de voyages et de billets avec un bureau dans le centre, près du Corso Umberto.
+537|Utile pour réserver des bateaux et des transferts.
+538|Agence de voyages près de la zone portuaire, avec des services de billets et d'excursions.
+539|Renseignez-vous sur les bateaux vers les îles depuis le quai voisin.
+540|Location de vélos électriques pour parcourir le Lungomare et les quartiers en une journée.
+541|Les rues sont pavées et très fréquentées : utilisez les vélos là où il y a une piste cyclable.
+542|électrique
+543|Office de tourisme dans le centre historique, près du Musée archéologique, avec des cartes et des conseils de visite.
+544|Demandez un plan papier et renseignez-vous sur les visites guidées.
+545|Agence de voyages du centre avec des excursions et des billets maritimes vers les îles du golfe.
+546|Vérifiez les horaires des bateaux avant de partir.
+547|Principal embarcadère des bateaux et hydroglisseurs vers Capri, Ischia, Procida et Sorrente, à côté du Castel Nuovo.
+548|Achetez votre billet aux guichets officiels et arrivez en avance.
+549|Ville romaine ensevelie par l'éruption du Vésuve en l'an 79, avec des rues, des maisons, des théâtres et des fresques très bien conservés.
+550|On y va en train Circumvesuviana jusqu'à Pompei Scavi ; emportez de l'eau et un chapeau.
+551|Vésuve
+552|Ville romaine également ensevelie par le Vésuve, plus petite que Pompéi mais avec des maisons, des mosaïques et des boiseries très bien conservées.
+553|On y va en Circumvesuviana (station Ercolano Scavi) et on la visite en une matinée.
+554|Complexe de thermes et de villas romaines en bord de mer dans les Champs Phlégréens, avec des mosaïques et des salles avec vue sur la baie.
+555|On y va en train Cumana depuis Montesanto.
+556|Champs Phlégréens
+557|Amphithéâtre romain très bien conservé, avec des sous-sols visibles en entier ; l'un des plus grands d'Italie.
+558|Il est à deux pas de la gare de Pozzuoli.
+559|Pozzuoli
+560|Première colonie grecque d'Italie, avec une acropole et la grotte attribuée à la sibylle de Cumes.
+561|C'est un endroit tranquille avec peu de touristes.
+562|Cratère volcanique endormi avec des fumerolles de vapeur et de la boue bouillonnante, à quelques kilomètres de Naples.
+563|Suivez les sentiers balisés : le sol est chaud.
+564|cratère
+565|Trois temples grecs très bien conservés sur une plaine au sud de Salerne, à côté d'un musée.
+566|C'est à environ deux heures de Naples en train ; il vaut mieux partir tôt.
+567|Salerno
+568|Îles, côte et parcs
+569|Volcan actif au-dessus du golfe, avec un chemin qui monte jusqu'au bord du cratère et une vue sur toute la baie.
+570|Portez des chaussures fermées et prenez une veste : là-haut, il y a du vent et il fait frais.
+571|Île de falaises et de ruelles au-dessus de la mer, avec la place de la Piazzetta, la Grotte d'Azur et des jardins avec vue.
+572|Arrivez tôt en bateau et repartez avant le dernier, qui n'attend pas.
+573|Grotte d'Azur
+574|Village dans la partie haute de l'île de Capri, avec la Villa San Michele et un télésiège vers le Monte Solaro.
+575|Montez en bus depuis Capri et redescendez à pied si le cœur vous en dit.
+576|Île volcanique avec des eaux thermales et des jardins, et un château aragonais sur un îlot relié au village.
+577|C'est la plus grande île du golfe ; mieux vaut prendre un bus ou louer un scooter.
+578|Petite île colorée, avec un port de pêche aux maisons pastel et des rues tranquilles.
+579|C'est l'île la plus tranquille du golfe ; on en fait le tour à pied en une journée.
+580|Village de la côte amalfitaine construit sur une falaise, avec des maisons colorées, des escaliers et une plage de galets.
+581|Les bus le long de la côte sont bondés en été : réservez à l'avance.
+582|Ville de la côte amalfitaine avec une cathédrale au sommet d'un grand escalier et un cloître du XIIIe siècle sur la place principale.
+583|La montée vers la cathédrale est raide ; combinez-la avec une balade autour du port.
+584|Village perché sur les hauteurs de la côte amalfitaine, avec des jardins offrant de belles vues et une villa médiévale à tour.
+585|On y va en bus depuis Amalfi et la visite prend une demi-journée.
+586|Ville perchée sur une falaise face au golfe, avec des ruelles, du limoncello et des belvédères ; terminus de la ligne Circumvesuviana.
+587|C'est le point de départ pour Capri et la côte amalfitaine.
+588|Palais royal baroque aux salles immenses et jardin de fontaines et de cascades de plus de trois kilomètres ; il a servi de décor à des films.
+589|On y va en train depuis Naples ; le parc est très grand, on peut louer des vélos.
+590|Aire marine protégée au large de Posillipo, avec des ruines romaines sous l'eau et deux petits îlots.
+591|On la visite en bateau à fond de verre ou en faisant du snorkeling.
+592|Tunnel romain creusé dans la roche qui reliait Posillipo à la côte, avec une ouverture sur la mer.
+593|Elle se visite avec un guide ; renseignez-vous sur les horaires des visites.
+594|Posillipo
+595|Auberge de jeunesse près du port, avec dortoirs et chambres privées, et une ambiance très routard.
+596|Il se trouve à quelques pas des bateaux pour les îles.
+597|Auberge en centre-ville, avec dortoirs et cuisine à disposition des hôtes.
+598|C'est un endroit simple et bon marché.
+599|Auberge près de la gare Centrale, pratique pour arriver ou partir en train.
+600|Le quartier de la gare est animé la nuit : arrivez tôt.
+601|Auberge à l'ambiance jeune avec des activités pour les hôtes, dans le centre historique.
+602|Renseignez-vous sur le bruit de la rue avant de réserver.
+603|Auberge en centre-ville à la décoration artistique, avec dortoirs.
+604|Il est près de Spaccanapoli.
+605|Auberges et B&B
+606|Petite maison d'hôtes en centre-ville, avec des chambres simples et petit-déjeuner souvent inclus.
+607|On réserve par e-mail ou via une plateforme ; demandez ce qu'il en est pour une arrivée tardive.
+608|B&B sur la via Toledo, près du métro et des Quartiers espagnols.
+609|Le bruit de la rue fait partie de l'expérience.
+610|B&B à côté de l'opéra et de la Galleria Umberto I, en centre-ville.
+611|C'est un excellent emplacement pour tout faire à pied.
+612|B&B dans une ambiance de demeure historique, près de la place Dante.
+613|Le quartier est bruyant la nuit mais très pratique.
+614|B&B dans la rue de la cathédrale, au cœur du centre historique.
+615|Demandez si l'ascenseur dessert votre étage.
+616|Hôtels 2 et 3 étoiles
+617|Hôtel simple face à la gare Centrale, pratique pour les séjours courts et les arrivées tardives.
+618|La place de la gare est animée la nuit ; demandez une chambre côté cour.
+619|Hôtel à prix modéré sur la via Mezzocannone, près de la place San Domenico Maggiore et de l'université.
+620|Il est à quelques pas de Spaccanapoli et des quartiers de bars.
+621|Hôtel de style moderne avec du mobilier design, sur la place Bellini, en plein centre.
+622|La nuit, la place est animée ; mieux vaut avoir des bouchons d'oreilles.
+623|Hôtel installé dans un palais historique de Spaccanapoli, à côté de la cathédrale.
+624|Il se trouve dans une ruelle piétonne ; arriver en taxi avec des valises est compliqué.
+625|Hôtel de charme dans un palais du XVIIIe siècle, à quelques pas de Santa Chiara.
+626|Les chambres ont des fresques d'origine ; demandez-en une côté cour pour mieux dormir.
+627|Petit hôtel élégant près de la basilique Santa Chiara.
+628|C'est un bon point de départ pour explorer Spaccanapoli à pied.
+629|Santa Chiara
+630|Hôtel dans le quartier de la cathédrale, à quelques pas de la Via Tribunali.
+631|Il se trouve dans une rue très fréquentée ; le bruit nocturne est courant.
+632|Hôtel moderne sur la via Toledo, près du métro et de la place du Plebiscito.
+633|Une bonne base pour aller à pied au Palais royal et aux châteaux.
+634|Hôtel face à la gare centrale, pratique si vous partez en train tôt le matin.
+635|La place est animée ; arrivez de jour.
+636|Hôtel classique sur le Lungomare, avec vue sur le Vésuve et le Castel dell'Ovo, qui a accueilli de nombreux artistes.
+637|La terrasse du restaurant a une belle vue ; elle vaut le détour même si vous n'y logez pas.
+638|Hôtel de luxe face au château de Borgo Marinari, avec des chambres donnant sur la baie.
+639|Hôtel historique sur la colline de Chiaia, avec une terrasse panoramique et vue sur le golfe.
+640|On y accède en taxi ou en funiculaire ; c'est une bonne base pour qui préfère le calme.
+641|Hôtel de luxe en bord de mer sur le Lungomare, à quelques pas du château.
+642|Beaucoup de chambres donnent sur la baie.
+643|Hôtel d'une chaîne internationale dans un bâtiment historique de Chiaia, avec vue sur la ville.
+644|Mieux vaut demander s'il existe un tarif avec petit-déjeuner.
+645|Petit hôtel avec jardin et piscine cachés derrière un portail du centre historique, près de la place Bellini.
+646|C'est l'un des rares endroits du centre avec un jardin.
+647|Hôtel de charme dans un palais du centre historique, avec peu de chambres et une décoration soignée.
+648|On prend un taxi jusqu'à la place ; le reste se fait à pied.
+649|Hôtel près de la chapelle Sansevero, dans une rue du centre historique.
+650|Les jeudis et le week-end, la rue se remplit de monde le soir.
+651|Sansevero
+652|Marché de rue de fruits, légumes, poisson et street food, l'un des plus anciens et des plus vivants de la ville.
+653|Goûtez la pizza frite ou les tripes aux stands de l'entrée.
+654|Marché de poisson, légumes et street food autour de l'ancienne porte de la ville.
+655|Faites attention à votre portefeuille : c'est un marché très fréquenté.
+656|Marché de quartier au Vomero, avec des étals de légumes, de poisson et de produits régionaux.
+657|Il est plus calme et plus local que ceux du centre.
+658|Atelier et boutique de figurines de crèche et de tableaux, sur la rue Spaccanapoli.
+659|Les prix dépendent de la taille et du détail ; demandez avant d'acheter.
+660|Boutique de figurines de crèche et d'artisanat, dans la rue des crèches.
+661|Achetez dans les ateliers : on y voit comment les pièces sont fabriquées.
+662|Boutique de statues et d'objets religieux du centre, avec des figurines de saints et de crèche.
+663|Boutique de souvenirs sur la via Toledo, avec des magnets, des T-shirts et des objets de Naples.
+664|C'est plus cher que les étals du marché : comparez.
+665|Boutique de souvenirs de l'équipe de football et de la ville, dans la rue qui monte vers Toledo.
+666|On y trouve des maillots de l'équipe de football et des écharpes bleues.
+667|Douceurs et boulangeries
+668|Boulangerie avec des tarallucci et des taralli, biscuits salés napolitains aux amandes, idéaux à emporter.
+669|Les taralli sont une bouchée typique et légère pour la valise.
+670|Boulangerie de la via Chiaia avec du pain et des bouchées sucrées et salées de la région.
+671|Une bonne adresse pour un petit-déjeuner rapide.
+672|Boulangerie traditionnelle dans la rue du marché de Pignasecca, avec du pain, de la pizza à la coupe et des bouchées frites.
+673|Demandez une part de pizza bien chaude.
+674|Pignasecca
+675|Boutique de douceurs et de touron dans une rue à côté du théâtre San Carlo.
+676|Rapportez du touron en cadeau.
+677|torrone
+678|La grande rue piétonne commerçante de la ville, avec des boutiques de mode, de chaussures et des chaînes internationales.
+679|Le week-end, elle est bondée ; faites attention à vos sacs.
+680|Rue commerçante de Chiaia avec des boutiques de mode italienne, des accessoires et des bijouteries.
+681|Passez au Gambrinus pour un café après le shopping.
+682|Rue élégante de Chiaia avec des boutiques de marques italiennes et internationales, des galeries d'art et des antiquaires.
+683|C'est plus une balade de lèche-vitrines qu'une sortie shopping.
+684|Boutique de mode napolitaine pour hommes et femmes sur la via Toledo, avec des vêtements de tailleur.
+685|La couture napolitaine est célèbre : renseignez-vous sur les chemises et les vestes.
+686|Magasin de vêtements et chaussures de sport au Vomero, une option pratique si vous avez besoin de quelque chose pour marcher.
+687|C'est utile si vous avez oublié vos chaussures confortables.
+688|Alimentari de quartier avec charcuterie, fromages, pain et boissons ; c'est l'épicerie traditionnelle napolitaine.
+689|Demandez un panino préparé sur place.
+690|Alimentari des Quartiers espagnols, avec des plats préparés, des boissons et des articles de base.
+691|Utile pour acheter de l'eau et quelque chose à grignoter.
+692|Supérette ouverte tard dans les Quartiers espagnols, avec des boissons, des snacks et des produits du quotidien.
+693|C'est une solution quand les supermarchés ferment.
+694|Supérette près de la place Municipio avec des boissons, des snacks et des articles de base.
+695|Pratique près du port.
+696|Municipio
+697|Supérette à Chiaia avec des produits du quotidien, des boissons et des snacks.
+698|Il est près de la Villa Comunale.
+699|Kiosque à journaux et magazines, qui vend aussi des cartes téléphoniques, des billets de transport et des souvenirs.
+700|Les billets de transport en commun s'achètent aussi dans les tabaccherie.
+701|Épicerie de quartier avec des produits alimentaires et des boissons dans une rue des Quartiers espagnols.
+702|Pratique pour acheter de l'eau et de quoi tenir la journée.
+703|Supermarché du centre, à quelques pas de la place Municipio et de Toledo.
+704|C'est pratique pour préparer un pique-nique.
+705|Supermarché à prix bas près de Toledo.
+706|Une option économique pour acheter à manger.
+707|Supermarché en centre-ville, avec boulangerie, charcuterie et boissons.
+708|Il y a des chariots et des sacs.
+709|Supermarché du centre de la chaîne Sole 365, près du Castel Nuovo.
+710|C'est bien pour acheter de l'eau et des snacks avant les bateaux.
+711|Supermarché près de la gare Centrale, avec un bon choix de produits locaux.
+712|Pratique si vous logez près de la gare.
+713|Supermarché Carrefour au Vomero, avec des produits frais et des packs.
+714|C'est bien si vous logez dans le haut de la ville.
+715|Supermarché Decò près de l'université, avec des prix modérés.
+716|Une bonne option si vous êtes près du centre historique.
+717|Stade du club de football de la ville, dans le quartier de Fuorigrotta, avec une ambiance passionnée les jours de match.
+718|Les matchs affichent complet : achetez vos billets à l'avance et venez en métro.
+719|Immense fresque de l'idole locale dans les Quartiers espagnols, lieu de pèlerinage pour les supporters.
+720|C'est gratuit et dans une rue de quartier : on y va, on regarde et on continue.
+721|Fresque dédiée à l'idole du football dans un quartier populaire, près de la Sanità.
+722|Il se combine bien avec la visite du cimetière des Fontanelle.
+723|Club nautique historique de Posillipo, avec piscine et activités d'aviron et de water-polo.
+724|Ouvert aux membres et aux visiteurs sur invitation : renseignez-vous avant.
+725|Club de tennis avec courts en terre battue, au-dessus de la Villa Comunale.
+726|On peut jouer en réservant avec un membre ou auprès du club.
+727|Centre sportif avec salle de sport et piscine dans le quartier du Vomero.
+728|Il existe des pass à la journée pour les visiteurs.
+729|Mer et plein air
+730|Promenade en bord de mer, piétonne le week-end, idéale pour courir ou faire du vélo avec vue sur le Vésuve.
+731|La rue est en partie piétonne et se remplit au coucher du soleil.
+732|Petite plage rocheuse sur la côte de Posillipo, pour se baigner avec vue sur la baie.
+733|Apportez des chaussures d'eau, la plage est faite de galets.
+734|Club de voile de la Lega Navale Italiana, dans le port de Molosiglio, avec des cours et des sorties en bateau.
+735|Contactez-les pour des cours ou des locations de courte durée.
+736|Club d'équitation du centre, avec des cours et des promenades à cheval.
+737|Il faut réserver et avoir déjà de l'expérience.
+738|Aquarium historique dans la Villa Comunale, le plus ancien d'Europe, avec des espèces du golfe de Naples.
+739|Il est petit et se visite vite ; idéal avec des enfants.
+740|Théâtre du XIXe siècle dans le centre historique, avec une grande salle et une programmation de théâtre et de musique.
+741|Consultez le programme et achetez à l'avance.
+742|Théâtre de la via Toledo avec comédie, musique et spectacles populaires.
+743|Il propose des représentations en soirée et le week-end.
+744|Théâtre historique de Chiaia, l'un des plus anciens de la ville, avec des pièces de théâtre napolitain.
+745|Les pièces sont généralement en italien et en dialecte.
+746|Théâtre permanent de la ville, à côté de la place Municipio, avec des pièces classiques et contemporaines.
+747|On achète en ligne ou au guichet du théâtre.
+748|Cinéma à plusieurs salles près de Spaccanapoli, avec des films d'auteur et des sorties récentes.
+749|Il y a parfois des versions originales sous-titrées.
+750|Musée du corail travaillé et des camées, dans une bijouterie historique du centre.
+751|C'est une visite courte qui se combine avec une balade autour du port.
+752|Petit musée et atelier où l'on répare des poupées anciennes, une curiosité du centre historique.
+753|C'est petit et très particulier, à quelques pas de Spaccanapoli.
+754|poupées
+755|Parc public sur la colline du Vomero, avec des arbres, des chemins et un belvédère sur la baie.
+756|C'est un endroit calme pour se reposer et pique-niquer.
+757|Jardin près du port, avec vue sur le Castel Nuovo et la mer, un bon endroit pour se reposer.
+758|Il y a des bancs et peu de monde ; une bonne pause avant les bateaux.
+759|Parc public de quartier au nord du centre, avec des aires de jeux et des chemins offrant des vues.
+760|C'est un parc d'habitants, calme et sans touristes.
+761|Musée universitaire avec des pièces anatomiques et une collection historique de sciences médicales.
+762|C'est une visite pour les curieux ; déconseillée aux personnes sensibles.
+763|Shopping et marchés
+764|Centre historique
+765|Élégant et commerçant
+766|Alentours et excursions
+767|Hors de la ville
+768|L'essentiel si vous n'avez qu'une journée.
+769|Jour 1 · matin
+770|Jour 1 · midi
+771|Jour 1 · après-midi
+772|Jour 2 · matin
+773|Jour 2 · après-midi
+774|Jour 2 · soir
+775|Jour 3 · matin
+776|Jour 3 · après-midi
+777|Jour 3 · coucher du soleil
+778|Balades, places et édifices sans payer d'entrée.
+779|Avec des enfants ou sous la pluie
+780|Aéroport
+781|Taxi
+782|Trains et bus longue distance
+783|Bus
+784|Bateaux
+785|Métro
+786|Bus et tramways
+787|Urgences (police, ambulance, pompiers)
+788|Ambulance
+789|Vols à l'arraché
+790|Circulation
+791|Souscrivez une assurance santé voyage ; les citoyens de l'Union européenne peuvent utiliser la carte européenne d'assurance maladie.
+792|Avec ces précautions, la plupart des séjours se passent sans problème.
+793|Distributeurs et change
+794|Il y a des distributeurs dans tout le centre. Si on vous demande d'opter pour l'euro ou pour votre monnaie, choisissez de payer en euros. Évitez de changer de l'argent dans la rue.
+795|TVA
+796|Les voyageurs venant de l'extérieur de l'Union européenne peuvent demander le remboursement de la TVA sur les gros achats, avec le formulaire du commerçant et la démarche à l'aéroport.
+797|Horaires et repas
+798|Déjeuner et dîner
+799|Café
+800|Printemps
+801|Été
+802|Automne
+803|Hiver
+804|Il y a du wifi dans les hôtels, les bars et l'office de tourisme. Avec une carte SIM d'un autre opérateur de l'Union européenne, le roaming s'utilise sans frais supplémentaires.
+805|Information touristique
+806|Billets d’entrée
+807|Pizza
+808|Églises
+809|Ex. : ITA Airways, Iberia, Ryanair…
+810|Site officiel de l'aéroport
+811|Site officiel de Trenitalia
+812|Carte SIM prépayée, activée aux bornes des boutiques
+813|En Italie, on vous demande votre passeport pour activer une carte SIM.
+814|Beaucoup de bars et de musées ont le Wi-Fi gratuit.
+815|On peut presque tout payer par carte, y compris sans contact.
+816|Retirez de l'argent aux distributeurs des banques (Bancomat) : les distributeurs isolés des zones touristiques prennent plus de frais.
+817|Si le distributeur ou le terminal de paiement propose de vous débiter dans votre devise, choisissez de payer en euros.
+818|Maggiore
+819|Locauto
+820|Hertz
+821|Avis
+822|Europcar
+823|Sixt
+824|Si votre permis n'est pas de l'Union européenne, en Italie vous devez aussi avoir le permis international ou une traduction officielle.
+825|Les autoroutes sont à péage : on paie à la sortie, par carte ou en espèces.
+826|Itinéraires en métro, bus et tram, avec horaires en temps réel.
+827|it.ud.microtek.ITTaxi
+828|Taxis et voitures avec chauffeur, avec prix estimé.
+829|Taxis et voitures avec chauffeur. Vous voyez le prix avant de commander.
+830|Trains rapides et régionaux dans toute l'Italie : horaires, billets et retards.
+831|Trains à grande vitesse vers les grandes villes d'Italie : horaires et billets.
+832|Pour manger
+833|Réservations au restaurant, parfois avec réduction.
+834|Livraison de repas.
+835|Pour traduire
+836|Pour parler avec ceux qui ne parlent pas votre langue : traduit ce que vous dites, les textes et les panneaux avec l'appareil photo.
+837|Grèves (sciopero) et manifestations (manifestazione) dans l'actualité du jour.
+838|⭐ Les temps forts de la semaine. Vérifiez sur leur page avant d'y aller.
+839|Salutation en entrant dans un commerce (l'après-midi, « Buonasera »)
+840|Au comptoir : c'est un expresso
+841|Démarches et aide consulaire.
+842|Mexique · Consulat
+843|Uruguay · Consulat
+844|Bolivie · Consulat
+845|Les pharmacies ouvertes, sur la carte.
+846|Pâtisserie
+847|Police
+848|Châteaux et palais
+849|3 monuments ou palais
+850|Monuments et palais
+851|Art et mémoire
+852|2 musées
+853|Lieux dans 4 quartiers différents
+854|Passeport en cours de validité, et une copie sur le téléphone
+855|Enregistrer les numéros d'urgence (112)
+856|Avec des enfants et par temps chaud
+857|Excursions d'une journée
+858|Juillet et août
+859|Forte chaleur
+860|15 août
+861|25 avril
+862|Jour de la Libération
+863|1er mai
+864|Fête du Travail
+865|Jour férié national.
+866|2 juin
+867|Fête de la République
+868|Mots que vous allez voir
+869|Coperto
+870|On les reconnaît à une croix verte ; les tours de garde sont affichés sur la porte de chacune.
+871|Le guide ne comprend que des lieux qui existent et se visitent, tirés de guides de voyage et de cartes ouvertes.
+872|baie
+873|galerie
+874|coupole
+875|basilique
+876|gothique
+877|tunnel
+878|contemporain
+879|céramique
+880|Places, parcs et points de vue
+881|classique
+882|gare
+883|Bonne halte après le musée.
+884|auberge
+885|asiatique
+886|brésilienne
+887|rapide
+888|librairie
+889|Le soir, la jeunesse s'y presse.
+890|informations
+891|Sites archéologiques
+892|volcan
+893|Auberges de jeunesse et refuges
+894|pratique
+895|Hôtels de luxe
+896|Demandez une chambre avec vue sur la mer.
+897|artisanat
+898|Demandez un emballage pour le voyage.
+899|Mode et design
+900|tailleur
+901|épicerie
+902|Stades et clubs
+903|Théâtres et musées
+904|Parcs et attractions

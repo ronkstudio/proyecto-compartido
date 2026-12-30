@@ -498,7 +498,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Las calles junto al parlamento, en la isla de Yeouido, se llenan de cerezos en flor y de gente que sale a pasear.": "Les rues près du Parlement, sur l'île de Yeouido, se couvrent de cerisiers en fleurs et de promeneurs.",
 "Abril o mayo, antes del cumpleaños de Buda": "Avril ou mai, avant l'anniversaire de Bouddha",
 "Un gran desfile nocturno de faroles por el centro y el templo Jogyesa decorado con miles de faroles de colores.": "Un grand défilé nocturne de lanternes dans le centre et le temple Jogyesa décoré de milliers de lanternes colorées.",
-"Día de la Liberación": "Jour de la Libération",
 "Feriado nacional que recuerda el fin de la ocupación japonesa en 1945, con actos en el centro de la ciudad.": "Jour férié qui commémore la fin de l'occupation japonaise en 1945, avec des cérémonies dans le centre-ville.",
 "La fiesta de la cosecha: tres días de feriado en que muchos viajan y algunos comercios cierran. Los palacios y museos suelen tener actividades especiales.": "La fête des récoltes : trois jours fériés pendant lesquels beaucoup voyagent et certains commerces ferment. Les palais et musées proposent souvent des activités spéciales.",
 "Festival de Fuegos Artificiales de Seúl": "Festival des feux d'artifice de Séoul",

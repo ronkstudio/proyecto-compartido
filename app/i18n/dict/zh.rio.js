@@ -466,7 +466,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Hotel de diseño frente al Arpoador, con una pileta en la terraza con vista a toda la playa.": "面朝阿尔波阿多尔的设计酒店，顶楼泳池可俯瞰整片海滩。",
 "El bar de la terraza es exclusivo para huéspedes.": "顶楼酒吧仅限住客。",
 "Hotel boutique de lujo frente al mar en Copacabana, con terraza y pileta.": "科帕卡巴纳海滨的奢华精品酒店，有露台和泳池。",
-"Pedí habitación con vista al mar.": "要海景房。",
 "Un hotel frente a la playa en la punta de Copacabana, con pileta en la terraza y vista al Fuerte.": "科帕卡巴纳尽头的海滨酒店，有顶楼泳池，可看到要塞。",
 "El bar de la terraza es lindo al atardecer.": "日落时顶楼酒吧很美。",
 "Una vieja hacienda de café convertida en hotel con jardines y vista a la bahía.": "由旧咖啡庄园改建的酒店，有花园和海湾景色。",

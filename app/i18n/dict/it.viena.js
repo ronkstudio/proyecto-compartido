@@ -424,7 +424,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Cerveza propia y patio en Neubau.": "Birra propria e cortile a Neubau.",
 "El patio se llena en verano.": "In estate il cortile si riempie.",
 "Cervecería junto al Belvedere, con platos abundantes.": "Birreria accanto al Belvedere, con piatti abbondanti.",
-"Buena parada después del museo.": "Buona sosta dopo il museo.",
 "Cervecería de barrio con jardín.": "Birreria di quartiere con giardino.",
 "Preguntá por la cerveza de estación.": "Chiedi la birra di stagione.",
 "Taberna de vino en una casa donde vivió Beethoven.": "Osteria del vino in una casa dove visse Beethoven.",

@@ -61,7 +61,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "En tierra firme: se llega en bus a Piazzale Roma o en barco Alilaguna.": "位于大陆：可乘公交到Piazzale Roma，或乘Alilaguna的船。",
 "Treviso (TSF)": "Treviso (TSF)",
 "Más lejos; hay buses hasta Venecia.": "距离更远；有公交到威尼斯。",
-"Santa Lucia": "Santa Lucia",
 "La estación sobre el Gran Canal, con trenes a toda Italia. No confundir con Venezia Mestre, en tierra firme.": "位于大运河边的车站，有开往意大利各地的火车。不要与大陆上的Venezia Mestre混淆。",
 "Góndolas y taxis acuáticos": "贡多拉和水上出租车",
 "Es un paseo, no un transporte: confirmá la tarifa y la duración antes de subir.": "这是游览项目，不是交通工具：上船前请确认价格和时长。",

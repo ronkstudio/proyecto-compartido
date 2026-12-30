@@ -519,7 +519,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Mercado del barrio junto al metro Széll Kálmán.": "Marché de quartier près du métro Széll Kálmán.",
 "Probá lángos en los puestos.": "Goûtez le lángos aux stands.",
 "La porcelana pintada a mano más famosa de Hungría.": "La porcelaine peinte à la main la plus célèbre de Hongrie.",
-"Pedí embalaje para el viaje.": "Demandez un emballage pour le voyage.",
 "Marca húngara de moda de diseño.": "Marque hongroise de mode de créateur.",
 "Las colecciones cambian por temporada.": "Les collections changent selon la saison.",
 "Boutique de lujo sobre la avenida elegante.": "Boutique de luxe sur l'avenue élégante.",

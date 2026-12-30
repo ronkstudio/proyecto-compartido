@@ -466,7 +466,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Hotel de diseño frente al Arpoador, con una pileta en la terraza con vista a toda la playa.": "アルポアドール前のデザインホテル。ビーチ全体を見渡す屋上プール。",
 "El bar de la terraza es exclusivo para huéspedes.": "屋上のバーは宿泊客専用。",
 "Hotel boutique de lujo frente al mar en Copacabana, con terraza y pileta.": "コパカバーナの海沿いの高級ブティックホテル。テラスとプール。",
-"Pedí habitación con vista al mar.": "海側の部屋をリクエストして。",
 "Un hotel frente a la playa en la punta de Copacabana, con pileta en la terraza y vista al Fuerte.": "コパカバーナの先端にあるビーチ前のホテル。屋上プールと要塞の眺め。",
 "El bar de la terraza es lindo al atardecer.": "屋上のバーは夕暮れが美しい。",
 "Una vieja hacienda de café convertida en hotel con jardines y vista a la bahía.": "古いコーヒー農園を改装した、庭園と湾の眺めのあるホテル。",

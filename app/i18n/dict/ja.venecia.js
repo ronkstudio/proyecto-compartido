@@ -61,7 +61,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "En tierra firme: se llega en bus a Piazzale Roma o en barco Alilaguna.": "本土にあります。Piazzale Romaまでバス、またはAlilagunaの船で行けます。",
 "Treviso (TSF)": "Treviso (TSF)",
 "Más lejos; hay buses hasta Venecia.": "少し遠めですが、ヴェネツィアまでバスがあります。",
-"Santa Lucia": "Santa Lucia",
 "La estación sobre el Gran Canal, con trenes a toda Italia. No confundir con Venezia Mestre, en tierra firme.": "大運河沿いの駅で、イタリア各地への列車があります。本土のVenezia Mestreと混同しないようにしましょう。",
 "Góndolas y taxis acuáticos": "ゴンドラと水上タクシー",
 "Es un paseo, no un transporte: confirmá la tarifa y la duración antes de subir.": "移動手段ではなく遊覧です。乗る前に料金と時間を確認しましょう。",

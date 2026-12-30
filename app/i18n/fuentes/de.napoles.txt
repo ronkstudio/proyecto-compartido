@@ -1,0 +1,904 @@
+1|Neapel
+2|Pizza, Gassen und der Vesuv über der Bucht
+3|Altstadt, Burgen, Paläste und die Bucht
+4|Neapolitanische Pizza, Frittiertes, Fisch und Gebäck
+5|Bars, Weinbars und Musik im Zentrum und in Chiaia
+6|Unterwelt, Pompeji, der Vesuv und Bootsausflüge
+7|Pompeji, Herculaneum, Capri, Ischia und die Amalfiküste
+8|Hotels an der Bucht, Hostels und Häuser im Zentrum
+9|Märkte, Krippen von San Gregorio Armeno und Mode
+10|Fußball, Spaziergänge am Meer, Strände und Wanderwege
+11|Theater, Museen, Aquarium und Ideen für Kinder
+12|Gassen, Kirchen und Pizza
+13|Das alte Herz der Stadt, UNESCO-Welterbe, mit der Spaccanapoli, der Via dei Tribunali, der Kathedrale, den Kapellen, den Krippen von San Gregorio Armeno und den klassischen Pizzerien.
+14|Sehr authentisch und nah an allem; es ist laut, und die Straßen sind nachts eng und unübersichtlich.
+15|Piazza Municipio und der Hafen
+16|Burgen und Abfahrt zu den Inseln
+17|Das Castel Nuovo, der Königspalast, die Galleria Umberto I, das Teatro San Carlo, die Piazza del Plebiscito und der Anleger, von dem die Boote zu den Inseln abfahren.
+18|Zentral und praktisch, um mit dem Boot oder der U-Bahn anzukommen; es gibt gehobene Hotels und tagsüber viel Betrieb.
+19|Quartieri Spagnoli und Toledo
+20|Viertelleben und Einkaufsstraße
+21|Die Via Toledo mit Geschäften und U-Bahn-Stationen mit Kunst und die Quartieri Spagnoli, ein Labyrinth aus Gässchen mit Altären, Wandbildern und aufgehängter Wäsche.
+22|Günstig und lebendig; tagsüber interessant, aber nachts sollte man besser nicht in menschenleere Gassen gehen.
+23|Lungomare und Santa Lucia
+24|Bucht und Castel dell'Ovo
+25|Die Uferpromenade mit dem Castel dell'Ovo, dem Borgo Marinari, Fischrestaurants, Hotels mit Blick auf den Vesuv und der Villa Comunale.
+26|Die schönste Gegend zum Übernachten, mit Blick auf die Bucht; sie ist teurer, aber ruhig und sicher.
+27|Chiaia
+28|Ein Viertel mit Einkaufsstraßen, Plätzen mit Cafés, jungem Nachtleben, der Villa Comunale und dem ältesten Aquarium Europas.
+29|Praktisch, mit guten Bars und Restaurants; die Preise sind etwas höher als im Zentrum.
+30|Vomero
+31|Aussichtspunkt und Wohnviertel
+32|Das Viertel auf dem Hügel mit der Certosa di San Martino, dem Castel Sant'Elmo, der Villa Floridiana und den besten Ausblicken auf die Bucht und den Vesuv.
+33|Ruhig und sicher, mit Standseilbahnen ins Zentrum; es liegt weiter weg vom Pizzeria-Viertel.
+34|Mergellina und Posillipo
+35|Yachthafen und Küste
+36|Die Gegend von Mergellina mit ihrem Fischer- und Tragflügelboothafen, dem Parco Virgiliano, dem Grab Vergils, Villen und kleinen Stränden an der Küste von Posillipo.
+37|Wohngegend mit schöner Aussicht; gut zum Übernachten, wenn Sie Ruhe und Meer bevorzugen.
+38|Capodimonte und Sanità
+39|Kunst und Volksviertel
+40|Das Archäologische Museum, der Palast und der Wald von Capodimonte, die Katakomben von San Gaudioso und San Gennaro und das Viertel Sanità mit dem Haus von Totò.
+41|Besser tagsüber besuchen; die Sanità ist ein Volksviertel und nachts nicht die ruhigste Gegend.
+42|Nahe Ziele für einen Tagesausflug: Pompeji, Herculaneum, der Vesuv, Capri, Ischia, Procida, die Amalfiküste, Caserta und die Phlegräischen Felder.
+43|Nicht zum Übernachten (außer eine Nacht auf den Inseln); zurück nach Neapel geht es mit dem Zug oder Boot.
+44|Neapel an 1 Tag
+45|Besorgen Sie das Ticket vorher: Die Plätze sind begrenzt.
+46|Erkunden Sie es zu Fuß, zwischen Kirchen und Werkstätten.
+47|Klassische Pizza, Margherita oder Marinara.
+48|Ein Kaffee an der Theke, wie die Neapolitaner.
+49|Der Blick auf den Vesuv gehört zu den besten der Stadt.
+50|Ein gemütlicher Spaziergang am Meer.
+51|Altstadt, Pompeji und die Bucht, in zügigem Tempo.
+52|Fahren Sie früh mit der Circumvesuviana los und nehmen Sie Wasser mit.
+53|Der Blick auf die Bucht von der Terrasse ist die große Belohnung.
+54|Neapel gratis
+55|Pläne drinnen oder mit Spielen für die schwierigen Stunden.
+56|Mosaike und Statuen aus Pompeji, ideal für Regentage.
+57|Frittiertes in der Papiertüte zum Essen im Gehen.
+58|Mit der Standseilbahn zum Vomero hinaufzufahren, lieben Kinder.
+59|Piscinola, Vomero, Museo, Toledo, Municipio und Garibaldi
+60|Garibaldi, Università, Municipio, Toledo, Museo und Vanvitelli
+61|Pozzuoli, Campi Flegrei, Montesanto, Garibaldi und Gianturco
+62|Mergellina, Cavour, Garibaldi und Campi Flegrei
+63|Mostra und Municipio, über Mergellina
+64|Mergellina, Chiaia, Arco Mirelli und Municipio
+65|Flughafen Neapel (NAP)
+66|Er wird auch Capodichino genannt und liegt wenige Kilometer nördlich des Zentrums. Es gibt Flüge aus weiten Teilen Europas und Verbindungen zu anderen Städten Italiens.
+67|Alibus
+68|Der Flughafenbus hat zwei Haltestellen: den Bahnhof Centrale und die Piazza Municipio am Hafen. Das Ticket kauft man an Bord, und es ist die einfachste Möglichkeit.
+69|Für mehrere Ziele gibt es Festpreise, die im Wagen sichtbar aushängen müssen. Nehmen Sie nur zugelassene Taxis mit sichtbarem Tarif und meiden Sie jeden, der Sie im Terminal anspricht.
+70|Napoli Centrale
+71|Es ist der Hauptbahnhof an der Piazza Garibaldi, mit Hochgeschwindigkeitszügen nach Rom, Florenz, Mailand und in den Süden. Planen Sie ein paar Minuten extra ein, um Ihren Bahnsteig zu finden.
+72|Rom
+73|Der Schnellzug braucht etwas mehr als eine Stunde; es gibt auch Regionalzüge, die langsamer und günstiger sind.
+74|Der Busbahnhof liegt südlich des Bahnhofs und vereint viele Unternehmen, nationale wie internationale.
+75|Kreuzfahrtschiffe und Fähren nach Sardinien, Sizilien und in andere Häfen legen an der Stazione Marittima nahe der Piazza Municipio an.
+76|U-Bahn, Standseilbahnen und Straßenbahn
+77|Es gibt drei Linien. Die 1 verbindet das Zentrum mit dem Vomero und ist die nützlichste; die 2 ist eine Stadtbahn, die die Stadt durchquert; die 6 ist eine Stadtbahn bis Mergellina.
+78|Standseilbahnen
+79|Vier Standseilbahnen führen auf den Hügel des Vomero und nach Posillipo. Sie sind schnell und eine gute Möglichkeit, zu den Aussichtspunkten zu gelangen.
+80|Die Stadtbusse sind oft voll und stehen im Verkehr: Nutzen Sie sie abends und am Wochenende. Es gibt zwei Straßenbahnlinien, eine davon an der Küste entlang.
+81|Tickets
+82|Es gibt ein Verbundticket, das für alle Verkehrsmittel in der Stadt gilt. Es wird in Tabaccherie, Kiosken, Bahnhöfen und über eine App verkauft; an Bord gibt es keins, und es wird mit Bußgeld kontrolliert.
+83|Kartenzahlung
+84|In der U-Bahn und in einigen Zügen kann man mit kontaktloser Karte bezahlen. Man muss sie auch beim Hinausgehen anlegen.
+85|Regionalzüge und Boote
+86|Circumvesuviana
+87|Es ist der Regionalzug, der in der Nähe des Bahnhofs Centrale abfährt und nach Herculaneum, Pompeji und Sorrent fährt. Er ist oft voll und es gibt Taschendiebe: Passen Sie auf Ihre Sachen auf.
+88|Cumana und Circumflegrea
+89|Sie fahren in Montesanto ab und durchqueren die Phlegräischen Felder und die Küste von Pozzuoli.
+90|Boote und Tragflügelboote
+91|Nach Capri, Ischia, Procida und zur Amalfiküste fahren sie vom Molo Beverello, von Mergellina und von Pozzuoli ab. Am besten kauft man das Ticket am offiziellen Schalter oder auf der Website der jeweiligen Gesellschaft.
+92|Taxis und zu Fuß
+93|Das Zentrum erkundet man zu Fuß, aber die Straßen sind gepflastert und sehr belebt.
+94|Bitten Sie immer darum, das Taxameter einzuschalten, oder vereinbaren Sie vor der Abfahrt einen Festpreis. Wenn man Ihnen etwas anderes berechnet, als die Preisliste im Wagen sagt, lassen Sie sie sich zeigen.
+95|Roller und Fahrräder
+96|Man kann sie mieten, aber der Verkehr ist dicht und die Straßen sind schwierig: nur für Erfahrene.
+97|Staatspolizei
+98|Neapel ist anderen großen europäischen Städten ähnlich, aber Taschendiebe sind am Bahnhof Centrale, in der Circumvesuviana und an sehr belebten Orten aktiv.
+99|Tragen Sie die Tasche quer über der Brust, nicht lose über der Schulter, und vermeiden Sie teure Uhren oder auffälligen Schmuck.
+100|Vorsicht vor Motorradfahrern, die dicht am Bordstein vorbeifahren: Benutzen Sie Ihr Handy nicht sichtbar direkt an der Straße.
+101|Gegenden bei Nacht
+102|Die Quartieri Spagnoli und die Sanità sind tagsüber interessant, aber nachts sollte man einsame Gassen meiden.
+103|Die Piazza Garibaldi vor dem Bahnhof ist kein guter Ort, um länger als nötig zu bleiben, besonders nachts.
+104|Der Lungomare, Mergellina und Chiaia sind meist bis spät voller Menschen und ruhiger.
+105|Taxis und Betrug
+106|Steigen Sie nur in zugelassene Taxis (weiß, mit dem Stadtwappen und einer Nummer an der Tür) und verlangen Sie vor der Abfahrt das Taxameter oder den Festpreis.
+107|Wenn Ihnen jemand Geschenke oder Fotos der Stadt anbietet, um danach Geld zu verlangen, sagen Sie Nein und gehen Sie weiter.
+108|Misstrauen Sie Leuten, die auf der Straße Tickets verkaufen wollen: Kaufen Sie auf der offiziellen Website des jeweiligen Ortes.
+109|Der Verkehr ist dicht und Motorradfahrer halten sich nicht immer an Ampeln: Überqueren Sie entschlossen und schauen Sie mehrmals.
+110|Es herrscht Rechtsverkehr: Schauen Sie beim Überqueren zuerst nach links.
+111|Wenn Sie ein Auto mieten, achten Sie auf Zonen mit Fahrbeschränkung und auf das Parken: Im Zentrum fährt man besser nicht mit dem Auto.
+112|Fußball und gutes Benehmen
+113|Fußball wird mit Leidenschaft gelebt: Tragen Sie auf der Straße und an Spieltagen keine Trikots anderer italienischer Vereine.
+114|Euro (EUR). Fast überall kann man mit Karte zahlen; für Cafés, Stände und Märkte sollte man etwas Bargeld dabeihaben.
+115|Sie ist nicht Pflicht. In vielen Lokalen werden Brot und Service (coperto) schon berechnet; war der Service gut, rundet man üblicherweise auf.
+116|Das Mittagessen findet früh am Nachmittag statt, das Abendessen wird nach acht Uhr serviert. Viele Pizzerien öffnen abends, und an den berühmten Orten gibt es Schlangen.
+117|Kaffee trinkt man im Stehen an der Theke, er ist kurz und stark. An einem Tisch zu sitzen kostet meist mehr.
+118|Ruhetage
+119|Viele Lokale haben montags oder im August wegen Urlaub geschlossen. Sonntags schließen einige Geschäfte, und in den Kirchen finden Messen statt.
+120|Es ist eine der besten Zeiten: mild, mit langen Tagen und weniger Hitze als im Sommer. Für die Inseln ist es Hochsaison.
+121|Sehr heiß und sonnig, mit vielen Menschen auf den Inseln und an der Küste. Am besten besichtigt man früh und ruht mittags.
+122|Mild und regnerischer; es gibt weniger Touristen, und man isst sehr gut.
+123|Kurz und mild, mit etwas Regen. Eine gute Zeit für Museen, Pizza und entspannte Ausflüge.
+124|230 V mit Steckdosen für zwei oder drei dünne runde Stifte; nehmen Sie einen Adapter mit, wenn Sie aus einem anderen Land kommen.
+125|Leitungswasser kann man trinken. Auf mehreren Plätzen gibt es Brunnen.
+126|Es gibt Informationsstellen in der Altstadt, in der Nähe des Archäologischen Museums, sowie am Bahnhof und am Flughafen.
+127|Einige Museen und Stätten verlangen Eintritt und haben Warteschlangen: Kaufen Sie das Ticket auf der offiziellen Website. Es gibt eine regionale Touristenkarte, die Museen und Verkehrsmittel einschließt.
+128|Neapolitanische Pizza, frittierte Pizza, sfogliatella, babà, Büffelmozzarella, Spaghetti mit Venusmuscheln und der Kaffee mit Crema.
+129|Pizza isst man sofort, mit Messer und Gabel oder in vier gefaltet. Die klassischen Pizzerien sind einfach und schnell.
+130|Zum Eintritt müssen Schultern und Knie bedeckt sein. Viele verlangen Eintritt oder schließen mittags für eine Weile.
+131|Aberglaube
+132|In Neapel glaubt man stark an Glücksbringer: Das rote Horn ist als Souvenir sehr beliebt.
+133|Außerhalb von Neapel
+134|Neapolitanischer Pass
+135|Markieren Sie die Orte, die Sie kennen, und sammeln Sie Stempel: Pizza, Burgen, Unterwelt, Pompeji ...
+136|Spätnachts in Neapel
+137|🍕 Pizza und Bars
+138|Keine Station in der Nähe: besser zu Fuß oder mit der Standseilbahn
+139|Was suchen Sie? Pizza, sfogliatella, Pompeji, Spaccanapoli ...
+140|z. B.: Castel dell'Ovo, Plebiscito, Spaccanapoli ...
+141|z. B.: Duomo, Napoli Centrale, Mergellina ...
+142|Unterwelt
+143|Bis ins Zentrum (Piazza del Plebiscito)
+144|Vom Flughafen Neapel (NAP)
+145|Vom Bahnhof Napoli Centrale
+146|Flughafen Neapel
+147|EAV: Circumvesuviana, Cumana und Circumflegrea
+148|Offizielle Website der Regionalzüge nach Pompeji, Herculaneum und Sorrent
+149|Trenitalia: Züge
+150|Der Alibus ist der Flughafenbus: Er hat nur zwei Haltestellen, den Bahnhof Centrale und die Piazza Municipio am Hafen. Bezahlt wird an Bord.
+151|Die zugelassenen Taxis stehen am Ausgang und haben Festpreise zu mehreren Zielen, die im Wagen sichtbar sein müssen. Meiden Sie jeden, der Sie im Terminal anspricht.
+152|Wenn Sie an diesem Flughafen umsteigen, gibt es keinen direkten Übergang von der Ankunft zum Abflug: Man muss erneut durch die Kontrolle.
+153|Wenn Sie mit dem Hochgeschwindigkeitszug am Bahnhof Centrale ankommen, fahren U-Bahn und Circumvesuviana vom selben Gebäude ab.
+154|Tickets, U-Bahn, Standseilbahnen und Regionalzüge
+155|EAV: Regionalzüge
+156|Offizielle Website der Circumvesuviana und der Cumana
+157|U-Bahn, Standseilbahnen, Straßenbahn, Taxis und Boote
+158|Es gibt ein Verbundticket für alle Verkehrsmittel in der Stadt; es wird an Bahnhöfen, in Tabaccherie und an Kiosken verkauft, nicht an Bord.
+159|In der U-Bahn kann man mit kontaktloser Karte bezahlen und muss sie auch beim Hinausgehen anlegen.
+160|Die Fahrkartenkontrollen finden stichprobenartig statt, und das Bußgeld für fehlende Tickets ist hoch.
+161|Für Fahrten innerhalb Neapels braucht man es nicht: Der Verkehr ist dicht und Parken schwierig. Es lohnt sich für Ausflüge aus der Stadt, zum Beispiel an die Amalfiküste, nach Caserta oder in den Süden Italiens.
+162|Fahren Sie nicht in die Altstadt: Dort gibt es Zonen mit Fahrbeschränkung (ZTL), und die Bußgelder landen später auf Ihrer Karte. Holen Sie das Auto am Flughafen oder am Bahnhof ab und stellen Sie es auf einem Parkplatz ab.
+163|Zum Bestellen offizieller Taxis in italienischen Städten.
+164|Für Reisen außerhalb von Neapel
+165|Betriebsmeldungen und Streiks (sciopero) der Circumvesuviana und der Cumana.
+166|Visit Naples: Tourismus-Website
+167|Tourismusinformation Neapel
+168|Neapel hat nur einen Flughafen (NAP), auch Capodichino genannt, wenige Kilometer vom Zentrum entfernt. Aus Argentinien kommt man fast immer mit Zwischenstopp in Madrid, Rom oder einer anderen europäischen Stadt an.
+169|Um die klassische Pizza mit Tomate, Mozzarella und Basilikum zu bestellen
+170|💳 Wie man zahlt und was das coperto ist
+171|🎫 So kauft man ein Ticket für U-Bahn und Standseilbahn
+172|⚠️ Vorsicht vor Taschendieben und nicht zugelassenen Taxis
+173|Informationsstelle in der Altstadt, nur wenige Schritte vom Archäologischen Museum entfernt, mit Karten und Tipps für Reisende.
+174|Touristeninformation · Altstadt
+175|Informationsbüro in der Altstadt mit Karten und Besichtigungstipps.
+176|Questura von Neapel
+177|Hauptquartier der Staatspolizei. Zum Anzeigen eines Diebstahls oder Verlusts von Dokumenten. Im Notfall rufen Sie 112 oder 113 an.
+178|Carabinieri · Provinzkommando
+179|Italienische Militärpolizei. Im Notfall rufen Sie 112 an.
+180|Carabinieri · Station Chiaia
+181|Wache der Carabinieri im Viertel Chiaia. Zum Anzeigen eines Diebstahls oder Verlusts.
+182|Carabinieri · Station Borgo Loreto
+183|Wache der Carabinieri in der Nähe des Bahnhofs Centrale.
+184|Pellegrini-Krankenhaus
+185|Öffentliches Krankenhaus im Zentrum, neben dem Markt von Pignasecca. Fragen Sie nach der Notaufnahme; im Notfall rufen Sie 118 an.
+186|Cardarelli-Krankenhaus
+187|Großes öffentliches Krankenhaus der Stadt, auf dem Hügel des Vomero. Für einen Krankenwagen rufen Sie 118 an.
+188|Loreto-Mare-Krankenhaus
+189|Öffentliches Krankenhaus in der Nähe des Bahnhofs Centrale. Im Notfall rufen Sie 118 an.
+190|Fatebenefratelli-Krankenhaus (Notaufnahme)
+191|Krankenhaus mit Notaufnahme in der Gegend von Posillipo.
+192|Santobono (Kindernotaufnahme)
+193|Kinderkrankenhaus mit Notaufnahme für Kinder.
+194|Brasilien · Konsulat
+195|Kolumbien · Konsulat
+196|Ecuador · Konsulat
+197|Peru · Konsulat
+198|Venezuela · Konsulat
+199|Paraguay · Konsulat
+200|USA · Konsulat
+201|Spanien · Konsulat
+202|Frankreich · Konsulat
+203|Deutschland · Konsulat
+204|Japan · Konsulat
+205|Bahnhof Napoli Centrale
+206|Der Hauptbahnhof: Hochgeschwindigkeitszüge, Regionalzüge und die U-Bahn. Pass auf deine Sachen auf dem Platz auf.
+207|Circumvesuviana · Porta Nolana
+208|Nahverkehrszug nach Herculaneum, Pompeji und Sorrent.
+209|Bahnhof Napoli Mergellina
+210|Bahnhof, U-Bahn und Tragflügelboot-Hafen im Westen der Stadt.
+211|Molo Beverello (Boote zu den Inseln)
+212|Boote und Tragflügelboote nach Capri, Ischia, Procida und Sorrent, direkt beim Castel Nuovo.
+213|Busbahnhof Metropark
+214|Fernbusse verschiedener Anbieter, südlich des Bahnhofs.
+215|Der Flughafen der Stadt: Der Alibus fährt ins Zentrum und zum Bahnhof.
+216|Lebensmittelladen (alimentari)
+217|Kirchen und Kapellen
+218|3 Kirchen oder Kapellen
+219|Das unterirdische Neapel
+220|Ein Rundgang unter der Stadt
+221|Untergrund und Katakomben
+222|Pizzaiolo
+223|3 klassische Pizzerien
+224|Klassische Pizzerien
+225|Neapolitanische Süßigkeiten
+226|2 Konditoreien oder Cafés
+227|Konditoreien und Cafés
+228|Ehrenneapolitaner
+229|Prüfen, ob für deine Staatsangehörigkeit eine Einreiseformalität nach Italien nötig ist
+230|Die Cappella Sansevero, das Archäologische Museum und Pompeji im Voraus reservieren
+231|Bequeme Schuhe für Kopfsteinpflaster und Treppen
+232|Auf Handy und Tasche im Bahnhof Centrale, in der Circumvesuviana und auf sehr belebten Straßen aufpassen
+233|Das Fahrticket vor dem Einsteigen in einer Tabaccheria oder am Bahnhof kaufen
+234|Bargeld in Euro für Cafés, Stände und Märkte dabeihaben
+235|Wenn du nach Pompeji oder zum Vesuv fährst, nimm Wasser, einen Hut und geschlossene Schuhe mit
+236|Klassiker von Neapel
+237|Pizza und Frittiertes
+238|Krippen und Kunsthandwerk
+239|Märkte und Kunsthandwerk
+240|Altstadt und Municipio
+241|Bucht, Chiaia und Vomero
+242|b&b
+243|Dezember und Anfang Januar
+244|Die Krippen von San Gregorio Armeno
+245|Die Straße der Krippenwerkstätten ist voller Menschen und neuer Figuren: Am besten früh hingehen und auf den Geldbeutel aufpassen.
+246|Woche vor Ostern und der folgende Montag
+247|Karwoche und Ostern
+248|Prozessionen und Messen in den Kirchen der Innenstadt; viele Geschäfte sind am Ostermontag geschlossen, und man probiert die Pastiera, das typische Dessert.
+249|Samstag vor dem ersten Sonntag im Mai
+250|Das Wunder des heiligen Januarius
+251|Zeremonie im Dom, bei der die Verflüssigung des Heiligenbluts erwartet wird; sie wiederholt sich am 19. September und am 16. Dezember.
+252|19. September
+253|Fest des heiligen Januarius
+254|Fest des Stadtpatrons mit Prozession und Zeremonie im Dom.
+255|Es ist die heißeste und vollste Zeit auf den Inseln und an der Küste: Besichtige Sehenswürdigkeiten im Freien früh und reserviere die Boote.
+256|Ferragosto
+257|Nationalfeiertag mitten im Sommer: Viele Geschäfte und Restaurants schließen wegen Urlaub.
+258|1. und 6. Januar
+259|Neujahr und Heilige Drei Könige
+260|Nationale Feiertage: Viele Geschäfte und Dienste haben besondere Öffnungszeiten.
+261|Nationalfeiertag mit Veranstaltungen in der Stadt.
+262|1. November
+263|Allerheiligen
+264|Nationalfeiertag: Man besucht die Friedhöfe.
+265|8., 25. und 26. Dezember
+266|Mariä Empfängnis, Weihnachten und Stephanstag
+267|Nationale Feiertage; die Stadt füllt sich mit Lichtern und Krippen.
+268|Pizza Margherita und Marinara
+269|Die zwei klassischen Pizzen: Die Margherita hat Tomate, Mozzarella und Basilikum; die Marinara Tomate, Knoblauch und Oregano.
+270|Eine Gebühr pro Person für Brot und Gedeck, die viele Restaurants extra berechnen.
+271|Cuoppo
+272|Eine Papiertüte mit gemischtem Frittiertem: Kroketten, frittierte Pasta, Tintenfisch und Gemüse.
+273|Sfogliatella und Babà
+274|Zwei typische Süßspeisen: Die Sfogliatella ist ein Blätterteiggebäck mit Ricotta-Füllung; der Babà ein in Rum getränkter Hefekuchen.
+275|Caffè sospeso
+276|Neapolitanischer Brauch, einen Kaffee extra zu bezahlen, damit ihn jemand trinken kann, der ihn sich nicht leisten kann.
+277|Nachbarschaftsladen mit Aufschnitt, Käse, Brot und Getränken.
+278|Tabaccheria
+279|Laden mit einem weißen T auf schwarzem Grund, wo man Fahrscheine, Briefmarken und Tabak kauft.
+280|Die lange, gerade Straße, die die Altstadt in zwei Hälften teilt.
+281|Wähle die 112 bei jedem Notfall oder die 118 für einen Krankenwagen. Wenn du EU-Tourist bist, nimm deine Gesundheitskarte mit; alle anderen eine Reiseversicherung.
+282|Trink im Sommer oft Wasser, trag einen Hut und vermeide es, mittags zu laufen: In Pompeji und am Vesuv gibt es wenig Schatten.
+283|Residenz der Bourbonenkönige gegenüber der Piazza del Plebiscito, mit Prunksälen, dem Hoftheater und einer großen Ehrentreppe.
+284|Geh von der Piazza hinein und sieh dir die Fassade mit den Statuen der Könige von Neapel an.
+285|Mittelalterliche Festung am Hafen mit runden Türmen und einem Triumphbogen der Renaissance; im Inneren befinden sich ein Museum und die Palatinische Kapelle.
+286|Das beste Foto gelingt von der Piazza Municipio aus, mit Burg und Hafen im Hintergrund.
+287|Burg auf einer Insel, die durch einen Damm mit der Küste verbunden ist, mit Blick auf die Bucht und den Vesuv; es ist die älteste Burg der Stadt.
+288|Geh bei Sonnenuntergang auf den Mauern spazieren und steig hinunter zum Hafen von Borgo Marinari.
+289|Sternförmige Festung auf dem Hügel Vomero, mit Panoramaterrassen über die ganze Stadt, den Golf und den Vesuv.
+290|Man fährt mit der Standseilbahn oder dem Vomero-Aufzug hinauf; nimm eine Jacke mit, wenn es windig ist.
+291|Überdachte Einkaufspassage aus dem späten 19. Jahrhundert, mit einer Kuppel aus Eisen und Glas und einem Mosaikboden mit Tierkreiszeichen.
+292|Geh durch den Eingang an der Via San Carlo und such unter der Kuppel das Tierkreiszeichen.
+293|Eines der ältesten Opernhäuser Europas, mit einem Saal mit sechs Rängen voller Logen in Rot und Gold.
+294|Wenn keine Vorstellung stattfindet, kann man es bei einer Führung besichtigen; reserviere über die offizielle Website.
+295|Ehemalige Burg der normannischen Könige und später Gerichtsgebäude; sie hat einen historischen Hof und einen großen Saal.
+296|Es ist ein Gerichtsgebäude: Sieh dir den Hof und die Fassade von der Porta Capuana aus an.
+297|Renaissance-Tor der alten Stadtmauer, flankiert von zwei Türmen aus Stein und Marmor.
+298|Es liegt neben dem Viertelmarkt, auf dem den ganzen Tag Betrieb herrscht.
+299|Barockpalast an der Via Toledo, in dem das Kunstmuseum einer Bank untergebracht ist, mit einem berühmten Gemälde von Caravaggio.
+300|Es ist ein kurzer Besuch von etwa einer Stunde, mitten auf der Flaniermeile Via Toledo.
+301|Klassizistische Villa einer Adelsfamilie, mit einem Kutschenmuseum und einem öffentlichen Garten gegenüber der Villa Comunale.
+302|Der Garten hat Schatten und Bänke; ein guter Ort für eine Pause in Chiaia.
+303|Mittelalterliches Stadttor mit zwei Türmen, umgeben von einem sehr lebhaften Straßenmarkt für Fisch und Gemüse.
+304|Ideal, um das Leben im Viertel zu sehen; pass im Gedränge auf deine Sachen auf.
+305|Dom des heiligen Januarius, mit der Schatzkapelle des Heiligen und einer barocken Krypta; jedes Jahr wird das Blutwunder erwartet.
+306|Der Eintritt ins Kirchenschiff ist frei; für die Schatzkapelle gibt es ein eigenes Ticket.
+307|san gennaro
+308|Barocke Kapelle mit dem Verhüllten Christus, einer Marmorskulptur, die für die Zartheit des Schleiers berühmt ist.
+309|Kauf das Ticket im Voraus: begrenzte Plätze und große Nachfrage.
+310|Kirche mit einer Fassade aus Stein in Diamantschliff, die sie unverwechselbar macht, vor einem Platz mit einer Säule.
+311|Im Inneren gibt es sehr reiche Fresken und Marmorarbeiten; kleide dich respektvoll.
+312|Gotische Basilika mit einem Kreuzgang aus handbemalten Fliesen mit ländlichen Szenen und einem Säulengarten.
+313|Für den Kreuzgang wird Eintritt verlangt, und er ist einer der ruhigsten Orte der Innenstadt.
+314|Kirche und Kloster neben der Krippenstraße; Kreuzgang und Kirche sind eine ruhige Pause in einem sehr belebten Viertel.
+315|Die Krippenstraße ist im Dezember sehr voll: Geh früh hin.
+316|Gotische Kirche, unter der sich die Ausgrabungen einer römischen und griechischen Straße und eines Marktes befinden; man steigt über eine Treppe hinunter.
+317|Sie lässt sich mit einem Museum verbinden; die Ausgrabungen sind ein guter Plan für Regentage.
+318|Gotische Basilika an einem Platz mit Obelisk, mit Königsgräbern und der Zelle des heiligen Thomas von Aquin.
+319|Der Platz ist ein guter Treffpunkt in der Innenstadt und von Bars umgeben.
+320|Klassizistische Kirche mit einer Kuppel und einer halbkreisförmigen Kolonnade nach dem Vorbild des Pantheons, gegenüber dem Königspalast.
+321|Die Kolonnade rahmt die Piazza del Plebiscito ein: Von der Mitte aus sieht man sie am besten.
+322|Karmeliterkirche mit einem hohen Glockenturm und einem hoch verehrten Kruzifix, in der Nähe von Hafen und Bahnhof.
+323|Der benachbarte Kreuzgang ist wenig bekannt und still.
+324|Geführter Rundgang durch den Untergrund der Stadt: alte griechische und römische Zisternen, Tunnel und Luftschutzbunker aus dem Krieg.
+325|Nimm eine Jacke mit: Unten ist es das ganze Jahr kühl, und der Weg führt durch enge Durchgänge.
+326|Tunnel
+327|Von den Bourbonenkönigen als Fluchtweg gebauter Tunnel, später als Luftschutzbunker und Depot genutzt.
+328|Nur mit Führung zu besichtigen; es gibt mehrere Touren mit unterschiedlichem Schwierigkeitsgrad.
+329|Frühchristliche Katakomben mit Fresken und Bischofsgräbern, in einem Hügelviertel neben dem Museum von Capodimonte.
+330|Nur mit Führung zu besichtigen; lässt sich gut mit Capodimonte verbinden.
+331|Katakomben unter der Basilika der Sanità, mit Gräbern und einem Beinhaus, in dem die Schädel von Adeligen an den Wänden ausgestellt waren.
+332|Wird zusammen mit der Kirche Santa Maria della Sanità besichtigt.
+333|Sanità
+334|Ehemaliger Tuffsteinbruch, der zu einem Beinhaus wurde, mit Tausenden gestapelten Schädeln, die im Viertel verehrt wurden.
+335|Der Eintritt ist meist frei; es ist sehr beeindruckend, besuche es mit Respekt.
+336|Reste eines römischen Theaters, versteckt zwischen den Häusern der Altstadt; heute sieht man einen Teil der Zuschauerränge in einem Gebäude.
+337|Besichtigung nur mit Reservierung, meist in kleinen Gruppen.
+338|Eines der bedeutendsten archäologischen Museen der Welt, mit Mosaiken, Statuen und Objekten aus Pompeji und Herculaneum.
+339|Kauf das Ticket auf der offiziellen Website; wenn du nach Pompeji fährst, besuche es vorher.
+340|Ehemaliger Königspalast auf einem Hügel, heute ein großes Gemäldemuseum, umgeben von einem riesigen Park.
+341|Der Wald ist kostenlos und eignet sich für einen Spaziergang, auch wenn du nicht ins Museum gehst.
+342|Ehemaliges Kloster auf dem Vomero mit Kreuzgängen, einer barocken Kirche, einem Stadtmuseum und weitem Blick über die Bucht.
+343|Geh die Treppe zu Fuß hinunter ins Zentrum, wenn du Lust hast: Der ganze Weg bietet schöne Aussichten.
+344|Museum für zeitgenössische Kunst in einem Palast im Zentrum, mit Installationen von Künstlern aus der Region und von auswärts.
+345|Meist gibt es Wechselausstellungen; sieh dir vorher das Programm an.
+346|Museum in der Villa Floridiana, mit Porzellan, Elfenbein und Keramik aus Europa und dem Orient.
+347|Der Park der Villa ist kostenlos und bietet Meerblick.
+348|Renaissance-Palast mit einer Sammlung von Waffen, Keramik und Gemälden, die ein sammelnder Fürst zusammengetragen hat.
+349|Es ist ein kleines Museum, fast ohne Besucher.
+350|Sammlung
+351|Museum neben dem Dom mit Schmuck, Büsten und Kostbarkeiten, die Könige und Päpste dem Stadtpatron gestiftet haben.
+352|Das Ticket ist getrennt von dem des Doms: Beides lässt sich in einem Rundgang verbinden.
+353|Eisenbahnmuseum in den ehemaligen Lokomotivwerken, mit den ersten Dampfmaschinen und den historischen Luxuszügen.
+354|Man erreicht es mit dem Nahverkehrszug ab Neapel; gut geeignet für einen Ausflug mit Kindern.
+355|Große halbkreisförmige Platzanlage zwischen dem Königspalast und der Kirche San Francesco di Paola; sie ist autofrei und das Zentrum des öffentlichen Lebens.
+356|Nachts ist er beleuchtet und es sind wenige Leute da: ein gutes Foto ohne Menschenmenge.
+357|Öffentlicher Park am Meer, mit Brunnen, Bäumen, Kiosken und dem ältesten Aquarium Europas.
+358|Ein guter Ort, um sich von den Straßen der Innenstadt zu erholen.
+359|Kleiner Fischerhafen am Fuß des Castel dell'Ovo, mit Fischrestaurants und Blick auf die Bucht.
+360|Ein kurzer, sehr fotogener Spaziergang, besonders bei Sonnenuntergang.
+361|Park hoch oben in Posillipo mit Blick auf die Bucht und die Inseln, neben einem Monument, das als Grab des Dichters gilt.
+362|Man erreicht ihn mit der Standseilbahn nach Mergellina oder mit dem Bus; die Aussicht ist offen und ohne Gebäude.
+363|Hügel der ersten griechischen Siedlung Neapels, mit Aussichtspunkt und einem Panoramaaufzug mit freiem Zugang.
+364|Der Aufzug fährt an der Via Santa Lucia ab und ist sehr bequem.
+365|Riesiger Park der Bourbonenkönige mit jahrhundertealten Bäumen, Wegen und Blick auf den Vesuv.
+366|Ideal zum Joggen, Radfahren oder für ein Picknick.
+367|Platz, umgeben von Bars und Buchhandlungen, an dessen einer Seite man die Reste der griechischen Mauern der antiken Neapolis sieht.
+368|Nachts füllt er sich mit jungen Leuten; tagsüber ist er ruhig.
+369|Lange, gerade Straße, die die Altstadt in zwei Hälften teilt, mit Kirchen, Werkstätten, Bars und Händlern.
+370|Lauf sie ganz ab, von Santa Chiara bis zur Gegend um den Bahnhof; es ist der beste Spaziergang, um die Stadt zu spüren.
+371|Schmale Straße mit Werkstätten, die das ganze Jahr über Krippenfiguren und Figuren aktueller Persönlichkeiten herstellen.
+372|Sie ist sehr überlaufen: Pass auf deinen Geldbeutel auf und geh früh hin.
+373|Botanischer Garten der Universität, im 19. Jahrhundert gegründet, mit Gewächshäusern, Palmen und Pflanzen aus aller Welt.
+374|Es gibt Bänke und Schatten; ein ruhiger Ort zum Ausruhen.
+375|Historische Pizzeria in der Altstadt, mit nur zwei Pizzen auf der Karte, Marinara und Margherita, und einer Schlange vor der Tür.
+376|Man wartet stehend auf der Straße; zieh eine Nummer und entferne dich nicht weit.
+377|Viertelpizzeria mit langer Geschichte, bekannt für die frittierte Pizza und ihre klassischen Pizzen aus dem Holzofen.
+378|Sie liegt in Materdei, etwas abseits des Zentrums; ideal, wenn man sich Zeit nimmt.
+379|Pizzeria, die behauptet, zu Ehren einer Königin die Pizza Margherita erfunden zu haben; sie liegt im Zentrum, nahe der Via Toledo.
+380|Die Pizza isst man mit Messer und Gabel, so wie es die Neapolitaner verlangen würden.
+381|Pizzeria in der Via dei Tribunali, mit einer sehr bekannten Pizzaiolo-Familie und sehr langen Schlangen.
+382|Komm vor der Stoßzeit und warte an der Tür; die Familie hat mehr als ein Lokal.
+383|Historische Pizzeria in der Via dei Tribunali, bekannt für die frittierte Pizza, die Fritta, die man auf der Straße isst.
+384|Bestell dir eine frittierte Pizza zum Mitnehmen und spaziere durch das Viertel.
+385|Große Pizzeria mit geräumigem Saal und langer Geschichte, gegenüber vom Bahnhof, bekannt für den weichen, hohen Teig.
+386|Eine gute Wahl, wenn du hungrig vom Bahnhof kommst.
+387|Moderne Pizzeria in Chiaia mit regionalen Zutaten und Blick auf die Villa Comunale.
+388|Bei gutem Wetter gibt es Tische draußen.
+389|Pizzeria einer Pizzaiolo-Familie in Chiaia, mit einer längeren Karte als bei den klassischen Pizzerien.
+390|Hier sind viele Leute aus dem Viertel; reserviere, wenn du mit einer Gruppe kommst.
+391|Historische Pizzeria im Zentrum mit einer langen Karte an Pizzen und neapolitanischen Gerichten.
+392|Praktisch für Gruppen, und es gibt nicht viel Warteschlange.
+393|Frittierte Pizza und Streetfood
+394|Neapolitanisches Frittiertes in der Papiertüte: Kroketten, frittierte Pasta, Tintenfisch und Gemüse.
+395|Man isst es im Stehen und heiß; ein idealer Snack im Zentrum.
+396|Stand mit gefüllter frittierter Pizza und Calzone zum Mitnehmen, ganz nah an der Piazza del Plebiscito.
+397|Man kann sie zum Mitnehmen bestellen und auf dem Platz essen.
+398|frittierte Pizza
+399|Toledo
+400|Laden mit frittierter Pizza, gefüllt mit Ricotta, Wurst und Gemüse, in Bahnhofsnähe.
+401|Eine schnelle, günstige Option, wenn es eilig ist.
+402|Friggitoria im Viertel Vomero mit neapolitanischem Frittiertem und Kroketten zum Mitnehmen.
+403|Bestell einen gemischten cuoppo, um alles zu probieren.
+404|Frittierstand in der Via Toledo mit frittierter Pasta, Kroketten und kleinen frittierten Pizzen.
+405|Ein schneller Stopp mitten beim Einkaufsbummel.
+406|Neapolitanische Trattorien
+407|Einfache Trattoria in Hafennähe mit Pasta, Fisch und hausgemachten Tagesgerichten.
+408|Es gibt Tische auf der Straße und viele Einheimische.
+409|Trattoria versteckt in einer Gasse der Spanischen Viertel, mit hausgemachter neapolitanischer Küche.
+410|Bestell das Tagesgericht und teilt die Portionen.
+411|Quartieri
+412|Trattoria im Viertel an der Via dei Tribunali mit Pasta und traditionellen Gerichten zu moderaten Preisen.
+413|Die Portionen sind groß; bestellt eine für zwei, wenn ihr nicht so hungrig seid.
+414|Tribunali
+415|Lokal, das auf neapolitanisches Ragù spezialisiert ist, die viele Stunden gekochte Fleischsoße, serviert mit Pasta.
+416|Es gibt auch eine Take-away-Filiale in einer anderen Straße im Zentrum.
+417|Ragù
+418|Osteria mit regionaler Küche und hausgemachten Pastagerichten, nur wenige Schritte von der Universität entfernt.
+419|Abends mit Reservierung.
+420|Trattoria in der Via Santa Brigida, nahe dem Castel Nuovo, mit neapolitanischen Gerichten und Pizza.
+421|Eine bequeme Option für ein Mittagessen in Hafennähe.
+422|Enotrattoria, die Fischküche und italienische Gerichte verbindet, in einer Gegend nördlich des Zentrums.
+423|Es gibt Tische im Freien und Weine aus der Region.
+424|Fisch- und Stockfischrestaurant nahe der Piazza Dante mit Seemannsküche.
+425|Bestell den Stockfisch, die Spezialität des Hauses.
+426|Taverne mit regionaler italienischer Küche und Pizza, auf dem Weg nach Capodimonte.
+427|Capodimonte
+428|Fischrestaurants und Restaurants mit Signature-Küche
+429|Restaurant gegenüber dem Hafen von Borgo Marinari mit Fisch- und Meeresfrüchteküche und Terrasse mit Aussicht.
+430|Reserviere rechtzeitig einen Tisch auf der Terrasse.
+431|Fischrestaurant mit Tischen über dem Wasser im kleinen Fischerhafen.
+432|Der Blick auf die Bucht ist die Hauptattraktion.
+433|Restaurant an der Lungomare mit Pasta und frischem Fisch, gegenüber dem Schloss.
+434|Für ein Abendessen mit Aussicht; am besten reservieren.
+435|Lungomare
+436|Gourmetrestaurant in einem Palazzo der Altstadt mit kreativer Küche aus regionalen Produkten.
+437|Ein besonderes Abendessen: Reserviere rechtzeitig und frag nach dem Degustationsmenü.
+438|Restaurant mit Dachterrasse in einem Hotel im Zentrum, mit Blick auf die Dächer und die Bucht.
+439|Für ein Abendessen mit Aussicht rechtzeitig reservieren.
+440|Hostaria mit neapolitanischer Küche und Fischgerichten, in einer Gasse der Altstadt.
+441|Ein ruhiger Ort für ein entspanntes Abendessen.
+442|Lokal mit frischem Fisch, der frisch zubereitet wird, in den Straßen hinter der Toledo.
+443|Frag nach dem Fisch des Tages, je nachdem, was frisch angekommen ist.
+444|Modernes italienisches Restaurant neben der Galleria Umberto I, nur wenige Schritte von der Oper entfernt.
+445|Eine gute Wahl vor oder nach einer Vorstellung im San Carlo.
+446|Historisches Café aus dem frühen 20. Jahrhundert mit dekorierten Sälen, neben der Piazza del Plebiscito, berühmt für sein Gebäck.
+447|Trink den Kaffee an der Theke, das ist viel günstiger als an den Tischen.
+448|Klassische Konditorei in Neapel, bekannt für das Ministeriale, eine Schokoladenpraline, und die Sfogliatella.
+449|Probier den Babà und nimm eine Schachtel Süßes mit.
+450|babà
+451|Konditorei neben dem Bahnhof, berühmt für heiße Sfogliatelle, Blätterteiggebäck mit Ricotta-Füllung.
+452|Man isst sie heiß und frisch gebacken, ideal als Frühstück bei der Ankunft.
+453|Konditorei in der Sanità, Erfinderin des Fiocco di Neve, eines süßen Brötchens mit Cremefüllung.
+454|Sie liegt in einem Arbeiterviertel, neben den Katakomben.
+455|fiocco di neve
+456|Café-Bar mit einem cremigen, sehr süßen Espresso, der in wenigen Sekunden und im Stehen serviert wird.
+457|Ein kurzer, schneller Kaffee; ideal für eine Pause.
+458|Konditorei in Chiaia mit Torten, Gebäck und der berühmten Torta Caprese.
+459|Probier die Caprese mit Schokolade und Mandeln.
+460|Eisdiele im Vomero mit handwerklichem Eis und Eisbechern mit Sahne.
+461|Ein schöner Abschluss für einen Spaziergang durchs Viertel.
+462|Eisdiele an der Piazza Trieste e Trento, nur wenige Schritte vom Gambrinus und dem Königspalast entfernt.
+463|Eine süße Pause am Fuß des Königspalasts.
+464|Historische Eisdiele in der Via Toledo mit handwerklichem Eis und Konditoreispezialitäten.
+465|Nimm dir eine Waffel mit und schlendere die Via Toledo entlang.
+466|Asiatisches Restaurant in Hafennähe mit Sushi sowie chinesischer und japanischer Küche.
+467|Eine Alternative, wenn du mal andere Geschmäcker möchtest.
+468|Brasilianisches Steakhaus im Vomero, mit Fleischstücken, die im Rodízio-Stil serviert werden.
+469|Ein guter Stopp für Argentinier, die den Asado vermissen.
+470|Mexikanischer Taco-Laden zum Mitnehmen im Stadtzentrum.
+471|Eine schnelle, scharfe Mahlzeit zwischen Pizzen.
+472|Burgerlokal an der Piazza del Nilo, mitten in der Altstadt, mit Fleisch aus der Region.
+473|Es liegt in der Nähe von Spaccanapoli und ist gut für einen schnellen Happen.
+474|Laden für frische Pasta zum Mitnehmen, nur wenige Schritte vom Hafen, mit Portionen und Soßen des Tages.
+475|Ideal für einen schnellen Happen, bevor du ein Boot nimmst.
+476|Lockeres Essen
+477|Laden für getoastete und schnelle Sandwiches an der Piazza Municipio, neben dem Hafen.
+478|Ein schneller Stopp, bevor du das Boot nimmst.
+479|Neapolitanischer Streetfood-Stand auf dem Markt von Pignasecca, mit Kutteln und anderen traditionellen Innereiengerichten.
+480|Es ist ein sehr lokaler Geschmack, nicht für jeden Gaumen.
+481|Lokal, das auf Büffelmozzarella spezialisiert ist, mit Platten sowie kalten und warmen Gerichten, in einer Fußgängerstraße in Chiaia.
+482|Ein guter Ort für ein leichtes Abendessen mit Wein.
+483|Laden mit Milchprodukten und leichten Gerichten mit Mozzarella, in einer Fußgängerstraße in Chiaia.
+484|Gut geeignet für ein leichtes Mittagessen.
+485|Milchprodukte
+486|Bars und Musik
+487|Bar mit einer kleinen Vitrine mit archäologischen Funden, in einer Straße mit Buchhandlungen und Bars im Zentrum.
+488|Ein guter Auftakt für den Abend in der Altstadt.
+489|Cocktailbar in der Nähe der Universität, mit breiter Theke und Tischen auf der Straße.
+490|Meist ist es voll mit Studenten und jungen Leuten.
+491|Bar für Bier und Spirituosen in einer Fußgängerstraße in Chiaia, mit einer großen Auswahl an Craft-Bieren.
+492|Einer der Orte, um den Abend in Chiaia zu beginnen.
+493|Historisches Café mit Buchhandlung an der Piazza Bellini, mit Tischen draußen und einem Kulturprogramm.
+494|Ein Ort, um etwas zu trinken und zu lesen.
+495|Spritz-Bar in den Spanischen Vierteln, mit Tischen in einer schmalen Straße und ruhiger Musik.
+496|Ein guter Ort, um den Abend mit einem Aperitif zu beginnen.
+497|Aperitif-Bar in einer Straße der Spanischen Viertel, mit Spritz und Platten.
+498|Stadtstrand mit Bar und Musik direkt an der Lungomare, im Sommer tagsüber und am frühen Abend geöffnet.
+499|Der Zugang erfolgt von der Promenade aus; im Sommer ist es voll mit jungen Leuten.
+500|Strand mit Bars und einer Sommerdisco im Gebiet von Bagnoli, mit Musik und Open-Air-Partys.
+501|Im Sommer ist es der Ort zum Tanzen am Meer; man erreicht ihn mit der Linie 2 oder der Cumana.
+502|Selbstverwaltetes Kulturzentrum in einem ehemaligen Kloster, mit Konzerten, Theater und offenen Treffen.
+503|Das Programm ist vielfältig: Schau in den sozialen Medien nach, was gerade läuft, wenn du hingehst.
+504|Meerpromenade, tagsüber Fußgängerzone und bis spät sehr belebt, mit Blick auf das Castel dell'Ovo und den Vesuv.
+505|Man kann gemütlich spazieren, und meistens sind viele Einheimische unterwegs.
+506|Bar in der Gegend der Piazza Bellini, dem Bar- und Nachtleben-Viertel der Altstadt.
+507|Man trinkt etwas im Stehen oder an den Tischen auf dem Platz.
+508|Bellini
+509|Bar in der Gegend der Piazza Bellini, wo sich junge Leute auf einen Drink treffen, bevor sie ausgehen.
+510|Ein unkomplizierter Ort, um den Abend zu beginnen.
+511|Cocktailbar in der Gegend der Piazza Bellini, mit Tischen auf der Straße.
+512|Ideal für ein Bier vor dem Abendessen.
+513|Kunst-U-Bahn und Standseilbahnen
+514|Eine der schönsten U-Bahn-Stationen Europas, mit einem blauen Mosaiktunnel und Lichtern, die das Meer nachahmen.
+515|Geh auch hinunter, wenn du nicht U-Bahn fährst: Mit einem U-Bahn-Ticket kann man sie sich ansehen, ohne zu fahren.
+516|U-Bahn-Station mit zeitgenössischer Kunst von Künstlern aus mehreren Ländern, nur wenige Schritte von der Universität entfernt.
+517|Passt gut zu einem Spaziergang durch die Spaccanapoli.
+518|Station der Linie 1 an der Piazza Dante, mit Kunstwerken und modernem Design unter der Altstadt.
+519|Sie liegt im Zentrum, nahe der Piazza Bellini.
+520|Dante
+521|Standseilbahn, die die Via Toledo in wenigen Minuten mit dem Vomero verbindet, mit Holzwagen und Blick auf die Stadt.
+522|Nutze dasselbe Verbundticket wie für die U-Bahn.
+523|Standseilbahn, die von Chiaia hinauf zum Vomero fährt, ein schneller Weg zum Castel Sant'Elmo und ins obere Viertel.
+524|Die beste Option, wenn du in bequemen Schuhen nach San Martino gehst.
+525|Standseilbahn, die von Montesanto abfährt und hinauf ins Viertel Vomero fährt, nahe der Certosa und dem Castel Sant'Elmo.
+526|Lässt sich mit dem Zug der Cumana kombinieren, der vom selben Bahnhof abfährt.
+527|Montesanto
+528|Agenturen und Verleih
+529|Agentur im Zentrum, die Tagesausflüge nach Pompeji, Capri und an die Amalfiküste organisiert.
+530|Frag per E-Mail ein Angebot an und vergleiche es mit einer Anreise auf eigene Faust.
+531|Pompeji
+532|Reise- und Ausflugsagentur in Neapel für geführte Touren durch die Stadt und die Region.
+533|Frag nach, was im Preis enthalten ist, zum Beispiel Eintrittskarten und Transfers.
+534|Reisebüro in Bahnhofsnähe mit Gruppenausflügen zu den archäologischen Stätten und zu den Inseln.
+535|Eine praktische Option, wenn du mit dem Zug ankommst.
+536|Reise- und Ticketagentur mit Büro im Zentrum, nahe dem Corso Umberto.
+537|Nützlich, um Boote und Transfers zu buchen.
+538|Reisebüro in der Nähe des Hafengebiets mit Ticket- und Ausflugsservice.
+539|Frag nach Booten zu den Inseln vom nahen Anleger.
+540|Verleih von E-Bikes, um die Lungomare und die Viertel an einem Tag zu erkunden.
+541|Die Straßen sind gepflastert und verkehrsreich: Nutze die Räder dort, wo es einen Radweg gibt.
+542|elektrisch
+543|Touristeninformation in der Altstadt, nahe dem Archäologischen Museum, mit Karten und Besuchstipps.
+544|Frag nach einer Papierkarte und erkundige dich nach Führungen.
+545|Reisebüro im Zentrum mit Ausflügen und Schiffstickets zu den Inseln im Golf.
+546|Prüfe die Fahrpläne der Boote, bevor du losgehst.
+547|Hauptanleger für Schiffe und Tragflügelboote nach Capri, Ischia, Procida und Sorrent, neben dem Castel Nuovo.
+548|Kauf das Ticket an den offiziellen Schaltern und komm rechtzeitig.
+549|Römische Stadt, die beim Ausbruch des Vesuvs im Jahr 79 verschüttet wurde, mit Straßen, Häusern, Theatern und sehr gut erhaltenen Fresken.
+550|Man erreicht es mit dem Zug der Circumvesuviana bis Pompei Scavi; nimm Wasser und einen Hut mit.
+551|Vesuv
+552|Römische Stadt, die ebenfalls vom Vesuv verschüttet wurde, kleiner als Pompeji, aber mit sehr gut erhaltenen Häusern, Mosaiken und Holzteilen.
+553|Man erreicht sie mit der Circumvesuviana (Station Ercolano Scavi) und besichtigt sie in einem Vormittag.
+554|Komplex aus römischen Thermen und Villen am Meer in den Phlegräischen Feldern, mit Mosaiken und Räumen mit Blick auf die Bucht.
+555|Man erreicht es mit dem Cumana-Zug ab Montesanto.
+556|Phlegräische Felder
+557|Sehr gut erhaltenes römisches Amphitheater, dessen Untergeschosse vollständig zu sehen sind; eines der größten Italiens.
+558|Es liegt nur wenige Schritte vom Bahnhof Pozzuoli entfernt.
+559|Pozzuoli
+560|Erste griechische Kolonie Italiens, mit einer Akropolis und der Höhle, die der Sibylle von Cumae zugeschrieben wird.
+561|Ein ruhiger Ort mit wenigen Touristen.
+562|Schlafender Vulkankrater mit Dampffumarolen und kochendem Schlamm, wenige Kilometer von Neapel entfernt.
+563|Folge den markierten Wegen: Der Boden ist heiß.
+564|Krater
+565|Drei sehr gut erhaltene griechische Tempel in einer Ebene südlich von Salerno, neben einem Museum.
+566|Es liegt etwa zwei Stunden von Neapel mit dem Zug entfernt; am besten fährst du früh los.
+567|Salerno
+568|Inseln, Küste und Parks
+569|Aktiver Vulkan über dem Golf, mit einem Weg hinauf zum Kraterrand und Blick auf die ganze Bucht.
+570|Trag geschlossene Schuhe und nimm eine Jacke mit: Oben ist es windig und kühl.
+571|Insel mit Klippen und Gassen über dem Meer, mit dem Platz der Piazzetta, der Blauen Grotte und Gärten mit Aussicht.
+572|Komm früh mit dem Boot an und fahr vor dem letzten zurück, denn der wartet nicht.
+573|Blaue Grotte
+574|Dorf im oberen Teil der Insel Capri, mit der Villa San Michele und einem Sessellift zum Monte Solaro.
+575|Fahr mit dem Bus von Capri hinauf und geh zu Fuß zurück, wenn du Lust hast.
+576|Vulkaninsel mit Thermalquellen und Gärten sowie einer aragonesischen Burg auf einem Inselchen, das mit dem Ort verbunden ist.
+577|Es ist die größte Insel im Golf; am besten nimmst du den Bus oder mietest einen Roller.
+578|Kleine, bunte Insel mit einem Fischerhafen voller Pastellhäuser und ruhigen Gassen.
+579|Es ist die ruhigste Insel im Golf; man kann sie an einem Tag zu Fuß erkunden.
+580|Dorf an der Amalfiküste, auf einer Klippe erbaut, mit bunten Häusern, Treppen und einem Kiesstrand.
+581|Die Busse entlang der Küste sind im Sommer voll: Reserviere rechtzeitig.
+582|Ort an der Amalfiküste mit einer Kathedrale an einer großen Freitreppe und einem Kreuzgang aus dem 13. Jahrhundert am Hauptplatz.
+583|Der Aufstieg zur Kathedrale ist steil; verbinde ihn mit einem Spaziergang am Hafen.
+584|Dorf hoch über der Amalfiküste mit Gärten mit Aussicht und einer mittelalterlichen Villa mit Turm.
+585|Man erreicht es mit dem Bus ab Amalfi und besichtigt es in einem halben Tag.
+586|Stadt auf einer Klippe mit Blick auf den Golf, mit Gassen, Limoncello und Aussichtspunkten; Endstation der Circumvesuviana.
+587|Es ist der Ausgangspunkt für Capri und die Amalfiküste.
+588|Barocker Königspalast mit riesigen Sälen und einem über drei Kilometer langen Garten mit Brunnen und Wasserfällen; er war Filmkulisse.
+589|Man erreicht es mit dem Zug ab Neapel; der Park ist sehr groß, man kann Fahrräder mieten.
+590|Meeresschutzgebiet vor Posillipo, mit römischen Ruinen unter Wasser und zwei kleinen Inselchen.
+591|Man besichtigt es mit einem Glasbodenboot oder beim Schnorcheln.
+592|Römischer Tunnel, in den Fels gehauen, der Posillipo mit der Küste verband, mit einer Öffnung zum Meer.
+593|Man besichtigt es mit Führung; erkundige dich, wann Besichtigungen stattfinden.
+594|Posillipo
+595|Hostel in Hafennähe mit Mehrbettzimmern und Privatzimmern und einer typischen Backpacker-Atmosphäre.
+596|Es liegt nur wenige Schritte von den Booten zu den Inseln entfernt.
+597|Hostel im Stadtzentrum mit Mehrbettzimmern und einer Küche für Gäste.
+598|Es ist ein einfacher, günstiger Ort.
+599|Hostel in der Nähe des Bahnhofs Centrale, praktisch für Ankunft und Abreise mit dem Zug.
+600|Das Bahnhofsviertel ist nachts belebt: Komm früh an.
+601|Hostel mit jungem Flair und Aktivitäten für Gäste, im historischen Zentrum.
+602|Frag vor der Buchung nach dem Straßenlärm.
+603|Hostel im Zentrum mit künstlerischer Einrichtung und Mehrbettzimmern.
+604|Es liegt in der Nähe von Spaccanapoli.
+605|Hostels und B&Bs
+606|Kleine Pension im Zentrum mit einfachen Zimmern, oft mit Frühstück inklusive.
+607|Man bucht per E-Mail oder über eine Plattform; frag nach einer späten Ankunft.
+608|B&B in der Via Toledo, nahe der U-Bahn und den Spanischen Vierteln.
+609|Der Straßenlärm gehört zum Erlebnis dazu.
+610|B&B neben der Oper und der Galleria Umberto I, im Zentrum.
+611|Es ist eine ausgezeichnete Lage, um alles zu Fuß zu erkunden.
+612|B&B mit dem Flair einer historischen Residenz, nahe der Piazza Dante.
+613|Die Gegend ist nachts laut, aber sehr praktisch.
+614|B&B in der Straße der Kathedrale, mitten im historischen Zentrum.
+615|Frag, ob der Aufzug bis zu deinem Stockwerk fährt.
+616|Hotels mit 2 bis 3 Sternen
+617|Einfaches Hotel gegenüber dem Bahnhof Centrale, praktisch für kurze Reisen und späte Ankünfte.
+618|Der Bahnhofsplatz ist nachts belebt; bitte um ein Zimmer zum Innenhof.
+619|Preislich moderates Hotel in der Via Mezzocannone, nahe der Piazza San Domenico Maggiore und der Universität.
+620|Es liegt nur wenige Schritte von Spaccanapoli und den Barvierteln entfernt.
+621|Modernes Hotel mit Designermöbeln an der Piazza Bellini, mitten im Zentrum.
+622|Nachts ist der Platz belebt; mit Ohrstöpseln ist es besser.
+623|Hotel in einem historischen Palast an der Spaccanapoli, neben der Kathedrale.
+624|Es liegt in einer Fußgängergasse; mit Koffern per Taxi anzureisen ist umständlich.
+625|Charmantes Hotel in einem Palast aus dem 18. Jahrhundert, nur wenige Schritte von Santa Chiara.
+626|Die Zimmer haben originale Fresken; bitte um ein Zimmer nach hinten, um besser zu schlafen.
+627|Kleines, elegantes Hotel in der Nähe der Basilika Santa Chiara.
+628|Es ist ein guter Ort, um Spaccanapoli zu Fuß zu erkunden.
+629|Santa Chiara
+630|Hotel in der Nähe der Kathedrale, nur wenige Schritte von der Via Tribunali.
+631|Es liegt an einer sehr belebten Straße; nächtlicher Lärm ist normal.
+632|Modernes Hotel in der Via Toledo, nahe der U-Bahn und der Piazza del Plebiscito.
+633|Eine gute Basis, um zu Fuß zum Königspalast und zu den Burgen zu gehen.
+634|Hotel gegenüber dem Hauptbahnhof, praktisch, wenn du mit einem frühen Zug abreist.
+635|Der Platz ist belebt; komm bei Tageslicht an.
+636|Klassisches Hotel an der Lungomare mit Blick auf den Vesuv und das Castel dell'Ovo, in dem schon viele Künstler zu Gast waren.
+637|Die Restaurantterrasse hat eine tolle Aussicht; sie lohnt sich auch, wenn du nicht dort übernachtest.
+638|Luxushotel gegenüber der Burg von Borgo Marinari, mit Zimmern mit Blick auf die Bucht.
+639|Historisches Hotel auf dem Hügel von Chiaia, mit Panoramaterrasse und Blick auf den Golf.
+640|Man erreicht es per Taxi oder Standseilbahn; es ist eine gute Basis für alle, die Ruhe bevorzugen.
+641|Luxushotel direkt am Meer an der Lungomare, nur wenige Schritte von der Burg entfernt.
+642|Viele Zimmer haben Blick auf die Bucht.
+643|Hotel einer internationalen Kette in einem historischen Gebäude in Chiaia, mit Blick auf die Stadt.
+644|Frag am besten nach, ob es einen Tarif mit Frühstück gibt.
+645|Kleines Hotel mit Garten und Pool, versteckt hinter einem Tor im historischen Zentrum, neben der Piazza Bellini.
+646|Es ist eines der wenigen Häuser im Zentrum mit Garten.
+647|Boutique-Hotel in einem Palast im historischen Zentrum, mit wenigen Zimmern und sorgfältiger Einrichtung.
+648|Man fährt mit dem Taxi bis zum Platz; den Rest geht man zu Fuß.
+649|Hotel in der Nähe der Cappella Sansevero, in einer Straße des historischen Zentrums.
+650|Donnerstags und am Wochenende ist die Straße abends voller Menschen.
+651|Sansevero
+652|Straßenmarkt mit Obst, Gemüse, Fisch und Streetfood, einer der ältesten und lebendigsten der Stadt.
+653|Probier die frittierte Pizza oder die Kutteln an den Ständen am Eingang.
+654|Markt mit Fisch, Gemüse und Streetfood rund um das alte Stadttor.
+655|Pass auf deine Geldbörse auf: Der Markt ist sehr voll.
+656|Stadtteilmarkt im Vomero mit Ständen für Gemüse, Fisch und regionale Produkte.
+657|Er ist ruhiger und ursprünglicher als die im Zentrum.
+658|Werkstatt und Laden für Krippenfiguren und Gemälde, in der Straße Spaccanapoli.
+659|Die Preise hängen von Größe und Detailgrad ab; frag nach, bevor du kaufst.
+660|Laden für Krippenfiguren und Kunsthandwerk, in der Krippenstraße.
+661|Kauf in den Werkstätten: Dort siehst du, wie die Stücke entstehen.
+662|Laden für Statuen und religiöse Gegenstände im Zentrum, mit Heiligenfiguren und Krippenfiguren.
+663|Souvenirladen in der Via Toledo, mit Magneten, T-Shirts und Mitbringseln aus Neapel.
+664|Er ist teurer als die Marktstände: Vergleiche die Preise.
+665|Souvenirladen für die Fußballmannschaft und die Stadt, in der Straße, die zur Toledo hinaufführt.
+666|Es gibt Trikots der Fußballmannschaft und blaue Schals.
+667|Süßes und Bäckereien
+668|Bäckerei mit Tarallucci und Taralli, neapolitanischen herzhaften Keksen mit Mandeln, ideal zum Mitnehmen.
+669|Taralli sind ein typischer, leichter Snack für den Koffer.
+670|Bäckerei in der Via Chiaia mit Brot sowie süßen und herzhaften Happen aus der Region.
+671|Ein guter Stopp für ein schnelles Frühstück.
+672|Traditionelle Bäckerei in der Marktstraße von Pignasecca, mit Brot, Pizza vom Blech und frittierten Happen.
+673|Bestell die Pizza vom Blech heiß.
+674|Pignasecca
+675|Laden für Süßigkeiten und Nougat in einer Straße neben dem Teatro San Carlo.
+676|Nimm Nougat als Geschenk mit.
+677|Torrone
+678|Die große Fußgängereinkaufsstraße der Stadt, mit Modegeschäften, Schuhläden und internationalen Ketten.
+679|Am Wochenende ist es voll; pass auf deine Taschen auf.
+680|Einkaufsstraße in Chiaia mit italienischen Modegeschäften, Accessoires und Juwelieren.
+681|Schau nach dem Einkaufen im Gambrinus auf einen Kaffee vorbei.
+682|Elegante Straße in Chiaia mit Boutiquen italienischer und internationaler Marken, Kunstgalerien und Antiquitätenhändlern.
+683|Es ist eher ein Schaufensterbummel als ein Einkaufsbummel.
+684|Neapolitanisches Modegeschäft für Damen und Herren in der Via Toledo, mit Schneiderkleidung.
+685|Die neapolitanische Schneiderkunst ist berühmt: Frag nach Hemden und Sakkos.
+686|Sportbekleidungs- und Schuhgeschäft im Vomero, eine praktische Option, wenn du etwas zum Laufen brauchst.
+687|Praktisch, falls du bequeme Schuhe vergessen hast.
+688|Alimentari im Viertel mit Wurstwaren, Käse, Brot und Getränken; es ist der traditionelle neapolitanische Lebensmittelladen.
+689|Bestell ein frisch belegtes Panino.
+690|Alimentari in den Spanischen Vierteln, mit zubereiteten Speisen, Getränken und Grundnahrungsmitteln.
+691|Praktisch, um Wasser und etwas zum Knabbern zu kaufen.
+692|Bis spät geöffneter Minimarkt in den Spanischen Vierteln, mit Getränken, Snacks und Dingen des täglichen Bedarfs.
+693|Eine Option, wenn die Supermärkte geschlossen haben.
+694|Minimarkt nahe der Piazza Municipio mit Getränken, Snacks und Grundartikeln.
+695|Praktisch in der Nähe des Hafens.
+696|Municipio
+697|Minimarkt in Chiaia mit Dingen des täglichen Bedarfs, Getränken und Snacks.
+698|Es liegt in der Nähe der Villa Comunale.
+699|Zeitungskiosk für Zeitungen und Zeitschriften, der auch Telefonkarten, Fahrkarten und Souvenirs verkauft.
+700|Fahrkarten für den öffentlichen Nahverkehr kann man auch in tabaccherie kaufen.
+701|Nachbarschaftsladen mit Lebensmitteln und Getränken in einer Straße der Spanischen Viertel.
+702|Praktisch, um Wasser und etwas für den Tag zu kaufen.
+703|Zentraler Supermarkt, nur wenige Schritte von der Piazza Municipio und der Toledo entfernt.
+704|Praktisch, um ein Picknick zusammenzustellen.
+705|Preiswerter Supermarkt in der Nähe der Toledo.
+706|Eine günstige Möglichkeit, Essen zu kaufen.
+707|Supermarkt im Zentrum, mit Bäckerei, Aufschnitt und Getränken.
+708|Es gibt Einkaufswagen und Tüten.
+709|Zentraler Supermarkt der Kette Sole 365, nahe dem Castel Nuovo.
+710|Gut, um vor den Booten Wasser und Snacks zu kaufen.
+711|Supermarkt nahe dem Bahnhof Centrale, mit guter Auswahl an lokalen Produkten.
+712|Praktisch, wenn du in Bahnhofsnähe übernachtest.
+713|Carrefour-Supermarkt im Vomero, mit frischen Produkten und Multipacks.
+714|Gut, wenn du im oberen Stadtteil übernachtest.
+715|Decò-Supermarkt nahe der Universität, mit moderaten Preisen.
+716|Eine gute Option, wenn du in der Nähe des historischen Zentrums bist.
+717|Stadion des Fußballvereins der Stadt im Viertel Fuorigrotta, mit leidenschaftlicher Stimmung an Spieltagen.
+718|Die Spiele sind ausverkauft: Kauf die Tickets früh und komm mit der U-Bahn.
+719|Riesiges Wandbild des lokalen Idols in den Spanischen Vierteln, ein Pilgerort für Fans.
+720|Es ist kostenlos und liegt in einer Wohnstraße: hingehen, anschauen, weitergehen.
+721|Wandbild für das Fußballidol in einem Arbeiterviertel, nahe der Sanità.
+722|Passt gut zu einem Besuch des Friedhofs Fontanelle.
+723|Historischer Yachtclub in Posillipo, mit Pool sowie Ruder- und Wasserballangeboten.
+724|Offen für Mitglieder und für Besucher mit Einladung: Frag vorher nach.
+725|Tennisclub mit Sandplätzen oberhalb der Villa Comunale.
+726|Du kannst spielen, wenn du über ein Mitglied oder den Club reservierst.
+727|Sportzentrum mit Fitnessstudio und Schwimmbad im Viertel Vomero.
+728|Für Besucher gibt es Tageskarten.
+729|Meer und frische Luft
+730|Strandpromenade, am Wochenende autofrei, ideal zum Joggen oder Radfahren mit Blick auf den Vesuv.
+731|Die Straße ist teilweise Fußgängerzone und füllt sich zum Sonnenuntergang.
+732|Kleiner felsiger Strand an der Küste von Posillipo, zum Baden im Meer, mit Blick auf die Bucht.
+733|Nimm Badeschuhe mit, der Strand besteht aus Steinen.
+734|Segelclub der Lega Navale Italiana im Hafen von Molosiglio, mit Kursen und Bootsausflügen.
+735|Nimm Kontakt auf für Unterricht oder kurze Vermietungen.
+736|Zentral gelegener Reitclub, mit Reitstunden und Ausritten.
+737|Reservierung und Vorerfahrung sind erforderlich.
+738|Historisches Aquarium in der Villa Comunale, das älteste Europas, mit Arten aus dem Golf von Neapel.
+739|Es ist klein und schnell besichtigt; ideal mit Kindern.
+740|Theater aus dem 19. Jahrhundert im historischen Zentrum, mit großem Saal und einem Programm aus Theater und Musik.
+741|Schau ins Programm und kauf frühzeitig.
+742|Theater in der Via Toledo mit Komödie, Musik und Volksunterhaltung.
+743|Es gibt Vorstellungen am Abend und am Wochenende.
+744|Historisches Theater in Chiaia, eines der ältesten der Stadt, mit neapolitanischen Theaterstücken.
+745|Die Stücke sind meist auf Italienisch und im Dialekt.
+746|Das Stadttheater, neben der Piazza Municipio, mit klassischen und zeitgenössischen Stücken.
+747|Man kauft online oder an der Theaterkasse.
+748|Kino mit mehreren Sälen nahe der Spaccanapoli, mit Arthouse-Filmen und Neuerscheinungen.
+749|Manchmal gibt es Originalfassungen mit Untertiteln.
+750|Museum für bearbeitete Korallen und Kameen, in einem historischen Juweliergeschäft im Zentrum.
+751|Es ist ein kurzer Besuch, der sich mit einem Spaziergang am Hafen verbinden lässt.
+752|Kleines Museum und Werkstatt, in der antike Puppen repariert werden, eine Kuriosität des historischen Zentrums.
+753|Es ist klein und sehr eigenwillig, nur wenige Schritte von der Spaccanapoli entfernt.
+754|Puppen
+755|Öffentlicher Park auf dem Hügel des Vomero, mit Bäumen, Wegen und einem Aussichtspunkt über die Bucht.
+756|Es ist ein ruhiger Ort zum Ausruhen und für ein Picknick.
+757|Garten neben dem Hafen, mit Blick auf das Castel Nuovo und das Meer, ein guter Ort zum Ausruhen.
+758|Es gibt Bänke und wenig Betrieb; eine gute Pause vor den Booten.
+759|Öffentlicher Stadtteilpark nördlich des Zentrums, mit Spielplätzen und Wegen mit Aussicht.
+760|Es ist ein Park der Anwohner, ruhig und ohne Touristen.
+761|Universitätsmuseum mit anatomischen Präparaten und einer historischen Sammlung der Medizinwissenschaften.
+762|Ein Besuch für Neugierige; nichts für empfindliche Gemüter.
+763|Einkaufen und Märkte
+764|Altstadt
+765|Elegant und zum Einkaufen
+766|Umgebung und Ausflüge
+767|Außerhalb der Stadt
+768|Das Wichtigste, wenn du nur einen Tag hast.
+769|Tag 1 · Vormittag
+770|Tag 1 · Mittag
+771|Tag 1 · Nachmittag
+772|Tag 2 · Vormittag
+773|Tag 2 · Nachmittag
+774|Tag 2 · Abend
+775|Tag 3 · Vormittag
+776|Tag 3 · Nachmittag
+777|Tag 3 · Sonnenuntergang
+778|Spaziergänge, Plätze und Gebäude ohne Eintritt.
+779|Mit Kindern oder bei Regen
+780|Flughafen
+781|Taxi
+782|Fernzüge und Fernbusse
+783|Busse
+784|Fähren
+785|Metro
+786|Busse und Trams
+787|Notfälle (Polizei, Krankenwagen, Feuerwehr)
+788|Rettungsdienst
+789|Entreißdiebstähle
+790|Verkehr
+791|Schließen Sie eine Reisekrankenversicherung ab; Bürger der Europäischen Union können die Europäische Krankenversicherungskarte nutzen.
+792|Mit diesen Vorsichtsmaßnahmen verlaufen die meisten Besuche ohne Probleme.
+793|Geldautomaten und Geldwechsel
+794|Im ganzen Zentrum gibt es Geldautomaten. Wenn Sie gefragt werden, ob in Euro oder in Ihrer Währung, wählen Sie die Zahlung in Euro. Wechseln Sie kein Geld auf der Straße.
+795|MwSt.
+796|Reisende von außerhalb der Europäischen Union können sich bei größeren Einkäufen die Mehrwertsteuer erstatten lassen, mit dem Formular des Geschäfts und dem Verfahren am Flughafen.
+797|Zeiten und Mahlzeiten
+798|Mittag- und Abendessen
+799|Café
+800|Frühling
+801|Sommer
+802|Herbst
+803|Winter
+804|Es gibt WLAN in Hotels, Bars und im Tourismusbüro. Mit der SIM-Karte eines anderen Anbieters aus der Europäischen Union nutzen Sie Roaming ohne Zusatzkosten.
+805|Touristeninformation
+806|Eintrittskarten
+807|Pizza
+808|Kirchen
+809|Z. B.: ITA Airways, Iberia, Ryanair…
+810|Offizielle Website des Flughafens
+811|Offizielle Website von Trenitalia
+812|Prepaid-SIM, wird an Automaten in den Läden aktiviert
+813|In Italien braucht man zum Aktivieren einer SIM den Reisepass.
+814|Viele Bars und Museen haben kostenloses WLAN.
+815|Mit Karte kannst du fast alles bezahlen, auch kontaktlos.
+816|Heb Geld an Bankautomaten (Bancomat) ab: Einzelautomaten in Touristengegenden sind teurer.
+817|Wenn der Automat oder das Kartenlesegerät anbietet, in deiner Währung abzurechnen, wähle die Zahlung in Euro.
+818|Maggiore
+819|Locauto
+820|Hertz
+821|Avis
+822|Europcar
+823|Sixt
+824|Wenn dein Führerschein nicht aus der EU ist, musst du in Italien auch den Internationalen Führerschein oder eine amtliche Übersetzung dabeihaben.
+825|Die Autobahnen sind mautpflichtig: Bezahlt wird bei der Ausfahrt, mit Karte oder bar.
+826|Verbindungen mit Metro, Bus und Straßenbahn, mit Echtzeitdaten.
+827|it.ud.microtek.ITTaxi
+828|Taxis und Mietwagen mit Fahrer, mit geschätztem Preis.
+829|Taxis und Mietwagen mit Fahrer. Du siehst den Preis vor der Bestellung.
+830|Schnell- und Regionalzüge in ganz Italien: Fahrpläne, Tickets und Verspätungen.
+831|Schnellzüge in die großen Städte Italiens: Fahrpläne und Tickets.
+832|Zum Essen
+833|Restaurantreservierungen, manchmal mit Rabatt.
+834|Essenslieferung.
+835|Zum Übersetzen
+836|Um mit Menschen zu sprechen, die deine Sprache nicht sprechen: übersetzt, was du sagst, Texte und Schilder mit der Kamera.
+837|Streiks (Sciopero) und Demonstrationen (Manifestazione) in den Nachrichten des Tages.
+838|⭐ Highlights der Woche. Prüf vor dem Hingehen die Seite.
+839|Gruß beim Betreten eines Geschäfts (nachmittags „Buonasera“)
+840|An der Theke: Das ist ein Espresso
+841|Formalitäten und konsularische Hilfe.
+842|Mexiko · Konsulat
+843|Uruguay · Konsulat
+844|Bolivien · Konsulat
+845|Geöffnete Apotheken auf der Karte.
+846|Konditorei
+847|Polizei
+848|Burgen und Paläste
+849|3 Denkmäler oder Paläste
+850|Denkmäler und Paläste
+851|Kunst und Erinnerung
+852|2 Museen
+853|Orte in 4 verschiedenen Stadtvierteln
+854|Gültiger Reisepass und eine Kopie auf dem Handy
+855|Die Notrufnummern (112) speichern
+856|Mit Kindern und bei Hitze
+857|Tagesausflüge
+858|Juli und August
+859|Starke Hitze
+860|15. August
+861|25. April
+862|Tag der Befreiung
+863|1. Mai
+864|Tag der Arbeit
+865|Landesweiter Feiertag.
+866|2. Juni
+867|Tag der Republik
+868|Wörter, die du sehen wirst
+869|Coperto
+870|Man erkennt sie an einem grünen Kreuz; die Notdienstpläne hängen an der Tür jeder Apotheke.
+871|Der Führer enthält nur Orte, die es wirklich gibt und die man besuchen kann, entnommen aus Reiseführern und offenen Karten.
+872|Bucht
+873|Galerie
+874|Kuppel
+875|Basilika
+876|Gotik
+877|Tunnel
+878|zeitgenössisch
+879|Keramik
+880|Plätze, Parks und Aussichtspunkte
+881|klassisch
+882|Bahnhof
+883|Guter Stopp nach dem Museum.
+884|Gasthof
+885|asiatisch
+886|brasilianisch
+887|schnell
+888|Buchhandlung
+889|Abends füllt es sich mit jungen Leuten.
+890|Information
+891|Archäologische Stätten
+892|Vulkan
+893|Hostels und Herbergen
+894|praktisch
+895|Luxushotels
+896|Frag nach einem Zimmer mit Meerblick.
+897|Kunsthandwerk
+898|Bitte um eine reisefeste Verpackung.
+899|Mode und Design
+900|Schneiderei
+901|Lebensmittelladen
+902|Stadien und Clubs
+903|Theater und Museen
+904|Parks und Vergnügen

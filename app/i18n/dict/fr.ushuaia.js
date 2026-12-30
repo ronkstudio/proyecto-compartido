@@ -436,7 +436,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Está cerca del muelle.": "Il est près de la jetée.",
 "Hoteles y hosterías": "Hôtels et auberges",
 "Hostería céntrica.": "Auberge du centre.",
-"hostería": "auberge",
 "Hostería en la zona oeste.": "Auberge dans la zone ouest.",
 "Más tranquila; usá remís.": "Plus calme ; prenez un taxi.",
 "Cerca de las agencias de navegación.": "Près des agences de navigation.",

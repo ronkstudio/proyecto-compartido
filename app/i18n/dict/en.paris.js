@@ -74,7 +74,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Las estaciones grandes como Châtelet tienen pasillos muy largos. Si vas cargado, buscá una combinación más simple.": "Big stations like Châtelet have very long corridors. If you have luggage, look for a simpler connection.",
 "Accesibilidad": "Accessibility",
 "Muchas estaciones de metro tienen solo escaleras. La línea 14 y buena parte del RER tienen ascensores.": "Many metro stations only have stairs. Line 14 and much of the RER have lifts.",
-"Buses y tranvías": "Buses and trams",
 "Cubren toda la ciudad y sirven para ver París desde la ventana. El boleto se valida al subir, en la maquinita junto al chofer.": "They cover the whole city and let you see Paris through the window. Validate your ticket when boarding, at the machine next to the driver.",
 "Cuando cierra el metro funcionan los buses nocturnos Noctilien (con la letra N). Varios salen de Châtelet y de las grandes estaciones.": "When the metro closes, the Noctilien night buses (with the letter N) take over. Several leave from Châtelet and the main stations.",
 "Rodean la ciudad por los bulevares de las afueras. Son útiles para ir de un borde a otro sin pasar por el centro.": "They circle the city along the outer boulevards. Useful for going from one edge to another without passing through the centre.",

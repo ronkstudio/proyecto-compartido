@@ -61,7 +61,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "En tierra firme: se llega en bus a Piazzale Roma o en barco Alilaguna.": "Auf dem Festland: Man fährt mit dem Bus zur Piazzale Roma oder mit dem Boot von Alilaguna.",
 "Treviso (TSF)": "Treviso (TSF)",
 "Más lejos; hay buses hasta Venecia.": "Weiter weg; es gibt Busse nach Venedig.",
-"Santa Lucia": "Santa Lucia",
 "La estación sobre el Gran Canal, con trenes a toda Italia. No confundir con Venezia Mestre, en tierra firme.": "Der Bahnhof am Canal Grande mit Zügen in ganz Italien. Nicht mit Venezia Mestre auf dem Festland verwechseln.",
 "Góndolas y taxis acuáticos": "Gondeln und Wassertaxis",
 "Es un paseo, no un transporte: confirmá la tarifa y la duración antes de subir.": "Das ist eine Rundfahrt, kein Verkehrsmittel: Klär Preis und Dauer vor dem Einsteigen.",

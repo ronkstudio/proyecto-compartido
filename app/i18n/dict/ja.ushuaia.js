@@ -436,7 +436,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Está cerca del muelle.": "埠頭の近くです。",
 "Hoteles y hosterías": "ホテルとホステリア",
 "Hostería céntrica.": "中心部のホステリア。",
-"hostería": "ホステリア",
 "Hostería en la zona oeste.": "西側エリアのホステリア。",
 "Más tranquila; usá remís.": "より静かです。タクシーを使ってください。",
 "Cerca de las agencias de navegación.": "クルーズ会社の近くです。",

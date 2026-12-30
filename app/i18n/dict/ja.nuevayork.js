@@ -226,7 +226,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Información y reclamos de la ciudad (no es para emergencias).": "市の案内・苦情窓口です（緊急時用ではありません）。",
 "Bodega o deli": "ボデガやデリ",
 "Pizza neoyorquina": "ニューヨークピザ",
-"3 pizzerías": "3軒のピザ店",
 "Pastrami y bagels": "パストラミとベーグル",
 "2 delis clásicos": "2軒の老舗デリ",
 "Noche de jazz": "ジャズの夜",

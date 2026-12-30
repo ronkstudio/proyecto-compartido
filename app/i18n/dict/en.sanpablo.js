@@ -337,7 +337,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Fijate en la web oficial por reservas.": "Check the official website for reservations.",
 "Uno de los primeros restaurantes japoneses con rodízio de la ciudad.": "One of the first Japanese restaurants with rodízio in the city.",
 "Es de comer todo lo que quieras: andá con hambre.": "It is all you can eat: go hungry.",
-"rodízio": "rodízio",
 "Matsuya, Rua Leandro Dupret 848, São Paulo": "Matsuya, Rua Leandro Dupret 848, São Paulo",
 "Un restaurante indio auténtico, con cordero, pollo y opciones de verduras.": "An authentic Indian restaurant, with lamb, chicken and vegetable options.",
 "Una buena opción distinta a la comida de siempre.": "A good option that is different from the usual food.",

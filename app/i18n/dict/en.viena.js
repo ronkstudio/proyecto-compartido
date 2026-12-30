@@ -424,7 +424,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Cerveza propia y patio en Neubau.": "House beer and a courtyard in Neubau.",
 "El patio se llena en verano.": "The courtyard fills up in summer.",
 "Cervecería junto al Belvedere, con platos abundantes.": "Brewery next to the Belvedere, with generous dishes.",
-"Buena parada después del museo.": "A good stop after the museum.",
 "Cervecería de barrio con jardín.": "Neighbourhood brewery with a garden.",
 "Preguntá por la cerveza de estación.": "Ask about the seasonal beer.",
 "Taberna de vino en una casa donde vivió Beethoven.": "Wine tavern in a house where Beethoven lived.",

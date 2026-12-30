@@ -424,7 +424,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Cerveza propia y patio en Neubau.": "Neubauにある自家製ビールと中庭の店。",
 "El patio se llena en verano.": "夏は中庭が満席になります。",
 "Cervecería junto al Belvedere, con platos abundantes.": "ベルヴェデーレ宮殿そばの、料理たっぷりのビアホール。",
-"Buena parada después del museo.": "美術館のあとの立ち寄りに。",
 "Cervecería de barrio con jardín.": "庭のある地元のビアホール。",
 "Preguntá por la cerveza de estación.": "季節限定ビールを聞いてみよう。",
 "Taberna de vino en una casa donde vivió Beethoven.": "ベートーヴェンが住んだ家のワイン酒場。",
