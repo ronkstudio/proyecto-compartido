@@ -570,5 +570,15 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El acceso suele ser para socios o invitados: consultá antes.": "通常仅限会员或受邀宾客进入,请先咨询。",
 "Club deportivo con rugby y hockey, de los más conocidos de la ciudad.": "设有橄榄球和曲棍球的体育俱乐部,是城里最有名的之一。",
 "Se visita sobre todo para ver partidos; consultá el calendario.": "主要是去看比赛,请查看日程。",
-"🍻 Bares y boliches": "🍻 酒吧和夜店"
+"🍻 Bares y boliches": "🍻 酒吧和夜店",
+"Aeropuerto, centro y terminal": "机场、市中心和客运总站",
+"Bajada del Pucará 2025": "Bajada del Pucará 2025",
+"Bajada del Pucará 1900": "Bajada del Pucará 1900",
+"Bulevar Perón, al este del centro": "佩龙大道，位于市中心以东",
+"Bulevar Perón, cerca de la terminal": "佩龙大道，靠近客运总站",
+"A unos 10 km al norte del centro": "位于市中心以北约10公里",
+"Lo esencial del casco histórico y un poco de Nueva Córdoba. Tocá cada parada para ver el detalle.": "历史中心的精华，再加上一点新科尔多瓦区。点击每个站点查看详情。",
+"Ciudad colonial, museos y barrios, y una excursión a Alta Gracia. Tocá cada parada para ver el detalle.": "殖民古城、博物馆和街区，外加一趟阿尔塔格拉西亚的短途游。点击每个站点查看详情。",
+"Plazas, parques y paseos por la ciudad sin pagar entrada. Tocá cada parada para ver el detalle.": "无需门票的广场、公园和城市漫步。点击每个站点查看详情。",
+"Museos y planes con techo para los días de calor fuerte o tormenta. Tocá cada parada para ver el detalle.": "适合酷热或暴风雨天气的博物馆和室内行程。点击每个站点查看详情。"
 });

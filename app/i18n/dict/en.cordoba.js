@@ -570,5 +570,15 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El acceso suele ser para socios o invitados: consultá antes.": "Access is usually for members or guests: ask first.",
 "Club deportivo con rugby y hockey, de los más conocidos de la ciudad.": "Sports club with rugby and hockey, one of the best known in the city.",
 "Se visita sobre todo para ver partidos; consultá el calendario.": "You mostly visit it to watch matches; check the calendar.",
-"🍻 Bares y boliches": "🍻 Bars and clubs"
+"🍻 Bares y boliches": "🍻 Bars and clubs",
+"Aeropuerto, centro y terminal": "Airport, downtown and bus terminal",
+"Bajada del Pucará 2025": "Bajada del Pucará 2025",
+"Bajada del Pucará 1900": "Bajada del Pucará 1900",
+"Bulevar Perón, al este del centro": "Bulevar Perón, east of downtown",
+"Bulevar Perón, cerca de la terminal": "Bulevar Perón, near the bus terminal",
+"A unos 10 km al norte del centro": "About 10 km north of downtown",
+"Lo esencial del casco histórico y un poco de Nueva Córdoba. Tocá cada parada para ver el detalle.": "The essentials of the historic center and a bit of Nueva Córdoba. Tap each stop to see the details.",
+"Ciudad colonial, museos y barrios, y una excursión a Alta Gracia. Tocá cada parada para ver el detalle.": "Colonial city, museums and neighborhoods, and a trip to Alta Gracia. Tap each stop to see the details.",
+"Plazas, parques y paseos por la ciudad sin pagar entrada. Tocá cada parada para ver el detalle.": "Squares, parks and city strolls without paying admission. Tap each stop to see the details.",
+"Museos y planes con techo para los días de calor fuerte o tormenta. Tocá cada parada para ver el detalle.": "Museums and indoor plans for very hot or stormy days. Tap each stop to see the details."
 });

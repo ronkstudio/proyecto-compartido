@@ -570,5 +570,15 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El acceso suele ser para socios o invitados: consultá antes.": "入場はたいてい会員かその招待客に限られます。事前に確認しましょう。",
 "Club deportivo con rugby y hockey, de los más conocidos de la ciudad.": "ラグビーとホッケーを行うスポーツクラブで、市内でも有名なクラブのひとつです。",
 "Se visita sobre todo para ver partidos; consultá el calendario.": "主に試合観戦で訪れます。日程を確認しましょう。",
-"🍻 Bares y boliches": "🍻 バーとクラブ"
+"🍻 Bares y boliches": "🍻 バーとクラブ",
+"Aeropuerto, centro y terminal": "空港、中心部、バスターミナル",
+"Bajada del Pucará 2025": "Bajada del Pucará 2025",
+"Bajada del Pucará 1900": "Bajada del Pucará 1900",
+"Bulevar Perón, al este del centro": "ブルバール・ペロン、中心部の東",
+"Bulevar Perón, cerca de la terminal": "ブルバール・ペロン、バスターミナルの近く",
+"A unos 10 km al norte del centro": "中心部から北へ約10km",
+"Lo esencial del casco histórico y un poco de Nueva Córdoba. Tocá cada parada para ver el detalle.": "旧市街の見どころと、ヌエバ・コルドバを少し。各スポットをタップすると詳細が見られます。",
+"Ciudad colonial, museos y barrios, y una excursión a Alta Gracia. Tocá cada parada para ver el detalle.": "コロニアル風の街並み、美術館や地区めぐり、そしてアルタ・グラシアへの小旅行。各スポットをタップすると詳細が見られます。",
+"Plazas, parques y paseos por la ciudad sin pagar entrada. Tocá cada parada para ver el detalle.": "入場料なしで楽しめる広場、公園、街歩き。各スポットをタップすると詳細が見られます。",
+"Museos y planes con techo para los días de calor fuerte o tormenta. Tocá cada parada para ver el detalle.": "猛暑や嵐の日向けの、美術館や屋内のプラン。各スポットをタップすると詳細が見られます。"
 });

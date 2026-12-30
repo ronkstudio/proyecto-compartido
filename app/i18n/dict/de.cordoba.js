@@ -570,5 +570,15 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El acceso suele ser para socios o invitados: consultá antes.": "Der Zutritt ist meist Mitgliedern oder Gästen vorbehalten: Frag vorher nach.",
 "Club deportivo con rugby y hockey, de los más conocidos de la ciudad.": "Sportclub mit Rugby und Hockey, einer der bekanntesten der Stadt.",
 "Se visita sobre todo para ver partidos; consultá el calendario.": "Man besucht ihn vor allem, um Spiele zu sehen; schau in den Kalender.",
-"🍻 Bares y boliches": "🍻 Bars und Clubs"
+"🍻 Bares y boliches": "🍻 Bars und Clubs",
+"Aeropuerto, centro y terminal": "Flughafen, Zentrum und Busbahnhof",
+"Bajada del Pucará 2025": "Bajada del Pucará 2025",
+"Bajada del Pucará 1900": "Bajada del Pucará 1900",
+"Bulevar Perón, al este del centro": "Bulevar Perón, östlich des Zentrums",
+"Bulevar Perón, cerca de la terminal": "Bulevar Perón, in der Nähe des Busbahnhofs",
+"A unos 10 km al norte del centro": "Rund 10 km nördlich des Zentrums",
+"Lo esencial del casco histórico y un poco de Nueva Córdoba. Tocá cada parada para ver el detalle.": "Das Wichtigste der Altstadt und ein wenig Nueva Córdoba. Tippe auf jeden Stopp, um die Details zu sehen.",
+"Ciudad colonial, museos y barrios, y una excursión a Alta Gracia. Tocá cada parada para ver el detalle.": "Koloniale Stadt, Museen und Viertel sowie ein Ausflug nach Alta Gracia. Tippe auf jeden Stopp, um die Details zu sehen.",
+"Plazas, parques y paseos por la ciudad sin pagar entrada. Tocá cada parada para ver el detalle.": "Plätze, Parks und Stadtspaziergänge ohne Eintritt. Tippe auf jeden Stopp, um die Details zu sehen.",
+"Museos y planes con techo para los días de calor fuerte o tormenta. Tocá cada parada para ver el detalle.": "Museen und Programme unter Dach für Tage mit großer Hitze oder Gewitter. Tippe auf jeden Stopp, um die Details zu sehen."
 });
