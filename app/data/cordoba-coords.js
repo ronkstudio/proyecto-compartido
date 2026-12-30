@@ -189,5 +189,11 @@ window.CITY_COORDS.cordoba = {
   "estadio-juan-domingo-peron": [-31.38367, -64.18040],
   "estadio-francisco-cabases": [-31.44924, -64.17531],
   "la-raquette": [-31.41660, -64.19926],
-  "partido-en-el-estadio-kempes": [-31.37333, -64.25513]
+  "partido-en-el-estadio-kempes": [-31.37333, -64.25513],
+  "natatorio-municipal": [-31.42758, -64.17840],
+  "cordoba-paddle": [-31.44324, -64.18357],
+  "un-paddle-club": [-31.43688, -64.18196],
+  "cordoba-athletic-club": [-31.45053, -64.17430],
+  "jockey-club-cordoba": [-31.45459, -64.18184],
+  "hindu-club": [-31.41108, -64.16762]
 };

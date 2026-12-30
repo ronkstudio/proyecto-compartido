@@ -207,6 +207,13 @@
     ["ocio", "Teatros y espectáculos", "Cinemark", "Alberdi y General Paz", "Córdoba capital", 1, "Cine de cadena con salas modernas y estrenos de Hollywood.", "Muchos cines tienen versión subtitulada: fijate en la cartelera.", ["cine","shopping"]],
     ["ocio", "Teatros y espectáculos", "Casa 13", "Güemes y Paseo de las Artes", "Córdoba capital", 2, "Centro cultural independiente con música, muestras y talleres.", "Seguí su agenda para ver qué hay en la semana.", ["centro cultural","música"]],
     ["ocio", "Teatros y espectáculos", "Dinosaurio Mall", "Nueva Córdoba y Parque Sarmiento", "Av. Rafael Núñez", 1, "Shopping grande con cines, patio de comidas y juegos para chicos.", "Sirve de plan para un día de lluvia o de calor.", ["shopping","cine","familia"]],
+    ["deporte", "Clubes y piletas", "Natatorio Municipal", "Nueva Córdoba y Parque Sarmiento", "Parque Sarmiento", 1, "Pileta municipal dentro de la zona del Parque Sarmiento, para nadar un rato.", "Fijate antes qué días y turnos abre al público.", ["pileta","natación"]],
+    ["deporte", "Clubes y piletas", "Córdoba Paddle", "Nueva Córdoba y Parque Sarmiento", "Del Comercio 857", 1, "Canchas de pádel para alquilar, un deporte muy popular en Argentina.", "Conviene reservar por teléfono o redes antes de ir.", ["pádel","canchas"]],
+    ["deporte", "Clubes y piletas", "UN Paddle Club", "Nueva Córdoba y Parque Sarmiento", "Zona sur de la ciudad", 1, "Club de pádel con canchas para jugar por turnos.", "Llevá zapatillas cómodas; las paletas suelen alquilarse.", ["pádel","canchas"]],
+    ["deporte", "Clubes y piletas", "Córdoba Athletic Club", "Nueva Córdoba y Parque Sarmiento", "Zona sur de la ciudad", 3, "Club tradicional de la ciudad con varias disciplinas, entre ellas rugby y hockey.", "Suele recibir visitas por invitación de un socio: consultá antes.", ["club","rugby","hockey"]],
+    ["deporte", "Clubes y piletas", "Jockey Club Córdoba", "Nueva Córdoba y Parque Sarmiento", "Zona sur de la ciudad", 3, "Club social y deportivo de la ciudad, vinculado a las carreras de caballos.", "El acceso suele ser para socios o invitados: consultá antes.", ["club","caballos"]],
+    ["deporte", "Clubes y piletas", "Hindu Club", "Nueva Córdoba y Parque Sarmiento", "Sarmiento 1250", 3, "Club deportivo con rugby y hockey, de los más conocidos de la ciudad.", "Se visita sobre todo para ver partidos; consultá el calendario.", ["club","rugby","hockey"]],
+
   ];
 
   city.filterBarrios = ["Centro y Manzana Jesuítica", "Nueva Córdoba y Parque Sarmiento", "Güemes y Paseo de las Artes", "Alberdi y General Paz", "Cerro de las Rosas y Chateau", "Sierras del norte", "Alta Gracia y Calamuchita"];
