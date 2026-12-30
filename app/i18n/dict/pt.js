@@ -4762,6 +4762,7 @@ window.I18N_FULL = {
 "Ideal para el desayuno.": "Ideal para o café da manhã.",
 "Tienda de bicicletas y alquiler.": "Loja de bicicletas e aluguel.",
 "Aniversario del pueblo": "Aniversário da cidade",
+"El Calafate": "El Calafate",
 "Salta": "Salta",
 "Al centro": "Para o centro",
 "Casco histórico": "Centro histórico",
