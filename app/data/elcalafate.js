@@ -41,7 +41,42 @@ window.CITY_DATA.elcalafate = {
   ],
 
   /* Planes armados. Cada paso nombra un lugar de data/elcalafate-lugares.js ("ref" = nombre exacto). Se completan al armar los lugares. */
-  itineraries: [],
+  itineraries: [
+    { id: "1-dia", name: "El Calafate en 1 día", icon: "⚡", desc: "Lo esencial con una sola jornada: el glaciar de mañana y el pueblo a la tarde.", steps: [
+      { when: "Mañana", ref: "Glaciar Perito Moreno", note: "Salí temprano y llevá abrigo, agua y comida." },
+      { when: "Mañana", ref: "Pasarelas del Perito Moreno" },
+      { when: "Mediodía", ref: "Don Pinchón", note: "Cordero patagónico o parrilla para almorzar." },
+      { when: "Tarde", ref: "Reserva Ecológica Municipal Laguna Nimez" },
+      { when: "Atardecer", ref: "Plaza Lago Argentino" },
+      { when: "De noche", ref: "Yeti Ice Bar", note: "Un trago en vaso de hielo, con abrigo prestado." }
+    ] },
+    { id: "3-dias", name: "3 días clásicos", icon: "🗓️", desc: "Glaciar con pasarelas, navegación o caminata sobre el hielo, y el pueblo con sus museos.", steps: [
+      { when: "Día 1 · mañana", ref: "Glaciar Perito Moreno" },
+      { when: "Día 1 · mañana", ref: "Pasarelas del Perito Moreno" },
+      { when: "Día 1 · noche", ref: "Mako Fuegos y Vinos", note: "Reservá con anticipación." },
+      { when: "Día 2 · mañana", ref: "Navegación Safari Azul", note: "Se reserva en agencias o en el puerto; depende del viento." },
+      { when: "Día 2 · tarde", ref: "Glaciarium" },
+      { when: "Día 2 · noche", ref: "Yeti Ice Bar" },
+      { when: "Día 3 · mañana", ref: "Centro de Interpretación Histórica Calafate" },
+      { when: "Día 3 · tarde", ref: "Reserva Ecológica Municipal Laguna Nimez" },
+      { when: "Día 3 · noche", ref: "Los Baguales" }
+    ] },
+    { id: "gratis", name: "El Calafate gratis", icon: "💸", desc: "Paseos del pueblo y la costa sin pagar entrada.", steps: [
+      { when: "Mañana", ref: "Cartel de El Calafate" },
+      { when: "Mañana", ref: "Paseo del Bosque" },
+      { when: "Mediodía", ref: "Plaza de los Pioneros" },
+      { when: "Tarde", ref: "Humedal Calafateño" },
+      { when: "Tarde", ref: "Plaza Lago Argentino" },
+      { when: "Atardecer", ref: "Mirador Balcón del Lago", note: "Con mucho viento, llevá cortaviento." }
+    ] },
+    { id: "chicos", name: "Con chicos o con viento", icon: "🧒", desc: "Planes con techo y juegos para los días de viento fuerte o lluvia.", steps: [
+      { when: "Mañana", ref: "Centro de Interpretación Histórica Calafate", note: "Dinosaurios y megafauna." },
+      { when: "Mediodía", ref: "Museo Argentino del Juguete" },
+      { when: "Tarde", ref: "Glaciarium", note: "Hay traslado gratuito desde la Secretaría de Turismo." },
+      { when: "Tarde", ref: "Plaza de los Niños Ausentes" },
+      { when: "Noche", ref: "Sala de Cine Municipal" }
+    ] }
+  ],
 
   /* ───────────── TRANSPORTE ───────────── */
   subte: [

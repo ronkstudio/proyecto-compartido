@@ -1,29 +1,28 @@
-/* Datos complementarios de Salta (tarjeta #484): sellos del pasaporte, niveles de recomendación, colecciones,
+/* Datos complementarios de El Calafate (tarjeta #490): sellos del pasaporte, niveles de recomendación, colecciones,
    zonas para armar viajes, calendario y bloques de Info práctica.
    Las claves son los ids de los lugares (nombre en minúsculas, sin acentos, con guiones). */
 window.CITY_EXTRA = window.CITY_EXTRA || {};
 window.CITY_EXTRA.elcalafate = {
-  tz: "America/Argentina/Salta",
+  tz: "America/Argentina/Rio_Gallegos",
 
-  /* Pasaporte de Salta: sellos que se ganan marcando "Ya fui" en los lugares. Mismo formato que data/rio-extra.js. */
+  /* Pasaporte de El Calafate: sellos que se ganan marcando "Ya fui" en los lugares. Mismo formato que data/rio-extra.js. */
   stamps: [
     { id: "primer-paso", icon: "👣", name: "Primer paso", desc: "Visitá tu primer lugar", n: 1 },
-    { id: "imperdibles", icon: "⛪", name: "Lo esencial", desc: "5 imperdibles destacados", n: 5, cat: "ver", q: 3 },
-    { id: "casco", icon: "🏛️", name: "Casco histórico", desc: "3 lugares del casco histórico e iglesias", n: 3, sub: "Casco histórico e iglesias" },
-    { id: "cerro", icon: "🚠", name: "Arriba del cerro", desc: "2 lugares del cerro San Bernardo", n: 2, sub: "Cerro San Bernardo" },
-    { id: "museos", icon: "🖼️", name: "Ruta de museos", desc: "3 museos de la ciudad", n: 3, sub: "Museos" },
-    { id: "penas", icon: "🪕", name: "Noche de folclore", desc: "Un lugar de peñas y música", n: 1, sub: "Peñas y música" },
-    { id: "mesa", icon: "🥟", name: "Mesa salteña", desc: "2 lugares de cocina del norte o parrilla", n: 2, sub: "Cocina del norte y parrillas" },
-    { id: "valles", icon: "🍷", name: "Valles Calchaquíes", desc: "Una excursión a los valles", n: 1, sub: "Valles Calchaquíes" },
+    { id: "imperdibles", icon: "🧊", name: "Lo esencial", desc: "5 imperdibles destacados", n: 5, cat: "ver", q: 3 },
+    { id: "glaciares", icon: "🏔️", name: "Reino del hielo", desc: "2 lugares de glaciares y naturaleza", n: 2, sub: "Glaciares y naturaleza" },
+    { id: "historia", icon: "🏛️", name: "Historia y cultura", desc: "3 lugares de historia y cultura", n: 3, sub: "Historia y cultura" },
+    { id: "pueblo", icon: "🦩", name: "Aves del lago", desc: "Un lugar de naturaleza en el pueblo", n: 1, sub: "Naturaleza en el pueblo" },
+    { id: "cordero", icon: "🍖", name: "Cordero patagónico", desc: "2 parrillas", n: 2, sub: "Parrillas y cordero patagónico" },
+    { id: "cerveza", icon: "🍺", name: "Cerveza del fin del mundo", desc: "Un lugar de cervecerías y bares", n: 1, sub: "Cervecerías y bares" },
+    { id: "chalten", icon: "⛰️", name: "Al pie del Fitz Roy", desc: "Una excursión a El Chaltén", n: 1, sub: "El Chaltén y el Fitz Roy" },
     { id: "barrios", icon: "🏘️", name: "Explorador de zonas", desc: "Lugares en 3 zonas distintas", n: 3, barrios: true },
-    { id: "honorario", icon: "🇦🇷", name: "Salteño honorario", desc: "20 lugares visitados", n: 20 }
+    { id: "honorario", icon: "🇦🇷", name: "Calafate honorario", desc: "20 lugares visitados", n: 20 }
   ],
 
   /* Nivel de recomendación: 3 = Destacado, 2 = Muy recomendado, 1 = Buena opción. */
   quality: {
-    3: ["plaza-9-de-julio", "catedral-basilica-de-elcalafate", "cabildo-de-elcalafate-y-museo-historico-del-norte", "iglesia-san-francisco",
-      "cerro-san-bernardo", "teleferico-elcalafate-estacion-parque-san-martin", "museo-de-arqueologia-de-alta-montana-maam",
-      "tren-a-las-nubes", "quebrada-de-las-conchas", "mercado-artesanal", "cerro-de-los-siete-colores-purmamarca"],
+    3: ["glaciar-perito-moreno", "pasarelas-del-perito-moreno", "glaciarium", "reserva-ecologica-municipal-laguna-nimez",
+      "navegacion-safari-azul", "minitrekking-sobre-el-hielo", "el-chalten", "parque-nacional-torres-del-paine", "glaciar-upsala"],
     1: []
   },
   awards: {
@@ -45,43 +44,43 @@ window.CITY_EXTRA.elcalafate = {
     { title: "Antes de viajar", items: [
       "Documento o pasaporte vigente, y una copia en el celular",
       "Seguro de viaje con cobertura médica",
-      "Ropa de abrigo para las noches y para las excursiones a la altura",
-      "Protector solar, lentes de sol y gorro",
+      "Campera cortaviento, gorro, guantes y ropa en capas",
+      "Protector solar, lentes de sol y calzado cómodo",
       "Descargar esta guía y los mapas de Google sin conexión"
     ] },
     { title: "Al llegar", items: [
-      "Reservar con anticipación el Tren a las Nubes y las excursiones a Cafayate y Cachi",
-      "Tomar agua y moverse despacio los primeros días si vas a subir a la altura",
-      "Llevar efectivo en pesos para ferias, kioscos y comercios chicos",
-      "Llevar una botella de agua y algo para comer en las excursiones largas",
-      "Mirar el pronóstico: en verano son frecuentes las tormentas"
+      "Reservar con anticipación las excursiones al glaciar y las navegaciones",
+      "Comprar en el pueblo la comida de los días de excursión: en el parque casi no hay",
+      "Llevar efectivo en pesos para ferias y comercios chicos",
+      "Comprar el pasaje de salida apenas llegás en temporada alta",
+      "Mirar el pronóstico: con viento fuerte las navegaciones pueden cambiar"
     ] }
   ],
 
   /* Colecciones del inicio: cada una es un filtro de Explorar. */
   collections: [
-    { name: "Casco histórico", icon: "⛪", filter: { cat: "ver", sub: "Casco histórico e iglesias" }, cover: "catedral-basilica-de-elcalafate" },
-    { name: "Clásicos de Salta", icon: "🏔️", filter: { q: "imperdible" }, cover: "plaza-9-de-julio" },
-    { name: "Salta gratis", icon: "💸", filter: { prices: [0] }, cover: "cerro-san-bernardo" },
-    { name: "Museos", icon: "🖼️", filter: { cat: "ver", sub: "Museos" }, cover: "museo-de-arqueologia-de-alta-montana-maam" },
-    { name: "Valles Calchaquíes", icon: "🍷", filter: { cat: "escapadas", sub: "Valles Calchaquíes" }, cover: "quebrada-de-las-conchas" },
-    { name: "Mesa salteña", icon: "🥟", filter: { cat: "comer", sub: "Cocina del norte y parrillas" }, cover: "la-posta" },
-    { name: "Con chicos y con lluvia", icon: "🧒", filter: { cat: "ocio" }, cover: "museo-de-ciencias-naturales" },
-    { name: "Noche en Salta", icon: "🪕", filter: { cat: "noche" }, cover: "boliche-balderrama" },
-    { name: "Excursiones de un día", icon: "🚌", filter: { cat: "escapadas" }, cover: "quebrada-de-las-conchas" }
+    { name: "Glaciares y naturaleza", icon: "🧊", filter: { cat: "ver", sub: "Glaciares y naturaleza" }, cover: "glaciar-perito-moreno" },
+    { name: "Clásicos de El Calafate", icon: "🏔️", filter: { q: "imperdible" }, cover: "pasarelas-del-perito-moreno" },
+    { name: "El Calafate gratis", icon: "💸", filter: { prices: [0] }, cover: "paseo-del-bosque" },
+    { name: "Historia y cultura", icon: "🏛️", filter: { cat: "ver", sub: "Historia y cultura" }, cover: "centro-de-interpretacion-historica-calafate" },
+    { name: "El Chaltén y el Fitz Roy", icon: "⛰️", filter: { cat: "escapadas", sub: "El Chaltén y el Fitz Roy" }, cover: "mirador-fitz-roy" },
+    { name: "Cordero y parrilla", icon: "🍖", filter: { cat: "comer", sub: "Parrillas y cordero patagónico" }, cover: "don-pinchon" },
+    { name: "Con chicos y con viento", icon: "🧒", filter: { cat: "ocio" }, cover: "museo-argentino-del-juguete" },
+    { name: "Noche en El Calafate", icon: "🍺", filter: { cat: "noche" }, cover: "yeti-ice-bar" },
+    { name: "Excursiones de un día", icon: "🚌", filter: { cat: "escapadas" }, cover: "glaciar-upsala" }
   ],
 
   /* Zonas para el armado automático de viajes, en orden de prioridad (las dos primeras forman el viaje de un día). */
   zones: [
-    { name: "Centro histórico", barrios: ["Centro histórico"] },
-    { name: "Calle Balcarce y zona de peñas", barrios: ["Calle Balcarce y zona de peñas"] },
-    { name: "Parque San Martín y teleférico", barrios: ["Parque San Martín y teleférico"] },
-    { name: "Zona sur y Tres Cerritos", barrios: ["Zona sur y Tres Cerritos"] },
-    { name: "Cerro San Bernardo y alrededores", barrios: ["Cerro San Bernardo y alrededores"] },
-    { name: "Valles Calchaquíes y Quebrada", barrios: ["Valles Calchaquíes y Quebrada"] }
+    { name: "Centro y Avenida del Libertador", barrios: ["Centro y Avenida del Libertador"] },
+    { name: "Costanera y Laguna Nimez", barrios: ["Costanera y Laguna Nimez"] },
+    { name: "Alto Calafate y cerros", barrios: ["Alto Calafate y cerros"] },
+    { name: "Ruta al glaciar y estancias", barrios: ["Ruta al glaciar y estancias"] },
+    { name: "Parque Nacional Los Glaciares", barrios: ["Parque Nacional Los Glaciares"] },
+    { name: "Excursiones lejanas", barrios: ["Excursiones lejanas"] }
   ],
-  zonasDosDias: [["Cerro y parque", [4, 2]], ["Centro y Balcarce", [0, 1]]],
-  zonaChicos: 2,
+  zonasDosDias: [["Parque Nacional y ruta", [4, 3]], ["Centro y costanera", [0, 1]]],
+  zonaChicos: 0,
 
   /* Palabras que la gente escribe → cómo figura en la guía. */
   synonyms: {
@@ -90,21 +89,21 @@ window.CITY_EXTRA.elcalafate = {
     ninos: "chicos", nenes: "chicos", familia: "familias", barato: "economico", baratos: "economico", gratuito: "gratis",
     tragos: "bar", boliche: "boliches", discoteca: "boliches", bailar: "boliches", birra: "cerveza", cervecerias: "cerveza",
     excursion: "excursiones", escapada: "excursiones", shopping: "compras", souvenirs: "regalos",
-    folklore: "folclore", pena: "penas", musica: "folclore", tren: "tren a las nubes", vino: "bodega", vinos: "bodega",
-    asado: "parrilla", carne: "parrilla", kiosko: "kiosco", almacen: "kiosco", despensa: "kiosco", minimarket: "kiosco"
+    hielo: "glaciar", glaciares: "glaciar", moreno: "glaciar", chalten: "el chalten", fitzroy: "fitz roy", torres: "torres del paine",
+    asado: "parrilla", carne: "parrilla", cordero: "parrilla", kiosko: "kiosco", almacen: "kiosco", despensa: "kiosco", minimarket: "kiosco"
   },
 
   /* Calendario: fechas habituales, a confirmar cada año. m = meses (1-12). */
   events: [
-    { m: [12, 1, 2], when: "Diciembre a febrero", icon: "☀️", name: "Verano", desc: "Días cálidos, con noches templadas y tormentas frecuentes en la tarde. Es época de vacaciones: conviene reservar hospedaje y excursiones con anticipación." },
-    { m: [6, 7, 8], when: "Invierno", icon: "🧥", name: "Invierno seco", desc: "Días templados y secos, con noches frías. Es muy buena época para las excursiones a los valles y a la Quebrada." },
-    { m: [3, 4], when: "Marzo o abril", icon: "🕊️", name: "Semana Santa", desc: "Feriado nacional con la ciudad llena de visitantes: reservá hotel y excursiones con tiempo." },
+    { m: [12, 1, 2], when: "Diciembre a febrero", icon: "☀️", name: "Verano", desc: "Días largos, frescos y ventosos, y la época con más visitantes. Conviene reservar hospedaje y excursiones con anticipación." },
+    { m: [9, 10, 11, 3], when: "Septiembre a noviembre y marzo", icon: "🌷", name: "Primavera y fin del verano", desc: "Según las guías, de septiembre a marzo es la mejor temporada para visitar el pueblo." },
+    { m: [5, 6, 7, 8], when: "Invierno", icon: "❄️", name: "Invierno", desc: "Frío, con nieve de mayo a septiembre. El glaciar se puede visitar todo el año, pero algunos servicios reducen su oferta." },
+    { m: [3, 4], when: "Marzo o abril", icon: "🕊️", name: "Semana Santa", desc: "Feriado nacional con muchos viajeros: reservá hotel y excursiones con tiempo." },
     { m: [1], when: "1 de enero", icon: "🎆", name: "Año Nuevo", desc: "Feriado nacional: muchos comercios y servicios funcionan distinto." },
     { m: [4], when: "2 de abril", icon: "🇦🇷", name: "Día del Veterano y de los Caídos en la Guerra de Malvinas", desc: "Feriado nacional." },
     { m: [5], when: "25 de mayo", icon: "🇦🇷", name: "Día de la Revolución de Mayo", desc: "Feriado nacional." },
-    { m: [6], when: "17 de junio", icon: "🐎", name: "Homenaje al general Güemes", desc: "Se recuerda al héroe gaucho con cabalgatas, desfiles, guitarreadas y serenatas." },
     { m: [7], when: "9 de julio", icon: "🇦🇷", name: "Día de la Independencia", desc: "Feriado nacional, en plena temporada de vacaciones de invierno." },
-    { m: [9], when: "15 de septiembre", icon: "⛪", name: "Procesión del Señor y la Virgen del Milagro", desc: "Procesión multitudinaria en honor a los santos protectores de la provincia: la ciudad se llena de fieles y de visitantes." },
+    { m: [12], when: "7 de diciembre", icon: "🎂", name: "Aniversario de El Calafate", desc: "El pueblo fue fundado el 7 de diciembre de 1927." },
     { m: [12], when: "25 de diciembre", icon: "🎄", name: "Navidad", desc: "Feriado nacional." }
   ],
 
@@ -112,17 +111,17 @@ window.CITY_EXTRA.elcalafate = {
   practicalMore: [
     { icon: "🗣️", title: "Palabras que vas a ver", items: [
       { t: "Kiosco y despensa", d: "Negocios chicos donde se compran agua, golosinas y recargas. La despensa es un almacén de barrio." },
-      { t: "Colectivo y remís", d: "El colectivo es el bus urbano; el remís, un auto con chofer que se pide por teléfono." },
-      { t: "Peña", d: "Local donde se come y se escucha música folclórica en vivo, con guitarras y baile." },
-      { t: "Empanada salteña", d: "La empanada típica de la zona, chica, jugosa y casi siempre horneada." },
-      { t: "Humita y tamal", d: "Platos de maíz típicos del norte, envueltos en chala." },
-      { t: "Locro", d: "Guiso de maíz y carne, plato clásico de las fechas patrias." },
+      { t: "Colectivo y remís", d: "El remís es un auto con chofer que se pide por teléfono o en una agencia." },
+      { t: "Cordero patagónico", d: "El plato típico de la zona, asado a la parrilla o al asador." },
+      { t: "Calafate", d: "Arbusto patagónico con frutos azules que da nombre al pueblo; se prueba en helados y dulces." },
+      { t: "Estancia", d: "Campo grande de la Patagonia, muchas veces con visitas, cabalgatas y almuerzo de asado." },
+      { t: "Minitrekking", d: "Caminata guiada sobre el hielo del glaciar con crampones." },
       { t: "Peso argentino (ARS)", d: "La moneda del país: mirá la cotización del momento antes de cambiar." },
-      { t: "Aeropuerto SLA", d: "El Aeropuerto Internacional Martín Miguel de Güemes." }
+      { t: "Aeropuerto FTE", d: "El Aeropuerto Internacional Comandante Armando Tola." }
     ] },
     { icon: "🏥", title: "Salud y farmacias", items: [
-      { t: "Urgencias", d: "Llamá al 911 o al 107 para una ambulancia. La ciudad tiene hospitales públicos con guardia y clínicas privadas." },
-      { t: "Altura", d: "En las excursiones a la Puna se llega a más de 4.000 m: tomá agua, comé liviano y andá despacio." },
+      { t: "Urgencias", d: "Llamá al 911 o al 107 para una ambulancia. El pueblo tiene un hospital público con guardia y centros de salud." },
+      { t: "Frío y viento", d: "Si hacés excursiones largas, llevá abrigo y agua: la sensación térmica baja mucho." },
       { t: "Seguro de viaje", d: "Muy recomendable: sin cobertura, la atención privada sale cara." }
     ] },
     { icon: "🔍", title: "Cómo elegimos los lugares", items: [
@@ -135,28 +134,8 @@ window.CITY_EXTRA.elcalafate = {
 
   /* Fotos: de Wikimedia Commons con licencia libre (ver docs/fuentes-elcalafate.md). Todavía no se cargaron. */
   stations: {
-    "Terminales": [["Aeropuerto Martín Miguel de Güemes", -24.8599, -65.48], ["Terminal de Ómnibus de Salta", -24.79545, -65.39861]]
+    "Terminales": [["Aeropuerto Comandante Armando Tola", -50.28084, -72.05131], ["Terminal de Ómnibus de El Calafate", -50.33737, -72.24537]]
   },
   photos: {
-    "plaza-9-de-julio": "a/a9/Salta_-_Plaza_9_de_Julio.jpg",
-    "catedral-basilica-de-elcalafate": "8/8e/Catedral_de_Salta_1.jpg",
-    "cabildo-de-elcalafate-y-museo-historico-del-norte": "2/23/Salta-Cabildo1.jpg",
-    "iglesia-san-francisco": "6/67/Salta_-_Convento_de_San_Francisco_-_Nocturno.jpg",
-    "convento-san-bernardo": "c/c1/Convento_de_San_Bernardo.jpeg",
-    "iglesia-nuestra-senora-de-la-candelaria-de-la-vina": "7/75/Iglesia_La_Viña,_provincia_de_Salta._Argentina.jpg",
-    "monumento-a-guemes": "a/ae/Monumento_a_güemes.JPG",
-    "museo-de-arqueologia-de-alta-montana-maam": "4/40/Salta_-_Museo_de_Arqueología_de_Alta_Montaña.jpg",
-    "museo-de-bellas-artes": "2/2c/Museo_de_bellas_artes_de_Salta.jpg",
-    "museo-de-arte-contemporaneo": "8/86/Museo_de_Arte_Contemporáneo(MAC),_Ciudad_de_Salta..jpg",
-    "museo-pajarito-velarde": "5/5f/SaltaVelardeMuseum.jpg",
-    "museo-de-la-ciudad-casa-de-hernandez": "2/25/Muse_Casa_de_Hernandez.JPG",
-    "museo-casa-de-uriburu": "f/f5/Casa_de_los_Uriburu_I.jpg",
-    "cafayate-museo-de-la-vid-y-el-vino": "f/fa/Museo_de_la_vid_y_el_vino_de_Salta.jpg",
-    "tastil": "3/3a/RUINAS_DE_TASTIL.JPG",
-    "cerro-de-los-siete-colores-purmamarca": "0/0a/Cerro_de_los_siete_colores.jpg",
-    "estadio-el-gigante-del-norte": "c/c5/Estadio_gigante_del_norte_2011.jpg",
-    "teatro-provincial": "0/06/Teatro_de_Salta.jpg",
-    "centro-cultural-america": "4/43/Salta_-_America_Cultural_Center_01.jpg",
-    "estadio-padre-ernesto-martearena": "9/92/Estadio_Padre_Ernestro_Martearena_de_Salta.jpg",
   }
 };
