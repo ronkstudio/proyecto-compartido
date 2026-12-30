@@ -155,7 +155,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Desfile y festival del orgullo.": "プライドパレードとフェスティバル。",
 "Gran Premio de Italia": "イタリアグランプリ",
 "La Fórmula 1 corre en el autódromo de Monza, cerca de Milán.": "F1はミラノ近郊のモンツァ・サーキットで開催される。",
-"7 de diciembre": "12月7日",
 "La fiesta del patrono de la ciudad, con la feria Oh Bej! Oh Bej! y la apertura de temporada de la Scala.": "街の守護聖人の祭り。Oh Bej! Oh Bej!の市が立ち、スカラ座のシーズンが開幕する。",
 "La enorme catedral gótica de la ciudad, con terrazas a las que se puede subir.": "屋上テラスに登れる、街の巨大なゴシック大聖堂。",
 "Sacá la entrada por adelantado y subí a las terrazas.": "チケットを事前に買って、テラスに登ろう。",

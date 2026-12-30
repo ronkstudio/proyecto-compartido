@@ -107,6 +107,8 @@ window.GUIA_CIUDADES = [
     files: ["salvador", "salvador-coords", "salvador-extra", "salvador-zones", "salvador-lugares", "salvador-hoy", "salvador-local"] },
   { id: "iguazu", name: "Puerto IguazÃº", country: "Argentina", flag: "ð¦ð·", letra: "Nunito:wght@700;800",
     files: ["iguazu", "iguazu-coords", "iguazu-extra", "iguazu-zones", "iguazu-lugares", "iguazu-hoy", "iguazu-local"] },
+  { id: "elcalafate", name: "El Calafate", country: "Argentina", flag: "🇦🇷", letra: "Exo+2:wght@600;700",
+    files: ["elcalafate", "elcalafate-coords", "elcalafate-extra", "elcalafate-zones", "elcalafate-lugares", "elcalafate-hoy", "elcalafate-local"] },
   { id: "salta", name: "Salta", country: "Argentina", flag: "🇦🇷", letra: "Bitter:wght@600;700",
     files: ["salta", "salta-coords", "salta-extra", "salta-zones", "salta-lugares", "salta-hoy", "salta-local"] },
   { id: "ushuaia", name: "Ushuaia", country: "Argentina", flag: "ð¦ð·", letra: "Barlow+Condensed:wght@600;700",

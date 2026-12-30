@@ -276,7 +276,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Trattoria de cocina italiana, a unas cuadras de la terminal.": "Italian trattoria, a few blocks from the terminal.",
 "Queda lejos del centro: conviene remís.": "It's far from the centro: it's best to take a taxi.",
 "Restaurante de sushi sobre la avenida Belgrano.": "Sushi restaurant on avenida Belgrano.",
-"Para variar después de varios días de carne.": "For a change after several days of meat.",
 "Restaurante de comida china de barrio.": "Neighborhood Chinese food restaurant.",
 "Para una cena económica.": "For an inexpensive dinner.",
 "Bistró de cocina mediterránea y platos de estación.": "Bistro with Mediterranean cuisine and seasonal dishes.",

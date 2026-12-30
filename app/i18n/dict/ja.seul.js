@@ -321,7 +321,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Se llena al atardecer.": "夕暮れ時は混み合います。",
 "Recorrido turístico en colectivo con paradas en el centro.": "中心部に停留所がある観光バスの周遊コース。",
 "Elegí el circuito según lo que quieras ver.": "見たいものに合わせてコースを選びましょう。",
-"Historia y cultura": "歴史と文化",
 "Fortaleza que rodea el centro de Suwon, construida entre 1794 y 1796. El precio es el de la entrada, sin el viaje.": "水原（Suwon）の中心部を囲む城郭で、1794年から1796年にかけて建設されました。料金は入場料で、交通費は含みません。",
 "Se llega en tren desde Seúl; llevá calzado cómodo para recorrer la muralla.": "ソウルから電車で行けます。城壁を歩くので履き慣れた靴で。",
 "Museo al aire libre sobre la vida tradicional, en Yongin, abierto en 1974. El nivel de precio es una estimación.": "龍仁（Yongin）にある伝統的な暮らしの野外博物館。1974年開館。価格帯は推定です。",

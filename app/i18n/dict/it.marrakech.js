@@ -58,7 +58,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Tren y buses de larga distancia": "Treno e autobus a lunga percorrenza",
 "Marrakech es la última parada hacia el sur: de ahí salen trenes a Casablanca, Rabat, Tánger y Fez.": "Marrakech è l'ultima fermata a sud: da qui partono treni per Casablanca, Rabat, Tangeri e Fez.",
 "La terminal nueva reemplazó a la de Bab Doukkala; CTM y Alsa conectan con Essaouira, Agadir y Ouarzazate.": "Il nuovo terminal ha sostituito quello di Bab Doukkala; CTM e Alsa collegano con Essaouira, Agadir e Ouarzazate.",
-"Comprar el pasaje": "Comprare il biglietto",
 "Hacelo en la boletería, no con los que te lo ofrecen en la calle.": "Fallo alla biglietteria, non da chi te lo offre per strada.",
 "Marrakech-Menara (RAK)": "Marrakech-Menara (RAK)",
 "Está a pocos kilómetros del centro, con dos terminales en un mismo edificio.": "È a pochi chilometri dal centro, con due terminal nello stesso edificio.",

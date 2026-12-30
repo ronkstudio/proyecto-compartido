@@ -192,7 +192,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Mayo a septiembre": "5月から9月",
 "Temporada de ballenas": "クジラのシーズン",
 "En el invierno austral se pueden ver ballenas francas cerca de la costa sur y de Garopaba.": "南半球の冬には、南部の海岸とガロパバの近くでミナミセミクジラを見られます。",
-"Septiembre a noviembre": "9月から11月",
 "Primavera tranquila": "静かな春",
 "Playas casi vacías, clima agradable y precios más bajos que en el verano.": "ビーチはほぼ空いていて、気候も快適、料金も夏より安くなります。",
 "Entrada y salida: en las terminales, en los shoppings y en los negocios.": "入口と出口:ターミナル、ショッピングセンター、店で。",

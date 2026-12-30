@@ -373,7 +373,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Heladería muy popular junto al canal.": "運河沿いの大人気アイス店。",
 "En días de calor hay fila.": "暑い日は行列ができます。",
 "Helados italianos y copas grandes.": "イタリアンジェラートと大きなパフェ。",
-"Se puede pedir para llevar.": "持ち帰りもできます。",
 "Lugeck": "Lugeck",
 "Helado hecho con leche de campo.": "農家の牛乳で作るアイスクリーム。",
 "Heladería clásica sobre la calle comercial.": "商店街にある老舗アイス店。",

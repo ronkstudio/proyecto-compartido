@@ -58,7 +58,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Tren y buses de larga distancia": "列車と長距離バス",
 "Marrakech es la última parada hacia el sur: de ahí salen trenes a Casablanca, Rabat, Tánger y Fez.": "マラケシュは南の終着駅で、カサブランカ、ラバト、タンジェ、フェズ行きの列車が出ます。",
 "La terminal nueva reemplazó a la de Bab Doukkala; CTM y Alsa conectan con Essaouira, Agadir y Ouarzazate.": "新ターミナルがバブ・ドゥッカラのターミナルに代わりました。CTMとAlsaがエッサウィラ、アガディール、ワルザザートを結びます。",
-"Comprar el pasaje": "チケットの購入",
 "Hacelo en la boletería, no con los que te lo ofrecen en la calle.": "窓口で買いましょう。路上で声をかけてくる人からは買わないでください。",
 "Marrakech-Menara (RAK)": "マラケシュ・メナラ空港(RAK)",
 "Está a pocos kilómetros del centro, con dos terminales en un mismo edificio.": "中心部から数キロの場所にあり、同じ建物に2つのターミナルがあります。",

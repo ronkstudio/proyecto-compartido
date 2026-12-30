@@ -155,7 +155,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Desfile y festival del orgullo.": "Pride-Parade und Festival.",
 "Gran Premio de Italia": "Großer Preis von Italien",
 "La Fórmula 1 corre en el autódromo de Monza, cerca de Milán.": "Die Formel 1 fährt auf der Rennstrecke von Monza bei Mailand.",
-"7 de diciembre": "7. Dezember",
 "La fiesta del patrono de la ciudad, con la feria Oh Bej! Oh Bej! y la apertura de temporada de la Scala.": "Das Fest des Stadtpatrons mit dem Markt Oh Bej! Oh Bej! und der Saisoneröffnung der Scala.",
 "La enorme catedral gótica de la ciudad, con terrazas a las que se puede subir.": "Die riesige gotische Kathedrale der Stadt mit begehbaren Dachterrassen.",
 "Sacá la entrada por adelantado y subí a las terrazas.": "Ticket im Voraus kaufen und auf die Terrassen steigen.",

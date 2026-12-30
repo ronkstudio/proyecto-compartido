@@ -1,0 +1,804 @@
+1|El Calafate e a Geleira Perito Moreno
+2|Porta de entrada para as geleiras: Perito Moreno, Lago Argentino e a Patagônia austral
+3|Perito Moreno, Laguna Nimez, o centro e os museus da cidade
+4|Cordeiro patagônico, parrillas, cervejarias e chocolate
+5|Cervejarias, bares da avenida e o bar de gelo
+6|Agências para a geleira, os passeios de barco e as excursões longas
+7|Perito Moreno, Upsala e Spegazzini, El Chaltén e Torres del Paine
+8|Hotéis, hospedarias, hostels, cabanas e camping
+9|Artesanato, chocolates, alfajores e supermercados
+10|Minitrekking, caiaque, bicicleta, cavalgadas e trilhas
+11|Museus, cinema, teatro e programas com crianças ou para dias de vento
+12|Centro e Avenida del Libertador
+13|Lojas e restaurantes
+14|A avenida principal e as ruas ao redor concentram as agências de excursões, os restaurantes, as lojas de artesanato e os supermercados.
+15|A zona mais cômoda: tudo se faz a pé e as excursões saem dali, mas a avenida é barulhenta à noite.
+16|Costanera e Laguna Nimez
+17|Lago e aves
+18|A costa do Lago Argentino com seu calçadão, a Reserva Laguna Nimez e os restaurantes com vista para a água, a poucas quadras do centro.
+19|Mais tranquila que o centro e com vistas; há hotéis e cabanas perto da costa.
+20|Alto Calafate e os morros
+21|Residencial com vistas
+22|As colinas do lado sul da cidade, com hotéis, apart-hotéis e bairros residenciais no morro.
+23|Boas vistas e mais calma; chega-se ao centro em poucos minutos de remís ou com uma caminhada longa.
+24|Estrada da geleira e estâncias
+25|Estrada e paisagem
+26|A estrada que vai ao Parque Nacional Los Glaciares e as estâncias e hotéis de campo ao longo do Lago Argentino.
+27|Há lodges e estâncias para estadias longas; sem carro você depende das excursões.
+28|Gelo e passarelas
+29|A geleira Perito Moreno com suas passarelas, o porto Bajo de las Sombras e os embarcadouros dos passeios de barco.
+30|No setor da geleira não se pode dormir: vai-se e volta-se no mesmo dia desde El Calafate.
+31|Excursões distantes
+32|Rota 40 e fronteiras
+33|Destinos a mais de uma hora: El Chaltén e o Fitz Roy, a geleira Upsala e o parque Torres del Paine, no Chile.
+34|São excursões de um dia longo ou com pernoite fora: veja Excursões e Tours.
+35|El Calafate em 1 dia
+36|O essencial em um só dia: a geleira de manhã e a cidade à tarde.
+37|Saia cedo e leve agasalho, água e comida.
+38|Cordeiro patagônico ou parrilla para almoçar.
+39|Um drinque em copo de gelo, com agasalho emprestado.
+40|A geleira com passarelas, passeio de barco ou caminhada sobre o gelo, e a cidade com seus museus.
+41|Reserva-se nas agências ou no porto; depende do vento.
+42|El Calafate de graça
+43|Passeios pela cidade e pela costa sem pagar entrada.
+44|Com muito vento, leve um corta-vento.
+45|Com crianças ou com vento
+46|Programas cobertos e brincadeiras para dias de vento forte ou chuva.
+47|Dinossauros e megafauna.
+48|Há traslado gratuito saindo da Secretaria de Turismo.
+49|Aeroporto, centro, terminal rodoviário e estrada da geleira
+50|Aeroporto Comandante Armando Tola, Avenida del Libertador, terminal rodoviário, Perito Moreno
+51|Comandante Armando Tola (FTE)
+52|É o aeroporto internacional da cidade. Tem voos diretos de Buenos Aires e outros de temporada de cidades do país.
+53|Para a cidade
+54|Na saída há serviços de remís e de traslado aos hotéis. Se viajarem três pessoas ou mais, o táxi pode sair mais barato que o traslado compartilhado.
+55|Controle de bagagem
+56|A bagagem é revistada na chegada para evitar a entrada de frutas e verduras frescas.
+57|Ônibus e terminal
+58|Fica a poucas quadras da avenida principal. Saem ônibus para El Chaltén, Puerto Natales (Chile) e outras cidades da Patagônia.
+59|Rota 40 e Bariloche
+60|Há um trajeto longo pela Rota 40 até Bariloche, pensado principalmente para turistas e de vários dias.
+61|Reserve a saída
+62|Na alta temporada convém comprar a passagem de saída assim que chegar, para não ficar esperando.
+63|Há locadoras de carros na avenida principal. Para a geleira e os arredores é cômodo, mas o vento e as estradas de cascalho pedem direção cuidadosa.
+64|Táxi até a geleira
+65|Se forem três ou quatro, uma viagem de ida e volta de remís até o Perito Moreno pode ser uma boa alternativa ao ônibus.
+66|Travessia para o Chile
+67|Com carro alugado é preciso passar por imigração e alfândega na ida e na volta, e a locadora precisa saber para entregar os documentos e o seguro.
+68|Saem barcos do porto para as geleiras Perito Moreno, Upsala e Spegazzini. Reservam-se por agência ou no porto.
+69|Se houver muito vento, os passeios de barco podem mudar de percurso ou ser suspensos.
+70|El Calafate é uma cidade tranquila, mas há furtos oportunistas na avenida e no terminal. Cuide da mochila e do celular.
+71|Não deixe coisas à vista dentro do carro.
+72|Reserve as excursões em agências conhecidas e confira o que está incluído.
+73|Vento e frio
+74|O vento é forte o ano todo e pode baixar muito a sensação térmica: leve uma jaqueta corta-vento e gorro.
+75|Pode gear até em pleno verão. Vista-se em camadas.
+76|Com vento forte, os barcos e as estradas de cascalho podem mudar ou fechar.
+77|Na geleira
+78|Nas passarelas, fique atrás dos guarda-corpos e não se aproxime da costa: quando se desprende gelo, forma-se uma onda.
+79|No minitrekking você vai com guia e grampons; siga as instruções dele.
+80|Leve água e algo para comer: no parque quase não há onde comprar.
+81|As distâncias são longas e há poucos postos de combustível: abasteça antes de sair.
+82|Cuidado com os animais soltos e não dirija à noite se não conhece a estrada.
+83|Se for cruzar para o Chile, leve a documentação completa.
+84|São aceitos em hotéis, restaurantes e agências. Em feiras e lugares pequenos, leve dinheiro em espécie.
+85|Há muitos caixas eletrônicos na avenida principal, mas nem todos funcionam nem têm notas: tente em mais de um. O do aeroporto costuma não funcionar.
+86|O jantar começa tarde. Muitos locais fecham na sesta e alguns abrem só na temporada.
+87|De dezembro a março há mais turistas e melhor clima para a geleira: reserve hospedagem e excursões com antecedência.
+88|No inverno muitos restaurantes, hotéis e excursões fecham, e algumas ofertas funcionam menos dias.
+89|Fresco e ventoso, com dias longos; é a melhor época para as trilhas e os passeios de barco.
+90|Mais frio e com menos gente; as cores do outono são lindas e os preços costumam cair.
+91|Frio e com neve de maio a setembro; muitos serviços reduzem sua oferta.
+92|O clima é seco e ventoso, e é preciso se vestir em camadas.
+93|Há escritórios de turismo na avenida principal e na entrada da cidade.
+94|Cordeiro patagônico, assado, chocolates, alfajores e cerveja artesanal.
+95|Compre antes de sair
+96|Na Rota 40 e no parque nacional quase não há onde comprar comida: leve a das suas excursões.
+97|Fora de El Calafate
+98|Passaporte de El Calafate
+99|Marque os lugares que você conhece e ganhe carimbos: geleiras, Laguna Nimez, cordeiro patagônico, El Chaltén…
+100|El Calafate à noite
+101|O que você procura? Cordeiro, geleira, cervejaria…
+102|Ex.: Avenida del Libertador, Laguna Nimez, Terminal…
+103|Ex.: Centro, Costanera, Glaciarium…
+104|Geleiras
+105|Cordeiro
+106|Do aeroporto de El Calafate (FTE)
+107|Aeroporto de El Calafate
+108|Na saída há balcões de remís e de traslado aos hotéis; a cidade fica a cerca de 20 quilômetros.
+109|Se forem três pessoas ou mais, um táxi pode sair mais barato que o traslado compartilhado.
+110|Na chegada a bagagem é revistada para evitar a entrada de frutas e verduras frescas.
+111|Na Rota 40, no parque nacional e nas trilhas há pouco sinal: baixe os mapas antes de sair.
+112|Ônibus, remises e excursões
+113|Ônibus, remises, excursões e carro
+114|Vai-se à geleira em excursão de ônibus, de remís ou de carro alugado.
+115|Táxis e remises são chamados por telefone: pergunte o preço aproximado antes de subir.
+116|Para ir a El Chaltén ou a Puerto Natales há ônibus saindo do terminal rodoviário.
+117|Com carro você percorre no seu ritmo a costa do Lago Argentino, as estâncias e a estrada da geleira.
+118|O vento e as estradas de cascalho pedem direção cuidadosa: pergunte como estão antes de sair.
+119|Mantenha o tanque cheio e leve água: as distâncias são longas e há poucos postos de combustível.
+120|Transporte público e horários, onde houver dados.
+121|El Calafate: site oficial de turismo
+122|Os voos chegam ao Aeroporto Internacional Comandante Armando Tola (FTE), a cerca de 20 quilômetros da cidade; a maioria sai de Buenos Aires.
+123|Para pedir o prato típico
+124|🚌 Como se locomover: ônibus, remises e excursões
+125|🌬️ Clima, vento e frio
+126|🧊 Excursões às geleiras
+127|Escritório municipal de turismo com mapas e conselhos. Daqui sai o traslado gratuito para o Glaciarium.
+128|Ponto de informação para viajantes na avenida principal.
+129|Entrada da Reserva Laguna Nimez
+130|Ponto de informação na entrada da reserva natural.
+131|Ponto de informação junto à área úmida e à costa do lago.
+132|Delegacia 1.ª Lago Argentino
+133|Para denunciar um roubo ou uma perda. Em caso de urgência, ligue para 101 ou 911.
+134|Força federal com escritório na cidade.
+135|Divisão de Criminalística
+136|Dependência policial na estrada da geleira, a oeste da cidade.
+137|Hospital Cepernic - Presidente Kirchner
+138|CIC Formenti
+139|Posto de saúde no centro da cidade.
+140|CIC Cerro Calafate
+141|Posto de saúde na zona sul da cidade.
+142|Terminal Rodoviário de El Calafate
+143|Daqui saem ônibus para El Chaltén, Puerto Natales e outras cidades da Patagônia.
+144|Aeroporto Comandante Armando Tola (FTE)
+145|Aeroporto internacional: há remises e traslados para a cidade.
+146|Reino do gelo
+147|2 lugares de geleiras e natureza
+148|Geleiras e natureza
+149|3 lugares de história e cultura
+150|Aves do lago
+151|Um lugar de natureza na cidade
+152|Natureza na cidade
+153|Cordeiro patagônico
+154|Parrillas e cordeiro patagônico
+155|Cerveja do fim do mundo
+156|Um lugar de cervejarias e bares
+157|Ao pé do Fitz Roy
+158|Uma excursão a El Chaltén
+159|El Chaltén e o Fitz Roy
+160|Calafate honorário
+161|Jaqueta corta-vento, gorro, luvas e roupas em camadas
+162|Protetor solar, óculos de sol e calçados confortáveis
+163|Reserve com antecedência os passeios ao glaciar e as navegações
+164|Compre na cidade a comida para os dias de passeio: no parque quase não há
+165|Leve dinheiro em pesos para feiras e pequenos comércios
+166|Compre a passagem de saída assim que chegar na alta temporada
+167|Confira a previsão do tempo: com vento forte, as navegações podem mudar
+168|Clássicos de El Calafate
+169|Cordeiro e parrilla
+170|Com crianças e com vento
+171|Noite em El Calafate
+172|Parque Nacional e estrada
+173|el chalten
+174|fitz roy
+175|torres del paine
+176|Dias longos, frescos e ventosos, e a época com mais visitantes. Convém reservar hospedagem e passeios com antecedência.
+177|Setembro a novembro e março
+178|Primavera e fim do verão
+179|Segundo os guias, de setembro a março é a melhor época para visitar a cidade.
+180|Frio, com neve de maio a setembro. O glaciar pode ser visitado o ano todo, mas alguns serviços reduzem a oferta.
+181|Feriado nacional com muitos viajantes: reserve hotel e passeios com antecedência.
+182|Aniversário de El Calafate
+183|A cidade foi fundada em 7 de dezembro de 1927.
+184|O remís é um carro com motorista que se pede por telefone ou numa agência.
+185|O prato típico da região, assado na grelha ou no espeto.
+186|Calafate
+187|Arbusto patagônico com frutos azuis que dá nome à cidade; experimente em sorvetes e doces.
+188|Estância
+189|Grande fazenda da Patagônia, muitas vezes com visitas, cavalgadas e almoço de churrasco.
+190|Minitrekking
+191|Caminhada guiada sobre o gelo do glaciar com crampons.
+192|Aeroporto FTE
+193|O Aeroporto Internacional Comandante Armando Tola.
+194|Ligue para 911 ou 107 para uma ambulância. A cidade tem um hospital público com pronto-socorro e postos de saúde.
+195|Frio e vento
+196|Se fizer passeios longos, leve agasalho e água: a sensação térmica cai muito.
+197|O glaciar mais famoso da Patagônia: uma enorme parede de gelo sobre o Lago Argentino, que cresce e se desprende o tempo todo com estrondo.
+198|Vá cedo ou à tarde e leve agasalho, água e comida: no parque quase não há onde comprar.
+199|Rede de passarelas com corrimãos e vários mirantes que chegam a poucos metros da parede de gelo, com diferentes níveis de dificuldade.
+200|As passarelas têm muitos degraus: calçado confortável e paciência com o vento.
+201|Mirante no caminho para o glaciar, com vista do Lago Argentino e das montanhas antes de chegar ao parque.
+202|É uma parada curta para tirar fotos na ida ou na volta.
+203|Mirante sobre o Lago Roca, uma zona tranquila do parque nacional, ideal para ver a paisagem sem tanta gente.
+204|Combine com uma visita a uma estância ou uma caminhada curta.
+205|Museu moderno dedicado aos glaciares: explica como se formam e por que são importantes. Tem um bar de gelo com bebidas lá dentro.
+206|Há traslado gratuito saindo da Secretaria de Turismo; é um bom programa para um dia de vento.
+207|Reserva natural à beira do lago, com trilhas e mirantes para ver flamingos e outras aves patagônicas.
+208|Ideal ao chegar ou ao entardecer; leve corta-vento e binóculos, se tiver.
+209|Passeio arborizado no centro da cidade, com trilhas para caminhar e descansar entre as lojas.
+210|É um bom lugar para uma pausa longe do vento da avenida.
+211|Espaço verde da cidade com brinquedos e lugar para caminhar, perto das ruas residenciais.
+212|Serve para descansar com crianças entre os passeios.
+213|Praça à beira do Lago Argentino, com vista para a água e para as montanhas.
+214|Com vento fraco é um bom lugar para ver o pôr do sol.
+215|Mirante sobre a cidade e o Lago Argentino, com vista aberta da costa.
+216|Suba agasalhado: costuma ventar muito.
+217|Museu que conta a história da região, com dinossauros, megafauna e povos originários.
+218|É um programa tranquilo para um dia de chuva ou de muito vento.
+219|Museu de brinquedos de diferentes épocas, com coleções de bonecos, carrinhos e jogos.
+220|As crianças se divertem e os adultos se lembram da infância.
+221|Letreiro com o nome da cidade, o ponto clássico para a foto de recordação.
+222|Você passa por ele no caminho: tire a foto de manhã, com menos gente.
+223|Monumento em homenagem a Francisco P. Moreno, o explorador que deu nome ao glaciar.
+224|Fica no caminho entre a avenida e o bosque.
+225|Monumento dedicado a Dom Bosco, no centro da cidade.
+226|É uma parada breve durante o passeio pelo centro.
+227|Praça central em homenagem aos primeiros povoadores da cidade.
+228|Bom ponto de encontro antes de sair para caminhar pela avenida.
+229|Anfiteatro ao ar livre dentro do bosque, onde há espetáculos na temporada.
+230|Consulte a Secretaria de Cultura para saber se há algum evento durante sua visita.
+231|Sítio arqueológico com pinturas de povos originários nas rochas, com vista para o lago.
+232|Visita-se a pé, com guia: leve calçado firme e agasalho.
+233|Sítio com pinturas antigas nas rochas, parte da história mais antiga da região.
+234|Cuide do sítio: olhe sem tocar nem pisar nas pinturas.
+235|Museu numa estância histórica da região, com objetos da vida rural na Patagônia.
+236|Serve para completar um dia de estâncias com história local.
+237|Memorial que lembra as greves rurais da Patagônia do início do século XX.
+238|Fica à beira da estrada: ajuda a entender a história da região.
+239|Centro de informações no parque nacional, com painéis sobre a flora, a fauna e os glaciares.
+240|Passe por lá antes de ir às passarelas para entender o que vai ver.
+241|centro de visitantes
+242|Parque no lado sul da cidade, com espaços verdes para caminhar.
+243|Fica longe da avenida: serve como passeio tranquilo.
+244|Zona de pântano junto ao lago, com um centro de informações sobre o ambiente e as aves.
+245|Costuma haver aves nas margens: olhe sem se aproximar.
+246|Parrilla e restaurante com carnes, cordeiro patagônico e massas.
+247|Peça o cordeiro: é o prato típico da região.
+248|Restaurante argentino com parrilla e cortes de carne, numa rua lateral ao centro.
+249|Reserve na alta temporada: lota à noite.
+250|Parrilla na avenida principal, com carnes e culinária argentina.
+251|Peça uma mesa longe da porta se estiver frio.
+252|Parrilla da cidade com assado e pratos de cordeiro.
+253|Lota cedo à noite na alta temporada.
+254|Churrascaria e parrilla na orla, com culinária regional e carnes na brasa.
+255|Peça uma mesa com vista para o lago, se puder.
+256|Restaurante conhecido da cidade, com parrilla e pratos regionais.
+257|Compartilhe as entradas: as porções são generosas.
+258|Parrilla de bairro com carnes na brasa e acompanhamentos clássicos.
+259|Peça a parrillada se forem várias pessoas.
+260|Parrilla com hambúrgueres e culinária argentina, numa rua paralela à avenida.
+261|Uma boa opção mais simples para almoçar.
+262|Parrilla numa rua central, com assado e cortes argentinos.
+263|Serve para jantar com tranquilidade, longe do movimento da avenida.
+264|Restaurante de culinária autoral com carnes, peixes e frutos do mar, e carta de vinhos.
+265|Um jantar especial: convém reservar com antecedência.
+266|Restaurante com peixes e frutos do mar além de carnes, na avenida.
+267|Se quiser peixe fresco, pergunte o que tem do dia.
+268|Restaurante de culinária regional na avenida, com pratos patagônicos.
+269|Experimente um prato de cordeiro ou de ensopado.
+270|Parrilla com culinária regional e argentina, com pratos do campo.
+271|Peça o cordeiro no espeto, se houver.
+272|Restaurante estilo pub de campo na avenida, com carnes e cervejas.
+273|Bom lugar para jantar e tomar algo depois.
+274|Culinária patagônica e regional
+275|Restaurante e bar colorido com pratos saborosos e vista para o lago.
+276|Peça mesa junto à janela ao entardecer.
+277|restô
+278|Restaurante de culinária patagônica no centro da cidade.
+279|Peça o prato do dia se quiser algo rápido.
+280|patagônico
+281|Restaurante com culinária crioula e pratos regionais.
+282|Serve para uma refeição tranquila, sem surpresas.
+283|Restaurante argentino perto do centro, com carnes e pratos clássicos.
+284|Boa opção se quiser jantar sem esperar.
+285|Cantina com pizza, piadinas e pratos de culinária regional.
+286|Peça uma piadina para o almoço.
+287|Restaurante com pizzas, hambúrgueres e pratos regionais.
+288|Boa opção para ir em grupo.
+289|Restaurante com culinária local e pizzas, no centro da cidade.
+290|Serve para comer algo sem enrolação antes de um passeio.
+291|Restaurante no centro com pratos clássicos da culinária argentina.
+292|Peça algo com cordeiro, se houver.
+293|Restaurante com hambúrgueres e culinária local e argentina.
+294|Uma opção simples para o meio-dia.
+295|Restaurante de culinária regional na avenida.
+296|Peça um prato patagônico: cordeiro ou truta, conforme o cardápio.
+297|Restaurante de ambiente crioulo com culinária argentina e regional.
+298|Vai bem para um jantar descontraído.
+299|Restaurante e bar com chá e culinária regional, numa rua do centro.
+300|Ideal para um lanche da tarde patagônico.
+301|Restaurante clássico do centro; seu prato conhecido é o lombo recheado.
+302|Peça o bife de lombo recheado, o prato pelo qual é conhecido.
+303|Pizzas, massas e cozinhas do mundo
+304|Restaurante de tapas e pratos para compartilhar na avenida.
+305|Peça várias tapas e compartilhe.
+306|Restaurante de comida do Oriente Médio com pratos para compartilhar.
+307|Boa alternativa se quiser algo diferente da parrilla.
+308|Restaurante de culinária asiática no centro da cidade.
+309|Restaurante de sushi numa rua do centro.
+310|Peça para viagem se quiser comer no hotel.
+311|Local de sushi e culinária asiática da cidade.
+312|Comida do Oriente Médio e parrilla no mesmo local.
+313|Pizzaria e bar com pizzas de forno e cervejas.
+314|Boa para jantar tarde sem reserva.
+315|Pizzaria com pedaços avulsos para comer rápido.
+316|Ideal para um almoço rápido antes de um passeio.
+317|Restaurante de pizzas e massas na avenida.
+318|Uma boa opção com crianças.
+319|Restaurante de massas caseiras na avenida principal.
+320|Peça uma massa com molho regional.
+321|Pizzaria de bairro com pizzas e empanadas.
+322|Dá para pedir para levar ao hotel.
+323|Cafeteria de especialidade com grãos torrados na cidade.
+324|Um bom lugar para se esquentar com um café.
+325|Café com sanduíches, panquecas, sopas e bolos.
+326|Ideal para o lanche da tarde.
+327|Café do centro com algo doce e algo para beber.
+328|Um bom ponto para parar entre os passeios.
+329|Cafeteria no centro com café e algo para comer.
+330|Ideal para trabalhar um pouco ou descansar.
+331|Café de especialidade e coquetelaria na orla, com sanduíches, bolos e brunch.
+332|Um lugar lindo para um café da manhã tardio com vista.
+333|Café e padaria com chá e algo doce para a tarde.
+334|Perfeito para o lanche da tarde.
+335|Sorveteria artesanal da cidade, com sabores regionais.
+336|Experimente o sabor calafate, a fruta que dá nome à cidade.
+337|Sorveteria com sabores tradicionais e de frutas.
+338|Uma sobremesa barata depois do jantar.
+339|Sorveteria de rede argentina na avenida.
+340|Uma opção econômica para as crianças.
+341|Lanchonete de hambúrgueres rápidos na avenida.
+342|Para comer sem demora antes de sair.
+343|Sanduicheria com empanadas e sanduíches para levar.
+344|Peça para levar o almoço do passeio.
+345|Lanchonete de comida rápida da cidade.
+346|Para um almoço sem complicação.
+347|Lanchonete de cachorro-quente e comida rápida.
+348|Fica cheio na hora do almoço.
+349|Pub cervejeiro na avenida principal, com cervejas artesanais.
+350|Experimente uma cerveja patagônica para acompanhar o jantar.
+351|Bar da avenida, com cervejas e comida leve.
+352|Bar da cidade, com drinques e cervejas.
+353|Bar com ambiente polar e drinques na avenida.
+354|Há drinques para todos os gostos.
+355|Bar de gelo onde se bebe agasalhado e em copos de gelo.
+356|Emprestam agasalhos; não perca a experiência.
+357|Bar e cervejaria da cidade, com ambiente informal.
+358|Um bom lugar para tomar algo com amigos.
+359|Pub da cidade com pizzas e empanadas, que de madrugada vira balada.
+360|Se quiser dançar, chegue tarde.
+361|Bar com cozinha brasileira e drinques.
+362|Um bom programa para tomar algo diferente.
+363|Bar com pizzas e cervejas no centro.
+364|Ideal para depois do jantar.
+365|Bar e restaurante com música ao vivo na temporada.
+366|Confira a agenda do local.
+367|Baladas e entretenimento noturno
+368|Balada da cidade, com música e dança à noite.
+369|Chegue tarde: começa depois da meia-noite.
+370|Cassino da cidade com máquinas e jogos de mesa.
+371|Somente para maiores de idade; jogue com limites.
+372|Teatro da cidade com espetáculos e peças na temporada.
+373|Veja a programação na Secretaria de Turismo.
+374|Vinoteca e café com vinhos argentinos para provar e levar.
+375|Peça uma degustação com tábua de frios.
+376|Caminhar pelo centro à noite, com as lojas e os bares abertos na avenida.
+377|Agasalhe-se bem: o vento faz a sensação de frio ser maior.
+378|O céu sem poluição luminosa mostra uma enorme quantidade de estrelas; basta uma cadeira e agasalho.
+379|Afaste-se da avenida e olhe para o lago.
+380|Passeio junto ao lago ao anoitecer, com as luzes da cidade.
+381|Com vento forte, é melhor deixar para outra noite.
+382|Praça central onde as pessoas se reúnem à noite.
+383|Serve como ponto de encontro antes de sair.
+384|Agência que organiza traslados e passeios pela Patagônia, entre eles a El Chaltén e pela Ruta 40.
+385|Compre as passagens longas com antecedência, principalmente na alta temporada.
+386|Agência de viagens do centro com passeios aos glaciares e à região.
+387|Pergunte o que cada pacote inclui antes de reservar.
+388|Agência de viagens no centro da cidade, com passeios pela região.
+389|Compare duas ou três agências antes de decidir.
+390|Operadora de passeios pela Patagônia com escritório no centro.
+391|Pergunte sobre saídas em grupos pequenos.
+392|Agência de passeios de aventura e excursões pela região dos glaciares.
+393|Pergunte sobre o nível de dificuldade de cada saída.
+394|Agência de turismo ativo com passeios e atividades ao ar livre.
+395|Veja que equipamento emprestam e o que você precisa levar.
+396|Agência receptiva com passeios aos glaciares e pela região.
+397|Agência de turismo com passeios de um dia aos glaciares e a estâncias.
+398|Confira bem o ponto de saída do ônibus.
+399|Agência que vende passeios em El Calafate e arredores.
+400|Peça um folheto com o que cada passeio inclui.
+401|Agência de viagens do centro com saídas pela região.
+402|Pergunte sobre combinar passeios para economizar.
+403|Agência de passeios aos glaciares e à estepe.
+404|Pergunte se o almoço está incluído.
+405|Agência de passeios do centro.
+406|Consulte as saídas no idioma de que precisar.
+407|Agência com passeios pela região, perto da avenida.
+408|Pergunte sobre saídas em grupos pequenos.
+409|Operadora receptiva com passeios e traslados.
+410|Reserve ida e volta juntas.
+411|Operadora com passeios guiados ao glaciar: minitrekking, Big Ice, navegações e caiaque no Lago Argentino.
+412|Para caminhar sobre o gelo é preciso reservar com antecedência e ter boa condição física.
+413|Passeios com guia
+414|Barco que navega em frente à parede do Perito Moreno, para vê-la da água.
+415|Reserva-se em agências ou no porto; pode mudar com o vento.
+416|Caminhada guiada sobre o glaciar com grampos, com um trecho de navegação.
+417|Roupa de frio, roupa leve por baixo e bons sapatos; sem lentes de contato frouxas.
+418|Passeio de caminhonete pelas colinas da região, com vistas do Lago Argentino e paradas em formações geológicas.
+419|Com o céu limpo, vê-se até o Fitz Roy.
+420|Passeio a cavalo pelo campo patagônico, combinado com almoço em uma estância.
+421|Pergunte que nível de experiência é necessário.
+422|Glaciares e lagos
+423|Um dos maiores glaciares da região, visto em uma navegação longa pelo Lago Argentino.
+424|Para chegar é preciso navegar um dia; leve agasalho.
+425|Glaciar de paredes altas, parte da navegação aos glaciares do norte.
+426|Está incluído na navegação de dia inteiro.
+427|Embarcadouro onde se embarca nos barcos que vão aos glaciares do norte do lago.
+428|Chega-se com a agência; não há transporte público.
+429|Mirante com vista do glaciar e do lago a partir de um ponto da margem.
+430|Peça na agência o passeio por terra.
+431|Estâncias e estepe
+432|Estância com atividades de campo: cavalgadas, almoço de churrasco e paisagem de estepe.
+433|Reserve o dia com a agência e pergunte o que está incluído.
+434|Bosque de troncos fósseis de milhões de anos, no meio da estepe.
+435|Fica longe: combina-se com uma viagem longa pela estrada.
+436|floresta petrificada
+437|Parada na estrada, no meio da estepe, com refeições e um ponto de descanso para viajantes.
+438|Parada obrigatória se você vai para El Chaltén pela estrada.
+439|Museu em uma estância histórica perto de El Chaltén.
+440|Combine com uma excursão a El Chaltén.
+441|Cidade de montanha ao pé do Fitz Roy, a capital argentina do trekking.
+442|Chega-se de ônibus de linha ou em uma excursão de dia longo a partir de El Calafate.
+443|montanhas
+444|Trilha curta e de poucas dificuldades até um mirante sobre a cidade e o vale.
+445|É uma caminhada para chegar e esticar as pernas.
+446|Ponto com vista do maciço do Fitz Roy no vale do Río de las Vueltas.
+447|O céu limpo é fundamental: pergunte a previsão do tempo.
+448|Lagoa ao pé do Fitz Roy em uma trilha de um dia.
+449|Saia cedo e leve agasalho e água.
+450|Mirante na trilha para o Cerro Torre e sua lagoa.
+451|É um percurso longo: saia com luz do dia.
+452|Torres del Paine (Chile)
+453|Parque nacional chileno com as torres de granito, lagos e glaciares, a um dia longo de El Calafate com travessia de fronteira.
+454|Leve o passaporte e confira os requisitos de fronteira.
+455|Mirante ao pé das três torres, no final de uma trilha longa.
+456|É uma caminhada exigente de um dia inteiro.
+457|Glaciar do parque chileno, com vista de um mirante e do lago.
+458|Chega-se com excursão; o vento é forte.
+459|Maciço de montanhas de formas marcantes que domina a paisagem do parque.
+460|A forma mais cômoda de vê-la é em excursão.
+461|Hotéis de luxo e vistas
+462|Hotel de categoria alta perto do centro.
+463|Veja se o preço inclui café da manhã.
+464|Hotel e suítes perto da avenida principal.
+465|Hotel clássico da cidade, no centro.
+466|Peça um quarto com vista para o lago, se houver.
+467|Hotel de design com suítes na cidade.
+468|Veja quais serviços estão incluídos.
+469|Hotel com cabanas e quartos em uma rua central.
+470|Pergunte sobre quartos familiares.
+471|Hotel do centro com quartos simples e confortáveis.
+472|Fica a poucas quadras da avenida.
+473|Hotel do Automóvil Club Argentino, na cidade.
+474|Pergunte quais serviços estão incluídos.
+475|Pergunte se o café da manhã está incluído.
+476|Hotel simples no centro da cidade.
+477|Bom ponto de partida para os passeios.
+478|Hotel de categoria média.
+479|Fica a algumas quadras da avenida.
+480|Hotel com jardim na cidade.
+481|Peça um quarto de frente para o jardim.
+482|Veja se tem estacionamento.
+483|Hotel na parte alta da cidade.
+484|Chega-se de remís (táxi) a partir do centro.
+485|Pousadas, cabanas e apart-hotéis
+486|Pousada familiar no centro.
+487|Boa relação custo-benefício, perto de tudo.
+488|Pousada perto da reserva Laguna Nimez.
+489|Ideal para quem quer observar aves.
+490|Pousada simples na cidade.
+491|Pergunte sobre quartos com banheiro privativo.
+492|Cabanas para famílias ou grupos, com cozinha.
+493|Ideais se você vai de carro e quer cozinhar.
+494|Bom café da manhã caseiro, dependendo do lugar.
+495|Pousada familiar na cidade.
+496|Fica a poucos minutos do terminal.
+497|Apart-hotel na avenida principal.
+498|Serve se você quiser cozinhar algo.
+499|Apart-hotel com vista para o lago.
+500|Cabanas e apartamentos com jardim.
+501|Para estadias longas.
+502|Cabanas na parte alta da cidade.
+503|Ideais para famílias.
+504|Apartamentos simples no centro.
+505|Bons para grupos.
+506|Hostels e camping
+507|Hostel com dormitórios e quartos privativos.
+508|Há cozinha compartilhada.
+509|Hostel para mochileiros com dormitórios e salas comuns.
+510|Pergunte sobre os passeios do hostel.
+511|Hostel no centro com dormitórios e quartos compartilhados.
+512|Divida a cozinha com outros viajantes.
+513|Hostel simples para mochileiros.
+514|Dá para deixar a bagagem antes de sair.
+515|Hostel com quartos compartilhados e privativos.
+516|Camping e cabanas na cidade.
+517|Leve agasalho para as noites frias.
+518|Camping na cidade para barracas.
+519|O vento é forte: prenda bem a barraca.
+520|Camping para barracas e trailers.
+521|Pergunte sobre os banheiros e a eletricidade.
+522|Camping na cidade, perto do centro urbano.
+523|Chegue cedo na alta temporada.
+524|Camping a poucos minutos do centro.
+525|Leve um saco de dormir quente.
+526|Hostel com quartos privativos e compartilhados.
+527|Boa opção para casais com pouco orçamento.
+528|Hostel com clima de viajantes.
+529|Autosserviço e mercearia do bairro, para comprar comida e bebidas para o dia.
+530|Abre tarde; passe à noite se precisar de algo.
+531|Outra loja do autosserviço, perto da orla.
+532|Serve para comprar o que precisa para o passeio.
+533|Loja de conveniência com doces, bebidas e artigos de uso diário.
+534|Muitas lojas de conveniência da cidade abrem até tarde.
+535|Loja de conveniência ou banca com bebidas, doces e o básico.
+536|Bom lugar para comprar água antes do passeio.
+537|Maxikiosco com doces, bebidas e coisas para o dia.
+538|Loja de conveniência do bairro, com bebidas e comida para levar.
+539|Convém à noite, se o supermercado já fechou.
+540|Autosserviço da cidade, aberto em horários amplos.
+541|Útil para comprar o básico fora de hora.
+542|Maxikiosco de bairro com doces e bebidas.
+543|Perto do hospital.
+544|Supermercado da rede patagônica na avenida, com preços razoáveis para a região.
+545|Compre aqui a comida dos seus passeios: no parque quase não há onde comprar.
+546|Outra filial da La Anónima, no sul da cidade.
+547|É uma filial mais tranquila que a da avenida.
+548|Supermercado da cidade, com produtos para o dia.
+549|Passe antes de sair para o passeio.
+550|Supermercado na avenida principal.
+551|Fica no centro: serve para o básico.
+552|Armazém de produtos naturais e secos.
+553|Boa opção para frutas secas e castanhas.
+554|Chocolateria com bombons e chocolate patagônico.
+555|Experimente o chocolate com calafate.
+556|Chocolateria artesanal da Patagônia.
+557|Ideal para levar de presente.
+558|Chocolateria com bombons e doces caseiros.
+559|Dá para provar antes de comprar.
+560|Alfajores artesanais e doces patagônicos.
+561|Bons para levar de lembrança.
+562|Mercado de artesanato da região, com trabalhos de artesãos locais.
+563|Pergunte por peças feitas na região.
+564|Loja de presentes e artesanato.
+565|Veja o que os artesãos locais fazem.
+566|Para levar algo do lugar.
+567|Loja de presentes com artesanato de povos originários.
+568|Vinhos argentinos em uma loja de vinhos no centro.
+569|Peça conselho de acordo com a sua refeição.
+570|Loja de presentes e objetos da região.
+571|Bom lugar para souvenirs.
+572|Pequeno centro de compras com lojas de presentes e roupas.
+573|Bom programa para um dia de vento.
+574|centro de compras
+575|Galeria de lojas com ambientação de conto de fadas.
+576|Galeria com lojas de presentes e artesanato.
+577|Para passear sem pressa.
+578|Loja de roupas de frio e lembranças.
+579|Boa para comprar um corta-vento.
+580|Loja de roupas e souvenirs patagônicos.
+581|Para comprar o que falta para o frio.
+582|Padaria com doces e pães do dia.
+583|Padaria da cidade.
+584|Serve para levar sanduíches para o passeio.
+585|Caminhadas e bicicleta
+586|Pergunte sobre os circuitos perto do lago.
+587|Aluguel de bicicletas para percorrer a cidade e a orla.
+588|Com vento forte, convém ir pela orla protegida.
+589|Loja e serviço de bicicletas.
+590|Boa para reparos rápidos.
+591|Trilhas da reserva para caminhar entre aves e estepe, com vista para o lago.
+592|Leve corta-vento e binóculos.
+593|Trilha clássica de El Chaltén até a Laguna Torre e o Cerro Torre.
+594|Leva o dia inteiro: saia cedo.
+595|Caminho curto de El Chaltén até um mirante do vale.
+596|Ideal para o primeiro dia.
+597|Aventura e água
+598|Caminhada guiada de várias horas sobre a geleira, mais longa que o minitrekking.
+599|Exige boa condição física e reserva antecipada.
+600|Saídas guiadas de caiaque no lago.
+601|Com vento forte são suspensas.
+602|Piscina municipal da cidade, na Ciudad Deportiva.
+603|Leve touca de natação e chinelos.
+604|Clube esportivo da cidade, com quadras.
+605|Se tiver interesse, veja se há jogos.
+606|Loja de equipamento de montanha e atividades ao ar livre.
+607|Alugam equipamento para o passeio.
+608|Passeio a cavalo guiado pela estepe e pelo lago.
+609|Pergunte sobre o nível de dificuldade.
+610|Museus e cultura
+611|Cinema municipal da cidade, com estreias e ciclos.
+612|Bom programa para um dia de vento forte.
+613|Centro cultural com exposições, oficinas e espetáculos.
+614|Veja o que está em cartaz.
+615|Bar de gelo dentro do Glaciarium, com bebidas servidas em copos de gelo.
+616|Combina com a visita ao museu.
+617|Museu com dinossauros e megafauna, ideal para crianças.
+618|Museu de brinquedos antigos, que diverte todas as idades.
+619|Com crianças, é um programa certeiro.
+620|Praça com brinquedos para crianças, a poucas quadras do centro.
+621|Boa parada para os pequenos.
+622|Praça do bairro com brinquedos para crianças.
+623|Serve para descansar um pouco.
+624|Praça à beira da orla com vista para o lago.
+625|Bom lugar para tomar mate olhando para a água.
+626|Praça em homenagem aos veteranos das Malvinas.
+627|É um lugar tranquilo para caminhar.
+628|Praça central com árvores e bancos.
+629|Para uma pausa entre as lojas.
+630|Igreja da cidade na avenida principal.
+631|Visite fora dos horários de missa.
+632|Casa-museu da primeira escola de El Chaltén.
+633|Combina com um dia na cidade.
+634|Compras e mercados
+635|Dia 1 · manhã
+636|Dia 1 · noite
+637|Reserve com antecedência.
+638|Dia 2 · manhã
+639|Dia 2 · tarde
+640|Dia 2 · noite
+641|Dia 3 · manhã
+642|Dia 3 · tarde
+643|Dia 3 · noite
+644|Aeroporto
+645|Terminal de ônibus
+646|Carro, táxis e remises
+647|Aluguel de carro
+648|Navegações
+649|Clima
+650|Emergências (polícia, ambulância, bombeiros)
+651|Emergências médicas (ambulância)
+652|Polícia
+653|Furtos relâmpago
+654|Na estrada
+655|Com essas precauções, a maioria das visitas transcorre sem problemas.
+656|Contrate um seguro-saúde de viagem.
+657|Reserve com antecedência na alta temporada.
+658|Peso argentino (ARS). Os preços mudam com muita frequência: confira a cotação e as formas de pagamento do momento antes de viajar.
+659|Caixas eletrônicos
+660|Em restaurantes costuma-se deixar cerca de dez por cento se o serviço foi bom.
+661|Horários e temporadas
+662|Alta temporada
+663|Baixa temporada
+664|Verão
+665|Outono e primavera
+666|Inverno
+667|220 V com tomadas de dois pinos redondos ou três pinos em V; leve um adaptador se vier de outro país.
+668|Pergunte na sua hospedagem se a água da torneira é potável. Nas excursões, leve garrafa.
+669|Há wifi nos hotéis, restaurantes e no escritório de turismo. Para ter dados em todo lugar, o mais simples é um chip local ou um eSIM.
+670|Informação turística
+671|É um costume argentino e se compartilha: se oferecerem, você toma e devolve ao cebador.
+672|🍺 Cervejarias e bares
+673|Longe dos pontos: melhor de táxi, remis ou carro
+674|Ex.: Aerolíneas Argentinas, Flybondi, JetSMART...
+675|pesos argentinos
+676|Até o Centro
+677|Site do aeroporto
+678|Pergunte a tarifa antes de subir em um táxi ou remís.
+679|Se o seu celular aceita eSIM, você pode ativá-lo antes de viajar: é o mais cômodo.
+680|A moeda é o peso argentino. Confira a cotação e as formas de pagamento do momento antes de viajar.
+681|Leve pesos em dinheiro para as feiras, os quiosques e os pequenos comércios.
+682|Troque dinheiro só em casas de câmbio ou bancos e confira cada nota.
+683|Prepare-se para se locomover
+684|Hertz
+685|Avis
+686|Europcar
+687|Tire fotos do carro antes de sair: se tiver alguma batida, peça que fique anotada no contrato.
+688|Mapas e trajetos de carro, a pé e de ônibus.
+689|Para se comunicar
+690|Comida, supermercado e farmácia em domicílio, onde há serviço.
+691|Para pagar
+692|Para traduzir
+693|Para falar com quem não fala o seu idioma: traduz o que você diz, textos e placas com a câmera.
+694|Greves, temporais e bloqueios de estrada nas notícias do dia.
+695|⭐ Destaques da semana. Para mais programas, pergunte no escritório de turismo ou na sua agência de passeios: confirme antes de ir.
+696|Para perguntar o preço antes de comprar
+697|A lojinha onde você compra água e guloseimas
+698|O armazém de bairro
+699|O ônibus urbano
+700|Para pedir a conta
+701|Para perguntar se aceitam cartão
+702|Para pedir indicações
+703|Carro com motorista que se chama por telefone
+704|Para confirmar a volta de uma excursão
+705|🛬 Como sair do aeroporto e chegar ao seu hotel
+706|Hospitais e clínicas
+707|Consulados
+708|Aeroporto e terminais
+709|Secretaria de Turismo
+710|Centro de Informações
+711|Gendarmaria Nacional
+712|Hospital público com pronto-socorro. Para uma ambulância, ligue para o 107.
+713|Brasil · Embaixada em Buenos Aires
+714|Fica em Buenos Aires: chega-se de avião. Ajuda aos seus cidadãos: passaportes e documentos.
+715|Chile · Consulado-Geral em Buenos Aires
+716|Fica em Buenos Aires: chega-se de avião. Passaportes, documentos e ajuda aos seus cidadãos.
+717|Espanha · Consulado-Geral em Buenos Aires
+718|Colômbia · Embaixada em Buenos Aires
+719|Itália · Consulado-Geral em Buenos Aires
+720|México · Embaixada em Buenos Aires
+721|Peru · Consulado-Geral em Buenos Aires
+722|Uruguai · Embaixada em Buenos Aires
+723|Estados Unidos · Embaixada em Buenos Aires
+724|As farmácias abertas, no mapa.
+725|Procure consulados e embaixadas no mapa. A maioria fica em Buenos Aires.
+726|Quiosque ou mercadinho
+727|História e cultura
+728|Cervejarias e bares
+729|Explorador de regiões
+730|Lugares em 3 regiões diferentes
+731|Documento ou passaporte válido, e uma cópia no celular
+732|Passeios de um dia
+733|Centro e orla
+734|Dezembro a fevereiro
+735|Março ou abril
+736|Semana Santa
+737|1º de janeiro
+738|Ano Novo
+739|Feriado nacional: muitos comércios e serviços funcionam de forma diferente.
+740|2 de abril
+741|Dia do Veterano e dos Caídos na Guerra das Malvinas
+742|Feriado nacional.
+743|25 de maio
+744|9 de julho
+745|Dia da Independência
+746|Feriado nacional, em plena temporada de férias de inverno.
+747|7 de dezembro
+748|25 de dezembro
+749|Natal
+750|Palavras que você vai ver
+751|Quiosque e mercadinho
+752|Lojinhas onde se compram água, doces e recargas. A "despensa" é um mercadinho de bairro.
+753|Colectivo e remís
+754|Peso argentino (ARS)
+755|A moeda do país: veja a cotação do momento antes de trocar.
+756|Muito recomendável: sem cobertura, o atendimento particular sai caro.
+757|O guia inclui apenas lugares que existem e podem ser visitados, tirados de guias de viagem e de mapas abertos.
+758|arqueologia
+759|jantar especial
+760|oriente médio
+761|Para variar depois de vários dias de carne.
+762|asiática
+763|Dá para pedir para levar.
+764|Prove os pratos para dividir.
+765|rápido
+766|Cafés, sorvetes e fast food
+767|sanduíches
+768|Fica cheia nos fins de semana.
+769|Bom programa para depois do jantar.
+770|bar de gelo
+771|brasileira
+772|Agências de passeios
+773|Reserve com antecedência na alta temporada.
+774|navegação
+775|fósseis
+776|Reserve com antecedência na temporada.
+777|cabanas
+778|Hotel de categoria média no centro.
+779|pousada
+780|Pousada com jardim perto do centro.
+781|Peça um quarto com vista para o lago.
+782|Tem espaços comuns para conhecer gente.
+783|mercadinho
+784|Perto do terminal de ônibus.
+785|Chocolates e presentes
+786|Loja de artesanato e lembranças.
+787|Pergunte de onde vem cada peça.
+788|Vai bem com crianças.
+789|galeria
+790|Ideal para o café da manhã.
+791|Loja de bicicletas e aluguel.
+792|Um bom programa para um dia de chuva.
+793|Parque Nacional Los Glaciares ·
+794|Parque Nacional Los Glaciares
+795|Aeroporto, centro e geleira
+796|Margem do Lago Argentino
+797|Perto da avenida principal
+798|A cerca de 20 km a leste da cidade
+799|O essencial em um só dia: a geleira de manhã e a cidade à tarde. Toque em cada parada para ver o detalhe.
+800|Geleira com passarelas, navegação ou caminhada sobre o gelo, e a cidade com seus museus. Toque em cada parada para ver o detalhe.
+801|Passeios pela cidade e pela margem sem pagar entrada. Toque em cada parada para ver o detalhe.
+802|Programas cobertos e brincadeiras para os dias de vento forte ou chuva. Toque em cada parada para ver o detalhe.
+803|Aniversário da cidade
+804|El Calafate

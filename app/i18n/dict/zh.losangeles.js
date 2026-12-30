@@ -14,7 +14,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Torres, museos y mercados": "高楼、博物馆与市场",
 "Walt Disney Concert Hall, los museos, Little Tokyo, Grand Central Market y Olvera Street.": "迪士尼音乐厅、各大博物馆、小东京、中央市场和奥维拉街。",
 "Bien comunicado; de noche conviene moverse en app.": "交通便利；夜间建议用打车软件出行。",
-"Santa Mónica": "圣莫尼卡",
 "Muelle y playa": "码头与海滩",
 "El muelle, la playa ancha, la peatonal y los hoteles frente al mar.": "码头、宽阔的海滩、步行街和海景酒店。",
 "La opción de playa más cómoda sin auto.": "不开车去海滩的最便利之选。",

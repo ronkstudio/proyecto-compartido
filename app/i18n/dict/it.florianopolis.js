@@ -192,7 +192,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Mayo a septiembre": "Da maggio a settembre",
 "Temporada de ballenas": "Stagione delle balene",
 "En el invierno austral se pueden ver ballenas francas cerca de la costa sur y de Garopaba.": "Nell'inverno australe si possono vedere le balene franche vicino alla costa sud e a Garopaba.",
-"Septiembre a noviembre": "Da settembre a novembre",
 "Primavera tranquila": "Primavera tranquilla",
 "Playas casi vacías, clima agradable y precios más bajos que en el verano.": "Spiagge quasi vuote, clima piacevole e prezzi più bassi che in estate.",
 "Entrada y salida: en las terminales, en los shoppings y en los negocios.": "Entrata e uscita: nei terminal, nei centri commerciali e nei negozi.",
