@@ -2113,3 +2113,43 @@
   }
 }
 :root[data-ciudad="ushuaia"] { font-synthesis: none; }
+
+/* Sevilla (tarjeta #475): terracota de los muros, azul de los azulejos y flor de azahar. Letra Cormorant Garamond. */
+:root[data-ciudad="sevilla"] {
+  --accent: #b03d1c;
+  --accent-ink: #ffffff;
+  --bg: #fbf5ec;
+  --brand: #3e1a0c;
+  --hero-bg: linear-gradient(170deg, #2e1105 0%, #6f240e 42%, #9a3f18 74%, #b8591f 100%);
+  --hero-glow: radial-gradient(circle, rgba(255, 236, 200, .45), rgba(255, 236, 200, 0) 66%);
+  --hero-motif: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 40 40' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M20 6l6 14l-6 14l-6-14Z'/%3E%3Ccircle cx='20' cy='20' r='3'/%3E%3C/svg%3E");
+  --hero-motif-op: .1;
+  --hero-motif-size: 40px 40px;
+  --hero-shadow: rgba(62, 26, 12, .3);
+  --ink: #2c1a10;
+  --ink-2: #5a3f2e;
+  --ink-3: #7a5c48;
+  --line: #ead9c3;
+  --radius: 10px;
+  --serif: "Cormorant Garamond", Georgia, serif;
+  --shadow: 0 6px 18px rgba(62, 26, 12, .13);
+  --sun: #1f5f8b;
+  --sun-ink: #eef6fc;
+  --surface: #ffffff;
+  --surface-2: #f4e8d6;
+}
+@media (prefers-color-scheme: dark) {
+  :root[data-ciudad="sevilla"] {
+    --accent: #f0a27a;
+    --accent-ink: #2a1006;
+    --bg: #170d07;
+    --brand: #0f0804;
+    --ink: #f6e9da;
+    --ink-2: #d8c0aa;
+    --ink-3: #b09680;
+    --line: #3a241a;
+    --surface: #23140c;
+    --surface-2: #301c11;
+  }
+}
+:root[data-ciudad="sevilla"] { font-synthesis: none; }
