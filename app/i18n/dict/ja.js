@@ -4754,6 +4754,7 @@ window.I18N_FULL = {
 "hostería": "ホステリア",
 "Ideal para el desayuno.": "朝食にぴったり。",
 "Tienda de bicicletas y alquiler.": "自転車店兼レンタルです。",
+"Aniversario del pueblo": "町の記念日",
 "Salta": "サルタ",
 "Al centro": "中心部へ",
 "Casco histórico": "歴史地区",

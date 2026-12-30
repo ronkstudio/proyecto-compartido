@@ -623,5 +623,15 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Iglesia del pueblo sobre la avenida principal.": "大通り沿いにある町の教会。",
 "Se visita fuera de los horarios de misa.": "ミサの時間以外に見学しましょう。",
 "Casa museo de la primera escuela de El Chaltén.": "El Chaltén最初の学校だった建物を使った博物館。",
-"Se combina con un día en el pueblo.": "町で過ごす一日と組み合わせられます。"
+"Se combina con un día en el pueblo.": "町で過ごす一日と組み合わせられます。",
+"Parque Nacional Los Glaciares ·": "ロス・グラシアレス国立公園 ·",
+"Parque Nacional Los Glaciares": "ロス・グラシアレス国立公園",
+"Aeropuerto, centro y glaciar": "空港、中心部、氷河",
+"Costa del Lago Argentino": "アルヘンティーノ湖畔",
+"Cerca de la avenida principal": "メインアベニューの近く",
+"A unos 20 km al este del pueblo": "町の東約20km",
+"Lo esencial con una sola jornada: el glaciar de mañana y el pueblo a la tarde. Tocá cada parada para ver el detalle.": "1日で要点を巡る：午前は氷河、午後は町。各スポットをタップすると詳細が見られます。",
+"Glaciar con pasarelas, navegación o caminata sobre el hielo, y el pueblo con sus museos. Tocá cada parada para ver el detalle.": "遊歩道のある氷河、遊覧船や氷上ウォーク、そして博物館のある町。各スポットをタップすると詳細が見られます。",
+"Paseos del pueblo y la costa sin pagar entrada. Tocá cada parada para ver el detalle.": "入場料なしで楽しめる町と湖岸の散歩。各スポットをタップすると詳細が見られます。",
+"Planes con techo y juegos para los días de viento fuerte o lluvia. Tocá cada parada para ver el detalle.": "強風や雨の日向けの屋内プランと遊び場。各スポットをタップすると詳細が見られます。"
 });

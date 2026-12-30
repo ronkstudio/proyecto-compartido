@@ -4754,6 +4754,7 @@ window.I18N_FULL = {
 "hostería": "Gasthof",
 "Ideal para el desayuno.": "Ideal fürs Frühstück.",
 "Tienda de bicicletas y alquiler.": "Fahrradladen und Verleih.",
+"Aniversario del pueblo": "Jahrestag des Ortes",
 "Salta": "Salta",
 "Al centro": "Ins Zentrum",
 "Casco histórico": "Historisches Zentrum",

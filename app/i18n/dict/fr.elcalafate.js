@@ -623,5 +623,15 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Iglesia del pueblo sobre la avenida principal.": "Église du village sur l'avenue principale.",
 "Se visita fuera de los horarios de misa.": "Visitez-la en dehors des heures de messe.",
 "Casa museo de la primera escuela de El Chaltén.": "Maison-musée de la première école d'El Chaltén.",
-"Se combina con un día en el pueblo.": "Elle se combine avec une journée au village."
+"Se combina con un día en el pueblo.": "Elle se combine avec une journée au village.",
+"Parque Nacional Los Glaciares ·": "Parc national Los Glaciares ·",
+"Parque Nacional Los Glaciares": "Parc national Los Glaciares",
+"Aeropuerto, centro y glaciar": "Aéroport, centre et glacier",
+"Costa del Lago Argentino": "Rive du Lago Argentino",
+"Cerca de la avenida principal": "Près de l'avenue principale",
+"A unos 20 km al este del pueblo": "À environ 20 km à l'est du village",
+"Lo esencial con una sola jornada: el glaciar de mañana y el pueblo a la tarde. Tocá cada parada para ver el detalle.": "L'essentiel en une seule journée : le glacier le matin et le village l'après-midi. Touchez chaque étape pour voir le détail.",
+"Glaciar con pasarelas, navegación o caminata sobre el hielo, y el pueblo con sus museos. Tocá cada parada para ver el detalle.": "Glacier avec passerelles, navigation ou marche sur la glace, et le village avec ses musées. Touchez chaque étape pour voir le détail.",
+"Paseos del pueblo y la costa sin pagar entrada. Tocá cada parada para ver el detalle.": "Balades dans le village et sur la côte sans payer d'entrée. Touchez chaque étape pour voir le détail.",
+"Planes con techo y juegos para los días de viento fuerte o lluvia. Tocá cada parada para ver el detalle.": "Des plans à l'abri et des jeux pour les jours de grand vent ou de pluie. Touchez chaque étape pour voir le détail."
 });

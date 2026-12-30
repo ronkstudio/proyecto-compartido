@@ -623,5 +623,15 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Iglesia del pueblo sobre la avenida principal.": "Igreja da cidade na avenida principal.",
 "Se visita fuera de los horarios de misa.": "Visite fora dos horários de missa.",
 "Casa museo de la primera escuela de El Chaltén.": "Casa-museu da primeira escola de El Chaltén.",
-"Se combina con un día en el pueblo.": "Combina com um dia na cidade."
+"Se combina con un día en el pueblo.": "Combina com um dia na cidade.",
+"Parque Nacional Los Glaciares ·": "Parque Nacional Los Glaciares ·",
+"Parque Nacional Los Glaciares": "Parque Nacional Los Glaciares",
+"Aeropuerto, centro y glaciar": "Aeroporto, centro e geleira",
+"Costa del Lago Argentino": "Margem do Lago Argentino",
+"Cerca de la avenida principal": "Perto da avenida principal",
+"A unos 20 km al este del pueblo": "A cerca de 20 km a leste da cidade",
+"Lo esencial con una sola jornada: el glaciar de mañana y el pueblo a la tarde. Tocá cada parada para ver el detalle.": "O essencial em um só dia: a geleira de manhã e a cidade à tarde. Toque em cada parada para ver o detalhe.",
+"Glaciar con pasarelas, navegación o caminata sobre el hielo, y el pueblo con sus museos. Tocá cada parada para ver el detalle.": "Geleira com passarelas, navegação ou caminhada sobre o gelo, e a cidade com seus museus. Toque em cada parada para ver o detalhe.",
+"Paseos del pueblo y la costa sin pagar entrada. Tocá cada parada para ver el detalle.": "Passeios pela cidade e pela margem sem pagar entrada. Toque em cada parada para ver o detalhe.",
+"Planes con techo y juegos para los días de viento fuerte o lluvia. Tocá cada parada para ver el detalle.": "Programas cobertos e brincadeiras para os dias de vento forte ou chuva. Toque em cada parada para ver o detalhe."
 });

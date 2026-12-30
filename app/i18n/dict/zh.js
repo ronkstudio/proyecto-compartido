@@ -4754,6 +4754,7 @@ window.I18N_FULL = {
 "hostería": "旅馆",
 "Ideal para el desayuno.": "适合吃早餐。",
 "Tienda de bicicletas y alquiler.": "自行车店兼租赁。",
+"Aniversario del pueblo": "小镇周年纪念日",
 "Salta": "萨尔塔",
 "Al centro": "前往市中心",
 "Casco histórico": "历史中心",

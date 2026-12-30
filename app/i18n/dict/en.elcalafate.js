@@ -623,5 +623,15 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Iglesia del pueblo sobre la avenida principal.": "Town church on the main avenue.",
 "Se visita fuera de los horarios de misa.": "Visit outside of mass times.",
 "Casa museo de la primera escuela de El Chaltén.": "House museum of El Chaltén's first school.",
-"Se combina con un día en el pueblo.": "It can be combined with a day in town."
+"Se combina con un día en el pueblo.": "It can be combined with a day in town.",
+"Parque Nacional Los Glaciares ·": "Los Glaciares National Park ·",
+"Parque Nacional Los Glaciares": "Los Glaciares National Park",
+"Aeropuerto, centro y glaciar": "Airport, town center and glacier",
+"Costa del Lago Argentino": "Shore of Lago Argentino",
+"Cerca de la avenida principal": "Near the main avenue",
+"A unos 20 km al este del pueblo": "About 20 km east of town",
+"Lo esencial con una sola jornada: el glaciar de mañana y el pueblo a la tarde. Tocá cada parada para ver el detalle.": "The essentials in a single day: the glacier in the morning and the town in the afternoon. Tap each stop for details.",
+"Glaciar con pasarelas, navegación o caminata sobre el hielo, y el pueblo con sus museos. Tocá cada parada para ver el detalle.": "Glacier with walkways, a boat trip or a walk on the ice, and the town with its museums. Tap each stop for details.",
+"Paseos del pueblo y la costa sin pagar entrada. Tocá cada parada para ver el detalle.": "Walks around town and the shore without paying admission. Tap each stop for details.",
+"Planes con techo y juegos para los días de viento fuerte o lluvia. Tocá cada parada para ver el detalle.": "Indoor plans and games for days of strong wind or rain. Tap each stop for details."
 });

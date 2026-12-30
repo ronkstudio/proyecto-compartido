@@ -4754,6 +4754,7 @@ window.I18N_FULL = {
 "hostería": "locanda",
 "Ideal para el desayuno.": "Ideale per la colazione.",
 "Tienda de bicicletas y alquiler.": "Negozio di biciclette e noleggio.",
+"Aniversario del pueblo": "Anniversario del paese",
 "Salta": "Salta",
 "Al centro": "In centro",
 "Casco histórico": "Centro storico",

@@ -623,5 +623,15 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Iglesia del pueblo sobre la avenida principal.": "位于主干道上的镇教堂。",
 "Se visita fuera de los horarios de misa.": "请避开弥撒时间前往参观。",
 "Casa museo de la primera escuela de El Chaltén.": "El Chaltén第一所学校的故居博物馆。",
-"Se combina con un día en el pueblo.": "可以和镇上一日游一起安排。"
+"Se combina con un día en el pueblo.": "可以和镇上一日游一起安排。",
+"Parque Nacional Los Glaciares ·": "冰川国家公园 ·",
+"Parque Nacional Los Glaciares": "冰川国家公园",
+"Aeropuerto, centro y glaciar": "机场、市中心与冰川",
+"Costa del Lago Argentino": "阿根廷湖畔",
+"Cerca de la avenida principal": "靠近主干道",
+"A unos 20 km al este del pueblo": "位于镇东约20公里处",
+"Lo esencial con una sola jornada: el glaciar de mañana y el pueblo a la tarde. Tocá cada parada para ver el detalle.": "一天看精华：上午看冰川，下午逛小镇。点按每一站查看详情。",
+"Glaciar con pasarelas, navegación o caminata sobre el hielo, y el pueblo con sus museos. Tocá cada parada para ver el detalle.": "冰川栈道、游船或冰上徒步，以及有博物馆的小镇。点按每一站查看详情。",
+"Paseos del pueblo y la costa sin pagar entrada. Tocá cada parada para ver el detalle.": "无需门票的小镇与湖岸漫步。点按每一站查看详情。",
+"Planes con techo y juegos para los días de viento fuerte o lluvia. Tocá cada parada para ver el detalle.": "大风或下雨天的室内活动和游乐项目。点按每一站查看详情。"
 });
