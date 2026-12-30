@@ -97,11 +97,7 @@ window.CITY_COORDS.sevilla = {
   "la-industrial-los-remedios": [37.37676, -6.00366],
   "visitas-guiadas-catedral-de-sevilla": [37.38907, -5.99253],
   "paseo-en-barco-por-el-guadalquivir": [37.38220, -5.99690],
-  "free-tour-del-casco-antiguo": [37.38890, -5.99560],
-  "tour-de-tapas-por-el-centro": [37.39050, -5.99050],
   "coche-de-caballos-en-el-parque": [37.37600, -5.98680],
-  "tour-a-italica-y-santiponce": [37.44170, -6.04560],
-  "paseo-en-bici-por-el-rio": [37.41700, -5.99800],
   "spain-cycling-tours": [37.38546, -6.00435],
   "naturanda-tourism-information": [37.39298, -5.99918],
   "oficina-municipal-de-turismo": [37.37599, -5.99160],
@@ -120,7 +116,6 @@ window.CITY_COORDS.sevilla = {
   "parque-nacional-de-donana": [37.00000, -6.44000],
   "malaga": [36.72130, -4.42140],
   "granada": [37.17730, -3.59860],
-  "huelva-y-costa": [37.26140, -6.94470],
   "oasis-backpackers-hostel-sevilla": [37.39216, -5.99239],
   "sevilla-inn-backpackers": [37.38632, -5.99045],
   "the-nomad-hostel": [37.39135, -5.99658],
@@ -180,7 +175,7 @@ window.CITY_COORDS.sevilla = {
   "super-bazar-feria": [37.39660, -5.99110],
   "supermarket-bazar-alfonso-xii": [37.39290, -5.99840],
   "la-alacena-de-triana": [37.38880, -6.00823],
-  "kiosco-de-prensa-del-paseo-de-colon": [37.38209, -5.99324],
+  "kiosco-abc": [37.38209, -5.99324],
   "carrefour-express-feria": [37.40000, -5.99170],
   "carrefour-express-antonia-diaz": [37.38540, -5.99780],
   "aldi-duque-de-la-victoria": [37.39320, -5.99540],
@@ -211,5 +206,6 @@ window.CITY_COORDS.sevilla = {
   "cines-avenida": [37.39236, -6.00181],
   "cinesur-nervion-plaza": [37.38397, -5.97253],
   "jardin-de-las-delicias": [37.37115, -5.98938],
-  "foro-de-la-biodiversidad": [37.38527, -5.99122]
+  "foro-de-la-biodiversidad": [37.38527, -5.99122],
+  "sanlucar-de-barrameda": [36.77850, -6.35190]
 };
