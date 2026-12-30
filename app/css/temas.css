@@ -2233,3 +2233,43 @@
   }
 }
 :root[data-ciudad="salta"] { font-synthesis: none; }
+
+/* El Calafate (tarjeta #490): azul glaciar del Lago Argentino, blanco del hielo y gris de la estepa. Letra Exo 2. */
+:root[data-ciudad="elcalafate"] {
+  --accent: #0f6a8c;
+  --accent-ink: #ffffff;
+  --bg: #f1f7fa;
+  --brand: #08283a;
+  --hero-bg: linear-gradient(175deg, #0a2236 0%, #11507a 38%, #14608c 72%, #1d6f9e 100%);
+  --hero-glow: radial-gradient(circle, rgba(220, 244, 255, .6), rgba(220, 244, 255, 0) 66%);
+  --hero-motif: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='44' viewBox='0 0 44 44' fill='none' stroke='%23fff' stroke-width='2' stroke-linejoin='round'%3E%3Cpath d='M4 40L14 12L22 28L30 8L40 40Z'/%3E%3Cpath d='M14 12L18 30M30 8L28 30'/%3E%3C/svg%3E");
+  --hero-motif-op: .12;
+  --hero-motif-size: 44px 44px;
+  --hero-shadow: rgba(8, 40, 58, .3);
+  --ink: #12222c;
+  --ink-2: #44585f;
+  --ink-3: #657a82;
+  --line: #d6e5ec;
+  --radius: 6px;
+  --serif: "Exo 2", system-ui, sans-serif;
+  --shadow: 0 6px 18px rgba(8, 40, 58, .14);
+  --sun: #7a4b12;
+  --sun-ink: #fbeede;
+  --surface: #ffffff;
+  --surface-2: #e6f0f5;
+}
+@media (prefers-color-scheme: dark) {
+  :root[data-ciudad="elcalafate"] {
+    --accent: #7ccaea;
+    --accent-ink: #06222f;
+    --bg: #0b171e;
+    --brand: #06101a;
+    --ink: #e9f3f8;
+    --ink-2: #bcd0d9;
+    --ink-3: #93aab4;
+    --line: #213741;
+    --surface: #12232c;
+    --surface-2: #19303b;
+  }
+}
+:root[data-ciudad="elcalafate"] { font-synthesis: none; }
