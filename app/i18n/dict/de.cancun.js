@@ -1,4 +1,4 @@
-/* Diccionario 'de' de Cancún: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
+/* Diccionario 'de' de CancÃºn: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
 Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Mar turquesa, ruinas mayas, cenotes e islas": "Türkisfarbenes Meer, Maya-Ruinen, Cenotes und Inseln",
 "Ruinas, museos, playas y miradores": "Ruinen, Museen, Strände und Aussichtspunkte",
@@ -205,7 +205,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Café con ambiente bohemio y música en vivo.": "Café mit Boheme-Atmosphäre und Livemusik.",
 "Andá de noche para escuchar trova.": "Geh abends hin, um Trova zu hören.",
 "Restaurante de comida mexicana sobre la avenida Tulum.": "Mexikanisches Restaurant an der Avenida Tulum.",
-"Probá los platos para compartir.": "Probier die Gerichte zum Teilen.",
 "Carnes e internacional": "Fleisch und internationale Küche",
 "Parrilla de cortes en la avenida Yaxchilán.": "Steakgrill an der Avenida Yaxchilán.",
 "Conviene reservar los fines de semana.": "Am Wochenende besser reservieren.",
@@ -378,7 +377,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Hotel sencillo sobre la avenida Tulum.": "Einfaches Hotel an der Avenida Tulum.",
 "Cerca de la terminal y de las palapas.": "Nahe Busbahnhof und Las Palapas.",
 "Hotel del centro, práctico y sin lujos.": "Hotel im Zentrum, praktisch und ohne Luxus.",
-"Pedí habitación interna.": "Bitte um ein Zimmer zur Innenseite.",
 "Hotel chico cerca de la avenida Cobá.": "Kleines Hotel nahe der Avenida Cobá.",
 "Para paradas cortas.": "Für kurze Aufenthalte.",
 "Hotel pequeño y colorido en Playa del Carmen.": "Kleines, farbenfrohes Hotel in Playa del Carmen.",
@@ -529,7 +527,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Para una pausa a la sombra.": "Für eine Pause im Schatten.",
 "Discotecas, bares y música": "Clubs, Bars und Musik",
 "Playa del Carmen ·": "Playa del Carmen ·",
-"Sur de la ciudad": "Süden der Stadt",
 "El Embarcadero": "El Embarcadero",
 "Turismo (Playa del Carmen)": "Info (Playa del Carmen)",
 "Policía turística (Playa del Carmen)": "Polizei (Playa del Carmen)",

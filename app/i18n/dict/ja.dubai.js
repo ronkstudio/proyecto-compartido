@@ -1,5 +1,6 @@
-/* Diccionario 'ja' de Dubái: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
+/* Diccionario 'ja' de DubÃ¡i: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
 Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
+"Emiratos Árabes Unidos": "アラブ首長国連邦",
 "Rascacielos, zocos y desierto: todo lo que necesitás para recorrerla": "高層ビル、スーク、砂漠：旅に必要なことがすべて",
 "Rascacielos, barrios históricos, mezquitas y museos": "高層ビル、歴史地区、モスク、博物館",
 "Shawarma, cocina árabe, cocinas del mundo y restaurantes con vista": "シャワルマ、アラブ料理、世界各国の料理、眺めのよいレストラン",
@@ -303,7 +304,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un restaurante de cocina india o paquistaní en Deira.": "Deiraにあるインド料理またはパキスタン料理のレストランです。",
 "Un local de shawarma y comida árabe al paso en Bur Dubai y Al Fahidi.": "Bur DubaiとAl Fahidiにある、シャワルマとアラブの軽食の店です。",
 "El shawarma se pide en el mostrador y se come de pie o para llevar.": "シャワルマはカウンターで注文し、立ったまま食べるか持ち帰りにします。",
-"comida árabe": "アラブ料理",
 "Un restaurante de cocina árabe, libanesa o de Medio Oriente en Bur Dubai y Al Fahidi.": "Bur DubaiとAl Fahidiにあるアラブ、レバノン、中東料理のレストランです。",
 "Un café en Bur Dubai y Al Fahidi para hacer una pausa con café, té y algo dulce o salado.": "Bur DubaiとAl Fahidiにあるカフェで、コーヒーや紅茶と甘いものや軽食で一息つけます。",
 "Un café en Deira para hacer una pausa con café, té y algo dulce o salado.": "Deiraにあるカフェで、コーヒーや紅茶と甘いものや軽食で一息つけます。",

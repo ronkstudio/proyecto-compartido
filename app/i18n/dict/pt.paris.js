@@ -1,4 +1,4 @@
-/* Diccionario 'pt' de París: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
+/* Diccionario 'pt' de ParÃ­s: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
 Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Monumentos, museos y paseos": "Monumentos, museus e passeios",
 "Bistrós, panaderías, cocina francesa y del mundo": "Bistrôs, padarias, cozinha francesa e do mundo",

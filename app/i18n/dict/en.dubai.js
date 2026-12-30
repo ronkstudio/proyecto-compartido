@@ -1,5 +1,6 @@
-/* Diccionario 'en' de Dubái: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
+/* Diccionario 'en' de DubÃ¡i: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
 Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
+"Emiratos Árabes Unidos": "United Arab Emirates",
 "Rascacielos, zocos y desierto: todo lo que necesitás para recorrerla": "Skyscrapers, souks and desert: everything you need to explore it",
 "Rascacielos, barrios históricos, mezquitas y museos": "Skyscrapers, historic neighborhoods, mosques and museums",
 "Shawarma, cocina árabe, cocinas del mundo y restaurantes con vista": "Shawarma, Arabic cuisine, world cuisines and restaurants with a view",
@@ -303,7 +304,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Un restaurante de cocina india o paquistaní en Deira.": "An Indian or Pakistani cuisine restaurant in Deira.",
 "Un local de shawarma y comida árabe al paso en Bur Dubai y Al Fahidi.": "A shawarma and Arab street food spot in Bur Dubai and Al Fahidi.",
 "El shawarma se pide en el mostrador y se come de pie o para llevar.": "Shawarma is ordered at the counter and eaten standing up or to go.",
-"comida árabe": "Arab food",
 "Un restaurante de cocina árabe, libanesa o de Medio Oriente en Bur Dubai y Al Fahidi.": "An Arab, Lebanese or Middle Eastern cuisine restaurant in Bur Dubai and Al Fahidi.",
 "Un café en Bur Dubai y Al Fahidi para hacer una pausa con café, té y algo dulce o salado.": "A café in Bur Dubai and Al Fahidi for a break with coffee, tea and something sweet or savory.",
 "Un café en Deira para hacer una pausa con café, té y algo dulce o salado.": "A café in Deira for a break with coffee, tea and something sweet or savory.",

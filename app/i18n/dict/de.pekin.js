@@ -1,4 +1,4 @@
-/* Diccionario 'de' de Pekín: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
+/* Diccionario 'de' de PekÃ­n: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
 Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Palacios, templos, museos, parques y hutongs": "Paläste, Tempel, Museen, Parks und Hutongs",
 "Pato laqueado, olla caliente, fideos y bocaditos": "Pekingente, Feuertopf, Nudeln und Snacks",

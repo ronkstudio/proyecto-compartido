@@ -1,4 +1,4 @@
-/* Diccionario 'zh' de Ámsterdam: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
+/* Diccionario 'zh' de Ãmsterdam: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
 Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Museos, canales, parques y barrios": "博物馆、运河、公园和街区",
 "Panqueques, arenque, rijsttafel y cafés": "荷兰煎饼、鲱鱼、印尼饭桌和咖啡馆",

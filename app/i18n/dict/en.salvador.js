@@ -1,4 +1,4 @@
-/* Diccionario 'en' de Salvador de Bahía: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
+/* Diccionario 'en' de Salvador de BahÃ­a: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
 Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Centro histórico, música afrobrasileña y playas del nordeste": "Historic center, Afro-Brazilian music and northeastern beaches",
 "Pelourinho, iglesias, fuertes, miradores y playas": "Pelourinho, churches, forts, viewpoints and beaches",
@@ -337,7 +337,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Restaurante de cocina regional en el centro histórico.": "Regional cuisine restaurant in the historic center.",
 "Restaurante de cocina regional, con sabores del interior y del mar.": "Regional cuisine restaurant, with flavors from the countryside and the sea.",
 "Para variar del acarajé.": "A change from acarajé.",
-"Restaurante de cocina regional del centro.": "Regional cuisine restaurant in the center.",
 "Bueno para el almuerzo.": "Good for lunch.",
 "Restaurante de cocina brasileña en la zona del centro histórico.": "Brazilian cuisine restaurant in the historic center area.",
 "Para una cena o un almuerzo sin apuro.": "For an unhurried dinner or lunch.",
@@ -362,7 +361,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Parrilla de carnes.": "Steakhouse.",
 "Para los amantes de la carne.": "For meat lovers.",
 "Para ir con hambre.": "Go hungry.",
-"Hamburguesería de cadena.": "Chain burger restaurant.",
 "Para comer algo rápido sin sorpresas.": "For a quick bite with no surprises.",
 "Parrilla de cadena internacional.": "International chain steakhouse.",
 "Para una cena de carne al estilo estadounidense.": "For an American-style meat dinner.",
@@ -387,7 +385,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Para refrescarte después de la playa.": "To cool off after the beach.",
 "Local de açaí con tapioca.": "Açaí shop with tapioca.",
 "Para una merienda barata.": "For a cheap snack.",
-"Heladería de cadena.": "Chain ice cream shop.",
 "Para un helado en la tarde calurosa.": "For an ice cream on a hot afternoon.",
 "Cadena de sándwiches, con varios locales.": "Sandwich chain, with several locations.",
 "Para algo rápido y barato.": "For something quick and cheap.",
@@ -492,7 +489,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Rio Vermelho y Pituba": "Rio Vermelho and Pituba",
 "Hotel de cadena económica.": "Budget chain hotel.",
 "Opción práctica.": "Practical option.",
-"Hotel de cadena internacional.": "International chain hotel.",
 "Hotel de cadena en Rio Vermelho.": "Chain hotel in Rio Vermelho.",
 "Para una zona de bares.": "For an area with bars.",
 "Hotel de nivel alto frente al mar.": "High-end hotel by the sea.",

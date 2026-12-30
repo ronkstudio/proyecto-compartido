@@ -377,7 +377,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Beach club frente a la playa de Los Corales.": "Beach club on the Los Corales beach.",
 "Ideal para una tarde de playa con tragos.": "Great for a beach afternoon with cocktails.",
 "Lounge de narguile en la calle Italia.": "Hookah lounge on Calle Italia.",
-"Es solo para mayores de edad.": "It is for adults only.",
 "Bar de café, ron y cigarros en Bávaro.": "Coffee, rum and cigar bar in Bávaro.",
 "Pedí un ron dominicano para probar.": "Ask for a Dominican rum to try.",
 "Bar de rock con música, en Friusa.": "Rock bar with music, in Friusa.",

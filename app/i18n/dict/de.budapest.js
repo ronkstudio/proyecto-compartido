@@ -1,5 +1,6 @@
 /* Diccionario 'de' de Budapest: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
 Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
+"Hungría": "Ungarn",
 "Termas, puentes sobre el Danubio, cafés dorados y bares en ruinas": "Thermalbäder, Brücken über die Donau, goldene Cafés und Ruinenbars",
 "Castillo, parlamento, iglesias, museos y miradores": "Burg, Parlament, Kirchen, Museen und Aussichtspunkte",
 "Cocina húngara, cafés históricos y dulces": "Ungarische Küche, historische Cafés und Süßes",

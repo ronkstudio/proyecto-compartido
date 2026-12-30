@@ -1,4 +1,4 @@
-/* Diccionario 'it' de Shanghái: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
+/* Diccionario 'it' de ShanghÃ¡i: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
 Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El Bund, rascacielos, jardines, templos y museos": "Il Bund, grattacieli, giardini, templi e musei",
 "Xiaolongbao, cocina de Shanghái y de toda China": "Xiaolongbao, cucina di Shanghai e di tutta la Cina",
@@ -435,7 +435,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El rascacielos de 1934 frente al Parque del Pueblo.": "Il grattacielo del 1934 di fronte al Parco del Popolo.",
 "Diseño de Hudec.": "Progetto di Hudec.",
 "Hotel de la década de 1920 en la calle Nanjing.": "Hotel degli anni Venti in via Nanchino.",
-"Pedí habitación al frente.": "Chiedi una camera sul lato frontale.",
 "El edificio de 1934 junto al puente Waibaidu.": "L'edificio del 1934 accanto al ponte Waibaidu.",
 "La vista del río es su punto fuerte.": "La vista sul fiume è il suo punto forte.",
 "Hotel histórico en la Concesión Francesa, con jardines.": "Hotel storico nella Concessione Francese, con giardini.",

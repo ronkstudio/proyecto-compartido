@@ -1,4 +1,4 @@
-/* Diccionario 'ja' de Cancún: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
+/* Diccionario 'ja' de CancÃºn: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
 Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Mar turquesa, ruinas mayas, cenotes e islas": "ターコイズブルーの海、マヤ遺跡、セノーテと島々",
 "Ruinas, museos, playas y miradores": "遺跡、博物館、ビーチ、展望スポット",
@@ -205,7 +205,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Café con ambiente bohemio y música en vivo.": "ボヘミアンな雰囲気で生演奏のあるカフェ。",
 "Andá de noche para escuchar trova.": "夜に行ってトローバを聴きましょう。",
 "Restaurante de comida mexicana sobre la avenida Tulum.": "トゥルム通りのメキシコ料理レストラン。",
-"Probá los platos para compartir.": "シェア向けの料理を試しましょう。",
 "Carnes e internacional": "肉料理と各国料理",
 "Parrilla de cortes en la avenida Yaxchilán.": "ヤシュチラン通りのステーキグリル。",
 "Conviene reservar los fines de semana.": "週末は予約がおすすめです。",
@@ -378,7 +377,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Hotel sencillo sobre la avenida Tulum.": "トゥルム通り沿いの簡素なホテル。",
 "Cerca de la terminal y de las palapas.": "バスターミナルとパラパス公園の近く。",
 "Hotel del centro, práctico y sin lujos.": "実用的で飾り気のないダウンタウンのホテル。",
-"Pedí habitación interna.": "内側の部屋を頼みましょう。",
 "Hotel chico cerca de la avenida Cobá.": "コバ通り近くの小さなホテル。",
 "Para paradas cortas.": "短期の立ち寄りに。",
 "Hotel pequeño y colorido en Playa del Carmen.": "プラヤ・デル・カルメンのカラフルな小さなホテル。",
@@ -529,7 +527,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Para una pausa a la sombra.": "木陰でひと休みに。",
 "Discotecas, bares y música": "クラブ、バー、音楽",
 "Playa del Carmen ·": "プラヤ・デル・カルメン ·",
-"Sur de la ciudad": "市の南部",
 "El Embarcadero": "エル・エンバルカデロ",
 "Turismo (Playa del Carmen)": "観光案内（プラヤ・デル・カルメン）",
 "Policía turística (Playa del Carmen)": "観光警察（プラヤ・デル・カルメン）",

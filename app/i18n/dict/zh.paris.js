@@ -1,4 +1,4 @@
-/* Diccionario 'zh' de París: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
+/* Diccionario 'zh' de ParÃ­s: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
 Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Monumentos, museos y paseos": "古迹、博物馆和漫步",
 "Bistrós, panaderías, cocina francesa y del mundo": "小酒馆、面包店、法国菜和各国美食",

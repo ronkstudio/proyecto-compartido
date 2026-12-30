@@ -1,4 +1,4 @@
-/* Diccionario 'zh' de Berlín: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
+/* Diccionario 'zh' de BerlÃ­n: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
 Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Currywurst, döner, cocina alemana y del mundo": "咖喱香肠、土耳其烤肉、德国菜和世界美食",
 "Bares, clubes, música en vivo y teatro": "酒吧、夜店、现场音乐和剧院",

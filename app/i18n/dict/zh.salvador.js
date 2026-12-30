@@ -1,4 +1,4 @@
-/* Diccionario 'zh' de Salvador de Bahía: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
+/* Diccionario 'zh' de Salvador de BahÃ­a: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
 Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Centro histórico, música afrobrasileña y playas del nordeste": "历史中心、非裔巴西音乐和东北部的海滩",
 "Pelourinho, iglesias, fuertes, miradores y playas": "佩洛里尼奥、教堂、堡垒、观景台和海滩",
@@ -337,7 +337,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Restaurante de cocina regional en el centro histórico.": "位于历史中心的地方特色菜餐厅。",
 "Restaurante de cocina regional, con sabores del interior y del mar.": "地方特色菜餐厅，有内陆和海洋的风味。",
 "Para variar del acarajé.": "想换换口味，不吃阿卡拉杰时可以来这里。",
-"Restaurante de cocina regional del centro.": "位于市中心的地方特色菜餐厅。",
 "Bueno para el almuerzo.": "适合午餐。",
 "Restaurante de cocina brasileña en la zona del centro histórico.": "位于历史中心一带的巴西菜餐厅。",
 "Para una cena o un almuerzo sin apuro.": "适合不赶时间的晚餐或午餐。",
@@ -362,7 +361,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Parrilla de carnes.": "烤肉店。",
 "Para los amantes de la carne.": "适合爱吃肉的人。",
 "Para ir con hambre.": "请空着肚子来。",
-"Hamburguesería de cadena.": "连锁汉堡店。",
 "Para comer algo rápido sin sorpresas.": "想快速吃点东西，又不想踩雷时可以来。",
 "Parrilla de cadena internacional.": "国际连锁牛排馆。",
 "Para una cena de carne al estilo estadounidense.": "适合享用美式肉类晚餐。",
@@ -387,7 +385,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Para refrescarte después de la playa.": "海滩玩累后来这里降降温。",
 "Local de açaí con tapioca.": "供应 açaí（阿萨伊）和木薯饼的小店。",
 "Para una merienda barata.": "适合吃份便宜的小点心。",
-"Heladería de cadena.": "连锁冰淇淋店。",
 "Para un helado en la tarde calurosa.": "适合在炎热的午后吃冰淇淋。",
 "Cadena de sándwiches, con varios locales.": "三明治连锁店，有多家分店。",
 "Para algo rápido y barato.": "适合快速又实惠的一餐。",
@@ -492,7 +489,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Rio Vermelho y Pituba": "Rio Vermelho 和 Pituba",
 "Hotel de cadena económica.": "经济型连锁酒店。",
 "Opción práctica.": "实用的选择。",
-"Hotel de cadena internacional.": "国际连锁酒店。",
 "Hotel de cadena en Rio Vermelho.": "Rio Vermelho 的连锁酒店。",
 "Para una zona de bares.": "适合想住在酒吧集中区的人。",
 "Hotel de nivel alto frente al mar.": "面朝大海的高档酒店。",

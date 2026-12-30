@@ -1,4 +1,4 @@
-/* Diccionario 'en' de Florianópolis: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
+/* Diccionario 'en' de FlorianÃ³polis: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
 Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Todo lo que necesitás para recorrer la isla": "Everything you need to explore the island",
 "Playas, dunas, lagunas, miradores y pueblos de pescadores": "Beaches, dunes, lagoons, viewpoints and fishing villages",
@@ -314,7 +314,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Lugar acogedor de menú variado y bien condimentado.": "Cozy place with a varied, well-seasoned menu.",
 "Buena opción para un almuerzo casero sin apuro.": "A good option for a relaxed home-style lunch.",
 "Restaurante de cocina regional en el centro.": "Regional cuisine restaurant in the center.",
-"Preguntá por los platos del día.": "Ask about the dishes of the day.",
 "Costillar y cocina brasileña en el norte de la isla.": "Ribs and Brazilian cuisine in the north of the island.",
 "Pedí porciones para compartir.": "Order portions to share.",
 "Restaurante de cocina de autor en el centro.": "Signature cuisine restaurant in the center.",
@@ -324,7 +323,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Churrasquería a la carta con pan de ajo y ensalada incluidos.": "À la carte churrascaria with garlic bread and salad included.",
 "Queda del otro lado del puente.": "It is on the other side of the bridge.",
 "Churrasquería tradicional de cortes a la parrilla.": "Traditional churrascaria with grilled cuts of meat.",
-"Pedí cortes para compartir.": "Order cuts to share.",
 "Casa de carnes y parrilla.": "Steakhouse and grill.",
 "Cadena de carnes a la parrilla en el shopping.": "Grilled meat chain in the shopping mall.",
 "Es un plan seguro con chicos.": "It is a safe choice with kids.",
@@ -473,7 +471,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Hotel chico en una casa portuguesa del siglo XIX con 11 suites y jardín.": "Small hotel in a 19th-century Portuguese house with 11 suites and a garden.",
 "Hotel de 120 habitaciones con pileta y sauna.": "120-room hotel with a pool and sauna.",
 "Tiene vista a la bahía.": "It has a bay view.",
-"Hotel de cadena en el centro.": "Chain hotel downtown.",
 "Buen punto para visitar el casco histórico.": "Good spot to visit the historic center.",
 "Hotel de categoría con vistas a la bahía.": "Upscale hotel with bay views.",
 "Reservá con vista.": "Book a room with a view.",
@@ -523,7 +520,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Sirve para aprovisionarse.": "Good for stocking up.",
 "Supermercado de cadena local.": "Supermarket from a local chain.",
 "Buena opción para cargar agua.": "Good option for loading up on water.",
-"Hipermercado de cadena.": "Chain hypermarket.",
 "Buen lugar para compras grandes.": "Good place for big shopping trips.",
 "Supermercado de cadena cerca de Jurerê.": "Chain supermarket near Jurerê.",
 "Útil si te alojás en el norte.": "Useful if you are staying in the north.",

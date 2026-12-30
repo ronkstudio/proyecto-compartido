@@ -1,4 +1,4 @@
-/* Diccionario 'zh' de Milán: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
+/* Diccionario 'zh' de MilÃ¡n: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
 Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Moda, diseño, el Duomo y el aperitivo junto a los canales": "时尚、设计、米兰大教堂和运河边的 aperitivo",
 "El Duomo, iglesias, museos, plazas y parques": "大教堂、教堂、博物馆、广场和公园",

@@ -1,4 +1,4 @@
-/* Diccionario 'pt' de Los Ángeles: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
+/* Diccionario 'pt' de Los Ãngeles: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
 Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Cine, museos, playas y barrios": "Cinema, museus, praias e bairros",
 "Tacos, clásicos, cocinas del mundo y cafés": "Tacos, clássicos, cozinhas do mundo e cafés",

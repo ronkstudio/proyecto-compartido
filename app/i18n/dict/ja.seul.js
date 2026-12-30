@@ -1,4 +1,4 @@
-/* Diccionario 'ja' de Seúl: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
+/* Diccionario 'ja' de SeÃºl: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
 Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Palacios, mercados, montañas y barrios que no duermen": "宮殿、市場、山、そして眠らない街",
 "Palacios, templos, barrios tradicionales y museos": "宮殿、寺院、伝統的な街並み、博物館",

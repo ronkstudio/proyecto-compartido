@@ -8,6 +8,7 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 
 ## Últimos cambios
 
+- 30/12 · #484 · Ciudad nueva: Salta (225 lugares, 4 planes, 8 idiomas, tema rosa colonial y terracota con el teleférico al cerro San Bernardo y 20 fotos). Faltan fotos de la mayoría y revisar los niveles de precio (#260).
 - 30/12 · #481 · Revisión de París y Berlín: 80 lugares revisados, 1 cambiado (Biocoop de Rue de Turbigo, barrio corregido), 0 sacados (43 siguen abiertos, 36 quedan sin confirmar porque su web no abrió o no tiene fechas). Los destacados de Navidad vencen el 31/12 (Berlín) y el 4/1 (París).
 - 30/12 · #480 · Ciudad nueva: Nápoles (220 lugares, 4 planes, 8 idiomas, tema azul bahía con el Vesubio y 56 fotos). Faltan fotos de la mayoría y revisar los niveles de precio (#260).
 - 30/12 · #475 · Ciudad nueva: Sevilla (208 lugares, 4 planes, 8 idiomas, tema terracota con la Giralda y 45 fotos). Faltan fotos de la mayoría y revisar los niveles de precio (#260).
@@ -17,7 +18,6 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 - 29/12 · #442 · Ciudad nueva: Ushuaia (207 lugares, 4 planes, 8 idiomas, tema azul del Canal Beagle y 7 fotos). Faltan fotos de la mayoría y lugares en varios niveles de precio (#260).
 - 29/12 · #458 · Viajes de varias ciudades: 12 recorridos armados (Argentina, Río de la Plata, Brasil, Perú, México, Nueva York y Florida, Europa clásica, Italia, Lisboa-Madrid-Barcelona, Europa central, Japón y Sudeste asiático) con días por ciudad, cómo ir de una a otra y botón para abrir cada ciudad. Se entra desde Inicio → "Planeá tu próximo viaje".
 - 29/12 · #462 · Viaje en grupo sin cuentas: en Mi viaje, "Compartir con amigos" arma un enlace con el viaje; cada amigo marca 👍/👎 y devuelve su enlace, y el dueño ve los votos y puede ordenar por votos. Solo un apodo opcional, nada se guarda fuera de los celulares (js/grupo.js).
-- 29/12 · #466 · Audioguías: botón "Escuchar" en los planes armados, en cada día de Mi viaje y en la ficha de cada lugar. El teléfono lee parada por parada con su propia voz, en el idioma elegido; tiene pausa, anterior y siguiente, y puede avanzar sola al llegar a la próxima parada si se da permiso de ubicación.
 
 ## Decidido
 
@@ -98,6 +98,7 @@ Todas tienen la misma estructura: lugares en 9 categorías, mapa con puntos de a
 | Puerto Iguazú (`iguazu`) | 185 | Agenda fija | `docs/fuentes-iguazu.md` | Faltan faltan fotos de 152 lugares; faltan lugares en varios niveles de precio (#260); ubicaciones del lado brasileño y de Posadas aproximadas |
 | Sevilla (`sevilla`) | 208 | Agenda fija | `docs/fuentes-sevilla.md` | Faltan fotos de 164 lugares; niveles de precio (#260) sin medir; ubicaciones de las excursiones aproximadas |
 | Nápoles (`napoles`) | 220 | Agenda fija | `docs/fuentes-napoles.md` | Faltan fotos de 164 lugares; niveles de precio (#260) con huecos; ubicaciones de las excursiones y consulados aproximadas |
+| Salta (`salta`) | 225 | Agenda fija | `docs/fuentes-salta.md` | Faltan fotos de 205 lugares; niveles de precio (#260) con huecos; Cabra Corral, Humahuaca y Tilcara sin sumar |
 | Ushuaia (`ushuaia`) | 207 | Agenda fija | `docs/fuentes-ushuaia.md` | Faltan fotos de 200 lugares; faltan lugares en varios niveles de precio (#260); ubicaciones de Tolhuin, Puerto Williams y las estancias aproximadas |
 
 La cantidad de lugares se contó el 19/11/2026 desde `data/` (lista `places` de cada ciudad). Las agendas automáticas las baja `.github/workflows/publicar-guia.yml` dos veces por día con los scripts de `herramientas/`. Solo Buenos Aires tiene las 6 capas de zonas del mapa.

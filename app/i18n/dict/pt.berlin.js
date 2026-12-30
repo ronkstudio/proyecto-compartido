@@ -1,4 +1,4 @@
-/* Diccionario 'pt' de Berlín: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
+/* Diccionario 'pt' de BerlÃ­n: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
 Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Currywurst, döner, cocina alemana y del mundo": "Currywurst, döner, cozinha alemã e do mundo",
 "Bares, clubes, música en vivo y teatro": "Bares, clubes, música ao vivo e teatro",

@@ -310,7 +310,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Calles empedradas con bares chicos y mucha onda bohemia.": "Cobbled streets with small bars and a very bohemian vibe.",
 "Volvé por calles iluminadas.": "Head back along well-lit streets.",
 "Pub irlandés con balcón a un paso de la plaza.": "Irish pub with a balcony, a step from the square.",
-"Buen lugar para ver partidos.": "A good place to watch matches.",
 "Taproom de una cervecería artesanal del valle.": "Taproom of a craft brewery from the valley.",
 "Pub tranquilo y económico del centro.": "Quiet, inexpensive pub in the center.",
 "Para una cerveza sin ruido.": "For a beer without the noise.",

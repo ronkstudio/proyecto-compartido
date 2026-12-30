@@ -1,4 +1,4 @@
-/* Diccionario 'ja' de Shanghái: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
+/* Diccionario 'ja' de ShanghÃ¡i: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
 Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El Bund, rascacielos, jardines, templos y museos": "外灘、超高層ビル、庭園、寺院、博物館",
 "Xiaolongbao, cocina de Shanghái y de toda China": "小籠包、上海料理と中国各地の料理",
@@ -435,7 +435,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El rascacielos de 1934 frente al Parque del Pueblo.": "人民公園の向かいに立つ1934年の摩天楼。",
 "Diseño de Hudec.": "ヒューデックの設計。",
 "Hotel de la década de 1920 en la calle Nanjing.": "南京路にある1920年代のホテル。",
-"Pedí habitación al frente.": "正面側の部屋をリクエストしましょう。",
 "El edificio de 1934 junto al puente Waibaidu.": "外白渡橋のそばに立つ1934年の建物。",
 "La vista del río es su punto fuerte.": "川の眺めが一番の魅力です。",
 "Hotel histórico en la Concesión Francesa, con jardines.": "フランス租界にある庭園付きの歴史あるホテル。",

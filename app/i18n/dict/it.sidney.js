@@ -1,4 +1,4 @@
-/* Diccionario 'it' de Sídney: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
+/* Diccionario 'it' de SÃ­dney: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
 Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Puerto, playas y barrios: todo lo que necesitás": "Porto, spiagge e quartieri: tutto quello che ti serve",
 "El puerto, museos, jardines, playas y barrios": "Il porto, musei, giardini, spiagge e quartieri",

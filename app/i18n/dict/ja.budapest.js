@@ -1,5 +1,6 @@
 /* Diccionario 'ja' de Budapest: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
 Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
+"Hungría": "ハンガリー",
 "Termas, puentes sobre el Danubio, cafés dorados y bares en ruinas": "温泉、ドナウ川の橋、金色に輝くカフェと廃墟バー",
 "Castillo, parlamento, iglesias, museos y miradores": "王宮、国会議事堂、教会、博物館と展望スポット",
 "Cocina húngara, cafés históricos y dulces": "ハンガリー料理、老舗カフェとスイーツ",

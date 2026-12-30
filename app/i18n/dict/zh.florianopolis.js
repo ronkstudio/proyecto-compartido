@@ -1,4 +1,4 @@
-/* Diccionario 'zh' de Florianópolis: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
+/* Diccionario 'zh' de FlorianÃ³polis: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
 Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Todo lo que necesitás para recorrer la isla": "游览海岛所需的一切",
 "Playas, dunas, lagunas, miradores y pueblos de pescadores": "海滩、沙丘、泻湖、观景台和渔村",
@@ -314,7 +314,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Lugar acogedor de menú variado y bien condimentado.": "环境温馨，菜单丰富，味道调得很好。",
 "Buena opción para un almuerzo casero sin apuro.": "适合不赶时间、慢慢享用家常午餐。",
 "Restaurante de cocina regional en el centro.": "市中心的地方菜餐厅。",
-"Preguntá por los platos del día.": "可以问问当日的特色菜。",
 "Costillar y cocina brasileña en el norte de la isla.": "岛北部的排骨和巴西菜。",
 "Pedí porciones para compartir.": "点几份大份菜大家分着吃。",
 "Restaurante de cocina de autor en el centro.": "市中心的创意料理餐厅。",
@@ -324,7 +323,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Churrasquería a la carta con pan de ajo y ensalada incluidos.": "单点制的巴西烤肉店，附送蒜香面包和沙拉。",
 "Queda del otro lado del puente.": "在桥的另一边。",
 "Churrasquería tradicional de cortes a la parrilla.": "传统的巴西烤肉店，供应各种烤肉。",
-"Pedí cortes para compartir.": "点几种肉大家分着吃。",
 "Casa de carnes y parrilla.": "牛排馆兼烧烤店。",
 "Cadena de carnes a la parrilla en el shopping.": "商场里的连锁烤肉店。",
 "Es un plan seguro con chicos.": "带孩子去很稳妥。",
@@ -473,7 +471,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Hotel chico en una casa portuguesa del siglo XIX con 11 suites y jardín.": "19世纪葡萄牙式老宅改建的小型酒店,有11间套房和花园。",
 "Hotel de 120 habitaciones con pileta y sauna.": "有120间客房的酒店,设有游泳池和桑拿。",
 "Tiene vista a la bahía.": "可看到海湾景色。",
-"Hotel de cadena en el centro.": "市中心的连锁酒店。",
 "Buen punto para visitar el casco histórico.": "适合游览历史老城区。",
 "Hotel de categoría con vistas a la bahía.": "高档酒店,可看到海湾景色。",
 "Reservá con vista.": "请预订带景观的房间。",
@@ -523,7 +520,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Sirve para aprovisionarse.": "适合采购补给。",
 "Supermercado de cadena local.": "本地连锁超市。",
 "Buena opción para cargar agua.": "囤水的好选择。",
-"Hipermercado de cadena.": "连锁大型超市。",
 "Buen lugar para compras grandes.": "适合大采购的好地方。",
 "Supermercado de cadena cerca de Jurerê.": "Jurerê附近的连锁超市。",
 "Útil si te alojás en el norte.": "住在北部的话很实用。",

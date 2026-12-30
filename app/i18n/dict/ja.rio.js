@@ -1,4 +1,4 @@
-/* Diccionario 'ja' de Río de Janeiro: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
+/* Diccionario 'ja' de RÃ­o de Janeiro: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
 Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Cristo, Pan de Azúcar, playas, morros y museos": "コルコバードのキリスト像、ポン・ジ・アスーカル、ビーチ、丘、美術館",
 "Botecos, churrasco, feijoada y jugos": "ボテコ、シュラスコ、フェイジョアーダ、ジュース",

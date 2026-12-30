@@ -1,4 +1,4 @@
-/* Diccionario 'it' de Puerto Iguazú: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
+/* Diccionario 'it' de Puerto IguazÃº: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
 Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Puerto Iguazú y las Cataratas": "Puerto Iguazú e le Cascate",
 "Las Cataratas, la selva y la Triple Frontera": "Le Cascate, la giungla e la Triplice Frontiera",
@@ -44,7 +44,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "La vista panorámica desde Brasil.": "La vista panoramica dal Brasile.",
 "Mesas, cerveza y picadas en la feria de la avenida Brasil.": "Tavoli, birra e taglieri alla fiera di avenida Brasil.",
 "Iguazú gratis": "Iguazú gratis",
-"Paseos de la ciudad sin pagar entrada.": "Passeggiate in città senza pagare l'ingresso.",
 "Planes cortos con animales, plantas y techo.": "Piani brevi con animali, piante e al coperto.",
 "El espectáculo de luz y sonido es de noche.": "Lo spettacolo di luci e suoni è di sera.",
 "Aeropuerto, terminal de buses, Centro y Parque Nacional": "Aeroporto, terminal dei bus, centro e Parco Nazionale",
@@ -136,7 +135,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Centro de Informes": "Centro informazioni",
 "Informes Turísticos de la ruta": "Informazioni turistiche lungo la strada",
 "Punto de información en el camino al Parque Nacional.": "Punto informazioni sulla strada per il Parco Nazionale.",
-"Comisaría Primera": "Commissariato Primo",
 "Fuerza que controla la frontera y las rutas.": "Corpo che controlla il confine e le strade.",
 "Controla el puerto y el cruce en balsa.": "Controlla il porto e la traversata in traghetto.",
 "Hospital SAMIC Doctora Marta Schwartz": "Hospital SAMIC Doctora Marta Schwartz",
@@ -454,7 +452,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Buena base para ir a pie.": "Una buona base per muoversi a piedi.",
 "Hostels y posadas": "Ostelli e pensioni",
 "Hostel con parque y pileta.": "Ostello con parco e piscina.",
-"Buen lugar para conocer viajeros.": "Un buon posto per conoscere altri viaggiatori.",
 "Hostel tranquilo y verde, con pileta.": "Ostello tranquillo e verde, con piscina.",
 "Queda cerca de la terminal.": "Si trova vicino al terminal.",
 "Hostel con desayuno y pileta.": "Ostello con colazione e piscina.",
@@ -467,7 +464,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Hostel del Centro.": "Ostello del centro.",
 "Pedí recomendaciones de excursiones.": "Chiedi consigli sulle escursioni.",
 "Posada céntrica.": "Pensione in centro.",
-"Pedí desayuno incluido.": "Chiedi la colazione inclusa.",
 "Posada con jardín cerca del centro.": "Pensione con giardino vicino al centro.",
 "Camping cerca de las Cataratas.": "Campeggio vicino alle Cascate.",
 "Ferias, regalos y shopping": "Mercatini, regali e shopping",
@@ -487,7 +483,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Útil para agua y comida.": "Utile per acqua e cibo.",
 "Cerca de los hostels.": "Vicino agli ostelli.",
 "Supermercado de la avenida Brasil.": "Supermercato di Avenida Brasil.",
-"Abre hasta tarde.": "Aperto fino a tardi.",
 "Útil para snacks.": "Utile per gli snack.",
 "Tienda de regalos y recuerdos.": "Negozio di regali e souvenir.",
 "Compará con la feria.": "Confronta con il mercatino.",
@@ -538,6 +533,5 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Aeropuerto, terminal y Parque": "Aeroporto, terminal e Parco",
 "A unos 20 km del Centro": "A circa 20 km dal Centro",
 "Los dos lados de las Cataratas y la selva, a buen ritmo. Tocá cada parada para ver el detalle.": "Entrambi i lati delle Cascate e la giungla, a buon ritmo. Tocca ogni tappa per vedere i dettagli.",
-"Paseos de la ciudad sin pagar entrada. Tocá cada parada para ver el detalle.": "Giri in città senza pagare l'ingresso. Tocca ogni tappa per vedere i dettagli.",
 "Planes cortos con animales, plantas y techo. Tocá cada parada para ver el detalle.": "Programmi brevi con animali, piante e riparo. Tocca ogni tappa per vedere i dettagli."
 });

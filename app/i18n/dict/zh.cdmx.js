@@ -1,4 +1,4 @@
-/* Diccionario 'zh' de Ciudad de México: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
+/* Diccionario 'zh' de Ciudad de MÃ©xico: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
 Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Pirámides, murales, mercados y tacos a cualquier hora": "金字塔、壁画、市场和随时可吃的塔可",
 "Centro histórico, museos, barrios y parques": "历史中心、博物馆、街区和公园",

@@ -1,4 +1,4 @@
-/* Diccionario 'fr' de Ciudad de México: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
+/* Diccionario 'fr' de Ciudad de MÃ©xico: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
 Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Pirámides, murales, mercados y tacos a cualquier hora": "Pyramides, fresques, marchés et tacos à toute heure",
 "Centro histórico, museos, barrios y parques": "Centre historique, musées, quartiers et parcs",

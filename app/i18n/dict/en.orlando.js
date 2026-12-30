@@ -471,7 +471,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Parque de cupo limitado para nadar entre peces, con opción de delfines.": "Limited-capacity park for swimming with fish, with a dolphin option.",
 "Hay que reservar el día.": "You need to book your date.",
 "Casa dada vuelta con juegos de ciencia interactivos.": "Upside-down house with interactive science games.",
-"Sirve para una tarde de lluvia.": "Good for a rainy afternoon.",
 "Minigolf con cascadas y caimanes de decoración.": "Mini golf with waterfalls and decorative alligators.",
 "Mejor de noche, con menos calor.": "Better at night, when it's cooler.",
 "Minigolf de piratas.": "Pirate-themed mini golf.",

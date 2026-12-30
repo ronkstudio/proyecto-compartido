@@ -463,7 +463,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Las entradas suelen pagarse aparte.": "入場料は通常別払いです。",
 "Hostel clásico para mochileros, con recepción las 24 horas.": "24時間対応のフロントがある、定番のバックパッカー向けホステル。",
 "Alojamiento sencillo en pleno Plaka.": "Plakaのど真ん中にある簡素な宿。",
-"Pedí habitación al patio.": "中庭側の部屋を頼みましょう。",
 "Hostel económico.": "格安ホステル。",
 "Mirá las opiniones sobre la habitación.": "部屋についての口コミを確認しましょう。",
 "Hostel sobre la calle Ermou.": "Ermou通り沿いのホステル。",

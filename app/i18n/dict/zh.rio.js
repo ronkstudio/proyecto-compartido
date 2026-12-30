@@ -1,4 +1,4 @@
-/* Diccionario 'zh' de Río de Janeiro: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
+/* Diccionario 'zh' de RÃ­o de Janeiro: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
 Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Cristo, Pan de Azúcar, playas, morros y museos": "基督像、面包山、海滩、山丘和博物馆",
 "Botecos, churrasco, feijoada y jugos": "小酒馆、巴西烤肉、黑豆炖肉和果汁",

@@ -465,7 +465,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Consultá las excursiones del día.": "可以咨询当天的游览项目。",
 "Agencia de viajes en el barrio de Triana.": "特里亚纳街区的旅行社。",
 "Pedí información de excursiones.": "可以咨询短途游信息。",
-"Agencia de viajes del centro.": "市中心的旅行社。",
 "Consultá excursiones.": "可以咨询短途游。",
 "Ciudades y parques cercanos": "附近的城市和公园",
 "Conjunto arqueológico romano con anfiteatro y mosaicos, a pocos kilómetros de la ciudad.": "罗马考古遗址，有圆形剧场和马赛克，距市区仅几公里。",

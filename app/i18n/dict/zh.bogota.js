@@ -1,4 +1,4 @@
-/* Diccionario 'zh' de Bogotá: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
+/* Diccionario 'zh' de BogotÃ¡: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
 Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Museos, La Candelaria, Monserrate y parques": "博物馆、坎德拉里亚、蒙塞拉特山和公园",
 "Ajiaco, cafés, mercados y cocina de autor": "阿希亚科汤、咖啡馆、市场和创意料理",

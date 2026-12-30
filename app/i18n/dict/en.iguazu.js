@@ -1,4 +1,4 @@
-/* Diccionario 'en' de Puerto Iguazú: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
+/* Diccionario 'en' de Puerto IguazÃº: textos que solo usa esta ciudad. Se arma solo con i18n/fuentes/armar-dict.js: no editar a mano. */
 Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Puerto Iguazú y las Cataratas": "Puerto Iguazú and the Falls",
 "Las Cataratas, la selva y la Triple Frontera": "The Falls, the jungle and the Triple Frontier",
@@ -44,7 +44,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "La vista panorámica desde Brasil.": "The panoramic view from Brazil.",
 "Mesas, cerveza y picadas en la feria de la avenida Brasil.": "Tables, beer and snack boards at the fair on Avenida Brasil.",
 "Iguazú gratis": "Free Iguazú",
-"Paseos de la ciudad sin pagar entrada.": "Walks around town with no entrance fee.",
 "Planes cortos con animales, plantas y techo.": "Short plans with animals, plants and a roof overhead.",
 "El espectáculo de luz y sonido es de noche.": "The light and sound show is at night.",
 "Aeropuerto, terminal de buses, Centro y Parque Nacional": "Airport, bus terminal, town center and National Park",
@@ -136,7 +135,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Centro de Informes": "Information Center",
 "Informes Turísticos de la ruta": "Tourist information along the route",
 "Punto de información en el camino al Parque Nacional.": "Information point on the road to the National Park.",
-"Comisaría Primera": "First Police Station",
 "Fuerza que controla la frontera y las rutas.": "Force that patrols the border and the roads.",
 "Controla el puerto y el cruce en balsa.": "It controls the port and the ferry crossing.",
 "Hospital SAMIC Doctora Marta Schwartz": "Hospital SAMIC Doctora Marta Schwartz",
@@ -454,7 +452,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Buena base para ir a pie.": "A good base for getting around on foot.",
 "Hostels y posadas": "Hostels and guesthouses",
 "Hostel con parque y pileta.": "Hostel with a yard and a pool.",
-"Buen lugar para conocer viajeros.": "A good place to meet other travelers.",
 "Hostel tranquilo y verde, con pileta.": "Quiet, green hostel with a pool.",
 "Queda cerca de la terminal.": "It's close to the terminal.",
 "Hostel con desayuno y pileta.": "Hostel with breakfast and a pool.",
@@ -467,7 +464,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Hostel del Centro.": "Downtown hostel.",
 "Pedí recomendaciones de excursiones.": "Ask for excursion recommendations.",
 "Posada céntrica.": "Downtown guesthouse.",
-"Pedí desayuno incluido.": "Ask for breakfast included.",
 "Posada con jardín cerca del centro.": "Guesthouse with a garden near downtown.",
 "Camping cerca de las Cataratas.": "Campground near the Falls.",
 "Ferias, regalos y shopping": "Markets, gifts and shopping",
@@ -487,7 +483,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Útil para agua y comida.": "Handy for water and food.",
 "Cerca de los hostels.": "Near the hostels.",
 "Supermercado de la avenida Brasil.": "Supermarket on Avenida Brasil.",
-"Abre hasta tarde.": "Open late.",
 "Útil para snacks.": "Handy for snacks.",
 "Tienda de regalos y recuerdos.": "Gift and souvenir shop.",
 "Compará con la feria.": "Compare with the market.",
@@ -538,6 +533,5 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Aeropuerto, terminal y Parque": "Airport, terminal and Park",
 "A unos 20 km del Centro": "About 20 km from the Center",
 "Los dos lados de las Cataratas y la selva, a buen ritmo. Tocá cada parada para ver el detalle.": "Both sides of the Falls and the jungle, at a good pace. Tap each stop to see the details.",
-"Paseos de la ciudad sin pagar entrada. Tocá cada parada para ver el detalle.": "City outings with no entry fee. Tap each stop to see the details.",
 "Planes cortos con animales, plantas y techo. Tocá cada parada para ver el detalle.": "Short plans with animals, plants and shelter. Tap each stop to see the details."
 });
