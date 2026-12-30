@@ -512,7 +512,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Hacela con calzado cómodo y parate a comer algo en el mercado.": "歩きやすい靴で行き、市場で何か食べていきましょう。",
 "La más grande de las Islas de los Príncipes, en el mar de Mármara, cerca de Estambul.": "マルマラ海にあるプリンスィズ諸島で最大の島で、イスタンブールの近くです。",
 "Se llega en ferry. Alquilá una bici o un coche de caballos en la isla.": "フェリーで行きます。島では自転車を借りたり、馬車に乗ったりできます。",
-"coches de caballos": "馬車",
 "La segunda isla más grande de las Islas de los Príncipes.": "プリンスィズ諸島で2番目に大きい島です。",
 "Combinala con Büyükada en el mismo día.": "同じ日に Büyükada と合わせて回りましょう。",
 "Un parque natural en la isla de Büyükada.": "Büyükada 島にある自然公園です。",

@@ -501,7 +501,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Almacén chico en Bellavista para lo de último momento.": "Bellavista的小型almacén（杂货店），适合临时采购。",
 "Mirá los precios antes.": "购买前先看价格。",
 "Almacén en Matucana, cerca de los museos del poniente.": "Matucana街的almacén（杂货店），靠近西区的博物馆。",
-"Buen lugar para comprar agua.": "适合买水。",
 "Almacén del barrio Yungay.": "Yungay街区的almacén（杂货店）。",
 "Preguntá por el pan del día.": "可问问当天的面包。",
 "Tienda de conveniencia, parecida a un almacén grande.": "便利店，类似大型almacén（杂货店）。",

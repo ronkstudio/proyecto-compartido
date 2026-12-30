@@ -595,7 +595,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Fines de noviembre y principios de diciembre": "11月下旬から12月上旬",
 "Nueve días de películas de todo el mundo y alfombra roja con figuras del cine, con funciones en distintas salas de la ciudad.": "9日間にわたり世界中の映画を上映し、レッドカーペットには映画界のスターが登場します。上映は市内のさまざまな会場で行われます。",
 "Terrazas y noche": "テラスとナイトライフ",
-"Trenes y buses de larga distancia": "長距離の列車とバス",
 "Cómo orientarte en la medina": "メディナで道に迷わないために",
 "La medina es un laberinto: muchos callejones sin salida y sin cartel. Llevá el mapa del celular descargado.": "メディナは迷路のようで、行き止まりや標識のない路地がたくさんあります。スマホの地図をダウンロードしておきましょう。",
 "Puntos de referencia": "目印になる場所",

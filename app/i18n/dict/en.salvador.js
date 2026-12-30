@@ -597,7 +597,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Teatro de la Pituba.": "Theater in Pituba.",
 "Para ver espectáculos.": "To see shows.",
 "Teatro de la ciudad.": "The city's theater.",
-"Consultá la cartelera.": "Check the program.",
 "Cine histórico de la ciudad.": "Historic cinema of the city.",
 "Para cine de autor.": "For art-house films.",
 "Cine de cadena.": "Chain cinema.",

@@ -484,7 +484,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Para comprar agua y gaseosas.": "Pour acheter de l'eau et des sodas.",
 "Supermercado de la avenida principal.": "Supermarché de l'avenue principale.",
 "Buena opción para aprovisionarte antes del parque.": "Une bonne option pour faire des provisions avant le parc.",
-"Supermercado céntrico.": "Supermarché du centre.",
 "Útil para agua y comida.": "Utile pour l'eau et la nourriture.",
 "Cerca de los hostels.": "Près des auberges de jeunesse.",
 "Supermercado de la avenida Brasil.": "Supermarché de l'avenue Brasil.",

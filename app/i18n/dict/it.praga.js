@@ -74,7 +74,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Pedí por app o a una empresa conocida y evitá parar taxis en las zonas muy turísticas. Siempre pueden darte recibo.": "Prenota via app o con una compagnia nota ed evita di fermare taxi nelle zone molto turistiche. Possono sempre darti la ricevuta.",
 "El centro se camina bien, pero con calzado cómodo.": "Il centro si gira bene a piedi, ma con scarpe comode.",
 "Cruzá por la senda y con el hombrecito en verde: se puede multar.": "Attraversa sulle strisce con l'omino verde: si rischia la multa.",
-"Policía municipal": "Polizia municipale",
 "Actúan en grupo en el Puente de Carlos, la plaza Wenceslao, la plaza de la Ciudad Vieja y los tranvías llenos.": "Agiscono in gruppo sul Ponte Carlo, in piazza Venceslao, nella piazza della Città Vecchia e sui tram affollati.",
 "Llevá la mochila cerrada y adelante, y la billetera fuera del bolsillo de atrás.": "Tieni lo zaino chiuso e davanti, e il portafoglio fuori dalla tasca posteriore.",
 "Cambio y cajeros": "Cambio e bancomat",

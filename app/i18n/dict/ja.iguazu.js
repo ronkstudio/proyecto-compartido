@@ -484,7 +484,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Para comprar agua y gaseosas.": "水や炭酸飲料を買えます。",
 "Supermercado de la avenida principal.": "大通りにあるスーパーです。",
 "Buena opción para aprovisionarte antes del parque.": "公園に行く前に買い出しするのにいい店です。",
-"Supermercado céntrico.": "中心街のスーパーです。",
 "Útil para agua y comida.": "水や食べ物を買うのに便利です。",
 "Cerca de los hostels.": "ホステルの近くです。",
 "Supermercado de la avenida Brasil.": "ブラジル通りにあるスーパーです。",

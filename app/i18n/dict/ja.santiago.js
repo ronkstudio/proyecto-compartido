@@ -501,7 +501,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Almacén chico en Bellavista para lo de último momento.": "Bellavistaの小さなalmacén（雑貨店）。急な買い物に。",
 "Mirá los precios antes.": "先に値段を確認しよう。",
 "Almacén en Matucana, cerca de los museos del poniente.": "Matucana通りのalmacén（雑貨店）。西側の博物館群の近く。",
-"Buen lugar para comprar agua.": "水を買うのに便利。",
 "Almacén del barrio Yungay.": "Yungay地区のalmacén（雑貨店）。",
 "Preguntá por el pan del día.": "その日のパンがあるか聞いてみよう。",
 "Tienda de conveniencia, parecida a un almacén grande.": "コンビニ。大きめのalmacén（雑貨店）のような店。",

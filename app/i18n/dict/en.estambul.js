@@ -512,7 +512,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Hacela con calzado cómodo y parate a comer algo en el mercado.": "Do it in comfortable shoes and stop for a bite at the market.",
 "La más grande de las Islas de los Príncipes, en el mar de Mármara, cerca de Estambul.": "The largest of the Princes' Islands, in the Sea of Marmara, near Istanbul.",
 "Se llega en ferry. Alquilá una bici o un coche de caballos en la isla.": "You get there by ferry. Rent a bike or take a horse carriage on the island.",
-"coches de caballos": "horse carriages",
 "La segunda isla más grande de las Islas de los Príncipes.": "The second largest island of the Princes' Islands.",
 "Combinala con Büyükada en el mismo día.": "Combine it with Büyükada on the same day.",
 "Un parque natural en la isla de Büyükada.": "A nature park on the island of Büyükada.",

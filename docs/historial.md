@@ -341,3 +341,4 @@ Hasta el 13/11 estuvo en `ronkstudio/menu-3d-publico/guia-buenos-aires/`. Ese re
 
 - 28/12 · #48 · Plan "Día gastronómico" en 48 ciudades: café o desayuno, mercado o almuerzo clásico, algo dulce y cena típica, con lugares de la guía. No va en Dubái ni en Punta Cana, donde la lista de comida es floja.
 - 28/12 · #452 · Lisboa: la embajada de Uruguay (Rua Marquês de Fronteira 111) ya no está marcada como aproximada; su punto sale de OpenStreetMap y estaba corrido unos 300 m.
+- 28/12 · #418 · Fotos, segunda tanda: 487 más en 18 ciudades (Viena, San Pablo, Osaka, Venecia, Atenas y otras), elegidas una por una en Wikimedia Commons; los lugares con foto llegan a 5.696. Se actualizan los números de "Faltan fotos".

@@ -512,7 +512,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Hacela con calzado cómodo y parate a comer algo en el mercado.": "请穿舒适的鞋子，并在市场里停下来吃点东西。",
 "La más grande de las Islas de los Príncipes, en el mar de Mármara, cerca de Estambul.": "王子群岛中最大的一座岛，位于马尔马拉海，靠近伊斯坦布尔。",
 "Se llega en ferry. Alquilá una bici o un coche de caballos en la isla.": "乘渡轮前往。可以在岛上租自行车或坐马车。",
-"coches de caballos": "马车",
 "La segunda isla más grande de las Islas de los Príncipes.": "王子群岛中第二大的岛。",
 "Combinala con Büyükada en el mismo día.": "可以和比于卡达安排在同一天。",
 "Un parque natural en la isla de Büyükada.": "比于卡达岛上的一座自然公园。",

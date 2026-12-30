@@ -1,0 +1,853 @@
+1|Sevilha
+2|Flamenco, pátios e tapas às margens do Guadalquivir
+3|Catedral, Alcázar, Plaza de España e os bairros históricos
+4|Tapas, peixe frito, presunto e doces de convento
+5|Tablaos de flamenco, bares de tapas e esplanadas
+6|Visitas guiadas, passeios no rio e experiências
+7|Córdoba, Cádis, Jerez, Ronda, Carmona e Doñana
+8|Hotéis com pátio, hostels e casas do centro histórico
+9|Calle Sierpes, mercados, cerâmica e leques
+10|Futebol, remo no rio, bicicleta e parques
+11|Teatros, museus, touradas e programas com crianças ou para dias de calor
+12|Santa Cruz e a Catedral
+13|Vielas com aroma de flor de laranjeira
+14|O antigo bairro judeu, com ruelas estreitas, praças com laranjeiras, a Catedral com a Giralda, o Real Alcázar e os Jardins de Murillo.
+15|O mais bonito para dormir e a poucos passos de tudo; à noite há barulho e muita gente nas ruas principais.
+16|Centro e Arenal
+17|Compras, praças e tapas
+18|A zona da Calle Sierpes e da Plaza Nueva, a Câmara Municipal, a Praça de Touros da Maestranza, o Arenal e as Setas de la Encarnación.
+19|Central e prático, com muitos bares e lojas; é uma zona animada até tarde.
+20|Alfalfa e Alameda
+21|Bares e ambiente alternativo
+22|Praças e vielas com bares de tapas e esplanadas, e a Alameda de Hércules, com pequenos teatros, cafés e vida noturna jovem.
+23|Econômico e com muito ambiente; vale a pena perguntar sobre o barulho à noite.
+24|Berço do flamenco e da cerâmica
+25|O bairro da outra margem do rio, famoso pela cerâmica, pelas corralas, pelo mercado, pela Calle Betis e pelos bares com vista para a cidade.
+26|Tem personalidade própria e preços um pouco mais baixos; chega-se a pé pela ponte em poucos minutos.
+27|Parque de María Luisa e El Prado
+28|A Plaza de España, o grande Parque de María Luisa, a Plaza de América com seus museus, a antiga Fábrica de Tabacos e a estação de ônibus do Prado.
+29|Tranquilo e com hotéis de categoria; um pouco afastado da zona de tapas.
+30|La Macarena
+31|Muralhas e bairro de moradores
+32|Um bairro popular ao norte do centro, com a muralha almóada, a Basílica da Macarena, igrejas, mercados e bares de sempre.
+33|Autêntico e barato; fica a uns vinte minutos a pé do centro histórico.
+34|A Expo de 92
+35|Uma ilha entre braços do rio com o Monasterio de la Cartuja, o Pabellón de la Navegación, o Parque Científico e restos da Expo 92.
+36|Vê-se numa visita; para dormir há poucas opções.
+37|Nervión e Los Remedios
+38|Moderno e da feira
+39|Nervión, com o estádio e centros comerciais, e Los Remedios, um bairro residencial junto ao rio onde se monta a Feria de Abril.
+40|Zonas tranquilas e de compras; para o turismo é preciso pegar ônibus, bonde ou táxi.
+41|Arredores e excursões
+42|Povoados e cidades próximas para uma escapada de um dia: Itálica, Carmona, Córdoba, Cádis, Jerez, Ronda e Doñana.
+43|Não é para dormir: volta-se a Sevilha; convém sair cedo.
+44|Sevilha em 1 dia
+45|Entre cedo e com o ingresso comprado antes.
+46|Vielas com laranjeiras para passear sem pressa.
+47|Tapas no coração do bairro.
+48|Reserve o espetáculo com antecedência.
+49|Palácios, Triana e flamenco, em bom ritmo.
+50|Um dos bares de tapas mais antigos da cidade.
+51|A esplanada oferece uma ampla vista do centro histórico.
+52|Sevilha grátis
+53|Passeios, praças e edifícios sem pagar ingresso.
+54|Veja o edifício e a escadaria principal.
+55|Com crianças ou com calor
+56|Programas com sombra, brinquedos e teto para as horas de maior calor.
+57|Tem sombra e espaço para correr.
+58|Ciudad Expo, Prado de San Sebastián e Olivar de Quintos
+59|Plaza de Cuba, Nervión, Prado de San Sebastián, San Bernardo e Puerta Jerez
+60|Plaza Nueva, Catedral, Archivo de Indias e Prado de San Sebastián
+61|San Francisco, Archivo de Indias, Puerta de Jerez e Prado de San Sebastián
+62|Aeroporto de Sevilha (SVQ)
+63|Tem um único terminal, a uns dez quilômetros a nordeste do centro, pela rodovia A-4. Há voos de boa parte da Espanha e da Europa, e muitas conexões via Madri.
+64|Ao centro de ônibus
+65|O ônibus do aeroporto (linha EA) para na estação de Santa Justa e chega ao centro. É a opção mais simples; tem tarifa própria, mesmo que você o use dentro da cidade.
+66|Táxi ou aplicativo
+67|Os táxis têm tarifa regulamentada. Também funcionam Cabify, Uber e Bolt, com zona de embarque no estacionamento.
+68|AVE de Madri
+69|Há trens de alta velocidade quase a cada hora a partir da estação de Atocha, em Madri, em menos de três horas. Há também trens rápidos para Córdoba, Málaga e Cádis.
+70|Estação de Santa Justa
+71|É a estação principal, moderna e a uns vinte minutos a pé do centro. Há lojas, guarda-volumes e posto de turismo; dali saem ônibus e Cercanías.
+72|Estações rodoviárias
+73|Os ônibus de longa distância saem da estação do Prado de San Sebastián e da de Plaza de Armas. As passagens são compradas no site de cada empresa ou na estação.
+74|Ônibus, metrô e bonde
+75|Tussam (ônibus urbanos)
+76|Cobrem quase toda a cidade com bom serviço até a noite, e há ônibus noturnos com outros trajetos. As linhas com C são circulares.
+77|Tem uma única linha que não passa pelo centro histórico: serve pouco para o turismo, mas é útil para ir a Nervión ou à Plaza de Cuba.
+78|Metrocentro
+79|É um bonde de uns dois quilômetros entre o Prado de San Sebastián e a Plaza Nueva, pela Avenida de la Constitución. Pela região se anda melhor a pé.
+80|Há um cartão recarregável que serve para metrô, bonde, ônibus urbanos, ônibus da região e Cercanías. Compra-se em tabacarias (estancos) e em máquinas.
+81|Bicicletas e patinetes
+82|Sevici
+83|Bicicletas públicas com estações por toda a cidade. Usam-se com o aplicativo e um passe de um dia ou de uma semana; os trajetos curtos não têm custo extra.
+84|Ciclovias
+85|Sevilha tem muitas ciclovias, sobretudo ao longo do rio. É uma cidade plana e se percorre muito bem de bicicleta.
+86|Patinetes e aluguel
+87|Há patinetes elétricos por aplicativo e lojas de aluguel de bicicletas com visitas guiadas.
+88|Táxis e aplicativos
+89|Pegam-se nos pontos ou por aplicativo; as tarifas são regulamentadas. Se tiver dúvida sobre o preço, peça o táxi pelo aplicativo.
+90|Cabify, Uber, Bolt e FreeNow funcionam na cidade.
+91|Charretes
+92|Saem da Catedral e do Parque de María Luisa. Combine o preço e o trajeto antes de subir.
+93|Polícia Local
+94|Emergências médicas (ambulância)
+95|Sevilha é segura, mas na Catedral, no Alcázar, na Plaza de España e nos mercados há batedores de carteira: leve o celular e a carteira num bolso interno.
+96|Não deixe a mochila pendurada na cadeira nem o celular sobre a mesa de uma esplanada.
+97|Guarde o passaporte no hotel e leve uma cópia ou uma foto.
+98|Calor do verão
+99|No verão faz muito calor, com dias de mais de quarenta graus: visite o que é ao ar livre cedo ou no fim da tarde.
+100|Beba água com frequência, use chapéu e protetor solar, e descanse num lugar com ar-condicionado nas horas centrais.
+101|Muitos pátios, igrejas e museus têm sombra ou ar-condicionado: são uma boa pausa.
+102|Falsas ofertas e raminhos
+103|Em frente à Catedral podem oferecer um raminho de alecrim para ler a sua sorte e depois pedir dinheiro: diga que não e siga em frente.
+104|Para os ingressos, compre no site oficial de cada lugar e não de quem o aborda na rua.
+105|Desconfie de quem se oferece para tirar uma foto sua ou ajudá-lo no caixa eletrônico.
+106|Noite e tapas
+107|O tapeo costuma ser tranquilo e familiar. Nas ruas muito movimentadas à noite, cuide das suas coisas.
+108|Veja o cardápio ou pergunte quanto custa antes de pedir peixe, frutos do mar ou presunto, que costumam ser vendidos por peso ou por porção.
+109|Se voltar tarde, use táxi ou aplicativo em vez de andar por ruas vazias.
+110|Contrate um seguro-saúde para viajantes; cidadãos da União Europeia podem usar o cartão europeu de seguro de doença.
+111|Reserve com antecedência o ingresso para o Alcázar e a Catedral, sobretudo na Semana Santa e na Feria de Abril.
+112|Euro (EUR). Paga-se com cartão quase em todo lugar, inclusive no transporte; em balcões de tapas ou barracas pequenas convém ter algum dinheiro em espécie.
+113|Há caixas eletrônicos por todo o centro. Se perguntarem em euros ou na sua moeda, escolha pagar em euros. Evite trocar dinheiro na rua.
+114|Não é obrigatória. Nos bares costuma-se deixar o troco miúdo e nos restaurantes um pouco mais se o serviço foi bom.
+115|IVA
+116|Os viajantes de fora da União Europeia podem pedir a devolução do IVA em compras grandes, com o formulário da loja e o trâmite no aeroporto.
+117|Horários e refeições
+118|Almoço e jantar
+119|Come-se tarde: o almoço é no começo da tarde e o jantar depois das nove. Muitos bares e restaurantes fecham entre o almoço e o jantar.
+120|Tapeo
+121|Pede-se uma tapa ou meia porção de cada vez e vai-se de bar em bar. Cada tapa é pequena e se pede com uma caña ou uma taça.
+122|No verão muitas lojas fecham à tarde e reabrem quando o calor diminui. Aos domingos quase tudo fica fechado, exceto bares e pontos turísticos.
+123|A melhor época: amena, com flor de laranjeira na rua, a Semana Santa e a Feria de Abril. Também é a mais cara e fica lotada; reserve com muita antecedência.
+124|Agradável e com menos gente, com temperaturas suaves e alguma chuva.
+125|Extremamente quente, com dias longos. Passeia-se cedo e no fim da tarde e descansa-se nas horas do meio-dia.
+126|Fresco e às vezes chuvoso, com poucas multidões. Há sol e dá para caminhar sem problema.
+127|230 V com tomadas de dois pinos redondos; leve um adaptador se vier de outro país.
+128|A água da torneira pode ser bebida. No verão leve sempre uma garrafa.
+129|Há wifi em hotéis, bares e no posto de turismo. Com o chip de outra empresa da União Europeia usa-se o roaming sem custo extra.
+130|Há postos de turismo no centro, na estação de Santa Justa e no aeroporto.
+131|O Alcázar, a Catedral e outros monumentos cobram ingresso e têm fila: reserve no site oficial e veja os dias de entrada gratuita.
+132|Presunto ibérico, salmorejo, espinafres com grão-de-bico, peixe frito, bochecha de porco, lombinho ao uísque e tortilhas de camarão.
+133|Doces de convento
+134|Algumas ordens de freiras vendem doces caseiros em seus conventos; compram-se num torno ou na porta.
+135|Vê-se em tablaos e peñas. Aplaude-se no final, sem interromper, e não se usa flash.
+136|Pátios
+137|Muitos pátios com azulejos e vasos de flores podem ser visitados na primavera; peça permissão antes de entrar ou de tirar fotos.
+138|Fora de Sevilha
+139|Passaporte sevilhano
+140|Marque os lugares que você conhece e ganhe carimbos: Alcázar, Giralda, tapas, flamenco, Triana…
+141|Madrugada em Sevilha
+142|💃 Flamenco e bares
+143|Sem ponto de parada por perto: melhor a pé ou de bicicleta
+144|O que você procura? Tapas, flamenco, Alcázar, Triana…
+145|Ex.: Alcázar, Plaza de España, Triana…
+146|Ex.: Catedral, Santa Justa, Triana…
+147|Ex.: Iberia, Vueling, Ryanair…
+148|Até o centro (Catedral)
+149|Do aeroporto de Sevilha (SVQ)
+150|Da estação de Santa Justa
+151|Aeroporto de Sevilha
+152|Tussam: ônibus urbanos
+153|Site oficial da empresa de ônibus da cidade
+154|Renfe: trens
+155|O ônibus do aeroporto (linha EA) leva você ao centro e passa pela estação de Santa Justa: é o mais simples.
+156|Os táxis têm tarifa regulamentada; também funcionam aplicativos como Cabify, Uber e Bolt.
+157|Se chegar de trem de alta velocidade, desce em Santa Justa: dali ao centro há ônibus ou uns vinte minutos a pé.
+158|O centro histórico tem ruas estreitas: para o último trecho convém ir a pé com a mala ou pedir que o deixem na praça mais próxima.
+159|Alguns bares pequenos preferem dinheiro em espécie para contas baixas: leve algum troco.
+160|Ônibus, metrô, bonde e bicicletas
+161|Tussam
+162|Site oficial dos ônibus urbanos
+163|Site oficial das bicicletas públicas
+164|Ônibus, metrô, bonde, táxis e bicicletas
+165|O centro histórico se percorre muito bem a pé e de bicicleta: muitas ruas são estreitas ou de pedestres.
+166|O metrô tem uma única linha e não passa pelo centro histórico: serve para ir a Nervión ou à Plaza de Cuba.
+167|No verão faz muito calor ao meio-dia: deixe os passeios longos para a manhã cedo ou o fim da tarde.
+168|Para se deslocar por Sevilha não é preciso: o centro histórico é estreito e quase não há onde estacionar. Serve para sair da cidade, por exemplo para Córdoba, Ronda, Doñana ou os povoados brancos.
+169|Retire o carro no aeroporto ou na estação de Santa Justa, fora do centro histórico, e deixe-o num estacionamento coberto.
+170|Trajetos de ônibus, metrô e trem, com horários em tempo real.
+171|Para viajar para fora de Sevilha
+172|Trens rápidos para Madri, Córdoba, Málaga e outras cidades.
+173|Desvios de linhas por obras, procissões e eventos.
+174|Greves e fechamentos de ruas nas notícias do dia.
+175|Turismo de Sevilha: agenda da cidade
+176|Sevilha tem um único aeroporto (SVQ), a uns dez quilômetros do centro. Vindo da Argentina, quase sempre se chega com escala em Madri ou em outra cidade europeia.
+177|Para pedir um prato pequeno para beliscar
+178|Para pedir uma porção maior
+179|Peixes e frutos do mar fritos, típicos da Andaluzia
+180|Vinho tinto com refrigerante e gelo, muito comum no verão
+181|💳 Como pagar em euros
+182|☀️ O calor do verão e como organizar o dia
+183|🚲 Circular a pé, de bicicleta e de ônibus
+184|Posto de informação para viajantes, com mapas e dicas. Se você foi roubado ou perdeu documentos, eles orientam sobre como fazer a denúncia.
+185|Informação turística · Calle San Esteban
+186|Ponto de informação e venda de ingressos no centro histórico.
+187|Comisaría de Policía Sevilla-Centro
+188|Polícia Nacional do distrito central. Para denunciar um roubo ou uma perda. Em caso de urgência, ligue para 112 ou 091.
+189|Jefatura Superior de Policía
+190|Sede da Polícia Nacional na cidade, do lado de Los Remedios.
+191|Polícia municipal. Para uma emergência, ligue para 112.
+192|Brigada Provincial de Extranjería y Fronteras
+193|Escritório da Polícia Nacional para trâmites de estrangeiros e documentação.
+194|Hospital Universitario Virgen del Rocío
+195|Grande hospital público com pronto-socorro 24 horas. Para uma ambulância, ligue para 112.
+196|Hospital Universitario Virgen Macarena
+197|Hospital público com pronto-socorro 24 horas, no bairro da Macarena.
+198|Hospital Victoria Eugenia
+199|Hospital da Cruz Vermelha. Pergunte sobre o pronto-socorro antes de ir.
+200|Hospital Quirón Salud Infanta Luisa
+201|Hospital particular: serve com seguro de viagem.
+202|Fica em Madri: chega-se de trem de alta velocidade. Passaportes, documentos e ajuda aos seus cidadãos. Endereço confirmado na lista oficial do Ministério das Relações Exteriores da Espanha.
+203|A principal estação de trem: alta velocidade, trens regionais e Cercanías. Há ônibus para o centro.
+204|Estación de Autobuses Plaza de Armas
+205|Ônibus de longa distância, a poucos minutos a pé do centro histórico.
+206|Estación de Autobuses Prado de San Sebastián
+207|Ônibus para localidades da província e excursões, junto ao bonde e ao metrô.
+208|O aeroporto da cidade: há ônibus para o centro e táxis.
+209|Encontre consulados e embaixadas no mapa. A maioria fica em Madri.
+210|Mercearia
+211|Palácios e pátios
+212|3 monumentos ou palácios
+213|Monumentos e palácios
+214|Arte e memória
+215|2 museus ou casas históricas
+216|Museus e casas históricas
+217|3 praças, parques ou mirantes
+218|Praças, parques e mirantes
+219|Tapas e bares clássicos
+220|Noite de flamenco
+221|Um espetáculo ou peña de flamenco
+222|Flamenco e música
+223|Sevilhano honorário
+224|Verificar se a sua nacionalidade precisa de algum trâmite de entrada na Espanha
+225|Reservar com antecedência os ingressos do Alcázar e da Catedral
+226|Roupa leve, chapéu e protetor solar se for viajar na primavera ou no verão
+227|Trocar por um calçado confortável: as ruas do centro histórico são de paralelepípedos
+228|Levar água e deixar os passeios longos para a manhã ou o fim da tarde se estiver calor
+229|Levar dinheiro em euros para bares pequenos e mercados
+230|Reservar o espetáculo de flamenco com antecedência
+231|Salvar os telefones de emergência (112)
+232|Clássicos de Sevilha
+233|Rota de tapas
+234|Triana e o rio
+235|Com crianças e no calor
+236|Compras e cerâmica
+237|Cerâmica, flamenco e presentes
+238|Santa Cruz e Centro
+239|Triana e o parque
+240|A semana anterior à Páscoa
+241|Procissões de irmandades pelas ruas do centro, com muita gente: convém reservar hospedagem com meses de antecedência e contar com ruas fechadas.
+242|Abril ou maio, duas semanas depois da Páscoa
+243|Feria de Abril
+244|Uma semana de casetas, trajes de flamenca, cavalos e dança no recinto de Los Remedios. É uma das datas mais procuradas do ano.
+245|Calor forte
+246|É a época de mais calor: planeje as visitas para a manhã cedo ou o fim da tarde e leve água.
+247|Setembro e outubro dos anos pares
+248|Bienal de Flamenco
+249|Festival de flamenco com espetáculos em teatros e locais históricos; acontece a cada dois anos.
+250|Cavalgada dos Reis Magos
+251|Desfile com carros alegóricos e balas pelas ruas do centro, na véspera do feriado de 6 de janeiro.
+252|28 de fevereiro
+253|Dia da Andaluzia
+254|Feriado da região, com atos e festas.
+255|Dia do Trabalho
+256|Assunção da Virgem
+257|Feriado nacional, em plena época de férias.
+258|Imaculada Conceição
+259|Feriado nacional, com celebrações religiosas na Catedral.
+260|Feriado nacional; a cidade se enche de luzes no centro.
+261|Tapa e ración
+262|A tapa é um prato pequeno para beliscar; a ración, uma porção maior para compartilhar.
+263|Peixes e frutos do mar fritos, um clássico andaluz que se pede nas frituras e nos bares.
+264|Salmorejo
+265|Creme frio de tomate e pão com presunto e ovo, típico da região.
+266|Vinho tinto com refrigerante e gelo, muito comum no verão.
+267|Chope pequeno de cerveja.
+268|Tablao
+269|Local com espetáculo de flamenco ao vivo.
+270|Os pátios com fontes e vasos de plantas são uma marca das casas andaluzas.
+271|Estanco
+272|Loja onde se compram cartões de transporte, selos e tabaco.
+273|Ligue para 112 em qualquer emergência. Se você é turista da União Europeia, leve seu cartão de saúde; os demais, um seguro de viagem.
+274|No verão, beba água com frequência, use chapéu e evite caminhar ao meio-dia: as temperaturas podem ser muito altas.
+275|Reconhecem-se por uma cruz verde; os plantões ficam indicados na porta de cada uma.
+276|A maior catedral gótica da Europa, com a torre da Giralda, antigo minarete da mesquita, e o Patio de los Naranjos.
+277|Sobe-se a Giralda por rampas, sem escadas; compre o ingresso antes para evitar a fila.
+278|Palácio real ainda em uso, de estilo mudéjar, com salões decorados, pátios e jardins enormes com tanques e fontes.
+279|Reserve o ingresso com antecedência: é uma das visitas mais procuradas da cidade.
+280|mudéjar
+281|Antiga Lonja de mercadores renascentista que guarda os documentos da época do Império espanhol na América.
+282|A entrada é gratuita; veja o edifício e a escadaria principal.
+283|Torre de defesa junto ao rio, de origem almóada, que hoje abriga um pequeno museu marítimo.
+284|A melhor foto é da outra margem ou do calçadão do rio.
+285|Grande praça semicircular da exposição de 1929, com canal, pontes e bancos de azulejos que representam as províncias da Espanha.
+286|Passear é de graça; alugar um barco no canal é uma atividade à parte.
+287|Palácio andaluz com pátios, azulejos, jardins e mistura de estilos mudéjar, gótico e renascentista.
+288|Visita curta e muito fotogênica; evite a hora de mais movimento.
+289|Palácio do centro histórico com pátios, jardins e salas que podem ser visitadas.
+290|Convém combinar com uma caminhada pela Macarena e pela Alameda.
+291|Casa-palácio com pisos de mosaicos romanos trazidos de Itálica e uma coleção de arte e antiguidades.
+292|Peça informação na entrada sobre as partes que podem ser visitadas.
+293|Antigo hospital barroco do bairro de Santa Cruz, com um pátio, uma capela e obras de pintores sevilhanos.
+294|Há visitas com audioguia e uma capela barroca muito bem cuidada.
+295|Hospital e capela barroca com quadros de Murillo e de outros pintores do século XVII.
+296|É uma visita curta, ideal para somar à região do Arenal.
+297|Grande edifício do século XVIII que foi fábrica de tabaco e hoje é sede da Universidade de Sevilha.
+298|Pode-se entrar no pátio sem custo; é um bom atalho para o parque.
+299|Palácio barroco de fachada chamativa junto aos jardins das Delicias, hoje sede do governo da Andaluzia.
+300|Veja o pórtico por fora e siga pelos jardins.
+301|Antigo mosteiro na ilha da Cartuja, hoje centro de arte contemporânea, com jardins e salas de exposição.
+302|Combine com o Pabellón de la Navegación e os parques da ilha.
+303|Praça de touros histórica junto ao rio, com visitas guiadas à arena, à capela e ao museu.
+304|A visita é ao edifício e à sua história; as touradas são à parte.
+305|praça de touros
+306|Grande estrutura de madeira em forma de cogumelos, com mirante no alto e restos romanos no subsolo.
+307|Suba perto do pôr do sol: a vista do centro histórico é uma das melhores.
+308|Trecho das muralhas almóadas da cidade, junto à Basílica de la Macarena.
+309|Percorre-se caminhando; é um bom passeio com pouca gente.
+310|Um dos grandes museus de pintura da Espanha, com obras de Murillo, Zurbarán e Valdés Leal em um antigo convento.
+311|É uma boa opção para o calor do meio-dia.
+312|Museu do Parque de María Luisa com peças romanas, entre elas achados de Itálica, e coleções pré-históricas.
+313|Fica na Plaza de América, em frente ao Pabellón Mudéjar.
+314|Museu do bairro de Santa Cruz dedicado à história da dança flamenca, com espetáculos ao vivo.
+315|Se quiser ver um espetáculo curto, pergunte na recepção.
+316|Casa do bairro de Santa Cruz ligada ao pintor Murillo, com uma sala de pintura.
+317|A casa é pequena: visita-se em pouco tempo.
+318|Centro de exposições de arte contemporânea na ilha da Cartuja, com mostras temporárias.
+319|Pavilhão da Expo 92 com uma exposição sobre a história da navegação e um mirante.
+320|Combina bem com o Monasterio de la Cartuja.
+321|expo 92
+322|Pequeno museu de carruagens e coches de cavalos antigos.
+323|Visita curta, boa para um momento de chuva.
+324|Réplica da nau que deu a primeira volta ao mundo, atracada junto ao rio.
+325|É uma visita curta e de interesse para quem gosta de história naval.
+326|Grande parque com fontes, caramanchões, patos e pombas, que foi sede da Exposição Ibero-Americana de 1929.
+327|Alugar uma bicicleta ou uma charrete é uma opção para percorrê-lo.
+328|Praça do parque com três pavilhões de estilo neomudéjar e gótico, que abrigam museus.
+329|Há muitas pombas; mantenha a comida guardada.
+330|Jardins públicos junto às muralhas do Alcázar, com fontes, bancos e um monumento a Colombo.
+331|Ideal para descansar depois da Catedral e do Alcázar.
+332|Antigo passeio com duas colunas romanas, rodeado de bares, teatros e terraços, muito animado de dia e de noite.
+333|As duas colunas da entrada são uma boa referência.
+334|Praça ampla em frente à Prefeitura, com jardins e terminal do bonde.
+335|É um ponto de referência para começar a caminhada.
+336|Ponte de ferro do século XIX que liga o centro ao bairro de Triana.
+337|Atravesse-a a pé e siga pelo calçadão da Calle Betis.
+338|Torre industrial convertida em mirante, com uma câmara escura que projeta a cidade.
+339|Suba com o céu limpo para ver bem a cidade.
+340|câmara escura
+341|Torre-mirante na Cartuja com vista da cidade e do rio.
+342|Chega-se junto ao Mosteiro, a uma curta caminhada do centro.
+343|Igrejas e bairros
+344|Antigo bairro judeu com vielas, pátios e praças com laranjeiras junto à Catedral.
+345|Perca-se pelas ruelas, mas cuide das bolsas nas horas de mais movimento.
+346|Basílica barroca que guarda a imagem da Virgen de la Esperanza Macarena, muito venerada na Semana Santa.
+347|É uma igreja em funcionamento: respeite as missas.
+348|semana santa
+349|Grande igreja barroca da Plaza del Salvador, a segunda maior de Sevilha depois da Catedral.
+350|É um bom ponto de passagem pela Calle Cuna e pela Alfalfa.
+351|O bairro do outro lado do rio, com cerâmica, corralas, tabernas e a Calle Betis, com vistas para o centro.
+352|Atravesse à tarde e volte caminhando pelo rio.
+353|Centro de cerâmica na zona de Triana, com uma exposição sobre a história da cerâmica sevilhana.
+354|Ajuda a entender os azulejos que você vê por toda a cidade.
+355|Uma das tabernas mais antigas de Sevilha, com balcão de madeira, azulejos e tapas tradicionais.
+356|Peça as tapas no balcão e pague no final; costuma estar lotado.
+357|Bar de tapas do centro com pratos da cozinha sevilhana, como pringá ou carrillada.
+358|Um bom lugar para provar várias tapas ao meio-dia.
+359|Bar tradicional do bairro de Santa Cruz com presuntos pendurados, azulejos e tapas sevilhanas.
+360|É pequeno e lota: vá antes ou depois do meio-dia.
+361|bairro de santa cruz
+362|Tapas e pratos de peixe frito e cozinha local em uma praça do bairro de Santa Cruz.
+363|Sente-se do lado de fora se o tempo ajudar.
+364|peixe frito
+365|Bodega de bairro com tapas clássicas e vinhos da região.
+366|Peça meia porção para provar várias tapas.
+367|Bar de tapas do centro com pratos da cozinha andaluza.
+368|É uma boa opção para petiscar sem turistas.
+369|Bar de tapas em Triana com frituras e pratos caseiros.
+370|Perto da zona do mercado: bom programa para o meio-dia.
+371|Pequena bodega na Calle Sierpes com tapas e porções para quem está passando pelas compras.
+372|Uma boa pausa para descansar das compras.
+373|Bar de tapas muito conhecido de San Lorenzo, famoso por seus pratos criativos.
+374|Costuma ter fila: chegue cedo.
+375|Bar de tapas do bairro de Triana, com balcão e mesas altas.
+376|É uma opção econômica na rua principal de Triana.
+377|Restaurante especializado em presunto ibérico, em pleno centro.
+378|Experimente uma tábua de presunto com uma taça de vinho.
+379|presunto
+380|Taberna da Plaza de la Alfalfa com tapas e porções.
+381|A praça tem muita vida à noite.
+382|Restaurantes andaluzes
+383|Restaurante de cozinha regional andaluza na zona da Macarena.
+384|Peça um prato de colher se estiver frio.
+385|Restaurante de frente para o rio, na Calle Betis, com cozinha andaluza e vista para o centro.
+386|Reserve uma mesa junto à janela para ver o pôr do sol.
+387|Restaurante de cozinha de autor com base andaluza no centro.
+388|Marisqueira do centro com mariscos e peixes da costa andaluza.
+389|Vá com fome: as porções são generosas.
+390|Restaurante da Calle Betis com comida andaluza e vista para o rio.
+391|É bonito para um jantar tranquilo.
+392|Casa de peixe frito em Triana, para comprar e levar.
+393|Peça o pescaíto frito por peso.
+394|Restaurante especializado em paellas, no centro histórico.
+395|A paella é feita para duas ou mais pessoas.
+396|Restaurante regional do bairro da Judería com pratos andaluzes.
+397|É uma opção tranquila do bairro.
+398|Restaurante de cozinha regional e espanhola.
+399|Reserve para o almoço de fim de semana.
+400|Restaurante de cozinha de autor em uma zona residencial.
+401|É uma opção especial para um jantar importante.
+402|Restaurante de cozinha criativa no bairro de Triana.
+403|bistronomia
+404|Restaurante de brasa e cozinha de autor em frente aos jardins de Murillo.
+405|Peça os pratos na brasa do dia.
+406|Sorveteria do centro com sorvetes artesanais.
+407|Uma boa parada à tarde.
+408|Sorveteria em frente à Catedral com sorvetes em forma de flor.
+409|Um bom lugar para uma pausa depois da visita.
+410|Sorveteria artesanal do centro.
+411|Escolha os sabores da casa.
+412|Cafeteria com doces e café especial.
+413|Boa para um café da manhã tranquilo.
+414|Churrería tradicional para tomar café da manhã com churros e chocolate.
+415|Peça churros com chocolate quente.
+416|Padaria e cafeteria do centro com pão artesanal.
+417|Ideal para um café da manhã rápido.
+418|Confeitaria histórica da Calle Sierpes, famosa por seus doces e biscoitos.
+419|Um bom lugar para provar doces típicos sevilhanos.
+420|Padaria e confeitaria de Triana, conhecida por suas torrijas.
+421|As torrijas são encontradas na Semana Santa.
+422|Cafeteria de brunch com opções salgadas e doces no centro.
+423|Para cafés da manhã tardios de fim de semana.
+424|Cafeteria para tomar café ou lanchar perto da Catedral.
+425|Uma parada rápida entre as visitas.
+426|Restaurante italiano de bairro no centro.
+427|Peça massa caseira ou pizza de forno.
+428|Restaurante de comida do Oriente Médio perto da Fábrica de Tabacos.
+429|Boa opção para compartilhar vários pratos.
+430|Restaurante de ramen japonês perto do centro.
+431|Uma boa alternativa em dias frios.
+432|Restaurante de sushi e comida japonesa.
+433|Restaurante italiano de ambiente informal.
+434|É uma opção descontraída para jantar.
+435|Pizzaria de bairro em Triana.
+436|Peça uma pizza de forno para compartilhar.
+437|Comida rápida e casual
+438|Lugar de empanadas para viagem em Triana.
+439|Kebab para comer rápido perto do centro antigo.
+440|Uma opção econômica para o almoço.
+441|Hamburgueria com carnes na parrilla.
+442|Para uma refeição informal.
+443|Lugar de bocadillos e sanduíches para viagem.
+444|Pede-se por unidade e é barato.
+445|Espetáculo de flamenco em um pátio do bairro de Santa Cruz.
+446|Reserve com antecedência para ter um bom lugar.
+447|Tablao de flamenco perto do rio, na margem de Triana.
+448|Para uma noite de dança e canto.
+449|Tablao de flamenco na Calle Betis, em Triana.
+450|Convém reservar com antecedência.
+451|Local com música ao vivo e tablao no centro antigo.
+452|Pergunte sobre os horários dos espetáculos.
+453|Centro cultural de violão e flamenco no bairro de Santa Cruz.
+454|Pode ser combinado com um passeio pelas ruelas.
+455|Teatro histórico do parque com espetáculos de música e flamenco.
+456|Bar da Alameda de Hércules, com terraço e bom ambiente.
+457|Ideal para começar a noite.
+458|Bar com vistas para o rio e o centro.
+459|Aproveita-se mais ao pôr do sol.
+460|Terraço à beira do rio na zona de Triana.
+461|É um bom lugar para ver o pôr do sol.
+462|Bar em terraço elevado com vistas da cidade.
+463|Costuma haver lista de espera ao pôr do sol.
+464|Cervejaria de bairro perto da Alameda.
+465|Uma opção descontraída para tomar uma cerveja.
+466|Bar da Calle Feria com ambiente jovem.
+467|Bar com videogames de fliperama e cervejas.
+468|Uma opção original para jovens.
+469|Bar de ambiente moderno perto do rio.
+470|Fica perto do recinto da feira.
+471|Visitas, agências e bicicletas
+472|Visita guiada pela Catedral e pela Giralda.
+473|Reserve uma visita em espanhol para evitar a fila.
+474|Passeio de barco pelo rio com vistas da Torre del Oro e das pontes.
+475|Escolha saídas da tarde para evitar o calor.
+476|Passeio de carruagem puxada por cavalos pelo parque e pela praça.
+477|Combine o preço antes de subir.
+478|Agência de passeios de bicicleta pela cidade e arredores.
+479|Consulte as saídas guiadas.
+480|Escritório de informações e reservas de visitas turísticas.
+481|Uma forma prática de reservar ingressos.
+482|Escritório municipal de informação turística.
+483|Peça mapas e recomendações da cidade.
+484|Aluguel de bicicletas perto dos jardins de Murillo.
+485|Peça cadeado e capacete.
+486|Loja de bicicletas e aluguel.
+487|Bom ponto de partida para um passeio.
+488|Aluguel de bicicletas perto da Macarena.
+489|Consulte os roteiros recomendados.
+490|Agência de viagens com excursões e serviços turísticos.
+491|Consulte as excursões do dia.
+492|Agência de viagens no bairro de Triana.
+493|Peça informações sobre excursões.
+494|Agência de viagens do centro.
+495|Consulte as excursões.
+496|Cidades e parques próximos
+497|Conjunto arqueológico romano com anfiteatro e mosaicos, a poucos quilômetros da cidade.
+498|Vá cedo no verão por causa do sol.
+499|Cidade com a Mesquita-Catedral, a Judería e os pátios, a pouco mais de uma hora de trem.
+500|Dá para fazer em um dia de trem de alta velocidade.
+501|Cidade costeira com centro antigo, praias e catedral, a algumas horas de Sevilha.
+502|Chega-se de trem e de ônibus.
+503|Cidade das bodegas de xerez, do flamenco e dos cavalos.
+504|Combinam-se visitas a bodegas com petiscos.
+505|Cidade sobre um desfiladeiro com uma ponte famosa e uma praça de touros histórica.
+506|Convém ir de carro ou em excursão.
+507|Povoado histórico com muralhas, portas e uma necrópole romana.
+508|Chega-se de ônibus a partir de Sevilha.
+509|Parque com marismas, dunas e fauna, patrimônio natural.
+510|Visita-se com excursão guiada.
+511|Cidade da Costa del Sol com museus, praia e castelo.
+512|Chega-se de trem ou ônibus.
+513|Cidade da Alhambra e dos bairros árabes, a poucas horas.
+514|Reserve com muita antecedência o ingresso da Alhambra.
+515|Povoado na foz do Guadalquivir, ao qual se chega no verão com cruzeiros a partir da Torre del Oro.
+516|Consulte as saídas do barco, que são de temporada.
+517|Hostel do centro com quartos compartilhados e terraço.
+518|Peça informações sobre as atividades do hostel.
+519|Hostel central para mochileiros.
+520|Lota na Semana Santa e na feira: reserve com tempo.
+521|Hostel do centro com dormitórios compartilhados.
+522|É uma opção tranquila e econômica.
+523|Hostel em Triana, a poucos passos do rio.
+524|Perto dos bares da Calle Betis.
+525|Hostel perto da Alameda e da Alfalfa.
+526|Dá para chegar a pé ao centro histórico com facilidade.
+527|Hostel decorado com arte, perto da Catedral.
+528|Uma opção com personalidade.
+529|Hostel a poucos passos da Catedral.
+530|Ideal para quem quer ficar perto de tudo.
+531|Hostel em estilo palácio perto do centro.
+532|Com áreas comuns e terraço.
+533|Hostais e pensões
+534|Hostal com quartos privados no centro.
+535|Confira se o café da manhã está incluído.
+536|Hostal no bairro de Santa Cruz.
+537|É um lugar tranquilo para dormir.
+538|Hostal perto da porta de Carmona.
+539|Hostal no centro histórico.
+540|Perto da Alfalfa.
+541|Quartos simples e preço baixo.
+542|Pensão econômica no centro.
+543|Boa para poucas noites.
+544|Pensão no bairro de Santa Cruz.
+545|É simples.
+546|santa cruz
+547|Hostal simples no centro.
+548|Perto da Catedral.
+549|Hotéis e palácios
+550|Hotel histórico de luxo, junto ao Alcázar e aos jardins.
+551|É uma opção de grande categoria.
+552|Hotel charmoso junto ao Real Alcázar.
+553|Ideal para quem quer dormir no centro histórico.
+554|alcázar
+555|Hotel com pátio no bairro de Santa Cruz.
+556|Um lugar com charme andaluz.
+557|Hotel pequeno no centro histórico.
+558|Perto da Alfalfa.
+559|Hotel boutique de luxo perto da Plaza Nueva.
+560|Uma opção de categoria.
+561|Hotel moderno junto às Setas.
+562|Perto da zona de compras.
+563|Hotel de rede no bairro de Santa Cruz.
+564|Confortável e bem localizado.
+565|Hotel em uma rua central.
+566|Perto da Plaza Nueva.
+567|Hotel a poucos passos da Giralda.
+568|Excelente localização.
+569|Hotel na margem de Triana, com vista para o rio.
+570|Hotel moderno em Triana.
+571|Atravessando a ponte, você chega ao centro.
+572|Hotel junto à Giralda.
+573|Ideal para uma estadia curta.
+574|Hotel econômico no centro.
+575|Hotel de categoria média no centro.
+576|Com boa conexão de transporte.
+577|Hotel de preço moderado no centro.
+578|Tranquilo.
+579|Hotel de luxo no arranha-céu Torre Sevilla.
+580|Com vistas amplas da cidade.
+581|Apartamentos e casas
+582|Apartamentos perto das Setas.
+583|Com cozinha para estadias longas.
+584|Apartamentos perto da Casa de Pilatos.
+585|Para grupos e famílias.
+586|Apartamentos perto da rodoviária.
+587|Perto do bonde.
+588|plaza de armas
+589|Apartamentos no bairro de Santa Cruz.
+590|Estadias de várias noites.
+591|Apartamentos no centro.
+592|Com cozinha.
+593|Bons para grupos.
+594|Mercado de abastos de Triana com bancas de peixe, carne, frutas e bares.
+595|Dá para comer tapas nas bancas.
+596|Mercado de abastos no bairro do Arenal.
+597|Muito local; de manhã há mais bancas.
+598|Mercado de bairro perto dos jardins de Murillo.
+599|Come-se bem e barato.
+600|Rua de pedestres comercial com lojas de moda, joias e confeitarias.
+601|É o passeio clássico de compras.
+602|Grandes lojas de departamento no centro, com roupas, casa e supermercado.
+603|Tem um mirante no terraço.
+604|loja de departamento
+605|Shopping moderno com lojas e cinema.
+606|Serve nos dias de chuva ou calor.
+607|Shopping perto do estádio.
+608|Tem cinema e lojas.
+609|nervión
+610|Loja de cerâmica e azulejos no centro histórico.
+611|Peça que embalem as peças para a viagem.
+612|Loja de cerâmica em Triana.
+613|Dá para levar azulejos pintados.
+614|Loja de trajes e acessórios de flamenca.
+615|Para quem procura moda flamenca.
+616|moda flamenca
+617|Loja de presentes e artesanato no bairro de Santa Cruz.
+618|Muitas opções de souvenirs.
+619|Loja de moda flamenca.
+620|Muitos desenhos de babados.
+621|Loja de chapéus e adereços de cabeça.
+622|Para quem procura uma lembrança especial.
+623|Loja de roupa vintage na calle Feria.
+624|Bom lugar para dar uma olhada às quintas-feiras.
+625|Loja de ultramarinos (mercearia de bairro) com produtos básicos, perto da Alameda.
+626|Serve para comprar água, fruta e frios.
+627|Loja de alimentação no centro, com produtos locais.
+628|Boas opções de presunto e vinho.
+629|alimentação
+630|Loja de bairro com produtos básicos.
+631|Útil para comprar algo rápido.
+632|Loja de bairro, conhecida como "chino" na Espanha, com bebidas e snacks até tarde.
+633|Abre até tarde; serve para comprar água ou snacks.
+634|tienda de barrio
+635|Loja de bairro com alimentação e bazar na calle Feria.
+636|Loja de bairro com alimentação e bazar.
+637|Para comprar coisas básicas.
+638|Loja de alimentação em Triana, com produtos da região.
+639|Produtos locais.
+640|Banca de jornais e guloseimas no centro, para comprar água, revistas e mapas.
+641|Bom lugar para comprar água ou fazer uma recarga rápida.
+642|Supermercado de bairro, aberto muitas horas.
+643|Boa opção para o café da manhã.
+644|Supermercado perto do Arenal.
+645|Para comprar fruta e bebidas.
+646|Supermercado de preços baixos no centro.
+647|Útil para comprar gastando pouco.
+648|Supermercado econômico no bairro.
+649|Perto de Santa Justa.
+650|Supermercado econômico perto do rio.
+651|Tem produtos básicos.
+652|Útil para alimentos.
+653|Com fruta e frios.
+654|Estádios e clubes
+655|Estádio do Sevilla Fútbol Club, com tour e museu.
+656|Clube náutico com remo e esportes no rio.
+657|Consulte as atividades abertas.
+658|Academia de escalada indoor.
+659|Alugue equipamento no local.
+660|Clube de padel em Triana.
+661|A quadra é alugada por hora.
+662|Centro esportivo com piscina e academia.
+663|Pergunte sobre passes diários.
+664|Parede de escalada.
+665|Dá para experimentar com uma aula.
+666|Parques e bicicleta
+667|Grande parque junto ao rio com ciclovia e a ponte de Calatrava por perto.
+668|Ideal para correr ou andar de bicicleta.
+669|Parque com jardins e fontes, perto de Nervión.
+670|Bom para correr.
+671|Parque junto ao rio, no sul do centro.
+672|Ideal para passear com as crianças.
+673|Parque junto ao rio com trilhas.
+674|Bom para caminhar.
+675|Sistema de bicicletas públicas com estações por todo o centro.
+676|Faz-se o cadastro com cartão na estação.
+677|Teatros e museus
+678|Teatro de ópera e música junto ao rio.
+679|Teatro com espetáculos de dança e música.
+680|Centro cultural com exposições de arte e ciência.
+681|É uma opção para dias de calor.
+682|Museu de ciências no Parque de María Luisa.
+683|Entrada grátis; boa para crianças.
+684|Museu de história militar em um edifício do centro histórico.
+685|Auditório da cidade para concertos.
+686|Parque temático na Cartuja com atrações sobre a exploração da América.
+687|Vá cedo na alta temporada.
+688|Grande parque infantil, perto da Cartuja.
+689|Bom lugar para crianças.
+690|Cinema no centro.
+691|Cinema no shopping de Nervión.
+692|Plano para dia de chuva.
+693|Jardim junto ao rio com fontes.
+694|Um bom lugar para descansar.
+695|Jardim temático junto à muralha.
+696|Visita rápida.
+697|Compras e mercados
+698|Verde e senhorial
+699|Fora da cidade
+700|O essencial se você tem só um dia.
+701|Dia 1 · manhã
+702|Dia 1 · meio-dia
+703|Dia 1 · tarde
+704|Dia 1 · noite
+705|Dia 2 · manhã
+706|Dia 2 · tarde
+707|Dia 2 · noite
+708|Dia 3 · manhã
+709|Dia 3 · tarde
+710|Dia 3 · noite
+711|Aeroporto
+712|Trens e ônibus de longa distância
+713|Metrô
+714|Cartão de transporte
+715|Aplicativos
+716|Emergências (polícia, ambulância, bombeiros)
+717|Polícia Nacional
+718|Furtos relâmpago
+719|Com essas precauções, a maioria das visitas transcorre sem problemas.
+720|Caixas eletrônicos e câmbio
+721|Sesta
+722|Primavera
+723|Outono
+724|Verão
+725|Inverno
+726|Informação turística
+727|Ingressos
+728|Flamenco
+729|Tapas
+730|Site oficial da Aena
+731|Site oficial da Renfe
+732|Chip pré-pago barato, vendido em locutórios e bancas
+733|Na Espanha, para ativar um chip pedem o passaporte.
+734|Muitos bares e museus têm Wi-Fi grátis.
+735|Com cartão você paga quase tudo, também por aproximação.
+736|Muitos caixas cobram tarifa de cartões estrangeiros: a tela avisa antes. Tente outro banco se for alta.
+737|Se o caixa eletrônico ou a maquininha oferecer cobrar na sua moeda, escolha pagar em euros.
+738|Europcar
+739|Hertz
+740|Avis
+741|Sixt
+742|Se sua carteira não é da União Europeia, leve também a Permissão Internacional para Dirigir: algumas locadoras e a polícia pedem.
+743|Carros com motorista e táxis, com preço fechado antes de pedir.
+744|Táxis e carros com motorista. Você vê o preço antes de pedir.
+745|Carros com motorista, com preço estimado.
+746|Táxis e carros com motorista, com preço estimado.
+747|Trens rápidos e regionais para toda a Espanha: horários, bilhetes e atrasos.
+748|Trens rápidos e baratos para as grandes cidades da Espanha.
+749|Para comer
+750|Reservas em restaurantes, às vezes com desconto.
+751|Comida em casa.
+752|Para traduzir
+753|Para falar com quem não fala o seu idioma: traduz o que você diz, textos e placas com a câmera.
+754|⭐ Destaques da semana. Para mais programas, pergunte no escritório de turismo: confirme antes de ir.
+755|Cumprimento para entrar em qualquer bar ou loja
+756|Para pedir um chope pequeno
+757|Uruguai · Consulado-Geral
+758|Peru · Consulado-Geral
+759|Costa Rica · Consulado-Geral
+760|As farmácias abertas, no mapa.
+761|Praças e parques
+762|3 bares de tapas
+763|Lugares em 4 bairros diferentes
+764|Passaporte válido e uma cópia no celular
+765|Passeios de um dia
+766|Semana Santa
+767|Junho ou julho
+768|5 de janeiro
+769|1º de janeiro
+770|Ano Novo
+771|Feriado nacional: muitos comércios e serviços funcionam de forma diferente.
+772|1º de maio
+773|Feriado nacional.
+774|15 de agosto
+775|12 de outubro
+776|Festa Nacional da Espanha
+777|8 de dezembro
+778|25 de dezembro
+779|Natal
+780|Palavras que você vai ver
+781|Caña
+782|Pátio
+783|Calor
+784|O guia inclui apenas lugares que existem e podem ser visitados, tirados de guias de viagem e de mapas abertos.
+785|arqueologia
+786|casa histórica
+787|Veja a programação antes de ir.
+788|arte contemporânea
+789|navegação
+790|basílica
+791|cerâmica
+792|Reserve com antecedência.
+793|cozinha de autor
+794|Cafés, sorvetes e padarias
+795|confeitaria
+796|oriente médio
+797|Peça combinados para dividir.
+798|Ideal para um almoço rápido.
+799|rápido
+800|música ao vivo
+801|espetáculos
+802|Bares e terraços
+803|À noite fica lotada.
+804|visita guiada
+805|informação
+806|parque nacional
+807|Hostels e albergues
+808|Boa localização para andar a pé.
+809|Pensão simples no centro.
+810|pensão
+811|cidade antiga
+812|Pede um quarto com vista.
+813|Mercados e feiras
+814|rua comercial
+815|shopping
+816|artesanato
+817|mercadinho
+818|Útil para o básico.
+819|Supermercado central.
+820|Bom lugar para comprar água.
+821|Supermercado de bairro.
+822|Veja o calendário de jogos.
+823|padel
+824|Consulte a programação.
+825|Veja a programação da semana.
+826|Visita curta.
+827|Veja a programação.
+828|Parques e diversões
+829|parque temático
+830|Um bom programa para um dia de chuva.
+831|Isla de la Cartuja ·
+832|Flamenco e bares
+833|Linha 1 do metrô
+834|Zona da Avenida de Roma
+835|Zona da Alameda e da Macarena
+836|Zona de Los Remedios
+837|Zona de Triana e Los Remedios
+838|Zona sul, junto à circular
+839|Zona de Nervión e da Macarena
+840|Paseo de la Castellana 16, 28046
+841|Paseo del Pintor Rosales 32, 28008
+842|Paseo del Pintor Rosales 30, 28008
+843|Zona de Nervión e San Pablo
+844|Plaza de Armas, junto ao rio
+845|Prado de San Sebastián
+846|A cerca de dez quilômetros a nordeste do centro
+847|Tinto de verano
+848|Palácios, Triana e flamenco, em bom ritmo. Toque em cada parada para ver o detalhe.
+849|Passeios, praças e edifícios sem pagar entrada. Toque em cada parada para ver o detalhe.
+850|Planos com sombra, brincadeiras e teto para as horas mais fortes. Toque em cada parada para ver o detalhe.
+851|Puerta de Jerez
+852|Plaza de Cuba
+853|La Plata

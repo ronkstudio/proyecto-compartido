@@ -597,7 +597,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Teatro de la Pituba.": "Pituba の劇場です。",
 "Para ver espectáculos.": "公演が観られます。",
 "Teatro de la ciudad.": "市の劇場です。",
-"Consultá la cartelera.": "上演スケジュールを確認してください。",
 "Cine histórico de la ciudad.": "市内の歴史ある映画館です。",
 "Para cine de autor.": "アート系の映画が観られます。",
 "Cine de cadena.": "チェーンの映画館です。",

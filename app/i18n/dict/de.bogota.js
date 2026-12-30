@@ -203,7 +203,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "El gran festival de música internacional de la ciudad.": "Das große internationale Musikfestival der Stadt.",
 "Feria del Libro (FILBo)": "Buchmesse (FILBo)",
 "La feria internacional del libro, en Corferias, con charlas, firmas y un país invitado.": "Die internationale Buchmesse in Corferias mit Vorträgen, Signierstunden und einem Gastland.",
-"Junio o julio": "Juni oder Juli",
 "Festival de rock gratis en el Parque Simón Bolívar, de los más grandes de América Latina.": "Kostenloses Rockfestival im Parque Simón Bolívar, eines der größten Lateinamerikas.",
 "6 de agosto": "6. August",
 "Cumpleaños de Bogotá": "Geburtstag von Bogotá",

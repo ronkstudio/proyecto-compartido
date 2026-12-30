@@ -180,7 +180,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "La fiesta popular de Trastevere, con procesión por el río y puestos en las calles.": "Das Volksfest von Trastevere, mit einer Prozession auf dem Fluss und Ständen in den Straßen.",
 "Fiesta del Cine de Roma": "Filmfest Rom",
 "Festival de cine en el Auditorium Parco della Musica, con estrellas internacionales.": "Filmfestival im Auditorium Parco della Musica, mit internationalen Stars.",
-"8 de diciembre": "8. Dezember",
 "La Inmaculada": "Mariä Empfängnis",
 "El papa visita la columna de la Inmaculada junto a Plaza de España. Empiezan las fiestas.": "Der Papst besucht die Mariensäule an der Spanischen Treppe. Die Feiertage beginnen.",
 "Pesebres en las iglesias, el gran árbol y pesebre de la plaza de San Pedro y el mercado de Piazza Navona.": "Krippen in den Kirchen, der große Baum und die Krippe auf dem Petersplatz und der Markt auf der Piazza Navona.",

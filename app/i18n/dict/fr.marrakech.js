@@ -595,7 +595,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Fines de noviembre y principios de diciembre": "Fin novembre et début décembre",
 "Nueve días de películas de todo el mundo y alfombra roja con figuras del cine, con funciones en distintas salas de la ciudad.": "Neuf jours de films du monde entier et de tapis rouge avec des personnalités du cinéma, avec des projections dans différentes salles de la ville.",
 "Terrazas y noche": "Terrasses et soirées",
-"Trenes y buses de larga distancia": "Trains et bus longue distance",
 "Cómo orientarte en la medina": "Comment s'orienter dans la médina",
 "La medina es un laberinto: muchos callejones sin salida y sin cartel. Llevá el mapa del celular descargado.": "La médina est un labyrinthe : beaucoup d'impasses et de ruelles sans panneau. Télécharge la carte sur ton téléphone.",
 "Puntos de referencia": "Points de repère",

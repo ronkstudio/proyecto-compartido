@@ -580,7 +580,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Conveniente para familias.": "Convenient for families.",
 "Favoriten": "Favoriten",
 "hostel hotel": "hostel hotel",
-"Pensión sencilla en el centro.": "Simple guesthouse in the center.",
 "Preguntá por el baño privado.": "Ask about a private bathroom.",
 "Pensión chica cerca de la Karlsplatz.": "Small guesthouse near Karlsplatz.",
 "Pensión a pasos de la Kärntner Straße.": "Guesthouse steps from Kärntner Straße.",

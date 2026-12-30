@@ -180,7 +180,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "La fiesta popular de Trastevere, con procesión por el río y puestos en las calles.": "トラステヴェレの庶民のお祭り。川での行列と通りの屋台があります。",
 "Fiesta del Cine de Roma": "ローマ映画祭",
 "Festival de cine en el Auditorium Parco della Musica, con estrellas internacionales.": "パルコ・デッラ・ムジカ音楽堂で開かれる映画祭。海外のスターも登場します。",
-"8 de diciembre": "12月8日",
 "La Inmaculada": "無原罪の聖母の祭日",
 "El papa visita la columna de la Inmaculada junto a Plaza de España. Empiezan las fiestas.": "教皇がスペイン広場近くの無原罪の聖母の記念柱を訪れます。祝祭シーズンの始まりです。",
 "Pesebres en las iglesias, el gran árbol y pesebre de la plaza de San Pedro y el mercado de Piazza Navona.": "教会のプレゼーピオ、サン・ピエトロ広場の大きなツリーと降誕の模型、ナヴォーナ広場のマーケット。",

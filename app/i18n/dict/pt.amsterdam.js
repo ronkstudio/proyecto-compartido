@@ -454,7 +454,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Las casas angostas y torcidas sobre el agua del Damrak, la postal más típica al salir de la estación.": "As casas estreitas e tortas sobre a água do Damrak, o cartão-postal mais típico ao sair da estação.",
 "La foto sale mejor desde el puente frente a la estación.": "A foto fica melhor da ponte em frente à estação.",
 "Una plaza con la estatua de Rembrandt y las figuras de La ronda de noche, rodeada de bares y terrazas.": "Uma praça com a estátua de Rembrandt e as figuras da Ronda Noturna, cercada de bares e varandas.",
-"De noche se llena de gente.": "À noite fica lotada.",
 "La plaza de la movida: teatros, bares, músicos callejeros y tranvías que pasan todo el tiempo.": "A praça da agitação: teatros, bares, músicos de rua e bondes passando o tempo todo.",
 "Atento a las bicis y los tranvías al cruzar.": "Atenção às bicicletas e bondes ao atravessar.",
 "La gran plaza verde entre el Rijksmuseum, el Van Gogh, el Stedelijk y el Concertgebouw. En invierno, pista de patinaje.": "A grande praça verde entre o Rijksmuseum, o Van Gogh, o Stedelijk e o Concertgebouw. No inverno, pista de patinação.",
