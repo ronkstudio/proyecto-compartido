@@ -15,7 +15,7 @@
     pasaporteSub: "Marcá los lugares que conocés y ganá sellos: Alcázar, Giralda, tapas, flamenco, Triana…",
     trasnoche: "Trasnoche en Sevilla",
     interesNoche: "💃 Flamenco y bares",
-    metro: "Metro, tranvía y buses",              // igual al título del bloque de transporte
+    metro: "Buses, metro y tranvía",              // igual al título del bloque de transporte
     sinEstacion: "Sin parada cerca: mejor a pie o en bici",
     buscarEj: "¿Qué buscás? Tapas, flamenco, Alcázar, Triana…",
     rutaEj: "Ej.: Alcázar, Plaza de España, Triana…",
