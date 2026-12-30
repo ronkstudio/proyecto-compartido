@@ -61,7 +61,7 @@ window.CITY_EXTRA.cordoba = {
   /* Colecciones del inicio: cada una es un filtro de Explorar. */
   collections: [
     { name: "Manzana Jesuítica e iglesias", icon: "⛪", filter: { cat: "ver", sub: "Manzana Jesuítica e iglesias" }, cover: "manzana-jesuitica" },
-    { name: "Clásicos de Córdoba", icon: "🏛️", filter: { q: "imperdible" }, cover: "catedral-de-cordoba" },
+    { name: "Clásicos de Córdoba", icon: "🏛️", filter: { cat: "ver" }, cover: "catedral-de-cordoba" },
     { name: "Córdoba gratis", icon: "💸", filter: { prices: [0] }, cover: "plaza-san-martin" },
     { name: "Plazas y parques", icon: "🌳", filter: { cat: "ver", sub: "Plazas, parques y paseos" }, cover: "parque-sarmiento" },
     { name: "Estancias y sierras", icon: "⛰️", filter: { cat: "escapadas" }, cover: "estancia-jesuitica-de-alta-gracia" },

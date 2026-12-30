@@ -1,22 +1,22 @@
 /* Lo propio de Córdoba que la guía usa en Recién llegado, Tu vuelo, Práctica, Hoy y la bienvenida (tarjeta #492).
-   Detalle en docs/fuentes-salta.md. Los textos van en castellano: los traduce i18n/traductor.js (lista i18n/fuentes/salta.txt).
+   Detalle en docs/fuentes-cordoba.md. Los textos van en castellano: los traduce i18n/traductor.js (lista i18n/fuentes/cordoba.txt).
    Pendiente: confirmar en las tiendas de apps cuáles funcionan en Córdoba. */
 (() => {
   "use strict";
-  const X = window.CITY_EXTRA && window.CITY_EXTRA.salta;
+  const X = window.CITY_EXTRA && window.CITY_EXTRA.cordoba;
   if (!X) return;
   X.local = {
     mapa: "Córdoba, Argentina",                             // se agrega a las búsquedas de Google Maps
     coordCentro: [-31.4167, -64.1836],           // Plaza San Martín
     limitesMapa: [[-31.50, -64.30], [-31.33, -64.12]],  // la ciudad y el aeropuerto
-    zonasBase: [-32, -65],                       // grados enteros para data/salta-zones.js
+    zonasBase: [-32, -65],                       // grados enteros para data/cordoba-zones.js
     regionales: ["Sierras del norte", "Alta Gracia y Calamuchita"],  // barrios lejos del centro (para zz-revisar)
     fuera: "Fuera de Córdoba",
     pasaporte: "Pasaporte de Córdoba",
     pasaporteSub: "Marcá los lugares que conocés y ganá sellos: Manzana Jesuítica, iglesias, museos, Güemes, sierras…",
     trasnoche: "Trasnoche en Córdoba",
     interesNoche: "🍻 Bares y boliches",
-    metro: "Colectivos y terminal",                     // igual al título del bloque de transporte
+    metro: "Colectivos y orientación",                     // igual al título del bloque de transporte
     sinEstacion: "Lejos de las paradas: mejor en taxi, remís o auto",
     buscarEj: "¿Qué buscás? Lomito, museo, parrilla…",
     rutaEj: "Ej.: Plaza San Martín, Parque Sarmiento, Terminal…",
