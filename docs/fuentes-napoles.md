@@ -14,3 +14,5 @@ Leídas el 30/12/2026.
 
 ## Huecos de precio (#260)
 deporte: 1 y 4; comer: 4 (2 lugares); noche: 3 y 4; escapadas: 3 (2) y 4; compras: 3 (2) y 4 (1); ver: 3 (1); tours: 4; ocio: 3 y 4.
+
+- Consulados de Argentina y Chile: no figuran en la lista de Nápoles; se atienden en la embajada de Roma. Queda como aviso en zz-revisar.
