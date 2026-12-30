@@ -574,5 +574,13 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Autódromo de la ciudad, al pie del cerro.": "Autódromo da cidade, ao pé do morro.",
 "Fijate si hay carreras en el calendario.": "Veja se há corridas no calendário.",
 "Anfiteatro del parque donde hay espectáculos al aire libre.": "Anfiteatro do parque com espetáculos ao ar livre.",
-"En verano suele haber eventos al aire libre.": "No verão costuma haver eventos ao ar livre."
+"En verano suele haber eventos al aire libre.": "No verão costuma haver eventos ao ar livre.",
+"Peñas y bares": "Peñas e bares",
+"Plaza 9 de Julio, Centro histórico": "Plaza 9 de Julio, centro histórico",
+"Álvarez de Arenales 1033": "Álvarez de Arenales 1033",
+"Santiago del Estero, Centro": "Santiago del Estero, Centro",
+"A unos 5 km al sur del centro": "A cerca de 5 km ao sul do centro",
+"Lo esencial del casco histórico y el cerro si tenés una sola jornada. Tocá cada parada para ver el detalle.": "O essencial do centro histórico e do morro se você tiver só um dia. Toque em cada parada para ver o detalhe.",
+"Ciudad, cerro y una excursión a la Quebrada de las Conchas. Tocá cada parada para ver el detalle.": "A cidade, o morro e uma excursão à Quebrada de las Conchas. Toque em cada parada para ver o detalhe.",
+"Planes con techo, animales de museo y juegos. Tocá cada parada para ver el detalle.": "Planos cobertos, animais de museu e jogos. Toque em cada parada para ver o detalhe."
 });

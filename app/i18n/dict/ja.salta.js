@@ -574,5 +574,13 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Autódromo de la ciudad, al pie del cerro.": "丘のふもとにある市のサーキット。",
 "Fijate si hay carreras en el calendario.": "カレンダーにレースがあるか確認しましょう。",
 "Anfiteatro del parque donde hay espectáculos al aire libre.": "公園内の円形劇場で、野外ショーが行われます。",
-"En verano suele haber eventos al aire libre.": "夏には野外イベントが開かれることが多いです。"
+"En verano suele haber eventos al aire libre.": "夏には野外イベントが開かれることが多いです。",
+"Peñas y bares": "ペーニャとバー",
+"Plaza 9 de Julio, Centro histórico": "7月9日広場、歴史地区",
+"Álvarez de Arenales 1033": "Álvarez de Arenales 1033",
+"Santiago del Estero, Centro": "サンティアゴ・デル・エステロ通り、中心部",
+"A unos 5 km al sur del centro": "中心部から南へ約5km",
+"Lo esencial del casco histórico y el cerro si tenés una sola jornada. Tocá cada parada para ver el detalle.": "1日しかない場合の、歴史地区と丘の見どころ。各スポットをタップすると詳細が表示されます。",
+"Ciudad, cerro y una excursión a la Quebrada de las Conchas. Tocá cada parada para ver el detalle.": "市街地、丘、そしてケブラーダ・デ・ラス・コンチャスへの小旅行。各スポットをタップすると詳細が表示されます。",
+"Planes con techo, animales de museo y juegos. Tocá cada parada para ver el detalle.": "屋内で楽しめるプラン、博物館の動物、遊び。各スポットをタップすると詳細が表示されます。"
 });

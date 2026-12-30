@@ -533,6 +533,5 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Aeropuerto, terminal y Parque": "机场、客运站和公园",
 "A unos 20 km del Centro": "距市中心约20公里",
 "Los dos lados de las Cataratas y la selva, a buen ritmo. Tocá cada parada para ver el detalle.": "瀑布两岸和丛林,节奏紧凑。点击每一站查看详情。",
-"Paseos de la ciudad sin pagar entrada. Tocá cada parada para ver el detalle.": "无需门票的城市游览。点击每一站查看详情。",
 "Planes cortos con animales, plantas y techo. Tocá cada parada para ver el detalle.": "有动物、植物和遮蔽的短途安排。点击每一站查看详情。"
 });

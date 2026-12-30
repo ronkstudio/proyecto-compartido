@@ -574,5 +574,13 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Autódromo de la ciudad, al pie del cerro.": "位于山脚下的城市赛车场。",
 "Fijate si hay carreras en el calendario.": "请查看日程中是否有比赛。",
 "Anfiteatro del parque donde hay espectáculos al aire libre.": "公园里的露天剧场,上演户外演出。",
-"En verano suele haber eventos al aire libre.": "夏季通常有户外活动。"
+"En verano suele haber eventos al aire libre.": "夏季通常有户外活动。",
+"Peñas y bares": "民谣屋与酒吧",
+"Plaza 9 de Julio, Centro histórico": "七月九日广场，历史中心",
+"Álvarez de Arenales 1033": "Álvarez de Arenales 1033",
+"Santiago del Estero, Centro": "圣地亚哥-德尔埃斯特罗街，市中心",
+"A unos 5 km al sur del centro": "位于市中心以南约5公里",
+"Lo esencial del casco histórico y el cerro si tenés una sola jornada. Tocá cada parada para ver el detalle.": "如果只有一天，游览历史中心和山丘的精华。点击每一站查看详情。",
+"Ciudad, cerro y una excursión a la Quebrada de las Conchas. Tocá cada parada para ver el detalle.": "城市、山丘，以及前往孔查斯峡谷的一日游。点击每一站查看详情。",
+"Planes con techo, animales de museo y juegos. Tocá cada parada para ver el detalle.": "室内活动、博物馆里的动物和游戏。点击每一站查看详情。"
 });

@@ -533,6 +533,5 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Aeropuerto, terminal y Parque": "Aeroporto, rodoviária e Parque",
 "A unos 20 km del Centro": "A uns 20 km do Centro",
 "Los dos lados de las Cataratas y la selva, a buen ritmo. Tocá cada parada para ver el detalle.": "Os dois lados das Cataratas e a selva, em bom ritmo. Toque em cada parada para ver os detalhes.",
-"Paseos de la ciudad sin pagar entrada. Tocá cada parada para ver el detalle.": "Passeios pela cidade sem pagar ingresso. Toque em cada parada para ver os detalhes.",
 "Planes cortos con animales, plantas y techo. Tocá cada parada para ver el detalle.": "Programas curtos com animais, plantas e cobertura. Toque em cada parada para ver os detalhes."
 });
