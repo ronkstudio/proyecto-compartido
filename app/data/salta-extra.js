@@ -138,5 +138,25 @@ window.CITY_EXTRA.salta = {
     "Terminales": [["Aeropuerto Martín Miguel de Güemes", -24.8599, -65.48], ["Terminal de Ómnibus de Salta", -24.79545, -65.39861]]
   },
   photos: {
+    "plaza-9-de-julio": "a/a9/Salta_-_Plaza_9_de_Julio.jpg",
+    "catedral-basilica-de-salta": "8/8e/Catedral_de_Salta_1.jpg",
+    "cabildo-de-salta-y-museo-historico-del-norte": "2/23/Salta-Cabildo1.jpg",
+    "iglesia-san-francisco": "6/67/Salta_-_Convento_de_San_Francisco_-_Nocturno.jpg",
+    "convento-san-bernardo": "c/c1/Convento_de_San_Bernardo.jpeg",
+    "iglesia-nuestra-senora-de-la-candelaria-de-la-vina": "7/75/Iglesia_La_Viña,_provincia_de_Salta._Argentina.jpg",
+    "monumento-a-guemes": "a/ae/Monumento_a_güemes.JPG",
+    "museo-de-arqueologia-de-alta-montana-maam": "4/40/Salta_-_Museo_de_Arqueología_de_Alta_Montaña.jpg",
+    "museo-de-bellas-artes": "2/2c/Museo_de_bellas_artes_de_Salta.jpg",
+    "museo-de-arte-contemporaneo": "8/86/Museo_de_Arte_Contemporáneo(MAC),_Ciudad_de_Salta..jpg",
+    "museo-pajarito-velarde": "5/5f/SaltaVelardeMuseum.jpg",
+    "museo-de-la-ciudad-casa-de-hernandez": "2/25/Muse_Casa_de_Hernandez.JPG",
+    "museo-casa-de-uriburu": "f/f5/Casa_de_los_Uriburu_I.jpg",
+    "cafayate-museo-de-la-vid-y-el-vino": "f/fa/Museo_de_la_vid_y_el_vino_de_Salta.jpg",
+    "tastil": "3/3a/RUINAS_DE_TASTIL.JPG",
+    "cerro-de-los-siete-colores-purmamarca": "0/0a/Cerro_de_los_siete_colores.jpg",
+    "estadio-el-gigante-del-norte": "c/c5/Estadio_gigante_del_norte_2011.jpg",
+    "teatro-provincial": "0/06/Teatro_de_Salta.jpg",
+    "centro-cultural-america": "4/43/Salta_-_America_Cultural_Center_01.jpg",
+    "estadio-padre-ernesto-martearena": "9/92/Estadio_Padre_Ernestro_Martearena_de_Salta.jpg",
   }
 };
