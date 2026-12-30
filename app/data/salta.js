@@ -41,7 +41,44 @@ window.CITY_DATA.salta = {
   ],
 
   /* Planes armados. Cada paso nombra un lugar de data/salta-lugares.js ("ref" = nombre exacto). Se completan al armar los lugares. */
-  itineraries: [],
+  itineraries: [
+    { id: "1-dia", name: "Salta en 1 día", icon: "⚡", desc: "Lo esencial del casco histórico y el cerro si tenés una sola jornada.", steps: [
+      { when: "Mañana", ref: "Plaza 9 de Julio", note: "Empezá por la plaza, con la catedral y el Cabildo alrededor." },
+      { when: "Mañana", ref: "Catedral Basílica de Salta" },
+      { when: "Mañana", ref: "Cabildo de Salta y Museo Histórico del Norte" },
+      { when: "Mediodía", ref: "La Posta", note: "Empanadas salteñas o locro para el almuerzo." },
+      { when: "Tarde", ref: "Museo de Arqueología de Alta Montaña (MAAM)" },
+      { when: "Tarde", ref: "Teleférico Salta (estación Parque San Martín)", note: "Subí al cerro con luz de tarde." },
+      { when: "Atardecer", ref: "Mirador Cerro San Bernardo" },
+      { when: "De noche", ref: "Boliche Balderrama", note: "Cena regional y música en la zona de peñas." }
+    ] },
+    { id: "3-dias", name: "3 días clásicos", icon: "🗓️", desc: "Ciudad, cerro y una excursión a la Quebrada de las Conchas.", steps: [
+      { when: "Día 1 · mañana", ref: "Plaza 9 de Julio" },
+      { when: "Día 1 · mañana", ref: "Iglesia San Francisco" },
+      { when: "Día 1 · tarde", ref: "Museo de Arqueología de Alta Montaña (MAAM)" },
+      { when: "Día 1 · noche", ref: "Boliche Balderrama" },
+      { when: "Día 2 · mañana", ref: "Quebrada de las Conchas", note: "Excursión de día completo: llevá agua y protector solar." },
+      { when: "Día 2 · mañana", ref: "Garganta del Diablo" },
+      { when: "Día 2 · tarde", ref: "Bodega El Esteco", note: "Reservá la visita con anticipación." },
+      { when: "Día 3 · mañana", ref: "Cerro San Bernardo", note: "Subí en teleférico y bajá caminando." },
+      { when: "Día 3 · tarde", ref: "Feria Balcarce" },
+      { when: "Día 3 · noche", ref: "Peña Turística" }
+    ] },
+    { id: "gratis", name: "Salta gratis", icon: "💸", desc: "Paseos de la ciudad sin pagar entrada.", steps: [
+      { when: "Mañana", ref: "Plaza 9 de Julio" },
+      { when: "Mañana", ref: "Catedral Basílica de Salta" },
+      { when: "Mediodía", ref: "Iglesia San Francisco" },
+      { when: "Tarde", ref: "Parque San Martín" },
+      { when: "Tarde", ref: "Cerro San Bernardo", note: "Se sube a pie por los escalones; llevá agua." },
+      { when: "Atardecer", ref: "Mirador Cerro San Bernardo" }
+    ] },
+    { id: "chicos", name: "Con chicos o con lluvia", icon: "🧒", desc: "Planes con techo, animales de museo y juegos.", steps: [
+      { when: "Mañana", ref: "Museo de Ciencias Naturales" },
+      { when: "Mediodía", ref: "Parque Infantil Municipal" },
+      { when: "Tarde", ref: "Teleférico Salta (estación Parque San Martín)" },
+      { when: "Tarde", ref: "Alto NOA Shopping", note: "Para los días de lluvia: cine y patio de comidas." }
+    ] }
+  ],
 
   /* ───────────── TRANSPORTE ───────────── */
   subte: [

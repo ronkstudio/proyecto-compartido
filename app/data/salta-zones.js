@@ -1,6 +1,6 @@
-/* Zonas de Salta para el mapa (tarjeta #442): puntos de ayuda, canales a distancia y búsquedas "cerca mío".
+/* Zonas de Salta para el mapa (tarjeta #484): puntos de ayuda, canales a distancia y búsquedas "cerca mío".
 
-   POLICÍA, HOSPITAL, AEROPUERTO E INFORMACIÓN: ubicaciones de OpenStreetMap del 29/12/2026 (nombres y calles tal como figuran ahí).
+   POLICÍA, HOSPITAL, AEROPUERTO E INFORMACIÓN: ubicaciones de OpenStreetMap del 30/12/2026 (nombres y calles tal como figuran ahí).
    Los consulados y embajadas están en Buenos Aires y van como puntos lejanos; el canal de búsqueda abre el mapa. */
 window.CITY_ZONES = window.CITY_ZONES || {};
 window.CITY_ZONES.salta = {
@@ -16,22 +16,36 @@ window.CITY_ZONES.salta = {
     transporte: { name: "Aeropuerto y terminales", icon: "🚉", color: "#5f3dc4" }
   },
   help: [
-    { id: "i-oficina", type: "info", name: "Oficina de Turismo", address: "Avenida Maipú, frente al muelle, Centro", ll: [-54.80760, -68.30367],
+    { id: "i-oficina", type: "info", name: "Oficina de Turismo", address: "Caseros 711, Centro histórico", ll: [-24.78973, -65.41272],
       note: "Oficina de información para viajeros, con mapas y consejos sobre excursiones." },
-    { id: "i-parque", type: "info", name: "Informes del Parque Nacional", address: "Entrada del Parque Nacional, Ruta 3", ll: [-54.83475, -68.44671], far: true,
-      note: "Punto de información en la entrada del parque: preguntá por el estado de los senderos." },
-    { id: "p-provincia", type: "policia", name: "Policía de la Provincia", address: "Gobernador Deloqui 492, Centro", ll: [-54.80573, -68.30520],
-      note: "Para denunciar un robo o una pérdida, en el Centro. Para una urgencia llamá al 911." },
-    { id: "p-federal", type: "policia", name: "Policía Federal Argentina", address: "Gobernador Deloqui 1101", ll: [-54.80763, -68.31405],
-      note: "Delegación de la Policía Federal en la ciudad." },
-    { id: "p-gendarmeria", type: "policia", name: "Gendarmería Nacional", address: "Patagonia 66", ll: [-54.80976, -68.31717],
-      note: "Fuerza nacional de seguridad, cerca de la costa." },
-    { id: "p-comisaria4", type: "policia", name: "Comisaría N° 4", address: "Los Ñires 2265, zona oeste", ll: [-54.83069, -68.35387], far: true,
+    { id: "i-plaza", type: "info", name: "Información turística de la plaza", address: "Plaza 9 de Julio, Centro histórico", ll: [-24.79095, -65.40969],
+      note: "Punto de información para viajeros cerca de la plaza principal." },
+    { id: "i-cerro", type: "info", name: "Informes del cerro San Bernardo", address: "Cerro San Bernardo", ll: [-24.78915, -65.39228],
+      note: "Punto de información en el cerro: mapas y consejos para subir." },
+    { id: "p-primera", type: "policia", name: "Comisaría Primera", address: "Güemes 295, Centro", ll: [-24.78668, -65.40843],
+      note: "Para denunciar un robo o una pérdida, en el centro. Para una urgencia llamá al 911." },
+    { id: "p-cuarta", type: "policia", name: "Comisaría 4.ª", address: "Pompilio Guzmán, zona sur", ll: [-24.81685, -65.37798], far: true,
+      note: "Comisaría de la zona sur de la ciudad." },
+    { id: "p-cinco", type: "policia", name: "Comisaría 5.ª", address: "Rivadavia, zona oeste", ll: [-24.78103, -65.42729],
       note: "Comisaría de la zona oeste de la ciudad." },
-    { id: "h-regional", type: "salud", name: "Hospital Regional Salta", address: "12 de Octubre 65", ll: [-54.81363, -68.32318],
+    { id: "p-cerro", type: "policia", name: "Policía del cerro San Bernardo", address: "Cerro San Bernardo", ll: [-24.79332, -65.39853],
+      note: "Puesto policial al pie del cerro." },
+    { id: "h-milagro", type: "salud", name: "Hospital Señor del Milagro", address: "Av. Sarmiento 557", ll: [-24.78268, -65.41611],
       note: "Hospital público con guardia. Para una ambulancia llamá al 107." },
-    { id: "h-sanjorge", type: "salud", name: "Sanatorio San Jorge", address: "Zona oeste, cerca del hospital", ll: [-54.81539, -68.32583], aprox: true,
-      note: "Sanatorio privado. Dirección según la ubicación en el mapa." },
+    { id: "h-santaclara", type: "salud", name: "Clínica Santa Clara de Asís", address: "Centro", ll: [-24.79185, -65.41595],
+      note: "Clínica privada cerca del centro." },
+    { id: "h-merced", type: "salud", name: "Clínica de la Merced", address: "Centro", ll: [-24.79086, -65.41337],
+      note: "Clínica privada en el centro." },
+    { id: "h-pediatrica", type: "salud", name: "Emergencia Pediátrica", address: "Álvarez de Arenales 1033", ll: [-24.7714, -65.41559],
+      note: "Atención de emergencias para chicos." },
+    { id: "cons-it-salta", type: "consul", name: "Italia · Viceconsulado en Salta", address: "Santiago del Estero, Centro", ll: [-24.78522, -65.40879],
+      note: "Trámites y ayuda consular." },
+    { id: "cons-de-salta", type: "consul", name: "Alemania · Cónsul honorario en Salta", address: "Rivadavia 828", ll: [-24.78216, -65.41348],
+      note: "Trámites y ayuda consular." },
+    { id: "t-terminal", type: "transporte", name: "Terminal de Ómnibus de Salta", address: "Junto al parque San Martín", ll: [-24.79545, -65.39861],
+      note: "De acá salen los buses a Cafayate, Cachi, Jujuy y otras ciudades." },
+    { id: "t-aero", type: "transporte", name: "Aeropuerto Martín Miguel de Güemes (SLA)", address: "A unos 5 km al sur del centro", ll: [-24.85990, -65.48000], far: true,
+      note: "El aeropuerto de la ciudad: hay taxis y remises al centro." },
     { id: "cons-br", type: "consul", name: "Brasil · Embajada en Buenos Aires", address: "Cerrito 1350, Retiro, Buenos Aires", ll: [-34.59225, -58.38300], far: true,
       note: "Está en Buenos Aires: se llega en avión. Ayuda a sus ciudadanos: pasaportes y documentos." },
     { id: "cons-cl", type: "consul", name: "Chile · Consulado General en Buenos Aires", address: "Av. Pres. Roque Sáenz Peña 547, 2.º piso, Centro, Buenos Aires", ll: [-34.60741, -58.3743], far: true,
@@ -49,11 +63,7 @@ window.CITY_ZONES.salta = {
     { id: "cons-uy", type: "consul", name: "Uruguay · Embajada en Buenos Aires", address: "Arenales 1392, Retiro, Buenos Aires", ll: [-34.59469, -58.38718], far: true,
       note: "Está en Buenos Aires: se llega en avión. Ayuda a sus ciudadanos: pasaportes y documentos." },
     { id: "cons-us", type: "consul", name: "Estados Unidos · Embajada en Buenos Aires", address: "Av. Colombia 4300, Palermo, Buenos Aires", ll: [-34.57666, -58.41877], far: true,
-      note: "Está en Buenos Aires: se llega en avión. Ayuda a sus ciudadanos: pasaportes y documentos." },
-    { id: "t-ush", type: "transporte", name: "Aeropuerto Malvinas Argentinas (USH)", address: "Península del aeropuerto, a pocos kilómetros del Centro", ll: [-54.84166, -68.29584], far: true,
-      note: "El aeropuerto de la ciudad: hay taxis, remises y minibuses al Centro." },
-    { id: "t-muelle", type: "transporte", name: "Muelle Turístico", address: "Avenida Maipú, Centro", ll: [-54.80792, -68.30213],
-      note: "De acá salen las navegaciones por el Canal Beagle y los cruceros." }
+      note: "Está en Buenos Aires: se llega en avión. Ayuda a sus ciudadanos: pasaportes y documentos." }
   ],
   /* Canales a distancia y búsquedas rápidas "cerca mío" (abren Google Maps). */
   channels: [
