@@ -726,5 +726,15 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Parque público de barrio al norte del centro, con zonas de juegos y caminos con vista.": "中心部の北にある地元の公園で、遊び場や見晴らしのよい小道があります。",
 "Es un parque de vecinos, tranquilo y sin turistas.": "地元の人たちの公園で、静かで観光客もいません。",
 "Museo universitario con piezas anatómicas y una colección histórica de ciencias médicas.": "大学の博物館で、解剖学の標本や医学の歴史的コレクションがあります。",
-"Es una visita para curiosos; no es apta para impresionables.": "好奇心のある人向けの見学で、刺激に敏感な人にはおすすめできません。"
+"Es una visita para curiosos; no es apta para impresionables.": "好奇心のある人向けの見学で、刺激に敏感な人にはおすすめできません。",
+"Pizza y bares": "ピザとバー",
+"Línea 6 del metro": "地下鉄6号線",
+"Zona de Santa Chiara y Spaccanapoli": "サンタ・キアラとスパッカナポリ周辺",
+"Zona de Toledo": "トレド通り周辺",
+"Zona de la estación Centrale": "中央駅周辺",
+"Zona del Vomero": "ヴォメロ地区周辺",
+"Puerto de Nápoles": "ナポリ港",
+"Capodichino, unos cinco kilómetros al norte del centro": "カポディキーノ、中心部の北約5キロ",
+"Centro histórico, Pompeya y la bahía, a buen ritmo. Tocá cada parada para ver el detalle.": "歴史地区、ポンペイ、湾を軽快に巡ります。各スポットをタップすると詳細が見られます。",
+"Planes bajo techo o con juegos para las horas difíciles. Tocá cada parada para ver el detalle.": "大変な時間帯向けの屋内プランや遊べるプラン。各スポットをタップすると詳細が見られます。"
 });

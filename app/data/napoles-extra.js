@@ -157,7 +157,6 @@ window.CITY_EXTRA.napoles = {
     "castel-nuovo-maschio-angioino": "e/e7/Naples-Castel_Nuovo.jpg",
     "castel-dell-ovo": "a/a3/Castel_dell'_Ovo.jpg",
     "castel-sant-elmo": "9/93/Napoli_s_Elmo_da_Castel_dell'Ovo_1040688.JPG",
-    "real-teatro-de-san-carlos": "1/1f/Teatro_de_San_Carlos,_Nápoles,_Italia,_2023-03-25,_DD_184-186_HDR.jpg",
     "castel-capuano": "0/01/Napoli_-_Castel_Capuano.jpg",
     "porta-capuana": "2/20/Porta_Capuana_2025.jpg",
     "palazzo-zevallos-stigliano": "9/91/Napoli_-_Palazzo_Colonna_di_Stigliano.jpg",

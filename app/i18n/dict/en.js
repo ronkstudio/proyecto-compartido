@@ -4735,6 +4735,7 @@ window.I18N_FULL = {
 "Paseo de la Castellana 16, 28046": "Paseo de la Castellana 16, 28046",
 "Paseo del Pintor Rosales 32, 28008": "Paseo del Pintor Rosales 32, 28008",
 "Paseo del Pintor Rosales 30, 28008": "Paseo del Pintor Rosales 30, 28008",
+"Paseos, plazas y edificios sin pagar entrada. Tocá cada parada para ver el detalle.": "Walks, squares and buildings with no entrance fee. Tap each stop to see the details.",
 "La Plata": "La Plata",
 "Nápoles": "Naples",
 "Roma": "Rome",

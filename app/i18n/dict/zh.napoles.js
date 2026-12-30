@@ -726,5 +726,15 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Parque público de barrio al norte del centro, con zonas de juegos y caminos con vista.": "市中心以北的社区公园，有游乐区和景色不错的小路。",
 "Es un parque de vecinos, tranquilo y sin turistas.": "这是居民常去的公园，安静，也没有游客。",
 "Museo universitario con piezas anatómicas y una colección histórica de ciencias médicas.": "大学博物馆，藏有人体解剖标本和医学科学的历史藏品。",
-"Es una visita para curiosos; no es apta para impresionables.": "适合好奇心强的人参观，不适合胆小或容易受惊的人。"
+"Es una visita para curiosos; no es apta para impresionables.": "适合好奇心强的人参观，不适合胆小或容易受惊的人。",
+"Pizza y bares": "比萨与酒吧",
+"Línea 6 del metro": "地铁6号线",
+"Zona de Santa Chiara y Spaccanapoli": "圣基亚拉和斯帕卡那波利一带",
+"Zona de Toledo": "托莱多街一带",
+"Zona de la estación Centrale": "中央火车站一带",
+"Zona del Vomero": "沃梅罗区一带",
+"Puerto de Nápoles": "那不勒斯港",
+"Capodichino, unos cinco kilómetros al norte del centro": "卡波迪基诺，位于市中心以北约五公里",
+"Centro histórico, Pompeya y la bahía, a buen ritmo. Tocá cada parada para ver el detalle.": "历史中心、庞贝和海湾，节奏适中。点击每一站查看详情。",
+"Planes bajo techo o con juegos para las horas difíciles. Tocá cada parada para ver el detalle.": "适合艰难时段的室内活动或游乐安排。点击每一站查看详情。"
 });

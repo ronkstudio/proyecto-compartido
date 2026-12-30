@@ -677,7 +677,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "A unos diez kilómetros al noreste del centro": "About ten kilometers northeast of the center",
 "Tinto de verano": "Tinto de verano",
 "Palacios, Triana y flamenco, a buen ritmo. Tocá cada parada para ver el detalle.": "Palaces, Triana and flamenco, at a good pace. Tap each stop to see the details.",
-"Paseos, plazas y edificios sin pagar entrada. Tocá cada parada para ver el detalle.": "Walks, squares and buildings with no entrance fee. Tap each stop to see the details.",
 "Planes con sombra, juegos y techo para las horas fuertes. Tocá cada parada para ver el detalle.": "Plans with shade, games and a roof for the hottest hours. Tap each stop to see the details.",
 "Puerta de Jerez": "Puerta de Jerez",
 "Plaza de Cuba": "Plaza de Cuba"

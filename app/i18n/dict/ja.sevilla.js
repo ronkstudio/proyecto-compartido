@@ -677,7 +677,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "A unos diez kilómetros al noreste del centro": "中心部から北東へ約10キロ",
 "Tinto de verano": "ティント・デ・ベラーノ",
 "Palacios, Triana y flamenco, a buen ritmo. Tocá cada parada para ver el detalle.": "宮殿、トリアナ、フラメンコをほどよいペースで。各スポットをタップすると詳細が見られます。",
-"Paseos, plazas y edificios sin pagar entrada. Tocá cada parada para ver el detalle.": "入場料なしで歩いて楽しめる散策、広場、建物。各スポットをタップすると詳細が見られます。",
 "Planes con sombra, juegos y techo para las horas fuertes. Tocá cada parada para ver el detalle.": "日陰、遊び場、屋根のあるプランで、暑い時間帯も安心。各スポットをタップすると詳細が見られます。",
 "Puerta de Jerez": "Puerta de Jerez",
 "Plaza de Cuba": "Plaza de Cuba"

@@ -677,7 +677,6 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "A unos diez kilómetros al noreste del centro": "位于市中心东北约十公里处",
 "Tinto de verano": "夏日红酒 (Tinto de verano)",
 "Palacios, Triana y flamenco, a buen ritmo. Tocá cada parada para ver el detalle.": "宫殿、特里亚纳和弗拉门戈，节奏适中。点按每一站查看详情。",
-"Paseos, plazas y edificios sin pagar entrada. Tocá cada parada para ver el detalle.": "无需门票的漫步、广场和建筑。点按每一站查看详情。",
 "Planes con sombra, juegos y techo para las horas fuertes. Tocá cada parada para ver el detalle.": "有树荫、游乐设施和遮顶的安排，适合最热的时段。点按每一站查看详情。",
 "Puerta de Jerez": "Puerta de Jerez",
 "Plaza de Cuba": "Plaza de Cuba"

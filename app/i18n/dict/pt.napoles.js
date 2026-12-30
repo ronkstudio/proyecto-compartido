@@ -726,5 +726,15 @@ Object.assign(window.I18N_FULL = window.I18N_FULL || {}, {
 "Parque público de barrio al norte del centro, con zonas de juegos y caminos con vista.": "Parque público de bairro ao norte do centro, com áreas de recreio e caminhos com vista.",
 "Es un parque de vecinos, tranquilo y sin turistas.": "É um parque de moradores, tranquilo e sem turistas.",
 "Museo universitario con piezas anatómicas y una colección histórica de ciencias médicas.": "Museu universitário com peças anatômicas e uma coleção histórica de ciências médicas.",
-"Es una visita para curiosos; no es apta para impresionables.": "É uma visita para curiosos; não é indicada para pessoas impressionáveis."
+"Es una visita para curiosos; no es apta para impresionables.": "É uma visita para curiosos; não é indicada para pessoas impressionáveis.",
+"Pizza y bares": "Pizza e bares",
+"Línea 6 del metro": "Linha 6 do metrô",
+"Zona de Santa Chiara y Spaccanapoli": "Zona de Santa Chiara e Spaccanapoli",
+"Zona de Toledo": "Zona de Toledo",
+"Zona de la estación Centrale": "Zona da estação Centrale",
+"Zona del Vomero": "Zona do Vomero",
+"Puerto de Nápoles": "Porto de Nápoles",
+"Capodichino, unos cinco kilómetros al norte del centro": "Capodichino, a uns cinco quilômetros ao norte do centro",
+"Centro histórico, Pompeya y la bahía, a buen ritmo. Tocá cada parada para ver el detalle.": "Centro histórico, Pompeia e a baía, em bom ritmo. Toque em cada parada para ver o detalhe.",
+"Planes bajo techo o con juegos para las horas difíciles. Tocá cada parada para ver el detalle.": "Planos cobertos ou com brincadeiras para as horas difíceis. Toque em cada parada para ver o detalhe."
 });
