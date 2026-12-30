@@ -2193,3 +2193,43 @@
   }
 }
 :root[data-ciudad="napoles"] { font-synthesis: none; }
+
+/* Salta (tarjeta #484): rosa colonial de la Catedral, terracota de los cerros y azul del cielo andino. Letra Bitter. */
+:root[data-ciudad="salta"] {
+  --accent: #a83a2e;
+  --accent-ink: #ffffff;
+  --bg: #faf5f1;
+  --brand: #3a1a20;
+  --hero-bg: linear-gradient(175deg, #241a36 0%, #4e2a48 40%, #7e3447 72%, #a04a3c 100%);
+  --hero-glow: radial-gradient(circle, rgba(255, 224, 180, .55), rgba(255, 224, 180, 0) 66%);
+  --hero-motif: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 40 40' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M0 20L10 8L20 20L30 8L40 20'/%3E%3Cpath d='M0 38L10 26L20 38L30 26L40 38'/%3E%3C/svg%3E");
+  --hero-motif-op: .12;
+  --hero-motif-size: 40px 40px;
+  --hero-shadow: rgba(58, 26, 32, .3);
+  --ink: #2a1a1c;
+  --ink-2: #594248;
+  --ink-3: #7a6168;
+  --line: #e8dad4;
+  --radius: 10px;
+  --serif: "Bitter", Georgia, serif;
+  --shadow: 0 6px 18px rgba(58, 26, 32, .13);
+  --sun: #8a4b1c;
+  --sun-ink: #fbeede;
+  --surface: #ffffff;
+  --surface-2: #f3e9e3;
+}
+@media (prefers-color-scheme: dark) {
+  :root[data-ciudad="salta"] {
+    --accent: #f09a88;
+    --accent-ink: #2e0d08;
+    --bg: #1a1114;
+    --brand: #120a0d;
+    --ink: #f5ebe6;
+    --ink-2: #d4bfb8;
+    --ink-3: #ac9690;
+    --line: #382429;
+    --surface: #24171b;
+    --surface-2: #2f1f24;
+  }
+}
+:root[data-ciudad="salta"] { font-synthesis: none; }
