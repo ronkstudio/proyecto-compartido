@@ -159,3 +159,43 @@ monoprix-rue-de-rennes	2026-12-30	sin confirmar	OSM
 le-marche-d-a-cote	2026-12-30	sin confirmar	OSM (sin resultado cerca)
 g20-rue-reaumur	2026-12-30	sin confirmar	OSM (sin resultado cerca)
 biocoop-rue-de-turbigo	2026-12-30	cambió	https://nominatim.openstreetmap.org/ (15 Rue de Turbigo está en el 2.º distrito, Bonne-Nouvelle; barrio corregido de Le Marais a Louvre y Palais-Royal)
+naturalia-rue-du-faubourg-montmartre	2027-01-01	sin confirmar	OSM (Naturalia en el punto); naturalia.fr sin ficha del local
+auchan-supermarche	2027-01-01	sin confirmar	OSM (Auchan Supermarché en el punto); auchan.fr sin ficha del local
+hermes-faubourg-saint-honore	2027-01-01	sin confirmar	OSM; hermes.com/fr/fr/ abre pero no da la tienda (su página de tiendas da 403)
+chanel-avenue-montaigne	2027-01-01	sin confirmar	OSM; chanel.com/fr/ abre pero no da la boutique
+louis-vuitton-champs-elysees	2027-01-01	sin confirmar	OSM; fr.louisvuitton.com da 403
+lanvin-faubourg-saint-honore	2027-01-01	sin confirmar	OSM; lanvin.com/en-us/stores abre pero no lista la boutique
+generator-paris	2027-01-01	sigue	https://staygenerator.com/hostels/paris
+st-christopher-s-inn-canal	2027-01-01	sin confirmar	stchristophers.co.uk da 503; OSM falló
+mije-fourcy	2027-01-01	sigue	https://www.mije.com/en/
+les-piaules	2027-01-01	sin confirmar	lespiaules.com da 522; OSM sin el nombre
+citizenm-paris-gare-de-lyon	2027-01-01	sin confirmar	OSM (CitizenM en el punto); la web redirige a la marca y no da el hotel
+novotel-paris-centre-tour-eiffel	2027-01-01	sin confirmar	OSM; la web de Accor da 403/404
+ibis-paris-tour-eiffel-cambronne	2027-01-01	sin confirmar	OSM sin el nombre; la web de Accor da 403
+mama-shelter-paris-east	2027-01-01	sigue	https://mamashelter.com/paris-east/
+hotel-des-grands-boulevards	2027-01-01	sin confirmar	OSM (Hôtel des Grands Boulevards en el punto); su web da 503
+hotel-henriette	2027-01-01	sin confirmar	OSM (Hôtel Henriette Rive Gauche); https://www.hotelhenriette.com/ abre pero sin fechas
+hotel-fabric	2027-01-01	sigue	https://www.hotelfabric.com/
+le-pavillon-de-la-reine	2027-01-01	sin confirmar	https://www.pavillon-de-la-reine.com/ abre pero sin fechas recientes
+le-meurice	2027-01-01	sin confirmar	OSM; la web de Dorchester Collection da 403
+ritz-paris	2027-01-01	sin confirmar	OSM; ritzparis.com da 403
+hotel-plaza-athenee	2027-01-01	sin confirmar	OSM sin el nombre; la web de Dorchester Collection da 403
+four-seasons-hotel-george-v	2027-01-01	sigue	https://www.fourseasons.com/paris/
+cheval-blanc-paris	2027-01-01	sin confirmar	OSM (Cheval Blanc); https://www.chevalblanc.com/fr/maison/paris/ abre pero sin fechas
+hotel-le-lavoisier	2027-01-01	sin confirmar	https://lelavoisier.com/ abre pero sin fechas; OSM falló
+parc-des-princes	2027-01-01	sigue	https://www.psg.fr/en
+stade-de-france	2027-01-01	sigue	https://www.stadefrance.com/fr
+estadio-roland-garros	2027-01-01	sigue	https://www.rolandgarros.com/fr-fr
+accor-arena	2027-01-01	sigue	https://www.accorarena.com/fr/programmation
+bosque-de-boulogne	2027-01-01	sigue	https://www.paris.fr/lieux/bois-de-boulogne-2779
+bosque-de-vincennes	2027-01-01	sigue	https://www.paris.fr/lieux/bois-de-vincennes-6598
+canal-de-l-ourcq	2027-01-01	sin confirmar	OSM (Canal de l'Ourcq); no se encontró ficha oficial que abra
+parque-montsouris	2027-01-01	sigue	https://www.paris.fr/lieux/parc-montsouris-1810
+piscina-josephine-baker	2027-01-01	sin confirmar	https://www.timeout.fr/paris/actualites/liconique-piscine-flottante-josephine-baker-va-definitivement-fermer-ses-portes-040926 https://www.pariszigzag.fr/paris-au-quotidien/actualites-paris/piscine-josephine-baker-fermeture/ https://www.paris.fr/lieux/piscines/tous-les-horaires
+piscina-pontoise	2027-01-01	sigue	https://www.paris.fr/lieux/espace-sportif-pontoise-2918
+piscina-molitor	2027-01-01	sigue	https://www.molitorparis.com/en/
+piscina-georges-vallerey	2027-01-01	sigue	https://www.paris.fr/lieux/piscine-georges-vallerey-2949
+aquaboulevard	2027-01-01	sigue	https://aquaboulevard.fr/
+palacio-de-versalles	2027-01-01	sigue	https://www.chateauversailles.fr/
+castillo-de-fontainebleau	2027-01-01	sigue	https://www.chateaudefontainebleau.fr/
+castillo-de-chantilly	2027-01-01	sin confirmar	domainedechantilly.com da 503; OSM sin resultado
