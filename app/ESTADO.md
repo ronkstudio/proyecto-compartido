@@ -8,6 +8,7 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 
 ## Últimos cambios
 
+- 1/1 · #493 · Revisión de París y Berlín: 80 lugares revisados, 0 cambiados, 0 sacados (44 siguen abiertos, 36 quedan sin confirmar porque su web no abrió o no da el dato; la Piscina Joséphine Baker tiene el cierre anunciado pero ninguna fuente dice que ya cerró, queda sin confirmar); se sacó el destacado vencido del Mercado de Navidad de Berlín. Los 2 destacados de París vencen el 4/1 y hay que sacarlos en la próxima.
 - 30/12 · #490 · Ciudad nueva: El Calafate (219 lugares, 4 planes, 8 idiomas, tema azul glaciar con la pared del Perito Moreno y 3 fotos). Faltan fotos de la mayoría y revisar los niveles de precio (#260).
 - 30/12 · #484 · Ciudad nueva: Salta (225 lugares, 4 planes, 8 idiomas, tema rosa colonial y terracota con el teleférico al cerro San Bernardo y 20 fotos). Faltan fotos de la mayoría y revisar los niveles de precio (#260).
 - 30/12 · #481 · Revisión de París y Berlín: 80 lugares revisados, 1 cambiado (Biocoop de Rue de Turbigo, barrio corregido), 0 sacados (43 siguen abiertos, 36 quedan sin confirmar porque su web no abrió o no tiene fechas). Los destacados de Navidad vencen el 31/12 (Berlín) y el 4/1 (París).
@@ -17,7 +18,6 @@ Este archivo se mantiene corto a propósito, porque se lee al empezar cada tarea
 - 29/12 · #464 · Escapadas cerca tuyo: desde Inicio o el globo, elegís de dónde salís (o usás tu ubicación, que no se guarda) y la guía muestra las ciudades y escapadas de todas las ciudades a menos de 300 km, en medio día, día completo y fin de semana, con tiempo aproximado. El índice (`data/escapadas.js`) se arma solo al publicar.
 - 29/12 · #465 · Mini curso de idioma (Info → Info práctica): 6 lecciones cortas (saludar, bar, moverse, números, compras, emergencias) más las frases de la ciudad, con pronunciación, audio con la voz del teléfono y un juego para practicar. 20 idiomas en `data/curso/`; el progreso queda en el celular.
 - 29/12 · #442 · Ciudad nueva: Ushuaia (207 lugares, 4 planes, 8 idiomas, tema azul del Canal Beagle y 7 fotos). Faltan fotos de la mayoría y lugares en varios niveles de precio (#260).
-- 29/12 · #458 · Viajes de varias ciudades: 12 recorridos armados (Argentina, Río de la Plata, Brasil, Perú, México, Nueva York y Florida, Europa clásica, Italia, Lisboa-Madrid-Barcelona, Europa central, Japón y Sudeste asiático) con días por ciudad, cómo ir de una a otra y botón para abrir cada ciudad. Se entra desde Inicio → "Planeá tu próximo viaje".
 
 ## Decidido
 

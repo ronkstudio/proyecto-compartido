@@ -504,3 +504,9 @@ Se revisaron 40 lugares; la mayoría de las webs oficiales no abrieron desde est
 
 - Lugares de noche y tours: 22 siguen abiertos según su web oficial (agenda o contenido de fines de 2026 o 2027); el detalle por lugar está en `docs/revisiones/berlin.tsv`. 18 quedan sin confirmar porque la web no abrió, no mostraba fechas actuales o no se encontró una fuente oficial. Nada se sacó ni se cambió.
 - Mercado de Navidad del Gendarmenmarkt (destacado de `berlin-hoy.js`): `hasta` 31/12/2026, todavía vigente el 30/12; vence solo.
+
+## Revisión del 1/1/2027 (tarjeta #382)
+
+- Destacado Mercado de Navidad del Gendarmenmarkt (`berlin-hoy.js`): `hasta` 31/12/2026 vencido; se sacó y `destacados` quedó vacío.
+- Tours, ópera, teatro, cine y "con chicos" (40 lugares): 26 siguen abiertos según su web oficial leída el 1/1/2027 (programa de enero de 2027 o aviso de hoy); 14 quedan sin confirmar porque la web no abrió (403/503), no mostraba datos del recorrido o no se halló fuente oficial. Nada se sacó ni se cambió. Detalle por lugar en `docs/revisiones/berlin.tsv`.
+- Aclaraciones: el FEZ-Berlin avisa cierre del 23/12/2026 al 1/1/2027 y el 3/1/2027 (abre el 2/1); Freiluftkino Friedrichshain y Kreuzberg anuncian la temporada para mayo de 2027. [FEZ](https://www.fez-berlin.de/), [Freiluftkino](https://freiluftkino-berlin.de/)

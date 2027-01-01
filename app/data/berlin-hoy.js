@@ -24,7 +24,5 @@
     { dias: [6], franja: "noche", lugar: "berghain", que: "Klubnacht: arranca el sábado a la medianoche y sigue el domingo", fuente: "berghain.berlin/en (programa de cada fin de semana)" },
     { dias: [0], franja: "dia", lugar: "hamburger-bahnhof", que: "Domingo en familia: actividades para chicos", fuente: "smb.museum/veranstaltungen/veranstaltungsreihe/jeder-sonntag-ist-familiensonntag-im-hamburger-bahnhof/" }
   ];
-  X.destacados = [
-    { desde: "2026-11-23", hasta: "2026-12-31", franja: "dia", t: "Mercado de Navidad del Gendarmenmarkt (WeihnachtsZauber)", lugar: "Gendarmenmarkt", barrio: "Mitte", url: "https://www.visitberlin.de/de/blog/diese-weihnachtsmaerkte-oeffnen-als-erste-11-tipps", fuente: "visitBerlin, revisado 14/11/2026" }
-  ];
+  X.destacados = [];
 })();
